@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% set full_title = (title ~ " · tomotiki") if title else "tomotiki — Tech news with a pulse" %}
+{% set desc = "Tech news with a pulse. The stories most outlets are covering right now, ranked automatically from " ~ stats.sources ~ " sources. What’s hot rises to the top. What’s not fades away." %}
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ desc }}">
+<meta name="theme-color" content="#0d0e11">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="{{ base_url }}{{ '' if page == 'index.html' else page }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tomotiki">
+<meta property="og:title" content="{{ full_title }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ base_url }}{{ '' if page == 'index.html' else page }}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="tomotiki" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500;1,9..144,700&family=Space+Grotesk:wght@700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to stories</a>
+
+<div class="strip"><div class="wrap">
+  <span class="live"><span class="pulse" aria-hidden="true"></span>LIVE</span>
+  {% if ticker %}
+  <div class="ticker">
+    {% for s in ticker %}
+    <span><b><time datetime="{{ iso(s.last_updated) }}" data-ts="{{ iso(s.last_updated) }}" data-age="short">{{ fmt_age(s.last_updated, now, 'short') }}</time></b><a href="{{ s.url }}">{{ s.headline }}</a></span>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="ticker"><span>Listening to the feeds…</span></div>
+  {% endif %}
+</div></div>
+
+<div class="wrap">
+  <header class="mast">
+    <div class="brand">
+      <a href="index.html" class="word logo" aria-label="tomotiki, home"><span aria-hidden="true"><span class="lt">t</span>omot<span class="li hot pulse">ı</span>k<span class="li amb">ı</span></span></a>
+    </div>
+    <p class="tag"><span class="tdot" aria-hidden="true"></span>Tech news with a pulse.<br>What’s hot rises to the top. What’s not fades away.</p>
+    <div class="stats">
+      <div><b>{{ stats.sources | thousands }}</b>{{ plural(stats.sources, 'source') }}</div>
+      <div><b>{{ stats.today | thousands }}</b>articles today</div>
+      <div><b><time datetime="{{ iso(now) }}" data-ts="{{ iso(now) }}" data-age="since">{{ now.strftime('%H:%M') }}</time></b><span class="updl">updated UTC</span></div>
+    </div>
+  </header>
+  <nav aria-label="Sections">
+    <a href="index.html"{% if current == 'top' %} class="on" aria-current="page"{% endif %}>Top</a>
+    <a href="latest.html"{% if current == 'latest' %} class="on" aria-current="page"{% endif %}>Latest</a>
+    {% for t in nav %}
+    <a href="{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
+    {% endfor %}
+    <span class="sp"></span><a href="feed.xml">RSS</a>
+  </nav>
+
+  <main id="content">
+    {% block main %}{% endblock %}
+  </main>
+
+  <footer>
+    <span>Ranked automatically from {{ stats.sources | thousands }} {{ plural(stats.sources, 'source') }} · every headline links to the source</span>
+    <span>Built <time datetime="{{ iso(now) }}">{{ now.strftime('%b %-d, %Y, %H:%M UTC') }}</time> · <a href="feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>
+(function(){
+  function age(ms, style){
+    var m = Math.max(0, Math.floor(ms / 60000)), v;
+    if (m < 1) return style === 'ago' ? 'just now' : 'now';
+    if (m < 60) v = style === 'short' || style === 'since' ? m + 'm' : m + ' min';
+    else if (m < 2880) v = Math.floor(m / 60) + 'h';
+    else v = Math.floor(m / 1440) + 'd';
+    return style === 'ago' ? v + ' ago' : v;
+  }
+  function tick(){
+    var now = Date.now(), els = document.querySelectorAll('[data-ts]');
+    for (var i = 0; i < els.length; i++) {
+      var t = Date.parse(els[i].getAttribute('data-ts'));
+      if (!isNaN(t)) els[i].textContent = age(now - t, els[i].getAttribute('data-age'));
+    }
+    var u = document.querySelector('.updl');
+    if (u) u.textContent = 'since refresh';
+  }
+  tick(); setInterval(tick, 60000);
+})();
+</script>
+</body>
+</html>

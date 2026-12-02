@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_macros.html" import row, empty_state with context %}
+{% block main %}
+{% if not rows %}
+{{ empty_state() }}
+{% else %}
+<section aria-label="{{ label }}">
+  <h1 class="label">{{ label }}</h1>
+  {% for s in rows %}{{ row(s, first_rank + loop.index0) }}{% endfor %}
+</section>
+{% include "_rail.html" %}
+{% endif %}
+{% endblock %}

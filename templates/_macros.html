@@ -1,0 +1,60 @@
+{% macro ts(d, style) -%}
+<time datetime="{{ iso(d) }}" data-ts="{{ iso(d) }}" data-age="{{ style }}">{{ fmt_age(d, now, style) }}</time>
+{%- endmacro %}
+
+{% macro badge(name) -%}
+<span class="mono" style="background:{{ badge_colour(name) }}" aria-hidden="true">{{ badge_letter(name) }}</span>
+{%- endmacro %}
+
+{% macro orig(s, short=False) -%}
+{% if s.rewritten and s.original_headline and s.original_headline != s.headline %}
+<div class="orig"><span class="rw" title="Headline rewritten to be specific; original below">{{ 'rw' if short else 'rewritten' }}</span><s><span class="sr">Original headline: </span>“{{ s.original_headline }}”</s></div>
+{% endif %}
+{%- endmacro %}
+
+{% macro row(s, rank) %}
+<article class="row">
+  <div class="num" aria-hidden="true">{{ '%02d' % rank }}</div>
+  <div>
+    <div class="meta">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>· {{ ts(s.first_seen, 'ago') }}{% if s.topics %} <a class="chip {{ topic_class(s.topics[0]) }}" href="{{ topic_page(s.topics[0]) }}">{{ topic_label(s.topics[0]) }}</a>{% endif %}</div>
+    <h2><a href="{{ s.url }}">{{ s.headline }}</a></h2>
+    {{ orig(s) }}
+    {% if s.description %}<p>{{ s.description }}</p>{% endif %}
+  </div>
+  <div class="heat"><div class="n">{{ s.outlet_count }}</div><div class="l">{{ plural(s.outlet_count, 'outlet') }}</div><div class="dots" aria-hidden="true">{% for d in heat_dots(s.outlet_count) %}<i{% if d %} class="{{ d }}"{% endif %}></i>{% endfor %}</div></div>
+</article>
+{% endmacro %}
+
+{% macro lead_card(s) %}
+<article class="lead">
+  <div>
+    <div class="kicker">{% for t in s.topics[:3] %}<a class="chip {{ topic_class(t) }}" href="{{ topic_page(t) }}">{{ topic_label(t) }}</a>{% endfor %}<i>· {{ ts(s.first_seen, 'ago') }}</i></div>
+    <h1><a href="{{ s.url }}">{{ s.headline }}</a></h1>
+    {{ orig(s) }}
+    {% if s.description %}<p>{{ s.description }}</p>{% endif %}
+    <div class="src">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>{% if s.source_name == s.first_reported_by %} · first to report{% elif s.first_reported_by %} · first reported by {{ s.first_reported_by }}{% endif %}</div>
+  </div>
+  <div class="pulsebox">
+    <div class="big">{{ s.outlet_count }}<small>{{ 'outlet' if s.outlet_count == 1 else 'outlets' }} covering</small></div>
+    {% set bars = pulse_bars(s.pulse) %}
+    {% if bars %}
+    <div class="spark" role="img" aria-label="Articles per 15 minutes over the last 2 hours: {{ s.pulse | join(', ') }}">
+      {% for h in bars %}<i style="height:{{ h }}%"></i>{% endfor %}
+    </div>
+    <div class="axis" aria-hidden="true"><span>-2h</span><span>-1h</span><span>now</span></div>
+    {% endif %}
+    {% set others = s.outlets | reject('equalto', s.source_name) | list %}
+    {% if others %}
+    <div class="outlets">{% for o in others[:5] %}<span>{{ o }}</span>{% endfor %}{% if others | length > 5 %}<span>+{{ others | length - 5 }}</span>{% endif %}</div>
+    {% endif %}
+  </div>
+</article>
+{% endmacro %}
+
+{% macro empty_state() %}
+<section class="empty">
+  <span class="tdot" aria-hidden="true"></span>
+  <h1>Warming up</h1>
+  <p>First stories arrive within 15 minutes. tomotiki is reading the feeds and working out what everyone is covering.</p>
+</section>
+{% endmacro %}

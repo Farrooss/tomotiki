@@ -1,0 +1,1059 @@
+[
+ {
+  "id": "376ce879d25f0f02cee9787fee4903ff0a985425",
+  "article_ids": [
+   "376ce879d25f0f02cee9787fee4903ff0a985425",
+   "f2b6daba3bbe1816964f53b782fa5b4ba0555ea5",
+   "ee9d2926219af2ed81b3decb85a64f5171364a93",
+   "3d7824ffa73f052db832e780d340fb50643493a8",
+   "459a49686137481fd2c901d87a9f3c70dc37c6c1",
+   "3b19106deda8b638caafacd0253ed1836682611b",
+   "78a0c92a0971b11119329bc22cafade3db785b90",
+   "c0c18beef41709950307c125c9f4815802977346",
+   "7196ad4729619c76524b0cb8ad7773cb63b18c14",
+   "a8a06960675ce235450b8710156a3082aba9daf9",
+   "fbaca4e3728a38cbceeae6576d61bf8851564cdc",
+   "f5f082bc6a785085d79d88f2b6a30d0d5b0178cb",
+   "81105af7fa293ee5e365d3fbd28fc59465fad5e7",
+   "e1b0257ccb1924a20f962bdac8e6706d9aa041c2"
+  ],
+  "lead_article_id": "376ce879d25f0f02cee9787fee4903ff0a985425",
+  "url": "https://bloomberg.example.com/2026/12/02/f444979fb4",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nvidia’s CEO just said the quiet part out loud",
+  "headline": "Jensen Huang admits under oath that some Nvidia AI chips were diverted to China",
+  "rewritten": true,
+  "description": "Rep. Greg Meeks says the testimony reverses years of Nvidia denials. House lawmakers questioned Huang for more than 11 hours and said they were unsatisfied with his answers.",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "Axios",
+   "Financial Times",
+   "The Information",
+   "Washington Sun",
+   "Reuters",
+   "The Verge",
+   "Ars Technica",
+   "Wired",
+   "Tom's Hardware",
+   "The Register",
+   "Platformer",
+   "TechCrunch"
+  ],
+  "outlet_count": 14,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 100.0,
+  "first_seen": "2026-12-02T15:55:00Z",
+  "last_updated": "2026-12-02T17:51:00Z",
+  "pulse": [
+   1,
+   2,
+   4,
+   7,
+   10,
+   13,
+   16,
+   15
+  ]
+ },
+ {
+  "id": "f865f5451fcfbe1f72fa9342f0cee57dc11949cd",
+  "article_ids": [
+   "f865f5451fcfbe1f72fa9342f0cee57dc11949cd",
+   "a40191d1ecabc823067f2bf030aee179f1a567e2",
+   "ddf8ee28747b2d5420f9b46ee475c084f08d9a00",
+   "acc3f12b6b5de4366ba68d64494abc343335dc2f",
+   "3cf5c47dbf12eff6e874abe87837d9311b628da2",
+   "1378755a99fe951c582672577389f7ffe1d7295d",
+   "d75c2a97fea627c6128c4faef95f90b2ade5c095",
+   "4c84b58bde370e73f8c6be6dddd63aff011ad2b4",
+   "e037daba93a1544d445c3c7d2e19a3e1de87c842"
+  ],
+  "lead_article_id": "f865f5451fcfbe1f72fa9342f0cee57dc11949cd",
+  "url": "https://nextgov.example.com/2026/12/02/c4a90308a1",
+  "source_name": "Nextgov/FCW",
+  "first_reported_by": "Nextgov/FCW",
+  "original_headline": "Your encrypted data may already be stolen. Here’s why.",
+  "headline": "NSA tells national security systems to switch to post-quantum encryption sooner",
+  "rewritten": true,
+  "description": "The agency says adversaries are already collecting encrypted data to decrypt later. NSA and CISA also said AI labs found weaknesses in some cryptography, but no immediate, widespread threat.",
+  "outlets": [
+   "Nextgov/FCW",
+   "The Record",
+   "BleepingComputer",
+   "Reuters",
+   "Wired",
+   "The Register",
+   "Ars Technica",
+   "Axios",
+   "The Verge"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "security",
+   "policy"
+  ],
+  "score": 96.5,
+  "first_seen": "2026-12-02T14:50:00Z",
+  "last_updated": "2026-12-02T17:36:00Z",
+  "pulse": [
+   3,
+   2,
+   2,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "70c064073c3d09be7e005b219522af5374acf3f5",
+  "article_ids": [
+   "70c064073c3d09be7e005b219522af5374acf3f5",
+   "37e20193872f762ab4cf198cae5e5bac545822b0",
+   "cbd89ec39e01cfebd8e3b583312625d449812081",
+   "6e7965176b0a8e127f5839a609f790dfccf3ce83",
+   "dfac4368a6b63cb254568a7f52647f583b5b7b34",
+   "e2151c7aa034e877391ce89d754f12bfdc48d135",
+   "6f9d9ab826acdd46d87f799551d6ab2ab7340d56",
+   "acfb159c77368601261394b0de7ca1e0b04d7076"
+  ],
+  "lead_article_id": "70c064073c3d09be7e005b219522af5374acf3f5",
+  "url": "https://google.example.com/2026/12/02/82077be674",
+  "source_name": "Google",
+  "first_reported_by": "Google",
+  "original_headline": "Google launches Gemini 4 Live, saying it answers 3x faster than Gemini 3.8 Live",
+  "headline": "Google launches Gemini 4 Live, saying it answers 3x faster than Gemini 3.8 Live",
+  "rewritten": false,
+  "description": "A new Gemini 4 Live Translate mode also cuts the wait before translation starts by nearly half.",
+  "outlets": [
+   "Google",
+   "9to5Google",
+   "The Verge",
+   "Engadget",
+   "TechCrunch",
+   "Ars Technica",
+   "Wired",
+   "Axios"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "ai"
+  ],
+  "score": 93.0,
+  "first_seen": "2026-12-02T14:55:00Z",
+  "last_updated": "2026-12-02T17:20:00Z",
+  "pulse": [
+   2,
+   3,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "00ba0feded4ac4dce2e4aa06977ec5f90f7fcb2f",
+  "article_ids": [
+   "00ba0feded4ac4dce2e4aa06977ec5f90f7fcb2f",
+   "d2372abeaea190ba7d50ff983a587f6abddbc5a9",
+   "ad8e1f2868ee4c5816bf009bbd9fe249c5c70210",
+   "79e0504d940ec1277d428c5b7bc133388bf24c8a",
+   "f164e552bf6226e4dc4b88ffd4509dd6c58938ca",
+   "cc8a31db5d08a9036fc18cd2010750fa681513d8",
+   "154ecba37b29fab3a8277f29056e887559fd5dbf"
+  ],
+  "lead_article_id": "d2372abeaea190ba7d50ff983a587f6abddbc5a9",
+  "url": "https://techcrunch.example.com/2026/12/02/b3a3bcb240",
+  "source_name": "TechCrunch",
+  "first_reported_by": "GeekWire",
+  "original_headline": "Amazon and Anthropic just changed the enterprise AI game",
+  "headline": "AWS customers can now run Anthropic’s Claude in their own data centers",
+  "rewritten": true,
+  "description": "Announced at re:Invent, it is offered through AWS AI Factories and Bedrock. Until now, Claude only ran in Anthropic’s and cloud providers’ data centers.",
+  "outlets": [
+   "TechCrunch",
+   "GeekWire",
+   "SiliconANGLE",
+   "The Information",
+   "CNBC",
+   "The New Stack",
+   "The Register"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "ai",
+   "cloud"
+  ],
+  "score": 89.5,
+  "first_seen": "2026-12-02T13:50:00Z",
+  "last_updated": "2026-12-02T17:05:00Z",
+  "pulse": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "89f13adf14caed1d7e465e2e00b15d62446cc7ff",
+  "article_ids": [
+   "89f13adf14caed1d7e465e2e00b15d62446cc7ff",
+   "4f4da8e3452e4d2daba7275ad9e38d9c56d05e4d",
+   "52f478f163db84d414b503525c164058b172170e",
+   "72c0e0d5da2e97ca9ab0ad2987d10208e68b897e",
+   "eec03048017c55a001e8ef91448caa609af01117"
+  ],
+  "lead_article_id": "4f4da8e3452e4d2daba7275ad9e38d9c56d05e4d",
+  "url": "https://ft.example.com/2026/12/02/fec722824d",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Information",
+  "original_headline": "Investor predicts it could be ‘the most valuable company in the world’",
+  "headline": "Jeff Dean’s AI science startup Discovery Loop raises a $1.2B seed round led by Radical",
+  "rewritten": true,
+  "description": "The startup uses AI to speed up scientific research, has hired 43 people and is set up as a public benefit corporation.",
+  "outlets": [
+   "Financial Times",
+   "The Information",
+   "TechCrunch",
+   "Axios",
+   "Bloomberg"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 86.0,
+  "first_seen": "2026-12-02T13:55:00Z",
+  "last_updated": "2026-12-02T16:50:00Z",
+  "pulse": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "90b580208d5605c87ae7e84c572d8b8f6e3100ca",
+  "article_ids": [
+   "90b580208d5605c87ae7e84c572d8b8f6e3100ca",
+   "79a4c983a4ec085e7b4967e41f8e596bf0302e3d",
+   "c95eae08305a6711c68460986064a73e69600bb4",
+   "466f46b694240ffe5b7c1db7f1980cf99643cdb7"
+  ],
+  "lead_article_id": "90b580208d5605c87ae7e84c572d8b8f6e3100ca",
+  "url": "https://kotaku.example.com/2026/12/02/696cb439f5",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Twitch is about to look very different",
+  "headline": "Twitch CEO Dan Clancy will step down after nearly four years",
+  "rewritten": true,
+  "description": "Amazon says a successor will be named in January; Clancy will stay on as an adviser through the transition.",
+  "outlets": [
+   "Kotaku",
+   "The Verge",
+   "Engadget",
+   "Bloomberg"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "business",
+   "gaming"
+  ],
+  "score": 82.5,
+  "first_seen": "2026-12-02T17:30:00Z",
+  "last_updated": "2026-12-02T17:54:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "71f5b04fcbfc709a28c59e903d282ccaf98a0d96",
+  "article_ids": [
+   "71f5b04fcbfc709a28c59e903d282ccaf98a0d96",
+   "8bffe1580d3761983df0de2fdf8047c6ef0bbdef",
+   "837bf76a86bcb41aa1bc15584a69a4f1c0544c07",
+   "4ee3d09d426b3f3e1d06f125708ba14b58b47650"
+  ],
+  "lead_article_id": "71f5b04fcbfc709a28c59e903d282ccaf98a0d96",
+  "url": "https://axios.example.com/2026/12/02/3dad3e16bd",
+  "source_name": "Axios",
+  "first_reported_by": "Axios",
+  "original_headline": "Flock Safety to lay off about 28% of staff, more than 350 people",
+  "headline": "Flock Safety to lay off about 28% of staff, more than 350 people",
+  "rewritten": false,
+  "description": "The license-plate camera maker says it is cutting sales and hardware teams after two cities ended contracts this year.",
+  "outlets": [
+   "Axios",
+   "TechCrunch",
+   "The Record",
+   "Wired"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "business",
+   "security"
+  ],
+  "score": 79.0,
+  "first_seen": "2026-12-02T17:10:00Z",
+  "last_updated": "2026-12-02T17:46:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "64127bdc22577db4f928a1e79f07e10a2c2cc44d",
+  "article_ids": [
+   "64127bdc22577db4f928a1e79f07e10a2c2cc44d",
+   "3c6f9569d00099ef8d14a1b7fcdb91945df001a7",
+   "d28d92119bbf00b1fbc66ad397ee8f9cf9286037"
+  ],
+  "lead_article_id": "64127bdc22577db4f928a1e79f07e10a2c2cc44d",
+  "url": "https://thenewstack.example.com/2026/12/02/af42399232",
+  "source_name": "The New Stack",
+  "first_reported_by": "The New Stack",
+  "original_headline": "AWS moves its analytics tools onto DuckDB, starting with Athena",
+  "headline": "AWS moves its analytics tools onto DuckDB, starting with Athena",
+  "rewritten": false,
+  "description": "Athena queries on Iceberg tables will run on the embedded DuckDB engine first; Redshift Spectrum follows next year.",
+  "outlets": [
+   "The New Stack",
+   "SiliconANGLE",
+   "The Register"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "cloud",
+   "opensource"
+  ],
+  "score": 75.5,
+  "first_seen": "2026-12-02T17:00:00Z",
+  "last_updated": "2026-12-02T17:38:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "72638e52c1a02c75a0936a11eb57d13736ea28e2",
+  "article_ids": [
+   "72638e52c1a02c75a0936a11eb57d13736ea28e2",
+   "588c5af001b0020bc3f9a993c16dd43b9cdaf186",
+   "4ebe9880706704bb8bf65513fbad15ff2ca4aeaa",
+   "2cc6c61e77cc3e577aba68431e618b5ec981ff62",
+   "a4b28788ba1a072122e4263b942afcb9a89581cc"
+  ],
+  "lead_article_id": "588c5af001b0020bc3f9a993c16dd43b9cdaf186",
+  "url": "https://cnbc.example.com/2026/12/02/ef0bf7da11",
+  "source_name": "CNBC",
+  "first_reported_by": "Reuters",
+  "original_headline": "Commerce Secretary Howard Lutnick will testify on Nvidia chip exports on Dec 17",
+  "headline": "Commerce Secretary Howard Lutnick will testify on Nvidia chip exports on Dec 17",
+  "rewritten": false,
+  "description": "The Senate Banking Committee hearing follows Huang’s testimony; Lutnick is expected to defend the department’s licensing of H30 shipments.",
+  "outlets": [
+   "CNBC",
+   "Reuters",
+   "Bloomberg",
+   "Axios",
+   "Washington Sun"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 72.0,
+  "first_seen": "2026-12-02T16:40:00Z",
+  "last_updated": "2026-12-02T17:29:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "cb499da4c525ce82cee554bf53b23eb32458b423",
+  "article_ids": [
+   "cb499da4c525ce82cee554bf53b23eb32458b423",
+   "8fca914ff7d09724f69d31746ff14e2ff7ab4eab",
+   "3c72e139f6430e9700c37ccca5ffc4ffa83a75fd",
+   "73e1bfe50600326a2a4b6f2aa89a045fc455489b",
+   "2a86fc05ff834985059fbdf89e446b5ec39c4c74",
+   "229d870e610df29eb45f77c6a4013e0dce80eeb8"
+  ],
+  "lead_article_id": "8fca914ff7d09724f69d31746ff14e2ff7ab4eab",
+  "url": "https://thedeepview.example.com/2026/12/02/23e631ac03",
+  "source_name": "The Deep View",
+  "first_reported_by": "The Verge",
+  "original_headline": "ChatGPT Plus users in the US, UK and EU get OpenAI’s Dots agents at no extra cost",
+  "headline": "ChatGPT Plus users in the US, UK and EU get OpenAI’s Dots agents at no extra cost",
+  "rewritten": false,
+  "description": "Dots can book, buy and fill in forms in a sandboxed browser; Pro users keep higher limits and background runs.",
+  "outlets": [
+   "The Deep View",
+   "The Verge",
+   "Engadget",
+   "TechCrunch",
+   "Platformer",
+   "Wired"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai"
+  ],
+  "score": 68.5,
+  "first_seen": "2026-12-02T15:40:00Z",
+  "last_updated": "2026-12-02T17:22:00Z",
+  "pulse": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "54be07a66bc6521c7b0a65525579eda652053810",
+  "article_ids": [
+   "54be07a66bc6521c7b0a65525579eda652053810",
+   "0233152ac59e0bc867fe55be1a47ceed1e17c6e5",
+   "a56c79d144bd3eeb4864c2fdf9a5937c3f77efa2",
+   "480369e9c4daa05ae0c96fb05fe2cfc20b29ba56"
+  ],
+  "lead_article_id": "0233152ac59e0bc867fe55be1a47ceed1e17c6e5",
+  "url": "https://techcrunch.example.com/2026/12/02/21bc927bdb",
+  "source_name": "TechCrunch",
+  "first_reported_by": "The Verge",
+  "original_headline": "Spotify Wrapped is here and it’s wilder than ever",
+  "headline": "Spotify Wrapped 2026 launches with Audio Twins and a Time Machine feature",
+  "rewritten": true,
+  "description": "Audio Twins matches listeners with similar taste; Time Machine replays a user’s top song from each year since they joined.",
+  "outlets": [
+   "TechCrunch",
+   "The Verge",
+   "Engadget",
+   "9to5Mac"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "apps"
+  ],
+  "score": 65.0,
+  "first_seen": "2026-12-02T16:10:00Z",
+  "last_updated": "2026-12-02T17:15:00Z",
+  "pulse": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "7640025164235c390bb4c404b1ba756954c1030a",
+  "article_ids": [
+   "7640025164235c390bb4c404b1ba756954c1030a",
+   "11f4918a89de542a63c9dd91956eba2a1f9f4eda",
+   "53caec7d82bcabe843d978a168c130c3db8d577f",
+   "82111a3ca98e102e6e8177eea407ae077c56a384",
+   "4749e269a8588875ac7f23c9b2b22e906d851330",
+   "3d6522ce781b689853d1f8b902e55711d5895dff"
+  ],
+  "lead_article_id": "11f4918a89de542a63c9dd91956eba2a1f9f4eda",
+  "url": "https://tomshardware.example.com/2026/12/02/6685a8c8bb",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "AnandTech",
+  "original_headline": "Intel delays its Nova Lake desktop chips to early 2028 after 18A yield problems",
+  "headline": "Intel delays its Nova Lake desktop chips to early 2028 after 18A yield problems",
+  "rewritten": false,
+  "description": "Intel says laptop Panther Lake supply is unaffected; analysts expect AMD to gain share in desktops next year.",
+  "outlets": [
+   "Tom's Hardware",
+   "AnandTech",
+   "The Verge",
+   "Bloomberg",
+   "Ars Technica",
+   "The Register"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "chips"
+  ],
+  "score": 61.5,
+  "first_seen": "2026-12-02T13:00:00Z",
+  "last_updated": "2026-12-02T16:25:00Z",
+  "pulse": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "61f94406734246b354175d6233b24bd0a6cf7b6a",
+  "article_ids": [
+   "61f94406734246b354175d6233b24bd0a6cf7b6a",
+   "9941e5f0a28588de3279bbf28baadec2b2a23c77",
+   "2a83c5cf640ae03782964ea0b80501676c5ae2fe",
+   "25525700909cda94887362965cd014f693b7e726"
+  ],
+  "lead_article_id": "9941e5f0a28588de3279bbf28baadec2b2a23c77",
+  "url": "https://lwn.example.com/2026/12/02/9d14a929bf",
+  "source_name": "LWN.net",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Linux 6.19 merges Rust-based NVMe driver as the default for new hardware",
+  "headline": "Linux 6.19 merges Rust-based NVMe driver as the default for new hardware",
+  "rewritten": false,
+  "description": "Linus Torvalds called it the first Rust driver “nobody will notice”; the C driver stays for older controllers.",
+  "outlets": [
+   "LWN.net",
+   "Phoronix",
+   "The Register",
+   "Ars Technica"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "opensource"
+  ],
+  "score": 58.0,
+  "first_seen": "2026-12-02T11:00:00Z",
+  "last_updated": "2026-12-02T16:00:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fdcd1a40db41fc28598cb424887f281957e02322",
+  "article_ids": [
+   "fdcd1a40db41fc28598cb424887f281957e02322",
+   "eb605457735d6cb2758468e7e19736ea1e162aad",
+   "5d0e9d602ba915ab8d891a7e6a5ead59ab4cec28",
+   "82283393448ef2d2e1369484e3776799915d76a6",
+   "e100727f30832bb2d7806c4fdec8c209390eec23"
+  ],
+  "lead_article_id": "fdcd1a40db41fc28598cb424887f281957e02322",
+  "url": "https://reuters.example.com/2026/12/02/1b61b41e4d",
+  "source_name": "Reuters",
+  "first_reported_by": "Reuters",
+  "original_headline": "Apple to pay $490M to settle claims it hid slowing iPhone demand in China",
+  "headline": "Apple to pay $490M to settle claims it hid slowing iPhone demand in China",
+  "rewritten": false,
+  "description": "The class action covered shareholders who bought stock between 2018 and 2019; Apple admitted no wrongdoing.",
+  "outlets": [
+   "Reuters",
+   "MacRumors",
+   "9to5Mac",
+   "Bloomberg",
+   "CNBC"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "apple",
+   "business"
+  ],
+  "score": 54.5,
+  "first_seen": "2026-12-02T12:00:00Z",
+  "last_updated": "2026-12-02T15:30:00Z",
+  "pulse": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "702e189db33f90f57138d697b044b13412533835",
+  "article_ids": [
+   "702e189db33f90f57138d697b044b13412533835",
+   "e888cc94dcb3880ac715e062f7d9c632e4d810f2",
+   "ba1a1d840bda32418d3a82a07cb8a3c5930b9ed0",
+   "11eaa48a24f2a79a4eb3845c97337856d47c7f68",
+   "633e1688e4d96383bea9c52de82ea170d9ac0442",
+   "ae3d81a8cf8dd1d0112853fb37f6291ef9cc9706"
+  ],
+  "lead_article_id": "e888cc94dcb3880ac715e062f7d9c632e4d810f2",
+  "url": "https://ft.example.com/2026/12/02/b1e16fc65d",
+  "source_name": "Financial Times",
+  "first_reported_by": "Reuters",
+  "original_headline": "EU fines Meta €800M for tying Facebook Marketplace to its social network",
+  "headline": "EU fines Meta €800M for tying Facebook Marketplace to its social network",
+  "rewritten": false,
+  "description": "The Commission gives Meta 60 days to stop the bundling; Meta says it will appeal.",
+  "outlets": [
+   "Financial Times",
+   "Reuters",
+   "The Verge",
+   "Axios",
+   "Bloomberg",
+   "Platformer"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "policy"
+  ],
+  "score": 51.0,
+  "first_seen": "2026-12-02T09:20:00Z",
+  "last_updated": "2026-12-02T14:40:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4fe13f82eae379f9d753229c2eb3ecddf020c8dd",
+  "article_ids": [
+   "4fe13f82eae379f9d753229c2eb3ecddf020c8dd",
+   "e65cf54fcdd13ab684c40a522b84b9b9dc426ea0",
+   "55f74a6d45f0387f40b49c8690ce16749f98d2bc",
+   "62b3c1130a4be32e777616d0b62f618318f1fc26",
+   "2d5b314df7f3b4fa10d4ecf22a5e152f05ba2f99"
+  ],
+  "lead_article_id": "e65cf54fcdd13ab684c40a522b84b9b9dc426ea0",
+  "url": "https://bleepingcomputer.example.com/2026/12/02/8cc2d08cb8",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Record",
+  "original_headline": "Microsoft patches Exchange zero-day used against 40 government agencies",
+  "headline": "Microsoft patches Exchange zero-day used against 40 government agencies",
+  "rewritten": false,
+  "description": "CISA ordered federal agencies to apply the fix by Friday; the attackers abused a flaw in Outlook Web Access.",
+  "outlets": [
+   "BleepingComputer",
+   "The Record",
+   "The Register",
+   "Wired",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security"
+  ],
+  "score": 47.5,
+  "first_seen": "2026-12-02T13:20:00Z",
+  "last_updated": "2026-12-02T16:30:00Z",
+  "pulse": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "93ad36e74c79198fe58d4b17beb531d240575a55",
+  "article_ids": [
+   "93ad36e74c79198fe58d4b17beb531d240575a55",
+   "0ad7e6ec5ef57621893157ecef54877a303529b5",
+   "e558d336c57311d5b7e6fc78edfae7a77f5ffbe2",
+   "afd3c68cd7aa92fc8f68feff025077eb6a92c26c"
+  ],
+  "lead_article_id": "0ad7e6ec5ef57621893157ecef54877a303529b5",
+  "url": "https://theverge.example.com/2026/12/02/bb73e37118",
+  "source_name": "The Verge",
+  "first_reported_by": "Hacker News",
+  "original_headline": "Mistral releases Devstral 3 under Apache 2.0, matching GPT-5.5 on SWE-bench",
+  "headline": "Mistral releases Devstral 3 under Apache 2.0, matching GPT-5.5 on SWE-bench",
+  "rewritten": false,
+  "description": "The 120B-parameter coding model runs on a single 8-GPU node; weights are on Hugging Face.",
+  "outlets": [
+   "The Verge",
+   "Hacker News",
+   "TechCrunch",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "opensource"
+  ],
+  "score": 44.0,
+  "first_seen": "2026-12-02T14:40:00Z",
+  "last_updated": "2026-12-02T16:45:00Z",
+  "pulse": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "37d04e73a57f2b586af8c5d24e6016945059a96f",
+  "article_ids": [
+   "37d04e73a57f2b586af8c5d24e6016945059a96f",
+   "90d11d49bb258fbc7cce965f75a4f4b4bd69e7f7",
+   "c45b1230a88dde13e15b57a3418311f150042061"
+  ],
+  "lead_article_id": "37d04e73a57f2b586af8c5d24e6016945059a96f",
+  "url": "https://cnbc.example.com/2026/12/02/911cc43585",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "AT&T & Verizon to share rural 5G towers in 14 states under new FCC deal",
+  "headline": "AT&T & Verizon to share rural 5G towers in 14 states under new FCC deal",
+  "rewritten": false,
+  "description": "The FCC says the agreement covers about 3,000 towers and must be in place by mid-2027.",
+  "outlets": [
+   "CNBC",
+   "Axios",
+   "The Verge"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "telecom",
+   "policy"
+  ],
+  "score": 40.5,
+  "first_seen": "2026-12-02T12:30:00Z",
+  "last_updated": "2026-12-02T15:20:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "700d8b781a06707c3b231a777c83e2f3d9a82bed",
+  "article_ids": [
+   "700d8b781a06707c3b231a777c83e2f3d9a82bed",
+   "76868e4b91ddf5dd5e387b7342dfc8b1e02d9df5",
+   "1d5e1405aadd3030435693733923a0bffff90e8e"
+  ],
+  "lead_article_id": "700d8b781a06707c3b231a777c83e2f3d9a82bed",
+  "url": "https://bloomberg.example.com/2026/12/02/09b70dc9d9",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Samsung starts mass production of 12-layer HBM4 for Nvidia’s Rubin GPUs",
+  "headline": "Samsung starts mass production of 12-layer HBM4 for Nvidia’s Rubin GPUs",
+  "rewritten": false,
+  "description": "Samsung says yields passed 70%; SK Hynix has supplied most of Nvidia’s HBM so far.",
+  "outlets": [
+   "Bloomberg",
+   "Tom's Hardware",
+   "Reuters"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips"
+  ],
+  "score": 37.0,
+  "first_seen": "2026-12-02T08:00:00Z",
+  "last_updated": "2026-12-02T13:40:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "99b093fe545ad246122f1f8ebca8cc1d61c57f33",
+  "article_ids": [
+   "99b093fe545ad246122f1f8ebca8cc1d61c57f33",
+   "81cf4c23d45fd5930e9d63d762eb8325bb7c9919",
+   "3999916dfc4d049f3e4d53b55ca67b93c18f59d5"
+  ],
+  "lead_article_id": "81cf4c23d45fd5930e9d63d762eb8325bb7c9919",
+  "url": "https://theverge.example.com/2026/12/02/91bc213a40",
+  "source_name": "The Verge",
+  "first_reported_by": "GeekWire",
+  "original_headline": "Waymo begins driverless rides in Boston, its first city with regular snow",
+  "headline": "Waymo begins driverless rides in Boston, its first city with regular snow",
+  "rewritten": false,
+  "description": "Rides start for employees this week and for the public in February; Massachusetts still requires a safety driver on highways.",
+  "outlets": [
+   "The Verge",
+   "GeekWire",
+   "TechCrunch"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "transport"
+  ],
+  "score": 33.5,
+  "first_seen": "2026-12-02T06:20:00Z",
+  "last_updated": "2026-12-02T13:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0e35071b93053724fd701c232f5af37158a5c154",
+  "article_ids": [
+   "0e35071b93053724fd701c232f5af37158a5c154",
+   "3f5deef912e5118f3767ba565b7752ff37da63e5"
+  ],
+  "lead_article_id": "3f5deef912e5118f3767ba565b7752ff37da63e5",
+  "url": "https://theregister.example.com/2026/12/02/39c294d180",
+  "source_name": "The Register",
+  "first_reported_by": "Hacker News",
+  "original_headline": "GitHub raises Copilot Business to $25 per seat and adds premium request caps",
+  "headline": "GitHub raises Copilot Business to $25 per seat and adds premium request caps",
+  "rewritten": false,
+  "description": "Existing customers keep the $19 price until their renewal; overages cost $0.04 per request.",
+  "outlets": [
+   "The Register",
+   "Hacker News"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 30.0,
+  "first_seen": "2026-12-02T15:20:00Z",
+  "last_updated": "2026-12-02T16:20:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "375ff8933956e072fb5b2715b693b4ea3cdf0034",
+  "article_ids": [
+   "375ff8933956e072fb5b2715b693b4ea3cdf0034",
+   "833685aa5679433e69b7a1769bc838d7e4048d91"
+  ],
+  "lead_article_id": "833685aa5679433e69b7a1769bc838d7e4048d91",
+  "url": "https://arstechnica.example.com/2026/12/02/71a149f06c",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Firefox 146 removes support for Windows 7 and 8.1 ten years after Microsoft did",
+  "headline": "Firefox 146 removes support for Windows 7 and 8.1 ten years after Microsoft did",
+  "rewritten": false,
+  "description": "Mozilla will keep shipping security fixes for Firefox ESR 140 on those systems until March 2027.",
+  "outlets": [
+   "Ars Technica",
+   "Phoronix"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "opensource"
+  ],
+  "score": 26.5,
+  "first_seen": "2026-12-02T04:40:00Z",
+  "last_updated": "2026-12-02T11:20:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9fc89e3a094fd12b190684b5981414ea43d45ab8",
+  "article_ids": [
+   "9fc89e3a094fd12b190684b5981414ea43d45ab8",
+   "2c6a370d53587fb1c4f9fda023fbf2175286ffb6"
+  ],
+  "lead_article_id": "9fc89e3a094fd12b190684b5981414ea43d45ab8",
+  "url": "https://kotaku.example.com/2026/12/02/97c33c05c4",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Valve says Steam Machine preorders sold out in 40 minutes",
+  "headline": "Valve says Steam Machine preorders sold out in 40 minutes",
+  "rewritten": false,
+  "description": "Valve did not share numbers; the next batch ships in March and the price stays at $699.",
+  "outlets": [
+   "Kotaku",
+   "Engadget"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 23.0,
+  "first_seen": "2026-12-02T17:40:00Z",
+  "last_updated": "2026-12-02T17:57:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "a9320062eeacc430b3a13a15e1130480057154eb",
+  "article_ids": [
+   "a9320062eeacc430b3a13a15e1130480057154eb"
+  ],
+  "lead_article_id": "a9320062eeacc430b3a13a15e1130480057154eb",
+  "url": "https://9to5google.example.com/2026/12/02/450edba1d6",
+  "source_name": "9to5Google",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Pixel 11 leak shows Tensor G6 built by TSMC on 2nm with a 7-year update promise",
+  "headline": "Pixel 11 leak shows Tensor G6 built by TSMC on 2nm with a 7-year update promise",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "9to5Google"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 19.5,
+  "first_seen": "2026-12-02T17:45:00Z",
+  "last_updated": "2026-12-02T17:45:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "a5bdf57220d3c4e3b72761b9948f46f81ec98515",
+  "article_ids": [
+   "a5bdf57220d3c4e3b72761b9948f46f81ec98515",
+   "975c8251b15f9f92c552973d8f996b24914d2590",
+   "a5667efaa4fa77e2b9536eb6cdb691c86663a810",
+   "6f15841813d33f656c48bffcd9f08444c6d7a855",
+   "bc70698d9f2c16bf3adac9ec47cd4ede9a45a744",
+   "d3cfd35ec3f25938e24674bd013ea9b5c4bdc4a1",
+   "a60b4f3df215aaff6e4fdea5f45b22cc163d8c70"
+  ],
+  "lead_article_id": "975c8251b15f9f92c552973d8f996b24914d2590",
+  "url": "https://theverge.example.com/2026/12/02/223ae0a88b",
+  "source_name": "The Verge",
+  "first_reported_by": "Hacker News",
+  "original_headline": "Cloudflare outage takes down sites for 25 minutes after a bad config push",
+  "headline": "Cloudflare outage takes down sites for 25 minutes after a bad config push",
+  "rewritten": false,
+  "description": "Cloudflare says a change to its bot-management rules caused proxies to crash worldwide; a full report is due Friday.",
+  "outlets": [
+   "The Verge",
+   "Hacker News",
+   "The Register",
+   "BleepingComputer",
+   "Wired",
+   "TechCrunch",
+   "Engadget"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "cloud",
+   "security"
+  ],
+  "score": 16.0,
+  "first_seen": "2026-12-02T16:25:00Z",
+  "last_updated": "2026-12-02T17:49:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   4,
+   2,
+   1
+  ]
+ }
+]
