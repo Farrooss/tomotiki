@@ -1,5 +1,89 @@
 [
  {
+  "id": "2977f6e39c9d073c4dffd0fe6bb93a1c19f2556e",
+  "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+  "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+  "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the",
+  "source_id": "theverge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [],
+  "published": "2026-12-02T22:02:39Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
+  "id": "ef6ac2fdc1399bdc6fc1cf5f697e347545ef8b1f",
+  "url": "https://www.androidpolice.com/i-used-chatgpt-on-android-to-process-my-construction-data-heres-how-it-changed-my-workflow",
+  "title": "I used ChatGPT on Android to process my construction data; here's how it changed my workflow",
+  "summary": "Construction project management involves collecting a lot of information, but ChatGPT helps me organize all my construction data more efficiently",
+  "source_id": "androidpolice",
+  "source_name": "Android Police",
+  "source_weight": 1.0,
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-02T22:00:10Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
+  "id": "46270c45e8e760e4ff8765f4d61204d5992f900c",
+  "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon",
+  "title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
+  "summary": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.",
+  "source_id": "wired",
+  "source_name": "Wired",
+  "source_weight": 2.0,
+  "topics": [],
+  "published": "2026-12-02T22:00:00Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
+  "id": "33966744854236bea4da2164b36e766b1695cbd5",
+  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+  "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis",
+  "source_id": "nvidia",
+  "source_name": "NVIDIA",
+  "source_weight": 1.0,
+  "topics": [
+   "chips",
+   "ai"
+  ],
+  "published": "2026-12-02T21:58:18Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
+  "id": "547e9b6a7009a5eb45206da61c203a50c901f870",
+  "url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic",
+  "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic",
+  "summary": "Following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address many of the thorny technical questions surrounding this approach. AWS expanded its relational database management system, and opened a new window for […]",
+  "source_id": "siliconangle",
+  "source_name": "SiliconANGLE",
+  "source_weight": 1.0,
+  "topics": [
+   "cloud",
+   "business"
+  ],
+  "published": "2026-12-02T21:57:31Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
+  "id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
+  "url": "https://www.androidauthority.com/google-home-premium-lite-3742371",
+  "title": "Google Home Premium could soon add a new ‘Lite’ subscription",
+  "summary": "Or perhaps Google's just considering fancier branding for users with no Home Premium subscription at all?",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-02T21:55:26Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
   "id": "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
   "url": "https://siliconangle.com/2026/12/02/forward-deployed-engineering-moves-physical-ai-production-awsreinvent",
   "title": "Forward-deployed engineering helps AWS move physical AI into production",
@@ -13,6 +97,20 @@
   ],
   "published": "2026-12-02T21:54:38Z",
   "fetched": "2026-12-02T21:56:22.999997Z"
+ },
+ {
+  "id": "100edd315c97f0809addb11465bdfaa58e55bd4a",
+  "url": "https://www.geekwire.com/2026/ex-aws-leaders-raise-2m-for-blunom-a-seattle-area-startup-aiming-to-rein-in-corporate-ai",
+  "title": "Ex-AWS leaders raise $2M for Blunom, a Seattle-area startup aiming to rein in corporate AI",
+  "summary": "Two former AWS leaders launched Blunom to help big companies keep track of the AI tools and automated agents their employees use, including what they do and what they cost. The startup just raised $2 million.",
+  "source_id": "geekwire",
+  "source_name": "GeekWire",
+  "source_weight": 1.5,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T21:54:14Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
  },
  {
   "id": "5d26c0282b6d8f669c52f233b13cc669f2fa54dc",
@@ -162,6 +260,20 @@
   ],
   "published": "2026-12-02T21:42:03Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
+ },
+ {
+  "id": "6f39e5398f82ef92a2b283780f67ca5dc5e62311",
+  "url": "https://sixcolors.com/podcast/2026/12/clockwise-685-im-gonna-start-out-cranky",
+  "title": "(Podcast) Clockwise 685: I’m Gonna Start Out Cranky",
+  "summary": "Whether apps have gotten us to meet people, our favorite wearable features, whether we’d play GTA 6, and how we feel about holiday sales.…",
+  "source_id": "sixcolors",
+  "source_name": "Six Colors",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T21:42:00Z",
+  "fetched": "2026-12-02T22:02:48.779221Z"
  },
  {
   "id": "c32e36273e00e430b824084058b92d38a70057ff",
@@ -24957,82 +25069,6 @@
    "gaming"
   ],
   "published": "2026-11-30T22:07:50Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "858b27ddfea923f907dddf85c9ccc0c70360f005",
-  "url": "https://mashable.com/tech/white-house-hologram-christmas-tree-fail",
-  "title": "White House unveils first hologram Christmas tree — before power went out",
-  "summary": "White House Christmas decor includes first hologram Christmas tree in nod to Trump administration's goals of tech supremacy.",
-  "source_id": "mashable",
-  "source_name": "Mashable",
-  "source_weight": 1.0,
-  "topics": [],
-  "published": "2026-11-30T22:01:43Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "69dfe37cd92889db81129f720dd3e15350050fb9",
-  "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
-  "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
-  "summary": "It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a political storm as the very hardware behind Nvidia’s rise sits at the centre of a geopolitical flashpoint, caught between Beijing’s AI ambitions and...",
-  "source_id": "scmp",
-  "source_name": "South China Morning Post",
-  "source_weight": 2.0,
-  "topics": [],
-  "published": "2026-11-30T22:00:17Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "1594a80a9f78a02e1ec77713c84af4e608f7e68c",
-  "url": "https://www.cnet.com/tech/ai-labs-anthropic-encryption-cryptography-rumors",
-  "title": "AI Labs Probably Haven’t Cracked Bank Encryption Yet, Despite Rumors",
-  "summary": "As rumors give way to concrete information, it seems like current encryption techniques used by banks and government agencies still hold strong.",
-  "source_id": "cnet",
-  "source_name": "CNET",
-  "source_weight": 1.5,
-  "topics": [],
-  "published": "2026-11-30T22:00:14Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "394e6825a44b1f39bafe4126f05b810d2f64a9c1",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ",
-  "title": "Anthropic delays the training of its latest AI model over safety concerns",
-  "summary": "",
-  "source_id": "ap",
-  "source_name": "Associated Press",
-  "source_weight": 2.5,
-  "topics": [],
-  "published": "2026-11-30T22:00:00Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "07871818d6526446e0f875a7c51bce4e49334672",
-  "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
-  "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
-  "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
-  "source_id": "spacecom",
-  "source_name": "Space.com",
-  "source_weight": 1.0,
-  "topics": [
-   "space"
-  ],
-  "published": "2026-11-30T22:00:00Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "25de0b069031408227bd1611ebfec348ec95c164",
-  "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix",
-  "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
-  "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a critical bottleneck for future high-performance systems. In this work, we analyze dense TSV integration and... »",
-  "source_id": "semiengineering",
-  "source_name": "Semiconductor Engineering",
-  "source_weight": 1.0,
-  "topics": [
-   "chips"
-  ],
-  "published": "2026-11-30T21:57:15Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
  }
 ]

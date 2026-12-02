@@ -47,16 +47,16 @@
   "topics": [
    "chips"
   ],
-  "score": 10.398005,
+  "score": 10.254034,
   "first_seen": "2026-12-01T19:01:00Z",
   "last_updated": "2026-12-02T21:18:00Z",
   "pulse": [
-   1,
+   0,
    0,
    1,
-   0,
    0,
    2,
+   0,
    0,
    0
   ]
@@ -94,7 +94,7 @@
    "business",
    "gaming"
   ],
-  "score": 8.149475,
+  "score": 8.036637,
   "first_seen": "2026-12-02T17:29:32Z",
   "last_updated": "2026-12-02T21:10:53Z",
   "pulse": [
@@ -140,56 +140,9 @@
   "topics": [
    "chips"
   ],
-  "score": 8.10958,
+  "score": 7.997294,
   "first_seen": "2026-12-02T16:04:19Z",
   "last_updated": "2026-12-02T21:04:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
-  "article_ids": [
-   "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
-   "638ae89c31e3763697bc28552e599c72781d1bd5",
-   "3ae41ed40ac62757ef0dce77421214fd77316d0b",
-   "78dc1019262447dddf4faee77b5e6d1eff21d9e8",
-   "a8a7ad3800065436a8fb58c2adf25225170032e2",
-   "a3cf1d490cc9474326f20ebb9d518f2ac69e3a80",
-   "ff546056da30a3697dc6090287b58008827cd398"
-  ],
-  "lead_article_id": "3ae41ed40ac62757ef0dce77421214fd77316d0b",
-  "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "PC Gamer",
-  "original_headline": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
-  "headline": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
-  "rewritten": false,
-  "description": "Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.",
-  "outlets": [
-   "Financial Times",
-   "The New York Times",
-   "The Guardian",
-   "The Washington Post",
-   "Tom's Hardware",
-   "PC Gamer"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "chips",
-   "policy",
-   "security"
-  ],
-  "score": 7.12776,
-  "first_seen": "2026-12-02T11:27:31Z",
-  "last_updated": "2026-12-02T21:01:18Z",
   "pulse": [
    0,
    0,
@@ -227,7 +180,7 @@
    "cloud",
    "ai"
   ],
-  "score": 6.78532,
+  "score": 6.69137,
   "first_seen": "2026-12-02T21:25:12Z",
   "last_updated": "2026-12-02T21:53:31Z",
   "pulse": [
@@ -269,7 +222,7 @@
    "ai",
    "science"
   ],
-  "score": 6.384815,
+  "score": 6.296411,
   "first_seen": "2026-12-02T15:01:42Z",
   "last_updated": "2026-12-02T21:42:03Z",
   "pulse": [
@@ -279,8 +232,55 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
+  "article_ids": [
+   "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
+   "638ae89c31e3763697bc28552e599c72781d1bd5",
+   "3ae41ed40ac62757ef0dce77421214fd77316d0b",
+   "78dc1019262447dddf4faee77b5e6d1eff21d9e8",
+   "a8a7ad3800065436a8fb58c2adf25225170032e2",
+   "a3cf1d490cc9474326f20ebb9d518f2ac69e3a80",
+   "ff546056da30a3697dc6090287b58008827cd398"
+  ],
+  "lead_article_id": "3ae41ed40ac62757ef0dce77421214fd77316d0b",
+  "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
+  "headline": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
+  "rewritten": false,
+  "description": "Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.",
+  "outlets": [
+   "Financial Times",
+   "The New York Times",
+   "The Guardian",
+   "The Washington Post",
+   "Tom's Hardware",
+   "PC Gamer"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "chips",
+   "policy",
+   "security"
+  ],
+  "score": 6.112233,
+  "first_seen": "2026-12-02T11:27:31Z",
+  "last_updated": "2026-12-02T21:01:18Z",
+  "pulse": [
    0,
-   1
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -326,7 +326,7 @@
   "topics": [
    "google"
   ],
-  "score": 6.178789,
+  "score": 6.093237,
   "first_seen": "2026-12-02T12:16:35Z",
   "last_updated": "2026-12-02T20:53:33Z",
   "pulse": [
@@ -387,12 +387,12 @@
    "ai",
    "open-source"
   ],
-  "score": 5.864923,
+  "score": 5.783716,
   "first_seen": "2026-12-01T17:35:16Z",
   "last_updated": "2026-12-02T20:13:51Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -448,13 +448,13 @@
   "topics": [
    "ai"
   ],
-  "score": 5.534553,
+  "score": 5.457921,
   "first_seen": "2026-12-02T00:00:00Z",
   "last_updated": "2026-12-02T20:31:02Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -489,7 +489,7 @@
    "business",
    "security"
   ],
-  "score": 5.490026,
+  "score": 5.414011,
   "first_seen": "2026-12-02T18:32:28Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -498,48 +498,7 @@
    0,
    0,
    0,
-   0,
    1,
-   0
-  ]
- },
- {
-  "id": "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
-  "article_ids": [
-   "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
-   "e123646ee27478694ec3633f6dc5790954988b32",
-   "c02cf8e727e882f574143a963f04bef2adf4e6b9",
-   "3f63aa72aaff043247497b0669dd7c5c10e7b98a"
-  ],
-  "lead_article_id": "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
-  "headline": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
-  "rewritten": false,
-  "description": "Apple Inc. retail stores are facing shortages of replacement screens and other parts for the new iPhone Duo, further complicating the rollout of a device that has suffered from cracked displays and limited availability…",
-  "outlets": [
-   "Bloomberg",
-   "9to5Mac",
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 5.402464,
-  "first_seen": "2026-12-02T20:23:59Z",
-  "last_updated": "2026-12-02T21:06:51Z",
-  "pulse": [
-   0,
-   1,
-   0,
-   0,
-   3,
-   0,
    0,
    0
   ]
@@ -579,14 +538,14 @@
    "ai",
    "google"
   ],
-  "score": 5.29646,
+  "score": 5.223125,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-02T20:42:31Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -625,7 +584,7 @@
   "topics": [
    "ev"
   ],
-  "score": 4.953895,
+  "score": 4.885303,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T19:09:03Z",
   "pulse": [
@@ -669,7 +628,7 @@
    "ai",
    "security"
   ],
-  "score": 4.802013,
+  "score": 4.735523,
   "first_seen": "2026-12-02T14:18:23Z",
   "last_updated": "2026-12-02T21:19:02Z",
   "pulse": [
@@ -725,7 +684,7 @@
    "business",
    "apple"
   ],
-  "score": 4.671468,
+  "score": 4.606786,
   "first_seen": "2026-12-01T23:28:30Z",
   "last_updated": "2026-12-02T20:20:00Z",
   "pulse": [
@@ -766,7 +725,7 @@
    "security",
    "ai"
   ],
-  "score": 4.648967,
+  "score": 4.584597,
   "first_seen": "2026-12-02T18:42:00Z",
   "last_updated": "2026-12-02T21:28:43Z",
   "pulse": [
@@ -775,8 +734,49 @@
    0,
    0,
    0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
+  "article_ids": [
+   "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
+   "e123646ee27478694ec3633f6dc5790954988b32",
+   "c02cf8e727e882f574143a963f04bef2adf4e6b9",
+   "3f63aa72aaff043247497b0669dd7c5c10e7b98a"
+  ],
+  "lead_article_id": "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
+  "headline": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
+  "rewritten": false,
+  "description": "Apple Inc. retail stores are facing shortages of replacement screens and other parts for the new iPhone Duo, further complicating the rollout of a device that has suffered from cracked displays and limited availability…",
+  "outlets": [
+   "Bloomberg",
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 4.225386,
+  "first_seen": "2026-12-02T20:23:59Z",
+  "last_updated": "2026-12-02T21:06:51Z",
+  "pulse": [
    0,
    1,
+   0,
+   2,
+   1,
+   0,
+   0,
    0
   ]
  },
@@ -802,7 +802,7 @@
   "topics": [
    "business"
   ],
-  "score": 4.270225,
+  "score": 4.211099,
   "first_seen": "2026-12-02T21:04:24Z",
   "last_updated": "2026-12-02T21:12:07Z",
   "pulse": [
@@ -810,8 +810,8 @@
    0,
    0,
    0,
-   1,
-   1,
+   2,
+   0,
    0,
    0
   ]
@@ -842,7 +842,7 @@
    "chips",
    "policy"
   ],
-  "score": 4.076584,
+  "score": 4.02014,
   "first_seen": "2026-12-02T16:43:17Z",
   "last_updated": "2026-12-02T20:21:38Z",
   "pulse": [
@@ -880,16 +880,16 @@
    "security",
    "business"
   ],
-  "score": 4.04056,
+  "score": 3.984614,
   "first_seen": "2026-12-02T20:01:10Z",
   "last_updated": "2026-12-02T21:15:23Z",
   "pulse": [
-   1,
    0,
    0,
    0,
    0,
    1,
+   0,
    0,
    0
   ]
@@ -922,7 +922,7 @@
   "topics": [
    "policy"
   ],
-  "score": 4.036887,
+  "score": 3.980991,
   "first_seen": "2026-12-02T07:13:47Z",
   "last_updated": "2026-12-02T20:38:48Z",
   "pulse": [
@@ -965,7 +965,7 @@
    "social",
    "ai"
   ],
-  "score": 3.799852,
+  "score": 3.747239,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-02T19:50:32Z",
   "pulse": [
@@ -1006,18 +1006,59 @@
    "ai",
    "policy"
   ],
-  "score": 3.725663,
+  "score": 3.674077,
   "first_seen": "2026-12-02T10:41:48Z",
   "last_updated": "2026-12-02T20:46:53Z",
   "pulse": [
-   0,
    0,
    0,
    1,
    0,
    0,
    0,
+   0,
    0
+  ]
+ },
+ {
+  "id": "0ad96de8ff3477520140923c64e05520fdd15e54",
+  "article_ids": [
+   "0ad96de8ff3477520140923c64e05520fdd15e54",
+   "1ad3f4c6e6556d69627d1d859b6940093d1875c7",
+   "107507569bc3ad26df25b59dc7efddc2d0eb0b4f",
+   "46270c45e8e760e4ff8765f4d61204d5992f900c"
+  ],
+  "lead_article_id": "0ad96de8ff3477520140923c64e05520fdd15e54",
+  "url": "https://www.washingtonpost.com/technology/2026/12/01/read-jensen-huangs-opening-statement-capitol-hill-investigators",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "Read Jensen Huang’s opening statement to Capitol Hill investigators",
+  "headline": "Read Jensen Huang’s opening statement to Capitol Hill investigators",
+  "rewritten": false,
+  "description": "Huang will testify in a closed hearing with two House committees Tuesday morning.",
+  "outlets": [
+   "The Washington Post",
+   "The Verge",
+   "Wired",
+   "Mashable"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 3.619737,
+  "first_seen": "2026-12-01T14:14:15Z",
+  "last_updated": "2026-12-02T22:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -1053,7 +1094,7 @@
    "ai",
    "security"
   ],
-  "score": 3.519573,
+  "score": 3.470841,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:06:21Z",
   "pulse": [
@@ -1065,6 +1106,55 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "89c08102440d2cdc07e588c34f55b810af41fc9f",
+  "article_ids": [
+   "89c08102440d2cdc07e588c34f55b810af41fc9f",
+   "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
+   "00b2871e49fdd021ae15ab8151b824ce03c99edc",
+   "14b2335164c88a8bad12675dd487ec659192bd37",
+   "933c59c8660ad0abc9453c3f153da0663df6093d",
+   "37dac8834acd5e009d00180d4a04cbb68cdaa852",
+   "efd7fb78908fdd685621ad883bb7ca641228c03e",
+   "bf2e33c31b820bfaae0916de19ea216258aaa563",
+   "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
+   "547e9b6a7009a5eb45206da61c203a50c901f870"
+  ],
+  "lead_article_id": "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+  "source_name": "The Register",
+  "first_reported_by": "The New Stack",
+  "original_headline": "AWS presents a new way to rein in rogue agents",
+  "headline": "AWS presents a new way to rein in rogue agents",
+  "rewritten": false,
+  "description": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+  "outlets": [
+   "The Register",
+   "GeekWire",
+   "SiliconANGLE",
+   "The New Stack",
+   "AWS News Blog",
+   "Help Net Security"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "cloud",
+   "ai"
+  ],
+  "score": 3.31949,
+  "first_seen": "2026-12-01T16:30:00Z",
+  "last_updated": "2026-12-02T21:57:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
   ]
  },
  {
@@ -1091,7 +1181,7 @@
    "gaming",
    "social"
   ],
-  "score": 3.33492,
+  "score": 3.288744,
   "first_seen": "2026-12-02T20:20:53Z",
   "last_updated": "2026-12-02T21:45:33Z",
   "pulse": [
@@ -1101,8 +1191,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -1136,7 +1226,7 @@
   "topics": [
    "ai"
   ],
-  "score": 3.328103,
+  "score": 3.282022,
   "first_seen": "2026-12-01T10:00:00Z",
   "last_updated": "2026-12-02T19:38:13Z",
   "pulse": [
@@ -1172,7 +1262,7 @@
   "topics": [
    "business"
   ],
-  "score": 3.284472,
+  "score": 3.238995,
   "first_seen": "2026-12-02T19:33:33Z",
   "last_updated": "2026-12-02T21:43:33Z",
   "pulse": [
@@ -1182,8 +1272,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -1214,63 +1304,15 @@
   "topics": [
    "mobile"
   ],
-  "score": 3.259821,
+  "score": 3.214685,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T20:45:27Z",
   "pulse": [
    0,
    0,
-   0,
    1,
    0,
    0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8b5c671d2ff05c6431780b7265d0522d172a5d6f",
-  "article_ids": [
-   "8b5c671d2ff05c6431780b7265d0522d172a5d6f",
-   "bc4d7480165cdda94e12b9b4b673214254db60c5",
-   "a78dd6080c432c4771a88efd1b5fa4b94fa1943b",
-   "8ffa0c60b6de714aec81331db28a6498ab021862",
-   "bfd6c268fa39a72521cb747a28bf35e5f75c4497",
-   "5e7095f48415e86ab138261172d9dff36538f3a0",
-   "d7426ddf0354ff94a03dc95b44f1fb424a0236af",
-   "347eaab9bb1071a47c73b6a0f2ade3555039f6d8"
-  ],
-  "lead_article_id": "347eaab9bb1071a47c73b6a0f2ade3555039f6d8",
-  "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-  "source_name": "CNBC",
-  "first_reported_by": "NVIDIA",
-  "original_headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-  "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-  "rewritten": false,
-  "description": "Nvidia's Kyber Galaxy technology will launch into space next year with SpaceX, Nvidia said.",
-  "outlets": [
-   "CNBC",
-   "DigiTimes",
-   "NVIDIA",
-   "SiliconANGLE",
-   "TechSpot",
-   "Slashdot"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "chips",
-   "ai",
-   "space"
-  ],
-  "score": 3.094833,
-  "first_seen": "2026-12-01T18:00:22Z",
-  "last_updated": "2026-12-02T21:02:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -1299,7 +1341,7 @@
    "cloud",
    "policy"
   ],
-  "score": 3.087867,
+  "score": 3.045112,
   "first_seen": "2026-12-02T16:50:41Z",
   "last_updated": "2026-12-02T21:31:51Z",
   "pulse": [
@@ -1308,8 +1350,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -1336,7 +1378,7 @@
    "business",
    "policy"
   ],
-  "score": 3.062604,
+  "score": 3.020199,
   "first_seen": "2026-12-02T16:32:33Z",
   "last_updated": "2026-12-02T21:29:51Z",
   "pulse": [
@@ -1345,45 +1387,7 @@
    0,
    0,
    0,
-   0,
    1,
-   0
-  ]
- },
- {
-  "id": "aacbbd4949def1dcb234ff7e5636a6d087863e46",
-  "article_ids": [
-   "aacbbd4949def1dcb234ff7e5636a6d087863e46",
-   "500eecbf2c9f9590f37ece64e654abe0b3677f95",
-   "c2c909c0b1cdb98650e49f8982b525369a4a77fb"
-  ],
-  "lead_article_id": "aacbbd4949def1dcb234ff7e5636a6d087863e46",
-  "url": "https://www.politico.com/news/2026/12/02/california-ag-bonta-sues-kalshi-01188769",
-  "source_name": "Politico",
-  "first_reported_by": "Politico",
-  "original_headline": "California AG Bonta sues Kalshi over state gambling laws",
-  "headline": "California AG Bonta sues Kalshi over state gambling laws",
-  "rewritten": false,
-  "description": "The lawsuit argues that Kalshi is violating California’s prohibition on sports betting and the state’s authority to determine how gambling is regulated",
-  "outlets": [
-   "Politico",
-   "CoinDesk",
-   "The Block"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "policy"
-  ],
-  "score": 2.959704,
-  "first_seen": "2026-12-02T18:23:13Z",
-  "last_updated": "2026-12-02T20:58:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
    0,
    0
   ]
@@ -1417,7 +1421,7 @@
    "apple",
    "business"
   ],
-  "score": 2.931588,
+  "score": 2.890997,
   "first_seen": "2026-12-02T12:01:59Z",
   "last_updated": "2026-12-02T19:01:02Z",
   "pulse": [
@@ -1458,7 +1462,7 @@
    "gaming",
    "business"
   ],
-  "score": 2.859058,
+  "score": 2.819471,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T21:13:12Z",
   "pulse": [
@@ -1466,49 +1470,55 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
  },
  {
-  "id": "dcf404bafbf05c036daac984efc389884a363f5b",
+  "id": "8b5c671d2ff05c6431780b7265d0522d172a5d6f",
   "article_ids": [
-   "dcf404bafbf05c036daac984efc389884a363f5b",
-   "618b6cf0d9b29bd4509d5bfa6d91e882b00ff94a",
-   "0eb77bbdbd2bb0fcbb9e4be07a900bd69eb4e515",
-   "5e2c355fba8d25f19f3a5da72c3d80279909245b"
+   "8b5c671d2ff05c6431780b7265d0522d172a5d6f",
+   "bc4d7480165cdda94e12b9b4b673214254db60c5",
+   "a78dd6080c432c4771a88efd1b5fa4b94fa1943b",
+   "8ffa0c60b6de714aec81331db28a6498ab021862",
+   "bfd6c268fa39a72521cb747a28bf35e5f75c4497",
+   "5e7095f48415e86ab138261172d9dff36538f3a0",
+   "d7426ddf0354ff94a03dc95b44f1fb424a0236af",
+   "347eaab9bb1071a47c73b6a0f2ade3555039f6d8"
   ],
-  "lead_article_id": "5e2c355fba8d25f19f3a5da72c3d80279909245b",
-  "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "New TZRat Android malware silently livestreams victims’ screens",
-  "headline": "New TZRat Android malware silently livestreams victims’ screens",
+  "lead_article_id": "347eaab9bb1071a47c73b6a0f2ade3555039f6d8",
+  "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+  "source_name": "CNBC",
+  "first_reported_by": "NVIDIA",
+  "original_headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+  "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
   "rewritten": false,
-  "description": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
+  "description": "Nvidia's Kyber Galaxy technology will launch into space next year with SpaceX, Nvidia said.",
   "outlets": [
-   "BleepingComputer",
-   "Android Authority",
-   "TechRadar",
-   "The Hacker News"
+   "CNBC",
+   "DigiTimes",
+   "NVIDIA",
+   "SiliconANGLE",
+   "TechSpot",
+   "Slashdot"
   ],
-  "outlet_count": 4,
+  "outlet_count": 6,
   "topics": [
-   "security",
-   "google",
-   "mobile"
+   "chips",
+   "ai",
+   "space"
   ],
-  "score": 2.853048,
-  "first_seen": "2026-12-02T09:26:17Z",
-  "last_updated": "2026-12-02T20:57:23Z",
+  "score": 2.653897,
+  "first_seen": "2026-12-01T18:00:22Z",
+  "last_updated": "2026-12-02T21:02:35Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -1539,7 +1549,7 @@
    "open-source",
    "business"
   ],
-  "score": 2.673686,
+  "score": 2.636665,
   "first_seen": "2026-12-02T17:42:27Z",
   "last_updated": "2026-12-02T19:10:51Z",
   "pulse": [
@@ -1547,6 +1557,44 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "aacbbd4949def1dcb234ff7e5636a6d087863e46",
+  "article_ids": [
+   "aacbbd4949def1dcb234ff7e5636a6d087863e46",
+   "500eecbf2c9f9590f37ece64e654abe0b3677f95",
+   "c2c909c0b1cdb98650e49f8982b525369a4a77fb"
+  ],
+  "lead_article_id": "aacbbd4949def1dcb234ff7e5636a6d087863e46",
+  "url": "https://www.politico.com/news/2026/12/02/california-ag-bonta-sues-kalshi-01188769",
+  "source_name": "Politico",
+  "first_reported_by": "Politico",
+  "original_headline": "California AG Bonta sues Kalshi over state gambling laws",
+  "headline": "California AG Bonta sues Kalshi over state gambling laws",
+  "rewritten": false,
+  "description": "The lawsuit argues that Kalshi is violating California’s prohibition on sports betting and the state’s authority to determine how gambling is regulated",
+  "outlets": [
+   "Politico",
+   "CoinDesk",
+   "The Block"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "policy"
+  ],
+  "score": 2.538021,
+  "first_seen": "2026-12-02T18:23:13Z",
+  "last_updated": "2026-12-02T20:58:16Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -1574,7 +1622,7 @@
    "microsoft",
    "cloud"
   ],
-  "score": 2.567815,
+  "score": 2.532261,
   "first_seen": "2026-12-02T21:21:43Z",
   "last_updated": "2026-12-02T21:21:43Z",
   "pulse": [
@@ -1617,7 +1665,7 @@
    "apple",
    "business"
   ],
-  "score": 2.557584,
+  "score": 2.522172,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T19:55:12Z",
   "pulse": [
@@ -1651,7 +1699,7 @@
   "topics": [
    "business"
   ],
-  "score": 2.527622,
+  "score": 2.492624,
   "first_seen": "2026-12-02T21:14:26Z",
   "last_updated": "2026-12-02T21:14:26Z",
   "pulse": [
@@ -1659,40 +1707,6 @@
    0,
    0,
    0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "8f974ca00fb8884512c71d78d5bfaabe7f493d84",
-  "article_ids": [
-   "8f974ca00fb8884512c71d78d5bfaabe7f493d84"
-  ],
-  "lead_article_id": "8f974ca00fb8884512c71d78d5bfaabe7f493d84",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYlYtY0QtQ2NUUUpnX0F1b0taQklZcnNKMW5uYjFTUmo3TkZ3SVAyelNzU2NIMDZiaXNNVWFMVUtsMk5HNGRub1lMYVFVSTdYVmNpV3BHNUMyYk0tbmxOZG81ODVmQ0dOei1zMzMtY3BCVnhzNUdDWjgyNy04Wng3dktxRkE3ZFFscXRJQ3NhU0hNYm9yR2Rqc25SRnhLZ0ZNMGFTRHZLRHB2UGlLWXpj",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "A Buyer’s Guide to Stress-Free Electronics Shopping This Season",
-  "headline": "A Buyer’s Guide to Stress-Free Electronics Shopping This Season",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 2.457528,
-  "first_seen": "2026-12-02T21:01:27Z",
-  "last_updated": "2026-12-02T21:01:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
    1,
    0,
    0,
@@ -1700,68 +1714,42 @@
   ]
  },
  {
-  "id": "7d80d77e96c145329780e513ecac060a5d528217",
+  "id": "dcf404bafbf05c036daac984efc389884a363f5b",
   "article_ids": [
-   "7d80d77e96c145329780e513ecac060a5d528217"
+   "dcf404bafbf05c036daac984efc389884a363f5b",
+   "618b6cf0d9b29bd4509d5bfa6d91e882b00ff94a",
+   "0eb77bbdbd2bb0fcbb9e4be07a900bd69eb4e515",
+   "5e2c355fba8d25f19f3a5da72c3d80279909245b"
   ],
-  "lead_article_id": "7d80d77e96c145329780e513ecac060a5d528217",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzcxanlfNkJiU3dmTFRfQnJvQmZZb3dHYUpzWFdfZUs4SGNMN2x4TzJCYzRHYV9sN1JaMmw0SHptNzdQUWZsWUdzWldLTmZCZ0l2TUdUUXdoMFNDSVlLYUZNOUlnQUtYM3FJNWtRdHNWX19rbFI1YjA0NDZEQlJKLWNSUQ",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "The AI Boom Looks Alive and Well in Asia",
-  "headline": "The AI Boom Looks Alive and Well in Asia",
+  "lead_article_id": "5e2c355fba8d25f19f3a5da72c3d80279909245b",
+  "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "New TZRat Android malware silently livestreams victims’ screens",
+  "headline": "New TZRat Android malware silently livestreams victims’ screens",
   "rewritten": false,
-  "description": "",
+  "description": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
   "outlets": [
-   "The Wall Street Journal"
+   "BleepingComputer",
+   "Android Authority",
+   "TechRadar",
+   "The Hacker News"
   ],
-  "outlet_count": 1,
+  "outlet_count": 4,
   "topics": [
-   "ai"
+   "security",
+   "google",
+   "mobile"
   ],
-  "score": 2.457262,
-  "first_seen": "2026-12-02T21:01:24Z",
-  "last_updated": "2026-12-02T21:01:24Z",
+  "score": 2.446561,
+  "first_seen": "2026-12-02T09:26:17Z",
+  "last_updated": "2026-12-02T20:57:23Z",
   "pulse": [
-   0,
    0,
    0,
    0,
    1,
    0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1e49d41b12a6adf1d8aac6971e637f04ec707ca6",
-  "article_ids": [
-   "1e49d41b12a6adf1d8aac6971e637f04ec707ca6"
-  ],
-  "lead_article_id": "1e49d41b12a6adf1d8aac6971e637f04ec707ca6",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Chinese Robot Firm Robotera Sees Logistics Hubs Driving Mass Humanoid Rollout",
-  "headline": "Chinese Robot Firm Robotera Sees Logistics Hubs Driving Mass Humanoid Rollout",
-  "rewritten": false,
-  "description": "Chinese humanoid startup Robotera hopes to have thousands of its robots sorting packages at logistics hubs next year, as it bets that real industrial work will set it apart from rivals ahead of a planned initial public…",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 2.449821,
-  "first_seen": "2026-12-02T21:00:00Z",
-  "last_updated": "2026-12-02T21:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -1795,7 +1783,7 @@
    "cloud",
    "google"
   ],
-  "score": 2.393832,
+  "score": 2.360686,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:41:14Z",
   "pulse": [
@@ -1833,7 +1821,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.322317,
+  "score": 2.290162,
   "first_seen": "2026-12-01T10:03:57Z",
   "last_updated": "2026-12-02T21:22:00Z",
   "pulse": [
@@ -1871,7 +1859,7 @@
    "social",
    "chips"
   ],
-  "score": 2.271118,
+  "score": 2.239672,
   "first_seen": "2026-12-02T19:06:33Z",
   "last_updated": "2026-12-02T19:47:54Z",
   "pulse": [
@@ -1914,7 +1902,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.256483,
+  "score": 2.225239,
   "first_seen": "2026-12-01T21:59:02Z",
   "last_updated": "2026-12-02T20:50:16Z",
   "pulse": [
@@ -1956,7 +1944,7 @@
    "ev",
    "policy"
   ],
-  "score": 2.228941,
+  "score": 2.198079,
   "first_seen": "2026-12-02T07:00:00Z",
   "last_updated": "2026-12-02T18:56:40Z",
   "pulse": [
@@ -1997,7 +1985,7 @@
    "policy",
    "ai"
   ],
-  "score": 2.189784,
+  "score": 2.159464,
   "first_seen": "2026-12-02T01:53:18Z",
   "last_updated": "2026-12-02T20:05:24Z",
   "pulse": [
@@ -2045,7 +2033,7 @@
    "chips",
    "ai"
   ],
-  "score": 2.189163,
+  "score": 2.158851,
   "first_seen": "2026-12-01T10:00:54Z",
   "last_updated": "2026-12-02T19:15:50Z",
   "pulse": [
@@ -2088,7 +2076,7 @@
    "ai",
    "open-source"
   ],
-  "score": 2.155374,
+  "score": 2.12553,
   "first_seen": "2026-12-01T09:00:00Z",
   "last_updated": "2026-12-02T19:44:02Z",
   "pulse": [
@@ -2096,6 +2084,74 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8f974ca00fb8884512c71d78d5bfaabe7f493d84",
+  "article_ids": [
+   "8f974ca00fb8884512c71d78d5bfaabe7f493d84"
+  ],
+  "lead_article_id": "8f974ca00fb8884512c71d78d5bfaabe7f493d84",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYlYtY0QtQ2NUUUpnX0F1b0taQklZcnNKMW5uYjFTUmo3TkZ3SVAyelNzU2NIMDZiaXNNVWFMVUtsMk5HNGRub1lMYVFVSTdYVmNpV3BHNUMyYk0tbmxOZG81ODVmQ0dOei1zMzMtY3BCVnhzNUdDWjgyNy04Wng3dktxRkE3ZFFscXRJQ3NhU0hNYm9yR2Rqc25SRnhLZ0ZNMGFTRHZLRHB2UGlLWXpj",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "A Buyer’s Guide to Stress-Free Electronics Shopping This Season",
+  "headline": "A Buyer’s Guide to Stress-Free Electronics Shopping This Season",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 2.107392,
+  "first_seen": "2026-12-02T21:01:27Z",
+  "last_updated": "2026-12-02T21:01:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7d80d77e96c145329780e513ecac060a5d528217",
+  "article_ids": [
+   "7d80d77e96c145329780e513ecac060a5d528217"
+  ],
+  "lead_article_id": "7d80d77e96c145329780e513ecac060a5d528217",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzcxanlfNkJiU3dmTFRfQnJvQmZZb3dHYUpzWFdfZUs4SGNMN2x4TzJCYzRHYV9sN1JaMmw0SHptNzdQUWZsWUdzWldLTmZCZ0l2TUdUUXdoMFNDSVlLYUZNOUlnQUtYM3FJNWtRdHNWX19rbFI1YjA0NDZEQlJKLWNSUQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "The AI Boom Looks Alive and Well in Asia",
+  "headline": "The AI Boom Looks Alive and Well in Asia",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.107164,
+  "first_seen": "2026-12-02T21:01:24Z",
+  "last_updated": "2026-12-02T21:01:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -2126,7 +2182,7 @@
    "security",
    "cloud"
   ],
-  "score": 2.131138,
+  "score": 2.10163,
   "first_seen": "2026-12-02T20:36:04Z",
   "last_updated": "2026-12-02T21:06:22Z",
   "pulse": [
@@ -2135,6 +2191,40 @@
    1,
    0,
    1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1e49d41b12a6adf1d8aac6971e637f04ec707ca6",
+  "article_ids": [
+   "1e49d41b12a6adf1d8aac6971e637f04ec707ca6"
+  ],
+  "lead_article_id": "1e49d41b12a6adf1d8aac6971e637f04ec707ca6",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Chinese Robot Firm Robotera Sees Logistics Hubs Driving Mass Humanoid Rollout",
+  "headline": "Chinese Robot Firm Robotera Sees Logistics Hubs Driving Mass Humanoid Rollout",
+  "rewritten": false,
+  "description": "Chinese humanoid startup Robotera hopes to have thousands of its robots sorting packages at logistics hubs next year, as it bets that real industrial work will set it apart from rivals ahead of a planned initial public…",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 2.100783,
+  "first_seen": "2026-12-02T21:00:00Z",
+  "last_updated": "2026-12-02T21:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -2166,7 +2256,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.067268,
+  "score": 2.038644,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
@@ -2178,6 +2268,44 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "25df1a3e46fbb34e73e5dd0c2730184559a454cd",
+  "article_ids": [
+   "25df1a3e46fbb34e73e5dd0c2730184559a454cd",
+   "ef6ac2fdc1399bdc6fc1cf5f697e347545ef8b1f"
+  ],
+  "lead_article_id": "25df1a3e46fbb34e73e5dd0c2730184559a454cd",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
+  "headline": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
+  "rewritten": false,
+  "description": "Kingsland, Georgia, city manager Lee Spell used ChatGPT to write ordinances, including a data center law the council later rescinded.",
+  "outlets": [
+   "Tom's Hardware",
+   "Android Police"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "cloud",
+   "google"
+  ],
+  "score": 2.029227,
+  "first_seen": "2026-12-02T11:00:00Z",
+  "last_updated": "2026-12-02T22:00:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -2209,7 +2337,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.049794,
+  "score": 2.021412,
   "first_seen": "2026-12-01T15:01:23Z",
   "last_updated": "2026-12-02T19:03:34Z",
   "pulse": [
@@ -2224,51 +2352,8 @@
   ]
  },
  {
-  "id": "33b211b9deed5e3392bc781e9e5babab295e90ef",
+  "id": "75c1e8cba5530577cc83ef13c2e8d11e1df9127a",
   "article_ids": [
-   "33b211b9deed5e3392bc781e9e5babab295e90ef",
-   "8448104dc2b835a45f1cd97459af74ce3848fbc9",
-   "7468a3fffc13edf91d13c073391135d4dcc473a6",
-   "07830481b18b99749db04d84504392be8cb637d0",
-   "0d1da44db4ed9a50e2396735d26847137ad69476",
-   "915358776395c19027713cecb80f772224ec97fb"
-  ],
-  "lead_article_id": "33b211b9deed5e3392bc781e9e5babab295e90ef",
-  "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
-  "source_name": "The Pragmatic Engineer",
-  "first_reported_by": "The Pragmatic Engineer",
-  "original_headline": "Inside Ramp's AI Transformation",
-  "headline": "Inside Ramp's AI Transformation",
-  "rewritten": false,
-  "description": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
-  "outlets": [
-   "CIO Dive",
-   "SiliconANGLE",
-   "The Hacker News",
-   "The Pragmatic Engineer"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai"
-  ],
-  "score": 2.032123,
-  "first_seen": "2026-12-01T16:17:11Z",
-  "last_updated": "2026-12-02T20:58:44Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "69dfe37cd92889db81129f720dd3e15350050fb9",
-  "article_ids": [
-   "69dfe37cd92889db81129f720dd3e15350050fb9",
    "75c1e8cba5530577cc83ef13c2e8d11e1df9127a",
    "da2fed584bf671a2f331242a4555b8140624d021",
    "db98b807e2dbd7caffd227c44749dd1862cc9f82",
@@ -2308,7 +2393,7 @@
   "lead_article_id": "da383eed03efb13415b4969af94cbf8fbd6b55a5",
   "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6",
   "source_name": "Financial Times",
-  "first_reported_by": "South China Morning Post",
+  "first_reported_by": "Decrypt",
   "original_headline": "Trump and Huang can’t save each other",
   "headline": "Trump and Huang can’t save each other",
   "rewritten": false,
@@ -2341,7 +2426,7 @@
    "chips",
    "policy"
   ],
-  "score": 2.02975,
+  "score": 2.010957,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-02T09:20:42Z",
   "pulse": [
@@ -2353,6 +2438,40 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "2977f6e39c9d073c4dffd0fe6bb93a1c19f2556e",
+  "article_ids": [
+   "2977f6e39c9d073c4dffd0fe6bb93a1c19f2556e"
+  ],
+  "lead_article_id": "2977f6e39c9d073c4dffd0fe6bb93a1c19f2556e",
+  "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+  "headline": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+  "rewritten": false,
+  "description": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use.",
+  "outlets": [
+   "The Verge"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google"
+  ],
+  "score": 2.000517,
+  "first_seen": "2026-12-02T22:02:39Z",
+  "last_updated": "2026-12-02T22:02:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -2380,7 +2499,7 @@
    "crypto",
    "business"
   ],
-  "score": 2.010832,
+  "score": 1.98299,
   "first_seen": "2026-12-02T05:11:00Z",
   "last_updated": "2026-12-02T21:16:04Z",
   "pulse": [
@@ -2388,8 +2507,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -2417,12 +2536,12 @@
    "ai",
    "business"
   ],
-  "score": 1.971103,
+  "score": 1.943811,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T20:15:37Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2451,7 +2570,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.967726,
+  "score": 1.940481,
   "first_seen": "2026-12-02T21:48:35Z",
   "last_updated": "2026-12-02T21:48:35Z",
   "pulse": [
@@ -2493,48 +2612,9 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.960084,
+  "score": 1.932944,
   "first_seen": "2026-12-01T11:50:50Z",
   "last_updated": "2026-12-02T19:37:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0ad96de8ff3477520140923c64e05520fdd15e54",
-  "article_ids": [
-   "0ad96de8ff3477520140923c64e05520fdd15e54",
-   "1ad3f4c6e6556d69627d1d859b6940093d1875c7",
-   "107507569bc3ad26df25b59dc7efddc2d0eb0b4f"
-  ],
-  "lead_article_id": "0ad96de8ff3477520140923c64e05520fdd15e54",
-  "url": "https://www.washingtonpost.com/technology/2026/12/01/read-jensen-huangs-opening-statement-capitol-hill-investigators",
-  "source_name": "The Washington Post",
-  "first_reported_by": "The Washington Post",
-  "original_headline": "Read Jensen Huang’s opening statement to Capitol Hill investigators",
-  "headline": "Read Jensen Huang’s opening statement to Capitol Hill investigators",
-  "rewritten": false,
-  "description": "Huang will testify in a closed hearing with two House committees Tuesday morning.",
-  "outlets": [
-   "The Washington Post",
-   "The Verge",
-   "Mashable"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "policy"
-  ],
-  "score": 1.958918,
-  "first_seen": "2026-12-01T14:14:15Z",
-  "last_updated": "2026-12-02T19:55:19Z",
   "pulse": [
    0,
    0,
@@ -2566,7 +2646,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.938465,
+  "score": 1.911625,
   "first_seen": "2026-12-02T21:41:40Z",
   "last_updated": "2026-12-02T21:41:40Z",
   "pulse": [
@@ -2576,8 +2656,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -2601,7 +2681,7 @@
    "google",
    "ev"
   ],
-  "score": 1.937906,
+  "score": 1.911073,
   "first_seen": "2026-12-02T21:41:32Z",
   "last_updated": "2026-12-02T21:41:32Z",
   "pulse": [
@@ -2613,6 +2693,44 @@
    0,
    1,
    0
+  ]
+ },
+ {
+  "id": "bf4f484a1bf43432202a2209b8babdb5edfeb44f",
+  "article_ids": [
+   "bf4f484a1bf43432202a2209b8babdb5edfeb44f",
+   "100edd315c97f0809addb11465bdfaa58e55bd4a"
+  ],
+  "lead_article_id": "bf4f484a1bf43432202a2209b8babdb5edfeb44f",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWR4UmluN29GTFU1ZHVneEZJQzgycFZQVnBFZHI0Qms1ZUlVcEZ5Q2szRnY4TnQwdkFNdktMVTQ0R2FMM2YyMWZYc1NTOGI2eklvSnMxMEVmVFZHQVpTMUFyRHZXUEk3RnI5WUl1blFtSlFBM0VHSWpxWlBBcy1HaDBYZVEzQQ",
+  "source_name": "Semafor",
+  "first_reported_by": "Semafor",
+  "original_headline": "Exclusive / AI browser startup Kernel raises $60M",
+  "headline": "Exclusive / AI browser startup Kernel raises $60M",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Semafor",
+   "GeekWire"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business",
+   "open-source"
+  ],
+  "score": 1.883771,
+  "first_seen": "2026-12-01T12:00:00Z",
+  "last_updated": "2026-12-02T21:54:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -2643,7 +2761,7 @@
    "business",
    "science"
   ],
-  "score": 1.909613,
+  "score": 1.883172,
   "first_seen": "2026-12-01T23:04:20Z",
   "last_updated": "2026-12-02T18:35:49Z",
   "pulse": [
@@ -2681,12 +2799,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.907763,
+  "score": 1.881348,
   "first_seen": "2026-12-02T18:34:33Z",
   "last_updated": "2026-12-02T20:20:53Z",
   "pulse": [
-   0,
-   2,
+   1,
+   1,
    0,
    0,
    0,
@@ -2715,11 +2833,11 @@
   "topics": [
    "ai"
   ],
-  "score": 1.87471,
+  "score": 1.848753,
   "first_seen": "2026-12-02T20:01:00Z",
   "last_updated": "2026-12-02T20:01:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -2749,52 +2867,15 @@
   "topics": [
    "business"
   ],
-  "score": 1.872546,
+  "score": 1.846618,
   "first_seen": "2026-12-02T20:00:28Z",
   "last_updated": "2026-12-02T20:00:28Z",
   "pulse": [
-   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b46cbbc2e17ac53cf674c609e557ecbaac0eee67",
-  "article_ids": [
-   "b46cbbc2e17ac53cf674c609e557ecbaac0eee67",
-   "b6a88aad16cfa88af936e033b74a3904ead10abb"
-  ],
-  "lead_article_id": "b6a88aad16cfa88af936e033b74a3904ead10abb",
-  "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
-  "headline": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
-  "rewritten": false,
-  "description": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
-  "outlets": [
-   "Tom's Hardware",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "cloud"
-  ],
-  "score": 1.791369,
-  "first_seen": "2026-12-02T09:25:23Z",
-  "last_updated": "2026-12-02T21:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -2822,7 +2903,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.781435,
+  "score": 1.756769,
   "first_seen": "2026-12-02T14:36:32Z",
   "last_updated": "2026-12-02T21:50:56Z",
   "pulse": [
@@ -2837,46 +2918,41 @@
   ]
  },
  {
-  "id": "89c08102440d2cdc07e588c34f55b810af41fc9f",
+  "id": "33b211b9deed5e3392bc781e9e5babab295e90ef",
   "article_ids": [
-   "89c08102440d2cdc07e588c34f55b810af41fc9f",
-   "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
-   "00b2871e49fdd021ae15ab8151b824ce03c99edc",
-   "14b2335164c88a8bad12675dd487ec659192bd37",
-   "933c59c8660ad0abc9453c3f153da0663df6093d",
-   "37dac8834acd5e009d00180d4a04cbb68cdaa852",
-   "efd7fb78908fdd685621ad883bb7ca641228c03e",
-   "bf2e33c31b820bfaae0916de19ea216258aaa563"
+   "33b211b9deed5e3392bc781e9e5babab295e90ef",
+   "8448104dc2b835a45f1cd97459af74ce3848fbc9",
+   "7468a3fffc13edf91d13c073391135d4dcc473a6",
+   "07830481b18b99749db04d84504392be8cb637d0",
+   "0d1da44db4ed9a50e2396735d26847137ad69476",
+   "915358776395c19027713cecb80f772224ec97fb"
   ],
-  "lead_article_id": "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
-  "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-  "source_name": "The Register",
-  "first_reported_by": "The New Stack",
-  "original_headline": "AWS presents a new way to rein in rogue agents",
-  "headline": "AWS presents a new way to rein in rogue agents",
+  "lead_article_id": "33b211b9deed5e3392bc781e9e5babab295e90ef",
+  "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+  "source_name": "The Pragmatic Engineer",
+  "first_reported_by": "The Pragmatic Engineer",
+  "original_headline": "Inside Ramp's AI Transformation",
+  "headline": "Inside Ramp's AI Transformation",
   "rewritten": false,
-  "description": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+  "description": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
   "outlets": [
-   "The Register",
-   "GeekWire",
+   "CIO Dive",
    "SiliconANGLE",
-   "The New Stack",
-   "AWS News Blog",
-   "Help Net Security"
+   "The Hacker News",
+   "The Pragmatic Engineer"
   ],
-  "outlet_count": 6,
+  "outlet_count": 4,
   "topics": [
-   "cloud",
    "ai"
   ],
-  "score": 1.762687,
-  "first_seen": "2026-12-01T16:30:00Z",
-  "last_updated": "2026-12-02T17:34:07Z",
+  "score": 1.742597,
+  "first_seen": "2026-12-01T16:17:11Z",
+  "last_updated": "2026-12-02T20:58:44Z",
   "pulse": [
    0,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -2903,7 +2979,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.76146,
+  "score": 1.737071,
   "first_seen": "2026-12-02T19:32:14Z",
   "last_updated": "2026-12-02T19:32:14Z",
   "pulse": [
@@ -2937,7 +3013,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.760697,
+  "score": 1.736318,
   "first_seen": "2026-12-02T19:32:02Z",
   "last_updated": "2026-12-02T19:32:02Z",
   "pulse": [
@@ -2971,7 +3047,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.744374,
+  "score": 1.720221,
   "first_seen": "2026-12-02T19:27:44Z",
   "last_updated": "2026-12-02T19:27:44Z",
   "pulse": [
@@ -3012,7 +3088,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.737076,
+  "score": 1.713024,
   "first_seen": "2026-12-02T15:55:56Z",
   "last_updated": "2026-12-02T17:52:30Z",
   "pulse": [
@@ -3021,46 +3097,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "71fba814aea6464670e34bbea2e37606c0b07ae1",
-  "article_ids": [
-   "71fba814aea6464670e34bbea2e37606c0b07ae1",
-   "b298b730f083ef278db0f126cd81dcb97f0167cf",
-   "b03d340698756161f417a2883f5dc89ff838580f"
-  ],
-  "lead_article_id": "71fba814aea6464670e34bbea2e37606c0b07ae1",
-  "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-  "headline": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk",
-   "Decrypt",
-   "Slashdot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "security",
-   "policy",
-   "crypto"
-  ],
-  "score": 1.73114,
-  "first_seen": "2026-12-02T07:03:17Z",
-  "last_updated": "2026-12-02T21:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -3089,13 +3125,13 @@
    "space",
    "business"
   ],
-  "score": 1.728751,
+  "score": 1.704814,
   "first_seen": "2026-12-02T20:30:07Z",
   "last_updated": "2026-12-02T20:31:01Z",
   "pulse": [
    0,
-   0,
    2,
+   0,
    0,
    0,
    0,
@@ -3126,7 +3162,7 @@
    "security",
    "business"
   ],
-  "score": 1.72384,
+  "score": 1.699972,
   "first_seen": "2026-12-02T18:30:00Z",
   "last_updated": "2026-12-02T19:28:48Z",
   "pulse": [
@@ -3168,7 +3204,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.713109,
+  "score": 1.689389,
   "first_seen": "2026-12-02T08:54:02Z",
   "last_updated": "2026-12-02T17:49:05Z",
   "pulse": [
@@ -3200,7 +3236,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.696429,
+  "score": 1.67294,
   "first_seen": "2026-12-02T19:14:52Z",
   "last_updated": "2026-12-02T19:14:52Z",
   "pulse": [
@@ -3241,7 +3277,7 @@
    "ai",
    "google"
   ],
-  "score": 1.689137,
+  "score": 1.665749,
   "first_seen": "2026-12-01T16:49:00Z",
   "last_updated": "2026-12-02T18:58:37Z",
   "pulse": [
@@ -3278,7 +3314,7 @@
    "business",
    "ai"
   ],
-  "score": 1.634842,
+  "score": 1.612206,
   "first_seen": "2026-12-02T14:54:11Z",
   "last_updated": "2026-12-02T15:56:00Z",
   "pulse": [
@@ -3320,7 +3356,7 @@
    "ai",
    "security"
   ],
-  "score": 1.633033,
+  "score": 1.610422,
   "first_seen": "2026-12-01T10:23:27Z",
   "last_updated": "2026-12-02T19:29:16Z",
   "pulse": [
@@ -3328,6 +3364,43 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b46cbbc2e17ac53cf674c609e557ecbaac0eee67",
+  "article_ids": [
+   "b46cbbc2e17ac53cf674c609e557ecbaac0eee67",
+   "b6a88aad16cfa88af936e033b74a3904ead10abb"
+  ],
+  "lead_article_id": "b6a88aad16cfa88af936e033b74a3904ead10abb",
+  "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
+  "headline": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
+  "rewritten": false,
+  "description": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
+  "outlets": [
+   "Tom's Hardware",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "cloud"
+  ],
+  "score": 1.536144,
+  "first_seen": "2026-12-02T09:25:23Z",
+  "last_updated": "2026-12-02T21:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -3360,13 +3433,13 @@
    "google",
    "ev"
   ],
-  "score": 1.547961,
+  "score": 1.526527,
   "first_seen": "2026-12-01T18:41:56Z",
   "last_updated": "2026-12-02T20:27:22Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3394,7 +3467,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.543326,
+  "score": 1.521957,
   "first_seen": "2026-12-02T18:31:12Z",
   "last_updated": "2026-12-02T18:31:12Z",
   "pulse": [
@@ -3436,7 +3509,7 @@
    "google",
    "apple"
   ],
-  "score": 1.54165,
+  "score": 1.520305,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:23:34Z",
   "pulse": [
@@ -3470,7 +3543,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.513804,
+  "score": 1.492843,
   "first_seen": "2026-12-02T18:22:17Z",
   "last_updated": "2026-12-02T18:22:17Z",
   "pulse": [
@@ -3478,6 +3551,46 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "71fba814aea6464670e34bbea2e37606c0b07ae1",
+  "article_ids": [
+   "71fba814aea6464670e34bbea2e37606c0b07ae1",
+   "b298b730f083ef278db0f126cd81dcb97f0167cf",
+   "b03d340698756161f417a2883f5dc89ff838580f"
+  ],
+  "lead_article_id": "71fba814aea6464670e34bbea2e37606c0b07ae1",
+  "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+  "source_name": "CoinDesk",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+  "headline": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "CoinDesk",
+   "Decrypt",
+   "Slashdot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "policy",
+   "crypto"
+  ],
+  "score": 1.484496,
+  "first_seen": "2026-12-02T07:03:17Z",
+  "last_updated": "2026-12-02T21:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -3504,7 +3617,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.501523,
+  "score": 1.480733,
   "first_seen": "2026-12-02T21:30:00Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -3513,8 +3626,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -3539,7 +3652,7 @@
    "policy",
    "ev"
   ],
-  "score": 1.499174,
+  "score": 1.478416,
   "first_seen": "2026-12-02T18:17:48Z",
   "last_updated": "2026-12-02T18:17:48Z",
   "pulse": [
@@ -3588,7 +3701,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.497904,
+  "score": 1.477164,
   "first_seen": "2026-12-01T14:00:10Z",
   "last_updated": "2026-12-02T15:02:02Z",
   "pulse": [
@@ -3626,7 +3739,7 @@
    "business",
    "cloud"
   ],
-  "score": 1.494963,
+  "score": 1.474264,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-02T16:34:02Z",
   "pulse": [
@@ -3662,7 +3775,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.486158,
+  "score": 1.46558,
   "first_seen": "2026-12-02T07:10:00Z",
   "last_updated": "2026-12-02T20:52:30Z",
   "pulse": [
@@ -3706,7 +3819,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.479018,
+  "score": 1.45854,
   "first_seen": "2026-12-01T13:22:31Z",
   "last_updated": "2026-12-02T17:35:50Z",
   "pulse": [
@@ -3750,7 +3863,7 @@
    "social",
    "mobile"
   ],
-  "score": 1.478908,
+  "score": 1.458431,
   "first_seen": "2026-12-01T19:11:39Z",
   "last_updated": "2026-12-02T16:16:00Z",
   "pulse": [
@@ -3784,7 +3897,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.471876,
+  "score": 1.451496,
   "first_seen": "2026-12-02T20:39:04Z",
   "last_updated": "2026-12-02T20:39:04Z",
   "pulse": [
@@ -3822,7 +3935,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.443073,
+  "score": 1.423092,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:30:13Z",
   "pulse": [
@@ -3858,7 +3971,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.423923,
+  "score": 1.404207,
   "first_seen": "2026-12-02T07:15:18Z",
   "last_updated": "2026-12-02T18:09:49Z",
   "pulse": [
@@ -3894,7 +4007,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.41032,
+  "score": 1.390792,
   "first_seen": "2026-12-01T16:11:40Z",
   "last_updated": "2026-12-02T21:05:00Z",
   "pulse": [
@@ -3930,7 +4043,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.409116,
+  "score": 1.389605,
   "first_seen": "2026-12-02T13:10:16Z",
   "last_updated": "2026-12-02T17:20:01Z",
   "pulse": [
@@ -3966,14 +4079,14 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.408631,
+  "score": 1.389127,
   "first_seen": "2026-12-02T16:30:35Z",
   "last_updated": "2026-12-02T20:47:19Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -4006,7 +4119,7 @@
    "space",
    "business"
   ],
-  "score": 1.407511,
+  "score": 1.388023,
   "first_seen": "2026-12-02T05:05:00Z",
   "last_updated": "2026-12-02T18:20:05Z",
   "pulse": [
@@ -4050,7 +4163,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.399483,
+  "score": 1.380106,
   "first_seen": "2026-12-01T16:22:54Z",
   "last_updated": "2026-12-02T15:35:10Z",
   "pulse": [
@@ -4059,40 +4172,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
-  "article_ids": [
-   "7463d43b817c85bc9f82dd1cca57abee1831a6c2"
-  ],
-  "lead_article_id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
-  "url": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "A thousand AI agents can still make a stupid company",
-  "headline": "A thousand AI agents can still make a stupid company",
-  "rewritten": false,
-  "description": "Management is considered a social science. And to a considerable extent, management practices follow the same dynamics as other social phenomena, such as fashion.",
-  "outlets": [
-   "Fast Company"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.398192,
-  "first_seen": "2026-12-02T20:57:05Z",
-  "last_updated": "2026-12-02T20:57:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -4121,7 +4200,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.397121,
+  "score": 1.377777,
   "first_seen": "2026-12-01T12:02:04Z",
   "last_updated": "2026-12-02T21:31:19Z",
   "pulse": [
@@ -4130,8 +4209,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4162,7 +4241,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.38748,
+  "score": 1.368269,
   "first_seen": "2026-12-01T19:00:16Z",
   "last_updated": "2026-12-02T17:00:02Z",
   "pulse": [
@@ -4203,7 +4282,7 @@
    "cloud",
    "open-source"
   ],
-  "score": 1.380897,
+  "score": 1.361777,
   "first_seen": "2026-12-01T11:11:00Z",
   "last_updated": "2026-12-02T21:31:38Z",
   "pulse": [
@@ -4212,8 +4291,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4239,13 +4318,13 @@
   "topics": [
    "ev"
   ],
-  "score": 1.378027,
+  "score": 1.358947,
   "first_seen": "2026-12-02T17:15:35Z",
   "last_updated": "2026-12-02T20:30:17Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -4281,7 +4360,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.353893,
+  "score": 1.335147,
   "first_seen": "2026-12-02T09:56:51Z",
   "last_updated": "2026-12-02T14:55:14Z",
   "pulse": [
@@ -4320,7 +4399,7 @@
    "business",
    "mobile"
   ],
-  "score": 1.348124,
+  "score": 1.329458,
   "first_seen": "2026-12-01T23:25:13Z",
   "last_updated": "2026-12-02T18:40:10Z",
   "pulse": [
@@ -4359,7 +4438,7 @@
    "open-source",
    "gaming"
   ],
-  "score": 1.345377,
+  "score": 1.326749,
   "first_seen": "2026-12-02T15:22:20Z",
   "last_updated": "2026-12-02T17:43:31Z",
   "pulse": [
@@ -4396,7 +4475,7 @@
    "business",
    "ai"
   ],
-  "score": 1.340686,
+  "score": 1.322122,
   "first_seen": "2026-12-02T05:00:12Z",
   "last_updated": "2026-12-02T16:11:00Z",
   "pulse": [
@@ -4430,7 +4509,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.330175,
+  "score": 1.311757,
   "first_seen": "2026-12-02T17:22:35Z",
   "last_updated": "2026-12-02T17:22:35Z",
   "pulse": [
@@ -4470,7 +4549,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.312815,
+  "score": 1.294637,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T20:03:35Z",
   "pulse": [
@@ -4518,7 +4597,7 @@
    "cloud",
    "business"
   ],
-  "score": 1.2876,
+  "score": 1.269771,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-02T14:00:40Z",
   "pulse": [
@@ -4552,7 +4631,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.285142,
+  "score": 1.267348,
   "first_seen": "2026-12-02T17:06:41Z",
   "last_updated": "2026-12-02T17:06:41Z",
   "pulse": [
@@ -4588,7 +4667,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.277524,
+  "score": 1.259835,
   "first_seen": "2026-12-02T17:46:24Z",
   "last_updated": "2026-12-02T19:47:06Z",
   "pulse": [
@@ -4625,7 +4704,7 @@
    "business",
    "gaming"
   ],
-  "score": 1.273421,
+  "score": 1.255789,
   "first_seen": "2026-12-02T10:29:50Z",
   "last_updated": "2026-12-02T20:40:00Z",
   "pulse": [
@@ -4659,7 +4738,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.267357,
+  "score": 1.249809,
   "first_seen": "2026-12-02T19:30:00Z",
   "last_updated": "2026-12-02T19:30:00Z",
   "pulse": [
@@ -4697,7 +4776,7 @@
    "cloud",
    "security"
   ],
-  "score": 1.255674,
+  "score": 1.238288,
   "first_seen": "2026-12-02T06:22:12Z",
   "last_updated": "2026-12-02T19:30:57Z",
   "pulse": [
@@ -4731,7 +4810,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.251978,
+  "score": 1.234643,
   "first_seen": "2026-12-02T18:01:57Z",
   "last_updated": "2026-12-02T18:01:57Z",
   "pulse": [
@@ -4769,7 +4848,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.251446,
+  "score": 1.234118,
   "first_seen": "2026-12-01T18:25:28Z",
   "last_updated": "2026-12-02T21:18:55Z",
   "pulse": [
@@ -4803,7 +4882,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.240324,
+  "score": 1.223151,
   "first_seen": "2026-12-02T10:56:25Z",
   "last_updated": "2026-12-02T20:23:00Z",
   "pulse": [
@@ -4840,7 +4919,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.217083,
+  "score": 1.200231,
   "first_seen": "2026-12-02T15:06:04Z",
   "last_updated": "2026-12-02T16:53:30Z",
   "pulse": [
@@ -4848,6 +4927,40 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
+  "article_ids": [
+   "7463d43b817c85bc9f82dd1cca57abee1831a6c2"
+  ],
+  "lead_article_id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
+  "url": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company",
+  "source_name": "Fast Company",
+  "first_reported_by": "Fast Company",
+  "original_headline": "A thousand AI agents can still make a stupid company",
+  "headline": "A thousand AI agents can still make a stupid company",
+  "rewritten": false,
+  "description": "Management is considered a social science. And to a considerable extent, management practices follow the same dynamics as other social phenomena, such as fashion.",
+  "outlets": [
+   "Fast Company"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.198984,
+  "first_seen": "2026-12-02T20:57:05Z",
+  "last_updated": "2026-12-02T20:57:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -4874,7 +4987,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.208641,
+  "score": 1.191906,
   "first_seen": "2026-12-02T19:08:06Z",
   "last_updated": "2026-12-02T19:08:06Z",
   "pulse": [
@@ -4909,7 +5022,7 @@
    "security",
    "ai"
   ],
-  "score": 1.202843,
+  "score": 1.186188,
   "first_seen": "2026-12-02T17:43:28Z",
   "last_updated": "2026-12-02T17:43:28Z",
   "pulse": [
@@ -4948,7 +5061,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.198979,
+  "score": 1.182378,
   "first_seen": "2026-12-02T11:09:40Z",
   "last_updated": "2026-12-02T17:15:16Z",
   "pulse": [
@@ -4982,7 +5095,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.18505,
+  "score": 1.168642,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T18:59:00Z",
   "pulse": [
@@ -5018,7 +5131,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.179028,
+  "score": 1.162703,
   "first_seen": "2026-12-02T17:15:10Z",
   "last_updated": "2026-12-02T19:09:20Z",
   "pulse": [
@@ -5052,7 +5165,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.178651,
+  "score": 1.162331,
   "first_seen": "2026-12-02T16:26:45Z",
   "last_updated": "2026-12-02T16:26:45Z",
   "pulse": [
@@ -5093,7 +5206,7 @@
    "ai",
    "apple"
   ],
-  "score": 1.17799,
+  "score": 1.16168,
   "first_seen": "2026-12-01T14:00:00Z",
   "last_updated": "2026-12-02T16:56:20Z",
   "pulse": [
@@ -5130,7 +5243,7 @@
    "ai",
    "business"
   ],
-  "score": 1.17421,
+  "score": 1.157952,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:50:38Z",
   "pulse": [
@@ -5183,7 +5296,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.171933,
+  "score": 1.155706,
   "first_seen": "2026-12-01T04:39:00Z",
   "last_updated": "2026-12-02T11:33:56Z",
   "pulse": [
@@ -5222,7 +5335,7 @@
    "social",
    "apple"
   ],
-  "score": 1.162941,
+  "score": 1.146839,
   "first_seen": "2026-12-02T11:51:17Z",
   "last_updated": "2026-12-02T14:54:41Z",
   "pulse": [
@@ -5237,29 +5350,62 @@
   ]
  },
  {
-  "id": "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
+  "id": "33966744854236bea4da2164b36e766b1695cbd5",
   "article_ids": [
-   "e4dfaa11600d3cd595666e4967ed3953fd15b79b"
+   "33966744854236bea4da2164b36e766b1695cbd5"
   ],
-  "lead_article_id": "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
-  "url": "https://siliconangle.com/2026/12/02/forward-deployed-engineering-moves-physical-ai-production-awsreinvent",
-  "source_name": "SiliconANGLE",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "Forward-deployed engineering helps AWS move physical AI into production",
-  "headline": "Forward-deployed engineering helps AWS move physical AI into production",
+  "lead_article_id": "33966744854236bea4da2164b36e766b1695cbd5",
+  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+  "source_name": "NVIDIA",
+  "first_reported_by": "NVIDIA",
+  "original_headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
   "rewritten": false,
-  "description": "Forward-deployed engineering has become the link between promising physical AI prototypes and machines that work safely in the real world.",
+  "description": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals.",
   "outlets": [
-   "SiliconANGLE"
+   "NVIDIA"
   ],
   "outlet_count": 1,
   "topics": [
-   "ai",
-   "cloud"
+   "chips"
   ],
-  "score": 1.14507,
-  "first_seen": "2026-12-02T21:54:38Z",
-  "last_updated": "2026-12-02T21:54:38Z",
+  "score": 1.138219,
+  "first_seen": "2026-12-02T21:58:18Z",
+  "last_updated": "2026-12-02T21:58:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
+  "article_ids": [
+   "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7"
+  ],
+  "lead_article_id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
+  "url": "https://www.androidauthority.com/google-home-premium-lite-3742371",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Google Home Premium could soon add a new ‘Lite’ subscription",
+  "headline": "Google Home Premium could soon add a new ‘Lite’ subscription",
+  "rewritten": false,
+  "description": "Or perhaps Google's just considering fancier branding for users with no Home Premium subscription at all?",
+  "outlets": [
+   "Android Authority"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google"
+  ],
+  "score": 1.131174,
+  "first_seen": "2026-12-02T21:55:26Z",
+  "last_updated": "2026-12-02T21:55:26Z",
   "pulse": [
    0,
    0,
@@ -5291,7 +5437,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.140285,
+  "score": 1.124496,
   "first_seen": "2026-12-02T21:52:42Z",
   "last_updated": "2026-12-02T21:52:42Z",
   "pulse": [
@@ -5330,7 +5476,7 @@
    "policy",
    "crypto"
   ],
-  "score": 1.134226,
+  "score": 1.118521,
   "first_seen": "2026-12-01T20:32:43Z",
   "last_updated": "2026-12-02T18:36:03Z",
   "pulse": [
@@ -5365,7 +5511,7 @@
    "open-source",
    "chips"
   ],
-  "score": 1.133635,
+  "score": 1.117939,
   "first_seen": "2026-12-02T21:50:00Z",
   "last_updated": "2026-12-02T21:50:00Z",
   "pulse": [
@@ -5399,7 +5545,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.131078,
+  "score": 1.115417,
   "first_seen": "2026-12-02T17:15:04Z",
   "last_updated": "2026-12-02T17:15:04Z",
   "pulse": [
@@ -5433,7 +5579,7 @@
   "topics": [
    "space"
   ],
-  "score": 1.129672,
+  "score": 1.114031,
   "first_seen": "2026-12-02T21:48:23Z",
   "last_updated": "2026-12-02T21:48:23Z",
   "pulse": [
@@ -5469,7 +5615,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.127516,
+  "score": 1.111904,
   "first_seen": "2026-12-02T00:35:17Z",
   "last_updated": "2026-12-02T20:51:07Z",
   "pulse": [
@@ -5501,7 +5647,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.121424,
+  "score": 1.105896,
   "first_seen": "2026-12-02T21:45:00Z",
   "last_updated": "2026-12-02T21:45:00Z",
   "pulse": [
@@ -5511,8 +5657,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -5540,7 +5686,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.12109,
+  "score": 1.105568,
   "first_seen": "2026-12-01T16:13:55Z",
   "last_updated": "2026-12-02T19:02:21Z",
   "pulse": [
@@ -5578,7 +5724,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.118779,
+  "score": 1.103289,
   "first_seen": "2026-12-01T18:40:17Z",
   "last_updated": "2026-12-02T17:38:56Z",
   "pulse": [
@@ -5615,7 +5761,7 @@
    "cloud",
    "policy"
   ],
-  "score": 1.116982,
+  "score": 1.101516,
   "first_seen": "2026-12-02T13:33:13Z",
   "last_updated": "2026-12-02T19:09:00Z",
   "pulse": [
@@ -5650,7 +5796,7 @@
    "crypto",
    "policy"
   ],
-  "score": 1.114965,
+  "score": 1.099527,
   "first_seen": "2026-12-02T21:42:20Z",
   "last_updated": "2026-12-02T21:42:20Z",
   "pulse": [
@@ -5660,8 +5806,42 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "6f39e5398f82ef92a2b283780f67ca5dc5e62311",
+  "article_ids": [
+   "6f39e5398f82ef92a2b283780f67ca5dc5e62311"
+  ],
+  "lead_article_id": "6f39e5398f82ef92a2b283780f67ca5dc5e62311",
+  "url": "https://sixcolors.com/podcast/2026/12/clockwise-685-im-gonna-start-out-cranky",
+  "source_name": "Six Colors",
+  "first_reported_by": "Six Colors",
+  "original_headline": "(Podcast) Clockwise 685: I’m Gonna Start Out Cranky",
+  "headline": "(Podcast) Clockwise 685: I’m Gonna Start Out Cranky",
+  "rewritten": false,
+  "description": "Whether apps have gotten us to meet people, our favorite wearable features, whether we’d play GTA 6, and how we feel about holiday sales.…",
+  "outlets": [
+   "Six Colors"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.098733,
+  "first_seen": "2026-12-02T21:42:00Z",
+  "last_updated": "2026-12-02T21:42:00Z",
+  "pulse": [
    0,
-   1
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
   ]
  },
  {
@@ -5684,7 +5864,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.106584,
+  "score": 1.091262,
   "first_seen": "2026-12-02T21:38:51Z",
   "last_updated": "2026-12-02T21:38:51Z",
   "pulse": [
@@ -5718,7 +5898,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.104429,
+  "score": 1.089137,
   "first_seen": "2026-12-02T21:37:57Z",
   "last_updated": "2026-12-02T21:37:57Z",
   "pulse": [
@@ -5752,7 +5932,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.10407,
+  "score": 1.088783,
   "first_seen": "2026-12-02T21:37:48Z",
   "last_updated": "2026-12-02T21:37:48Z",
   "pulse": [
@@ -5784,7 +5964,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.103816,
+  "score": 1.088533,
   "first_seen": "2026-12-02T18:26:13Z",
   "last_updated": "2026-12-02T18:26:13Z",
   "pulse": [
@@ -5824,7 +6004,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.098644,
+  "score": 1.083432,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -5864,7 +6044,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.093292,
+  "score": 1.078154,
   "first_seen": "2026-12-01T11:28:00Z",
   "last_updated": "2026-12-02T13:33:00Z",
   "pulse": [
@@ -5899,7 +6079,7 @@
    "chips",
    "open-source"
   ],
-  "score": 1.090129,
+  "score": 1.075035,
   "first_seen": "2026-12-02T21:31:56Z",
   "last_updated": "2026-12-02T21:31:56Z",
   "pulse": [
@@ -5908,8 +6088,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -5933,7 +6113,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.086475,
+  "score": 1.071431,
   "first_seen": "2026-12-02T21:30:23Z",
   "last_updated": "2026-12-02T21:30:23Z",
   "pulse": [
@@ -5942,8 +6122,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -5975,7 +6155,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.085886,
+  "score": 1.070851,
   "first_seen": "2026-12-01T12:28:09Z",
   "last_updated": "2026-12-02T14:26:00Z",
   "pulse": [
@@ -6009,7 +6189,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.07213,
+  "score": 1.057285,
   "first_seen": "2026-12-01T14:15:12Z",
   "last_updated": "2026-12-02T16:54:28Z",
   "pulse": [
@@ -6054,7 +6234,7 @@
    "ai",
    "mobile"
   ],
-  "score": 1.068451,
+  "score": 1.053657,
   "first_seen": "2026-12-01T19:00:23Z",
   "last_updated": "2026-12-02T16:17:02Z",
   "pulse": [
@@ -6091,7 +6271,7 @@
    "ai",
    "security"
   ],
-  "score": 1.067765,
+  "score": 1.052981,
   "first_seen": "2026-12-02T13:08:55Z",
   "last_updated": "2026-12-02T14:00:38Z",
   "pulse": [
@@ -6125,7 +6305,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.058813,
+  "score": 1.044153,
   "first_seen": "2026-12-02T18:07:00Z",
   "last_updated": "2026-12-02T18:07:00Z",
   "pulse": [
@@ -6162,7 +6342,7 @@
    "ai",
    "chips"
   ],
-  "score": 1.057624,
+  "score": 1.04298,
   "first_seen": "2026-12-02T08:50:20Z",
   "last_updated": "2026-12-02T19:16:00Z",
   "pulse": [
@@ -6196,7 +6376,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.056269,
+  "score": 1.041644,
   "first_seen": "2026-12-02T21:17:22Z",
   "last_updated": "2026-12-02T21:17:22Z",
   "pulse": [
@@ -6204,8 +6384,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -6228,7 +6408,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.04288,
+  "score": 1.02844,
   "first_seen": "2026-12-02T18:00:00Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -6263,7 +6443,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.029414,
+  "score": 1.01516,
   "first_seen": "2026-12-02T17:54:00Z",
   "last_updated": "2026-12-02T17:54:00Z",
   "pulse": [
@@ -6295,7 +6475,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.025445,
+  "score": 1.011246,
   "first_seen": "2026-12-02T17:52:13Z",
   "last_updated": "2026-12-02T17:52:13Z",
   "pulse": [
@@ -6329,7 +6509,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.02531,
+  "score": 1.011114,
   "first_seen": "2026-12-01T14:53:29Z",
   "last_updated": "2026-12-02T21:03:38Z",
   "pulse": [
@@ -6368,7 +6548,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.024903,
+  "score": 1.010712,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T17:55:00Z",
   "pulse": [
@@ -6404,7 +6584,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.023847,
+  "score": 1.009671,
   "first_seen": "2026-12-02T12:35:43Z",
   "last_updated": "2026-12-02T15:42:30Z",
   "pulse": [
@@ -6413,141 +6593,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1431da52a4e4620ca27182180092d83a08f704ae",
-  "article_ids": [
-   "1431da52a4e4620ca27182180092d83a08f704ae"
-  ],
-  "lead_article_id": "1431da52a4e4620ca27182180092d83a08f704ae",
-  "url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport",
-  "source_name": "DatacenterDynamics",
-  "first_reported_by": "DatacenterDynamics",
-  "original_headline": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
-  "headline": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
-  "rewritten": false,
-  "description": "Ground station company continues acquisition moves",
-  "outlets": [
-   "DatacenterDynamics"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "space"
-  ],
-  "score": 1.018964,
-  "first_seen": "2026-12-02T21:00:46Z",
-  "last_updated": "2026-12-02T21:00:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5ae12328653bd83d96987c9956f0dad35d5b51a6",
-  "article_ids": [
-   "5ae12328653bd83d96987c9956f0dad35d5b51a6"
-  ],
-  "lead_article_id": "5ae12328653bd83d96987c9956f0dad35d5b51a6",
-  "url": "https://www.xda-developers.com/local-llm-control-own-agent-harness-built-features",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "I gave my local LLM control of its own agent harness, and it built a dozen features I actually use",
-  "headline": "I gave my local LLM control of its own agent harness, and it built a dozen features I actually use",
-  "rewritten": false,
-  "description": "DeepSeek Harness is really good, and everything really is a plugin.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.018081,
-  "first_seen": "2026-12-02T21:00:22Z",
-  "last_updated": "2026-12-02T21:00:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3825fc0c45078eadd12a47f7acd34b6dbff1ecad",
-  "article_ids": [
-   "3825fc0c45078eadd12a47f7acd34b6dbff1ecad"
-  ],
-  "lead_article_id": "3825fc0c45078eadd12a47f7acd34b6dbff1ecad",
-  "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
-  "source_name": "Space.com",
-  "first_reported_by": "Space.com",
-  "original_headline": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-  "headline": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-  "rewritten": false,
-  "description": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
-  "outlets": [
-   "Space.com"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "space"
-  ],
-  "score": 1.017273,
-  "first_seen": "2026-12-02T21:00:00Z",
-  "last_updated": "2026-12-02T21:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f5c3ae31ad9f066a104cdaafbcea9c618d32b41c",
-  "article_ids": [
-   "f5c3ae31ad9f066a104cdaafbcea9c618d32b41c"
-  ],
-  "lead_article_id": "f5c3ae31ad9f066a104cdaafbcea9c618d32b41c",
-  "url": "https://www.digitaltrends.com/home-theater/dolby-is-working-on-audio-tech-to-make-in-game-sounds-more-realistic-and-movement-aware",
-  "source_name": "Digital Trends",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "Dolby is working on audio tech to make in-game sounds more realistic and movement-aware",
-  "headline": "Dolby is working on audio tech to make in-game sounds more realistic and movement-aware",
-  "rewritten": false,
-  "description": "Researchers from Georgia Tech and Dolby Laboratories have unveiled Audible World Models, anchoring persistent sound sources within 3D AI environments so audio shifts naturally as users move or look away.",
-  "outlets": [
-   "Digital Trends"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.014449,
-  "first_seen": "2026-12-02T20:58:43Z",
-  "last_updated": "2026-12-02T20:58:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -6585,7 +6630,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.011814,
+  "score": 0.997804,
   "first_seen": "2026-12-01T05:38:21Z",
   "last_updated": "2026-12-02T12:41:00Z",
   "pulse": [
@@ -6621,7 +6666,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.007553,
+  "score": 0.993603,
   "first_seen": "2026-12-02T15:36:49Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -6660,7 +6705,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.00376,
+  "score": 0.989862,
   "first_seen": "2026-12-01T16:45:00Z",
   "last_updated": "2026-12-02T16:57:00Z",
   "pulse": [
@@ -6694,7 +6739,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.993811,
+  "score": 0.98005,
   "first_seen": "2026-12-02T15:08:00Z",
   "last_updated": "2026-12-02T15:08:00Z",
   "pulse": [
@@ -6728,7 +6773,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.991259,
+  "score": 0.977534,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
@@ -6763,7 +6808,7 @@
    "gaming",
    "science"
   ],
-  "score": 0.987373,
+  "score": 0.973701,
   "first_seen": "2026-12-02T17:34:45Z",
   "last_updated": "2026-12-02T17:34:45Z",
   "pulse": [
@@ -6799,7 +6844,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.985058,
+  "score": 0.971419,
   "first_seen": "2026-12-02T14:03:00Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -6833,7 +6878,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.974624,
+  "score": 0.961129,
   "first_seen": "2026-12-02T19:15:00Z",
   "last_updated": "2026-12-02T19:15:00Z",
   "pulse": [
@@ -6867,7 +6912,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.961692,
+  "score": 0.948376,
   "first_seen": "2026-12-02T19:08:50Z",
   "last_updated": "2026-12-02T19:08:50Z",
   "pulse": [
@@ -6903,7 +6948,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.957638,
+  "score": 0.944378,
   "first_seen": "2026-12-02T15:58:30Z",
   "last_updated": "2026-12-02T17:30:54Z",
   "pulse": [
@@ -6938,7 +6983,7 @@
    "business",
    "cloud"
   ],
-  "score": 0.946947,
+  "score": 0.933835,
   "first_seen": "2026-12-02T14:45:42Z",
   "last_updated": "2026-12-02T14:45:42Z",
   "pulse": [
@@ -6976,7 +7021,7 @@
    "google",
    "policy"
   ],
-  "score": 0.945778,
+  "score": 0.932683,
   "first_seen": "2026-12-02T14:49:00Z",
   "last_updated": "2026-12-02T16:00:24Z",
   "pulse": [
@@ -7010,7 +7055,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.926354,
+  "score": 0.913527,
   "first_seen": "2026-12-02T17:05:18Z",
   "last_updated": "2026-12-02T17:05:18Z",
   "pulse": [
@@ -7049,7 +7094,7 @@
    "security",
    "cloud"
   ],
-  "score": 0.923605,
+  "score": 0.910817,
   "first_seen": "2026-12-02T11:31:04Z",
   "last_updated": "2026-12-02T14:57:04Z",
   "pulse": [
@@ -7084,7 +7129,7 @@
    "ai",
    "business"
   ],
-  "score": 0.919756,
+  "score": 0.907021,
   "first_seen": "2026-12-02T17:02:00Z",
   "last_updated": "2026-12-02T17:02:00Z",
   "pulse": [
@@ -7121,7 +7166,7 @@
    "ai",
    "apple"
   ],
-  "score": 0.91721,
+  "score": 0.90451,
   "first_seen": "2026-12-02T17:00:05Z",
   "last_updated": "2026-12-02T17:00:48Z",
   "pulse": [
@@ -7153,7 +7198,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.91578,
+  "score": 0.9031,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-02T17:00:00Z",
   "pulse": [
@@ -7187,7 +7232,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.915285,
+  "score": 0.902612,
   "first_seen": "2026-12-02T14:30:00Z",
   "last_updated": "2026-12-02T14:30:00Z",
   "pulse": [
@@ -7225,7 +7270,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.909337,
+  "score": 0.896747,
   "first_seen": "2026-12-01T13:00:00Z",
   "last_updated": "2026-12-02T20:26:20Z",
   "pulse": [
@@ -7259,7 +7304,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.901642,
+  "score": 0.889157,
   "first_seen": "2026-12-02T18:39:04Z",
   "last_updated": "2026-12-02T18:39:04Z",
   "pulse": [
@@ -7307,7 +7352,7 @@
    "google",
    "policy"
   ],
-  "score": 0.901408,
+  "score": 0.888928,
   "first_seen": "2026-12-01T17:26:00Z",
   "last_updated": "2026-12-02T06:20:01Z",
   "pulse": [
@@ -7346,7 +7391,7 @@
    "chips",
    "business"
   ],
-  "score": 0.897545,
+  "score": 0.885117,
   "first_seen": "2026-12-01T14:00:18Z",
   "last_updated": "2026-12-02T13:11:42Z",
   "pulse": [
@@ -7380,7 +7425,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.896604,
+  "score": 0.884189,
   "first_seen": "2026-12-02T15:27:49Z",
   "last_updated": "2026-12-02T15:27:49Z",
   "pulse": [
@@ -7414,7 +7459,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.88942,
+  "score": 0.877105,
   "first_seen": "2026-12-02T16:46:31Z",
   "last_updated": "2026-12-02T16:46:31Z",
   "pulse": [
@@ -7422,6 +7467,40 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1431da52a4e4620ca27182180092d83a08f704ae",
+  "article_ids": [
+   "1431da52a4e4620ca27182180092d83a08f704ae"
+  ],
+  "lead_article_id": "1431da52a4e4620ca27182180092d83a08f704ae",
+  "url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport",
+  "source_name": "DatacenterDynamics",
+  "first_reported_by": "DatacenterDynamics",
+  "original_headline": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+  "headline": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+  "rewritten": false,
+  "description": "Ground station company continues acquisition moves",
+  "outlets": [
+   "DatacenterDynamics"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "space"
+  ],
+  "score": 0.873787,
+  "first_seen": "2026-12-02T21:00:46Z",
+  "last_updated": "2026-12-02T21:00:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -7451,7 +7530,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.88591,
+  "score": 0.873643,
   "first_seen": "2026-12-02T01:21:57Z",
   "last_updated": "2026-12-02T18:40:02Z",
   "pulse": [
@@ -7459,6 +7538,107 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5ae12328653bd83d96987c9956f0dad35d5b51a6",
+  "article_ids": [
+   "5ae12328653bd83d96987c9956f0dad35d5b51a6"
+  ],
+  "lead_article_id": "5ae12328653bd83d96987c9956f0dad35d5b51a6",
+  "url": "https://www.xda-developers.com/local-llm-control-own-agent-harness-built-features",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "I gave my local LLM control of its own agent harness, and it built a dozen features I actually use",
+  "headline": "I gave my local LLM control of its own agent harness, and it built a dozen features I actually use",
+  "rewritten": false,
+  "description": "DeepSeek Harness is really good, and everything really is a plugin.",
+  "outlets": [
+   "XDA"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.87303,
+  "first_seen": "2026-12-02T21:00:22Z",
+  "last_updated": "2026-12-02T21:00:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3825fc0c45078eadd12a47f7acd34b6dbff1ecad",
+  "article_ids": [
+   "3825fc0c45078eadd12a47f7acd34b6dbff1ecad"
+  ],
+  "lead_article_id": "3825fc0c45078eadd12a47f7acd34b6dbff1ecad",
+  "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
+  "source_name": "Space.com",
+  "first_reported_by": "Space.com",
+  "original_headline": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+  "headline": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+  "rewritten": false,
+  "description": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
+  "outlets": [
+   "Space.com"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple",
+   "space"
+  ],
+  "score": 0.872337,
+  "first_seen": "2026-12-02T21:00:00Z",
+  "last_updated": "2026-12-02T21:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f5c3ae31ad9f066a104cdaafbcea9c618d32b41c",
+  "article_ids": [
+   "f5c3ae31ad9f066a104cdaafbcea9c618d32b41c"
+  ],
+  "lead_article_id": "f5c3ae31ad9f066a104cdaafbcea9c618d32b41c",
+  "url": "https://www.digitaltrends.com/home-theater/dolby-is-working-on-audio-tech-to-make-in-game-sounds-more-realistic-and-movement-aware",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Dolby is working on audio tech to make in-game sounds more realistic and movement-aware",
+  "headline": "Dolby is working on audio tech to make in-game sounds more realistic and movement-aware",
+  "rewritten": false,
+  "description": "Researchers from Georgia Tech and Dolby Laboratories have unveiled Audible World Models, anchoring persistent sound sources within 3D AI environments so audio shifts naturally as users move or look away.",
+  "outlets": [
+   "Digital Trends"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.869915,
+  "first_seen": "2026-12-02T20:58:43Z",
+  "last_updated": "2026-12-02T20:58:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -7494,7 +7674,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.881136,
+  "score": 0.868936,
   "first_seen": "2026-12-01T14:53:29Z",
   "last_updated": "2026-12-02T17:07:19Z",
   "pulse": [
@@ -7528,7 +7708,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.873478,
+  "score": 0.861384,
   "first_seen": "2026-12-02T20:54:10Z",
   "last_updated": "2026-12-02T20:54:10Z",
   "pulse": [
@@ -7567,194 +7747,9 @@
    "gaming",
    "microsoft"
   ],
-  "score": 0.871767,
+  "score": 0.859697,
   "first_seen": "2026-12-01T18:00:32Z",
   "last_updated": "2026-12-02T16:38:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2b66ce5fd055624e212b2cc0e844b3669de2fc68",
-  "article_ids": [
-   "2b66ce5fd055624e212b2cc0e844b3669de2fc68"
-  ],
-  "lead_article_id": "2b66ce5fd055624e212b2cc0e844b3669de2fc68",
-  "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-  "source_name": "Dark Reading",
-  "first_reported_by": "Dark Reading",
-  "original_headline": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-  "headline": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-  "rewritten": false,
-  "description": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-  "outlets": [
-   "Dark Reading"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.871746,
-  "first_seen": "2026-12-02T20:53:15Z",
-  "last_updated": "2026-12-02T20:53:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "399570ae1909b93354c4005f34a34370b2aab682",
-  "article_ids": [
-   "399570ae1909b93354c4005f34a34370b2aab682",
-   "885c2b20c4fe7f3eb58d8ef9bbbce8073034f5cc"
-  ],
-  "lead_article_id": "885c2b20c4fe7f3eb58d8ef9bbbce8073034f5cc",
-  "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "Help Net Security",
-  "original_headline": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-  "headline": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-  "rewritten": false,
-  "description": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services.",
-  "outlets": [
-   "BleepingComputer",
-   "Help Net Security"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.868022,
-  "first_seen": "2026-12-02T10:46:00Z",
-  "last_updated": "2026-12-02T17:18:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d267e67506f948077935752dff48e501ae7d0f76",
-  "article_ids": [
-   "d267e67506f948077935752dff48e501ae7d0f76",
-   "f19ed46fc354dc05f567bec01b27d9a052140f9f"
-  ],
-  "lead_article_id": "d267e67506f948077935752dff48e501ae7d0f76",
-  "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-  "headline": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk",
-   "The Block"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "crypto"
-  ],
-  "score": 0.860727,
-  "first_seen": "2026-12-02T14:00:00Z",
-  "last_updated": "2026-12-02T16:50:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1a9ae767045efdfad8be30167c767e9cc4efd6cc",
-  "article_ids": [
-   "1a9ae767045efdfad8be30167c767e9cc4efd6cc"
-  ],
-  "lead_article_id": "1a9ae767045efdfad8be30167c767e9cc4efd6cc",
-  "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
-  "headline": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
-  "rewritten": false,
-  "description": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that had appeared as paid…",
-  "outlets": [
-   "9to5Mac"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security",
-   "apple",
-   "social"
-  ],
-  "score": 0.858937,
-  "first_seen": "2026-12-02T20:46:25Z",
-  "last_updated": "2026-12-02T20:46:25Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ca918c501b8db9be6106469b115a9c68fc4353f6",
-  "article_ids": [
-   "ca918c501b8db9be6106469b115a9c68fc4353f6",
-   "f15767dbe404ae29816337b51f108ac7802cd8c0",
-   "d739459edd2a9c225f93ade917d6317548e399a4",
-   "e05a73ce683e04a8bd809eab00ca18a89c3d52dc",
-   "19f71021a7d3ba9c151b3efeda672c9bed5fe077",
-   "dcc77072f0e8b8bd7645055046a871379d508379",
-   "bf5e7f6c59a28b1c7b02d3c37fc829e7834f22cf"
-  ],
-  "lead_article_id": "ca918c501b8db9be6106469b115a9c68fc4353f6",
-  "url": "https://mashable.com/tech/dec-1-ipad-pro-cyber-monday-still-live-deal",
-  "source_name": "Mashable",
-  "first_reported_by": "Mashable",
-  "original_headline": "The M4 iPad Pro is cheaper than Black Friday and Cyber Monday — save $400 at Amazon",
-  "headline": "The M4 iPad Pro is cheaper than Black Friday and Cyber Monday — save $400 at Amazon",
-  "rewritten": false,
-  "description": "As of Dec. 1, the 13-Inch iPad Pro (M4, 1TB, WiFi) has dropped to its lowest price yet from a third party seller of $1,499. That's 21% off its list price.",
-  "outlets": [
-   "9to5Mac",
-   "AppleInsider",
-   "Mashable"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple",
-   "security"
-  ],
-  "score": 0.847942,
-  "first_seen": "2026-12-01T11:29:40Z",
-  "last_updated": "2026-12-02T17:12:51Z",
   "pulse": [
    0,
    0,
