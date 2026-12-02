@@ -17,8 +17,9 @@ Reference files: `design/mockup-2.html` (the approved page, responsive), `design
 - Fonts: Fraunces (headlines), Inter (body), JetBrains Mono (meta/numbers), Space Grotesk (logo).
 - LIVE strip: the 8 newest headlines scroll slowly right-to-left (~35 px/s, 16s per item, rendered twice
   for a seamless loop); hovering/focusing ANYWHERE on the strip pauses it; static with prefers-reduced-motion.
-- The word LIVE has no dot; a Knight Rider-style light sweeps across its letters left-to-right only
-  (1.9s loop, background-clip text gradient, `--scan` colour per theme), static with reduced motion.
+- The word LIVE has no dot; a soft, slightly tilted (110deg) light sweeps across its letters left-to-right
+  only, then rests: 6s loop, sweep in the first 45% (owner found a faster 1.9s sweep too distracting).
+  Background-clip text gradient, `--scan` colour per theme; static with reduced motion.
 - Sections: LIVE ticker strip → masthead (logo, tagline, stats) → topic nav →
   "Biggest story right now" card (headline, description, source, coverage count + pulse bar chart,
   outlet chips) → "Also big" ranked list (number, source badge letter, age, topic chip, headline,

@@ -47,17 +47,18 @@ ol,ul{list-style:none}
 /* live strip */
 .strip{border-bottom:1px solid var(--rule);font:12px/1 var(--mono);color:var(--mute);background:var(--strip)}
 .strip .wrap{display:flex;align-items:center;gap:28px;height:38px;overflow:hidden;white-space:nowrap}
-/* LIVE: a Knight Rider-style light sweeps across the letters, left to right only, then restarts */
+/* LIVE: a soft, slightly tilted light sweeps across the letters, left to right only, then rests.
+   Kept slow and calm (owner: the first version was too distracting). */
 .live{flex:none;font-weight:700;letter-spacing:.12em;color:var(--hot);
-  background:linear-gradient(90deg,
-      color-mix(in srgb,var(--hot) 60%,transparent) 0 38%,
-      var(--hot) 45%, var(--scan) 50%, var(--hot) 55%,
-      color-mix(in srgb,var(--hot) 60%,transparent) 62% 100%);
-  background-size:220% 100%;background-position:100% 0;
+  background:linear-gradient(110deg,
+      color-mix(in srgb,var(--hot) 70%,transparent) 0 40%,
+      var(--hot) 46%, var(--scan) 50%, var(--hot) 54%,
+      color-mix(in srgb,var(--hot) 70%,transparent) 60% 100%);
+  background-size:250% 100%;background-position:100% 0;
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  filter:drop-shadow(0 0 3px color-mix(in srgb,var(--hot) 45%,transparent));
-  animation:scan 1.9s cubic-bezier(.45,0,.55,1) infinite}
-@keyframes scan{0%{background-position:100% 0}75%,100%{background-position:0 0}}
+  animation:scan 6s ease-in-out infinite}
+/* background-position 100% -> 0% moves the highlight from left to right; then it rests off-word */
+@keyframes scan{0%{background-position:100% 0}45%,100%{background-position:0 0}}
 .ticker{flex:1;color:var(--soft);min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 90%,transparent)}
 /* calm continuous scroll: the item list is rendered twice, so moving by -50% loops seamlessly */
 .ticker .track{display:flex;width:max-content;animation:tick var(--dur,56s) linear infinite}
