@@ -47,7 +47,7 @@
   "topics": [
    "chips"
   ],
-  "score": 10.424491,
+  "score": 10.398005,
   "first_seen": "2026-12-01T19:01:00Z",
   "last_updated": "2026-12-02T21:18:00Z",
   "pulse": [
@@ -94,7 +94,7 @@
    "business",
    "gaming"
   ],
-  "score": 8.170233,
+  "score": 8.149475,
   "first_seen": "2026-12-02T17:29:32Z",
   "last_updated": "2026-12-02T21:10:53Z",
   "pulse": [
@@ -102,8 +102,8 @@
    0,
    0,
    0,
-   1,
-   1,
+   2,
+   0,
    0,
    0
   ]
@@ -140,7 +140,7 @@
   "topics": [
    "chips"
   ],
-  "score": 8.130237,
+  "score": 8.10958,
   "first_seen": "2026-12-02T16:04:19Z",
   "last_updated": "2026-12-02T21:04:02Z",
   "pulse": [
@@ -187,7 +187,7 @@
    "policy",
    "security"
   ],
-  "score": 7.145916,
+  "score": 7.12776,
   "first_seen": "2026-12-02T11:27:31Z",
   "last_updated": "2026-12-02T21:01:18Z",
   "pulse": [
@@ -199,6 +199,46 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "1e040cfb96664d200515a1a5c4165a69f8336a2b",
+  "article_ids": [
+   "1e040cfb96664d200515a1a5c4165a69f8336a2b",
+   "1b1e3013190a6947bafe49ef05df8156892ee9b7",
+   "5d26c0282b6d8f669c52f233b13cc669f2fa54dc"
+  ],
+  "lead_article_id": "1e040cfb96664d200515a1a5c4165a69f8336a2b",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/snowflake-gains-on-outlook-for-sales-greater-ai-product-use",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Snowflake Gains on Outlook for Sales, Greater AI Product Use",
+  "headline": "Snowflake Gains on Outlook for Sales, Greater AI Product Use",
+  "rewritten": false,
+  "description": "Snowflake Inc. shares jumped after the software company gave an outlook for product sales that topped analysts’ estimates, highlighting the use of its artificial intelligence tools.",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "The Information"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "business",
+   "cloud",
+   "ai"
+  ],
+  "score": 6.78532,
+  "first_seen": "2026-12-02T21:25:12Z",
+  "last_updated": "2026-12-02T21:53:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
   ]
  },
  {
@@ -229,7 +269,7 @@
    "ai",
    "science"
   ],
-  "score": 6.401079,
+  "score": 6.384815,
   "first_seen": "2026-12-02T15:01:42Z",
   "last_updated": "2026-12-02T21:42:03Z",
   "pulse": [
@@ -286,7 +326,7 @@
   "topics": [
    "google"
   ],
-  "score": 6.194528,
+  "score": 6.178789,
   "first_seen": "2026-12-02T12:16:35Z",
   "last_updated": "2026-12-02T20:53:33Z",
   "pulse": [
@@ -347,7 +387,7 @@
    "ai",
    "open-source"
   ],
-  "score": 5.879862,
+  "score": 5.864923,
   "first_seen": "2026-12-01T17:35:16Z",
   "last_updated": "2026-12-02T20:13:51Z",
   "pulse": [
@@ -365,6 +405,7 @@
   "id": "472e764eb88a464dfe06092658e962e337314572",
   "article_ids": [
    "472e764eb88a464dfe06092658e962e337314572",
+   "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
    "6236d7393d74b511cd29ed73693f338fa7cfd933",
    "02858112b6d8bf6cc851a9dcdbb61b9c3b71ea10",
    "07799f76e79e615a5f4676014bc518d3b7a44a96",
@@ -407,7 +448,7 @@
   "topics": [
    "ai"
   ],
-  "score": 5.548651,
+  "score": 5.534553,
   "first_seen": "2026-12-02T00:00:00Z",
   "last_updated": "2026-12-02T20:31:02Z",
   "pulse": [
@@ -448,7 +489,7 @@
    "business",
    "security"
   ],
-  "score": 5.504011,
+  "score": 5.490026,
   "first_seen": "2026-12-02T18:32:28Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -489,7 +530,7 @@
    "apple",
    "mobile"
   ],
-  "score": 5.416225,
+  "score": 5.402464,
   "first_seen": "2026-12-02T20:23:59Z",
   "last_updated": "2026-12-02T21:06:51Z",
   "pulse": [
@@ -538,7 +579,7 @@
    "ai",
    "google"
   ],
-  "score": 5.309952,
+  "score": 5.29646,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-02T20:42:31Z",
   "pulse": [
@@ -584,7 +625,7 @@
   "topics": [
    "ev"
   ],
-  "score": 4.966514,
+  "score": 4.953895,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T19:09:03Z",
   "pulse": [
@@ -628,11 +669,11 @@
    "ai",
    "security"
   ],
-  "score": 4.814244,
+  "score": 4.802013,
   "first_seen": "2026-12-02T14:18:23Z",
   "last_updated": "2026-12-02T21:19:02Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -684,7 +725,7 @@
    "business",
    "apple"
   ],
-  "score": 4.683367,
+  "score": 4.671468,
   "first_seen": "2026-12-01T23:28:30Z",
   "last_updated": "2026-12-02T20:20:00Z",
   "pulse": [
@@ -725,7 +766,7 @@
    "security",
    "ai"
   ],
-  "score": 4.660809,
+  "score": 4.648967,
   "first_seen": "2026-12-02T18:42:00Z",
   "last_updated": "2026-12-02T21:28:43Z",
   "pulse": [
@@ -761,7 +802,7 @@
   "topics": [
    "business"
   ],
-  "score": 4.281102,
+  "score": 4.270225,
   "first_seen": "2026-12-02T21:04:24Z",
   "last_updated": "2026-12-02T21:12:07Z",
   "pulse": [
@@ -801,7 +842,7 @@
    "chips",
    "policy"
   ],
-  "score": 4.086968,
+  "score": 4.076584,
   "first_seen": "2026-12-02T16:43:17Z",
   "last_updated": "2026-12-02T20:21:38Z",
   "pulse": [
@@ -839,7 +880,7 @@
    "security",
    "business"
   ],
-  "score": 4.050852,
+  "score": 4.04056,
   "first_seen": "2026-12-02T20:01:10Z",
   "last_updated": "2026-12-02T21:15:23Z",
   "pulse": [
@@ -881,7 +922,7 @@
   "topics": [
    "policy"
   ],
-  "score": 4.047169,
+  "score": 4.036887,
   "first_seen": "2026-12-02T07:13:47Z",
   "last_updated": "2026-12-02T20:38:48Z",
   "pulse": [
@@ -924,7 +965,7 @@
    "social",
    "ai"
   ],
-  "score": 3.809531,
+  "score": 3.799852,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-02T19:50:32Z",
   "pulse": [
@@ -965,7 +1006,7 @@
    "ai",
    "policy"
   ],
-  "score": 3.735153,
+  "score": 3.725663,
   "first_seen": "2026-12-02T10:41:48Z",
   "last_updated": "2026-12-02T20:46:53Z",
   "pulse": [
@@ -1012,7 +1053,7 @@
    "ai",
    "security"
   ],
-  "score": 3.528538,
+  "score": 3.519573,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:06:21Z",
   "pulse": [
@@ -1050,7 +1091,7 @@
    "gaming",
    "social"
   ],
-  "score": 3.343415,
+  "score": 3.33492,
   "first_seen": "2026-12-02T20:20:53Z",
   "last_updated": "2026-12-02T21:45:33Z",
   "pulse": [
@@ -1095,7 +1136,7 @@
   "topics": [
    "ai"
   ],
-  "score": 3.33658,
+  "score": 3.328103,
   "first_seen": "2026-12-01T10:00:00Z",
   "last_updated": "2026-12-02T19:38:13Z",
   "pulse": [
@@ -1107,6 +1148,42 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "9d0bbe1be023be04b5b43afcea11bbaa1d1f8732",
+  "article_ids": [
+   "9d0bbe1be023be04b5b43afcea11bbaa1d1f8732",
+   "dc05bf7cdb83ed58d2637f6cdfcd258b4defc686"
+  ],
+  "lead_article_id": "9d0bbe1be023be04b5b43afcea11bbaa1d1f8732",
+  "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+  "headline": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+  "rewritten": false,
+  "description": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
+  "outlets": [
+   "Engadget",
+   "Wired"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 3.284472,
+  "first_seen": "2026-12-02T19:33:33Z",
+  "last_updated": "2026-12-02T21:43:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -1137,7 +1214,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 3.268124,
+  "score": 3.259821,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T20:45:27Z",
   "pulse": [
@@ -1185,7 +1262,7 @@
    "ai",
    "space"
   ],
-  "score": 3.102716,
+  "score": 3.094833,
   "first_seen": "2026-12-01T18:00:22Z",
   "last_updated": "2026-12-02T21:02:35Z",
   "pulse": [
@@ -1222,7 +1299,7 @@
    "cloud",
    "policy"
   ],
-  "score": 3.095732,
+  "score": 3.087867,
   "first_seen": "2026-12-02T16:50:41Z",
   "last_updated": "2026-12-02T21:31:51Z",
   "pulse": [
@@ -1259,7 +1336,7 @@
    "business",
    "policy"
   ],
-  "score": 3.070405,
+  "score": 3.062604,
   "first_seen": "2026-12-02T16:32:33Z",
   "last_updated": "2026-12-02T21:29:51Z",
   "pulse": [
@@ -1297,7 +1374,7 @@
   "topics": [
    "policy"
   ],
-  "score": 2.967243,
+  "score": 2.959704,
   "first_seen": "2026-12-02T18:23:13Z",
   "last_updated": "2026-12-02T20:58:16Z",
   "pulse": [
@@ -1340,7 +1417,7 @@
    "apple",
    "business"
   ],
-  "score": 2.939055,
+  "score": 2.931588,
   "first_seen": "2026-12-02T12:01:59Z",
   "last_updated": "2026-12-02T19:01:02Z",
   "pulse": [
@@ -1381,7 +1458,7 @@
    "gaming",
    "business"
   ],
-  "score": 2.866341,
+  "score": 2.859058,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T21:13:12Z",
   "pulse": [
@@ -1423,7 +1500,7 @@
    "google",
    "mobile"
   ],
-  "score": 2.860316,
+  "score": 2.853048,
   "first_seen": "2026-12-02T09:26:17Z",
   "last_updated": "2026-12-02T20:57:23Z",
   "pulse": [
@@ -1462,7 +1539,7 @@
    "open-source",
    "business"
   ],
-  "score": 2.680496,
+  "score": 2.673686,
   "first_seen": "2026-12-02T17:42:27Z",
   "last_updated": "2026-12-02T19:10:51Z",
   "pulse": [
@@ -1472,42 +1549,6 @@
    0,
    0,
    0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1e040cfb96664d200515a1a5c4165a69f8336a2b",
-  "article_ids": [
-   "1e040cfb96664d200515a1a5c4165a69f8336a2b"
-  ],
-  "lead_article_id": "1e040cfb96664d200515a1a5c4165a69f8336a2b",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/snowflake-gains-on-outlook-for-sales-greater-ai-product-use",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Snowflake Gains on Outlook for Sales, Greater AI Product Use",
-  "headline": "Snowflake Gains on Outlook for Sales, Greater AI Product Use",
-  "rewritten": false,
-  "description": "Snowflake Inc. shares jumped after the software company gave an outlook for product sales that topped analysts’ estimates, highlighting the use of its artificial intelligence tools.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "business",
-   "cloud"
-  ],
-  "score": 2.593853,
-  "first_seen": "2026-12-02T21:25:12Z",
-  "last_updated": "2026-12-02T21:25:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0
   ]
@@ -1533,7 +1574,7 @@
    "microsoft",
    "cloud"
   ],
-  "score": 2.574356,
+  "score": 2.567815,
   "first_seen": "2026-12-02T21:21:43Z",
   "last_updated": "2026-12-02T21:21:43Z",
   "pulse": [
@@ -1576,7 +1617,7 @@
    "apple",
    "business"
   ],
-  "score": 2.564099,
+  "score": 2.557584,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T19:55:12Z",
   "pulse": [
@@ -1610,7 +1651,7 @@
   "topics": [
    "business"
   ],
-  "score": 2.53406,
+  "score": 2.527622,
   "first_seen": "2026-12-02T21:14:26Z",
   "last_updated": "2026-12-02T21:14:26Z",
   "pulse": [
@@ -1644,7 +1685,7 @@
   "topics": [
    "business"
   ],
-  "score": 2.463788,
+  "score": 2.457528,
   "first_seen": "2026-12-02T21:01:27Z",
   "last_updated": "2026-12-02T21:01:27Z",
   "pulse": [
@@ -1678,7 +1719,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.463521,
+  "score": 2.457262,
   "first_seen": "2026-12-02T21:01:24Z",
   "last_updated": "2026-12-02T21:01:24Z",
   "pulse": [
@@ -1712,7 +1753,7 @@
   "topics": [
    "business"
   ],
-  "score": 2.456062,
+  "score": 2.449821,
   "first_seen": "2026-12-02T21:00:00Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -1754,7 +1795,7 @@
    "cloud",
    "google"
   ],
-  "score": 2.399929,
+  "score": 2.393832,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:41:14Z",
   "pulse": [
@@ -1792,7 +1833,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.328233,
+  "score": 2.322317,
   "first_seen": "2026-12-01T10:03:57Z",
   "last_updated": "2026-12-02T21:22:00Z",
   "pulse": [
@@ -1830,7 +1871,7 @@
    "social",
    "chips"
   ],
-  "score": 2.276903,
+  "score": 2.271118,
   "first_seen": "2026-12-02T19:06:33Z",
   "last_updated": "2026-12-02T19:47:54Z",
   "pulse": [
@@ -1873,7 +1914,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.262231,
+  "score": 2.256483,
   "first_seen": "2026-12-01T21:59:02Z",
   "last_updated": "2026-12-02T20:50:16Z",
   "pulse": [
@@ -1915,7 +1956,7 @@
    "ev",
    "policy"
   ],
-  "score": 2.234619,
+  "score": 2.228941,
   "first_seen": "2026-12-02T07:00:00Z",
   "last_updated": "2026-12-02T18:56:40Z",
   "pulse": [
@@ -1956,7 +1997,7 @@
    "policy",
    "ai"
   ],
-  "score": 2.195362,
+  "score": 2.189784,
   "first_seen": "2026-12-02T01:53:18Z",
   "last_updated": "2026-12-02T20:05:24Z",
   "pulse": [
@@ -2004,7 +2045,7 @@
    "chips",
    "ai"
   ],
-  "score": 2.194739,
+  "score": 2.189163,
   "first_seen": "2026-12-01T10:00:54Z",
   "last_updated": "2026-12-02T19:15:50Z",
   "pulse": [
@@ -2047,7 +2088,7 @@
    "ai",
    "open-source"
   ],
-  "score": 2.160864,
+  "score": 2.155374,
   "first_seen": "2026-12-01T09:00:00Z",
   "last_updated": "2026-12-02T19:44:02Z",
   "pulse": [
@@ -2085,7 +2126,7 @@
    "security",
    "cloud"
   ],
-  "score": 2.136567,
+  "score": 2.131138,
   "first_seen": "2026-12-02T20:36:04Z",
   "last_updated": "2026-12-02T21:06:22Z",
   "pulse": [
@@ -2125,7 +2166,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.072534,
+  "score": 2.067268,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
@@ -2168,7 +2209,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.055015,
+  "score": 2.049794,
   "first_seen": "2026-12-01T15:01:23Z",
   "last_updated": "2026-12-02T19:03:34Z",
   "pulse": [
@@ -2210,7 +2251,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.037299,
+  "score": 2.032123,
   "first_seen": "2026-12-01T16:17:11Z",
   "last_updated": "2026-12-02T20:58:44Z",
   "pulse": [
@@ -2300,7 +2341,7 @@
    "chips",
    "policy"
   ],
-  "score": 2.03492,
+  "score": 2.02975,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-02T09:20:42Z",
   "pulse": [
@@ -2339,7 +2380,7 @@
    "crypto",
    "business"
   ],
-  "score": 2.015954,
+  "score": 2.010832,
   "first_seen": "2026-12-02T05:11:00Z",
   "last_updated": "2026-12-02T21:16:04Z",
   "pulse": [
@@ -2376,7 +2417,7 @@
    "ai",
    "business"
   ],
-  "score": 1.976124,
+  "score": 1.971103,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T20:15:37Z",
   "pulse": [
@@ -2388,6 +2429,40 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "ac2e8501e3ab6cf91c3dc8c009ffa333b135e193",
+  "article_ids": [
+   "ac2e8501e3ab6cf91c3dc8c009ffa333b135e193"
+  ],
+  "lead_article_id": "ac2e8501e3ab6cf91c3dc8c009ffa333b135e193",
+  "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+  "headline": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+  "rewritten": false,
+  "description": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "policy"
+  ],
+  "score": 1.967726,
+  "first_seen": "2026-12-02T21:48:35Z",
+  "last_updated": "2026-12-02T21:48:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -2418,7 +2493,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.965077,
+  "score": 1.960084,
   "first_seen": "2026-12-01T11:50:50Z",
   "last_updated": "2026-12-02T19:37:24Z",
   "pulse": [
@@ -2457,7 +2532,7 @@
    "chips",
    "policy"
   ],
-  "score": 1.963907,
+  "score": 1.958918,
   "first_seen": "2026-12-01T14:14:15Z",
   "last_updated": "2026-12-02T19:55:19Z",
   "pulse": [
@@ -2491,7 +2566,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.943403,
+  "score": 1.938465,
   "first_seen": "2026-12-02T21:41:40Z",
   "last_updated": "2026-12-02T21:41:40Z",
   "pulse": [
@@ -2526,7 +2601,7 @@
    "google",
    "ev"
   ],
-  "score": 1.942842,
+  "score": 1.937906,
   "first_seen": "2026-12-02T21:41:32Z",
   "last_updated": "2026-12-02T21:41:32Z",
   "pulse": [
@@ -2536,8 +2611,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -2568,7 +2643,7 @@
    "business",
    "science"
   ],
-  "score": 1.914477,
+  "score": 1.909613,
   "first_seen": "2026-12-01T23:04:20Z",
   "last_updated": "2026-12-02T18:35:49Z",
   "pulse": [
@@ -2606,7 +2681,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.912622,
+  "score": 1.907763,
   "first_seen": "2026-12-02T18:34:33Z",
   "last_updated": "2026-12-02T20:20:53Z",
   "pulse": [
@@ -2640,7 +2715,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.879486,
+  "score": 1.87471,
   "first_seen": "2026-12-02T20:01:00Z",
   "last_updated": "2026-12-02T20:01:00Z",
   "pulse": [
@@ -2674,7 +2749,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.877316,
+  "score": 1.872546,
   "first_seen": "2026-12-02T20:00:28Z",
   "last_updated": "2026-12-02T20:00:28Z",
   "pulse": [
@@ -2711,7 +2786,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.795932,
+  "score": 1.791369,
   "first_seen": "2026-12-02T09:25:23Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -2723,6 +2798,42 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "a29509bbbfba55251665986280ac80940694e3d8",
+  "article_ids": [
+   "a29509bbbfba55251665986280ac80940694e3d8",
+   "4cdf0322f8031880f4309fa5200ee4c977deed95"
+  ],
+  "lead_article_id": "a29509bbbfba55251665986280ac80940694e3d8",
+  "url": "https://mashable.com/tech/toy-gifting-guidance-2026",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "The art of choosing a great gift for kids, according to a mom of three",
+  "headline": "The art of choosing a great gift for kids, according to a mom of three",
+  "rewritten": false,
+  "description": "Gifting guidance on what to get for kids this holiday season — without overwhelming their toy shelves (or their parents).",
+  "outlets": [
+   "Mashable",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.781435,
+  "first_seen": "2026-12-02T14:36:32Z",
+  "last_updated": "2026-12-02T21:50:56Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -2758,7 +2869,7 @@
    "cloud",
    "ai"
   ],
-  "score": 1.767177,
+  "score": 1.762687,
   "first_seen": "2026-12-01T16:30:00Z",
   "last_updated": "2026-12-02T17:34:07Z",
   "pulse": [
@@ -2792,7 +2903,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.765947,
+  "score": 1.76146,
   "first_seen": "2026-12-02T19:32:14Z",
   "last_updated": "2026-12-02T19:32:14Z",
   "pulse": [
@@ -2826,7 +2937,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.765182,
+  "score": 1.760697,
   "first_seen": "2026-12-02T19:32:02Z",
   "last_updated": "2026-12-02T19:32:02Z",
   "pulse": [
@@ -2860,7 +2971,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.748817,
+  "score": 1.744374,
   "first_seen": "2026-12-02T19:27:44Z",
   "last_updated": "2026-12-02T19:27:44Z",
   "pulse": [
@@ -2901,7 +3012,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.7415,
+  "score": 1.737076,
   "first_seen": "2026-12-02T15:55:56Z",
   "last_updated": "2026-12-02T17:52:30Z",
   "pulse": [
@@ -2941,7 +3052,7 @@
    "policy",
    "crypto"
   ],
-  "score": 1.73555,
+  "score": 1.73114,
   "first_seen": "2026-12-02T07:03:17Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -2978,7 +3089,7 @@
    "space",
    "business"
   ],
-  "score": 1.733154,
+  "score": 1.728751,
   "first_seen": "2026-12-02T20:30:07Z",
   "last_updated": "2026-12-02T20:31:01Z",
   "pulse": [
@@ -3015,7 +3126,7 @@
    "security",
    "business"
   ],
-  "score": 1.728231,
+  "score": 1.72384,
   "first_seen": "2026-12-02T18:30:00Z",
   "last_updated": "2026-12-02T19:28:48Z",
   "pulse": [
@@ -3057,7 +3168,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.717473,
+  "score": 1.713109,
   "first_seen": "2026-12-02T08:54:02Z",
   "last_updated": "2026-12-02T17:49:05Z",
   "pulse": [
@@ -3089,7 +3200,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.70075,
+  "score": 1.696429,
   "first_seen": "2026-12-02T19:14:52Z",
   "last_updated": "2026-12-02T19:14:52Z",
   "pulse": [
@@ -3130,7 +3241,7 @@
    "ai",
    "google"
   ],
-  "score": 1.69344,
+  "score": 1.689137,
   "first_seen": "2026-12-01T16:49:00Z",
   "last_updated": "2026-12-02T18:58:37Z",
   "pulse": [
@@ -3167,7 +3278,7 @@
    "business",
    "ai"
   ],
-  "score": 1.639006,
+  "score": 1.634842,
   "first_seen": "2026-12-02T14:54:11Z",
   "last_updated": "2026-12-02T15:56:00Z",
   "pulse": [
@@ -3209,7 +3320,7 @@
    "ai",
    "security"
   ],
-  "score": 1.637193,
+  "score": 1.633033,
   "first_seen": "2026-12-01T10:23:27Z",
   "last_updated": "2026-12-02T19:29:16Z",
   "pulse": [
@@ -3249,7 +3360,7 @@
    "google",
    "ev"
   ],
-  "score": 1.551904,
+  "score": 1.547961,
   "first_seen": "2026-12-01T18:41:56Z",
   "last_updated": "2026-12-02T20:27:22Z",
   "pulse": [
@@ -3283,7 +3394,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.547257,
+  "score": 1.543326,
   "first_seen": "2026-12-02T18:31:12Z",
   "last_updated": "2026-12-02T18:31:12Z",
   "pulse": [
@@ -3325,7 +3436,7 @@
    "google",
    "apple"
   ],
-  "score": 1.545577,
+  "score": 1.54165,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:23:34Z",
   "pulse": [
@@ -3359,7 +3470,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.51766,
+  "score": 1.513804,
   "first_seen": "2026-12-02T18:22:17Z",
   "last_updated": "2026-12-02T18:22:17Z",
   "pulse": [
@@ -3393,7 +3504,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.505348,
+  "score": 1.501523,
   "first_seen": "2026-12-02T21:30:00Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -3428,7 +3539,7 @@
    "policy",
    "ev"
   ],
-  "score": 1.502993,
+  "score": 1.499174,
   "first_seen": "2026-12-02T18:17:48Z",
   "last_updated": "2026-12-02T18:17:48Z",
   "pulse": [
@@ -3477,7 +3588,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.50172,
+  "score": 1.497904,
   "first_seen": "2026-12-01T14:00:10Z",
   "last_updated": "2026-12-02T15:02:02Z",
   "pulse": [
@@ -3515,7 +3626,7 @@
    "business",
    "cloud"
   ],
-  "score": 1.498771,
+  "score": 1.494963,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-02T16:34:02Z",
   "pulse": [
@@ -3551,7 +3662,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.489943,
+  "score": 1.486158,
   "first_seen": "2026-12-02T07:10:00Z",
   "last_updated": "2026-12-02T20:52:30Z",
   "pulse": [
@@ -3595,7 +3706,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.482786,
+  "score": 1.479018,
   "first_seen": "2026-12-01T13:22:31Z",
   "last_updated": "2026-12-02T17:35:50Z",
   "pulse": [
@@ -3639,7 +3750,7 @@
    "social",
    "mobile"
   ],
-  "score": 1.482675,
+  "score": 1.478908,
   "first_seen": "2026-12-01T19:11:39Z",
   "last_updated": "2026-12-02T16:16:00Z",
   "pulse": [
@@ -3673,7 +3784,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.475625,
+  "score": 1.471876,
   "first_seen": "2026-12-02T20:39:04Z",
   "last_updated": "2026-12-02T20:39:04Z",
   "pulse": [
@@ -3711,7 +3822,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.446749,
+  "score": 1.443073,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:30:13Z",
   "pulse": [
@@ -3747,7 +3858,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.42755,
+  "score": 1.423923,
   "first_seen": "2026-12-02T07:15:18Z",
   "last_updated": "2026-12-02T18:09:49Z",
   "pulse": [
@@ -3783,7 +3894,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.413912,
+  "score": 1.41032,
   "first_seen": "2026-12-01T16:11:40Z",
   "last_updated": "2026-12-02T21:05:00Z",
   "pulse": [
@@ -3819,7 +3930,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.412705,
+  "score": 1.409116,
   "first_seen": "2026-12-02T13:10:16Z",
   "last_updated": "2026-12-02T17:20:01Z",
   "pulse": [
@@ -3855,7 +3966,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.412219,
+  "score": 1.408631,
   "first_seen": "2026-12-02T16:30:35Z",
   "last_updated": "2026-12-02T20:47:19Z",
   "pulse": [
@@ -3895,7 +4006,7 @@
    "space",
    "business"
   ],
-  "score": 1.411097,
+  "score": 1.407511,
   "first_seen": "2026-12-02T05:05:00Z",
   "last_updated": "2026-12-02T18:20:05Z",
   "pulse": [
@@ -3939,7 +4050,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.403048,
+  "score": 1.399483,
   "first_seen": "2026-12-01T16:22:54Z",
   "last_updated": "2026-12-02T15:35:10Z",
   "pulse": [
@@ -3973,7 +4084,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.401753,
+  "score": 1.398192,
   "first_seen": "2026-12-02T20:57:05Z",
   "last_updated": "2026-12-02T20:57:05Z",
   "pulse": [
@@ -4010,7 +4121,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.40068,
+  "score": 1.397121,
   "first_seen": "2026-12-01T12:02:04Z",
   "last_updated": "2026-12-02T21:31:19Z",
   "pulse": [
@@ -4051,7 +4162,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.391014,
+  "score": 1.38748,
   "first_seen": "2026-12-01T19:00:16Z",
   "last_updated": "2026-12-02T17:00:02Z",
   "pulse": [
@@ -4092,7 +4203,7 @@
    "cloud",
    "open-source"
   ],
-  "score": 1.384414,
+  "score": 1.380897,
   "first_seen": "2026-12-01T11:11:00Z",
   "last_updated": "2026-12-02T21:31:38Z",
   "pulse": [
@@ -4128,7 +4239,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.381537,
+  "score": 1.378027,
   "first_seen": "2026-12-02T17:15:35Z",
   "last_updated": "2026-12-02T20:30:17Z",
   "pulse": [
@@ -4170,7 +4281,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.357342,
+  "score": 1.353893,
   "first_seen": "2026-12-02T09:56:51Z",
   "last_updated": "2026-12-02T14:55:14Z",
   "pulse": [
@@ -4209,7 +4320,7 @@
    "business",
    "mobile"
   ],
-  "score": 1.351558,
+  "score": 1.348124,
   "first_seen": "2026-12-01T23:25:13Z",
   "last_updated": "2026-12-02T18:40:10Z",
   "pulse": [
@@ -4248,7 +4359,7 @@
    "open-source",
    "gaming"
   ],
-  "score": 1.348804,
+  "score": 1.345377,
   "first_seen": "2026-12-02T15:22:20Z",
   "last_updated": "2026-12-02T17:43:31Z",
   "pulse": [
@@ -4285,7 +4396,7 @@
    "business",
    "ai"
   ],
-  "score": 1.344101,
+  "score": 1.340686,
   "first_seen": "2026-12-02T05:00:12Z",
   "last_updated": "2026-12-02T16:11:00Z",
   "pulse": [
@@ -4319,7 +4430,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.333563,
+  "score": 1.330175,
   "first_seen": "2026-12-02T17:22:35Z",
   "last_updated": "2026-12-02T17:22:35Z",
   "pulse": [
@@ -4359,7 +4470,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.316159,
+  "score": 1.312815,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T20:03:35Z",
   "pulse": [
@@ -4407,7 +4518,7 @@
    "cloud",
    "business"
   ],
-  "score": 1.290879,
+  "score": 1.2876,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-02T14:00:40Z",
   "pulse": [
@@ -4441,7 +4552,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.288416,
+  "score": 1.285142,
   "first_seen": "2026-12-02T17:06:41Z",
   "last_updated": "2026-12-02T17:06:41Z",
   "pulse": [
@@ -4477,41 +4588,9 @@
   "topics": [
    "google"
   ],
-  "score": 1.280778,
+  "score": 1.277524,
   "first_seen": "2026-12-02T17:46:24Z",
   "last_updated": "2026-12-02T19:47:06Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9d0bbe1be023be04b5b43afcea11bbaa1d1f8732",
-  "article_ids": [
-   "9d0bbe1be023be04b5b43afcea11bbaa1d1f8732"
-  ],
-  "lead_article_id": "9d0bbe1be023be04b5b43afcea11bbaa1d1f8732",
-  "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-  "headline": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-  "rewritten": false,
-  "description": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
-  "outlets": [
-   "Wired"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.280393,
-  "first_seen": "2026-12-02T19:33:33Z",
-  "last_updated": "2026-12-02T19:33:33Z",
   "pulse": [
    0,
    0,
@@ -4546,7 +4625,7 @@
    "business",
    "gaming"
   ],
-  "score": 1.276665,
+  "score": 1.273421,
   "first_seen": "2026-12-02T10:29:50Z",
   "last_updated": "2026-12-02T20:40:00Z",
   "pulse": [
@@ -4580,7 +4659,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.270585,
+  "score": 1.267357,
   "first_seen": "2026-12-02T19:30:00Z",
   "last_updated": "2026-12-02T19:30:00Z",
   "pulse": [
@@ -4618,7 +4697,7 @@
    "cloud",
    "security"
   ],
-  "score": 1.258873,
+  "score": 1.255674,
   "first_seen": "2026-12-02T06:22:12Z",
   "last_updated": "2026-12-02T19:30:57Z",
   "pulse": [
@@ -4652,7 +4731,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.255167,
+  "score": 1.251978,
   "first_seen": "2026-12-02T18:01:57Z",
   "last_updated": "2026-12-02T18:01:57Z",
   "pulse": [
@@ -4690,7 +4769,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.254633,
+  "score": 1.251446,
   "first_seen": "2026-12-01T18:25:28Z",
   "last_updated": "2026-12-02T21:18:55Z",
   "pulse": [
@@ -4724,7 +4803,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.243484,
+  "score": 1.240324,
   "first_seen": "2026-12-02T10:56:25Z",
   "last_updated": "2026-12-02T20:23:00Z",
   "pulse": [
@@ -4761,7 +4840,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.220183,
+  "score": 1.217083,
   "first_seen": "2026-12-02T15:06:04Z",
   "last_updated": "2026-12-02T16:53:30Z",
   "pulse": [
@@ -4795,7 +4874,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.211719,
+  "score": 1.208641,
   "first_seen": "2026-12-02T19:08:06Z",
   "last_updated": "2026-12-02T19:08:06Z",
   "pulse": [
@@ -4830,7 +4909,7 @@
    "security",
    "ai"
   ],
-  "score": 1.205907,
+  "score": 1.202843,
   "first_seen": "2026-12-02T17:43:28Z",
   "last_updated": "2026-12-02T17:43:28Z",
   "pulse": [
@@ -4869,7 +4948,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.202033,
+  "score": 1.198979,
   "first_seen": "2026-12-02T11:09:40Z",
   "last_updated": "2026-12-02T17:15:16Z",
   "pulse": [
@@ -4903,7 +4982,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.188068,
+  "score": 1.18505,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T18:59:00Z",
   "pulse": [
@@ -4939,7 +5018,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.182031,
+  "score": 1.179028,
   "first_seen": "2026-12-02T17:15:10Z",
   "last_updated": "2026-12-02T19:09:20Z",
   "pulse": [
@@ -4973,7 +5052,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.181653,
+  "score": 1.178651,
   "first_seen": "2026-12-02T16:26:45Z",
   "last_updated": "2026-12-02T16:26:45Z",
   "pulse": [
@@ -5014,7 +5093,7 @@
    "ai",
    "apple"
   ],
-  "score": 1.180991,
+  "score": 1.17799,
   "first_seen": "2026-12-01T14:00:00Z",
   "last_updated": "2026-12-02T16:56:20Z",
   "pulse": [
@@ -5051,7 +5130,7 @@
    "ai",
    "business"
   ],
-  "score": 1.177201,
+  "score": 1.17421,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:50:38Z",
   "pulse": [
@@ -5104,7 +5183,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.174918,
+  "score": 1.171933,
   "first_seen": "2026-12-01T04:39:00Z",
   "last_updated": "2026-12-02T11:33:56Z",
   "pulse": [
@@ -5143,7 +5222,7 @@
    "social",
    "apple"
   ],
-  "score": 1.165903,
+  "score": 1.162941,
   "first_seen": "2026-12-02T11:51:17Z",
   "last_updated": "2026-12-02T14:54:41Z",
   "pulse": [
@@ -5158,77 +5237,63 @@
   ]
  },
  {
-  "id": "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
+  "id": "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
   "article_ids": [
-   "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
-   "124d70343ba1a91d9f05b8e3cc245c8a187ae547",
-   "966753384e1a1bb3b03ccf6f186fbc6d528fc4be",
-   "019e29d65016fb8da672894fd722676f577b7a6a"
+   "e4dfaa11600d3cd595666e4967ed3953fd15b79b"
   ],
-  "lead_article_id": "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
-  "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
-  "headline": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
+  "lead_article_id": "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
+  "url": "https://siliconangle.com/2026/12/02/forward-deployed-engineering-moves-physical-ai-production-awsreinvent",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "Forward-deployed engineering helps AWS move physical AI into production",
+  "headline": "Forward-deployed engineering helps AWS move physical AI into production",
   "rewritten": false,
-  "description": "iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings. more…",
+  "description": "Forward-deployed engineering has become the link between promising physical AI prototypes and machines that work safely in the real world.",
   "outlets": [
-   "9to5Mac",
-   "Mashable"
+   "SiliconANGLE"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
-   "apple",
-   "mobile"
+   "ai",
+   "cloud"
   ],
-  "score": 1.157656,
-  "first_seen": "2026-12-01T14:53:29Z",
-  "last_updated": "2026-12-02T21:03:38Z",
+  "score": 1.14507,
+  "first_seen": "2026-12-02T21:54:38Z",
+  "last_updated": "2026-12-02T21:54:38Z",
   "pulse": [
    0,
    0,
    0,
    0,
-   1,
    0,
    0,
-   0
+   0,
+   1
   ]
  },
  {
-  "id": "72366b3fa03c2c2b39e0104786af43490f672682",
+  "id": "c2d6323bcc30b9949d8922dd07f07b22b1d8d176",
   "article_ids": [
-   "72366b3fa03c2c2b39e0104786af43490f672682",
-   "fac1f915d706285f9b424b8ffe30bdb361888af5",
-   "aa7568d17d603c6058d3adeab2cfc23426aac260",
-   "d186a1fb8ff5932205b630010591ba1b91bff17f",
-   "30ca305e9a6c6508dfc895d4c724557ba827320f"
+   "c2d6323bcc30b9949d8922dd07f07b22b1d8d176"
   ],
-  "lead_article_id": "aa7568d17d603c6058d3adeab2cfc23426aac260",
-  "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "WhatsApp blocks logins on iPhones running older iOS versions",
-  "headline": "WhatsApp blocks logins on iPhones running older iOS versions",
+  "lead_article_id": "c2d6323bcc30b9949d8922dd07f07b22b1d8d176",
+  "url": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+  "headline": "No new AirPods Pro this year, but this feature makes mine sound brand new",
   "rewritten": false,
-  "description": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices",
+  "description": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking. AirPods Pro 3 ($189, reg.",
   "outlets": [
-   "BleepingComputer",
-   "Neowin",
-   "SecurityWeek",
-   "The Hacker News",
-   "Help Net Security"
+   "9to5Mac"
   ],
-  "outlet_count": 5,
+  "outlet_count": 1,
   "topics": [
-   "apple",
-   "mobile",
-   "social"
+   "apple"
   ],
-  "score": 1.142442,
-  "first_seen": "2026-12-01T16:50:26Z",
-  "last_updated": "2026-12-02T15:34:01Z",
+  "score": 1.140285,
+  "first_seen": "2026-12-02T21:52:42Z",
+  "last_updated": "2026-12-02T21:52:42Z",
   "pulse": [
    0,
    0,
@@ -5237,7 +5302,7 @@
    0,
    0,
    0,
-   0
+   1
   ]
  },
  {
@@ -5265,7 +5330,7 @@
    "policy",
    "crypto"
   ],
-  "score": 1.137115,
+  "score": 1.134226,
   "first_seen": "2026-12-01T20:32:43Z",
   "last_updated": "2026-12-02T18:36:03Z",
   "pulse": [
@@ -5277,6 +5342,41 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "b9b5675a01f96e34efc35794536d424cd28a00f0",
+  "article_ids": [
+   "b9b5675a01f96e34efc35794536d424cd28a00f0"
+  ],
+  "lead_article_id": "b9b5675a01f96e34efc35794536d424cd28a00f0",
+  "url": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
+  "headline": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
+  "rewritten": false,
+  "description": "In recent years the FreeBSD Foundation has been receiving significant funding from Germany's Sovereign Tech Agency / Sovereign Tech Fund for improving FreeBSD infrastructure, reproducible builds, and other initiatives.",
+  "outlets": [
+   "Phoronix"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "score": 1.133635,
+  "first_seen": "2026-12-02T21:50:00Z",
+  "last_updated": "2026-12-02T21:50:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -5299,7 +5399,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.133959,
+  "score": 1.131078,
   "first_seen": "2026-12-02T17:15:04Z",
   "last_updated": "2026-12-02T17:15:04Z",
   "pulse": [
@@ -5311,6 +5411,40 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "ea18c2bc6175dd8e8933fe80b82172a38c846bc6",
+  "article_ids": [
+   "ea18c2bc6175dd8e8933fe80b82172a38c846bc6"
+  ],
+  "lead_article_id": "ea18c2bc6175dd8e8933fe80b82172a38c846bc6",
+  "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test",
+  "source_name": "NASASpaceflight",
+  "first_reported_by": "NASASpaceflight",
+  "original_headline": "Latitude advances Zephyr second stage from factory to test stand",
+  "headline": "Latitude advances Zephyr second stage from factory to test stand",
+  "rewritten": false,
+  "description": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…",
+  "outlets": [
+   "NASASpaceflight"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "space"
+  ],
+  "score": 1.129672,
+  "first_seen": "2026-12-02T21:48:23Z",
+  "last_updated": "2026-12-02T21:48:23Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -5335,7 +5469,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.130388,
+  "score": 1.127516,
   "first_seen": "2026-12-02T00:35:17Z",
   "last_updated": "2026-12-02T20:51:07Z",
   "pulse": [
@@ -5367,7 +5501,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.12428,
+  "score": 1.121424,
   "first_seen": "2026-12-02T21:45:00Z",
   "last_updated": "2026-12-02T21:45:00Z",
   "pulse": [
@@ -5406,7 +5540,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.123946,
+  "score": 1.12109,
   "first_seen": "2026-12-01T16:13:55Z",
   "last_updated": "2026-12-02T19:02:21Z",
   "pulse": [
@@ -5444,7 +5578,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.121629,
+  "score": 1.118779,
   "first_seen": "2026-12-01T18:40:17Z",
   "last_updated": "2026-12-02T17:38:56Z",
   "pulse": [
@@ -5481,7 +5615,7 @@
    "cloud",
    "policy"
   ],
-  "score": 1.119827,
+  "score": 1.116982,
   "first_seen": "2026-12-02T13:33:13Z",
   "last_updated": "2026-12-02T19:09:00Z",
   "pulse": [
@@ -5516,7 +5650,7 @@
    "crypto",
    "policy"
   ],
-  "score": 1.117805,
+  "score": 1.114965,
   "first_seen": "2026-12-02T21:42:20Z",
   "last_updated": "2026-12-02T21:42:20Z",
   "pulse": [
@@ -5550,7 +5684,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.109403,
+  "score": 1.106584,
   "first_seen": "2026-12-02T21:38:51Z",
   "last_updated": "2026-12-02T21:38:51Z",
   "pulse": [
@@ -5584,7 +5718,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.107242,
+  "score": 1.104429,
   "first_seen": "2026-12-02T21:37:57Z",
   "last_updated": "2026-12-02T21:37:57Z",
   "pulse": [
@@ -5618,7 +5752,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.106882,
+  "score": 1.10407,
   "first_seen": "2026-12-02T21:37:48Z",
   "last_updated": "2026-12-02T21:37:48Z",
   "pulse": [
@@ -5650,7 +5784,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.106628,
+  "score": 1.103816,
   "first_seen": "2026-12-02T18:26:13Z",
   "last_updated": "2026-12-02T18:26:13Z",
   "pulse": [
@@ -5690,7 +5824,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.101443,
+  "score": 1.098644,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -5730,7 +5864,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.096077,
+  "score": 1.093292,
   "first_seen": "2026-12-01T11:28:00Z",
   "last_updated": "2026-12-02T13:33:00Z",
   "pulse": [
@@ -5765,7 +5899,7 @@
    "chips",
    "open-source"
   ],
-  "score": 1.092905,
+  "score": 1.090129,
   "first_seen": "2026-12-02T21:31:56Z",
   "last_updated": "2026-12-02T21:31:56Z",
   "pulse": [
@@ -5799,7 +5933,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.089242,
+  "score": 1.086475,
   "first_seen": "2026-12-02T21:30:23Z",
   "last_updated": "2026-12-02T21:30:23Z",
   "pulse": [
@@ -5841,7 +5975,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.088652,
+  "score": 1.085886,
   "first_seen": "2026-12-01T12:28:09Z",
   "last_updated": "2026-12-02T14:26:00Z",
   "pulse": [
@@ -5875,7 +6009,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.074861,
+  "score": 1.07213,
   "first_seen": "2026-12-01T14:15:12Z",
   "last_updated": "2026-12-02T16:54:28Z",
   "pulse": [
@@ -5920,7 +6054,7 @@
    "ai",
    "mobile"
   ],
-  "score": 1.071172,
+  "score": 1.068451,
   "first_seen": "2026-12-01T19:00:23Z",
   "last_updated": "2026-12-02T16:17:02Z",
   "pulse": [
@@ -5957,7 +6091,7 @@
    "ai",
    "security"
   ],
-  "score": 1.070485,
+  "score": 1.067765,
   "first_seen": "2026-12-02T13:08:55Z",
   "last_updated": "2026-12-02T14:00:38Z",
   "pulse": [
@@ -5991,7 +6125,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.06151,
+  "score": 1.058813,
   "first_seen": "2026-12-02T18:07:00Z",
   "last_updated": "2026-12-02T18:07:00Z",
   "pulse": [
@@ -6028,7 +6162,7 @@
    "ai",
    "chips"
   ],
-  "score": 1.060318,
+  "score": 1.057624,
   "first_seen": "2026-12-02T08:50:20Z",
   "last_updated": "2026-12-02T19:16:00Z",
   "pulse": [
@@ -6062,7 +6196,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.05896,
+  "score": 1.056269,
   "first_seen": "2026-12-02T21:17:22Z",
   "last_updated": "2026-12-02T21:17:22Z",
   "pulse": [
@@ -6094,7 +6228,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.045536,
+  "score": 1.04288,
   "first_seen": "2026-12-02T18:00:00Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -6129,7 +6263,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.032036,
+  "score": 1.029414,
   "first_seen": "2026-12-02T17:54:00Z",
   "last_updated": "2026-12-02T17:54:00Z",
   "pulse": [
@@ -6161,7 +6295,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.028057,
+  "score": 1.025445,
   "first_seen": "2026-12-02T17:52:13Z",
   "last_updated": "2026-12-02T17:52:13Z",
   "pulse": [
@@ -6170,6 +6304,40 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "019e29d65016fb8da672894fd722676f577b7a6a",
+  "article_ids": [
+   "019e29d65016fb8da672894fd722676f577b7a6a"
+  ],
+  "lead_article_id": "019e29d65016fb8da672894fd722676f577b7a6a",
+  "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "iOS 27.2 adds new age verification feature using selfie",
+  "headline": "iOS 27.2 adds new age verification feature using selfie",
+  "rewritten": false,
+  "description": "iOS 27.2 rolled out this fall with a new feature for age verification using a selfie. Here are the details. more…",
+  "outlets": [
+   "9to5Mac"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.02531,
+  "first_seen": "2026-12-01T14:53:29Z",
+  "last_updated": "2026-12-02T21:03:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -6200,7 +6368,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.027513,
+  "score": 1.024903,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T17:55:00Z",
   "pulse": [
@@ -6236,7 +6404,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.026455,
+  "score": 1.023847,
   "first_seen": "2026-12-02T12:35:43Z",
   "last_updated": "2026-12-02T15:42:30Z",
   "pulse": [
@@ -6270,7 +6438,7 @@
   "topics": [
    "space"
   ],
-  "score": 1.021559,
+  "score": 1.018964,
   "first_seen": "2026-12-02T21:00:46Z",
   "last_updated": "2026-12-02T21:00:46Z",
   "pulse": [
@@ -6304,7 +6472,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.020674,
+  "score": 1.018081,
   "first_seen": "2026-12-02T21:00:22Z",
   "last_updated": "2026-12-02T21:00:22Z",
   "pulse": [
@@ -6339,7 +6507,7 @@
    "apple",
    "space"
   ],
-  "score": 1.019864,
+  "score": 1.017273,
   "first_seen": "2026-12-02T21:00:00Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -6371,7 +6539,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.017033,
+  "score": 1.014449,
   "first_seen": "2026-12-02T20:58:43Z",
   "last_updated": "2026-12-02T20:58:43Z",
   "pulse": [
@@ -6417,7 +6585,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.014391,
+  "score": 1.011814,
   "first_seen": "2026-12-01T05:38:21Z",
   "last_updated": "2026-12-02T12:41:00Z",
   "pulse": [
@@ -6453,7 +6621,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.01012,
+  "score": 1.007553,
   "first_seen": "2026-12-02T15:36:49Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -6492,7 +6660,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.006317,
+  "score": 1.00376,
   "first_seen": "2026-12-01T16:45:00Z",
   "last_updated": "2026-12-02T16:57:00Z",
   "pulse": [
@@ -6526,7 +6694,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.996342,
+  "score": 0.993811,
   "first_seen": "2026-12-02T15:08:00Z",
   "last_updated": "2026-12-02T15:08:00Z",
   "pulse": [
@@ -6560,7 +6728,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.993784,
+  "score": 0.991259,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
@@ -6595,7 +6763,7 @@
    "gaming",
    "science"
   ],
-  "score": 0.989888,
+  "score": 0.987373,
   "first_seen": "2026-12-02T17:34:45Z",
   "last_updated": "2026-12-02T17:34:45Z",
   "pulse": [
@@ -6631,7 +6799,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.987567,
+  "score": 0.985058,
   "first_seen": "2026-12-02T14:03:00Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -6665,7 +6833,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.977107,
+  "score": 0.974624,
   "first_seen": "2026-12-02T19:15:00Z",
   "last_updated": "2026-12-02T19:15:00Z",
   "pulse": [
@@ -6699,7 +6867,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.964142,
+  "score": 0.961692,
   "first_seen": "2026-12-02T19:08:50Z",
   "last_updated": "2026-12-02T19:08:50Z",
   "pulse": [
@@ -6735,7 +6903,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.960077,
+  "score": 0.957638,
   "first_seen": "2026-12-02T15:58:30Z",
   "last_updated": "2026-12-02T17:30:54Z",
   "pulse": [
@@ -6770,7 +6938,7 @@
    "business",
    "cloud"
   ],
-  "score": 0.949359,
+  "score": 0.946947,
   "first_seen": "2026-12-02T14:45:42Z",
   "last_updated": "2026-12-02T14:45:42Z",
   "pulse": [
@@ -6808,7 +6976,7 @@
    "google",
    "policy"
   ],
-  "score": 0.948187,
+  "score": 0.945778,
   "first_seen": "2026-12-02T14:49:00Z",
   "last_updated": "2026-12-02T16:00:24Z",
   "pulse": [
@@ -6842,7 +7010,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.928713,
+  "score": 0.926354,
   "first_seen": "2026-12-02T17:05:18Z",
   "last_updated": "2026-12-02T17:05:18Z",
   "pulse": [
@@ -6881,7 +7049,7 @@
    "security",
    "cloud"
   ],
-  "score": 0.925958,
+  "score": 0.923605,
   "first_seen": "2026-12-02T11:31:04Z",
   "last_updated": "2026-12-02T14:57:04Z",
   "pulse": [
@@ -6916,7 +7084,7 @@
    "ai",
    "business"
   ],
-  "score": 0.922099,
+  "score": 0.919756,
   "first_seen": "2026-12-02T17:02:00Z",
   "last_updated": "2026-12-02T17:02:00Z",
   "pulse": [
@@ -6953,7 +7121,7 @@
    "ai",
    "apple"
   ],
-  "score": 0.919546,
+  "score": 0.91721,
   "first_seen": "2026-12-02T17:00:05Z",
   "last_updated": "2026-12-02T17:00:48Z",
   "pulse": [
@@ -6985,7 +7153,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.918113,
+  "score": 0.91578,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-02T17:00:00Z",
   "pulse": [
@@ -7019,7 +7187,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.917616,
+  "score": 0.915285,
   "first_seen": "2026-12-02T14:30:00Z",
   "last_updated": "2026-12-02T14:30:00Z",
   "pulse": [
@@ -7057,13 +7225,13 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.911654,
+  "score": 0.909337,
   "first_seen": "2026-12-01T13:00:00Z",
   "last_updated": "2026-12-02T20:26:20Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -7091,7 +7259,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.903938,
+  "score": 0.901642,
   "first_seen": "2026-12-02T18:39:04Z",
   "last_updated": "2026-12-02T18:39:04Z",
   "pulse": [
@@ -7139,7 +7307,7 @@
    "google",
    "policy"
   ],
-  "score": 0.903705,
+  "score": 0.901408,
   "first_seen": "2026-12-01T17:26:00Z",
   "last_updated": "2026-12-02T06:20:01Z",
   "pulse": [
@@ -7178,7 +7346,7 @@
    "chips",
    "business"
   ],
-  "score": 0.899831,
+  "score": 0.897545,
   "first_seen": "2026-12-01T14:00:18Z",
   "last_updated": "2026-12-02T13:11:42Z",
   "pulse": [
@@ -7212,7 +7380,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.898887,
+  "score": 0.896604,
   "first_seen": "2026-12-02T15:27:49Z",
   "last_updated": "2026-12-02T15:27:49Z",
   "pulse": [
@@ -7246,7 +7414,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.891686,
+  "score": 0.88942,
   "first_seen": "2026-12-02T16:46:31Z",
   "last_updated": "2026-12-02T16:46:31Z",
   "pulse": [
@@ -7283,9 +7451,52 @@
    "open-source",
    "chips"
   ],
-  "score": 0.888166,
+  "score": 0.88591,
   "first_seen": "2026-12-02T01:21:57Z",
   "last_updated": "2026-12-02T18:40:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
+  "article_ids": [
+   "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
+   "52c9650a4fa6b35049c349cfda62691fda10aab5",
+   "e8837669f6308ee352892e5c96c36e61bd338174",
+   "6b77c14ad70112c06b945196d5755fea61da35f8",
+   "f7aa4608a5ab660408d02f82b1cee746af238e40",
+   "124d70343ba1a91d9f05b8e3cc245c8a187ae547",
+   "966753384e1a1bb3b03ccf6f186fbc6d528fc4be"
+  ],
+  "lead_article_id": "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
+  "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
+  "headline": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
+  "rewritten": false,
+  "description": "iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings. more…",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "Mashable"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 0.881136,
+  "first_seen": "2026-12-01T14:53:29Z",
+  "last_updated": "2026-12-02T17:07:19Z",
   "pulse": [
    0,
    0,
@@ -7317,7 +7528,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.875703,
+  "score": 0.873478,
   "first_seen": "2026-12-02T20:54:10Z",
   "last_updated": "2026-12-02T20:54:10Z",
   "pulse": [
@@ -7356,7 +7567,7 @@
    "gaming",
    "microsoft"
   ],
-  "score": 0.873988,
+  "score": 0.871767,
   "first_seen": "2026-12-01T18:00:32Z",
   "last_updated": "2026-12-02T16:38:23Z",
   "pulse": [
@@ -7390,7 +7601,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.873966,
+  "score": 0.871746,
   "first_seen": "2026-12-02T20:53:15Z",
   "last_updated": "2026-12-02T20:53:15Z",
   "pulse": [
@@ -7426,7 +7637,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.870233,
+  "score": 0.868022,
   "first_seen": "2026-12-02T10:46:00Z",
   "last_updated": "2026-12-02T17:18:56Z",
   "pulse": [
@@ -7462,7 +7673,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.86292,
+  "score": 0.860727,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T16:50:18Z",
   "pulse": [
@@ -7498,7 +7709,7 @@
    "apple",
    "social"
   ],
-  "score": 0.861125,
+  "score": 0.858937,
   "first_seen": "2026-12-02T20:46:25Z",
   "last_updated": "2026-12-02T20:46:25Z",
   "pulse": [
@@ -7541,238 +7752,13 @@
    "apple",
    "security"
   ],
-  "score": 0.850102,
+  "score": 0.847942,
   "first_seen": "2026-12-01T11:29:40Z",
   "last_updated": "2026-12-02T17:12:51Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0a209611f4bf5e69587c051e2d1888a6bf73320f",
-  "article_ids": [
-   "0a209611f4bf5e69587c051e2d1888a6bf73320f",
-   "1e0679be1f7b35f694c3f2a165093a2e77311d5e",
-   "32f300015a9033fe94b3f5049fde5652f42146a6",
-   "95d4832835d95aa8d8c719344e5c1712f2d06927",
-   "bc8abd7e88201a594c8ac246c07e5869fb66104f"
-  ],
-  "lead_article_id": "1e0679be1f7b35f694c3f2a165093a2e77311d5e",
-  "url": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit",
-  "source_name": "ZDNET",
-  "first_reported_by": "Google",
-  "original_headline": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
-  "headline": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
-  "rewritten": false,
-  "description": "Open-weight AI that advances science may land better in a rough PR environment for Big Tech.",
-  "outlets": [
-   "ZDNET",
-   "Google",
-   "Google DeepMind",
-   "The Decoder",
-   "MarkTechPost"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "google",
-   "ai",
-   "science"
-  ],
-  "score": 0.8497,
-  "first_seen": "2026-12-01T17:00:00Z",
-  "last_updated": "2026-12-02T12:59:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "822aaa45987b46faf2affc0c027646eee9f0f539",
-  "article_ids": [
-   "822aaa45987b46faf2affc0c027646eee9f0f539"
-  ],
-  "lead_article_id": "822aaa45987b46faf2affc0c027646eee9f0f539",
-  "url": "https://www.theguardian.com/games/2026/dec/02/pushing-buttons-nintendo-wii-revolutionise-gaming",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "The one simple idea that helped the Nintendo Wii revolutionise gaming",
-  "headline": "The one simple idea that helped the Nintendo Wii revolutionise gaming",
-  "rewritten": false,
-  "description": "From motion-controlled tennis and virtual surgery to bizarre party games and a new generation of players, Nintendo’s console changed not only how we played but who felt welcome to join in Twenty years ago, I attended my…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.847335,
-  "first_seen": "2026-12-02T15:00:33Z",
-  "last_updated": "2026-12-02T15:00:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "39e5c7060ea29b195ef96fc8d4765384c179c085",
-  "article_ids": [
-   "39e5c7060ea29b195ef96fc8d4765384c179c085",
-   "65cd748623f5bf5aca2c8a4f48775e3f71f27315",
-   "3ea6da1d7b3f865360a8030d45aff08afe5c6248"
-  ],
-  "lead_article_id": "39e5c7060ea29b195ef96fc8d4765384c179c085",
-  "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-  "headline": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-  "rewritten": false,
-  "description": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.",
-  "outlets": [
-   "BleepingComputer",
-   "Neowin",
-   "PCWorld"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "microsoft",
-   "security"
-  ],
-  "score": 0.846647,
-  "first_seen": "2026-12-01T20:35:25Z",
-  "last_updated": "2026-12-02T14:58:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "815e8581e9efb5b67156ba3d6dd1415e1a5a2dd8",
-  "article_ids": [
-   "815e8581e9efb5b67156ba3d6dd1415e1a5a2dd8"
-  ],
-  "lead_article_id": "815e8581e9efb5b67156ba3d6dd1415e1a5a2dd8",
-  "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
-  "source_name": "The Decoder",
-  "first_reported_by": "The Decoder",
-  "original_headline": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-  "headline": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-  "rewritten": false,
-  "description": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon.",
-  "outlets": [
-   "The Decoder"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 0.845232,
-  "first_seen": "2026-12-02T20:37:49Z",
-  "last_updated": "2026-12-02T20:37:49Z",
-  "pulse": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a958ce2ff2fb0d9971e1e56e0c65396bf96a80b3",
-  "article_ids": [
-   "a958ce2ff2fb0d9971e1e56e0c65396bf96a80b3",
-   "e2f70b3119d633d5a653a1ddb3877ebb54e8d019",
-   "4f2df5b03bc741d4999ff08ad3be90043a838fc8"
-  ],
-  "lead_article_id": "a958ce2ff2fb0d9971e1e56e0c65396bf96a80b3",
-  "url": "https://www.macrumors.com/2026/12/02/apple-oled-ipad-air-supply-race-heats-up",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "Apple's OLED iPad Air Supply Race Heats Up as BOE Starts Production",
-  "headline": "Apple's OLED iPad Air Supply Race Heats Up as BOE Starts Production",
-  "rewritten": false,
-  "description": "Apple is preparing an OLED display upgrade for its next iPad Air models, according to reports, and one supplier is so eager to win the company's business that it has started panel production before Apple has even signed…",
-  "outlets": [
-   "9to5Mac",
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.840888,
-  "first_seen": "2026-12-02T11:17:43Z",
-  "last_updated": "2026-12-02T14:08:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1c2a090dc9e18099b1039ca518bbd6b8abedd053",
-  "article_ids": [
-   "1c2a090dc9e18099b1039ca518bbd6b8abedd053"
-  ],
-  "lead_article_id": "1c2a090dc9e18099b1039ca518bbd6b8abedd053",
-  "url": "https://www.neowin.net/news/new-upgrades-are-coming-to-facebook-dating-and-they-are-still-completely-free",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "New upgrades are coming to Facebook Dating, and they are still completely free",
-  "headline": "New upgrades are coming to Facebook Dating, and they are still completely free",
-  "rewritten": false,
-  "description": "Meta's latest update to Facebook Dating introduces new ways to connect your accounts and find better matches.",
-  "outlets": [
-   "Neowin"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "social"
-  ],
-  "score": 0.83468,
-  "first_seen": "2026-12-02T20:32:01Z",
-  "last_updated": "2026-12-02T20:32:01Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
