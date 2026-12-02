@@ -12,6 +12,19 @@ it is what the next Claude session starts from.
 - Rewrite stage is ready but **inactive until the owner adds the `ANTHROPIC_API_KEY` repo secret**
   (default model `claude-haiku-5-5`, est. ~$0.05–0.15/day).
 
+## Next steps
+1. ✅ Site is live: first CI run succeeded 2026-12-03 (build 1m35s, deploy 11s) →
+   https://farrooss.github.io/tomotiki/. Check `gh run list` for failures each session.
+2. Fix noisy topics (known issue 1).
+3. Owner adds the `ANTHROPIC_API_KEY` repo secret to turn on headline rewriting (Haiku 5.5).
+4. Tune clustering on a few days of real data; consider entity-based saga merging (known issue 2).
+5. Bump GitHub Actions that target deprecated Node 20 (cache@v4, configure-pages@v5,
+   setup-uv@v6, deploy-pages@v4) when newer majors exist.
+6. Domain tomotiki.com: buy, add `static/CNAME`, point DNS at GitHub Pages, set repo
+   variable `TOMOTIKI_BASE_URL`.
+7. Later: multi-section refactor (tech becomes one section; niche sections) — see
+   ARCHITECTURE "Future: multiple sections".
+
 ## Known issues / ideas (pick from here)
 1. **Topics are noisy**: articles inherit their *source's* default topics (e.g. a Warren Buffett story
    tagged "Apple", Spotify tagged "Google"). Fix: per-article topic detection (keyword/entity rules
