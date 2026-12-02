@@ -250,7 +250,12 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
     by_score = ranked(stories)
     by_time = newest(stories)
     topics = topic_slugs(stories)
+    # cache-busting: browsers may keep style.css for a while (GitHub Pages: 10 min), so the link
+    # carries a short hash of the file; it changes whenever the CSS changes.
+    asset_v = {name: hashlib.sha1((STATIC / name).read_bytes()).hexdigest()[:8]
+               for name in ("style.css", "favicon.svg") if (STATIC / name).exists()}
     common = {
+        "asset_v": asset_v,
         "now": now,
         "base_url": base_url,
         "stats": stats(articles, now),
