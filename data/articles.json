@@ -1,5 +1,19 @@
 [
  {
+  "id": "e9bc9b201bd63ac8426c11d494972817a54b75b1",
+  "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling",
+  "title": "Instagram Cracking Down on Unlabeled Realistic AI Content",
+  "summary": "Instagram today said it is making unlabeled realistic AI content ineligible to appear in recommendations on the social network. Creators who do not label AI posts will see a notice that their content's reach has been limited. To be eligible for recommendations, creators can self-disclose that their content was made with AI or request a review if a mistake was made. Creators who repeatedly share unlabeled AI content may also see their profiles become ineligible for recommendation. Instagram does not penalize properly labeled AI content. Instagram previously required an AI label for realistic…",
+  "source_id": "macrumors",
+  "source_name": "MacRumors",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T22:12:02Z",
+  "fetched": "2026-12-02T22:13:30.038441Z"
+ },
+ {
   "id": "820cd4ee49f54da3f752be146fe0663db89d92d8",
   "url": "https://www.theinformation.com/briefings/salesforce-projects-slowing-revenue-growth-sinking-shares",
   "title": "Salesforce Projects Slowing Revenue Growth, Sinking Its Shares",
@@ -12,6 +26,48 @@
   ],
   "published": "2026-12-02T22:08:29Z",
   "fetched": "2026-12-02T22:11:44.463996Z"
+ },
+ {
+  "id": "3efc15d762f99fd6d438fcae792c8c8d7956d24b",
+  "url": "https://www.neowin.net/news/you-may-never-download-drivers-from-windows-update-directly-again-thanks-to-unigetui",
+  "title": "You may never download drivers from Windows Update directly again thanks to UniGetUI",
+  "summary": "UniGetUI makes managing Windows 11 app downloads easier than ever, and now it brings driver updates into the mix too.",
+  "source_id": "neowin",
+  "source_name": "Neowin",
+  "source_weight": 1.0,
+  "topics": [
+   "microsoft"
+  ],
+  "published": "2026-12-02T22:08:01Z",
+  "fetched": "2026-12-02T22:13:30.038441Z"
+ },
+ {
+  "id": "ac4c19e7d5e53f4c2cc8b3257f6bcfee97d49ebb",
+  "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126",
+  "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+  "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between…",
+  "source_id": "nasaspaceflight",
+  "source_name": "NASASpaceflight",
+  "source_weight": 1.0,
+  "topics": [
+   "space"
+  ],
+  "published": "2026-12-02T22:06:02Z",
+  "fetched": "2026-12-02T22:13:30.038441Z"
+ },
+ {
+  "id": "7f2d5a94a3d5dde111b69d60d16680d763439947",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3FrMElIeTlUVlFEWDVPVmJ1TGVmZmpGVDFzeEs3NmFvbkdhNUE5VzRrVHZCanNZbXZEZ1FuZjJISWs3WDNGb0k3MFNnb2dfM0prTlRyNWREVGkzMnBxRkxtOXNTQlduRHpfMWk1c1N3akZuai1qMm9yNE1iNnNlWVlna0RxS0VkYkxnbWtObmdHZ0VNQkN3",
+  "title": "Why Vanguard and Envestnet are buying advisor tech",
+  "summary": "",
+  "source_id": "axios",
+  "source_name": "Axios",
+  "source_weight": 2.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T22:05:54Z",
+  "fetched": "2026-12-02T22:13:30.038441Z"
  },
  {
   "id": "105c841af5f7fb130c6f61f33ebf55f699e06dd8",
@@ -503,6 +559,20 @@
   ],
   "published": "2026-12-02T21:31:51Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
+ },
+ {
+  "id": "f28916429524b6ca8f481c468ff398a828bd727c",
+  "url": "https://www.techdirt.com/2026/12/02/cbs-news-both-sides-the-usaid-files-narrative-leads-with-the-lie-buries-the-debunk",
+  "title": "CBS News Both-Sides The USAID Files Narrative, Leads With The Lie, Buries The Debunk",
+  "summary": "For many years we’ve called out the ridiculousness of mainstream “view from nowhere” reporting (a term coined by long-term media critic Jay Rosen). It was almost a decade ago that we pointed out that if you’re a journalist who thinks that calling out lies for being lies shows “bias” then you’re not really a journalist.",
+  "source_id": "techdirt",
+  "source_name": "Techdirt",
+  "source_weight": 1.0,
+  "topics": [
+   "policy"
+  ],
+  "published": "2026-12-02T21:31:51Z",
+  "fetched": "2026-12-02T22:13:30.038441Z"
  },
  {
   "id": "d69b557088622a8252bcad1c32a471dfeb3a540b",
@@ -25145,18 +25215,6 @@
    "google"
   ],
   "published": "2026-11-30T22:15:00Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "674a160b6ee3bd4c655d8509834e501dc7741ac4",
-  "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-  "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-  "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
-  "source_id": "nyt",
-  "source_name": "The New York Times",
-  "source_weight": 3.0,
-  "topics": [],
-  "published": "2026-11-30T22:12:39Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
  }
 ]

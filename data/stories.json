@@ -49,7 +49,7 @@
   "topics": [
    "chips"
   ],
-  "score": 9.127579,
+  "score": 9.109879,
   "first_seen": "2026-12-01T19:01:00Z",
   "last_updated": "2026-12-02T22:00:00Z",
   "pulse": [
@@ -110,7 +110,7 @@
   "topics": [
    "ai"
   ],
-  "score": 8.746371,
+  "score": 8.72941,
   "first_seen": "2026-12-02T00:00:00Z",
   "last_updated": "2026-12-02T20:31:02Z",
   "pulse": [
@@ -161,13 +161,13 @@
    "ai",
    "google"
   ],
-  "score": 7.956606,
+  "score": 7.941177,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-02T22:05:02Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -218,7 +218,7 @@
   "topics": [
    "google"
   ],
-  "score": 7.095319,
+  "score": 7.08156,
   "first_seen": "2026-12-02T12:16:35Z",
   "last_updated": "2026-12-02T20:53:33Z",
   "pulse": [
@@ -264,7 +264,7 @@
   "topics": [
    "chips"
   ],
-  "score": 6.643609,
+  "score": 6.630725,
   "first_seen": "2026-12-02T16:04:19Z",
   "last_updated": "2026-12-02T21:04:02Z",
   "pulse": [
@@ -311,7 +311,7 @@
    "business",
    "gaming"
   ],
-  "score": 6.460885,
+  "score": 6.448356,
   "first_seen": "2026-12-02T17:29:32Z",
   "last_updated": "2026-12-02T21:10:53Z",
   "pulse": [
@@ -323,6 +323,51 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "2a221b38c039f90eda70d8fe638f6fcc6aa79be6",
+  "article_ids": [
+   "2a221b38c039f90eda70d8fe638f6fcc6aa79be6",
+   "36a210309c4fd0a353049b9167b016199b4729e7",
+   "d34106b09ab5a0bd364ffefae725571bc5fa7707",
+   "a78c0685e5670a01cf92f7df5914790ddba21664",
+   "1684a47956eebab9b13fff56237d077b68769df9",
+   "e9bc9b201bd63ac8426c11d494972817a54b75b1"
+  ],
+  "lead_article_id": "2a221b38c039f90eda70d8fe638f6fcc6aa79be6",
+  "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+  "headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+  "rewritten": false,
+  "description": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
+  "outlets": [
+   "Engadget",
+   "TechCrunch",
+   "The Verge",
+   "MacRumors",
+   "Mashable",
+   "Thurrott"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "social",
+   "ai"
+  ],
+  "score": 5.097861,
+  "first_seen": "2026-12-02T16:00:00Z",
+  "last_updated": "2026-12-02T22:12:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -358,7 +403,7 @@
    "policy",
    "security"
   ],
-  "score": 5.045988,
+  "score": 5.036202,
   "first_seen": "2026-12-02T11:27:31Z",
   "last_updated": "2026-12-02T21:01:18Z",
   "pulse": [
@@ -404,7 +449,7 @@
   "topics": [
    "ev"
   ],
-  "score": 4.944783,
+  "score": 4.935195,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T19:09:03Z",
   "pulse": [
@@ -465,11 +510,11 @@
    "ai",
    "open-source"
   ],
-  "score": 4.316052,
+  "score": 4.307682,
   "first_seen": "2026-12-01T17:35:16Z",
   "last_updated": "2026-12-02T20:13:51Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -509,7 +554,7 @@
    "ai",
    "security"
   ],
-  "score": 4.151045,
+  "score": 4.142995,
   "first_seen": "2026-12-02T14:18:23Z",
   "last_updated": "2026-12-02T21:19:02Z",
   "pulse": [
@@ -518,49 +563,6 @@
    0,
    0,
    1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2a221b38c039f90eda70d8fe638f6fcc6aa79be6",
-  "article_ids": [
-   "2a221b38c039f90eda70d8fe638f6fcc6aa79be6",
-   "36a210309c4fd0a353049b9167b016199b4729e7",
-   "d34106b09ab5a0bd364ffefae725571bc5fa7707",
-   "a78c0685e5670a01cf92f7df5914790ddba21664",
-   "1684a47956eebab9b13fff56237d077b68769df9"
-  ],
-  "lead_article_id": "2a221b38c039f90eda70d8fe638f6fcc6aa79be6",
-  "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
-  "headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
-  "rewritten": false,
-  "description": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
-  "outlets": [
-   "Engadget",
-   "TechCrunch",
-   "The Verge",
-   "Mashable",
-   "Thurrott"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "social",
-   "ai"
-  ],
-  "score": 4.107587,
-  "first_seen": "2026-12-02T16:00:00Z",
-  "last_updated": "2026-12-02T19:50:32Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
@@ -594,7 +596,7 @@
   "topics": [
    "policy"
   ],
-  "score": 4.08333,
+  "score": 4.075412,
   "first_seen": "2026-12-02T07:13:47Z",
   "last_updated": "2026-12-02T20:38:48Z",
   "pulse": [
@@ -635,7 +637,7 @@
    "business",
    "security"
   ],
-  "score": 4.042677,
+  "score": 4.034837,
   "first_seen": "2026-12-02T18:32:28Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -677,7 +679,7 @@
    "ai",
    "science"
   ],
-  "score": 3.978826,
+  "score": 3.97111,
   "first_seen": "2026-12-02T15:01:42Z",
   "last_updated": "2026-12-02T21:42:03Z",
   "pulse": [
@@ -686,8 +688,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -718,14 +720,14 @@
    "apple",
    "mobile"
   ],
-  "score": 3.974545,
+  "score": 3.966838,
   "first_seen": "2026-12-02T20:23:59Z",
   "last_updated": "2026-12-02T21:06:51Z",
   "pulse": [
    1,
    0,
-   0,
-   3,
+   1,
+   2,
    0,
    0,
    0,
@@ -760,7 +762,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 3.875806,
+  "score": 3.86829,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T20:45:27Z",
   "pulse": [
@@ -801,7 +803,7 @@
    "security",
    "ai"
   ],
-  "score": 3.824729,
+  "score": 3.817312,
   "first_seen": "2026-12-02T18:42:00Z",
   "last_updated": "2026-12-02T21:28:43Z",
   "pulse": [
@@ -809,8 +811,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -848,7 +850,7 @@
    "ai",
    "security"
   ],
-  "score": 3.638478,
+  "score": 3.631422,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:06:21Z",
   "pulse": [
@@ -904,7 +906,7 @@
    "business",
    "apple"
   ],
-  "score": 3.592956,
+  "score": 3.585988,
   "first_seen": "2026-12-01T23:28:30Z",
   "last_updated": "2026-12-02T20:20:00Z",
   "pulse": [
@@ -945,7 +947,7 @@
    "ai",
    "policy"
   ],
-  "score": 3.553777,
+  "score": 3.546886,
   "first_seen": "2026-12-02T10:41:48Z",
   "last_updated": "2026-12-02T20:46:53Z",
   "pulse": [
@@ -985,7 +987,7 @@
    "cloud",
    "ai"
   ],
-  "score": 3.485532,
+  "score": 3.478772,
   "first_seen": "2026-12-02T21:25:12Z",
   "last_updated": "2026-12-02T21:53:31Z",
   "pulse": [
@@ -1028,7 +1030,7 @@
    "apple",
    "business"
   ],
-  "score": 3.465872,
+  "score": 3.459151,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T19:55:12Z",
   "pulse": [
@@ -1066,15 +1068,15 @@
   "topics": [
    "business"
   ],
-  "score": 3.450287,
+  "score": 3.443596,
   "first_seen": "2026-12-02T21:04:24Z",
   "last_updated": "2026-12-02T22:08:29Z",
   "pulse": [
    0,
    0,
    0,
-   1,
-   1,
+   2,
+   0,
    0,
    0,
    1
@@ -1114,7 +1116,7 @@
    "ai",
    "space"
   ],
-  "score": 3.366128,
+  "score": 3.3596,
   "first_seen": "2026-12-01T18:00:22Z",
   "last_updated": "2026-12-02T21:02:35Z",
   "pulse": [
@@ -1157,7 +1159,7 @@
    "apple",
    "business"
   ],
-  "score": 3.357556,
+  "score": 3.351045,
   "first_seen": "2026-12-02T12:01:59Z",
   "last_updated": "2026-12-02T19:01:02Z",
   "pulse": [
@@ -1199,7 +1201,7 @@
    "cloud",
    "google"
   ],
-  "score": 3.181005,
+  "score": 3.174837,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:41:14Z",
   "pulse": [
@@ -1240,7 +1242,7 @@
    "chips",
    "policy"
   ],
-  "score": 3.129873,
+  "score": 3.123804,
   "first_seen": "2026-12-01T14:14:15Z",
   "last_updated": "2026-12-02T22:00:00Z",
   "pulse": [
@@ -1283,7 +1285,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 3.115892,
+  "score": 3.10985,
   "first_seen": "2026-12-01T21:59:02Z",
   "last_updated": "2026-12-02T20:50:16Z",
   "pulse": [
@@ -1321,7 +1323,7 @@
   "topics": [
    "business"
   ],
-  "score": 3.089837,
+  "score": 3.083845,
   "first_seen": "2026-12-02T19:33:33Z",
   "last_updated": "2026-12-02T21:54:21Z",
   "pulse": [
@@ -1330,8 +1332,8 @@
    0,
    0,
    0,
-   0,
-   2,
+   1,
+   1,
    0
   ]
  },
@@ -1362,15 +1364,15 @@
    "gaming",
    "business"
   ],
-  "score": 3.072746,
+  "score": 3.066788,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T21:13:12Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -1410,7 +1412,7 @@
    "chips",
    "ai"
   ],
-  "score": 3.056711,
+  "score": 3.050783,
   "first_seen": "2026-12-01T10:00:54Z",
   "last_updated": "2026-12-02T19:15:50Z",
   "pulse": [
@@ -1450,7 +1452,7 @@
    "chips",
    "policy"
   ],
-  "score": 3.047914,
+  "score": 3.042004,
   "first_seen": "2026-12-02T16:43:17Z",
   "last_updated": "2026-12-02T20:21:38Z",
   "pulse": [
@@ -1492,14 +1494,14 @@
    "google",
    "mobile"
   ],
-  "score": 2.989475,
+  "score": 2.983678,
   "first_seen": "2026-12-02T09:26:17Z",
   "last_updated": "2026-12-02T20:57:23Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1533,7 +1535,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.949185,
+  "score": 2.943466,
   "first_seen": "2026-12-02T15:55:56Z",
   "last_updated": "2026-12-02T17:52:30Z",
   "pulse": [
@@ -1571,14 +1573,14 @@
   "topics": [
    "policy"
   ],
-  "score": 2.720049,
+  "score": 2.714775,
   "first_seen": "2026-12-02T18:23:13Z",
   "last_updated": "2026-12-02T20:58:16Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1610,7 +1612,7 @@
    "open-source",
    "business"
   ],
-  "score": 2.695168,
+  "score": 2.689941,
   "first_seen": "2026-12-02T17:42:27Z",
   "last_updated": "2026-12-02T19:10:51Z",
   "pulse": [
@@ -1650,7 +1652,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.617983,
+  "score": 2.612906,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
@@ -1688,11 +1690,11 @@
   "topics": [
    "ai"
   ],
-  "score": 2.602122,
+  "score": 2.597076,
   "first_seen": "2026-12-02T18:34:33Z",
   "last_updated": "2026-12-02T20:20:53Z",
   "pulse": [
-   2,
+   1,
    0,
    0,
    0,
@@ -1733,7 +1735,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.596907,
+  "score": 2.591871,
   "first_seen": "2026-12-01T10:00:00Z",
   "last_updated": "2026-12-02T19:38:13Z",
   "pulse": [
@@ -1775,7 +1777,7 @@
    "google",
    "apple"
   ],
-  "score": 2.583971,
+  "score": 2.578961,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:23:34Z",
   "pulse": [
@@ -1819,51 +1821,9 @@
    "social",
    "mobile"
   ],
-  "score": 2.485438,
+  "score": 2.480618,
   "first_seen": "2026-12-01T19:11:39Z",
   "last_updated": "2026-12-02T16:16:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "85c3913a927451dc72ae54b4b36f0ebc2e3c21d3",
-  "article_ids": [
-   "85c3913a927451dc72ae54b4b36f0ebc2e3c21d3",
-   "035b6d1b0c620cac98e1b84d5cd716cce6b59d81",
-   "67fb4d2368320760d156ed13943776f6ca1f9063",
-   "b38c294d7c3d6b2b01531e837a2faccdad64659f",
-   "97b86269485978ce0fbb6d38b3ed27a3dc196c5d"
-  ],
-  "lead_article_id": "035b6d1b0c620cac98e1b84d5cd716cce6b59d81",
-  "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "Help Net Security",
-  "original_headline": "FBI warns of scammers impersonating European venture capitalists",
-  "headline": "FBI warns of scammers impersonating European venture capitalists",
-  "rewritten": false,
-  "description": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.",
-  "outlets": [
-   "BleepingComputer",
-   "Decrypt",
-   "Neowin",
-   "The Block",
-   "Help Net Security"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "crypto"
-  ],
-  "score": 2.44064,
-  "first_seen": "2026-12-02T09:56:51Z",
-  "last_updated": "2026-12-02T14:55:14Z",
   "pulse": [
    0,
    0,
@@ -1905,9 +1865,51 @@
    "apple",
    "mobile"
   ],
-  "score": 2.438514,
+  "score": 2.433786,
   "first_seen": "2026-12-01T13:22:31Z",
   "last_updated": "2026-12-02T17:35:50Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "85c3913a927451dc72ae54b4b36f0ebc2e3c21d3",
+  "article_ids": [
+   "85c3913a927451dc72ae54b4b36f0ebc2e3c21d3",
+   "035b6d1b0c620cac98e1b84d5cd716cce6b59d81",
+   "67fb4d2368320760d156ed13943776f6ca1f9063",
+   "b38c294d7c3d6b2b01531e837a2faccdad64659f",
+   "97b86269485978ce0fbb6d38b3ed27a3dc196c5d"
+  ],
+  "lead_article_id": "035b6d1b0c620cac98e1b84d5cd716cce6b59d81",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "FBI warns of scammers impersonating European venture capitalists",
+  "headline": "FBI warns of scammers impersonating European venture capitalists",
+  "rewritten": false,
+  "description": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.",
+  "outlets": [
+   "BleepingComputer",
+   "Decrypt",
+   "Neowin",
+   "The Block",
+   "Help Net Security"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "crypto"
+  ],
+  "score": 2.426469,
+  "first_seen": "2026-12-02T09:56:51Z",
+  "last_updated": "2026-12-02T14:55:14Z",
   "pulse": [
    0,
    0,
@@ -1946,7 +1948,7 @@
    "ai",
    "apple"
   ],
-  "score": 2.332208,
+  "score": 2.327685,
   "first_seen": "2026-12-01T14:00:00Z",
   "last_updated": "2026-12-02T16:56:20Z",
   "pulse": [
@@ -1988,7 +1990,7 @@
    "google",
    "mobile"
   ],
-  "score": 2.331672,
+  "score": 2.32715,
   "first_seen": "2026-12-02T08:54:02Z",
   "last_updated": "2026-12-02T17:49:05Z",
   "pulse": [
@@ -2030,14 +2032,14 @@
   "topics": [
    "ai"
   ],
-  "score": 2.325129,
+  "score": 2.32062,
   "first_seen": "2026-12-01T16:17:11Z",
   "last_updated": "2026-12-02T20:58:44Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2068,7 +2070,7 @@
    "security",
    "business"
   ],
-  "score": 2.311406,
+  "score": 2.306924,
   "first_seen": "2026-12-02T20:01:10Z",
   "last_updated": "2026-12-02T21:15:23Z",
   "pulse": [
@@ -2110,7 +2112,7 @@
    "ev",
    "policy"
   ],
-  "score": 2.293258,
+  "score": 2.288811,
   "first_seen": "2026-12-02T07:00:00Z",
   "last_updated": "2026-12-02T18:56:40Z",
   "pulse": [
@@ -2152,7 +2154,7 @@
    "microsoft",
    "security"
   ],
-  "score": 2.241436,
+  "score": 2.23709,
   "first_seen": "2026-12-01T20:35:25Z",
   "last_updated": "2026-12-02T22:05:00Z",
   "pulse": [
@@ -2190,7 +2192,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.187322,
+  "score": 2.18308,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:30:13Z",
   "pulse": [
@@ -2229,7 +2231,7 @@
    "open-source",
    "gaming"
   ],
-  "score": 2.151164,
+  "score": 2.146993,
   "first_seen": "2026-12-02T15:22:20Z",
   "last_updated": "2026-12-02T17:43:31Z",
   "pulse": [
@@ -2240,6 +2242,44 @@
    0,
    0,
    0,
+   0
+  ]
+ },
+ {
+  "id": "428951bcce4412fc526f5abc9e5db752563d7877",
+  "article_ids": [
+   "428951bcce4412fc526f5abc9e5db752563d7877",
+   "816064584adfec0859cef5948590f43349e24814"
+  ],
+  "lead_article_id": "428951bcce4412fc526f5abc9e5db752563d7877",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions, Bad Timing",
+  "headline": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions, Bad Timing",
+  "rewritten": false,
+  "description": "The company behind ‘Grand Theft Auto VI’ voted overwhelmingly against union recognition amid a range of contentious arguments",
+  "outlets": [
+   "Bloomberg",
+   "Kotaku"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "gaming",
+   "social"
+  ],
+  "score": 2.139131,
+  "first_seen": "2026-12-02T20:20:53Z",
+  "last_updated": "2026-12-02T21:45:33Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -2318,7 +2358,7 @@
    "chips",
    "policy"
   ],
-  "score": 2.147103,
+  "score": 2.134636,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-02T09:20:42Z",
   "pulse": [
@@ -2329,44 +2369,6 @@
    0,
    0,
    0,
-   0
-  ]
- },
- {
-  "id": "428951bcce4412fc526f5abc9e5db752563d7877",
-  "article_ids": [
-   "428951bcce4412fc526f5abc9e5db752563d7877",
-   "816064584adfec0859cef5948590f43349e24814"
-  ],
-  "lead_article_id": "428951bcce4412fc526f5abc9e5db752563d7877",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions, Bad Timing",
-  "headline": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions, Bad Timing",
-  "rewritten": false,
-  "description": "The company behind ‘Grand Theft Auto VI’ voted overwhelmingly against union recognition amid a range of contentious arguments",
-  "outlets": [
-   "Bloomberg",
-   "Kotaku"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "gaming",
-   "social"
-  ],
-  "score": 2.143287,
-  "first_seen": "2026-12-02T20:20:53Z",
-  "last_updated": "2026-12-02T21:45:33Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
    0
   ]
  },
@@ -2396,7 +2398,7 @@
    "policy",
    "crypto"
   ],
-  "score": 2.046991,
+  "score": 2.043021,
   "first_seen": "2026-12-02T07:03:17Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -2438,7 +2440,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 2.026745,
+  "score": 2.022815,
   "first_seen": "2026-12-01T11:50:50Z",
   "last_updated": "2026-12-02T19:37:24Z",
   "pulse": [
@@ -2483,7 +2485,7 @@
    "ai",
    "mobile"
   ],
-  "score": 2.005902,
+  "score": 2.002012,
   "first_seen": "2026-12-01T19:00:23Z",
   "last_updated": "2026-12-02T16:17:02Z",
   "pulse": [
@@ -2532,7 +2534,7 @@
    "cloud",
    "ai"
   ],
-  "score": 1.990807,
+  "score": 1.986946,
   "first_seen": "2026-12-01T16:30:00Z",
   "last_updated": "2026-12-02T21:57:31Z",
   "pulse": [
@@ -2542,8 +2544,8 @@
    0,
    0,
    0,
-   1,
-   1
+   2,
+   0
   ]
  },
  {
@@ -2570,7 +2572,7 @@
    "social",
    "chips"
   ],
-  "score": 1.958198,
+  "score": 1.954401,
   "first_seen": "2026-12-02T19:06:33Z",
   "last_updated": "2026-12-02T19:47:54Z",
   "pulse": [
@@ -2610,12 +2612,12 @@
    "google",
    "ev"
   ],
-  "score": 1.948706,
+  "score": 1.944928,
   "first_seen": "2026-12-01T18:41:56Z",
   "last_updated": "2026-12-02T20:27:22Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2647,7 +2649,7 @@
    "business",
    "policy"
   ],
-  "score": 1.933973,
+  "score": 1.930222,
   "first_seen": "2026-12-02T16:32:33Z",
   "last_updated": "2026-12-02T21:29:51Z",
   "pulse": [
@@ -2685,7 +2687,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.921239,
+  "score": 1.917513,
   "first_seen": "2026-12-02T20:36:04Z",
   "last_updated": "2026-12-02T21:06:22Z",
   "pulse": [
@@ -2722,7 +2724,7 @@
    "cloud",
    "policy"
   ],
-  "score": 1.916483,
+  "score": 1.912766,
   "first_seen": "2026-12-02T16:50:41Z",
   "last_updated": "2026-12-02T21:31:51Z",
   "pulse": [
@@ -2762,7 +2764,7 @@
    "space",
    "business"
   ],
-  "score": 1.906824,
+  "score": 1.903126,
   "first_seen": "2026-12-02T05:05:00Z",
   "last_updated": "2026-12-02T18:20:05Z",
   "pulse": [
@@ -2799,7 +2801,7 @@
    "space",
    "business"
   ],
-  "score": 1.882259,
+  "score": 1.878609,
   "first_seen": "2026-12-02T20:30:07Z",
   "last_updated": "2026-12-02T20:31:01Z",
   "pulse": [
@@ -2838,7 +2840,7 @@
    "crypto",
    "business"
   ],
-  "score": 1.869345,
+  "score": 1.86572,
   "first_seen": "2026-12-02T05:11:00Z",
   "last_updated": "2026-12-02T21:16:04Z",
   "pulse": [
@@ -2886,53 +2888,9 @@
    "cloud",
    "business"
   ],
-  "score": 1.849643,
+  "score": 1.838903,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-02T14:00:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bb317c492e21a3c410f29b340f8b6616810b959a",
-  "article_ids": [
-   "bb317c492e21a3c410f29b340f8b6616810b959a",
-   "c9a8ba1a9dad56e24204f707380761c4c075a93d",
-   "bdf082549d19157d99c350b72d6852d3c291e1ea",
-   "9bf3d96ba58b44e287cefdea23c658fa34843f28",
-   "363c3326ad5eb842ed90347391560a3c8cf45e21",
-   "9d3016999b26aa1d12babdad9cd6913d162aa949"
-  ],
-  "lead_article_id": "c9a8ba1a9dad56e24204f707380761c4c075a93d",
-  "url": "https://www.cnet.com/tech/services-and-software/disney-plus-hulu-plus-live-tv-unified-app",
-  "source_name": "CNET",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Disney Plus Adds Hulu Plus Live TV Access and Premium Add-On Channels",
-  "headline": "Disney Plus Adds Hulu Plus Live TV Access and Premium Add-On Channels",
-  "rewritten": false,
-  "description": "Subscribers will also be able to purchase Starz and Paramount Plus with Showtime in the app.",
-  "outlets": [
-   "CNET",
-   "9to5Mac",
-   "Android Authority",
-   "GSMArena",
-   "MacRumors",
-   "Thurrott"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "mobile"
-  ],
-  "score": 1.829693,
-  "first_seen": "2026-12-01T16:22:54Z",
-  "last_updated": "2026-12-02T15:35:10Z",
   "pulse": [
    0,
    0,
@@ -2969,7 +2927,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.829641,
+  "score": 1.826093,
   "first_seen": "2026-12-01T16:13:55Z",
   "last_updated": "2026-12-02T19:02:21Z",
   "pulse": [
@@ -3009,7 +2967,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.829407,
+  "score": 1.82586,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -3051,9 +3009,53 @@
    "business",
    "science"
   ],
-  "score": 1.828807,
+  "score": 1.825261,
   "first_seen": "2026-12-01T23:04:20Z",
   "last_updated": "2026-12-02T18:35:49Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bb317c492e21a3c410f29b340f8b6616810b959a",
+  "article_ids": [
+   "bb317c492e21a3c410f29b340f8b6616810b959a",
+   "c9a8ba1a9dad56e24204f707380761c4c075a93d",
+   "bdf082549d19157d99c350b72d6852d3c291e1ea",
+   "9bf3d96ba58b44e287cefdea23c658fa34843f28",
+   "363c3326ad5eb842ed90347391560a3c8cf45e21",
+   "9d3016999b26aa1d12babdad9cd6913d162aa949"
+  ],
+  "lead_article_id": "c9a8ba1a9dad56e24204f707380761c4c075a93d",
+  "url": "https://www.cnet.com/tech/services-and-software/disney-plus-hulu-plus-live-tv-unified-app",
+  "source_name": "CNET",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Disney Plus Adds Hulu Plus Live TV Access and Premium Add-On Channels",
+  "headline": "Disney Plus Adds Hulu Plus Live TV Access and Premium Add-On Channels",
+  "rewritten": false,
+  "description": "Subscribers will also be able to purchase Starz and Paramount Plus with Showtime in the app.",
+  "outlets": [
+   "CNET",
+   "9to5Mac",
+   "Android Authority",
+   "GSMArena",
+   "MacRumors",
+   "Thurrott"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.819069,
+  "first_seen": "2026-12-01T16:22:54Z",
+  "last_updated": "2026-12-02T15:35:10Z",
   "pulse": [
    0,
    0,
@@ -3090,7 +3092,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.821915,
+  "score": 1.818381,
   "first_seen": "2026-12-02T11:09:40Z",
   "last_updated": "2026-12-02T17:15:16Z",
   "pulse": [
@@ -3127,7 +3129,7 @@
    "security",
    "business"
   ],
-  "score": 1.787106,
+  "score": 1.783641,
   "first_seen": "2026-12-02T18:30:00Z",
   "last_updated": "2026-12-02T19:28:48Z",
   "pulse": [
@@ -3168,7 +3170,7 @@
    "ai",
    "google"
   ],
-  "score": 1.756518,
+  "score": 1.753112,
   "first_seen": "2026-12-01T16:49:00Z",
   "last_updated": "2026-12-02T18:58:37Z",
   "pulse": [
@@ -3209,11 +3211,48 @@
    "google",
    "mobile"
   ],
-  "score": 1.727342,
+  "score": 1.723992,
   "first_seen": "2026-12-01T19:00:16Z",
   "last_updated": "2026-12-02T17:00:02Z",
   "pulse": [
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6f2d070ccc93398cad759b1eb9cef39e66c90fab",
+  "article_ids": [
+   "7a18897d375d816eac83e85388fa24d3487632bc",
+   "6f2d070ccc93398cad759b1eb9cef39e66c90fab"
+  ],
+  "lead_article_id": "6f2d070ccc93398cad759b1eb9cef39e66c90fab",
+  "url": "https://www.theinformation.com/briefings/genesis-molecular-ai-expands-gilead-pact-worth-1-3-billion",
+  "source_name": "The Information",
+  "first_reported_by": "GeekWire",
+  "original_headline": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
+  "headline": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
+  "rewritten": false,
+  "description": "Genesis Molecular AI is expanding its ongoing partnership with the pharma company Gilead Sciences, in a further sign of the boom in efforts to use AI for drug discovery .",
+  "outlets": [
+   "The Information",
+   "GeekWire"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.656987,
+  "first_seen": "2026-12-02T13:00:00Z",
+  "last_updated": "2026-12-02T20:15:37Z",
+  "pulse": [
+   1,
    0,
    0,
    0,
@@ -3248,12 +3287,48 @@
    "social",
    "apple"
   ],
-  "score": 1.665255,
+  "score": 1.655586,
   "first_seen": "2026-12-02T11:51:17Z",
   "last_updated": "2026-12-02T14:54:41Z",
   "pulse": [
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "52d36030671d2966da90a41dfcd245c15de396bf",
+  "article_ids": [
+   "52d36030671d2966da90a41dfcd245c15de396bf",
+   "a586dd8507e0619725b611ccc7aa524dcb141553"
+  ],
+  "lead_article_id": "52d36030671d2966da90a41dfcd245c15de396bf",
+  "url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev",
+  "source_name": "Electrek",
+  "first_reported_by": "Electrek",
+  "original_headline": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+  "headline": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+  "rewritten": false,
+  "description": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US. more…",
+  "outlets": [
+   "Electrek",
+   "InsideEVs"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ev"
+  ],
+  "score": 1.655487,
+  "first_seen": "2026-12-02T17:15:35Z",
+  "last_updated": "2026-12-02T20:30:17Z",
+  "pulse": [
+   0,
+   1,
    0,
    0,
    0,
@@ -3297,85 +3372,12 @@
    "google",
    "mobile"
   ],
-  "score": 1.66478,
+  "score": 1.655114,
   "first_seen": "2026-12-01T14:00:10Z",
   "last_updated": "2026-12-02T15:02:02Z",
   "pulse": [
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6f2d070ccc93398cad759b1eb9cef39e66c90fab",
-  "article_ids": [
-   "7a18897d375d816eac83e85388fa24d3487632bc",
-   "6f2d070ccc93398cad759b1eb9cef39e66c90fab"
-  ],
-  "lead_article_id": "6f2d070ccc93398cad759b1eb9cef39e66c90fab",
-  "url": "https://www.theinformation.com/briefings/genesis-molecular-ai-expands-gilead-pact-worth-1-3-billion",
-  "source_name": "The Information",
-  "first_reported_by": "GeekWire",
-  "original_headline": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
-  "headline": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
-  "rewritten": false,
-  "description": "Genesis Molecular AI is expanding its ongoing partnership with the pharma company Gilead Sciences, in a further sign of the boom in efforts to use AI for drug discovery .",
-  "outlets": [
-   "The Information",
-   "GeekWire"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "score": 1.660207,
-  "first_seen": "2026-12-02T13:00:00Z",
-  "last_updated": "2026-12-02T20:15:37Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "52d36030671d2966da90a41dfcd245c15de396bf",
-  "article_ids": [
-   "52d36030671d2966da90a41dfcd245c15de396bf",
-   "a586dd8507e0619725b611ccc7aa524dcb141553"
-  ],
-  "lead_article_id": "52d36030671d2966da90a41dfcd245c15de396bf",
-  "url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev",
-  "source_name": "Electrek",
-  "first_reported_by": "Electrek",
-  "original_headline": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
-  "headline": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
-  "rewritten": false,
-  "description": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US. more…",
-  "outlets": [
-   "Electrek",
-   "InsideEVs"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ev"
-  ],
-  "score": 1.658704,
-  "first_seen": "2026-12-02T17:15:35Z",
-  "last_updated": "2026-12-02T20:30:17Z",
-  "pulse": [
-   0,
-   1,
    0,
    0,
    0,
@@ -3413,7 +3415,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.65457,
+  "score": 1.651362,
   "first_seen": "2026-12-01T15:01:23Z",
   "last_updated": "2026-12-02T19:03:34Z",
   "pulse": [
@@ -3451,7 +3453,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.649176,
+  "score": 1.645978,
   "first_seen": "2026-12-01T19:55:48Z",
   "last_updated": "2026-12-02T21:59:12Z",
   "pulse": [
@@ -3489,7 +3491,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.644758,
+  "score": 1.641569,
   "first_seen": "2026-12-01T10:03:57Z",
   "last_updated": "2026-12-02T21:22:00Z",
   "pulse": [
@@ -3525,7 +3527,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.644416,
+  "score": 1.641227,
   "first_seen": "2026-12-02T17:46:24Z",
   "last_updated": "2026-12-02T19:47:06Z",
   "pulse": [
@@ -3561,7 +3563,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.641821,
+  "score": 1.638637,
   "first_seen": "2026-12-02T16:30:35Z",
   "last_updated": "2026-12-02T20:47:19Z",
   "pulse": [
@@ -3571,6 +3573,43 @@
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
+  "article_ids": [
+   "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
+   "f28916429524b6ca8f481c468ff398a828bd727c"
+  ],
+  "lead_article_id": "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
+  "url": "https://appleinsider.com/articles/26/12/02/right-wing-think-tank-again-wrongly-wants-apple-news-punished-for-bias",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Right-wing think tank again wrongly wants Apple News punished for bias",
+  "headline": "Right-wing think tank again wrongly wants Apple News punished for bias",
+  "rewritten": false,
+  "description": "The FTC is again being pressured to investigate Apple News over a left-leaning bias, by a group who doesn't understand how the service works. Its own \"research\" methods are creating the issue they're complaining about.",
+  "outlets": [
+   "AppleInsider",
+   "Techdirt"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "policy"
+  ],
+  "score": 1.63597,
+  "first_seen": "2026-12-02T15:26:32Z",
+  "last_updated": "2026-12-02T21:31:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0
   ]
@@ -3599,7 +3638,7 @@
    "business",
    "cloud"
   ],
-  "score": 1.63817,
+  "score": 1.634994,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-02T16:34:02Z",
   "pulse": [
@@ -3642,7 +3681,7 @@
    "ai",
    "open-source"
   ],
-  "score": 1.637726,
+  "score": 1.63455,
   "first_seen": "2026-12-01T09:00:00Z",
   "last_updated": "2026-12-02T19:44:02Z",
   "pulse": [
@@ -3678,7 +3717,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.625177,
+  "score": 1.622026,
   "first_seen": "2026-12-02T14:36:32Z",
   "last_updated": "2026-12-02T21:50:56Z",
   "pulse": [
@@ -3720,7 +3759,7 @@
    "ai",
    "security"
   ],
-  "score": 1.621811,
+  "score": 1.618666,
   "first_seen": "2026-12-01T10:23:27Z",
   "last_updated": "2026-12-02T19:29:16Z",
   "pulse": [
@@ -3757,7 +3796,7 @@
    "business",
    "ai"
   ],
-  "score": 1.604172,
+  "score": 1.594858,
   "first_seen": "2026-12-02T14:54:11Z",
   "last_updated": "2026-12-02T15:56:00Z",
   "pulse": [
@@ -3793,7 +3832,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.590414,
+  "score": 1.58733,
   "first_seen": "2026-12-02T17:15:10Z",
   "last_updated": "2026-12-02T19:09:20Z",
   "pulse": [
@@ -3832,7 +3871,7 @@
    "business",
    "mobile"
   ],
-  "score": 1.574987,
+  "score": 1.571933,
   "first_seen": "2026-12-01T23:25:13Z",
   "last_updated": "2026-12-02T18:40:10Z",
   "pulse": [
@@ -3871,7 +3910,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.561887,
+  "score": 1.558858,
   "first_seen": "2026-12-01T16:45:00Z",
   "last_updated": "2026-12-02T16:57:00Z",
   "pulse": [
@@ -3909,7 +3948,7 @@
    "cloud",
    "google"
   ],
-  "score": 1.55182,
+  "score": 1.548811,
   "first_seen": "2026-12-02T11:00:00Z",
   "last_updated": "2026-12-02T22:00:10Z",
   "pulse": [
@@ -3948,7 +3987,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.536935,
+  "score": 1.528011,
   "first_seen": "2026-12-02T11:31:04Z",
   "last_updated": "2026-12-02T14:57:04Z",
   "pulse": [
@@ -3985,7 +4024,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.510158,
+  "score": 1.50723,
   "first_seen": "2026-12-02T15:06:04Z",
   "last_updated": "2026-12-02T16:53:30Z",
   "pulse": [
@@ -4027,7 +4066,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.490661,
+  "score": 1.482006,
   "first_seen": "2026-12-01T12:28:09Z",
   "last_updated": "2026-12-02T14:26:00Z",
   "pulse": [
@@ -4063,7 +4102,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.482349,
+  "score": 1.479475,
   "first_seen": "2026-12-02T13:10:16Z",
   "last_updated": "2026-12-02T17:20:01Z",
   "pulse": [
@@ -4100,7 +4139,7 @@
    "ai",
    "apple"
   ],
-  "score": 1.481944,
+  "score": 1.479071,
   "first_seen": "2026-12-02T17:00:05Z",
   "last_updated": "2026-12-02T17:00:48Z",
   "pulse": [
@@ -4137,7 +4176,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.481284,
+  "score": 1.478412,
   "first_seen": "2026-12-02T09:25:23Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -4173,7 +4212,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.468356,
+  "score": 1.465509,
   "first_seen": "2026-12-02T15:36:49Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -4209,7 +4248,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.461099,
+  "score": 1.458266,
   "first_seen": "2026-12-02T15:58:30Z",
   "last_updated": "2026-12-02T17:30:54Z",
   "pulse": [
@@ -4246,7 +4285,7 @@
    "cloud",
    "policy"
   ],
-  "score": 1.445556,
+  "score": 1.442753,
   "first_seen": "2026-12-02T13:33:13Z",
   "last_updated": "2026-12-02T19:09:00Z",
   "pulse": [
@@ -4283,7 +4322,7 @@
    "business",
    "gaming"
   ],
-  "score": 1.424107,
+  "score": 1.421345,
   "first_seen": "2026-12-02T10:29:50Z",
   "last_updated": "2026-12-02T20:40:00Z",
   "pulse": [
@@ -4317,7 +4356,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.422435,
+  "score": 1.419677,
   "first_seen": "2026-12-02T10:56:25Z",
   "last_updated": "2026-12-02T20:23:00Z",
   "pulse": [
@@ -4353,7 +4392,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.415641,
+  "score": 1.412896,
   "first_seen": "2026-12-02T07:10:00Z",
   "last_updated": "2026-12-02T20:52:30Z",
   "pulse": [
@@ -4390,7 +4429,7 @@
    "ai",
    "business"
   ],
-  "score": 1.410047,
+  "score": 1.407313,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:50:38Z",
   "pulse": [
@@ -4426,7 +4465,7 @@
   "topics": [
    "space"
   ],
-  "score": 1.409316,
+  "score": 1.406583,
   "first_seen": "2026-12-02T14:03:00Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -4465,7 +4504,7 @@
    "gaming",
    "microsoft"
   ],
-  "score": 1.404562,
+  "score": 1.401839,
   "first_seen": "2026-12-01T18:00:32Z",
   "last_updated": "2026-12-02T16:38:23Z",
   "pulse": [
@@ -4503,7 +4542,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.376149,
+  "score": 1.368158,
   "first_seen": "2026-12-02T11:17:43Z",
   "last_updated": "2026-12-02T14:08:41Z",
   "pulse": [
@@ -4541,7 +4580,7 @@
    "google",
    "policy"
   ],
-  "score": 1.374084,
+  "score": 1.366106,
   "first_seen": "2026-12-02T14:49:00Z",
   "last_updated": "2026-12-02T16:00:24Z",
   "pulse": [
@@ -4581,7 +4620,7 @@
    "science",
    "ai"
   ],
-  "score": 1.366411,
+  "score": 1.358478,
   "first_seen": "2026-12-01T10:00:02Z",
   "last_updated": "2026-12-02T15:56:16Z",
   "pulse": [
@@ -4617,7 +4656,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.356589,
+  "score": 1.353958,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T16:50:18Z",
   "pulse": [
@@ -4653,7 +4692,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.341442,
+  "score": 1.338841,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T16:28:38Z",
   "pulse": [
@@ -4690,7 +4729,7 @@
    "gaming",
    "business"
   ],
-  "score": 1.334412,
+  "score": 1.326664,
   "first_seen": "2026-12-02T14:30:40Z",
   "last_updated": "2026-12-02T16:07:30Z",
   "pulse": [
@@ -4728,7 +4767,7 @@
    "cloud",
    "security"
   ],
-  "score": 1.321566,
+  "score": 1.319003,
   "first_seen": "2026-12-02T06:22:12Z",
   "last_updated": "2026-12-02T19:30:57Z",
   "pulse": [
@@ -4764,7 +4803,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.308913,
+  "score": 1.306375,
   "first_seen": "2026-12-02T07:15:18Z",
   "last_updated": "2026-12-02T18:09:49Z",
   "pulse": [
@@ -4801,7 +4840,7 @@
    "ai",
    "chips"
   ],
-  "score": 1.306527,
+  "score": 1.303994,
   "first_seen": "2026-12-02T08:50:20Z",
   "last_updated": "2026-12-02T19:16:00Z",
   "pulse": [
@@ -4840,7 +4879,7 @@
    "policy",
    "crypto"
   ],
-  "score": 1.292037,
+  "score": 1.289532,
   "first_seen": "2026-12-01T20:32:43Z",
   "last_updated": "2026-12-02T18:36:03Z",
   "pulse": [
@@ -4876,7 +4915,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.288811,
+  "score": 1.286312,
   "first_seen": "2026-12-02T10:46:00Z",
   "last_updated": "2026-12-02T17:18:56Z",
   "pulse": [
@@ -4910,7 +4949,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.286267,
+  "score": 1.283773,
   "first_seen": "2026-12-02T22:00:49Z",
   "last_updated": "2026-12-02T22:00:49Z",
   "pulse": [
@@ -4946,7 +4985,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.273777,
+  "score": 1.266381,
   "first_seen": "2026-12-02T12:35:43Z",
   "last_updated": "2026-12-02T15:42:30Z",
   "pulse": [
@@ -4986,7 +5025,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.266146,
+  "score": 1.263691,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T20:03:35Z",
   "pulse": [
@@ -5024,46 +5063,9 @@
   "topics": [
    "google"
   ],
-  "score": 1.260647,
+  "score": 1.258202,
   "first_seen": "2026-12-01T18:40:17Z",
   "last_updated": "2026-12-02T17:38:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
-  "article_ids": [
-   "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
-   "4917fe7ddc901550c1db74208cbe9e2caaa3d179"
-  ],
-  "lead_article_id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
-  "url": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "God’s whispers, delivered by unicycle",
-  "headline": "God’s whispers, delivered by unicycle",
-  "rewritten": false,
-  "description": "AI is solving mathematical problems humans have not. Where does the community go from here?",
-  "outlets": [
-   "Financial Times",
-   "Fast Company"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 1.239015,
-  "first_seen": "2026-12-02T05:00:12Z",
-  "last_updated": "2026-12-02T16:11:00Z",
   "pulse": [
    0,
    0,
@@ -5096,7 +5098,7 @@
    "microsoft",
    "cloud"
   ],
-  "score": 1.23875,
+  "score": 1.236348,
   "first_seen": "2026-12-02T21:21:43Z",
   "last_updated": "2026-12-02T21:21:43Z",
   "pulse": [
@@ -5105,6 +5107,43 @@
    0,
    0,
    1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
+  "article_ids": [
+   "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
+   "4917fe7ddc901550c1db74208cbe9e2caaa3d179"
+  ],
+  "lead_article_id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
+  "url": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "God’s whispers, delivered by unicycle",
+  "headline": "God’s whispers, delivered by unicycle",
+  "rewritten": false,
+  "description": "AI is solving mathematical problems humans have not. Where does the community go from here?",
+  "outlets": [
+   "Financial Times",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "score": 1.231821,
+  "first_seen": "2026-12-02T05:00:12Z",
+  "last_updated": "2026-12-02T16:11:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -5130,7 +5169,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.230094,
+  "score": 1.227709,
   "first_seen": "2026-12-02T21:14:26Z",
   "last_updated": "2026-12-02T21:14:26Z",
   "pulse": [
@@ -5166,7 +5205,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.227899,
+  "score": 1.225518,
   "first_seen": "2026-12-02T09:45:00Z",
   "last_updated": "2026-12-02T17:00:00Z",
   "pulse": [
@@ -5204,7 +5243,7 @@
    "business",
    "open-source"
   ],
-  "score": 1.216448,
+  "score": 1.214089,
   "first_seen": "2026-12-01T12:00:00Z",
   "last_updated": "2026-12-02T21:54:14Z",
   "pulse": [
@@ -5238,7 +5277,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.214815,
+  "score": 1.212459,
   "first_seen": "2026-12-02T21:01:27Z",
   "last_updated": "2026-12-02T21:01:27Z",
   "pulse": [
@@ -5272,7 +5311,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.214757,
+  "score": 1.212401,
   "first_seen": "2026-12-02T21:01:24Z",
   "last_updated": "2026-12-02T21:01:24Z",
   "pulse": [
@@ -5306,7 +5345,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.21312,
+  "score": 1.210768,
   "first_seen": "2026-12-02T21:00:00Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -5314,6 +5353,42 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2c1c3697094a492706f1824426c9a66afdd62b3c",
+  "article_ids": [
+   "2c1c3697094a492706f1824426c9a66afdd62b3c",
+   "8f680211c3f2101200eb63e56e55c8a76bac73f6"
+  ],
+  "lead_article_id": "2c1c3697094a492706f1824426c9a66afdd62b3c",
+  "url": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron",
+  "source_name": "InsideEVs",
+  "first_reported_by": "InsideEVs",
+  "original_headline": "Audi Has Scrapped Its Cheapest EV In The U.S.",
+  "headline": "Audi Has Scrapped Its Cheapest EV In The U.S.",
+  "rewritten": false,
+  "description": "The Q4 E-Tron and Q4 E-Tron Sportback won't be sold after the 2026 model year, Audi said.",
+  "outlets": [
+   "Electrek",
+   "InsideEVs"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ev"
+  ],
+  "score": 1.209891,
+  "first_seen": "2026-12-02T00:35:17Z",
+  "last_updated": "2026-12-02T20:51:07Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0,
@@ -5346,49 +5421,13 @@
   "topics": [
    "chips"
   ],
-  "score": 1.212772,
+  "score": 1.20573,
   "first_seen": "2026-12-01T11:28:00Z",
   "last_updated": "2026-12-02T13:33:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2c1c3697094a492706f1824426c9a66afdd62b3c",
-  "article_ids": [
-   "2c1c3697094a492706f1824426c9a66afdd62b3c",
-   "8f680211c3f2101200eb63e56e55c8a76bac73f6"
-  ],
-  "lead_article_id": "2c1c3697094a492706f1824426c9a66afdd62b3c",
-  "url": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron",
-  "source_name": "InsideEVs",
-  "first_reported_by": "InsideEVs",
-  "original_headline": "Audi Has Scrapped Its Cheapest EV In The U.S.",
-  "headline": "Audi Has Scrapped Its Cheapest EV In The U.S.",
-  "rewritten": false,
-  "description": "The Q4 E-Tron and Q4 E-Tron Sportback won't be sold after the 2026 model year, Audi said.",
-  "outlets": [
-   "Electrek",
-   "InsideEVs"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ev"
-  ],
-  "score": 1.212242,
-  "first_seen": "2026-12-02T00:35:17Z",
-  "last_updated": "2026-12-02T20:51:07Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -5418,7 +5457,7 @@
   "topics": [
    "social"
   ],
-  "score": 1.202301,
+  "score": 1.19997,
   "first_seen": "2026-12-02T08:30:43Z",
   "last_updated": "2026-12-02T17:11:12Z",
   "pulse": [
@@ -5457,7 +5496,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.196797,
+  "score": 1.194477,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T17:55:00Z",
   "pulse": [
@@ -5494,7 +5533,7 @@
    "gaming",
    "ai"
   ],
-  "score": 1.194989,
+  "score": 1.188051,
   "first_seen": "2026-12-02T13:44:00Z",
   "last_updated": "2026-12-02T15:30:53Z",
   "pulse": [
@@ -5540,7 +5579,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.19341,
+  "score": 1.186481,
   "first_seen": "2026-12-01T05:38:21Z",
   "last_updated": "2026-12-02T12:41:00Z",
   "pulse": [
@@ -5578,7 +5617,7 @@
    "social",
    "mobile"
   ],
-  "score": 1.192172,
+  "score": 1.18525,
   "first_seen": "2026-12-02T14:42:58Z",
   "last_updated": "2026-12-02T15:34:01Z",
   "pulse": [
@@ -5615,7 +5654,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.172854,
+  "score": 1.17058,
   "first_seen": "2026-12-01T12:02:04Z",
   "last_updated": "2026-12-02T21:31:19Z",
   "pulse": [
@@ -5656,9 +5695,77 @@
    "policy",
    "ai"
   ],
-  "score": 1.169525,
+  "score": 1.167257,
   "first_seen": "2026-12-02T01:53:18Z",
   "last_updated": "2026-12-02T20:05:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1f19ea8659d4ccb35df8be6b99934a7f32f43247",
+  "article_ids": [
+   "1f19ea8659d4ccb35df8be6b99934a7f32f43247"
+  ],
+  "lead_article_id": "1f19ea8659d4ccb35df8be6b99934a7f32f43247",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-02/the-ai-accomplice-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "The AI Accomplice | Trailer",
+  "headline": "The AI Accomplice | Trailer",
+  "rewritten": false,
+  "description": "Early in 2026, executives at Danish energy-tech startup Float discovered one of their employees was using AI to download the company’s intellectual property.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.143913,
+  "first_seen": "2026-12-02T20:01:00Z",
+  "last_updated": "2026-12-02T20:01:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "51227ccb471701331af0b24a613a8dee4feabed6",
+  "article_ids": [
+   "51227ccb471701331af0b24a613a8dee4feabed6"
+  ],
+  "lead_article_id": "51227ccb471701331af0b24a613a8dee4feabed6",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-02/evercore-s-grippi-expects-strong-year-for-ipos-in-2027-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Evercore's Grippi Expects Strong Year for IPOs in 2027",
+  "headline": "Evercore's Grippi Expects Strong Year for IPOs in 2027",
+  "rewritten": false,
+  "description": "Kristy Grippi, Evercore's head of equity capital markets, says 2026 was a great year for IPOs and expects the same for next year on \"Bloomberg Deals.\" (Source: Bloomberg)",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.143326,
+  "first_seen": "2026-12-02T20:00:28Z",
+  "last_updated": "2026-12-02T20:00:28Z",
   "pulse": [
    0,
    0,
@@ -5709,7 +5816,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.148722,
+  "score": 1.142052,
   "first_seen": "2026-12-01T04:39:00Z",
   "last_updated": "2026-12-02T11:33:56Z",
   "pulse": [
@@ -5724,62 +5831,28 @@
   ]
  },
  {
-  "id": "1f19ea8659d4ccb35df8be6b99934a7f32f43247",
+  "id": "7f2d5a94a3d5dde111b69d60d16680d763439947",
   "article_ids": [
-   "1f19ea8659d4ccb35df8be6b99934a7f32f43247"
+   "7f2d5a94a3d5dde111b69d60d16680d763439947"
   ],
-  "lead_article_id": "1f19ea8659d4ccb35df8be6b99934a7f32f43247",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-02/the-ai-accomplice-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "The AI Accomplice | Trailer",
-  "headline": "The AI Accomplice | Trailer",
+  "lead_article_id": "7f2d5a94a3d5dde111b69d60d16680d763439947",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3FrMElIeTlUVlFEWDVPVmJ1TGVmZmpGVDFzeEs3NmFvbkdhNUE5VzRrVHZCanNZbXZEZ1FuZjJISWs3WDNGb0k3MFNnb2dfM0prTlRyNWREVGkzMnBxRkxtOXNTQlduRHpfMWk1c1N3akZuai1qMm9yNE1iNnNlWVlna0RxS0VkYkxnbWtObmdHZ0VNQkN3",
+  "source_name": "Axios",
+  "first_reported_by": "Axios",
+  "original_headline": "Why Vanguard and Envestnet are buying advisor tech",
+  "headline": "Why Vanguard and Envestnet are buying advisor tech",
   "rewritten": false,
-  "description": "Early in 2026, executives at Danish energy-tech startup Float discovered one of their employees was using AI to download the company’s intellectual property.",
+  "description": "",
   "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.146136,
-  "first_seen": "2026-12-02T20:01:00Z",
-  "last_updated": "2026-12-02T20:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "51227ccb471701331af0b24a613a8dee4feabed6",
-  "article_ids": [
-   "51227ccb471701331af0b24a613a8dee4feabed6"
-  ],
-  "lead_article_id": "51227ccb471701331af0b24a613a8dee4feabed6",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-02/evercore-s-grippi-expects-strong-year-for-ipos-in-2027-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Evercore's Grippi Expects Strong Year for IPOs in 2027",
-  "headline": "Evercore's Grippi Expects Strong Year for IPOs in 2027",
-  "rewritten": false,
-  "description": "Kristy Grippi, Evercore's head of equity capital markets, says 2026 was a great year for IPOs and expects the same for next year on \"Bloomberg Deals.\" (Source: Bloomberg)",
-  "outlets": [
-   "Bloomberg"
+   "Axios"
   ],
   "outlet_count": 1,
   "topics": [
    "business"
   ],
-  "score": 1.145548,
-  "first_seen": "2026-12-02T20:00:28Z",
-  "last_updated": "2026-12-02T20:00:28Z",
+  "score": 1.141216,
+  "first_seen": "2026-12-02T22:05:54Z",
+  "last_updated": "2026-12-02T22:05:54Z",
   "pulse": [
    0,
    0,
@@ -5788,7 +5861,7 @@
    0,
    0,
    0,
-   0
+   1
   ]
  },
  {
@@ -5811,7 +5884,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.139862,
+  "score": 1.137651,
   "first_seen": "2026-12-02T22:02:39Z",
   "last_updated": "2026-12-02T22:02:39Z",
   "pulse": [
@@ -5847,7 +5920,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.127674,
+  "score": 1.125487,
   "first_seen": "2026-12-01T16:11:40Z",
   "last_updated": "2026-12-02T21:05:00Z",
   "pulse": [
@@ -5881,7 +5954,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.12453,
+  "score": 1.122349,
   "first_seen": "2026-12-02T21:48:35Z",
   "last_updated": "2026-12-02T21:48:35Z",
   "pulse": [
@@ -5915,7 +5988,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.117067,
+  "score": 1.1149,
   "first_seen": "2026-12-02T21:41:40Z",
   "last_updated": "2026-12-02T21:41:40Z",
   "pulse": [
@@ -5950,7 +6023,7 @@
    "google",
    "ev"
   ],
-  "score": 1.116923,
+  "score": 1.114757,
   "first_seen": "2026-12-02T21:41:32Z",
   "last_updated": "2026-12-02T21:41:32Z",
   "pulse": [
@@ -5987,7 +6060,7 @@
    "open-source",
    "chips"
   ],
-  "score": 1.115739,
+  "score": 1.113575,
   "first_seen": "2026-12-02T01:21:57Z",
   "last_updated": "2026-12-02T18:40:02Z",
   "pulse": [
@@ -6021,7 +6094,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.114831,
+  "score": 1.112669,
   "first_seen": "2026-12-02T19:32:14Z",
   "last_updated": "2026-12-02T19:32:14Z",
   "pulse": [
@@ -6055,7 +6128,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.114616,
+  "score": 1.112455,
   "first_seen": "2026-12-02T19:32:02Z",
   "last_updated": "2026-12-02T19:32:02Z",
   "pulse": [
@@ -6098,7 +6171,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.114234,
+  "score": 1.112073,
   "first_seen": "2026-12-01T14:53:29Z",
   "last_updated": "2026-12-02T17:07:19Z",
   "pulse": [
@@ -6132,7 +6205,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.110011,
+  "score": 1.107859,
   "first_seen": "2026-12-02T19:27:44Z",
   "last_updated": "2026-12-02T19:27:44Z",
   "pulse": [
@@ -6164,7 +6237,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.096347,
+  "score": 1.094221,
   "first_seen": "2026-12-02T19:14:52Z",
   "last_updated": "2026-12-02T19:14:52Z",
   "pulse": [
@@ -6201,7 +6274,7 @@
    "ai",
    "security"
   ],
-  "score": 1.082786,
+  "score": 1.076499,
   "first_seen": "2026-12-02T13:08:55Z",
   "last_updated": "2026-12-02T14:00:38Z",
   "pulse": [
@@ -6245,7 +6318,7 @@
    "ai",
    "science"
   ],
-  "score": 1.06215,
+  "score": 1.055983,
   "first_seen": "2026-12-01T17:00:00Z",
   "last_updated": "2026-12-02T12:59:04Z",
   "pulse": [
@@ -6279,7 +6352,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.051735,
+  "score": 1.049695,
   "first_seen": "2026-12-02T20:39:04Z",
   "last_updated": "2026-12-02T20:39:04Z",
   "pulse": [
@@ -6313,7 +6386,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.051214,
+  "score": 1.049175,
   "first_seen": "2026-12-02T18:31:12Z",
   "last_updated": "2026-12-02T18:31:12Z",
   "pulse": [
@@ -6351,7 +6424,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.050374,
+  "score": 1.048338,
   "first_seen": "2026-12-01T13:00:00Z",
   "last_updated": "2026-12-02T20:26:20Z",
   "pulse": [
@@ -6385,7 +6458,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.042229,
+  "score": 1.040208,
   "first_seen": "2026-12-02T18:22:17Z",
   "last_updated": "2026-12-02T18:22:17Z",
   "pulse": [
@@ -6420,7 +6493,7 @@
    "policy",
    "ev"
   ],
-  "score": 1.03774,
+  "score": 1.035728,
   "first_seen": "2026-12-02T18:17:48Z",
   "last_updated": "2026-12-02T18:17:48Z",
   "pulse": [
@@ -6454,7 +6527,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.032552,
+  "score": 1.03055,
   "first_seen": "2026-12-02T21:30:00Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -6490,7 +6563,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.028986,
+  "score": 1.02699,
   "first_seen": "2026-12-02T00:20:06Z",
   "last_updated": "2026-12-02T17:07:39Z",
   "pulse": [
@@ -6524,7 +6597,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.02893,
+  "score": 1.026934,
   "first_seen": "2026-12-01T14:15:12Z",
   "last_updated": "2026-12-02T16:54:28Z",
   "pulse": [
@@ -6570,7 +6643,7 @@
    "ai",
    "security"
   ],
-  "score": 1.022588,
+  "score": 1.016651,
   "first_seen": "2026-12-01T16:30:00Z",
   "last_updated": "2026-12-02T11:00:00Z",
   "pulse": [
@@ -6608,7 +6681,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.010449,
+  "score": 1.008489,
   "first_seen": "2026-12-01T18:25:28Z",
   "last_updated": "2026-12-02T21:18:55Z",
   "pulse": [
@@ -6646,7 +6719,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.01,
+  "score": 1.004135,
   "first_seen": "2026-12-01T18:00:07Z",
   "last_updated": "2026-12-02T13:57:32Z",
   "pulse": [
@@ -6688,13 +6761,47 @@
    "social",
    "mobile"
   ],
-  "score": 1.00853,
+  "score": 1.002674,
   "first_seen": "2026-12-01T01:11:41Z",
   "last_updated": "2026-12-02T13:05:42Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
+  "article_ids": [
+   "7463d43b817c85bc9f82dd1cca57abee1831a6c2"
+  ],
+  "lead_article_id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
+  "url": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company",
+  "source_name": "Fast Company",
+  "first_reported_by": "Fast Company",
+  "original_headline": "A thousand AI agents can still make a stupid company",
+  "headline": "A thousand AI agents can still make a stupid company",
+  "rewritten": false,
+  "description": "Management is considered a social science. And to a considerable extent, management practices follow the same dynamics as other social phenomena, such as fashion.",
+  "outlets": [
+   "Fast Company"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.998405,
+  "first_seen": "2026-12-02T20:57:05Z",
+  "last_updated": "2026-12-02T20:57:05Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -6728,7 +6835,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.003605,
+  "score": 0.997778,
   "first_seen": "2026-12-02T10:56:20Z",
   "last_updated": "2026-12-02T12:08:02Z",
   "pulse": [
@@ -6743,33 +6850,67 @@
   ]
  },
  {
-  "id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
+  "id": "3efc15d762f99fd6d438fcae792c8c8d7956d24b",
   "article_ids": [
-   "7463d43b817c85bc9f82dd1cca57abee1831a6c2"
+   "3efc15d762f99fd6d438fcae792c8c8d7956d24b"
   ],
-  "lead_article_id": "7463d43b817c85bc9f82dd1cca57abee1831a6c2",
-  "url": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "A thousand AI agents can still make a stupid company",
-  "headline": "A thousand AI agents can still make a stupid company",
+  "lead_article_id": "3efc15d762f99fd6d438fcae792c8c8d7956d24b",
+  "url": "https://www.neowin.net/news/you-may-never-download-drivers-from-windows-update-directly-again-thanks-to-unigetui",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "You may never download drivers from Windows Update directly again thanks to UniGetUI",
+  "headline": "You may never download drivers from Windows Update directly again thanks to UniGetUI",
   "rewritten": false,
-  "description": "Management is considered a social science. And to a considerable extent, management practices follow the same dynamics as other social phenomena, such as fashion.",
+  "description": "UniGetUI makes managing Windows 11 app downloads easier than ever, and now it brings driver updates into the mix too.",
   "outlets": [
-   "Fast Company"
+   "Neowin"
   ],
   "outlet_count": 1,
   "topics": [
-   "ai"
+   "microsoft"
   ],
-  "score": 1.000344,
-  "first_seen": "2026-12-02T20:57:05Z",
-  "last_updated": "2026-12-02T20:57:05Z",
+  "score": 0.994386,
+  "first_seen": "2026-12-02T22:08:01Z",
+  "last_updated": "2026-12-02T22:08:01Z",
   "pulse": [
    0,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "f98584fe15f8e6eadc344121539f96bb4ee82910",
+  "article_ids": [
+   "f98584fe15f8e6eadc344121539f96bb4ee82910",
+   "541c7e55bc148c3ae286b2ddff6397254b70d26d"
+  ],
+  "lead_article_id": "f98584fe15f8e6eadc344121539f96bb4ee82910",
+  "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Behold, the trailer for Amazon MGM's live-action Voltron",
+  "headline": "Behold, the trailer for Amazon MGM's live-action Voltron",
+  "rewritten": false,
+  "description": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+  "outlets": [
+   "Ars Technica",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.994279,
+  "first_seen": "2026-12-01T18:07:21Z",
+  "last_updated": "2026-12-02T19:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -6799,43 +6940,9 @@
    "gaming",
    "microsoft"
   ],
-  "score": 0.999736,
+  "score": 0.993932,
   "first_seen": "2026-12-02T12:27:13Z",
   "last_updated": "2026-12-02T14:31:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f98584fe15f8e6eadc344121539f96bb4ee82910",
-  "article_ids": [
-   "f98584fe15f8e6eadc344121539f96bb4ee82910",
-   "541c7e55bc148c3ae286b2ddff6397254b70d26d"
-  ],
-  "lead_article_id": "f98584fe15f8e6eadc344121539f96bb4ee82910",
-  "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Behold, the trailer for Amazon MGM's live-action Voltron",
-  "headline": "Behold, the trailer for Amazon MGM's live-action Voltron",
-  "rewritten": false,
-  "description": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
-  "outlets": [
-   "Ars Technica",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.99621,
-  "first_seen": "2026-12-01T18:07:21Z",
-  "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -6869,7 +6976,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.994952,
+  "score": 0.993023,
   "first_seen": "2026-12-01T20:44:46Z",
   "last_updated": "2026-12-02T17:33:40Z",
   "pulse": [
@@ -6881,6 +6988,40 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "ac4c19e7d5e53f4c2cc8b3257f6bcfee97d49ebb",
+  "article_ids": [
+   "ac4c19e7d5e53f4c2cc8b3257f6bcfee97d49ebb"
+  ],
+  "lead_article_id": "ac4c19e7d5e53f4c2cc8b3257f6bcfee97d49ebb",
+  "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126",
+  "source_name": "NASASpaceflight",
+  "first_reported_by": "NASASpaceflight",
+  "original_headline": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+  "headline": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+  "rewritten": false,
+  "description": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between…",
+  "outlets": [
+   "NASASpaceflight"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "space"
+  ],
+  "score": 0.992489,
+  "first_seen": "2026-12-02T22:06:02Z",
+  "last_updated": "2026-12-02T22:06:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -6905,7 +7046,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.990596,
+  "score": 0.988675,
   "first_seen": "2026-12-02T22:02:02Z",
   "last_updated": "2026-12-02T22:02:02Z",
   "pulse": [
@@ -6941,7 +7082,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.988449,
+  "score": 0.986533,
   "first_seen": "2026-12-01T22:37:39Z",
   "last_updated": "2026-12-02T16:48:01Z",
   "pulse": [
@@ -6975,7 +7116,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.987042,
+  "score": 0.985128,
   "first_seen": "2026-12-02T21:58:18Z",
   "last_updated": "2026-12-02T21:58:18Z",
   "pulse": [
@@ -6985,8 +7126,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -7009,7 +7150,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.984322,
+  "score": 0.982413,
   "first_seen": "2026-12-02T21:55:26Z",
   "last_updated": "2026-12-02T21:55:26Z",
   "pulse": [
@@ -7043,7 +7184,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.984078,
+  "score": 0.98217,
   "first_seen": "2026-12-02T19:30:00Z",
   "last_updated": "2026-12-02T19:30:00Z",
   "pulse": [
@@ -7077,7 +7218,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.984017,
+  "score": 0.982109,
   "first_seen": "2026-12-02T17:22:35Z",
   "last_updated": "2026-12-02T17:22:35Z",
   "pulse": [
@@ -7111,7 +7252,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.981735,
+  "score": 0.979831,
   "first_seen": "2026-12-02T21:52:42Z",
   "last_updated": "2026-12-02T21:52:42Z",
   "pulse": [
@@ -7146,7 +7287,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.979186,
+  "score": 0.977288,
   "first_seen": "2026-12-02T21:50:00Z",
   "last_updated": "2026-12-02T21:50:00Z",
   "pulse": [
@@ -7180,7 +7321,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.977664,
+  "score": 0.975768,
   "first_seen": "2026-12-02T21:48:23Z",
   "last_updated": "2026-12-02T21:48:23Z",
   "pulse": [
@@ -7214,7 +7355,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.977617,
+  "score": 0.975721,
   "first_seen": "2026-12-02T21:48:20Z",
   "last_updated": "2026-12-02T21:48:20Z",
   "pulse": [
@@ -7246,7 +7387,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.974484,
+  "score": 0.972595,
   "first_seen": "2026-12-02T21:45:00Z",
   "last_updated": "2026-12-02T21:45:00Z",
   "pulse": [
@@ -7281,7 +7422,7 @@
    "crypto",
    "policy"
   ],
-  "score": 0.971986,
+  "score": 0.970101,
   "first_seen": "2026-12-02T21:42:20Z",
   "last_updated": "2026-12-02T21:42:20Z",
   "pulse": [
@@ -7290,8 +7431,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -7315,7 +7456,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.971674,
+  "score": 0.96979,
   "first_seen": "2026-12-02T21:42:00Z",
   "last_updated": "2026-12-02T21:42:00Z",
   "pulse": [
@@ -7324,8 +7465,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -7349,7 +7490,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.969069,
+  "score": 0.96719,
   "first_seen": "2026-12-02T17:06:41Z",
   "last_updated": "2026-12-02T17:06:41Z",
   "pulse": [
@@ -7383,7 +7524,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.968732,
+  "score": 0.966853,
   "first_seen": "2026-12-02T21:38:51Z",
   "last_updated": "2026-12-02T21:38:51Z",
   "pulse": [
@@ -7417,7 +7558,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.967893,
+  "score": 0.966016,
   "first_seen": "2026-12-02T21:37:57Z",
   "last_updated": "2026-12-02T21:37:57Z",
   "pulse": [
@@ -7451,7 +7592,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.967753,
+  "score": 0.965877,
   "first_seen": "2026-12-02T21:37:48Z",
   "last_updated": "2026-12-02T21:37:48Z",
   "pulse": [
@@ -7485,7 +7626,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.963548,
+  "score": 0.961679,
   "first_seen": "2026-12-02T19:08:06Z",
   "last_updated": "2026-12-02T19:08:06Z",
   "pulse": [
@@ -7519,7 +7660,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.963062,
+  "score": 0.961195,
   "first_seen": "2026-12-02T18:01:57Z",
   "last_updated": "2026-12-02T18:01:57Z",
   "pulse": [
@@ -7554,7 +7695,7 @@
    "chips",
    "open-source"
   ],
-  "score": 0.962303,
+  "score": 0.960437,
   "first_seen": "2026-12-02T21:31:56Z",
   "last_updated": "2026-12-02T21:31:56Z",
   "pulse": [
@@ -7588,7 +7729,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.960868,
+  "score": 0.959005,
   "first_seen": "2026-12-02T21:30:23Z",
   "last_updated": "2026-12-02T21:30:23Z",
   "pulse": [
@@ -7622,7 +7763,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.955144,
+  "score": 0.953291,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T18:59:00Z",
   "pulse": [
@@ -7656,7 +7797,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.948902,
+  "score": 0.947062,
   "first_seen": "2026-12-02T21:17:22Z",
   "last_updated": "2026-12-02T21:17:22Z",
   "pulse": [
@@ -7691,7 +7832,7 @@
    "security",
    "ai"
   ],
-  "score": 0.946077,
+  "score": 0.944243,
   "first_seen": "2026-12-02T17:43:28Z",
   "last_updated": "2026-12-02T17:43:28Z",
   "pulse": [
@@ -7699,143 +7840,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "019e29d65016fb8da672894fd722676f577b7a6a",
-  "article_ids": [
-   "019e29d65016fb8da672894fd722676f577b7a6a"
-  ],
-  "lead_article_id": "019e29d65016fb8da672894fd722676f577b7a6a",
-  "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "iOS 27.2 adds new age verification feature using selfie",
-  "headline": "iOS 27.2 adds new age verification feature using selfie",
-  "rewritten": false,
-  "description": "iOS 27.2 rolled out this fall with a new feature for age verification using a selfie. Here are the details. more…",
-  "outlets": [
-   "9to5Mac"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.936439,
-  "first_seen": "2026-12-01T14:53:29Z",
-  "last_updated": "2026-12-02T21:03:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1431da52a4e4620ca27182180092d83a08f704ae",
-  "article_ids": [
-   "1431da52a4e4620ca27182180092d83a08f704ae"
-  ],
-  "lead_article_id": "1431da52a4e4620ca27182180092d83a08f704ae",
-  "url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport",
-  "source_name": "DatacenterDynamics",
-  "first_reported_by": "DatacenterDynamics",
-  "original_headline": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
-  "headline": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
-  "rewritten": false,
-  "description": "Ground station company continues acquisition moves",
-  "outlets": [
-   "DatacenterDynamics"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "space"
-  ],
-  "score": 0.933859,
-  "first_seen": "2026-12-02T21:00:46Z",
-  "last_updated": "2026-12-02T21:00:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5ae12328653bd83d96987c9956f0dad35d5b51a6",
-  "article_ids": [
-   "5ae12328653bd83d96987c9956f0dad35d5b51a6"
-  ],
-  "lead_article_id": "5ae12328653bd83d96987c9956f0dad35d5b51a6",
-  "url": "https://www.xda-developers.com/local-llm-control-own-agent-harness-built-features",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "I gave my local LLM control of its own agent harness, and it built a dozen features I actually use",
-  "headline": "I gave my local LLM control of its own agent harness, and it built a dozen features I actually use",
-  "rewritten": false,
-  "description": "DeepSeek Harness is really good, and everything really is a plugin.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.933499,
-  "first_seen": "2026-12-02T21:00:22Z",
-  "last_updated": "2026-12-02T21:00:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3825fc0c45078eadd12a47f7acd34b6dbff1ecad",
-  "article_ids": [
-   "3825fc0c45078eadd12a47f7acd34b6dbff1ecad"
-  ],
-  "lead_article_id": "3825fc0c45078eadd12a47f7acd34b6dbff1ecad",
-  "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
-  "source_name": "Space.com",
-  "first_reported_by": "Space.com",
-  "original_headline": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-  "headline": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-  "rewritten": false,
-  "description": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
-  "outlets": [
-   "Space.com"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "space"
-  ],
-  "score": 0.93317,
-  "first_seen": "2026-12-02T21:00:00Z",
-  "last_updated": "2026-12-02T21:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0,
