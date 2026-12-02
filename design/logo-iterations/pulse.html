@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tomotiki pulse logos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0e11;--ink2:#15171c;--rule:#262a33;--paper:#efe9dd;--soft:#b8b2a6;--mute:#7d7a73;--hot:#ff6a3d;--amber:#ffb347;--cool:#6fd3c1;--violet:#b9a8ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--paper);font:15px/1.5 "Inter",system-ui,sans-serif;padding:40px 16px 60px}
+.page{max-width:1240px;margin:0 auto}
+h1{font:600 13px/1 "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.intro{color:var(--soft);margin-bottom:32px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:20px}
+.card{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--ink2);display:flex;flex-direction:column}
+.stage{height:190px;display:grid;place-items:center;padding:20px}
+.light{background:#f6f2ea;color:#16171b;height:92px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-top:1px solid var(--rule)}
+.light .sm{transform:scale(.55);transform-origin:left center}
+.fav{display:flex;gap:10px;align-items:center}
+.ic{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;overflow:hidden}
+.ic.big{width:48px;height:48px;border-radius:11px}
+.meta{padding:14px 20px 18px;border-top:1px solid var(--rule)}
+.meta b{font:600 11px/1 "JetBrains Mono",monospace;color:var(--hot);letter-spacing:.1em;margin-right:8px}
+.meta strong{font-weight:600}
+.meta p{color:var(--mute);font-size:13px;margin-top:4px}
+
+
+/* ---- pulse family ---- */
+.p-wm{font:700 64px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.p-i{position:relative;display:inline-block}
+.p-i:after,.p-i.p-pulse:before{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;border-radius:50%;transform:translateX(-50%)}
+.p-hot:after{background:var(--hot)} .p-amb:after{background:var(--amber)} .p-teal:after{background:var(--cool)}
+.p-pulse:before{border:.025em solid var(--ring,var(--hot));box-sizing:border-box;opacity:0;animation:p-ring 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes p-ring{0%{transform:translateX(-50%) scale(1);opacity:.7}70%{opacity:0}100%{transform:translateX(-50%) scale(2.6);opacity:0}}
+.t-teal{color:var(--cool)} .t-hot{color:var(--hot)} .t-amb{color:var(--amber)} .t-vio{color:var(--violet)}
+.light .t-teal{color:#1f9c87} .light .t-amb{color:#d98510} .light .t-vio{color:#7b63e6} .light .t-hot{color:#e2501f}
+/* favicon tiles */
+.f{position:relative;background:#16171b;font:700 1em/1 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.ic.big.f{font-size:34px} .ic.f{font-size:23px}
+.f .t{position:relative;top:-.04em}
+.f .d{position:absolute;border-radius:50%;width:.3em;height:.3em}
+.f .d.pul:before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--ring,var(--hot));box-sizing:border-box;animation:p-ring2 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes p-ring2{0%{transform:scale(1);opacity:.8}70%{opacity:0}100%{transform:scale(2.3);opacity:0}}
+.dh{background:var(--hot)} .da{background:var(--amber)} .dt{background:var(--cool)}
+.f.cream{background:#efe9dd;color:#16171b}
+.f.solid{background:var(--hot);color:#16171b}
+.dots2{display:flex;gap:3px;align-items:center;justify-content:center;background:#16171b}
+.dots2 i{display:block;border-radius:50%}
+@media (prefers-reduced-motion:reduce){.p-pulse:before,.f .d.pul:before,.dots2 .pul:before{animation:none;opacity:0}}
+.v1 .meta b{color:var(--cool)}
+.note{margin-top:28px;color:var(--mute);font-size:13px;max-width:760px}
+
+/* orange t + two dots favicons */
+.h2{font:600 22px/1.2 "Space Grotesk",sans-serif;margin:44px 0 16px}
+.h2 small{font:400 14px/1.4 "Inter",sans-serif;color:var(--mute);margin-left:10px}
+.g{position:relative;background:#16171b;display:flex;align-items:center;justify-content:center;font:700 1em/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:var(--hot)}
+.ic.big.g{font-size:32px} .ic.g{font-size:21px}
+.light .g{color:#ff6a3d}
+.g .t{position:relative;top:-.05em}
+.g i{display:block;border-radius:50%;width:.26em;height:.26em;flex:none;position:relative}
+.g i.o{background:var(--hot)} .g i.a{background:var(--amber)}
+.g i.pul:before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--hot);box-sizing:border-box;animation:p-ring2 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+.g .row{display:flex;gap:.08em;margin-left:.06em;align-self:flex-end;margin-bottom:.4em}
+.g .col{display:flex;flex-direction:column;gap:.1em;margin-left:.08em}
+.g .abs{position:absolute;top:.13em;right:.11em;display:flex;gap:.06em}
+.g .abs i{width:.27em;height:.27em}
+@media (prefers-reduced-motion:reduce){.g i.pul:before{animation:none;opacity:0}}
+</style></head><body><div class="page">
+<h1>tomotiki · pulse · iterations</h1>
+<p class="intro">Pulse version 1 first, then six variations with a coloured t, and the t added to the favicon with the pulsing dot.</p>
+<div class="grid"><div class="card v1"><div class="stage"><div class="p-wm">tomot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm">tomot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big dots2" style="gap:5px"><i class="dh" style="width:11px;height:11px;position:relative"><span class="d pul" style="position:absolute;inset:0;border-radius:50%"></span></i><i class="da" style="width:11px;height:11px"></i></div><div class="ic dots2"><i class="dh" style="width:8px;height:8px;position:relative"><span class="d pul" style="position:absolute;inset:0;border-radius:50%"></span></i><i class="da" style="width:8px;height:8px"></i></div></div></div>
+<div class="meta"><b>V1</b><strong>Pulse version 1</strong><p>The chosen one, unchanged: orange dot breathes a slow ring, amber dot stays still. Favicon is the two dots.</p></div></div><div class="card "><div class="stage"><div class="p-wm"><span class="t-teal">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-teal">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big f "><span class="t t-teal">t</span><i class="d dh pul" style="top:.12em;right:.12em"></i></div><div class="ic f "><span class="t t-teal">t</span><i class="d dh pul" style="top:.12em;right:.12em"></i></div></div></div>
+<div class="meta"><b>P2</b><strong>Teal t</strong><p>The first t turns teal, so the name starts cool and ends on the warm dots. Favicon: teal t with the pulsing orange dot as a corner badge.</p></div></div><div class="card "><div class="stage"><div class="p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big f "><span class="t t-hot">t</span><i class="d da pul" style="top:.12em;right:.12em" style="--ring:var(--amber)"></i></div><div class="ic f "><span class="t t-hot">t</span><i class="d da pul" style="top:.12em;right:.12em" style="--ring:var(--amber)"></i></div></div></div>
+<div class="meta"><b>P3</b><strong>Orange t</strong><p>The t matches the pulse colour, bracketing the word in orange. Favicon: orange t with a pulsing amber badge for contrast.</p></div></div><div class="card "><div class="stage"><div class="p-wm"><span class="t-amb">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-amb">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big f "><span class="t t-amb">t</span><i class="d dh pul" style="top:.1em;left:50%;margin-left:-.15em"></i></div><div class="ic f "><span class="t t-amb">t</span><i class="d dh pul" style="top:.1em;left:50%;margin-left:-.15em"></i></div></div></div>
+<div class="meta"><b>P4</b><strong>Amber t, dotted</strong><p>Amber t; in the favicon the pulsing orange dot sits on top of the t like the dot of an i, tying the icon to the wordmark.</p></div></div><div class="card "><div class="stage"><div class="p-wm"><span class="t-vio">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-vio">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big f "><span class="t t-vio">t</span><i class="d dh pul" style="top:.14em;right:.1em"></i><i class="d da" style="bottom:.14em;right:.1em"></i></div><div class="ic f "><span class="t t-vio">t</span><i class="d dh pul" style="top:.14em;right:.1em"></i><i class="d da" style="bottom:.14em;right:.1em"></i></div></div></div>
+<div class="meta"><b>P5</b><strong>Violet t</strong><p>Violet t for a cooler, more “tech” start. Favicon: violet t with both dots stacked on its right, top one pulsing.</p></div></div><div class="card "><div class="stage"><div class="p-wm"><span class="t-hot">T</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-hot">T</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big f cream"><span class="t ">t</span><i class="d dh pul" style="top:.12em;right:.12em"></i></div><div class="ic f cream"><span class="t ">t</span><i class="d dh pul" style="top:.12em;right:.12em"></i></div></div></div>
+<div class="meta"><b>P6</b><strong>Capital T</strong><p>“Tomotiki” with an orange capital T, more like a proper name. Favicon flips to a cream tile with a dark t and the pulsing badge, for light browser tabs.</p></div></div><div class="card "><div class="stage"><div class="p-wm"><span class="t-teal">t</span>omot<span class="p-i p-teal p-pulse" style="--ring:var(--cool)">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-teal">t</span>omot<span class="p-i p-teal p-pulse" style="--ring:var(--cool)">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big f solid"><span class="t ">t</span><i class="d dt pul" style="top:.12em;right:.12em" style="--ring:var(--cool)"></i></div><div class="ic f solid"><span class="t ">t</span><i class="d dt pul" style="top:.12em;right:.12em" style="--ring:var(--cool)"></i></div></div></div>
+<div class="meta"><b>P7</b><strong>Teal pulse</strong><p>Teal t and a teal pulsing dot, amber dot kept: the “live” signal becomes cool instead of hot. Favicon: dark t on solid orange with a teal pulsing badge.</p></div></div></div>
+<h2 class="h2">Orange t + two dots<small>P3 with both dots kept in the favicon: three arrangements.</small></h2><div class="grid"><div class="card"><div class="stage"><div class="p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big g"><span class="t">t</span><span class="row"><i class="o pul"></i><i class="a"></i></span></div><div class="ic g"><span class="t">t</span><span class="row"><i class="o pul"></i><i class="a"></i></span></div></div></div>
+<div class="meta"><b>O1</b><strong>Orange t · t + dots in a row</strong><p>Orange t followed by the two dots on its baseline, like “t··”; the orange dot pulses. Reads left to right like the name.</p></div></div><div class="card"><div class="stage"><div class="p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big g"><span class="t">t</span><span class="col"><i class="o pul"></i><i class="a"></i></span></div><div class="ic g"><span class="t">t</span><span class="col"><i class="o pul"></i><i class="a"></i></span></div></div></div>
+<div class="meta"><b>O2</b><strong>Orange t · Dots stacked</strong><p>Two dots stacked to the right of the t, orange on top pulsing. Compact and balanced in a square.</p></div></div><div class="card"><div class="stage"><div class="p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div></div>
+<div class="light"><div class="sm p-wm"><span class="t-hot">t</span>omot<span class="p-i p-hot p-pulse">ı</span>k<span class="p-i p-amb">ı</span></div><div class="fav"><div class="ic big g"><span class="t">t</span><span class="abs"><i class="o pul"></i><i class="a"></i></span></div><div class="ic g"><span class="t">t</span><span class="abs"><i class="o pul"></i><i class="a"></i></span></div></div></div>
+<div class="meta"><b>O3</b><strong>Orange t · Corner pair</strong><p>The t centred, with the two dots as a small pair in the top-right corner, like a notification. The t stays the hero.</p></div></div></div>
+<p class="note">Note: the pulse animates on the page and in app icons drawn by the site. Browser-tab favicons are usually static (Chrome never animates them), so the real favicon file would show the t and dot without the ring.</p>
+</div></body></html>

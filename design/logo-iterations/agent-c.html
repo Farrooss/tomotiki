@@ -1,0 +1,55 @@
+<!-- fonts: family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500 -->
+<style>
+.c-wm{font:700 64px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.c-dot{position:relative;display:inline-block}
+.c-dot:after{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;border-radius:50%;transform:translateX(-50%);background:var(--c,currentColor)}
+.c-hot{--c:var(--hot)} .c-amb{--c:var(--amber)} .c-tea{--c:var(--cool)} .c-vio{--c:var(--violet)} .c-red{--c:#ff4b4b} .c-ink{--c:currentColor}
+.c-lt .c-tea{--c:#2fa792} .c-lt .c-vio{--c:#7a63e6} .c-lt .c-amb{--c:#f29a1f}
+.c-tile{display:flex;align-items:center;justify-content:center;gap:3px;background:#16171b}
+.c-tile i{display:block;width:7px;height:7px;border-radius:50%}
+.ic.big.c-tile{gap:4px} .ic.big.c-tile i{width:11px;height:11px}
+/* C2 symbol lockup */
+.c-lock{display:flex;align-items:center;gap:18px}
+.c-mark{width:62px;height:62px;border-radius:16px;background:#1b1d23;box-shadow:inset 0 0 0 1.5px #2e323c;display:flex;align-items:center;justify-content:center;gap:7px;flex:none}
+.c-mark i{width:14px;height:14px;border-radius:50%;display:block}
+.c-lt .c-mark{background:#16171b;box-shadow:none}
+.c-lock .c-wm{font-size:58px}
+.c-lock.c-lt{margin-right:-140px}
+/* C3 tagline */
+.c-tag{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.c-tagline{font:500 13px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center;gap:8px;padding-left:3px}
+.c-tagline:before{content:"";width:22px;height:1.5px;background:var(--hot)}
+.c-lt .c-tagline{color:#5d5a54;font-size:15px}
+/* C4 stacked */
+.c-stack{font:700 58px/.86 "Space Grotesk",sans-serif;letter-spacing:-.045em;display:flex;flex-direction:column}
+.c-row{display:block}
+.c-app{background:#16171b;color:var(--paper);font:700 31px/1 "Space Grotesk",sans-serif;display:flex;align-items:center;justify-content:center;gap:3px;padding-bottom:3px}
+.c-app i{display:block;width:7px;height:7px;border-radius:50%;align-self:center;margin-top:3px}
+.c-app.c-sm{font-size:21px;gap:2px;padding-bottom:2px}
+.c-app.c-sm i{width:5px;height:5px;margin-top:2px}
+/* C5 ink on orange */
+.c-org{background:var(--hot);display:flex;align-items:center;justify-content:center;gap:3px}
+.c-org i{display:block;width:8px;height:8px;border-radius:50%;background:#0d0e11}
+.ic.big.c-org{gap:5px} .ic.big.c-org i{width:12px;height:12px}
+.c-org i + i{background:#fff3e6}
+</style>
+
+<div class="card"><div class="stage"><div class="c-wm">tomot<span class="c-dot c-hot">ı</span>k<span class="c-dot c-tea">ı</span></div></div>
+<div class="light"><div class="sm c-lt c-wm">tomot<span class="c-dot c-hot">ı</span>k<span class="c-dot c-tea">ı</span></div><div class="fav"><div class="ic big c-tile"><i style="background:var(--hot)"></i><i style="background:var(--cool)"></i></div><div class="ic c-tile"><i style="background:var(--hot)"></i><i style="background:var(--cool)"></i></div></div></div>
+<div class="meta"><b>C1</b><strong>Hot + cool</strong><p>Swaps amber for teal so the two dots read as a warm/cool pair (breaking vs. settled) instead of two shades of the same orange, which also separates them better at 32px.</p></div></div>
+
+<div class="card"><div class="stage"><div class="c-lock"><div class="c-mark"><i style="background:#ff4b4b"></i><i style="background:var(--violet)"></i></div><div class="c-wm">tomot<span class="c-dot c-red">ı</span>k<span class="c-dot c-vio">ı</span></div></div></div>
+<div class="light"><div class="sm c-lt c-lock"><div class="c-mark"><i style="background:#ff4b4b"></i><i style="background:var(--violet)"></i></div><div class="c-wm">tomot<span class="c-dot c-red">ı</span>k<span class="c-dot c-vio">ı</span></div></div><div class="fav"><div class="ic big c-tile"><i style="background:#ff4b4b"></i><i style="background:var(--violet)"></i></div><div class="ic c-tile"><i style="background:#ff4b4b"></i><i style="background:var(--violet)"></i></div></div></div>
+<div class="meta"><b>C2</b><strong>Symbol lockup</strong><p>The two dots leave the i's and become a standalone rounded-square mark in front of the wordmark, in a red + violet pair, so the icon and the name are visibly the same thing.</p></div></div>
+
+<div class="card"><div class="stage"><div class="c-tag"><div class="c-wm">tomot<span class="c-dot c-hot">ı</span>k<span class="c-dot c-amb">ı</span></div><div class="c-tagline">tech news, ranked</div></div></div>
+<div class="light"><div class="sm c-lt c-tag"><div class="c-wm">tomot<span class="c-dot c-hot">ı</span>k<span class="c-dot c-amb">ı</span></div><div class="c-tagline">tech news, ranked</div></div><div class="fav"><div class="ic big c-tile"><i style="background:var(--hot)"></i><i style="background:var(--amber)"></i></div><div class="ic c-tile"><i style="background:var(--hot)"></i><i style="background:var(--amber)"></i></div></div></div>
+<div class="meta"><b>C3</b><strong>With tagline</strong><p>The original orange + amber wordmark over a small JetBrains Mono "tech news, ranked" with an orange rule, for the site header and social cards where the name needs explaining.</p></div></div>
+
+<div class="card"><div class="stage"><div class="c-stack"><span class="c-row">tomo</span><span class="c-row">t<span class="c-dot c-hot">ı</span>k<span class="c-dot c-amb">ı</span></span></div></div>
+<div class="light"><div class="sm c-lt c-stack"><span class="c-row">tomo</span><span class="c-row">t<span class="c-dot c-hot">ı</span>k<span class="c-dot c-amb">ı</span></span></div><div class="fav"><div class="ic big c-app">t<i style="background:var(--hot)"></i><i style="background:var(--amber)"></i></div><div class="ic c-app c-sm">t<i style="background:var(--hot)"></i><i style="background:var(--amber)"></i></div></div></div>
+<div class="meta"><b>C4</b><strong>Stacked tomo/tiki</strong><p>Splits the name into two square-ish lines so it fits app icons and avatars; the app icon becomes "t··", a t followed by the two dots, so it keeps a letter and still reads at 32px.</p></div></div>
+
+<div class="card"><div class="stage"><div class="c-wm">tomot<span class="c-dot c-ink">ı</span>k<span class="c-dot c-hot">ı</span></div></div>
+<div class="light"><div class="sm c-lt c-wm">tomot<span class="c-dot c-ink">ı</span>k<span class="c-dot c-hot">ı</span></div><div class="fav"><div class="ic big c-org"><i></i><i></i></div><div class="ic c-org"><i></i><i></i></div></div></div>
+<div class="meta"><b>C5</b><strong>One lit dot</strong><p>Monochrome wordmark where only the last dot is lit orange (the top story), paired with a solid orange favicon tile (one ink dot, one cream dot) that stays loud on both light and dark browser tabs.</p></div></div>

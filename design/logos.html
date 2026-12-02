@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tomotiki logos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,700&family=JetBrains+Mono:wght@500;800&family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Playfair+Display+SC:wght@700;900&family=Fredoka:wght@600;700&family=Inter+Tight:wght@800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0e11;--ink2:#15171c;--rule:#262a33;--paper:#efe9dd;--soft:#b8b2a6;--mute:#7d7a73;--hot:#ff6a3d;--amber:#ffb347;--cool:#6fd3c1;--violet:#b9a8ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--paper);font:15px/1.5 "Inter",system-ui,sans-serif;padding:40px 16px 60px}
+.page{max-width:1240px;margin:0 auto}
+h1{font:600 13px/1 "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.intro{color:var(--soft);margin-bottom:32px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:20px}
+.card{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--ink2);display:flex;flex-direction:column}
+.stage{height:190px;display:grid;place-items:center;padding:20px}
+.light{background:#f6f2ea;color:#16171b;height:92px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-top:1px solid var(--rule)}
+.light .sm{transform:scale(.55);transform-origin:left center}
+.fav{display:flex;gap:10px;align-items:center}
+.ic{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;overflow:hidden}
+.ic.big{width:48px;height:48px;border-radius:11px}
+.meta{padding:14px 20px 18px;border-top:1px solid var(--rule)}
+.meta b{font:600 11px/1 "JetBrains Mono",monospace;color:var(--hot);letter-spacing:.1em;margin-right:8px}
+.meta strong{font-weight:600}
+.meta p{color:var(--mute);font-size:13px;margin-top:4px}
+
+/* 1 editorial serif */
+.l1{font:italic 700 56px/1 "Fraunces",serif;letter-spacing:-.03em}
+.l1 span{color:var(--hot)}
+.light .l1 span{color:#e2501f}
+.i1{background:var(--hot);color:var(--ink);font:italic 800 24px/1 "Fraunces",serif}
+
+/* 2 terminal */
+.l2{font:800 46px/1 "JetBrains Mono",monospace;letter-spacing:-.04em;display:flex;align-items:center}
+.l2 .p{color:var(--cool);margin-right:10px}
+.l2 .c{display:inline-block;width:.55em;height:.95em;background:var(--hot);margin-left:6px;animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.light .l2 .p{color:#14897a}
+.i2{background:#111;color:var(--cool);font:800 15px/1 "JetBrains Mono",monospace;border:1px solid #333}
+
+/* 3 stacked block */
+.l3{display:inline-flex;flex-direction:column;font:66px/.82 "Archivo Black",sans-serif;text-transform:uppercase;letter-spacing:-.02em;background:var(--paper);color:var(--ink);padding:12px 14px 10px}
+.l3 span{color:var(--hot)}
+.light .l3{background:#16171b;color:#f6f2ea}
+.i3{background:var(--paper);color:var(--ink);font:16px/.8 "Archivo Black",sans-serif;flex-direction:column;display:flex;justify-content:center;text-align:center}
+
+/* 4 dots on the i's (stories) */
+.l4{font:700 64px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.dot{position:relative;display:inline-block}
+.dot:after{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;border-radius:50%;transform:translateX(-50%)}
+.d1:after{background:var(--hot)} .d2:after{background:var(--amber)}
+.i4{background:#16171b;gap:3px;display:flex}
+.i4 i{width:7px;height:7px;border-radius:50%}
+
+/* 5 newspaper masthead */
+.l5{text-align:center}
+.l5 .n{font:900 52px/1 "Playfair Display SC",serif;letter-spacing:.02em;border-top:3px double var(--paper);border-bottom:3px double var(--paper);padding:8px 14px 6px}
+.l5 .s{font:600 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.34em;color:var(--mute);margin-top:9px}
+.light .l5 .n{border-color:#16171b}
+.i5{background:var(--paper);color:var(--ink);font:900 22px/1 "Playfair Display SC",serif}
+
+/* 6 rounded friendly rings */
+.l6{font:700 62px/1 "Fredoka",sans-serif;letter-spacing:-.01em}
+.l6 .o1{color:var(--hot)} .l6 .o2{color:var(--cool)}
+.i6{background:var(--hot);color:#fff;font:700 22px/1 "Fredoka",sans-serif;border-radius:50%}
+
+/* 7 ranking bars */
+.l7{display:flex;align-items:center;gap:14px;font:900 46px/1 "Inter Tight",sans-serif;letter-spacing:-.03em;text-transform:uppercase}
+.bars{display:flex;flex-direction:column;gap:5px}
+.bars i{display:block;height:8px;border-radius:2px}
+.bars i:nth-child(1){width:42px;background:var(--hot)} .bars i:nth-child(2){width:30px;background:var(--amber)} .bars i:nth-child(3){width:18px;background:var(--cool)}
+.i7{background:#16171b;flex-direction:column;display:flex;gap:3px;align-items:flex-start;justify-content:center;padding-left:7px}
+.i7 i{display:block;height:4px;border-radius:1px}
+
+/* 8 quiet literary */
+.l8{font:400 66px/1 "Instrument Serif",serif;letter-spacing:-.01em}
+.l8 em{font-style:italic;color:var(--amber)}
+.l8 sup{font:600 11px/1 "JetBrains Mono",monospace;color:var(--mute);vertical-align:top;position:relative;top:.6em;margin-left:4px;letter-spacing:.08em}
+.light .l8 em{color:#c7711a}
+.i8{background:var(--amber);color:var(--ink);font:italic 400 28px/1 "Instrument Serif",serif}
+</style></head><body><div class="page">
+<h1>tomotiki · logo options</h1>
+<p class="intro">Eight directions, built only from fonts, colours and CSS shapes. Each shows the logo on the dark site, a small version on light, and a favicon at 48 and 32 px.</p>
+<div class="grid">
+
+<div class="card"><div class="stage"><div class="l1">tomo<span>tiki</span></div></div>
+<div class="light"><div class="sm l1">tomo<span>tiki</span></div><div class="fav"><div class="ic big i1">t</div><div class="ic i1" style="font-size:17px">t</div></div></div>
+<div class="meta"><b>01</b><strong>Editorial</strong><p>Fraunces italic. The current mock-up look: a newspaper with a warm accent.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l2"><span class="p">&gt;</span>tomotiki<span class="c"></span></div></div>
+<div class="light"><div class="sm l2"><span class="p">&gt;</span>tomotiki<span class="c"></span></div><div class="fav"><div class="ic big i2" style="font-size:20px">&gt;_</div><div class="ic i2">&gt;_</div></div></div>
+<div class="meta"><b>02</b><strong>Terminal</strong><p>JetBrains Mono with a blinking cursor. Says “automated” and “for tech people”.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l3">tomo<span>tiki</span></div></div>
+<div class="light"><div class="sm l3">tomo<span>tiki</span></div><div class="fav"><div class="ic big i3" style="font-size:22px">TO<span style="color:var(--hot)">TI</span></div><div class="ic i3">TO<span style="color:var(--hot)">TI</span></div></div></div>
+<div class="meta"><b>03</b><strong>Block stamp</strong><p>Archivo Black, stacked in a solid block. Loud and very recognisable at small sizes.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l4">tomot<span class="dot d1">ı</span>k<span class="dot d2">ı</span></div></div>
+<div class="light"><div class="sm l4">tomot<span class="dot d1">ı</span>k<span class="dot d2">ı</span></div><div class="fav"><div class="ic big i4"><i style="background:var(--hot);width:10px;height:10px"></i><i style="background:var(--amber);width:10px;height:10px"></i></div><div class="ic i4"><i style="background:var(--hot)"></i><i style="background:var(--amber)"></i></div></div></div>
+<div class="meta"><b>04</b><strong>Two dots</strong><p>Space Grotesk; the dots on the i’s are coloured, like stories lighting up. Favicon is just the two dots.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l5"><div class="n">Tomotiki</div><div class="s">AUTOMATED TECH NEWS</div></div></div>
+<div class="light"><div class="sm l5"><div class="n">Tomotiki</div></div><div class="fav"><div class="ic big i5" style="font-size:30px">T</div><div class="ic i5">T</div></div></div>
+<div class="meta"><b>05</b><strong>Masthead</strong><p>Playfair small caps between double rules. Classic front page, a little serious.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l6">t<span class="o1">o</span>m<span class="o2">o</span>tiki</div></div>
+<div class="light"><div class="sm l6">t<span class="o1">o</span>m<span class="o2">o</span>tiki</div><div class="fav"><div class="ic big i6" style="font-size:30px">t</div><div class="ic i6">t</div></div></div>
+<div class="meta"><b>06</b><strong>Friendly</strong><p>Fredoka, rounded, with the two o’s coloured. Light-hearted; less “news”, more “app”.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l7"><div class="bars"><i></i><i></i><i></i></div>tomotiki</div></div>
+<div class="light"><div class="sm l7"><div class="bars"><i></i><i></i><i></i></div>tomotiki</div><div class="fav"><div class="ic big i7"><i style="width:30px;height:7px;background:var(--hot)"></i><i style="width:21px;height:7px;background:var(--amber)"></i><i style="width:12px;height:7px;background:var(--cool)"></i></div><div class="ic i7" style="padding-left:5px"><i style="width:20px;background:var(--hot)"></i><i style="width:14px;background:var(--amber)"></i><i style="width:8px;background:var(--cool)"></i></div></div></div>
+<div class="meta"><b>07</b><strong>Ranked</strong><p>Inter Tight, heavy capitals, with three shrinking bars: the ranking is the brand.</p></div></div>
+
+<div class="card"><div class="stage"><div class="l8">tomo<em>tiki</em><sup>NEWS</sup></div></div>
+<div class="light"><div class="sm l8">tomo<em>tiki</em></div><div class="fav"><div class="ic big i8" style="font-size:36px">t</div><div class="ic i8">t</div></div></div>
+<div class="meta"><b>08</b><strong>Quiet</strong><p>Instrument Serif, thin and elegant, amber italic. Calm, magazine-like.</p></div></div>
+
+</div></div></body></html>

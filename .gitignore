@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+site/
+*.tmp
+.playwright-cli/
+.fastembed_cache/
+.cache/
+.env
