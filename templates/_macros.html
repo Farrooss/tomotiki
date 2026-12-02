@@ -45,7 +45,9 @@
     {% endif %}
     {% set others = s.outlets | reject('equalto', s.source_name) | list %}
     {% if others %}
-    <div class="outlets">{% for o in others[:5] %}<span>{{ o }}</span>{% endfor %}{% if others | length > 5 %}<span>+{{ others | length - 5 }}</span>{% endif %}</div>
+    {% set links = outlet_links(s) %}
+    {% macro chip(o) %}{% if links[o] %}<a href="{{ links[o] }}" title="{{ o }}’s story">{{ o }}</a>{% else %}<span>{{ o }}</span>{% endif %}{% endmacro %}
+    <div class="outlets">{% for o in others[:5] %}{{ chip(o) }}{% endfor %}{% if others | length > 5 %}<details class="more"><summary aria-label="Show {{ others | length - 5 }} more outlets">+{{ others | length - 5 }}</summary><div>{% for o in others[5:] %}{{ chip(o) }}{% endfor %}</div></details>{% endif %}</div>
     {% endif %}
   </div>
 </article>

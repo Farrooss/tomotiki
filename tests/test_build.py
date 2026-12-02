@@ -212,3 +212,13 @@ def test_static_copied(site):
     assert (site / "style.css").read_text() == (build.STATIC / "style.css").read_text()
     ET.parse(site / "favicon.svg")
     shutil.rmtree(site)
+
+
+def test_lead_outlet_chips_link_to_each_outlets_article(site):
+    html = (site / "index.html").read_text()
+    box = re.search(r'<div class="outlets">.*?</div>\s*</div>', html, re.S).group(0)
+    links = re.findall(r'<a href="(https?://[^"]+)"[^>]*>([^<]+)</a>', box)
+    assert links, "outlet chips should be links"
+    assert len({u for u, _ in links}) == len(links)  # each outlet points to its own article
+    if "<summary" in box:  # the "+N" chip expands to the remaining outlets, also linked
+        assert re.search(r"<details class=\"more\">.*<a href=", box, re.S)
