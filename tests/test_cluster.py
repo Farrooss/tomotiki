@@ -73,7 +73,7 @@ def test_source_posting_twice_counts_once():
     assert s.outlet_count == 2
     assert s.outlets == ["Verge", "Wired"]
     twice = run([art(1, "a", "verge", 2.0), art(2, "a", "verge", 2.0, mins_ago=30)])[0]
-    once = run([art(2, "a", "verge", 2.0, mins_ago=30)])[0]
+    once = run([art(1, "a", "verge", 2.0)])[0]  # an outlet counts from its FIRST article on the story
     assert twice.outlet_count == 1
     assert twice.score == pytest.approx(once.score, rel=0.02)
 
@@ -188,3 +188,18 @@ def test_fixture_loads_and_clusters_with_fake_vectors():
     # perfect vectors: every labelled event becomes exactly one story
     assert len(stories) == len(events)
     assert all(s.outlet_count == len({a.source_id for a in arts if a.id in s.article_ids}) for s in stories)
+
+
+def test_newer_story_with_more_outlets_ranks_higher():
+    """Owner rule: more outlets + newer must beat fewer outlets + older; prestige only nudges."""
+    old_few = [art(i, "c", src, 3.0, mins_ago=600) for i, src in enumerate(["reuters", "ft", "nyt"])]
+    new_many = [art(10 + i, "d", src, 1.0, mins_ago=120) for i, src in enumerate(["v", "w", "x", "y", "z"])]
+    stories = run(old_few + new_many)
+    assert set(stories[0].article_ids) == {f"a{10 + i}" for i in range(5)}
+
+
+def test_stale_story_fades():
+    fresh = [art(i, "e", src, mins_ago=60) for i, src in enumerate(["p", "q", "r"])]
+    stale = [art(10 + i, "f", src, mins_ago=60 * 14) for i, src in enumerate(["s", "t", "u", "v", "w", "x"])]
+    stories = run(fresh + stale)
+    assert set(stories[0].article_ids) == {"a0", "a1", "a2"}

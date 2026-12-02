@@ -46,6 +46,12 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (ranking)
+- Owner saw newer stories with more outlets ranked below older ones with fewer. Cause: W**0.8 let a few
+  high-weight outlets dominate, decay ran from the NEWEST article (one fresh straggler kept old stories
+  hot) and a velocity bonus amplified that. New formula: decayed sum per outlet (half-life 12h, prestige
+  damped to ±15%/weight point) × stale factor. Inversions in top 30: 11 → 5 (near-ties).
+  Eval script idea: count pairs (A above B, B has more outlets and is newer) — keep it low when tuning.
 ### 2026-12-03 (clean URLs)
 - Pages are folders now: `/ai/`, `/latest/` instead of `ai.html` (owner wants clean URLs; future
   form `tech.tomotiki.com/ai`). Links are relative with a `root` prefix. Old `*.html` URLs were live
