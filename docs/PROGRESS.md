@@ -13,6 +13,7 @@ it is what the next Claude session starts from.
 3. Owner adds `ANTHROPIC_API_KEY` secret to turn on headline rewriting.
 4. Tune clustering threshold on a few days of real data.
 5. Domain tomotiki.com: buy, add CNAME, point DNS at GitHub Pages.
+6. Later: multi-section refactor (tech becomes one section; niche sections) — see ARCHITECTURE "Future: multiple sections".
 
 ## Log
 ### 2026-12-03
