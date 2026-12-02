@@ -1,5 +1,33 @@
 [
  {
+  "id": "e11523de4eae9f02233c129e29fa94e069c5d733",
+  "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro",
+  "title": "You can now build apps with AI coding agents in FileMaker Pro",
+  "summary": "Apple-owned Claris today rolled out early access to its Agentic Development Kit for FileMaker, which lets users connect AI coding tools to FileMaker Pro to build and modify custom business apps. Here are the details. more…",
+  "source_id": "9to5mac",
+  "source_name": "9to5Mac",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T22:27:34Z",
+  "fetched": "2026-12-02T22:28:14.291586Z"
+ },
+ {
+  "id": "ee5a28d9d1a0df66c0ed2acfdf9b8bdcee4a2170",
+  "url": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
+  "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs",
+  "summary": "OpenAI has held talks with Cowboy Labs about a possible acquisition of the startup, which runs a marketplace for buying and selling agents made by developers, according to people familiar with the discussions. Cowboy was founded in November 2025 and emerged from stealth last month with $5 ...",
+  "source_id": "theinformation",
+  "source_name": "The Information",
+  "source_weight": 2.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T22:24:33Z",
+  "fetched": "2026-12-02T22:28:14.291586Z"
+ },
+ {
   "id": "1a66b316fe98969925a4eb9c1b1f2251dbd9fbe9",
   "url": "https://www.theinformation.com/briefings/aws-helps-openai-anthropic-models-run-private-data-centers",
   "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
@@ -56,6 +84,21 @@
   ],
   "published": "2026-12-02T22:17:06Z",
   "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
+  "id": "83fd89b4ed678d1b572f8d0518150a778ed33f5d",
+  "url": "https://siliconangle.com/2026/12/02/bonusx-relies-graphs-ai-help-users-uncover-public-benefits-navigate-bureaucraciesi-neo4jdatatoknowledge",
+  "title": "BonusX relies on graphs and AI to help users uncover public benefits and navigate bureaucracies",
+  "summary": "“Simple” and “bureaucracy” rarely go together, yet a personal assistant in Italy is designed to simplify access to public benefits. BonusX developed a platform that helps people discover the tax and welfare benefits they are entitled to and manage the application process from start to finish. More than €10 billion in public welfare funds remain […]",
+  "source_id": "siliconangle",
+  "source_name": "SiliconANGLE",
+  "source_weight": 1.0,
+  "topics": [
+   "cloud",
+   "business"
+  ],
+  "published": "2026-12-02T22:17:06Z",
+  "fetched": "2026-12-02T22:28:14.291586Z"
  },
  {
   "id": "29a06a740d3adaf2bf501e946e14a65d46a3d76e",
@@ -316,6 +359,20 @@
   ],
   "published": "2026-12-02T21:57:31Z",
   "fetched": "2026-12-02T22:02:48.779221Z"
+ },
+ {
+  "id": "8a8baed46bfa9103fac1fa3e320651b541d792c5",
+  "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+  "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+  "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+  "source_id": "darkreading",
+  "source_name": "Dark Reading",
+  "source_weight": 1.0,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T21:57:23Z",
+  "fetched": "2026-12-02T22:28:14.291586Z"
  },
  {
   "id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
@@ -2095,6 +2152,18 @@
   ],
   "published": "2026-12-02T19:58:45Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
+ },
+ {
+  "id": "d28882c5b39e54edcae1d4115ae8def4e0106fd7",
+  "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
+  "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
+  "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset",
+  "source_id": "guardian",
+  "source_name": "The Guardian",
+  "source_weight": 2.5,
+  "topics": [],
+  "published": "2026-12-02T19:57:07Z",
+  "fetched": "2026-12-02T22:28:14.291586Z"
  },
  {
   "id": "0b478f3d8d668bfe6c6990a7c1dd74c640ff6119",
@@ -25231,34 +25300,6 @@
    "apple"
   ],
   "published": "2026-11-30T22:29:19Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "53b5fb8788db39e861c7a31325e3e6e17cfc3b01",
-  "url": "https://insideevs.com/news/817279/battery-swap-hyundai-mercury-concept",
-  "title": "Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It",
-  "summary": "The Hyundai Mercury Concept is made for China and features the ability to swap batteries thanks to CATL.",
-  "source_id": "insideevs",
-  "source_name": "InsideEVs",
-  "source_weight": 1.0,
-  "topics": [
-   "ev"
-  ],
-  "published": "2026-11-30T22:28:08Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "bb6d38490540da2b1ee68e1f3ff951986425bbc6",
-  "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
-  "title": "Grab an all-AMD RX 9070 XT gaming PC for $600 off",
-  "summary": "The iBuypower RDY Element 9 Pro R08V2 is an all-AMD rig with a Ryzen 7 7800X3D processor, an RX 9070 XT graphics card, and 32 GB of RAM currently going for a mere $2,349 with promo code CYBERWEEK.",
-  "source_id": "tomshardware",
-  "source_name": "Tom's Hardware",
-  "source_weight": 1.5,
-  "topics": [
-   "chips"
-  ],
-  "published": "2026-11-30T22:26:26Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
  }
 ]
