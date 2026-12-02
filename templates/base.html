@@ -19,11 +19,11 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 <meta property="og:description" content="{{ desc }}">
 <meta property="og:url" content="{{ base_url }}{{ page }}">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}favicon.svg?v={{ asset_v['favicon.svg'] }}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="tomotiki" href="{{ root }}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500;1,9..144,700&family=Space+Grotesk:wght@700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ root }}style.css">
+<link rel="stylesheet" href="{{ root }}style.css?v={{ asset_v['style.css'] }}">
 </head>
 <body>
 <a class="skip" href="#content">Skip to stories</a>

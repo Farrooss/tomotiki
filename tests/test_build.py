@@ -169,13 +169,13 @@ def test_relative_asset_paths(site):
                 continue
             assert not ref.startswith("/"), f"{page}: absolute path {ref}"
             assert ".html" not in ref, f"{page}: non-clean URL {ref}"
-            target = (page.parent / ref).resolve()
+            target = (page.parent / ref.split("?")[0]).resolve()
             assert target.exists(), f"{page}: broken link {ref}"
             assert site.resolve() in [target, *target.parents], f"{page}: link escapes site {ref}"
     html = (site / "index.html").read_text()
-    assert 'href="./style.css"' in html and 'href="./favicon.svg"' in html and 'href="./feed.xml"' in html
+    assert 'href="./style.css?v=' in html and 'href="./favicon.svg?v=' in html and 'href="./feed.xml"' in html
     sub = (site / "latest" / "index.html").read_text()
-    assert 'href="../style.css"' in sub and 'href="../ai/"' in sub
+    assert 'href="../style.css?v=' in sub and 'href="../ai/"' in sub
 
 
 def test_base_url_and_meta(tmp_path, monkeypatch):
