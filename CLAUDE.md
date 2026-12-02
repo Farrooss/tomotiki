@@ -9,7 +9,7 @@ but with no editors). Read these files before doing anything:
 3. `docs/DESIGN.md` — the approved look, logo and headline rules. Don't drift from it.
 
 ## The product in one paragraph
-Every ~15 minutes a GitHub Actions job reads ~100+ tech RSS feeds, groups articles about
+Every 2 hours (for now; was 15 min) a GitHub Actions job reads ~100+ tech RSS feeds, groups articles about
 the same event (embeddings + similarity), ranks the groups by how many outlets cover them,
 their importance and recency, rewrites clickbait headlines into plain specific ones (Claude
 API, optional), and publishes one static page to GitHub Pages. One headline + short

@@ -6,7 +6,7 @@ it is what the next Claude session starts from.
 ## Current state (2026-12-03)
 - **Pipeline works end to end locally**: `uv run python -m tomotiki run` → 143 feeds, ~1,800 articles
   in the 48h window, ~200 ranked stories, site in `site/` (~12s; first run ~45s to embed everything).
-- 84 tests pass (`uv run pytest`). CI: `test.yml` on every push; `update.yml` every 15 min +
+- 84 tests pass (`uv run pytest`). CI: `test.yml` on every push; `update.yml` every 2 hours (owner's choice 2026-12-03; was 15 min) +
   on push → runs the pipeline, commits `data/*.json`, deploys `site/` to GitHub Pages
   (https://farrooss.github.io/tomotiki/). Pages is enabled with build type "workflow".
 - Rewrite stage is ready but **inactive until the owner adds the `ANTHROPIC_API_KEY` repo secret**
@@ -60,6 +60,9 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (schedule)
+- Update schedule changed from every 15 min to every 2 hours (owner: "for now"). Revert = cron back to
+  `*/15 * * * *` in update.yml. Pushes to main still trigger a run.
 ### 2026-12-03 (late)
 - LIVE ticker scrolls (8 newest, ~35 px/s, pauses on hover anywhere on the strip); LIVE word has a slow tilted
   left-to-right light instead of a dot. CSS/favicon links carry `?v=<hash>` cache-busting.
