@@ -29,10 +29,10 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 <a class="skip" href="#content">Skip to stories</a>
 
 <div class="strip"><div class="wrap">
-  <span class="live"><span class="pulse" aria-hidden="true"></span>LIVE</span>
+  <span class="live">LIVE</span>
   {% if ticker %}
   <div class="ticker" aria-label="Newest headlines">
-    <div class="track" style="--dur:{{ ticker | length * 10 }}s">
+    <div class="track" style="--dur:{{ ticker | length * 16 }}s">
     {% for copy in (1, 2) %}{# second copy makes the loop seamless; hidden from screen readers and tab order #}
     {% for s in ticker %}
     <span{% if copy == 2 %} aria-hidden="true"{% endif %}><b><time datetime="{{ iso(s.last_updated) }}" data-ts="{{ iso(s.last_updated) }}" data-age="short">{{ fmt_age(s.last_updated, now, 'short') }}</time></b><a href="{{ s.url }}"{% if copy == 2 %} tabindex="-1"{% endif %}>{{ s.headline }}</a></span>
