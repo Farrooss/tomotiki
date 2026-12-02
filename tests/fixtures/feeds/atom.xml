@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Atom</title>
+  <id>urn:example:atom</id>
+  <updated>2026-12-03T11:00:00Z</updated>
+  <entry>
+    <title type="html">Regulators fine &lt;em&gt;MegaCorp&lt;/em&gt; $2B</title>
+    <link rel="alternate" href="https://news.example.org/fine.html#top"/>
+    <id>urn:example:1</id>
+    <updated>2026-12-03T06:30:00+01:00</updated>
+    <content type="html">&lt;p&gt;The fine is the largest ever.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Second entry</title>
+    <link rel="alternate" href="https://news.example.org/second"/>
+    <id>urn:example:2</id>
+    <published>2026-12-02T20:00:00Z</published>
+    <updated>2026-12-03T09:00:00Z</updated>
+    <summary>Short summary.</summary>
+  </entry>
+</feed>

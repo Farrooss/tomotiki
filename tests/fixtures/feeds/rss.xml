@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:feedburner="http://rssnamespace.org/feedburner/ext/1.0">
+<channel>
+  <title>Example Tech</title>
+  <link>https://example.com/</link>
+  <description>Fixture feed</description>
+  <item>
+    <title>  Acme &amp; Co   unveils
+      new chip  </title>
+    <link>https://Example.com/2026/12/acme-chip/?utm_source=rss&amp;utm_medium=feed&amp;id=7#comments</link>
+    <description>&lt;p&gt;Acme said on &lt;b&gt;Wednesday&lt;/b&gt; that its new chip is &amp;quot;fast&amp;quot;.&lt;/p&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description>
+    <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
+    <category>Chips</category>
+  </item>
+  <item>
+    <title>[Sponsor] Try FooCloud free for 30 days</title>
+    <link>https://example.com/sponsor/foocloud</link>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Old news about a merger</title>
+    <link>https://example.com/2026/11/old-merger</link>
+    <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Item without a link</title>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Acme &amp; Co unveils new chip!</title>
+    <link>https://example.com/2026/12/acme-chip-update</link>
+    <pubDate>Thu, 03 Dec 2026 10:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>AirPods Pro drop to their lowest price ever</title>
+    <link>https://example.com/2026/12/airpods-deal</link>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Deals</category>
+  </item>
+  <item>
+    <title>Startup schedules launch from the future</title>
+    <link>https://example.com/2026/12/future</link>
+    <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Undated post about kernels</title>
+    <link>https://example.com/2026/12/undated</link>
+    <description>Linux 7.0 is out. The post Undated post about kernels appeared first on Example Tech.</description>
+  </item>
+  <item>
+    <title>Feedproxy wrapped story</title>
+    <link>https://feedproxy.google.com/~r/example/~3/abc123/</link>
+    <feedburner:origLink>https://example.com/2026/12/real-story/?fbclid=xyz</feedburner:origLink>
+    <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
