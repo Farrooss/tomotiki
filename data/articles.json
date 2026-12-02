@@ -1,5 +1,92 @@
 [
  {
+  "id": "ee301d77b34b6c3d615bec6bab56b176f69a581f",
+  "url": "https://siliconangle.com/2026/12/02/data-harmonization-base-agentic-retail-catalyst-awsreinvent",
+  "title": "AI shopping agents push retailers to rethink their data foundations",
+  "summary": "Data harmonization is becoming the price of entry for retailers as AI agents start shopping on behalf of consumers. Systems built for human shoppers now have to serve agents, and agentic commerce is rewriting their requirements. A single purchase can depend on product, pricing, inventory and delivery information spread across multiple systems. Agents don’t move […]",
+  "source_id": "siliconangle",
+  "source_name": "SiliconANGLE",
+  "source_weight": 1.0,
+  "topics": [
+   "cloud",
+   "business"
+  ],
+  "published": "2026-12-02T22:18:20Z",
+  "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
+  "id": "35424604970e196818e80a7038904a66e5ddcc92",
+  "url": "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings",
+  "title": "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings",
+  "summary": "The National Security Agency on Wednesday called for an upgrade in all National Security Systems, which are federal information systems of a certain cybersecurity sensitivity, to accelerate their transition to cryptographic methods robust to being broken by quantum computers. The shift to ...",
+  "source_id": "theinformation",
+  "source_name": "The Information",
+  "source_weight": 2.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T22:17:47Z",
+  "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
+  "id": "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2",
+  "url": "https://siliconangle.com/2026/12/02/personal-assistant-bonusx-graphs-ai-neo4jdatatoknowledge",
+  "title": "BonusX relies on graphs and AI to help users uncover benefits and navigate bureaucracies",
+  "summary": "“Simple” and “bureaucracy” rarely go together, yet a personal assistant in Italy is designed to simplify access to public benefits. BonusX developed a platform that helps people discover the tax and welfare benefits they are entitled to and manage the application process from start to finish. More than €10 billion in public welfare funds remain […]",
+  "source_id": "siliconangle",
+  "source_name": "SiliconANGLE",
+  "source_weight": 1.0,
+  "topics": [
+   "cloud",
+   "business"
+  ],
+  "published": "2026-12-02T22:17:06Z",
+  "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
+  "id": "29a06a740d3adaf2bf501e946e14a65d46a3d76e",
+  "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+  "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+  "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
+  "source_id": "decrypt",
+  "source_name": "Decrypt",
+  "source_weight": 1.0,
+  "topics": [
+   "crypto"
+  ],
+  "published": "2026-12-02T22:16:02Z",
+  "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
+  "id": "5cc3381fec1634b9b48da23cf2c229ec9703bb5f",
+  "url": "https://siliconangle.com/2026/12/02/business-data-dell-ai-data-platform-thecube-aifactoriesdatacenters",
+  "title": "AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure",
+  "summary": "AI agents are changing how enterprises access, manage and secure their data, exposing limitations in storage infrastructure built for traditional applications. As organizations move beyond AI experimentation, the challenge is no longer simply making data available. It’s ensuring agents can access the right information without compromising security or requiring costly data movement. That shift is […]",
+  "source_id": "siliconangle",
+  "source_name": "SiliconANGLE",
+  "source_weight": 1.0,
+  "topics": [
+   "cloud",
+   "business"
+  ],
+  "published": "2026-12-02T22:14:23Z",
+  "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
+  "id": "645199ecaa7d1a2dab826270e74adcca0e1ab5bf",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTeTdOSS1POGNPQW04Qk10RXBmWTBNcmlnVFZkcTltTmdHRXZFb3NLWWVMaXBkT1dZQk4yTmFibm9KSGZ5bFVrZ3VweEF4dlUwMFp2VU9MdWswc05vZHNkT3ZTOWJVLU9oZHhCOG9OOXRjN0x3NzBpaDhmOA",
+  "title": "Flock Safety Lays Off 28% of Its Staff",
+  "summary": "",
+  "source_id": "wsj",
+  "source_name": "The Wall Street Journal",
+  "source_weight": 3.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T22:13:17Z",
+  "fetched": "2026-12-02T22:19:16.507408Z"
+ },
+ {
   "id": "e9bc9b201bd63ac8426c11d494972817a54b75b1",
   "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling",
   "title": "Instagram Cracking Down on Unlabeled Realistic AI Content",
@@ -25186,35 +25273,6 @@
    "crypto"
   ],
   "published": "2026-11-30T22:19:34Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "e093bb0035b60f222f07e3c1578c99d7e55d2814",
-  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "summary": "",
-  "source_id": "huggingface",
-  "source_name": "Hugging Face",
-  "source_weight": 0.5,
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "published": "2026-11-30T22:15:02Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "2566e5912441458d497495bd78d9433feb42caad",
-  "url": "https://9to5google.com/2026/11/30/nothing-essential-app",
-  "title": "Nothing teases ‘Essential’ app launching soon with its new earbuds – here’s what it can do",
-  "summary": "Alongside its new AI recorder, Ear (note), Nothing is launching an “Essential” app that will be able to organize recordings and act on what it “hears.” more…",
-  "source_id": "9to5google",
-  "source_name": "9to5Google",
-  "source_weight": 1.0,
-  "topics": [
-   "google"
-  ],
-  "published": "2026-11-30T22:15:00Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
  }
 ]
