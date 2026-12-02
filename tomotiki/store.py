@@ -61,5 +61,8 @@ def save_rewrites(items: dict[str, Rewrite]) -> None:
 
 
 def write_json(path: Path, obj) -> None:
+    """Write JSON atomically (temp file + rename) so a crash never leaves half a file."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=1, default=str))
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj, indent=1, default=str))
+    tmp.replace(path)
