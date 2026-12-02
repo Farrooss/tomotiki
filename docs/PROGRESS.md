@@ -46,6 +46,10 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (clean URLs)
+- Pages are folders now: `/ai/`, `/latest/` instead of `ai.html` (owner wants clean URLs; future
+  form `tech.tomotiki.com/ai`). Links are relative with a `root` prefix. Old `*.html` URLs were live
+  for ~1 hour only, so no redirects were added.
 ### 2026-12-03 (topics)
 - Topics now come from each article's own title/summary via regex rules (`tomotiki/topics.py`):
   title hit = 2 pts, summary hit = 1, keep >= 2; specialist sources (<= 2 topics) are a fallback.

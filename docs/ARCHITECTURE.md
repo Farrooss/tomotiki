@@ -7,7 +7,7 @@
 | collect | `tomotiki/collect.py` + `sources.yaml` | feeds, `data/articles.json` | `data/articles.json` (48h rolling window, deduped by canonical URL) |
 | cluster | `tomotiki/cluster.py` | `data/articles.json`, previous `data/stories.json` | `data/stories.json` (ranked `Story` list, headline = original) |
 | rewrite | `tomotiki/rewrite.py` | `data/stories.json`, `data/rewrites.json` | `data/stories.json` (headline/description filled), `data/rewrites.json` cache |
-| build | `tomotiki/build.py` + `templates/` + `static/` | `data/stories.json` | `site/index.html`, `site/latest.html`, `site/<topic>.html`, `site/feed.xml`, `site/favicon.svg` |
+| build | `tomotiki/build.py` + `templates/` + `static/` | `data/stories.json` | `site/index.html`, `site/latest/index.html`, `site/<topic>/index.html`, `site/feed.xml`, `site/favicon.svg` |
 
 `python -m tomotiki run` runs all four; `rewrite` is optional (failure or missing key → skipped).
 The workflow commits changed `data/*.json` back to `main` (keeps state between runs and keeps
@@ -36,16 +36,23 @@ See `tomotiki/models.py` (single source of truth): `Source`, `Article`, `Story`,
 - **Topics:** detected per article from its own text by readable regex rules (`tomotiki/topics.py`),
   not inherited from the source (broad sources made tags meaningless). Source topics only as a
   fallback for specialist sources.
+- **Clean URLs:** every page is a folder with `index.html` (`/ai/`, `/latest/`), all internal links
+  relative via a `root` prefix (`./` or `../`), never `.html` in links (a test enforces it).
 - **Design:** static HTML, one CSS file, no JS needed, no images except `favicon.svg`.
 
 ## Future: multiple sections (owner's plan, 2026-12-03)
 Tech is planned to become ONE section of a wider site with niche news sections (owner thinks
-niche topics will grow readership). Keep that path cheap:
-- Treat "section" as the top level above topics: one sources file per section
-  (e.g. `sections/tech/sources.yaml`), its own data dir (`data/tech/`) and URL prefix (`/tech/`).
+niche topics will grow readership). **Each section gets its own subdomain**, topics are paths:
+`tech.tomotiki.com/ai`, `manutd.tomotiki.com/transfers`; `tomotiki.com` becomes a hub.
+Keep that path cheap:
+- One sources file + data dir + built site per section (e.g. `sections/tech/sources.yaml`,
+  `data/tech/`, `site/tech/`); each section's site is deployed at the ROOT of its subdomain, so
+  the current relative-link, folder-per-page layout carries over unchanged.
+- Topic rules (`tomotiki/topics.py`) become per-section config (tech: ai/chips/…; manutd: transfers/injuries/…).
 - Keep stage code section-agnostic (pass paths/config in, don't hard-code "tech").
-- Branding: the logo/wordmark stays site-wide; "Tech news with a pulse" becomes the tech
-  section's tagline, with a broader site tagline later.
+- Hosting: GitHub Pages serves one custom domain per repo (one repo per section, or move to
+  Cloudflare Pages/Workers which handle many subdomains from one project).
+- Branding: the logo stays site-wide; "Tech news with a pulse" is the tech section's tagline.
 Not implemented yet — do it as a refactor once the tech pipeline runs reliably.
 
 ## File ownership (for parallel work)

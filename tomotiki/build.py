@@ -2,9 +2,12 @@
 
 Outputs (all asset links relative, so the site works under /tomotiki/ on GitHub
 Pages and on a custom domain):
-    index.html     "Top": lead story, "Also big" 02-15, right rail
-    latest.html    every story, newest first
-    <topic>.html   one page per topic that has stories, ranked by score
+    index.html          "Top": lead story, "Also big" 02-15, right rail   -> /
+    latest/index.html   every story, newest first                         -> /latest/
+    <topic>/index.html  one page per topic that has stories, by score     -> /ai/, /chips/ ...
+Clean URLs: every page is a folder with an index.html, and all internal links are relative
+(`root` = "../" per folder level), so the site works under /tomotiki/ on GitHub Pages and at
+the root of a (sub)domain such as tech.tomotiki.com/ai/.
     feed.xml       RSS 2.0, top 30 stories
     static/*       copied to the site root (style.css, favicon.svg)
 
@@ -71,7 +74,7 @@ TOPICS: dict[str, tuple[str, str, str]] = {
     "crypto": ("Crypto", "c-pol", "var(--hot)"),
 }
 BADGE_COLOURS = ["#ff6a3d", "#b9a8ff", "#6fd3c1", "#ffb347", "#efe9dd", "#9edc8c"]
-RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon"}
+RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon", "static", "blogs"}
 
 
 # ---------- helpers (also exposed to templates) ----------
@@ -117,7 +120,7 @@ def topic_page(slug: str) -> str:
     safe = "".join(c if c.isalnum() or c == "-" else "-" for c in slug.lower()).strip("-") or "topic"
     if safe in RESERVED_PAGES:
         safe = f"topic-{safe}"
-    return f"{safe}.html"
+    return f"{safe}/"
 
 
 def badge_colour(name: str) -> str:
@@ -260,15 +263,18 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
 
     written: list[Path] = []
 
-    def render(template: str, filename: str, **ctx) -> None:
-        html = env.get_template(template).render(**common, **ctx, page=filename)
-        path = out / filename
+    def render(template: str, page: str, **ctx) -> None:
+        """page is the folder path relative to the site root: "" (home), "latest/", "ai/"."""
+        root = "../" * page.count("/") or "./"
+        html = env.get_template(template).render(**common, **ctx, page=page, root=root)
+        path = out / page / "index.html"
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html, encoding="utf-8")
         written.append(path)
 
-    render("index.html", "index.html", current="top", title=None,
+    render("index.html", "", current="top", title=None,
            lead=by_score[0] if by_score else None, rows=by_score[1:TOP_ROWS], first_rank=2)
-    render("list.html", "latest.html", current="latest", title="Latest",
+    render("list.html", "latest/", current="latest", title="Latest",
            label="Latest", rows=by_time, first_rank=1)
     for t in topics:
         members = [s for s in by_score if t in s.topics]
