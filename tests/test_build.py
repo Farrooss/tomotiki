@@ -71,11 +71,11 @@ def test_main_builds_from_store(tmp_store):
     store.save_articles(articles)
     build.main()
     site = tmp_store / "site"
-    for name in ("index.html", "latest.html", "feed.xml", "style.css", "favicon.svg"):
+    for name in ("index.html", "latest/index.html", "feed.xml", "style.css", "favicon.svg"):
         assert (site / name).is_file(), name
     topics = {t for s in stories for t in s.topics}
     for t in topics:
-        assert (site / build.topic_page(t)).is_file(), t
+        assert (site / build.topic_page(t) / "index.html").is_file(), t
 
 
 def test_lead_and_rows(site):
@@ -101,7 +101,7 @@ def test_lead_and_rows(site):
 
 
 def test_rewritten_tag_only_for_rewritten(site):
-    html = (site / "latest.html").read_text()
+    html = (site / "latest" / "index.html").read_text()
     rows = re.findall(r'<article class="row">(.*?)</article>', html, re.S)
     stories = {s.headline: s for s in load_fixture_stories()}
     assert len(rows) == len(stories)
@@ -124,7 +124,7 @@ def test_escaping(tmp_path):
                  url='https://example.com/?a=1&b="2"', topics=["<x>"])
     out = tmp_path / "site"
     build.build([evil], [], out, NOW)
-    for name in ("index.html", "latest.html"):
+    for name in ("index.html", "latest/index.html"):
         html = (out / name).read_text()
         assert "<script>alert" not in html
         assert "&lt;script&gt;alert(&#34;x&#34;)&lt;/script&gt; &amp; co" in html
@@ -137,7 +137,7 @@ def test_escaping(tmp_path):
 def test_empty_state(tmp_path):
     out = tmp_path / "site"
     build.build([], [], out, NOW)
-    for name in ("index.html", "latest.html"):
+    for name in ("index.html", "latest/index.html"):
         html = (out / name).read_text()
         assert "Warming up" in html and "15 minutes" in html
     root = ET.parse(out / "feed.xml").getroot()
@@ -159,16 +159,23 @@ def test_feed(site):
 
 
 def test_relative_asset_paths(site):
-    for page in site.glob("*.html"):
+    pages = list(site.rglob("index.html"))
+    assert len(pages) > 3
+    for page in pages:
         p = _Links()
         p.feed(page.read_text())
         for ref in p.refs:
             if ref.startswith(("https://", "http://", "#")):
                 continue
-            assert not ref.startswith("/"), f"{page.name}: absolute path {ref}"
-            assert (site / ref).exists(), f"{page.name}: broken link {ref}"
+            assert not ref.startswith("/"), f"{page}: absolute path {ref}"
+            assert ".html" not in ref, f"{page}: non-clean URL {ref}"
+            target = (page.parent / ref).resolve()
+            assert target.exists(), f"{page}: broken link {ref}"
+            assert site.resolve() in [target, *target.parents], f"{page}: link escapes site {ref}"
     html = (site / "index.html").read_text()
-    assert 'href="style.css"' in html and 'href="favicon.svg"' in html and 'href="feed.xml"' in html
+    assert 'href="./style.css"' in html and 'href="./favicon.svg"' in html and 'href="./feed.xml"' in html
+    sub = (site / "latest" / "index.html").read_text()
+    assert 'href="../style.css"' in sub and 'href="../ai/"' in sub
 
 
 def test_base_url_and_meta(tmp_path, monkeypatch):
@@ -177,12 +184,12 @@ def test_base_url_and_meta(tmp_path, monkeypatch):
     html = (out / "index.html").read_text()
     assert '<link rel="canonical" href="https://tomotiki.com/">' in html
     assert 'property="og:title"' in html and 'name="theme-color"' in html
-    assert '<link rel="canonical" href="https://tomotiki.com/latest.html">' in (out / "latest.html").read_text()
+    assert '<link rel="canonical" href="https://tomotiki.com/latest/">' in (out / "latest" / "index.html").read_text()
 
 
 def test_topic_page_ranked(site):
     stories = [s for s in build.ranked(load_fixture_stories()) if "ai" in s.topics]
-    html = (site / "ai.html").read_text()
+    html = (site / "ai" / "index.html").read_text()
     positions = [html.index(s.headline.replace("&", "&amp;")) for s in stories]
     assert positions == sorted(positions)
     assert 'aria-current="page">AI<' in html
@@ -198,7 +205,7 @@ def test_ages_and_helpers():
     assert build.heat_dots(40) == ["f"] * 6
     assert build.pulse_bars([0, 5, 10]) == [4, 50, 100]
     assert build.topic_label("opensource") == "Open source"
-    assert build.topic_page("index") == "topic-index.html"
+    assert build.topic_page("index") == "topic-index/"
 
 
 def test_static_copied(site):

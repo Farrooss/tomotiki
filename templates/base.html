@@ -9,18 +9,18 @@
 <meta name="description" content="{{ desc }}">
 <meta name="theme-color" content="#0d0e11">
 <meta name="color-scheme" content="dark">
-<link rel="canonical" href="{{ base_url }}{{ '' if page == 'index.html' else page }}">
+<link rel="canonical" href="{{ base_url }}{{ page }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="tomotiki">
 <meta property="og:title" content="{{ full_title }}">
 <meta property="og:description" content="{{ desc }}">
-<meta property="og:url" content="{{ base_url }}{{ '' if page == 'index.html' else page }}">
+<meta property="og:url" content="{{ base_url }}{{ page }}">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="tomotiki" href="feed.xml">
+<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="tomotiki" href="{{ root }}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500;1,9..144,700&family=Space+Grotesk:wght@700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="{{ root }}style.css">
 </head>
 <body>
 <a class="skip" href="#content">Skip to stories</a>
@@ -41,7 +41,7 @@
 <div class="wrap">
   <header class="mast">
     <div class="brand">
-      <a href="index.html" class="word logo" aria-label="tomotiki, home"><span aria-hidden="true"><span class="lt">t</span>omot<span class="li hot pulse">ı</span>k<span class="li amb">ı</span></span></a>
+      <a href="{{ root }}" class="word logo" aria-label="tomotiki, home"><span aria-hidden="true"><span class="lt">t</span>omot<span class="li hot pulse">ı</span>k<span class="li amb">ı</span></span></a>
     </div>
     <p class="tag"><span class="tdot" aria-hidden="true"></span>Tech news with a pulse.<br>What’s hot rises to the top. What’s not fades away.</p>
     <div class="stats">
@@ -51,12 +51,12 @@
     </div>
   </header>
   <nav aria-label="Sections">
-    <a href="index.html"{% if current == 'top' %} class="on" aria-current="page"{% endif %}>Top</a>
-    <a href="latest.html"{% if current == 'latest' %} class="on" aria-current="page"{% endif %}>Latest</a>
+    <a href="{{ root }}"{% if current == 'top' %} class="on" aria-current="page"{% endif %}>Top</a>
+    <a href="{{ root }}latest/"{% if current == 'latest' %} class="on" aria-current="page"{% endif %}>Latest</a>
     {% for t in nav %}
-    <a href="{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
+    <a href="{{ root }}{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
     {% endfor %}
-    <span class="sp"></span><a href="feed.xml">RSS</a>
+    <span class="sp"></span><a href="{{ root }}feed.xml">RSS</a>
   </nav>
 
   <main id="content">
@@ -65,7 +65,7 @@
 
   <footer>
     <span>Ranked automatically from {{ stats.sources | thousands }} {{ plural(stats.sources, 'source') }} · every headline links to the source</span>
-    <span>Built <time datetime="{{ iso(now) }}">{{ now.strftime('%b %-d, %Y, %H:%M UTC') }}</time> · <a href="feed.xml">RSS</a></span>
+    <span>Built <time datetime="{{ iso(now) }}">{{ now.strftime('%b %-d, %Y, %H:%M UTC') }}</time> · <a href="{{ root }}feed.xml">RSS</a></span>
   </footer>
 </div>
 <script>
