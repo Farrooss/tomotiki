@@ -22,10 +22,13 @@ See `tomotiki/models.py` (single source of truth): `Source`, `Article`, `Story`,
   10–30 min late). Planned upgrade path: Cloudflare Workers (~$5/mo) — keep stages free of
   GitHub-specific code so only the scheduler/deploy changes.
 - **Grouping:** `fastembed` with `BAAI/bge-small-en-v1.5` (ONNX, CPU, no torch) on
-  "title. summary"; cosine similarity + time window; greedy/union-find clustering. Model cached
-  in CI via actions/cache.
-- **Ranking:** score = f(distinct outlets, sum of source weights, recency decay, velocity).
-  Exact formula documented in `cluster.py`'s module docstring.
+  "title. summary". Average linkage with a pairwise floor: an article joins the cluster with the
+  best mean similarity if mean >= 0.74 (env `TOMOTIKI_THRESHOLD`), no member < 0.64, span <= 36h;
+  then a best-pair-first merge pass. Embeddings cached in `.cache/` (actions/cache in CI).
+  Known weakness: long sagas (e.g. multi-day hearings) split into a few stories — idea: merge
+  on shared strong entities. Debug: `uv run python -m tomotiki.cluster --explain`.
+- **Ranking:** `W^0.8 × 0.5^(h_since_newest/6) × 0.5^(h_since_first/48) × (1 + 0.15·min(sources_last_hour, 6))`,
+  W = sum of distinct source weights. Details in `cluster.py`'s docstring.
 - **Rewriting:** Claude API (`anthropic` SDK, structured JSON output via `client.messages.parse`
   with a Pydantic model). Model id from env `TOMOTIKI_MODEL`, default `claude-haiku-5-5`
   (owner's choice 2026-12-03, ~$1/month; `claude-opus-5-5` would be ~$30/month). Only stories shown on the page and not
