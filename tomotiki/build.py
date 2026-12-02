@@ -28,6 +28,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import store
 from .models import Article, Story, utcnow
+from .topics import detect as detect_topics
 
 log = logging.getLogger("tomotiki.build")
 
@@ -186,7 +187,7 @@ def nav_topics(stories: list[Story], topics: list[str]) -> list[str]:
 
 def heating(articles: list[Article], now: datetime) -> list[dict]:
     since = now - timedelta(hours=24)
-    counts = Counter(t for a in articles if _aware(a.published) >= since for t in dict.fromkeys(a.topics))
+    counts = Counter(t for a in articles if _aware(a.published) >= since for t in detect_topics(a))
     top = counts.most_common(HEATING)
     if not top:
         return []
