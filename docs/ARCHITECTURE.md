@@ -27,8 +27,8 @@ See `tomotiki/models.py` (single source of truth): `Source`, `Article`, `Story`,
 - **Ranking:** score = f(distinct outlets, sum of source weights, recency decay, velocity).
   Exact formula documented in `cluster.py`'s module docstring.
 - **Rewriting:** Claude API (`anthropic` SDK, structured JSON output via `client.messages.parse`
-  with a Pydantic model). Model id from env `TOMOTIKI_MODEL`, default `claude-opus-5-5`
-  (`claude-haiku-5-5` is ~40x cheaper — owner's choice). Only stories shown on the page and not
+  with a Pydantic model). Model id from env `TOMOTIKI_MODEL`, default `claude-haiku-5-5`
+  (owner's choice 2026-12-03, ~$1/month; `claude-opus-5-5` would be ~$30/month). Only stories shown on the page and not
   in the cache are sent. Cache key = lead article id + original headline.
 - **Design:** static HTML, one CSS file, no JS needed, no images except `favicon.svg`.
 
