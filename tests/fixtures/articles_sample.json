@@ -1,0 +1,917 @@
+[
+ {
+  "id": "1aedc30bc3fed742f14ac5b1d4ac8cdd788960c8",
+  "url": "https://reuters.example.com/e1-0",
+  "title": "US tightens AI chip export rules, adding 40 Chinese firms to entity list",
+  "summary": "The Commerce Department on Tuesday added 40 Chinese companies to its entity list and lowered the performance threshold for AI accelerators that need an export license.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "published": "2026-12-02T22:00:00+00:00",
+  "fetched": "2026-12-02T22:00:00+00:00",
+  "_event": "e1"
+ },
+ {
+  "id": "ac87b61261d46252ebe6989b087163ec3289d4ec",
+  "url": "https://bloomberg.example.com/e1-1",
+  "title": "Biden-Era Chip Curbs Expanded as Commerce Blacklists 40 Chinese Companies",
+  "summary": "The new rules cut the compute threshold for licensed exports and target firms the agency says helped route Nvidia GPUs to China.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "published": "2026-12-02T22:10:00+00:00",
+  "fetched": "2026-12-02T22:10:00+00:00",
+  "_event": "e1"
+ },
+ {
+  "id": "d679be20957647fa01a67ff0cd3b502df91e39bd",
+  "url": "https://theregister.example.com/e1-2",
+  "title": "Uncle Sam slaps another 40 Chinese outfits on the naughty list over AI chips",
+  "summary": "Commerce lowers the bar for which accelerators need a license; Nvidia and AMD shares slip in pre-market trading.",
+  "source_id": "theregister",
+  "source_name": "The Register",
+  "source_weight": 1.5,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "published": "2026-12-02T22:40:00+00:00",
+  "fetched": "2026-12-02T22:40:00+00:00",
+  "_event": "e1"
+ },
+ {
+  "id": "abf5ae53e5788a085fb22066d933b71a1e1bde8f",
+  "url": "https://tomshardware.example.com/e1-3",
+  "title": "New US export rules could block sales of Nvidia H20 successor to China",
+  "summary": "Lower compute thresholds announced Tuesday appear to cover Nvidia's planned China-specific accelerator.",
+  "source_id": "tomshardware",
+  "source_name": "Tom's Hardware",
+  "source_weight": 1.0,
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-02T23:00:00+00:00",
+  "fetched": "2026-12-02T23:00:00+00:00",
+  "_event": "e1"
+ },
+ {
+  "id": "d58251e2ed64acc5e12caba9de2be79bead3bc84",
+  "url": "https://smallblog.example.com/e1-4",
+  "title": "You won't believe what Washington just did to Nvidia",
+  "summary": "The latest export rules are bad news for Nvidia's China business.",
+  "source_id": "smallblog",
+  "source_name": "Byte Notes",
+  "source_weight": 0.5,
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-02T23:30:00+00:00",
+  "fetched": "2026-12-02T23:30:00+00:00",
+  "_event": "e1"
+ },
+ {
+  "id": "3670b8f0e67964310401b90b9e1234dde9e0a8a6",
+  "url": "https://verge.example.com/e2-5",
+  "title": "OpenAI launches GPT-6 mini with a 2 million token context window",
+  "summary": "The smaller model is available today in ChatGPT and the API at a fifth of the price of GPT-6.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T20:40:00+00:00",
+  "fetched": "2026-12-02T20:40:00+00:00",
+  "_event": "e2"
+ },
+ {
+  "id": "084eb7628654e31955553954d2ed2de2ec2f1c28",
+  "url": "https://techcrunch.example.com/e2-6",
+  "title": "OpenAI's GPT-6 mini is cheaper, faster and reads 2M tokens",
+  "summary": "OpenAI says GPT-6 mini costs $0.30 per million input tokens and is rolling out to free ChatGPT users.",
+  "source_id": "techcrunch",
+  "source_name": "TechCrunch",
+  "source_weight": 2.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T20:50:00+00:00",
+  "fetched": "2026-12-02T20:50:00+00:00",
+  "_event": "e2"
+ },
+ {
+  "id": "fecce10737455d01ed18b1eff5d27fec91cc2dc8",
+  "url": "https://wired.example.com/e2-7",
+  "title": "This changes everything for cheap AI",
+  "summary": "OpenAI's new small model undercuts rivals on price while matching last year's flagship on benchmarks.",
+  "source_id": "wired",
+  "source_name": "Wired",
+  "source_weight": 2.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T21:30:00+00:00",
+  "fetched": "2026-12-02T21:30:00+00:00",
+  "_event": "e2"
+ },
+ {
+  "id": "2c603307687103b6da99621de356414e6631a50c",
+  "url": "https://engadget.example.com/e2-8",
+  "title": "GPT-6 mini arrives in ChatGPT for free users",
+  "summary": "The model replaces GPT-5.5 mini as the default for logged-out and free accounts.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 1.5,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T21:40:00+00:00",
+  "fetched": "2026-12-02T21:40:00+00:00",
+  "_event": "e2"
+ },
+ {
+  "id": "92ae3e95303e88ba4462a412a546756a155e97df",
+  "url": "https://zdnet.example.com/e2-9",
+  "title": "What is GPT-6 mini? Everything you need to know",
+  "summary": "OpenAI's new compact model supports a 2 million token context and costs $0.30 per million input tokens.",
+  "source_id": "zdnet",
+  "source_name": "ZDNet",
+  "source_weight": 1.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T22:20:00+00:00",
+  "fetched": "2026-12-02T22:20:00+00:00",
+  "_event": "e2"
+ },
+ {
+  "id": "caab48067f2b606ea777a1005f7dfe1c64bc305b",
+  "url": "https://reuters.example.com/e3-10",
+  "title": "EU fines Apple 1.2 billion euros over App Store steering rules",
+  "summary": "The European Commission said Apple broke the Digital Markets Act by restricting developers from pointing users to cheaper offers.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "apple",
+   "policy"
+  ],
+  "published": "2026-12-02T19:00:00+00:00",
+  "fetched": "2026-12-02T19:00:00+00:00",
+  "_event": "e3"
+ },
+ {
+  "id": "e5a772ded257c69fa2e8529db9031e72bd291c43",
+  "url": "https://bloomberg.example.com/e3-11",
+  "title": "Apple Hit With \u20ac1.2 Billion EU Fine in Second DMA Penalty",
+  "summary": "Apple said it would appeal the decision, its second penalty under the Digital Markets Act.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "topics": [
+   "apple",
+   "policy"
+  ],
+  "published": "2026-12-02T19:10:00+00:00",
+  "fetched": "2026-12-02T19:10:00+00:00",
+  "_event": "e3"
+ },
+ {
+  "id": "316a9d3457a5385fd44f1e092b9a0bd8c0c8e1ad",
+  "url": "https://9to5mac.example.com/e3-12",
+  "title": "Apple to appeal \u20ac1.2B EU fine over App Store anti-steering",
+  "summary": "Apple calls the European Commission's decision 'unfair' and says it will appeal.",
+  "source_id": "9to5mac",
+  "source_name": "9to5Mac",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T19:50:00+00:00",
+  "fetched": "2026-12-02T19:50:00+00:00",
+  "_event": "e3"
+ },
+ {
+  "id": "ceee9ae942091bbaf4afa99658b4c49be27910bd",
+  "url": "https://macrumors.example.com/e3-13",
+  "title": "EU Fines Apple \u20ac1.2 Billion Under Digital Markets Act",
+  "summary": "The fine relates to Apple's rules on linking to outside payment options.",
+  "source_id": "macrumors",
+  "source_name": "MacRumors",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T20:00:00+00:00",
+  "fetched": "2026-12-02T20:00:00+00:00",
+  "_event": "e3"
+ },
+ {
+  "id": "773a376c89719f94654a8363f77daf7028784368",
+  "url": "https://9to5mac.example.com/e4-14",
+  "title": "Apple releases iOS 26.2 with Live Translation in Messages for more languages",
+  "summary": "iOS 26.2 adds Live Translation for Japanese and Korean, plus a new Sleep Score in the Health app.",
+  "source_id": "9to5mac",
+  "source_name": "9to5Mac",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T22:30:00+00:00",
+  "fetched": "2026-12-02T22:30:00+00:00",
+  "_event": "e4"
+ },
+ {
+  "id": "71445083e040ae57fb4d59f92c6e61ce68df4864",
+  "url": "https://macrumors.example.com/e4-15",
+  "title": "iOS 26.2 Now Available With Sleep Score and Expanded Live Translation",
+  "summary": "Apple today released iOS 26.2 to all users with Health and Messages updates.",
+  "source_id": "macrumors",
+  "source_name": "MacRumors",
+  "source_weight": 1.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T22:35:00+00:00",
+  "fetched": "2026-12-02T22:35:00+00:00",
+  "_event": "e4"
+ },
+ {
+  "id": "f822f88253baa15f310f626c4981e3f043f51303",
+  "url": "https://verge.example.com/e4-16",
+  "title": "iOS 26.2 is out now with a new sleep score",
+  "summary": "Apple's latest iPhone update scores your sleep and expands Live Translation.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-02T22:50:00+00:00",
+  "fetched": "2026-12-02T22:50:00+00:00",
+  "_event": "e4"
+ },
+ {
+  "id": "81365dab7d89974641cdfa9583b86712e74d6685",
+  "url": "https://bleeping.example.com/e5-17",
+  "title": "Ticketing giant Eventix confirms breach affecting 18 million customers",
+  "summary": "Eventix says attackers accessed names, emails and partial card numbers through a compromised Snowflake account.",
+  "source_id": "bleeping",
+  "source_name": "BleepingComputer",
+  "source_weight": 1.5,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T17:20:00+00:00",
+  "fetched": "2026-12-02T17:20:00+00:00",
+  "_event": "e5"
+ },
+ {
+  "id": "d039ea192f99b6916271de9aa9643c42c103444b",
+  "url": "https://theregister.example.com/e5-18",
+  "title": "Eventix admits 18M customer records swiped via cloud data warehouse",
+  "summary": "The ticket seller blames a contractor's stolen credentials; no passwords were exposed, it claims.",
+  "source_id": "theregister",
+  "source_name": "The Register",
+  "source_weight": 1.5,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T17:40:00+00:00",
+  "fetched": "2026-12-02T17:40:00+00:00",
+  "_event": "e5"
+ },
+ {
+  "id": "43d50763fd482e048714d2de92bb22a48c98d8f2",
+  "url": "https://techcrunch.example.com/e5-19",
+  "title": "Eventix data breach exposed 18 million people's personal information",
+  "summary": "The company is notifying affected users and offering a year of credit monitoring.",
+  "source_id": "techcrunch",
+  "source_name": "TechCrunch",
+  "source_weight": 2.0,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T18:10:00+00:00",
+  "fetched": "2026-12-02T18:10:00+00:00",
+  "_event": "e5"
+ },
+ {
+  "id": "aea2f2994f5b5bae2cd8b818634730aef3a4fa9a",
+  "url": "https://wired.example.com/e5-20",
+  "title": "The Eventix Hack Is Worse Than It Looks",
+  "summary": "Security researchers say the stolen data is already for sale on a cybercrime forum for $50,000.",
+  "source_id": "wired",
+  "source_name": "Wired",
+  "source_weight": 2.0,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T20:40:00+00:00",
+  "fetched": "2026-12-02T20:40:00+00:00",
+  "_event": "e5"
+ },
+ {
+  "id": "72e6081e7a44614de3a95a2d2ecfdcf377c7fec8",
+  "url": "https://cnbc.example.com/e6-21",
+  "title": "Microsoft to cut 6,000 jobs in latest round of layoffs",
+  "summary": "The cuts affect about 3% of the workforce, mostly in Xbox and LinkedIn, according to a memo seen by CNBC.",
+  "source_id": "cnbc",
+  "source_name": "CNBC",
+  "source_weight": 2.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T15:40:00+00:00",
+  "fetched": "2026-12-02T15:40:00+00:00",
+  "_event": "e6"
+ },
+ {
+  "id": "45f5f4cbc752d5a5f072425790a64ef83a249fd0",
+  "url": "https://bloomberg.example.com/e6-22",
+  "title": "Microsoft Plans to Eliminate About 6,000 Roles in Xbox, LinkedIn",
+  "summary": "The company says it is reallocating spending to AI data centers.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-02T15:50:00+00:00",
+  "fetched": "2026-12-02T15:50:00+00:00",
+  "_event": "e6"
+ },
+ {
+  "id": "96a831cd3a615fc1071af17f2383168c42aa0f62",
+  "url": "https://verge.example.com/e6-23",
+  "title": "Microsoft is laying off 6,000 people, hitting Xbox hard",
+  "summary": "Several Xbox studios are affected, according to an internal memo from Phil Spencer.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "business",
+   "gaming"
+  ],
+  "published": "2026-12-02T16:10:00+00:00",
+  "fetched": "2026-12-02T16:10:00+00:00",
+  "_event": "e6"
+ },
+ {
+  "id": "5ce209a25879302fc9bceeb2b245abb960716dd4",
+  "url": "https://verge.example.com/e7-24",
+  "title": "Windows 11 is getting a built-in AI agent that can change settings for you",
+  "summary": "Microsoft is testing a Copilot agent in Settings with Windows Insiders starting today.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "software"
+  ],
+  "published": "2026-12-02T23:00:00+00:00",
+  "fetched": "2026-12-02T23:00:00+00:00",
+  "_event": "e7"
+ },
+ {
+  "id": "2ef0a1c0fc7921d23c5637e645f521da0dc80c0c",
+  "url": "https://engadget.example.com/e7-25",
+  "title": "Microsoft's new Windows agent can tweak your PC settings",
+  "summary": "The feature, rolling out to Insiders, uses an on-device model on Copilot+ PCs.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 1.5,
+  "topics": [
+   "software"
+  ],
+  "published": "2026-12-02T23:10:00+00:00",
+  "fetched": "2026-12-02T23:10:00+00:00",
+  "_event": "e7"
+ },
+ {
+  "id": "22bdbef7cf2c052597dbaf4b07337656c2cbbee7",
+  "url": "https://reuters.example.com/e8-26",
+  "title": "SpaceX Starship completes first orbital flight and ship catch",
+  "summary": "SpaceX caught the Starship upper stage with its launch tower arms for the first time on Monday.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "space"
+  ],
+  "published": "2026-12-02T12:20:00+00:00",
+  "fetched": "2026-12-02T12:20:00+00:00",
+  "_event": "e8"
+ },
+ {
+  "id": "26153aba122eff27ff540905adafc5e5c2404d1a",
+  "url": "https://arstechnica.example.com/e8-27",
+  "title": "SpaceX catches a Starship upper stage for the first time",
+  "summary": "After reaching orbit, the ship returned to Starbase and was snagged by the tower's chopsticks.",
+  "source_id": "arstechnica",
+  "source_name": "Ars Technica",
+  "source_weight": 2.0,
+  "topics": [
+   "space"
+  ],
+  "published": "2026-12-02T12:30:00+00:00",
+  "fetched": "2026-12-02T12:30:00+00:00",
+  "_event": "e8"
+ },
+ {
+  "id": "3aa2175148f939e283636ed44b51d76ac4eb7147",
+  "url": "https://engadget.example.com/e8-28",
+  "title": "Watch SpaceX catch Starship's upper stage with 'chopsticks'",
+  "summary": "The milestone brings fully reusable Starship closer, SpaceX says.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 1.5,
+  "topics": [
+   "space"
+  ],
+  "published": "2026-12-02T13:10:00+00:00",
+  "fetched": "2026-12-02T13:10:00+00:00",
+  "_event": "e8"
+ },
+ {
+  "id": "67dc811fa69bdec6e9602f2d76b2aa43d87f7346",
+  "url": "https://smallblog.example.com/e9-29",
+  "title": "10 VS Code extensions I can't live without",
+  "summary": "A personal list of productivity extensions for web developers.",
+  "source_id": "smallblog",
+  "source_name": "Byte Notes",
+  "source_weight": 0.5,
+  "topics": [
+   "software"
+  ],
+  "published": "2026-12-02T23:40:00+00:00",
+  "fetched": "2026-12-02T23:40:00+00:00",
+  "_event": "e9"
+ },
+ {
+  "id": "042cb8eef65c0977bf367edde27113d96727c787",
+  "url": "https://bgr.example.com/e10-30",
+  "title": "Samsung's next foldable might be its thinnest yet",
+  "summary": "A leak suggests the Galaxy Z Fold 8 will be 8.2mm thick when folded.",
+  "source_id": "bgr",
+  "source_name": "BGR",
+  "source_weight": 0.5,
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-02T23:20:00+00:00",
+  "fetched": "2026-12-02T23:20:00+00:00",
+  "_event": "e10"
+ },
+ {
+  "id": "2b25341c2b89d3b653ebbeda957a6f6fd5f5b1b8",
+  "url": "https://arstechnica.example.com/e11-31",
+  "title": "Researchers demonstrate room-temperature quantum memory in diamond",
+  "summary": "A team at Delft stored a qubit for 10 seconds at room temperature using nitrogen-vacancy centers.",
+  "source_id": "arstechnica",
+  "source_name": "Ars Technica",
+  "source_weight": 2.0,
+  "topics": [
+   "science"
+  ],
+  "published": "2026-12-02T21:30:00+00:00",
+  "fetched": "2026-12-02T21:30:00+00:00",
+  "_event": "e11"
+ },
+ {
+  "id": "acd52d136f6ab3b04800fb7a555e9e0cc4b9b61e",
+  "url": "https://techcrunch.example.com/e12-32",
+  "title": "Fintech startup Ledgerly raises $80M Series B led by Index",
+  "summary": "Ledgerly makes accounting software for small businesses in Europe.",
+  "source_id": "techcrunch",
+  "source_name": "TechCrunch",
+  "source_weight": 2.0,
+  "topics": [
+   "startups"
+  ],
+  "published": "2026-12-02T23:30:00+00:00",
+  "fetched": "2026-12-02T23:30:00+00:00",
+  "_event": "e12"
+ },
+ {
+  "id": "f3e948a588bd6fbc98b9b212cfbad64268e12438",
+  "url": "https://zdnet.example.com/e13-33",
+  "title": "Linux 6.19 released with new scheduler and Rust drivers",
+  "summary": "Linus Torvalds released Linux 6.19 on Sunday with the sched_ext improvements and more Rust drivers.",
+  "source_id": "zdnet",
+  "source_name": "ZDNet",
+  "source_weight": 1.0,
+  "topics": [
+   "software"
+  ],
+  "published": "2026-12-02T14:00:00+00:00",
+  "fetched": "2026-12-02T14:00:00+00:00",
+  "_event": "e13"
+ },
+ {
+  "id": "c0bec972ed94454b4db983a953e2cf3aec226f02",
+  "url": "https://theregister.example.com/e13-34",
+  "title": "Torvalds pushes out Linux 6.19, notes 'calm' release cycle",
+  "summary": "The kernel adds more Rust-written drivers and scheduler tweaks.",
+  "source_id": "theregister",
+  "source_name": "The Register",
+  "source_weight": 1.5,
+  "topics": [
+   "software"
+  ],
+  "published": "2026-12-02T14:20:00+00:00",
+  "fetched": "2026-12-02T14:20:00+00:00",
+  "_event": "e13"
+ },
+ {
+  "id": "f8055598d649fc6a58381f9e61b7f2a4aebaee47",
+  "url": "https://reuters.example.com/e14-35",
+  "title": "Judge orders Google to share search data with rivals in antitrust remedy",
+  "summary": "US District Judge Amit Mehta stopped short of forcing a Chrome sale but ordered data sharing for six years.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "policy",
+   "google"
+  ],
+  "published": "2026-12-02T19:50:00+00:00",
+  "fetched": "2026-12-02T19:50:00+00:00",
+  "_event": "e14"
+ },
+ {
+  "id": "49093d844a45e37c5791b2642f64c4ff29102a2e",
+  "url": "https://bloomberg.example.com/e14-36",
+  "title": "Google Avoids Chrome Breakup But Must Share Search Data",
+  "summary": "The ruling requires Google to license search index and click data to qualified competitors.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "topics": [
+   "policy",
+   "google"
+  ],
+  "published": "2026-12-02T20:00:00+00:00",
+  "fetched": "2026-12-02T20:00:00+00:00",
+  "_event": "e14"
+ },
+ {
+  "id": "5aa6225443a5d5a9d1f0a468c8af73620f90846e",
+  "url": "https://verge.example.com/e14-37",
+  "title": "Google doesn't have to sell Chrome, judge rules",
+  "summary": "But the company will have to share some search data with rivals for six years.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "google"
+  ],
+  "published": "2026-12-02T20:10:00+00:00",
+  "fetched": "2026-12-02T20:10:00+00:00",
+  "_event": "e14"
+ },
+ {
+  "id": "fd2c47c765b2866df281cdd00b770526de1c5fb6",
+  "url": "https://cnbc.example.com/e14-38",
+  "title": "Alphabet shares jump 6% after judge rejects Chrome divestiture",
+  "summary": "Investors cheered a remedy that leaves Google's core businesses intact.",
+  "source_id": "cnbc",
+  "source_name": "CNBC",
+  "source_weight": 2.0,
+  "topics": [
+   "google"
+  ],
+  "published": "2026-12-02T20:20:00+00:00",
+  "fetched": "2026-12-02T20:20:00+00:00",
+  "_event": "e14"
+ },
+ {
+  "id": "d7f6ff8f1ecb4ded82481334d32dc9261f932fe0",
+  "url": "https://arstechnica.example.com/e14-39",
+  "title": "Google must share search data but keeps Chrome in antitrust remedy",
+  "summary": "Mehta's order also bans exclusive default search deals.",
+  "source_id": "arstechnica",
+  "source_name": "Ars Technica",
+  "source_weight": 2.0,
+  "topics": [
+   "google",
+   "policy"
+  ],
+  "published": "2026-12-02T20:40:00+00:00",
+  "fetched": "2026-12-02T20:40:00+00:00",
+  "_event": "e14"
+ },
+ {
+  "id": "5963b9f1dbabde295a8c105c4c6bc6070eacb89e",
+  "url": "https://9to5mac.example.com/e15-40",
+  "title": "Google Pixel 11 leak shows a redesigned camera bar",
+  "summary": "Leaked renders show the Pixel 11 with a slimmer camera visor.",
+  "source_id": "9to5mac",
+  "source_name": "9to5Mac",
+  "source_weight": 1.0,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "published": "2026-12-02T22:20:00+00:00",
+  "fetched": "2026-12-02T22:20:00+00:00",
+  "_event": "e15"
+ },
+ {
+  "id": "80b0960886ee67dc7e32c3b1ee3a4a0737fb40b2",
+  "url": "https://engadget.example.com/e15-41",
+  "title": "Leaked Pixel 11 renders reveal a slimmer camera visor",
+  "summary": "The renders come from a case maker and match earlier rumors.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 1.5,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "published": "2026-12-02T22:25:00+00:00",
+  "fetched": "2026-12-02T22:25:00+00:00",
+  "_event": "e15"
+ },
+ {
+  "id": "4e860d547c33d8b7d52b64dd766b97ddbf99c3ac",
+  "url": "https://reuters.example.com/e16-42",
+  "title": "Tesla expands robotaxi service to Phoenix and Las Vegas",
+  "summary": "Tesla said its paid driverless rides will begin in both cities next month without safety monitors.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "transport"
+  ],
+  "published": "2026-12-02T21:20:00+00:00",
+  "fetched": "2026-12-02T21:20:00+00:00",
+  "_event": "e16"
+ },
+ {
+  "id": "51b79943b5bdf26e32177643efaa45158e3bd733",
+  "url": "https://techcrunch.example.com/e16-43",
+  "title": "Tesla's robotaxi is heading to Phoenix and Las Vegas",
+  "summary": "The company is removing in-car safety monitors in Austin as well.",
+  "source_id": "techcrunch",
+  "source_name": "TechCrunch",
+  "source_weight": 2.0,
+  "topics": [
+   "transport"
+  ],
+  "published": "2026-12-02T21:40:00+00:00",
+  "fetched": "2026-12-02T21:40:00+00:00",
+  "_event": "e16"
+ },
+ {
+  "id": "4a1b8bafc529961fa776f2d1109e67494199b194",
+  "url": "https://bgr.example.com/e16-44",
+  "title": "Here's why Tesla's robotaxi news matters",
+  "summary": "Tesla is expanding its service, but questions remain.",
+  "source_id": "bgr",
+  "source_name": "BGR",
+  "source_weight": 0.5,
+  "topics": [
+   "transport"
+  ],
+  "published": "2026-12-02T22:20:00+00:00",
+  "fetched": "2026-12-02T22:20:00+00:00",
+  "_event": "e16"
+ },
+ {
+  "id": "a3e355429ce541cae3c61c4d13c41891487c86be",
+  "url": "https://cnbc.example.com/e17-45",
+  "title": "Nvidia reports record $68 billion quarterly revenue, beats estimates",
+  "summary": "Data center revenue rose 62% year over year; the company guided to $75 billion next quarter.",
+  "source_id": "cnbc",
+  "source_name": "CNBC",
+  "source_weight": 2.0,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-02T10:40:00+00:00",
+  "fetched": "2026-12-02T10:40:00+00:00",
+  "_event": "e17"
+ },
+ {
+  "id": "66fbef4b321bfb8fb01d82b09e6ef49fb224caf2",
+  "url": "https://bloomberg.example.com/e17-46",
+  "title": "Nvidia Forecast Tops Estimates as AI Data Center Demand Holds",
+  "summary": "Nvidia expects about $75 billion in sales in the current quarter.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-02T10:50:00+00:00",
+  "fetched": "2026-12-02T10:50:00+00:00",
+  "_event": "e17"
+ },
+ {
+  "id": "96232a09a27e0eb9ec41d0b11595548ca4612bd3",
+  "url": "https://verge.example.com/e17-47",
+  "title": "Nvidia just made $68 billion in three months",
+  "summary": "Its data center business continues to dominate.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-02T11:20:00+00:00",
+  "fetched": "2026-12-02T11:20:00+00:00",
+  "_event": "e17"
+ },
+ {
+  "id": "66c499a4606af4c4318e8fcc42435d340158de69",
+  "url": "https://tomshardware.example.com/e17-48",
+  "title": "Nvidia Q3 earnings: $68B revenue, data center up 62%",
+  "summary": "Gaming revenue was $4.9 billion, up 12% year over year.",
+  "source_id": "tomshardware",
+  "source_name": "Tom's Hardware",
+  "source_weight": 1.0,
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-02T11:40:00+00:00",
+  "fetched": "2026-12-02T11:40:00+00:00",
+  "_event": "e17"
+ },
+ {
+  "id": "96b4667835ac08f7a69a2992fc2de731dab7ae70",
+  "url": "https://reuters.example.com/e18-49",
+  "title": "Amazon to invest $50 billion in AI infrastructure in Ohio",
+  "summary": "Amazon Web Services said the investment will create 1,000 jobs through 2030.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-01T14:40:00+00:00",
+  "fetched": "2026-12-01T14:40:00+00:00",
+  "_event": "e18"
+ },
+ {
+  "id": "7df9851b20ee6398d323882285f7272879b4c7fc",
+  "url": "https://cnbc.example.com/e18-50",
+  "title": "AWS commits $50 billion to Ohio data centers",
+  "summary": "The investment is the largest in the state's history.",
+  "source_id": "cnbc",
+  "source_name": "CNBC",
+  "source_weight": 2.0,
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-01T14:50:00+00:00",
+  "fetched": "2026-12-01T14:50:00+00:00",
+  "_event": "e18"
+ },
+ {
+  "id": "4f9ab28868e9c8fa56fe975fe515de7c15ae518e",
+  "url": "https://verge.example.com/e19-51",
+  "title": "Meta releases Llama 5 as open weights, with a 400B parameter flagship",
+  "summary": "Meta's new Llama 5 family includes 8B, 70B and 400B models under a revised community license.",
+  "source_id": "verge",
+  "source_name": "The Verge",
+  "source_weight": 2.0,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "published": "2026-12-02T21:00:00+00:00",
+  "fetched": "2026-12-02T21:00:00+00:00",
+  "_event": "e19"
+ },
+ {
+  "id": "811ad9bccde1a6bb08c5b2efc99bcdeb39ca0114",
+  "url": "https://techcrunch.example.com/e19-52",
+  "title": "Meta's Llama 5 is here, and the biggest model has 400 billion parameters",
+  "summary": "Meta claims Llama 5 400B matches GPT-6 on several coding benchmarks.",
+  "source_id": "techcrunch",
+  "source_name": "TechCrunch",
+  "source_weight": 2.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T21:10:00+00:00",
+  "fetched": "2026-12-02T21:10:00+00:00",
+  "_event": "e19"
+ },
+ {
+  "id": "3e83caf32f532cfc670355de8bcbcccaec243cc7",
+  "url": "https://arstechnica.example.com/e19-53",
+  "title": "Meta's Llama 5 open-weight models arrive with a stricter license",
+  "summary": "The revised license bars use by companies with more than 500 million users.",
+  "source_id": "arstechnica",
+  "source_name": "Ars Technica",
+  "source_weight": 2.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T22:00:00+00:00",
+  "fetched": "2026-12-02T22:00:00+00:00",
+  "_event": "e19"
+ },
+ {
+  "id": "39bcbcf13d06008a4a2ad83e45f80fc8a45669b0",
+  "url": "https://zdnet.example.com/e19-54",
+  "title": "How to try Llama 5 right now",
+  "summary": "Llama 5 is available on Hugging Face and through Meta AI.",
+  "source_id": "zdnet",
+  "source_name": "ZDNet",
+  "source_weight": 1.0,
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-02T22:30:00+00:00",
+  "fetched": "2026-12-02T22:30:00+00:00",
+  "_event": "e19"
+ },
+ {
+  "id": "a810df8fc544002cc856768be94417354a217d3e",
+  "url": "https://reuters.example.com/e20-55",
+  "title": "Intel names new chief financial officer as turnaround continues",
+  "summary": "Intel appointed former Micron finance chief Mark Murphy as CFO effective January.",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-02T23:10:00+00:00",
+  "fetched": "2026-12-02T23:10:00+00:00",
+  "_event": "e20"
+ },
+ {
+  "id": "7cf18c8bb1452b56643f24d14e5aea7eff5b4a95",
+  "url": "https://theregister.example.com/e20-56",
+  "title": "Intel hires ex-Micron money man as CFO",
+  "summary": "Mark Murphy takes the finance reins in January.",
+  "source_id": "theregister",
+  "source_name": "The Register",
+  "source_weight": 1.5,
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-02T23:40:00+00:00",
+  "fetched": "2026-12-02T23:40:00+00:00",
+  "_event": "e20"
+ },
+ {
+  "id": "b4ededaba6badb98547b78f93bc5f48c5f62cc6b",
+  "url": "https://bleeping.example.com/e21-57",
+  "title": "Critical Fortinet FortiOS flaw exploited in attacks, patch now",
+  "summary": "CVE-2026-31337 allows unauthenticated remote code execution on FortiGate SSL VPN appliances.",
+  "source_id": "bleeping",
+  "source_name": "BleepingComputer",
+  "source_weight": 1.5,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T22:50:00+00:00",
+  "fetched": "2026-12-02T22:50:00+00:00",
+  "_event": "e21"
+ },
+ {
+  "id": "5db5ac2900af774dc5b4d16465865ec92085cc3b",
+  "url": "https://theregister.example.com/e21-58",
+  "title": "Fortinet admits FortiOS SSL-VPN bug under active attack",
+  "summary": "CISA added the flaw to its Known Exploited Vulnerabilities catalog.",
+  "source_id": "theregister",
+  "source_name": "The Register",
+  "source_weight": 1.5,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T23:20:00+00:00",
+  "fetched": "2026-12-02T23:20:00+00:00",
+  "_event": "e21"
+ },
+ {
+  "id": "38d0e744eebbaad0ce96c4caf8e47a3c1118a8f0",
+  "url": "https://smallblog.example.com/e21-59",
+  "title": "Patch your FortiGate now",
+  "summary": "Another critical Fortinet bug, another round of emergency patching.",
+  "source_id": "smallblog",
+  "source_name": "Byte Notes",
+  "source_weight": 0.5,
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-02T23:50:00+00:00",
+  "fetched": "2026-12-02T23:50:00+00:00",
+  "_event": "e21"
+ }
+]
