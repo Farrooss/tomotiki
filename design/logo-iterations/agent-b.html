@@ -1,0 +1,60 @@
+<!-- fonts: family=Space+Grotesk:wght@500;700 -->
+<style>
+.b-wm{font:700 64px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:inherit;white-space:nowrap}
+.b-i{position:relative;display:inline-block}
+.b-i:after{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;border-radius:50%;transform:translateX(-50%)}
+.b-hot:after{background:var(--hot)}
+.b-amb:after{background:var(--amber)}
+.b-ic{background:#16171b;display:flex;gap:3px;align-items:center;justify-content:center}
+.b-ic i{display:block;border-radius:50%;flex:none}
+.b-ic .b-o{background:var(--hot)}
+.b-ic .b-a{background:var(--amber)}
+
+/* B1 live pulse: a slow ring breathes out of the first dot */
+.b-pulse:before{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;border-radius:50%;transform:translateX(-50%) scale(1);border:.025em solid var(--hot);box-sizing:border-box;opacity:0;animation:b-ring 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes b-ring{0%{transform:translateX(-50%) scale(1);opacity:.7}70%{opacity:0}100%{transform:translateX(-50%) scale(2.6);opacity:0}}
+.b-ic1{position:relative}
+.b-ic1 .b-o{position:relative}
+.b-ic1 .b-o:before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--hot);box-sizing:border-box;animation:b-ring2 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes b-ring2{0%{transform:scale(1);opacity:.7}70%{opacity:0}100%{transform:scale(2.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.b-pulse:before,.b-ic1 .b-o:before{animation:none;opacity:0}}
+
+/* B2 ranked: bigger dot = bigger story */
+.b-big:after{width:.27em;height:.27em;top:-.03em;background:var(--hot)}
+.b-small:after{width:.15em;height:.15em;top:.07em;background:var(--amber)}
+.b-ic2{gap:3px}
+
+/* B3 heat squares */
+.b-sq:after{border-radius:.04em;width:.19em;height:.19em}
+.b-ic3 i{border-radius:2px}
+
+/* B4 clustered: a thin line joins the two dots */
+.b-link:before{content:"";position:absolute;right:50%;top:.115em;width:.86em;height:.035em;background:linear-gradient(90deg,var(--hot),var(--amber));transform:translateY(-50%);border-radius:1em}
+.b-ic4{gap:0}
+.b-ic4 .b-ln{width:8px;height:2px;border-radius:0;background:linear-gradient(90deg,var(--hot),var(--amber))}
+
+/* B5 ring + dot: breaking (filled) and developing (open ring) */
+.b-ringd:after{background:transparent;border:.055em solid var(--amber);box-sizing:border-box}
+.b-ic5 .b-r{background:transparent;border:2px solid var(--amber);box-sizing:border-box}
+.b-ic5.big .b-r{border-width:3px}
+</style>
+
+<div class="card"><div class="stage"><div class="b-wm">tomot<span class="b-i b-hot b-pulse">ı</span>k<span class="b-i b-amb">ı</span></div></div>
+<div class="light"><div class="sm b-wm">tomot<span class="b-i b-hot b-pulse">ı</span>k<span class="b-i b-amb">ı</span></div><div class="fav"><div class="ic big b-ic b-ic1" style="gap:5px"><i class="b-o" style="width:11px;height:11px"></i><i class="b-a" style="width:11px;height:11px"></i></div><div class="ic b-ic b-ic1"><i class="b-o" style="width:8px;height:8px"></i><i class="b-a" style="width:8px;height:8px"></i></div></div></div>
+<div class="meta"><b>B1</b><strong>Live pulse</strong><p>A thin orange ring slowly breathes out of the first dot every few seconds, like a story still gathering coverage; the second dot stays still.</p></div></div>
+
+<div class="card"><div class="stage"><div class="b-wm">tomot<span class="b-i b-big">ı</span>k<span class="b-i b-small">ı</span></div></div>
+<div class="light"><div class="sm b-wm">tomot<span class="b-i b-big">ı</span>k<span class="b-i b-small">ı</span></div><div class="fav"><div class="ic big b-ic b-ic2" style="gap:4px"><i class="b-o" style="width:16px;height:16px"></i><i class="b-a" style="width:9px;height:9px"></i></div><div class="ic b-ic b-ic2"><i class="b-o" style="width:11px;height:11px"></i><i class="b-a" style="width:6px;height:6px"></i></div></div></div>
+<div class="meta"><b>B2</b><strong>Ranked</strong><p>The dots are sized by rank: a big orange lead story, a smaller amber one behind it, which is exactly how the site orders news.</p></div></div>
+
+<div class="card"><div class="stage"><div class="b-wm">tomot<span class="b-i b-hot b-sq">ı</span>k<span class="b-i b-amb b-sq">ı</span></div></div>
+<div class="light"><div class="sm b-wm">tomot<span class="b-i b-hot b-sq">ı</span>k<span class="b-i b-amb b-sq">ı</span></div><div class="fav"><div class="ic big b-ic b-ic3" style="gap:4px"><i class="b-o" style="width:12px;height:12px"></i><i class="b-a" style="width:12px;height:12px"></i></div><div class="ic b-ic b-ic3"><i class="b-o" style="width:8px;height:8px"></i><i class="b-a" style="width:8px;height:8px"></i></div></div></div>
+<div class="meta"><b>B3</b><strong>Heat cells</strong><p>The dots become small rounded squares, the same cells as the site's heat meters, so the logo shares a shape with the UI.</p></div></div>
+
+<div class="card"><div class="stage"><div class="b-wm">tomot<span class="b-i b-hot">ı</span>k<span class="b-i b-amb b-link">ı</span></div></div>
+<div class="light"><div class="sm b-wm">tomot<span class="b-i b-hot">ı</span>k<span class="b-i b-amb b-link">ı</span></div><div class="fav"><div class="ic big b-ic b-ic4"><i class="b-o" style="width:11px;height:11px"></i><i class="b-ln" style="width:10px;height:2px"></i><i class="b-a" style="width:11px;height:11px"></i></div><div class="ic b-ic b-ic4"><i class="b-o" style="width:8px;height:8px"></i><i class="b-ln" style="width:6px;height:2px"></i><i class="b-a" style="width:8px;height:8px"></i></div></div></div>
+<div class="meta"><b>B4</b><strong>Clustered</strong><p>A hairline fading orange to amber joins the two dots over the k: many outlets, one story, clustered together.</p></div></div>
+
+<div class="card"><div class="stage"><div class="b-wm">tomot<span class="b-i b-hot">ı</span>k<span class="b-i b-ringd">ı</span></div></div>
+<div class="light"><div class="sm b-wm">tomot<span class="b-i b-hot">ı</span>k<span class="b-i b-ringd">ı</span></div><div class="fav"><div class="ic big b-ic b-ic5" style="gap:4px"><i class="b-o" style="width:12px;height:12px"></i><i class="b-r" style="width:12px;height:12px"></i></div><div class="ic b-ic b-ic5"><i class="b-o" style="width:9px;height:9px"></i><i class="b-r" style="width:9px;height:9px"></i></div></div></div>
+<div class="meta"><b>B5</b><strong>Lit and waiting</strong><p>The first dot is filled (a story that has broken), the second is an open amber ring (one still building), so the pair reads as a status.</p></div></div>

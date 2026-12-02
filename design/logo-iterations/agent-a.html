@@ -1,0 +1,57 @@
+<!-- fonts: family=Sora:wght@700;800&family=Unbounded:wght@600&family=Space+Grotesk:wght@500;700&family=Manrope:wght@300;800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,800 -->
+<style>
+/* shared dot mechanics: each logo sets --t (dot top), --s (dot size), --x (nudge) */
+.a-l1,.a-l2,.a-l3,.a-l4,.a-l5{white-space:nowrap}
+.a-i{position:relative;display:inline-block}
+.a-i:after{content:"";position:absolute;left:50%;top:var(--t,.02em);width:var(--s,.2em);height:var(--s,.2em);border-radius:50%;transform:translateX(calc(-50% + var(--x,0em)))}
+.a-i.a-o:after{background:var(--hot)} .a-i.a-y:after{background:var(--amber)}
+.light .a-i.a-y:after{background:#f29a1f}
+.a-fv{background:#16171b;display:flex;align-items:center;justify-content:center}
+.a-fv i{display:block;border-radius:50%;flex:none}
+.a-fv .o{background:var(--hot)} .a-fv .y{background:var(--amber)}
+
+/* A1 Sora, tight */
+.a-l1{font:800 60px/1.1 "Sora",sans-serif;letter-spacing:-.055em;--t:.06em;--s:.215em}
+.light .a-l1{font-size:58px}
+.a-f1{gap:3px}
+
+/* A2 Unbounded, wide */
+.a-l2{font:600 44px/1.2 "Unbounded",sans-serif;letter-spacing:-.02em;--t:-.07em;--s:.26em}
+.light .a-l2{font-size:42px}
+.a-f2{border-radius:50%!important;gap:3px}
+
+/* A3 Space Grotesk caps, spaced: the dots hover over the I's like a tittle */
+.a-l3{font:500 46px/1.3 "Space Grotesk",sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-right:-.2em;--t:-.1em;--s:.23em;--x:-.1em}
+.light .a-l3{font-size:40px}
+.a-f3{flex-direction:column;gap:3px}
+
+/* A4 Manrope light with heavy dots */
+.a-l4{font:300 64px/1.15 "Manrope",sans-serif;letter-spacing:-.035em;--t:.05em;--s:.2em}
+.a-f4{font:800 26px/1 "Manrope",sans-serif;color:var(--paper);letter-spacing:.24em;padding-left:.24em;--t:.0em;--s:.26em}
+.a-f4.sm32{font-size:20px}
+
+/* A5 Bricolage Grotesque condensed, heavy */
+.a-l5{font:800 68px/1.15 "Bricolage Grotesque",sans-serif;font-stretch:75%;font-variation-settings:"opsz" 96,"wdth" 75;letter-spacing:0;--t:.03em;--s:.2em}
+.a-f5{font:800 30px/1 "Bricolage Grotesque",sans-serif;font-variation-settings:"opsz" 96,"wdth" 75;color:var(--paper);background:#16171b;letter-spacing:.24em;padding-left:.24em;--t:.04em;--s:.24em}
+.a-f5.sm32{font-size:23px}
+</style>
+
+<div class="card"><div class="stage"><div class="a-l1">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div></div>
+<div class="light"><div class="sm a-l1">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div><div class="fav"><div class="ic big a-fv a-f1"><i class="o" style="width:13px;height:13px"></i><i class="y" style="width:13px;height:13px"></i></div><div class="ic a-fv a-f1"><i class="o" style="width:9px;height:9px"></i><i class="y" style="width:9px;height:9px"></i></div></div></div>
+<div class="meta"><b>A1</b><strong>Sora tight</strong><p>Sora 800 with tight tracking: rounder, geometric bowls make the dots feel like part of the font, and they sit at Sora’s own tittle height.</p></div></div>
+
+<div class="card"><div class="stage"><div class="a-l2">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div></div>
+<div class="light"><div class="sm a-l2">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div><div class="fav"><div class="ic big a-fv a-f2"><i class="o" style="width:12px;height:12px"></i><i class="y" style="width:12px;height:12px"></i></div><div class="ic a-fv a-f2"><i class="o" style="width:8px;height:8px"></i><i class="y" style="width:8px;height:8px"></i></div></div></div>
+<div class="meta"><b>A2</b><strong>Unbounded wide</strong><p>Unbounded 600: extra-wide, low-slung letters give a confident, techy masthead, and the dots float a little higher; round favicon to match.</p></div></div>
+
+<div class="card"><div class="stage"><div class="a-l3">TOMOT<span class="a-i a-o">I</span>K<span class="a-i a-y">I</span></div></div>
+<div class="light"><div class="sm a-l3">TOMOT<span class="a-i a-o">I</span>K<span class="a-i a-y">I</span></div><div class="fav"><div class="ic big a-fv a-f3"><i class="o" style="width:11px;height:11px"></i><i class="y" style="width:11px;height:11px"></i></div><div class="ic a-fv a-f3"><i class="o" style="width:8px;height:8px"></i><i class="y" style="width:8px;height:8px"></i></div></div></div>
+<div class="meta"><b>A3</b><strong>Spaced caps</strong><p>Space Grotesk 500 in wide-tracked capitals; the coloured dots hover above the two I’s, so the idea survives in uppercase and feels more like a news brand.</p></div></div>
+
+<div class="card"><div class="stage"><div class="a-l4">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div></div>
+<div class="light"><div class="sm a-l4">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div><div class="fav"><div class="ic big a-fv a-f4"><span class="a-i a-o">ı</span><span class="a-i a-y">ı</span></div><div class="ic a-fv a-f4 sm32"><span class="a-i a-o">ı</span><span class="a-i a-y">ı</span></div></div></div>
+<div class="meta"><b>A4</b><strong>Light with heavy dots</strong><p>Manrope 300: a quiet hairline wordmark so the two bold dots carry all the weight; favicon shows the two dotted stems.</p></div></div>
+
+<div class="card"><div class="stage"><div class="a-l5">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div></div>
+<div class="light"><div class="sm a-l5">tomot<span class="a-i a-o">ı</span>k<span class="a-i a-y">ı</span></div><div class="fav"><div class="ic big a-f5"><span><span class="a-i a-o">ı</span><span class="a-i a-y">ı</span></span></div><div class="ic a-f5 sm32"><span><span class="a-i a-o">ı</span><span class="a-i a-y">ı</span></span></div></div></div>
+<div class="meta"><b>A5</b><strong>Condensed punch</strong><p>Bricolage Grotesque 800 at 75% width: tall, inky and compact like a headline, with chunky dots that match its heavy stems.</p></div></div>
