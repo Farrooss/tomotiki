@@ -1,65 +1,61 @@
 [
  {
-  "id": "3a3fd916ab6d1b322ae4582fa8da4874f6ce67a9",
+  "id": "78b675b2820f7c34f2709dc39fc113f19038ae8c",
   "article_ids": [
-   "3a3fd916ab6d1b322ae4582fa8da4874f6ce67a9",
-   "b4253bec739ebb3ef52e7ed7df028d6b87846bcf",
-   "0a528cd70067e2cba1c54a6a1b7b8c0e73c834e6",
-   "92151eb93e03d6b2d1d349b4a8a4d18f4fc041ac",
-   "5910addfcf2b1c97783c6b9299fe35243bde90bc",
-   "f3d12f29f21aa130c8a005a9de38ecacfee77fc9",
-   "c8caada8bd960484a756796220e8eda98bb387f4",
-   "0ceb84711d5767440bcb13eaedbc695ab3d890d7",
-   "aaf76578475c1253dbe1ab262b73c69a0e4a78ba",
+   "db98b807e2dbd7caffd227c44749dd1862cc9f82",
+   "da383eed03efb13415b4969af94cbf8fbd6b55a5",
    "62e85358436d62224f608f404b6025d015a58fe5",
-   "f62e1add5424fe98142cf7b8764a1d30fa4fd5b9",
-   "9814aa7ccb2829bd8e0cbd5d310f21509b7ded1b",
+   "78dc1019262447dddf4faee77b5e6d1eff21d9e8",
+   "78b675b2820f7c34f2709dc39fc113f19038ae8c",
+   "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
+   "a8a7ad3800065436a8fb58c2adf25225170032e2",
    "7c89af78b5969ddf296ae624e60f7d6da3272944",
-   "7b0cbf25ac182fd7137af53b22cd332e54c6a624",
-   "7d02fcfad00662c5f5f78fc9b295fa92eda912ce",
-   "798952806c26ee2da5bfe88400697a21ec0f8324",
-   "356c95babd565f6066606e95ed52268cc77b27b1",
-   "8d89139295fca94faf65740620cb6496dad0212d",
-   "83a806d03743f8f01d6f0d05a4cad4e12f0d742a"
+   "28785e7863994c924da2e4b40cbdb996bfaef9d6",
+   "bb6008ea49edb2773d20e7b454196ecbecf8232a",
+   "a3cf1d490cc9474326f20ebb9d518f2ac69e3a80",
+   "3088d4502ceded3b8e8c869c3fccc7afa03ff53c",
+   "9f6df71e81b60d9f64858687c4baaf68b280906a",
+   "7d02fcfad00662c5f5f78fc9b295fa92eda912ce"
   ],
-  "lead_article_id": "b4253bec739ebb3ef52e7ed7df028d6b87846bcf",
-  "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "TechSpot",
-  "original_headline": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
-  "headline": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+  "lead_article_id": "da383eed03efb13415b4969af94cbf8fbd6b55a5",
+  "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6",
+  "source_name": "Financial Times",
+  "first_reported_by": "Fortune",
+  "original_headline": "Trump and Huang can’t save each other",
+  "headline": "Trump and Huang can’t save each other",
   "rewritten": false,
-  "description": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+  "description": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America",
   "outlets": [
    "Bloomberg",
    "Financial Times",
+   "Reuters",
    "The New York Times",
-   "Axios",
-   "CNBC",
-   "Engadget",
+   "BBC News",
+   "The Guardian",
+   "The Washington Post",
    "Fortune",
+   "Politico",
    "TechCrunch",
-   "MIT Technology Review",
    "Tom's Hardware",
-   "SiliconANGLE",
-   "TechSpot",
-   "Slashdot"
+   "NVIDIA",
+   "Nextgov/FCW"
   ],
   "outlet_count": 13,
   "topics": [
-   "chips"
+   "chips",
+   "policy"
   ],
-  "score": 9.05956,
-  "first_seen": "2026-12-01T19:01:00Z",
-  "last_updated": "2026-12-02T22:00:00Z",
+  "score": 10.18437,
+  "first_seen": "2026-11-30T22:00:17Z",
+  "last_updated": "2026-12-02T19:58:45Z",
   "pulse": [
    0,
-   1,
-   0,
-   2,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -110,7 +106,7 @@
   "topics": [
    "ai"
   ],
-  "score": 8.681192,
+  "score": 8.661475,
   "first_seen": "2026-12-02T00:00:00Z",
   "last_updated": "2026-12-02T20:31:02Z",
   "pulse": [
@@ -161,7 +157,7 @@
    "ai",
    "google"
   ],
-  "score": 7.897314,
+  "score": 7.879376,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-02T22:05:02Z",
   "pulse": [
@@ -171,8 +167,60 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "3a3fd916ab6d1b322ae4582fa8da4874f6ce67a9",
+  "article_ids": [
+   "3a3fd916ab6d1b322ae4582fa8da4874f6ce67a9",
+   "b4253bec739ebb3ef52e7ed7df028d6b87846bcf",
+   "f3d12f29f21aa130c8a005a9de38ecacfee77fc9",
+   "aaf76578475c1253dbe1ab262b73c69a0e4a78ba",
+   "9814aa7ccb2829bd8e0cbd5d310f21509b7ded1b",
+   "7b0cbf25ac182fd7137af53b22cd332e54c6a624",
+   "798952806c26ee2da5bfe88400697a21ec0f8324",
+   "356c95babd565f6066606e95ed52268cc77b27b1",
+   "8d89139295fca94faf65740620cb6496dad0212d",
+   "83a806d03743f8f01d6f0d05a4cad4e12f0d742a"
+  ],
+  "lead_article_id": "b4253bec739ebb3ef52e7ed7df028d6b87846bcf",
+  "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "TechSpot",
+  "original_headline": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+  "headline": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+  "rewritten": false,
+  "description": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "CNBC",
+   "Fortune",
+   "MIT Technology Review",
+   "SiliconANGLE",
+   "TechSpot",
+   "Slashdot"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "chips",
+   "security"
+  ],
+  "score": 7.218842,
+  "first_seen": "2026-12-01T19:01:00Z",
+  "last_updated": "2026-12-02T22:00:00Z",
+  "pulse": [
+   1,
    0,
-   1
+   0,
+   2,
+   0,
+   0,
+   1,
+   0
   ]
  },
  {
@@ -218,55 +266,9 @@
   "topics": [
    "google"
   ],
-  "score": 7.042445,
+  "score": 7.026449,
   "first_seen": "2026-12-02T12:16:35Z",
   "last_updated": "2026-12-02T20:53:33Z",
-  "pulse": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "78b675b2820f7c34f2709dc39fc113f19038ae8c",
-  "article_ids": [
-   "78b675b2820f7c34f2709dc39fc113f19038ae8c",
-   "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
-   "28785e7863994c924da2e4b40cbdb996bfaef9d6",
-   "bb6008ea49edb2773d20e7b454196ecbecf8232a",
-   "3088d4502ceded3b8e8c869c3fccc7afa03ff53c",
-   "9f6df71e81b60d9f64858687c4baaf68b280906a",
-   "2cfebd304bab20db640e5791ecd33b3951192259"
-  ],
-  "lead_article_id": "28785e7863994c924da2e4b40cbdb996bfaef9d6",
-  "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "Politico",
-  "original_headline": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
-  "headline": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
-  "rewritten": false,
-  "description": "In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.",
-  "outlets": [
-   "Reuters",
-   "The New York Times",
-   "BBC News",
-   "CNBC",
-   "Politico",
-   "NVIDIA",
-   "Nextgov/FCW"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "chips"
-  ],
-  "score": 6.5941,
-  "first_seen": "2026-12-02T16:04:19Z",
-  "last_updated": "2026-12-02T21:04:02Z",
   "pulse": [
    0,
    0,
@@ -311,14 +313,14 @@
    "business",
    "gaming"
   ],
-  "score": 6.412738,
+  "score": 6.398172,
   "first_seen": "2026-12-02T17:29:32Z",
   "last_updated": "2026-12-02T21:10:53Z",
   "pulse": [
    0,
    0,
-   0,
-   2,
+   1,
+   1,
    0,
    0,
    0,
@@ -353,7 +355,7 @@
   "topics": [
    "business"
   ],
-  "score": 5.304647,
+  "score": 5.292599,
   "first_seen": "2026-12-02T18:32:28Z",
   "last_updated": "2026-12-02T22:13:17Z",
   "pulse": [
@@ -365,6 +367,102 @@
    0,
    0,
    1
+  ]
+ },
+ {
+  "id": "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
+  "article_ids": [
+   "da2fed584bf671a2f331242a4555b8140624d021",
+   "3ec6c6ff00c0c7a039b4e0660469e9e6860c87bd",
+   "98bede38e767a60e792fc324a807b1269d5de17c",
+   "0ab7cd14e1037a061dc432f32db181dc4f14f548",
+   "cd00289ec244ae56621e1bfcbc722ac4f745dcb7",
+   "61afd9db519b4ec6c07164689d37d268c68fa686",
+   "b65fd7b2b46119ca8de4672d2195b4256798f955",
+   "55761320f3986654af705f7e57bad685dd018260",
+   "65a53f046ce31cdcf2f422e72ee524dc0a620191",
+   "989c1ace7a5c8da75a414a1da6b8d71f9d15e8bd",
+   "d034f336c2a58183baf10046074cf90a6afe5025",
+   "ca46e9271f699801be7a24c0bbe50708ffd94649",
+   "878f77ce3cad0076d552dba4c1a67a31f0e06557",
+   "6bcda8d693a5033285a7bbdfb083f09009d33a1a",
+   "24d367ef8991ba5e967232ba7fb76225ac7bd7c2",
+   "17f634fd7d2f2fd8c5855afe2f3518090e74c336",
+   "2c7a4a749f171c6de95785b5dc8da8cf37c9fd91",
+   "7677c5f0e38ac7fec0692cb26fd00159e70dccd8",
+   "608bc9431bd43a8fa0cdd770ab330cb25febd8fb",
+   "c14b4587e0ce9a1ea52ae0bbb989fb906af0709d",
+   "2829d1187b051795ca8bb8a9d0a4992b3af4b072",
+   "a60963176668038907bd7f1752f962369650b4bb",
+   "840909c598c0a0835a3b6d776959be3e94db33c9",
+   "0d0cd27a3cf72fab7066ec17c650352c2a45064c",
+   "4cabce56ebd3b88cdcf030a9da1b429467b924e2",
+   "93586c39b87bd1d3ebdf2c422baa411d47ea7308",
+   "a3950b5a36f7429c5b42a4206066ea51751d2eba",
+   "2f329e046a4331f9e540e00402192e0c3dfcff9a",
+   "159c89a4a56c721b96f200b6156a2960034472ee",
+   "ccc4ad38fb5bf857f05c60d524fd192a6ed005c7",
+   "fc12d72d53d7835e779a71e171f87c248e81944f",
+   "d2e4cabe29c774e9b78e78e25efd40f1e3a9f1dc",
+   "0a528cd70067e2cba1c54a6a1b7b8c0e73c834e6",
+   "92151eb93e03d6b2d1d349b4a8a4d18f4fc041ac",
+   "5910addfcf2b1c97783c6b9299fe35243bde90bc",
+   "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
+   "638ae89c31e3763697bc28552e599c72781d1bd5",
+   "c8caada8bd960484a756796220e8eda98bb387f4",
+   "0ceb84711d5767440bcb13eaedbc695ab3d890d7",
+   "3ae41ed40ac62757ef0dce77421214fd77316d0b"
+  ],
+  "lead_article_id": "ca46e9271f699801be7a24c0bbe50708ffd94649",
+  "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a",
+  "source_name": "Financial Times",
+  "first_reported_by": "CNBC",
+  "original_headline": "The three crucial questions facing Jensen Huang on Capitol Hill",
+  "headline": "The three crucial questions facing Jensen Huang on Capitol Hill",
+  "rewritten": false,
+  "description": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+  "outlets": [
+   "Financial Times",
+   "The New York Times",
+   "BBC News",
+   "The Guardian",
+   "The Washington Post",
+   "Ars Technica",
+   "CNBC",
+   "Engadget",
+   "Politico",
+   "South China Morning Post",
+   "The Information",
+   "Wired",
+   "Fast Company",
+   "Tom's Hardware",
+   "AppleInsider",
+   "CoinDesk",
+   "Decrypt",
+   "DigiTimes",
+   "Mashable",
+   "PC Gamer",
+   "Silicon Republic",
+   "SiliconANGLE",
+   "TechSpot"
+  ],
+  "outlet_count": 23,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 5.166541,
+  "first_seen": "2026-11-30T22:00:17Z",
+  "last_updated": "2026-12-02T14:14:44Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -398,7 +496,7 @@
    "social",
    "ai"
   ],
-  "score": 5.069702,
+  "score": 5.058187,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-02T22:12:02Z",
   "pulse": [
@@ -410,53 +508,6 @@
    0,
    0,
    1
-  ]
- },
- {
-  "id": "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
-  "article_ids": [
-   "bd32efa2fcf779efc23e2fd6ebbbcb424c5fc496",
-   "638ae89c31e3763697bc28552e599c72781d1bd5",
-   "3ae41ed40ac62757ef0dce77421214fd77316d0b",
-   "78dc1019262447dddf4faee77b5e6d1eff21d9e8",
-   "a8a7ad3800065436a8fb58c2adf25225170032e2",
-   "a3cf1d490cc9474326f20ebb9d518f2ac69e3a80",
-   "ff546056da30a3697dc6090287b58008827cd398"
-  ],
-  "lead_article_id": "3ae41ed40ac62757ef0dce77421214fd77316d0b",
-  "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "PC Gamer",
-  "original_headline": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
-  "headline": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
-  "rewritten": false,
-  "description": "Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.",
-  "outlets": [
-   "Financial Times",
-   "The New York Times",
-   "The Guardian",
-   "The Washington Post",
-   "Tom's Hardware",
-   "PC Gamer"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "chips",
-   "policy",
-   "security"
-  ],
-  "score": 5.008385,
-  "first_seen": "2026-12-02T11:27:31Z",
-  "last_updated": "2026-12-02T21:01:18Z",
-  "pulse": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
   ]
  },
  {
@@ -491,7 +542,7 @@
   "topics": [
    "ev"
   ],
-  "score": 4.907935,
+  "score": 4.896787,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T19:09:03Z",
   "pulse": [
@@ -552,7 +603,7 @@
    "ai",
    "open-source"
   ],
-  "score": 4.283889,
+  "score": 4.274159,
   "first_seen": "2026-12-01T17:35:16Z",
   "last_updated": "2026-12-02T20:13:51Z",
   "pulse": [
@@ -596,7 +647,7 @@
    "ai",
    "security"
   ],
-  "score": 4.120111,
+  "score": 4.110753,
   "first_seen": "2026-12-02T14:18:23Z",
   "last_updated": "2026-12-02T21:19:02Z",
   "pulse": [
@@ -638,12 +689,12 @@
   "topics": [
    "policy"
   ],
-  "score": 4.052901,
+  "score": 4.043696,
   "first_seen": "2026-12-02T07:13:47Z",
   "last_updated": "2026-12-02T20:38:48Z",
   "pulse": [
-   0,
-   2,
+   1,
+   1,
    0,
    0,
    0,
@@ -681,7 +732,7 @@
    "security",
    "ai"
   ],
-  "score": 3.960301,
+  "score": 3.951305,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-02T22:17:47Z",
   "pulse": [
@@ -723,7 +774,7 @@
    "ai",
    "science"
   ],
-  "score": 3.949175,
+  "score": 3.940205,
   "first_seen": "2026-12-02T15:01:42Z",
   "last_updated": "2026-12-02T21:42:03Z",
   "pulse": [
@@ -764,14 +815,14 @@
    "apple",
    "mobile"
   ],
-  "score": 3.944927,
+  "score": 3.935967,
   "first_seen": "2026-12-02T20:23:59Z",
   "last_updated": "2026-12-02T21:06:51Z",
   "pulse": [
    1,
    0,
-   2,
-   1,
+   3,
+   0,
    0,
    0,
    0,
@@ -806,7 +857,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 3.846923,
+  "score": 3.838185,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T20:45:27Z",
   "pulse": [
@@ -847,7 +898,7 @@
    "security",
    "ai"
   ],
-  "score": 3.796227,
+  "score": 3.787605,
   "first_seen": "2026-12-02T18:42:00Z",
   "last_updated": "2026-12-02T21:28:43Z",
   "pulse": [
@@ -894,7 +945,7 @@
    "ai",
    "security"
   ],
-  "score": 3.611364,
+  "score": 3.603161,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:06:21Z",
   "pulse": [
@@ -950,11 +1001,11 @@
    "business",
    "apple"
   ],
-  "score": 3.566181,
+  "score": 3.558081,
   "first_seen": "2026-12-01T23:28:30Z",
   "last_updated": "2026-12-02T20:20:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -991,7 +1042,7 @@
    "ai",
    "policy"
   ],
-  "score": 3.527295,
+  "score": 3.519283,
   "first_seen": "2026-12-02T10:41:48Z",
   "last_updated": "2026-12-02T20:46:53Z",
   "pulse": [
@@ -1031,7 +1082,7 @@
    "cloud",
    "ai"
   ],
-  "score": 3.459557,
+  "score": 3.4517,
   "first_seen": "2026-12-02T21:25:12Z",
   "last_updated": "2026-12-02T21:53:31Z",
   "pulse": [
@@ -1074,7 +1125,7 @@
    "apple",
    "business"
   ],
-  "score": 3.440044,
+  "score": 3.43223,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T19:55:12Z",
   "pulse": [
@@ -1112,7 +1163,7 @@
   "topics": [
    "business"
   ],
-  "score": 3.424575,
+  "score": 3.416797,
   "first_seen": "2026-12-02T21:04:24Z",
   "last_updated": "2026-12-02T22:08:29Z",
   "pulse": [
@@ -1160,7 +1211,7 @@
    "ai",
    "space"
   ],
-  "score": 3.341043,
+  "score": 3.333455,
   "first_seen": "2026-12-01T18:00:22Z",
   "last_updated": "2026-12-02T21:02:35Z",
   "pulse": [
@@ -1203,7 +1254,7 @@
    "apple",
    "business"
   ],
-  "score": 3.332535,
+  "score": 3.324966,
   "first_seen": "2026-12-02T12:01:59Z",
   "last_updated": "2026-12-02T19:01:02Z",
   "pulse": [
@@ -1245,7 +1296,7 @@
    "cloud",
    "google"
   ],
-  "score": 3.1573,
+  "score": 3.150129,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:41:14Z",
   "pulse": [
@@ -1257,6 +1308,57 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "89c08102440d2cdc07e588c34f55b810af41fc9f",
+  "article_ids": [
+   "89c08102440d2cdc07e588c34f55b810af41fc9f",
+   "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
+   "00b2871e49fdd021ae15ab8151b824ce03c99edc",
+   "14b2335164c88a8bad12675dd487ec659192bd37",
+   "933c59c8660ad0abc9453c3f153da0663df6093d",
+   "37dac8834acd5e009d00180d4a04cbb68cdaa852",
+   "efd7fb78908fdd685621ad883bb7ca641228c03e",
+   "bf2e33c31b820bfaae0916de19ea216258aaa563",
+   "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
+   "547e9b6a7009a5eb45206da61c203a50c901f870",
+   "1a66b316fe98969925a4eb9c1b1f2251dbd9fbe9"
+  ],
+  "lead_article_id": "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+  "source_name": "The Register",
+  "first_reported_by": "The New Stack",
+  "original_headline": "AWS presents a new way to rein in rogue agents",
+  "headline": "AWS presents a new way to rein in rogue agents",
+  "rewritten": false,
+  "description": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+  "outlets": [
+   "The Information",
+   "The Register",
+   "GeekWire",
+   "SiliconANGLE",
+   "The New Stack",
+   "AWS News Blog",
+   "Help Net Security"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "cloud",
+   "ai"
+  ],
+  "score": 3.117913,
+  "first_seen": "2026-12-01T16:30:00Z",
+  "last_updated": "2026-12-02T22:18:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
   ]
  },
  {
@@ -1286,7 +1388,7 @@
    "chips",
    "policy"
   ],
-  "score": 3.10655,
+  "score": 3.099494,
   "first_seen": "2026-12-01T14:14:15Z",
   "last_updated": "2026-12-02T22:00:00Z",
   "pulse": [
@@ -1329,13 +1431,13 @@
   "topics": [
    "mobile"
   ],
-  "score": 3.092673,
+  "score": 3.085648,
   "first_seen": "2026-12-01T21:59:02Z",
   "last_updated": "2026-12-02T20:50:16Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1367,7 +1469,7 @@
   "topics": [
    "business"
   ],
-  "score": 3.066811,
+  "score": 3.059845,
   "first_seen": "2026-12-02T19:33:33Z",
   "last_updated": "2026-12-02T21:54:21Z",
   "pulse": [
@@ -1408,7 +1510,7 @@
    "gaming",
    "business"
   ],
-  "score": 3.049848,
+  "score": 3.042921,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T21:13:12Z",
   "pulse": [
@@ -1456,7 +1558,7 @@
    "chips",
    "ai"
   ],
-  "score": 3.033932,
+  "score": 3.027041,
   "first_seen": "2026-12-01T10:00:54Z",
   "last_updated": "2026-12-02T19:15:50Z",
   "pulse": [
@@ -1496,11 +1598,11 @@
    "chips",
    "policy"
   ],
-  "score": 3.025201,
+  "score": 3.01833,
   "first_seen": "2026-12-02T16:43:17Z",
   "last_updated": "2026-12-02T20:21:38Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -1538,7 +1640,7 @@
    "google",
    "mobile"
   ],
-  "score": 2.967197,
+  "score": 2.960458,
   "first_seen": "2026-12-02T09:26:17Z",
   "last_updated": "2026-12-02T20:57:23Z",
   "pulse": [
@@ -1579,7 +1681,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.927208,
+  "score": 2.920559,
   "first_seen": "2026-12-02T15:55:56Z",
   "last_updated": "2026-12-02T17:52:30Z",
   "pulse": [
@@ -1617,7 +1719,7 @@
   "topics": [
    "policy"
   ],
-  "score": 2.699779,
+  "score": 2.693647,
   "first_seen": "2026-12-02T18:23:13Z",
   "last_updated": "2026-12-02T20:58:16Z",
   "pulse": [
@@ -1656,7 +1758,7 @@
    "open-source",
    "business"
   ],
-  "score": 2.675083,
+  "score": 2.669007,
   "first_seen": "2026-12-02T17:42:27Z",
   "last_updated": "2026-12-02T19:10:51Z",
   "pulse": [
@@ -1696,7 +1798,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.598473,
+  "score": 2.592571,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-02T19:00:00Z",
   "pulse": [
@@ -1734,11 +1836,11 @@
   "topics": [
    "ai"
   ],
-  "score": 2.582731,
+  "score": 2.576865,
   "first_seen": "2026-12-02T18:34:33Z",
   "last_updated": "2026-12-02T20:20:53Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -1779,7 +1881,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.577555,
+  "score": 2.5717,
   "first_seen": "2026-12-01T10:00:00Z",
   "last_updated": "2026-12-02T19:38:13Z",
   "pulse": [
@@ -1821,7 +1923,7 @@
    "google",
    "apple"
   ],
-  "score": 2.564716,
+  "score": 2.55889,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:23:34Z",
   "pulse": [
@@ -1865,7 +1967,7 @@
    "social",
    "mobile"
   ],
-  "score": 2.449792,
+  "score": 2.433137,
   "first_seen": "2026-12-01T19:11:39Z",
   "last_updated": "2026-12-02T16:16:00Z",
   "pulse": [
@@ -1909,7 +2011,7 @@
    "apple",
    "mobile"
   ],
-  "score": 2.420343,
+  "score": 2.414845,
   "first_seen": "2026-12-01T13:22:31Z",
   "last_updated": "2026-12-02T17:35:50Z",
   "pulse": [
@@ -1951,7 +2053,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 2.386482,
+  "score": 2.370258,
   "first_seen": "2026-12-02T09:56:51Z",
   "last_updated": "2026-12-02T14:55:14Z",
   "pulse": [
@@ -1992,7 +2094,7 @@
    "ai",
    "apple"
   ],
-  "score": 2.314828,
+  "score": 2.30957,
   "first_seen": "2026-12-01T14:00:00Z",
   "last_updated": "2026-12-02T16:56:20Z",
   "pulse": [
@@ -2034,7 +2136,7 @@
    "google",
    "mobile"
   ],
-  "score": 2.314296,
+  "score": 2.30904,
   "first_seen": "2026-12-02T08:54:02Z",
   "last_updated": "2026-12-02T17:49:05Z",
   "pulse": [
@@ -2076,7 +2178,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.307802,
+  "score": 2.302561,
   "first_seen": "2026-12-01T16:17:11Z",
   "last_updated": "2026-12-02T20:58:44Z",
   "pulse": [
@@ -2114,7 +2216,7 @@
    "security",
    "business"
   ],
-  "score": 2.294181,
+  "score": 2.288971,
   "first_seen": "2026-12-02T20:01:10Z",
   "last_updated": "2026-12-02T21:15:23Z",
   "pulse": [
@@ -2156,7 +2258,7 @@
    "ev",
    "policy"
   ],
-  "score": 2.276169,
+  "score": 2.270999,
   "first_seen": "2026-12-02T07:00:00Z",
   "last_updated": "2026-12-02T18:56:40Z",
   "pulse": [
@@ -2198,7 +2300,7 @@
    "microsoft",
    "security"
   ],
-  "score": 2.224733,
+  "score": 2.21968,
   "first_seen": "2026-12-01T20:35:25Z",
   "last_updated": "2026-12-02T22:05:00Z",
   "pulse": [
@@ -2208,8 +2310,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -2236,7 +2338,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.171022,
+  "score": 2.16609,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T18:30:13Z",
   "pulse": [
@@ -2275,7 +2377,7 @@
    "open-source",
    "gaming"
   ],
-  "score": 2.135134,
+  "score": 2.130284,
   "first_seen": "2026-12-02T15:22:20Z",
   "last_updated": "2026-12-02T17:43:31Z",
   "pulse": [
@@ -2313,105 +2415,16 @@
    "gaming",
    "social"
   ],
-  "score": 2.127315,
+  "score": 2.122483,
   "first_seen": "2026-12-02T20:20:53Z",
   "last_updated": "2026-12-02T21:45:33Z",
   "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "75c1e8cba5530577cc83ef13c2e8d11e1df9127a",
-  "article_ids": [
-   "75c1e8cba5530577cc83ef13c2e8d11e1df9127a",
-   "da2fed584bf671a2f331242a4555b8140624d021",
-   "db98b807e2dbd7caffd227c44749dd1862cc9f82",
-   "3ec6c6ff00c0c7a039b4e0660469e9e6860c87bd",
-   "98bede38e767a60e792fc324a807b1269d5de17c",
-   "0ab7cd14e1037a061dc432f32db181dc4f14f548",
-   "da383eed03efb13415b4969af94cbf8fbd6b55a5",
-   "cd00289ec244ae56621e1bfcbc722ac4f745dcb7",
-   "61afd9db519b4ec6c07164689d37d268c68fa686",
-   "b65fd7b2b46119ca8de4672d2195b4256798f955",
-   "55761320f3986654af705f7e57bad685dd018260",
-   "65a53f046ce31cdcf2f422e72ee524dc0a620191",
-   "989c1ace7a5c8da75a414a1da6b8d71f9d15e8bd",
-   "d034f336c2a58183baf10046074cf90a6afe5025",
-   "ca46e9271f699801be7a24c0bbe50708ffd94649",
-   "878f77ce3cad0076d552dba4c1a67a31f0e06557",
-   "6bcda8d693a5033285a7bbdfb083f09009d33a1a",
-   "24d367ef8991ba5e967232ba7fb76225ac7bd7c2",
-   "17f634fd7d2f2fd8c5855afe2f3518090e74c336",
-   "2c7a4a749f171c6de95785b5dc8da8cf37c9fd91",
-   "7677c5f0e38ac7fec0692cb26fd00159e70dccd8",
-   "608bc9431bd43a8fa0cdd770ab330cb25febd8fb",
-   "c14b4587e0ce9a1ea52ae0bbb989fb906af0709d",
-   "2829d1187b051795ca8bb8a9d0a4992b3af4b072",
-   "a60963176668038907bd7f1752f962369650b4bb",
-   "840909c598c0a0835a3b6d776959be3e94db33c9",
-   "0d0cd27a3cf72fab7066ec17c650352c2a45064c",
-   "4cabce56ebd3b88cdcf030a9da1b429467b924e2",
-   "93586c39b87bd1d3ebdf2c422baa411d47ea7308",
-   "a3950b5a36f7429c5b42a4206066ea51751d2eba",
-   "2f329e046a4331f9e540e00402192e0c3dfcff9a",
-   "159c89a4a56c721b96f200b6156a2960034472ee",
-   "ccc4ad38fb5bf857f05c60d524fd192a6ed005c7",
-   "fc12d72d53d7835e779a71e171f87c248e81944f",
-   "d2e4cabe29c774e9b78e78e25efd40f1e3a9f1dc"
-  ],
-  "lead_article_id": "da383eed03efb13415b4969af94cbf8fbd6b55a5",
-  "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6",
-  "source_name": "Financial Times",
-  "first_reported_by": "Decrypt",
-  "original_headline": "Trump and Huang can’t save each other",
-  "headline": "Trump and Huang can’t save each other",
-  "rewritten": false,
-  "description": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America",
-  "outlets": [
-   "Financial Times",
-   "BBC News",
-   "The Guardian",
-   "The Washington Post",
-   "Ars Technica",
-   "CNBC",
-   "Fortune",
-   "Politico",
-   "South China Morning Post",
-   "The Information",
-   "Wired",
-   "Fast Company",
-   "Tom's Hardware",
-   "AppleInsider",
-   "CoinDesk",
-   "Decrypt",
-   "DigiTimes",
-   "Mashable",
-   "PC Gamer",
-   "Silicon Republic",
-   "SiliconANGLE"
-  ],
-  "outlet_count": 21,
-  "topics": [
-   "chips",
-   "policy"
-  ],
-  "score": 2.099459,
-  "first_seen": "2026-11-30T22:00:17Z",
-  "last_updated": "2026-12-02T09:20:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0
   ]
@@ -2442,7 +2455,7 @@
    "policy",
    "crypto"
   ],
-  "score": 2.031737,
+  "score": 2.027122,
   "first_seen": "2026-12-02T07:03:17Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -2484,7 +2497,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 2.011642,
+  "score": 2.007072,
   "first_seen": "2026-12-01T11:50:50Z",
   "last_updated": "2026-12-02T19:37:24Z",
   "pulse": [
@@ -2529,7 +2542,7 @@
    "ai",
    "mobile"
   ],
-  "score": 1.981072,
+  "score": 1.967603,
   "first_seen": "2026-12-01T19:00:23Z",
   "last_updated": "2026-12-02T16:17:02Z",
   "pulse": [
@@ -2540,55 +2553,6 @@
    0,
    0,
    0,
-   0
-  ]
- },
- {
-  "id": "89c08102440d2cdc07e588c34f55b810af41fc9f",
-  "article_ids": [
-   "89c08102440d2cdc07e588c34f55b810af41fc9f",
-   "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
-   "00b2871e49fdd021ae15ab8151b824ce03c99edc",
-   "14b2335164c88a8bad12675dd487ec659192bd37",
-   "933c59c8660ad0abc9453c3f153da0663df6093d",
-   "37dac8834acd5e009d00180d4a04cbb68cdaa852",
-   "efd7fb78908fdd685621ad883bb7ca641228c03e",
-   "bf2e33c31b820bfaae0916de19ea216258aaa563",
-   "e4dfaa11600d3cd595666e4967ed3953fd15b79b",
-   "547e9b6a7009a5eb45206da61c203a50c901f870"
-  ],
-  "lead_article_id": "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
-  "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-  "source_name": "The Register",
-  "first_reported_by": "The New Stack",
-  "original_headline": "AWS presents a new way to rein in rogue agents",
-  "headline": "AWS presents a new way to rein in rogue agents",
-  "rewritten": false,
-  "description": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-  "outlets": [
-   "The Register",
-   "GeekWire",
-   "SiliconANGLE",
-   "The New Stack",
-   "AWS News Blog",
-   "Help Net Security"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "cloud",
-   "ai"
-  ],
-  "score": 1.975971,
-  "first_seen": "2026-12-01T16:30:00Z",
-  "last_updated": "2026-12-02T21:57:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   2,
    0
   ]
  },
@@ -2616,7 +2580,7 @@
    "social",
    "chips"
   ],
-  "score": 1.943606,
+  "score": 1.939191,
   "first_seen": "2026-12-02T19:06:33Z",
   "last_updated": "2026-12-02T19:47:54Z",
   "pulse": [
@@ -2656,7 +2620,7 @@
    "google",
    "ev"
   ],
-  "score": 1.934185,
+  "score": 1.929791,
   "first_seen": "2026-12-01T18:41:56Z",
   "last_updated": "2026-12-02T20:27:22Z",
   "pulse": [
@@ -2693,7 +2657,7 @@
    "business",
    "policy"
   ],
-  "score": 1.919561,
+  "score": 1.915201,
   "first_seen": "2026-12-02T16:32:33Z",
   "last_updated": "2026-12-02T21:29:51Z",
   "pulse": [
@@ -2731,14 +2695,14 @@
    "security",
    "cloud"
   ],
-  "score": 1.906922,
+  "score": 1.902591,
   "first_seen": "2026-12-02T20:36:04Z",
   "last_updated": "2026-12-02T21:06:22Z",
   "pulse": [
-   0,
    1,
    0,
    1,
+   0,
    0,
    0,
    0,
@@ -2768,7 +2732,7 @@
    "cloud",
    "policy"
   ],
-  "score": 1.902201,
+  "score": 1.89788,
   "first_seen": "2026-12-02T16:50:41Z",
   "last_updated": "2026-12-02T21:31:51Z",
   "pulse": [
@@ -2808,7 +2772,7 @@
    "space",
    "business"
   ],
-  "score": 1.892614,
+  "score": 1.888315,
   "first_seen": "2026-12-02T05:05:00Z",
   "last_updated": "2026-12-02T18:20:05Z",
   "pulse": [
@@ -2845,7 +2809,7 @@
    "space",
    "business"
   ],
-  "score": 1.868233,
+  "score": 1.863989,
   "first_seen": "2026-12-02T20:30:07Z",
   "last_updated": "2026-12-02T20:31:01Z",
   "pulse": [
@@ -2884,7 +2848,7 @@
    "crypto",
    "business"
   ],
-  "score": 1.855415,
+  "score": 1.851201,
   "first_seen": "2026-12-02T05:11:00Z",
   "last_updated": "2026-12-02T21:16:04Z",
   "pulse": [
@@ -2923,7 +2887,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.816007,
+  "score": 1.811882,
   "first_seen": "2026-12-01T16:13:55Z",
   "last_updated": "2026-12-02T19:02:21Z",
   "pulse": [
@@ -2965,9 +2929,48 @@
    "business",
    "science"
   ],
-  "score": 1.815179,
+  "score": 1.811056,
   "first_seen": "2026-12-01T23:04:20Z",
   "last_updated": "2026-12-02T18:35:49Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ccc393837954ebe045cae55cb1dd388d84384328",
+  "article_ids": [
+   "ccc393837954ebe045cae55cb1dd388d84384328",
+   "c50c188b69f4b793ce8da97bbc6f3f1f3bcc73b5",
+   "18b00645c5853ab6c338491a6d9cdcaae4403a63"
+  ],
+  "lead_article_id": "ccc393837954ebe045cae55cb1dd388d84384328",
+  "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
+  "source_name": "GamesIndustry.biz",
+  "first_reported_by": "GamesIndustry.biz",
+  "original_headline": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+  "headline": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+  "rewritten": false,
+  "description": "Xbox has reportedly found a buyer for Arkane Studios, after beginning a consultation period in July 2026 as part of broader restructuring.",
+  "outlets": [
+   "Eurogamer",
+   "GamesIndustry.biz",
+   "PC Gamer"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "microsoft",
+   "gaming"
+  ],
+  "score": 1.80423,
+  "first_seen": "2026-12-02T11:09:40Z",
+  "last_updated": "2026-12-02T17:15:16Z",
   "pulse": [
    0,
    0,
@@ -3013,48 +3016,9 @@
    "cloud",
    "business"
   ],
-  "score": 1.808599,
+  "score": 1.796303,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-02T14:00:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ccc393837954ebe045cae55cb1dd388d84384328",
-  "article_ids": [
-   "ccc393837954ebe045cae55cb1dd388d84384328",
-   "c50c188b69f4b793ce8da97bbc6f3f1f3bcc73b5",
-   "18b00645c5853ab6c338491a6d9cdcaae4403a63"
-  ],
-  "lead_article_id": "ccc393837954ebe045cae55cb1dd388d84384328",
-  "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
-  "source_name": "GamesIndustry.biz",
-  "first_reported_by": "GamesIndustry.biz",
-  "original_headline": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
-  "headline": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
-  "rewritten": false,
-  "description": "Xbox has reportedly found a buyer for Arkane Studios, after beginning a consultation period in July 2026 as part of broader restructuring.",
-  "outlets": [
-   "Eurogamer",
-   "GamesIndustry.biz",
-   "PC Gamer"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "microsoft",
-   "gaming"
-  ],
-  "score": 1.808338,
-  "first_seen": "2026-12-02T11:09:40Z",
-  "last_updated": "2026-12-02T17:15:16Z",
   "pulse": [
    0,
    0,
@@ -3096,7 +3060,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.789092,
+  "score": 1.776929,
   "first_seen": "2026-12-01T16:22:54Z",
   "last_updated": "2026-12-02T15:35:10Z",
   "pulse": [
@@ -3133,7 +3097,7 @@
    "security",
    "business"
   ],
-  "score": 1.773789,
+  "score": 1.76976,
   "first_seen": "2026-12-02T18:30:00Z",
   "last_updated": "2026-12-02T19:28:48Z",
   "pulse": [
@@ -3174,7 +3138,7 @@
    "ai",
    "google"
   ],
-  "score": 1.743429,
+  "score": 1.739469,
   "first_seen": "2026-12-01T16:49:00Z",
   "last_updated": "2026-12-02T18:58:37Z",
   "pulse": [
@@ -3215,7 +3179,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.71447,
+  "score": 1.710576,
   "first_seen": "2026-12-01T19:00:16Z",
   "last_updated": "2026-12-02T17:00:02Z",
   "pulse": [
@@ -3252,7 +3216,7 @@
    "ai",
    "business"
   ],
-  "score": 1.647835,
+  "score": 1.644092,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T20:15:37Z",
   "pulse": [
@@ -3288,7 +3252,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.646343,
+  "score": 1.642604,
   "first_seen": "2026-12-02T17:15:35Z",
   "last_updated": "2026-12-02T20:30:17Z",
   "pulse": [
@@ -3331,7 +3295,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.64224,
+  "score": 1.63851,
   "first_seen": "2026-12-01T15:01:23Z",
   "last_updated": "2026-12-02T19:03:34Z",
   "pulse": [
@@ -3369,7 +3333,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.636886,
+  "score": 1.633168,
   "first_seen": "2026-12-01T19:55:48Z",
   "last_updated": "2026-12-02T21:59:12Z",
   "pulse": [
@@ -3407,7 +3371,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.632502,
+  "score": 1.628794,
   "first_seen": "2026-12-01T10:03:57Z",
   "last_updated": "2026-12-02T21:22:00Z",
   "pulse": [
@@ -3443,7 +3407,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.632162,
+  "score": 1.628454,
   "first_seen": "2026-12-02T17:46:24Z",
   "last_updated": "2026-12-02T19:47:06Z",
   "pulse": [
@@ -3479,12 +3443,130 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.629586,
+  "score": 1.625885,
   "first_seen": "2026-12-02T16:30:35Z",
   "last_updated": "2026-12-02T20:47:19Z",
   "pulse": [
    0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
+  "article_ids": [
+   "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
+   "f28916429524b6ca8f481c468ff398a828bd727c"
+  ],
+  "lead_article_id": "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
+  "url": "https://appleinsider.com/articles/26/12/02/right-wing-think-tank-again-wrongly-wants-apple-news-punished-for-bias",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Right-wing think tank again wrongly wants Apple News punished for bias",
+  "headline": "Right-wing think tank again wrongly wants Apple News punished for bias",
+  "rewritten": false,
+  "description": "The FTC is again being pressured to investigate Apple News over a left-leaning bias, by a group who doesn't understand how the service works. Its own \"research\" methods are creating the issue they're complaining about.",
+  "outlets": [
+   "AppleInsider",
+   "Techdirt"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "policy"
+  ],
+  "score": 1.623238,
+  "first_seen": "2026-12-02T15:26:32Z",
+  "last_updated": "2026-12-02T21:31:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "78decc669fd848c3e8e9aaaa91a4930d088f0f01",
+  "article_ids": [
+   "78decc669fd848c3e8e9aaaa91a4930d088f0f01",
+   "9eca43ef344be2850aca9955ebb279507f9bc504"
+  ],
+  "lead_article_id": "9eca43ef344be2850aca9955ebb279507f9bc504",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ",
+  "source_name": "Reuters",
+  "first_reported_by": "Google",
+  "original_headline": "Google to invest $17 billion in new Georgia data center campus",
+  "headline": "Google to invest $17 billion in new Georgia data center campus",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "Google"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "google",
+   "business",
+   "cloud"
+  ],
+  "score": 1.622269,
+  "first_seen": "2026-12-02T16:00:00Z",
+  "last_updated": "2026-12-02T16:34:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3e4ab184b99fd2a505a72f33ec1e30f6e5fbcd7a",
+  "article_ids": [
+   "3e4ab184b99fd2a505a72f33ec1e30f6e5fbcd7a",
+   "06942518be11fc3d9fcc401bab3c380f291d588c",
+   "1e6507b6f8edcd5e9211eeecb8781568956f543f",
+   "038bbb956510366ea16c3c9927e98857d3cb561b",
+   "076bd869c7643c725ae3f7f6492ddba6628ad659"
+  ],
+  "lead_article_id": "06942518be11fc3d9fcc401bab3c380f291d588c",
+  "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+  "source_name": "The Register",
+  "first_reported_by": "InfoWorld",
+  "original_headline": "AI won't kill open source. It'll just work the maintainers into the ground",
+  "headline": "AI won't kill open source. It'll just work the maintainers into the ground",
+  "rewritten": false,
+  "description": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
+  "outlets": [
+   "The Information",
+   "The Register",
+   "InfoWorld",
+   "Mashable",
+   "Neowin"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "open-source"
+  ],
+  "score": 1.62183,
+  "first_seen": "2026-12-01T09:00:00Z",
+  "last_updated": "2026-12-02T19:44:02Z",
+  "pulse": [
+   0,
+   0,
    0,
    0,
    0,
@@ -3518,7 +3600,7 @@
    "social",
    "apple"
   ],
-  "score": 1.628303,
+  "score": 1.617233,
   "first_seen": "2026-12-02T11:51:17Z",
   "last_updated": "2026-12-02T14:54:41Z",
   "pulse": [
@@ -3567,127 +3649,9 @@
    "google",
    "mobile"
   ],
-  "score": 1.627839,
+  "score": 1.616772,
   "first_seen": "2026-12-01T14:00:10Z",
   "last_updated": "2026-12-02T15:02:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
-  "article_ids": [
-   "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
-   "f28916429524b6ca8f481c468ff398a828bd727c"
-  ],
-  "lead_article_id": "c018a827d946ac25c51e8aa5d70a7e8c0f8ee630",
-  "url": "https://appleinsider.com/articles/26/12/02/right-wing-think-tank-again-wrongly-wants-apple-news-punished-for-bias",
-  "source_name": "AppleInsider",
-  "first_reported_by": "AppleInsider",
-  "original_headline": "Right-wing think tank again wrongly wants Apple News punished for bias",
-  "headline": "Right-wing think tank again wrongly wants Apple News punished for bias",
-  "rewritten": false,
-  "description": "The FTC is again being pressured to investigate Apple News over a left-leaning bias, by a group who doesn't understand how the service works. Its own \"research\" methods are creating the issue they're complaining about.",
-  "outlets": [
-   "AppleInsider",
-   "Techdirt"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple",
-   "policy"
-  ],
-  "score": 1.626933,
-  "first_seen": "2026-12-02T15:26:32Z",
-  "last_updated": "2026-12-02T21:31:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "78decc669fd848c3e8e9aaaa91a4930d088f0f01",
-  "article_ids": [
-   "78decc669fd848c3e8e9aaaa91a4930d088f0f01",
-   "9eca43ef344be2850aca9955ebb279507f9bc504"
-  ],
-  "lead_article_id": "9eca43ef344be2850aca9955ebb279507f9bc504",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ",
-  "source_name": "Reuters",
-  "first_reported_by": "Google",
-  "original_headline": "Google to invest $17 billion in new Georgia data center campus",
-  "headline": "Google to invest $17 billion in new Georgia data center campus",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Reuters",
-   "Google"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "business",
-   "cloud"
-  ],
-  "score": 1.625963,
-  "first_seen": "2026-12-02T16:00:00Z",
-  "last_updated": "2026-12-02T16:34:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3e4ab184b99fd2a505a72f33ec1e30f6e5fbcd7a",
-  "article_ids": [
-   "3e4ab184b99fd2a505a72f33ec1e30f6e5fbcd7a",
-   "06942518be11fc3d9fcc401bab3c380f291d588c",
-   "1e6507b6f8edcd5e9211eeecb8781568956f543f",
-   "038bbb956510366ea16c3c9927e98857d3cb561b",
-   "076bd869c7643c725ae3f7f6492ddba6628ad659"
-  ],
-  "lead_article_id": "06942518be11fc3d9fcc401bab3c380f291d588c",
-  "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
-  "source_name": "The Register",
-  "first_reported_by": "InfoWorld",
-  "original_headline": "AI won't kill open source. It'll just work the maintainers into the ground",
-  "headline": "AI won't kill open source. It'll just work the maintainers into the ground",
-  "rewritten": false,
-  "description": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
-  "outlets": [
-   "The Information",
-   "The Register",
-   "InfoWorld",
-   "Mashable",
-   "Neowin"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "score": 1.625522,
-  "first_seen": "2026-12-01T09:00:00Z",
-  "last_updated": "2026-12-02T19:44:02Z",
   "pulse": [
    0,
    0,
@@ -3721,7 +3685,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.613066,
+  "score": 1.609403,
   "first_seen": "2026-12-02T14:36:32Z",
   "last_updated": "2026-12-02T21:50:56Z",
   "pulse": [
@@ -3730,8 +3694,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -3763,7 +3727,7 @@
    "ai",
    "security"
   ],
-  "score": 1.609725,
+  "score": 1.606069,
   "first_seen": "2026-12-01T10:23:27Z",
   "last_updated": "2026-12-02T19:29:16Z",
   "pulse": [
@@ -3799,46 +3763,9 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.578562,
+  "score": 1.574977,
   "first_seen": "2026-12-02T17:15:10Z",
   "last_updated": "2026-12-02T19:09:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "56aa2284374ea33a26fcc8181762cd504c0bd357",
-  "article_ids": [
-   "56aa2284374ea33a26fcc8181762cd504c0bd357",
-   "cf263ba1c145a8d0137eb5fa2b8d6f666da3545c"
-  ],
-  "lead_article_id": "56aa2284374ea33a26fcc8181762cd504c0bd357",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTN4NVo3b3pvV2I0dTFnaVRCbS1xckFkMFNFclROZHRnaG1RWFlFdUY4ZlhvOGhTTFJ6R3hXS0ZfVm9hU3Y0Q1ZaeW5CZjAzWXpiMktCRGxwckNna1ZnbU0zck1QNzZJbXk4Y2RLOWEtLVA5S1BaejZhMjZfZFd5ZkQwMTZkanFEZE9NVnB6SDM3ZDJibDFtQ0ZmR0JhUm50SkhoZmU1VU9IM01sdE5pbWFmMkxEa1AyaE5TWWRB",
-  "source_name": "Reuters",
-  "first_reported_by": "Reuters",
-  "original_headline": "Israeli venture capital firm Glilot Capital launches AI-focused hedge fund",
-  "headline": "Israeli venture capital firm Glilot Capital launches AI-focused hedge fund",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Reuters",
-   "Fortune"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 1.568576,
-  "first_seen": "2026-12-02T14:54:11Z",
-  "last_updated": "2026-12-02T15:56:00Z",
   "pulse": [
    0,
    0,
@@ -3875,9 +3802,46 @@
    "business",
    "mobile"
   ],
-  "score": 1.563251,
+  "score": 1.5597,
   "first_seen": "2026-12-01T23:25:13Z",
   "last_updated": "2026-12-02T18:40:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "56aa2284374ea33a26fcc8181762cd504c0bd357",
+  "article_ids": [
+   "56aa2284374ea33a26fcc8181762cd504c0bd357",
+   "cf263ba1c145a8d0137eb5fa2b8d6f666da3545c"
+  ],
+  "lead_article_id": "56aa2284374ea33a26fcc8181762cd504c0bd357",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTN4NVo3b3pvV2I0dTFnaVRCbS1xckFkMFNFclROZHRnaG1RWFlFdUY4ZlhvOGhTTFJ6R3hXS0ZfVm9hU3Y0Q1ZaeW5CZjAzWXpiMktCRGxwckNna1ZnbU0zck1QNzZJbXk4Y2RLOWEtLVA5S1BaejZhMjZfZFd5ZkQwMTZkanFEZE9NVnB6SDM3ZDJibDFtQ0ZmR0JhUm50SkhoZmU1VU9IM01sdE5pbWFmMkxEa1AyaE5TWWRB",
+  "source_name": "Reuters",
+  "first_reported_by": "Reuters",
+  "original_headline": "Israeli venture capital firm Glilot Capital launches AI-focused hedge fund",
+  "headline": "Israeli venture capital firm Glilot Capital launches AI-focused hedge fund",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "Fortune"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "score": 1.557912,
+  "first_seen": "2026-12-02T14:54:11Z",
+  "last_updated": "2026-12-02T15:56:00Z",
   "pulse": [
    0,
    0,
@@ -3914,7 +3878,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.550248,
+  "score": 1.546727,
   "first_seen": "2026-12-01T16:45:00Z",
   "last_updated": "2026-12-02T16:57:00Z",
   "pulse": [
@@ -3952,7 +3916,7 @@
    "cloud",
    "google"
   ],
-  "score": 1.540256,
+  "score": 1.536758,
   "first_seen": "2026-12-02T11:00:00Z",
   "last_updated": "2026-12-02T22:00:10Z",
   "pulse": [
@@ -3963,6 +3927,43 @@
    0,
    0,
    1,
+   0
+  ]
+ },
+ {
+  "id": "2580d80b0fca7485e2485f014ee3f089d02afcf8",
+  "article_ids": [
+   "2580d80b0fca7485e2485f014ee3f089d02afcf8",
+   "44326044d4a6069e06a4566a0868522e90de2c37"
+  ],
+  "lead_article_id": "44326044d4a6069e06a4566a0868522e90de2c37",
+  "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working",
+  "source_name": "Wired",
+  "first_reported_by": "Neowin",
+  "original_headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+  "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+  "rewritten": false,
+  "description": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+  "outlets": [
+   "Wired",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "policy",
+   "ai"
+  ],
+  "score": 1.4955,
+  "first_seen": "2026-12-02T15:06:04Z",
+  "last_updated": "2026-12-02T16:53:30Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -3991,46 +3992,9 @@
    "security",
    "cloud"
   ],
-  "score": 1.502831,
+  "score": 1.492614,
   "first_seen": "2026-12-02T11:31:04Z",
   "last_updated": "2026-12-02T14:57:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2580d80b0fca7485e2485f014ee3f089d02afcf8",
-  "article_ids": [
-   "2580d80b0fca7485e2485f014ee3f089d02afcf8",
-   "44326044d4a6069e06a4566a0868522e90de2c37"
-  ],
-  "lead_article_id": "44326044d4a6069e06a4566a0868522e90de2c37",
-  "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working",
-  "source_name": "Wired",
-  "first_reported_by": "Neowin",
-  "original_headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-  "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-  "rewritten": false,
-  "description": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-  "outlets": [
-   "Wired",
-   "Neowin"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "policy",
-   "ai"
-  ],
-  "score": 1.498904,
-  "first_seen": "2026-12-02T15:06:04Z",
-  "last_updated": "2026-12-02T16:53:30Z",
   "pulse": [
    0,
    0,
@@ -4064,7 +4028,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.471303,
+  "score": 1.467961,
   "first_seen": "2026-12-02T13:10:16Z",
   "last_updated": "2026-12-02T17:20:01Z",
   "pulse": [
@@ -4101,7 +4065,7 @@
    "ai",
    "apple"
   ],
-  "score": 1.470901,
+  "score": 1.46756,
   "first_seen": "2026-12-02T17:00:05Z",
   "last_updated": "2026-12-02T17:00:48Z",
   "pulse": [
@@ -4138,13 +4102,85 @@
    "chips",
    "cloud"
   ],
-  "score": 1.470246,
+  "score": 1.466906,
   "first_seen": "2026-12-02T09:25:23Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "94319aea42999e0174440cab8b3186f93ff18697",
+  "article_ids": [
+   "94319aea42999e0174440cab8b3186f93ff18697",
+   "4141f8aec4c07eec28172f92a5250ed7195a15dd"
+  ],
+  "lead_article_id": "94319aea42999e0174440cab8b3186f93ff18697",
+  "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+  "source_name": "CoinDesk",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+  "headline": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "CoinDesk",
+   "The Block"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "crypto"
+  ],
+  "score": 1.454104,
+  "first_seen": "2026-12-02T15:36:49Z",
+  "last_updated": "2026-12-02T18:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "384cd7fcb04f34b821e32a83d33b4fbc84045941",
+  "article_ids": [
+   "384cd7fcb04f34b821e32a83d33b4fbc84045941",
+   "f62e1add5424fe98142cf7b8764a1d30fa4fd5b9"
+  ],
+  "lead_article_id": "384cd7fcb04f34b821e32a83d33b4fbc84045941",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDFNTmIxNHRWc21NU0VHVHhLbnhaUWdFaWY1TVdWWEFlR284N2ZmSlBNM3hpd01ubjZjQUppUVhJVjl1YXNyMFpBWUV5cU5CajIyVC1SR29jSVE0YjRfZTNCS3AxOEJwNFlVUjdMTkMtSmtqeV9JeUhmN2FCOFd6dFZnRHc2VjZYaUlRbnVQRk9fRFBfSHpIZlJ5Q0RFWUNCOHc",
+  "source_name": "Associated Press",
+  "first_reported_by": "Associated Press",
+  "original_headline": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
+  "headline": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Associated Press",
+   "Axios"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.450195,
+  "first_seen": "2026-12-01T19:01:00Z",
+  "last_updated": "2026-12-02T16:17:47Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -4180,45 +4216,9 @@
   "topics": [
    "chips"
   ],
-  "score": 1.457583,
+  "score": 1.447674,
   "first_seen": "2026-12-01T12:28:09Z",
   "last_updated": "2026-12-02T14:26:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "94319aea42999e0174440cab8b3186f93ff18697",
-  "article_ids": [
-   "94319aea42999e0174440cab8b3186f93ff18697",
-   "4141f8aec4c07eec28172f92a5250ed7195a15dd"
-  ],
-  "lead_article_id": "94319aea42999e0174440cab8b3186f93ff18697",
-  "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-  "headline": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk",
-   "The Block"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "crypto"
-  ],
-  "score": 1.457414,
-  "first_seen": "2026-12-02T15:36:49Z",
-  "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
    0,
    0,
@@ -4252,7 +4252,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.450211,
+  "score": 1.446917,
   "first_seen": "2026-12-02T15:58:30Z",
   "last_updated": "2026-12-02T17:30:54Z",
   "pulse": [
@@ -4289,7 +4289,7 @@
    "cloud",
    "policy"
   ],
-  "score": 1.434784,
+  "score": 1.431525,
   "first_seen": "2026-12-02T13:33:13Z",
   "last_updated": "2026-12-02T19:09:00Z",
   "pulse": [
@@ -4326,7 +4326,7 @@
    "business",
    "gaming"
   ],
-  "score": 1.413494,
+  "score": 1.410284,
   "first_seen": "2026-12-02T10:29:50Z",
   "last_updated": "2026-12-02T20:40:00Z",
   "pulse": [
@@ -4360,7 +4360,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.411835,
+  "score": 1.408628,
   "first_seen": "2026-12-02T10:56:25Z",
   "last_updated": "2026-12-02T20:23:00Z",
   "pulse": [
@@ -4396,7 +4396,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.405092,
+  "score": 1.4019,
   "first_seen": "2026-12-02T07:10:00Z",
   "last_updated": "2026-12-02T20:52:30Z",
   "pulse": [
@@ -4433,7 +4433,7 @@
    "ai",
    "business"
   ],
-  "score": 1.39954,
+  "score": 1.396361,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T16:50:38Z",
   "pulse": [
@@ -4469,7 +4469,7 @@
   "topics": [
    "space"
   ],
-  "score": 1.398814,
+  "score": 1.395637,
   "first_seen": "2026-12-02T14:03:00Z",
   "last_updated": "2026-12-02T18:00:00Z",
   "pulse": [
@@ -4508,7 +4508,7 @@
    "gaming",
    "microsoft"
   ],
-  "score": 1.394095,
+  "score": 1.390929,
   "first_seen": "2026-12-01T18:00:32Z",
   "last_updated": "2026-12-02T16:38:23Z",
   "pulse": [
@@ -4544,7 +4544,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.34648,
+  "score": 1.343421,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-02T16:50:18Z",
   "pulse": [
@@ -4582,7 +4582,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.345612,
+  "score": 1.336464,
   "first_seen": "2026-12-02T11:17:43Z",
   "last_updated": "2026-12-02T14:08:41Z",
   "pulse": [
@@ -4620,9 +4620,45 @@
    "google",
    "policy"
   ],
-  "score": 1.343593,
+  "score": 1.334459,
   "first_seen": "2026-12-02T14:49:00Z",
   "last_updated": "2026-12-02T16:00:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "08c99115e4d644da6e9773f42cd5ffc1e790f8cd",
+  "article_ids": [
+   "08c99115e4d644da6e9773f42cd5ffc1e790f8cd",
+   "061d821bb44970a72c4d95c5f957f01c715f4b79"
+  ],
+  "lead_article_id": "08c99115e4d644da6e9773f42cd5ffc1e790f8cd",
+  "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
+  "source_name": "Eurogamer",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "Thief: The Dark Project Remastered review",
+  "headline": "Thief: The Dark Project Remastered review",
+  "rewritten": false,
+  "description": "Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the stealth classic: 'Wow, that looks beautiful'.",
+  "outlets": [
+   "Eurogamer",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.328421,
+  "first_seen": "2026-12-02T14:00:00Z",
+  "last_updated": "2026-12-02T16:28:38Z",
   "pulse": [
    0,
    0,
@@ -4660,45 +4696,9 @@
    "science",
    "ai"
   ],
-  "score": 1.336091,
+  "score": 1.327007,
   "first_seen": "2026-12-01T10:00:02Z",
   "last_updated": "2026-12-02T15:56:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "08c99115e4d644da6e9773f42cd5ffc1e790f8cd",
-  "article_ids": [
-   "08c99115e4d644da6e9773f42cd5ffc1e790f8cd",
-   "061d821bb44970a72c4d95c5f957f01c715f4b79"
-  ],
-  "lead_article_id": "08c99115e4d644da6e9773f42cd5ffc1e790f8cd",
-  "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
-  "source_name": "Eurogamer",
-  "first_reported_by": "Eurogamer",
-  "original_headline": "Thief: The Dark Project Remastered review",
-  "headline": "Thief: The Dark Project Remastered review",
-  "rewritten": false,
-  "description": "Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the stealth classic: 'Wow, that looks beautiful'.",
-  "outlets": [
-   "Eurogamer",
-   "PC Gamer"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming"
-  ],
-  "score": 1.331445,
-  "first_seen": "2026-12-02T14:00:00Z",
-  "last_updated": "2026-12-02T16:28:38Z",
   "pulse": [
    0,
    0,
@@ -4734,9 +4734,45 @@
    "cloud",
    "security"
   ],
-  "score": 1.311718,
+  "score": 1.308738,
   "first_seen": "2026-12-02T06:22:12Z",
   "last_updated": "2026-12-02T19:30:57Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
+  "article_ids": [
+   "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
+   "59b0e9522ccd80aa2e777d8d3f2f6ef9e810bf89"
+  ],
+  "lead_article_id": "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+  "source_name": "BBC News",
+  "first_reported_by": "BBC News",
+  "original_headline": "Institute unsure AI-assisted mathematician can claim $1m prize",
+  "headline": "Institute unsure AI-assisted mathematician can claim $1m prize",
+  "rewritten": false,
+  "description": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+  "outlets": [
+   "BBC News",
+   "The Decoder"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 1.296209,
+  "first_seen": "2026-12-02T07:15:18Z",
+  "last_updated": "2026-12-02T18:09:49Z",
   "pulse": [
    0,
    0,
@@ -4771,45 +4807,9 @@
    "gaming",
    "business"
   ],
-  "score": 1.304802,
+  "score": 1.295931,
   "first_seen": "2026-12-02T14:30:40Z",
   "last_updated": "2026-12-02T16:07:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
-  "article_ids": [
-   "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
-   "59b0e9522ccd80aa2e777d8d3f2f6ef9e810bf89"
-  ],
-  "lead_article_id": "5b25475722b94cf9df2561daf5ae2f7f9319bed7",
-  "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
-  "source_name": "BBC News",
-  "first_reported_by": "BBC News",
-  "original_headline": "Institute unsure AI-assisted mathematician can claim $1m prize",
-  "headline": "Institute unsure AI-assisted mathematician can claim $1m prize",
-  "rewritten": false,
-  "description": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-  "outlets": [
-   "BBC News",
-   "The Decoder"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business"
-  ],
-  "score": 1.299159,
-  "first_seen": "2026-12-02T07:15:18Z",
-  "last_updated": "2026-12-02T18:09:49Z",
   "pulse": [
    0,
    0,
@@ -4844,7 +4844,7 @@
    "ai",
    "chips"
   ],
-  "score": 1.296791,
+  "score": 1.293845,
   "first_seen": "2026-12-02T08:50:20Z",
   "last_updated": "2026-12-02T19:16:00Z",
   "pulse": [
@@ -4883,7 +4883,7 @@
    "policy",
    "crypto"
   ],
-  "score": 1.282409,
+  "score": 1.279496,
   "first_seen": "2026-12-01T20:32:43Z",
   "last_updated": "2026-12-02T18:36:03Z",
   "pulse": [
@@ -4919,7 +4919,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.279207,
+  "score": 1.276301,
   "first_seen": "2026-12-02T10:46:00Z",
   "last_updated": "2026-12-02T17:18:56Z",
   "pulse": [
@@ -4953,7 +4953,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.276682,
+  "score": 1.273782,
   "first_seen": "2026-12-02T22:00:49Z",
   "last_updated": "2026-12-02T22:00:49Z",
   "pulse": [
@@ -4993,7 +4993,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.256711,
+  "score": 1.253857,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T20:03:35Z",
   "pulse": [
@@ -5031,7 +5031,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.251252,
+  "score": 1.24841,
   "first_seen": "2026-12-01T18:40:17Z",
   "last_updated": "2026-12-02T17:38:56Z",
   "pulse": [
@@ -5067,7 +5067,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.245512,
+  "score": 1.237044,
   "first_seen": "2026-12-02T12:35:43Z",
   "last_updated": "2026-12-02T15:42:30Z",
   "pulse": [
@@ -5102,15 +5102,15 @@
    "microsoft",
    "cloud"
   ],
-  "score": 1.229519,
+  "score": 1.226726,
   "first_seen": "2026-12-02T21:21:43Z",
   "last_updated": "2026-12-02T21:21:43Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -5136,7 +5136,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.220928,
+  "score": 1.218155,
   "first_seen": "2026-12-02T21:14:26Z",
   "last_updated": "2026-12-02T21:14:26Z",
   "pulse": [
@@ -5172,46 +5172,9 @@
   "topics": [
    "chips"
   ],
-  "score": 1.218749,
+  "score": 1.215981,
   "first_seen": "2026-12-02T09:45:00Z",
   "last_updated": "2026-12-02T17:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
-  "article_ids": [
-   "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
-   "4917fe7ddc901550c1db74208cbe9e2caaa3d179"
-  ],
-  "lead_article_id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
-  "url": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "God’s whispers, delivered by unicycle",
-  "headline": "God’s whispers, delivered by unicycle",
-  "rewritten": false,
-  "description": "AI is solving mathematical problems humans have not. Where does the community go from here?",
-  "outlets": [
-   "Financial Times",
-   "Fast Company"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 1.211521,
-  "first_seen": "2026-12-02T05:00:12Z",
-  "last_updated": "2026-12-02T16:11:00Z",
   "pulse": [
    0,
    0,
@@ -5247,7 +5210,7 @@
    "business",
    "open-source"
   ],
-  "score": 1.207383,
+  "score": 1.204641,
   "first_seen": "2026-12-01T12:00:00Z",
   "last_updated": "2026-12-02T21:54:14Z",
   "pulse": [
@@ -5258,6 +5221,43 @@
    0,
    0,
    1,
+   0
+  ]
+ },
+ {
+  "id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
+  "article_ids": [
+   "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
+   "4917fe7ddc901550c1db74208cbe9e2caaa3d179"
+  ],
+  "lead_article_id": "19bfa74420cb254eef5aa7046f7b8e6d42cf2016",
+  "url": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "God’s whispers, delivered by unicycle",
+  "headline": "God’s whispers, delivered by unicycle",
+  "rewritten": false,
+  "description": "AI is solving mathematical problems humans have not. Where does the community go from here?",
+  "outlets": [
+   "Financial Times",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "score": 1.203285,
+  "first_seen": "2026-12-02T05:00:12Z",
+  "last_updated": "2026-12-02T16:11:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -5281,7 +5281,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.205762,
+  "score": 1.203023,
   "first_seen": "2026-12-02T21:01:27Z",
   "last_updated": "2026-12-02T21:01:27Z",
   "pulse": [
@@ -5315,7 +5315,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.205704,
+  "score": 1.202966,
   "first_seen": "2026-12-02T21:01:24Z",
   "last_updated": "2026-12-02T21:01:24Z",
   "pulse": [
@@ -5349,7 +5349,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.20408,
+  "score": 1.201345,
   "first_seen": "2026-12-02T21:00:00Z",
   "last_updated": "2026-12-02T21:00:00Z",
   "pulse": [
@@ -5385,13 +5385,13 @@
   "topics": [
    "ev"
   ],
-  "score": 1.203208,
+  "score": 1.200475,
   "first_seen": "2026-12-02T00:35:17Z",
   "last_updated": "2026-12-02T20:51:07Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -5421,7 +5421,7 @@
   "topics": [
    "social"
   ],
-  "score": 1.193342,
+  "score": 1.190631,
   "first_seen": "2026-12-02T08:30:43Z",
   "last_updated": "2026-12-02T17:11:12Z",
   "pulse": [
@@ -5460,7 +5460,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.187879,
+  "score": 1.185181,
   "first_seen": "2026-12-01T19:00:00Z",
   "last_updated": "2026-12-02T17:55:00Z",
   "pulse": [
@@ -5500,7 +5500,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.185861,
+  "score": 1.177799,
   "first_seen": "2026-12-01T11:28:00Z",
   "last_updated": "2026-12-02T13:33:00Z",
   "pulse": [
@@ -5509,6 +5509,43 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5020615d5dc68927ccb4c3f01337216c9d1331a0",
+  "article_ids": [
+   "5b541b438604743802240f47fb60cc3dd19d6b3e",
+   "5020615d5dc68927ccb4c3f01337216c9d1331a0"
+  ],
+  "lead_article_id": "5020615d5dc68927ccb4c3f01337216c9d1331a0",
+  "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing",
+  "source_name": "CyberScoop",
+  "first_reported_by": "Schneier on Security",
+  "original_headline": "House Dems foreshadow an aggressive tone on AI, regulation",
+  "headline": "House Dems foreshadow an aggressive tone on AI, regulation",
+  "rewritten": false,
+  "description": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books.",
+  "outlets": [
+   "CyberScoop",
+   "Schneier on Security"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.16147,
+  "first_seen": "2026-12-01T12:02:04Z",
+  "last_updated": "2026-12-02T21:31:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -5537,7 +5574,7 @@
    "gaming",
    "ai"
   ],
-  "score": 1.168473,
+  "score": 1.160529,
   "first_seen": "2026-12-02T13:44:00Z",
   "last_updated": "2026-12-02T15:30:53Z",
   "pulse": [
@@ -5583,9 +5620,50 @@
    "chips",
    "cloud"
   ],
-  "score": 1.166929,
+  "score": 1.158995,
   "first_seen": "2026-12-01T05:38:21Z",
   "last_updated": "2026-12-02T12:41:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "230f59657a027468e9adb012f7ea27b15a16396f",
+  "article_ids": [
+   "230f59657a027468e9adb012f7ea27b15a16396f",
+   "ca6e514a6e2c2d21b34d09d2fb5c65fd2a9ab44e",
+   "7be10bd44a532790f350ed4fe93de566b99d4d1b",
+   "d4e0fb67bcd5cf3afceac0b0247ecf869da4baa8"
+  ],
+  "lead_article_id": "230f59657a027468e9adb012f7ea27b15a16396f",
+  "url": "https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114",
+  "source_name": "Politico",
+  "first_reported_by": "Politico",
+  "original_headline": "White House says Lutnick will testify on Nvidia after GOP outrage",
+  "headline": "White House says Lutnick will testify on Nvidia after GOP outrage",
+  "rewritten": false,
+  "description": "The move comes after Senate Banking Chair Tim Scott threatened to “compel” him to appear.",
+  "outlets": [
+   "CNBC",
+   "Politico",
+   "DigiTimes"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "policy",
+   "ai"
+  ],
+  "score": 1.158173,
+  "first_seen": "2026-12-02T01:53:18Z",
+  "last_updated": "2026-12-02T20:05:24Z",
   "pulse": [
    0,
    0,
@@ -5621,87 +5699,9 @@
    "social",
    "mobile"
   ],
-  "score": 1.165718,
+  "score": 1.157793,
   "first_seen": "2026-12-02T14:42:58Z",
   "last_updated": "2026-12-02T15:34:01Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5020615d5dc68927ccb4c3f01337216c9d1331a0",
-  "article_ids": [
-   "5b541b438604743802240f47fb60cc3dd19d6b3e",
-   "5020615d5dc68927ccb4c3f01337216c9d1331a0"
-  ],
-  "lead_article_id": "5020615d5dc68927ccb4c3f01337216c9d1331a0",
-  "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing",
-  "source_name": "CyberScoop",
-  "first_reported_by": "Schneier on Security",
-  "original_headline": "House Dems foreshadow an aggressive tone on AI, regulation",
-  "headline": "House Dems foreshadow an aggressive tone on AI, regulation",
-  "rewritten": false,
-  "description": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books.",
-  "outlets": [
-   "CyberScoop",
-   "Schneier on Security"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "policy"
-  ],
-  "score": 1.164114,
-  "first_seen": "2026-12-01T12:02:04Z",
-  "last_updated": "2026-12-02T21:31:19Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "230f59657a027468e9adb012f7ea27b15a16396f",
-  "article_ids": [
-   "230f59657a027468e9adb012f7ea27b15a16396f",
-   "ca6e514a6e2c2d21b34d09d2fb5c65fd2a9ab44e",
-   "7be10bd44a532790f350ed4fe93de566b99d4d1b",
-   "d4e0fb67bcd5cf3afceac0b0247ecf869da4baa8"
-  ],
-  "lead_article_id": "230f59657a027468e9adb012f7ea27b15a16396f",
-  "url": "https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114",
-  "source_name": "Politico",
-  "first_reported_by": "Politico",
-  "original_headline": "White House says Lutnick will testify on Nvidia after GOP outrage",
-  "headline": "White House says Lutnick will testify on Nvidia after GOP outrage",
-  "rewritten": false,
-  "description": "The move comes after Senate Banking Chair Tim Scott threatened to “compel” him to appear.",
-  "outlets": [
-   "CNBC",
-   "Politico",
-   "DigiTimes"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "policy",
-   "ai"
-  ],
-  "score": 1.16081,
-  "first_seen": "2026-12-02T01:53:18Z",
-  "last_updated": "2026-12-02T20:05:24Z",
   "pulse": [
    0,
    0,
@@ -5733,7 +5733,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.137595,
+  "score": 1.135011,
   "first_seen": "2026-12-02T20:01:00Z",
   "last_updated": "2026-12-02T20:01:00Z",
   "pulse": [
@@ -5767,7 +5767,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.137011,
+  "score": 1.134429,
   "first_seen": "2026-12-02T20:00:28Z",
   "last_updated": "2026-12-02T20:00:28Z",
   "pulse": [
@@ -5801,7 +5801,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.134913,
+  "score": 1.132335,
   "first_seen": "2026-12-02T22:05:54Z",
   "last_updated": "2026-12-02T22:05:54Z",
   "pulse": [
@@ -5811,8 +5811,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -5835,7 +5835,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.131367,
+  "score": 1.128798,
   "first_seen": "2026-12-02T22:02:39Z",
   "last_updated": "2026-12-02T22:02:39Z",
   "pulse": [
@@ -5846,6 +5846,42 @@
    0,
    0,
    1,
+   0
+  ]
+ },
+ {
+  "id": "429d35a45f47ca0217fd7fce0bd075f3643890db",
+  "article_ids": [
+   "429d35a45f47ca0217fd7fce0bd075f3643890db",
+   "99dedac7400027dad5365ba8c5a9169acf8411dc"
+  ],
+  "lead_article_id": "429d35a45f47ca0217fd7fce0bd075f3643890db",
+  "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Amazon launches Eero Enterprise hardware subscription service",
+  "headline": "Amazon launches Eero Enterprise hardware subscription service",
+  "rewritten": false,
+  "description": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.116728,
+  "first_seen": "2026-12-01T16:11:40Z",
+  "last_updated": "2026-12-02T21:05:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -5888,7 +5924,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.123232,
+  "score": 1.115595,
   "first_seen": "2026-12-01T04:39:00Z",
   "last_updated": "2026-12-02T11:33:56Z",
   "pulse": [
@@ -5896,42 +5932,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "429d35a45f47ca0217fd7fce0bd075f3643890db",
-  "article_ids": [
-   "429d35a45f47ca0217fd7fce0bd075f3643890db",
-   "99dedac7400027dad5365ba8c5a9169acf8411dc"
-  ],
-  "lead_article_id": "429d35a45f47ca0217fd7fce0bd075f3643890db",
-  "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Amazon launches Eero Enterprise hardware subscription service",
-  "headline": "Amazon launches Eero Enterprise hardware subscription service",
-  "rewritten": false,
-  "description": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.119271,
-  "first_seen": "2026-12-01T16:11:40Z",
-  "last_updated": "2026-12-02T21:05:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -5958,7 +5958,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.11615,
+  "score": 1.113615,
   "first_seen": "2026-12-02T21:48:35Z",
   "last_updated": "2026-12-02T21:48:35Z",
   "pulse": [
@@ -5992,7 +5992,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.108742,
+  "score": 1.106224,
   "first_seen": "2026-12-02T21:41:40Z",
   "last_updated": "2026-12-02T21:41:40Z",
   "pulse": [
@@ -6027,7 +6027,7 @@
    "google",
    "ev"
   ],
-  "score": 1.1086,
+  "score": 1.106082,
   "first_seen": "2026-12-02T21:41:32Z",
   "last_updated": "2026-12-02T21:41:32Z",
   "pulse": [
@@ -6064,7 +6064,7 @@
    "open-source",
    "chips"
   ],
-  "score": 1.107424,
+  "score": 1.104909,
   "first_seen": "2026-12-02T01:21:57Z",
   "last_updated": "2026-12-02T18:40:02Z",
   "pulse": [
@@ -6098,7 +6098,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.106523,
+  "score": 1.10401,
   "first_seen": "2026-12-02T19:32:14Z",
   "last_updated": "2026-12-02T19:32:14Z",
   "pulse": [
@@ -6132,7 +6132,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.10631,
+  "score": 1.103797,
   "first_seen": "2026-12-02T19:32:02Z",
   "last_updated": "2026-12-02T19:32:02Z",
   "pulse": [
@@ -6175,7 +6175,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.105931,
+  "score": 1.103419,
   "first_seen": "2026-12-01T14:53:29Z",
   "last_updated": "2026-12-02T17:07:19Z",
   "pulse": [
@@ -6209,7 +6209,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.10174,
+  "score": 1.099237,
   "first_seen": "2026-12-02T19:27:44Z",
   "last_updated": "2026-12-02T19:27:44Z",
   "pulse": [
@@ -6241,13 +6241,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.088177,
+  "score": 1.085705,
   "first_seen": "2026-12-02T19:14:52Z",
   "last_updated": "2026-12-02T19:14:52Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2cfebd304bab20db640e5791ecd33b3951192259",
+  "article_ids": [
+   "2cfebd304bab20db640e5791ecd33b3951192259"
+  ],
+  "lead_article_id": "2cfebd304bab20db640e5791ecd33b3951192259",
+  "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+  "headline": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+  "rewritten": false,
+  "description": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+  "outlets": [
+   "CNBC"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.066863,
+  "first_seen": "2026-12-02T16:04:19Z",
+  "last_updated": "2026-12-02T21:04:02Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -6278,7 +6312,7 @@
    "ai",
    "security"
   ],
-  "score": 1.058759,
+  "score": 1.051561,
   "first_seen": "2026-12-02T13:08:55Z",
   "last_updated": "2026-12-02T14:00:38Z",
   "pulse": [
@@ -6312,7 +6346,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.043897,
+  "score": 1.041526,
   "first_seen": "2026-12-02T20:39:04Z",
   "last_updated": "2026-12-02T20:39:04Z",
   "pulse": [
@@ -6346,7 +6380,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.04338,
+  "score": 1.04101,
   "first_seen": "2026-12-02T18:31:12Z",
   "last_updated": "2026-12-02T18:31:12Z",
   "pulse": [
@@ -6384,11 +6418,45 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.042547,
+  "score": 1.040179,
   "first_seen": "2026-12-01T13:00:00Z",
   "last_updated": "2026-12-02T20:26:20Z",
   "pulse": [
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0b68974c92b5314195f1d825b350c8d185f1b15a",
+  "article_ids": [
+   "0b68974c92b5314195f1d825b350c8d185f1b15a"
+  ],
+  "lead_article_id": "0b68974c92b5314195f1d825b350c8d185f1b15a",
+  "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Submit your questions: Will Britain’s economic recovery last?",
+  "headline": "Submit your questions: Will Britain’s economic recovery last?",
+  "rewritten": false,
+  "description": "Take part in a live Ask an Expert Q&A with the FT’s economics editors on Thursday, December 3, at 1pm GMT",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.032112,
+  "first_seen": "2026-12-02T18:22:17Z",
+  "last_updated": "2026-12-02T18:22:17Z",
+  "pulse": [
+   0,
    0,
    0,
    0,
@@ -6428,43 +6496,9 @@
    "ai",
    "science"
   ],
-  "score": 1.038581,
+  "score": 1.03152,
   "first_seen": "2026-12-01T17:00:00Z",
   "last_updated": "2026-12-02T12:59:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0b68974c92b5314195f1d825b350c8d185f1b15a",
-  "article_ids": [
-   "0b68974c92b5314195f1d825b350c8d185f1b15a"
-  ],
-  "lead_article_id": "0b68974c92b5314195f1d825b350c8d185f1b15a",
-  "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Submit your questions: Will Britain’s economic recovery last?",
-  "headline": "Submit your questions: Will Britain’s economic recovery last?",
-  "rewritten": false,
-  "description": "Take part in a live Ask an Expert Q&A with the FT’s economics editors on Thursday, December 3, at 1pm GMT",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.034462,
-  "first_seen": "2026-12-02T18:22:17Z",
-  "last_updated": "2026-12-02T18:22:17Z",
   "pulse": [
    0,
    0,
@@ -6497,7 +6531,7 @@
    "policy",
    "ev"
   ],
-  "score": 1.030007,
+  "score": 1.027667,
   "first_seen": "2026-12-02T18:17:48Z",
   "last_updated": "2026-12-02T18:17:48Z",
   "pulse": [
@@ -6531,7 +6565,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.024857,
+  "score": 1.02253,
   "first_seen": "2026-12-02T21:30:00Z",
   "last_updated": "2026-12-02T21:30:00Z",
   "pulse": [
@@ -6567,7 +6601,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.021318,
+  "score": 1.018998,
   "first_seen": "2026-12-02T00:20:06Z",
   "last_updated": "2026-12-02T17:07:39Z",
   "pulse": [
@@ -6601,7 +6635,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.021262,
+  "score": 1.018942,
   "first_seen": "2026-12-01T14:15:12Z",
   "last_updated": "2026-12-02T16:54:28Z",
   "pulse": [
@@ -6639,7 +6673,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.002919,
+  "score": 1.000641,
   "first_seen": "2026-12-01T18:25:28Z",
   "last_updated": "2026-12-02T21:18:55Z",
   "pulse": [
@@ -6651,6 +6685,74 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "ee301d77b34b6c3d615bec6bab56b176f69a581f",
+  "article_ids": [
+   "ee301d77b34b6c3d615bec6bab56b176f69a581f"
+  ],
+  "lead_article_id": "ee301d77b34b6c3d615bec6bab56b176f69a581f",
+  "url": "https://siliconangle.com/2026/12/02/data-harmonization-base-agentic-retail-catalyst-awsreinvent",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "AI shopping agents push retailers to rethink their data foundations",
+  "headline": "AI shopping agents push retailers to rethink their data foundations",
+  "rewritten": false,
+  "description": "Data harmonization is becoming the price of entry for retailers as AI agents start shopping on behalf of consumers.",
+  "outlets": [
+   "SiliconANGLE"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.996496,
+  "first_seen": "2026-12-02T22:18:20Z",
+  "last_updated": "2026-12-02T22:18:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2",
+  "article_ids": [
+   "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2"
+  ],
+  "lead_article_id": "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2",
+  "url": "https://siliconangle.com/2026/12/02/personal-assistant-bonusx-graphs-ai-neo4jdatatoknowledge",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "BonusX relies on graphs and AI to help users uncover benefits and navigate bureaucracies",
+  "headline": "BonusX relies on graphs and AI to help users uncover benefits and navigate bureaucracies",
+  "rewritten": false,
+  "description": "“Simple” and “bureaucracy” rarely go together, yet a personal assistant in Italy is designed to simplify access to public benefits.",
+  "outlets": [
+   "SiliconANGLE"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.995313,
+  "first_seen": "2026-12-02T22:17:06Z",
+  "last_updated": "2026-12-02T22:17:06Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -6685,7 +6787,7 @@
    "ai",
    "security"
   ],
-  "score": 0.999897,
+  "score": 0.993099,
   "first_seen": "2026-12-01T16:30:00Z",
   "last_updated": "2026-12-02T11:00:00Z",
   "pulse": [
@@ -6697,74 +6799,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "id": "ee301d77b34b6c3d615bec6bab56b176f69a581f",
-  "article_ids": [
-   "ee301d77b34b6c3d615bec6bab56b176f69a581f"
-  ],
-  "lead_article_id": "ee301d77b34b6c3d615bec6bab56b176f69a581f",
-  "url": "https://siliconangle.com/2026/12/02/data-harmonization-base-agentic-retail-catalyst-awsreinvent",
-  "source_name": "SiliconANGLE",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "AI shopping agents push retailers to rethink their data foundations",
-  "headline": "AI shopping agents push retailers to rethink their data foundations",
-  "rewritten": false,
-  "description": "Data harmonization is becoming the price of entry for retailers as AI agents start shopping on behalf of consumers.",
-  "outlets": [
-   "SiliconANGLE"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.998764,
-  "first_seen": "2026-12-02T22:18:20Z",
-  "last_updated": "2026-12-02T22:18:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
-  ]
- },
- {
-  "id": "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2",
-  "article_ids": [
-   "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2"
-  ],
-  "lead_article_id": "a058bca9e29b4c2e4d52fe41b939176f54f9e0d2",
-  "url": "https://siliconangle.com/2026/12/02/personal-assistant-bonusx-graphs-ai-neo4jdatatoknowledge",
-  "source_name": "SiliconANGLE",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "BonusX relies on graphs and AI to help users uncover benefits and navigate bureaucracies",
-  "headline": "BonusX relies on graphs and AI to help users uncover benefits and navigate bureaucracies",
-  "rewritten": false,
-  "description": "“Simple” and “bureaucracy” rarely go together, yet a personal assistant in Italy is designed to simplify access to public benefits.",
-  "outlets": [
-   "SiliconANGLE"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.997579,
-  "first_seen": "2026-12-02T22:17:06Z",
-  "last_updated": "2026-12-02T22:17:06Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
   ]
  },
  {
@@ -6787,7 +6821,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.99289,
+  "score": 0.990635,
   "first_seen": "2026-12-02T20:57:05Z",
   "last_updated": "2026-12-02T20:57:05Z",
   "pulse": [
@@ -6821,7 +6855,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.988894,
+  "score": 0.986648,
   "first_seen": "2026-12-02T22:08:01Z",
   "last_updated": "2026-12-02T22:08:01Z",
   "pulse": [
@@ -6855,47 +6889,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.988787,
+  "score": 0.986541,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T19:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "70f7707b88a5bde167f3c16e39146b0650cb4bd7",
-  "article_ids": [
-   "70f7707b88a5bde167f3c16e39146b0650cb4bd7",
-   "c4564d65b11b2f5ec2516290bd67792731ced545",
-   "4908676516bfbb3093e7e4948236dbaf6a9c6607"
-  ],
-  "lead_article_id": "70f7707b88a5bde167f3c16e39146b0650cb4bd7",
-  "url": "https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-is-starting-to-take-shape-with-27h2-could-a-visual-refresh-set-the-stage-for-windows-12",
-  "source_name": "Windows Central",
-  "first_reported_by": "Windows Central",
-  "original_headline": "Windows 27H2 is taking shape with a major visual refresh",
-  "headline": "Windows 27H2 is taking shape with a major visual refresh",
-  "rewritten": false,
-  "description": "Next year's release of Windows is shaping up to be a big one, with a new platform release, OS cleanup effort, and maybe even a visual refresh all on the cards.",
-  "outlets": [
-   "Neowin",
-   "TechRadar",
-   "Windows Central"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.987588,
-  "first_seen": "2026-12-01T18:00:07Z",
-  "last_updated": "2026-12-02T13:57:32Z",
   "pulse": [
    0,
    0,
@@ -6929,7 +6925,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.987538,
+  "score": 0.985295,
   "first_seen": "2026-12-01T20:44:46Z",
   "last_updated": "2026-12-02T17:33:40Z",
   "pulse": [
@@ -6963,7 +6959,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.987007,
+  "score": 0.984766,
   "first_seen": "2026-12-02T22:06:02Z",
   "last_updated": "2026-12-02T22:06:02Z",
   "pulse": [
@@ -6973,8 +6969,82 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "7bd8f03537a66c8d84fd6edd091a52578faf0682",
+  "article_ids": [
+   "7bd8f03537a66c8d84fd6edd091a52578faf0682"
+  ],
+  "lead_article_id": "7bd8f03537a66c8d84fd6edd091a52578faf0682",
+  "url": "https://www.gsmarena.com/counterpoint_iphones_and_services_set_september_quarter_revenue_records-news-75741.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Counterpoint: iPhones and Services set September quarter revenue records",
+  "headline": "Counterpoint: iPhones and Services set September quarter revenue records",
+  "rewritten": false,
+  "description": "Apple had a very successful July-September quarter, reports Counterpoint Research. Revenue from hardware sales is setting records, while the services division reports over 1.5 billion subscribers.",
+  "outlets": [
+   "GSMArena"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business",
+   "apple",
+   "mobile"
+  ],
+  "score": 0.980981,
+  "first_seen": "2026-12-02T22:02:02Z",
+  "last_updated": "2026-12-02T22:02:02Z",
+  "pulse": [
    0,
-   1
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "70f7707b88a5bde167f3c16e39146b0650cb4bd7",
+  "article_ids": [
+   "70f7707b88a5bde167f3c16e39146b0650cb4bd7",
+   "c4564d65b11b2f5ec2516290bd67792731ced545",
+   "4908676516bfbb3093e7e4948236dbaf6a9c6607"
+  ],
+  "lead_article_id": "70f7707b88a5bde167f3c16e39146b0650cb4bd7",
+  "url": "https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-is-starting-to-take-shape-with-27h2-could-a-visual-refresh-set-the-stage-for-windows-12",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "Windows 27H2 is taking shape with a major visual refresh",
+  "headline": "Windows 27H2 is taking shape with a major visual refresh",
+  "rewritten": false,
+  "description": "Next year's release of Windows is shaping up to be a big one, with a new platform release, OS cleanup effort, and maybe even a visual refresh all on the cards.",
+  "outlets": [
+   "Neowin",
+   "TechRadar",
+   "Windows Central"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 0.980874,
+  "first_seen": "2026-12-01T18:00:07Z",
+  "last_updated": "2026-12-02T13:57:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -7005,7 +7075,7 @@
    "social",
    "mobile"
   ],
-  "score": 0.98615,
+  "score": 0.979446,
   "first_seen": "2026-12-01T01:11:41Z",
   "last_updated": "2026-12-02T13:05:42Z",
   "pulse": [
@@ -7020,30 +7090,98 @@
   ]
  },
  {
-  "id": "7bd8f03537a66c8d84fd6edd091a52578faf0682",
+  "id": "df2dd157c4028e485a728a3aaf25eca6d9402a45",
   "article_ids": [
-   "7bd8f03537a66c8d84fd6edd091a52578faf0682"
+   "df2dd157c4028e485a728a3aaf25eca6d9402a45",
+   "5fb1d42222c580fd08af4b98d90ee022ec41b656"
   ],
-  "lead_article_id": "7bd8f03537a66c8d84fd6edd091a52578faf0682",
-  "url": "https://www.gsmarena.com/counterpoint_iphones_and_services_set_september_quarter_revenue_records-news-75741.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Counterpoint: iPhones and Services set September quarter revenue records",
-  "headline": "Counterpoint: iPhones and Services set September quarter revenue records",
+  "lead_article_id": "df2dd157c4028e485a728a3aaf25eca6d9402a45",
+  "url": "https://mashable.com/tech/portal-2-source-code-leak-half-life-episode-3",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "Portal 2 source code leaked, including code from canceled Half-Life 2: Episode 3",
+  "headline": "Portal 2 source code leaked, including code from canceled Half-Life 2: Episode 3",
   "rewritten": false,
-  "description": "Apple had a very successful July-September quarter, reports Counterpoint Research. Revenue from hardware sales is setting records, while the services division reports over 1.5 billion subscribers.",
+  "description": "'Portal 2's source code has leaked online, including code reused from the canceled 'Half-Life 2: Episode 3.'",
   "outlets": [
-   "GSMArena"
+   "Mashable",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 0.978855,
+  "first_seen": "2026-12-01T22:37:39Z",
+  "last_updated": "2026-12-02T16:48:01Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "33966744854236bea4da2164b36e766b1695cbd5",
+  "article_ids": [
+   "33966744854236bea4da2164b36e766b1695cbd5"
+  ],
+  "lead_article_id": "33966744854236bea4da2164b36e766b1695cbd5",
+  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+  "source_name": "NVIDIA",
+  "first_reported_by": "NVIDIA",
+  "original_headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "rewritten": false,
+  "description": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals.",
+  "outlets": [
+   "NVIDIA"
   ],
   "outlet_count": 1,
   "topics": [
-   "business",
-   "apple",
-   "mobile"
+   "chips"
   ],
-  "score": 0.983214,
-  "first_seen": "2026-12-02T22:02:02Z",
-  "last_updated": "2026-12-02T22:02:02Z",
+  "score": 0.977461,
+  "first_seen": "2026-12-02T21:58:18Z",
+  "last_updated": "2026-12-02T21:58:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
+  "article_ids": [
+   "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7"
+  ],
+  "lead_article_id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
+  "url": "https://www.androidauthority.com/google-home-premium-lite-3742371",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Google Home Premium could soon add a new ‘Lite’ subscription",
+  "headline": "Google Home Premium could soon add a new ‘Lite’ subscription",
+  "rewritten": false,
+  "description": "Or perhaps Google's just considering fancier branding for users with no Home Premium subscription at all?",
+  "outlets": [
+   "Android Authority"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google"
+  ],
+  "score": 0.974767,
+  "first_seen": "2026-12-02T21:55:26Z",
+  "last_updated": "2026-12-02T21:55:26Z",
   "pulse": [
    0,
    0,
@@ -7081,7 +7219,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.981335,
+  "score": 0.974664,
   "first_seen": "2026-12-02T10:56:20Z",
   "last_updated": "2026-12-02T12:08:02Z",
   "pulse": [
@@ -7096,30 +7234,28 @@
   ]
  },
  {
-  "id": "df2dd157c4028e485a728a3aaf25eca6d9402a45",
+  "id": "ef4d767e00547c993c92d793bd86b6666fa7a39e",
   "article_ids": [
-   "df2dd157c4028e485a728a3aaf25eca6d9402a45",
-   "5fb1d42222c580fd08af4b98d90ee022ec41b656"
+   "ef4d767e00547c993c92d793bd86b6666fa7a39e"
   ],
-  "lead_article_id": "df2dd157c4028e485a728a3aaf25eca6d9402a45",
-  "url": "https://mashable.com/tech/portal-2-source-code-leak-half-life-episode-3",
-  "source_name": "Mashable",
-  "first_reported_by": "Mashable",
-  "original_headline": "Portal 2 source code leaked, including code from canceled Half-Life 2: Episode 3",
-  "headline": "Portal 2 source code leaked, including code from canceled Half-Life 2: Episode 3",
+  "lead_article_id": "ef4d767e00547c993c92d793bd86b6666fa7a39e",
+  "url": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Italy fines security firm €2M for watching the watchmen",
+  "headline": "Italy fines security firm €2M for watching the watchmen",
   "rewritten": false,
-  "description": "'Portal 2's source code has leaked online, including code reused from the canceled 'Half-Life 2: Episode 3.'",
+  "description": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
   "outlets": [
-   "Mashable",
-   "Neowin"
+   "The Register"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
-   "microsoft"
+   "security"
   ],
-  "score": 0.981083,
-  "first_seen": "2026-12-01T22:37:39Z",
-  "last_updated": "2026-12-02T16:48:01Z",
+  "score": 0.974526,
+  "first_seen": "2026-12-02T19:30:00Z",
+  "last_updated": "2026-12-02T19:30:00Z",
   "pulse": [
    0,
    0,
@@ -7132,28 +7268,62 @@
   ]
  },
  {
-  "id": "33966744854236bea4da2164b36e766b1695cbd5",
+  "id": "622b48d6bf8cdbe496db4d425c81ccc4efd9a99c",
   "article_ids": [
-   "33966744854236bea4da2164b36e766b1695cbd5"
+   "622b48d6bf8cdbe496db4d425c81ccc4efd9a99c"
   ],
-  "lead_article_id": "33966744854236bea4da2164b36e766b1695cbd5",
-  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
-  "source_name": "NVIDIA",
-  "first_reported_by": "NVIDIA",
-  "original_headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-  "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "lead_article_id": "622b48d6bf8cdbe496db4d425c81ccc4efd9a99c",
+  "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+  "headline": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
   "rewritten": false,
-  "description": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals.",
+  "description": "A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.",
   "outlets": [
-   "NVIDIA"
+   "The New York Times"
   ],
   "outlet_count": 1,
   "topics": [
-   "chips"
+   "ai"
   ],
-  "score": 0.979686,
-  "first_seen": "2026-12-02T21:58:18Z",
-  "last_updated": "2026-12-02T21:58:18Z",
+  "score": 0.974466,
+  "first_seen": "2026-12-02T17:22:35Z",
+  "last_updated": "2026-12-02T17:22:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c2d6323bcc30b9949d8922dd07f07b22b1d8d176",
+  "article_ids": [
+   "c2d6323bcc30b9949d8922dd07f07b22b1d8d176"
+  ],
+  "lead_article_id": "c2d6323bcc30b9949d8922dd07f07b22b1d8d176",
+  "url": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+  "headline": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+  "rewritten": false,
+  "description": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking. AirPods Pro 3 ($189, reg.",
+  "outlets": [
+   "9to5Mac"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 0.972206,
+  "first_seen": "2026-12-02T21:52:42Z",
+  "last_updated": "2026-12-02T21:52:42Z",
   "pulse": [
    0,
    0,
@@ -7188,7 +7358,7 @@
    "gaming",
    "microsoft"
   ],
-  "score": 0.977552,
+  "score": 0.970906,
   "first_seen": "2026-12-02T12:27:13Z",
   "last_updated": "2026-12-02T14:31:55Z",
   "pulse": [
@@ -7199,142 +7369,6 @@
    0,
    0,
    0,
-   0
-  ]
- },
- {
-  "id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
-  "article_ids": [
-   "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7"
-  ],
-  "lead_article_id": "e66c5bb06e72cf5ed43303a0a9ecc1fc2ab612c7",
-  "url": "https://www.androidauthority.com/google-home-premium-lite-3742371",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Google Home Premium could soon add a new ‘Lite’ subscription",
-  "headline": "Google Home Premium could soon add a new ‘Lite’ subscription",
-  "rewritten": false,
-  "description": "Or perhaps Google's just considering fancier branding for users with no Home Premium subscription at all?",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google"
-  ],
-  "score": 0.976987,
-  "first_seen": "2026-12-02T21:55:26Z",
-  "last_updated": "2026-12-02T21:55:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "ef4d767e00547c993c92d793bd86b6666fa7a39e",
-  "article_ids": [
-   "ef4d767e00547c993c92d793bd86b6666fa7a39e"
-  ],
-  "lead_article_id": "ef4d767e00547c993c92d793bd86b6666fa7a39e",
-  "url": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "Italy fines security firm €2M for watching the watchmen",
-  "headline": "Italy fines security firm €2M for watching the watchmen",
-  "rewritten": false,
-  "description": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.976745,
-  "first_seen": "2026-12-02T19:30:00Z",
-  "last_updated": "2026-12-02T19:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "622b48d6bf8cdbe496db4d425c81ccc4efd9a99c",
-  "article_ids": [
-   "622b48d6bf8cdbe496db4d425c81ccc4efd9a99c"
-  ],
-  "lead_article_id": "622b48d6bf8cdbe496db4d425c81ccc4efd9a99c",
-  "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "The New York Times",
-  "original_headline": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
-  "headline": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
-  "rewritten": false,
-  "description": "A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.",
-  "outlets": [
-   "The New York Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.976684,
-  "first_seen": "2026-12-02T17:22:35Z",
-  "last_updated": "2026-12-02T17:22:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c2d6323bcc30b9949d8922dd07f07b22b1d8d176",
-  "article_ids": [
-   "c2d6323bcc30b9949d8922dd07f07b22b1d8d176"
-  ],
-  "lead_article_id": "c2d6323bcc30b9949d8922dd07f07b22b1d8d176",
-  "url": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "No new AirPods Pro this year, but this feature makes mine sound brand new",
-  "headline": "No new AirPods Pro this year, but this feature makes mine sound brand new",
-  "rewritten": false,
-  "description": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking. AirPods Pro 3 ($189, reg.",
-  "outlets": [
-   "9to5Mac"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.974419,
-  "first_seen": "2026-12-02T21:52:42Z",
-  "last_updated": "2026-12-02T21:52:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
    0
   ]
  },
@@ -7359,7 +7393,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.97189,
+  "score": 0.969682,
   "first_seen": "2026-12-02T21:50:00Z",
   "last_updated": "2026-12-02T21:50:00Z",
   "pulse": [
@@ -7368,8 +7402,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -7393,7 +7427,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.970378,
+  "score": 0.968174,
   "first_seen": "2026-12-02T21:48:23Z",
   "last_updated": "2026-12-02T21:48:23Z",
   "pulse": [
@@ -7427,7 +7461,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.970331,
+  "score": 0.968127,
   "first_seen": "2026-12-02T21:48:20Z",
   "last_updated": "2026-12-02T21:48:20Z",
   "pulse": [
@@ -7459,7 +7493,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.967223,
+  "score": 0.965026,
   "first_seen": "2026-12-02T21:45:00Z",
   "last_updated": "2026-12-02T21:45:00Z",
   "pulse": [
@@ -7494,7 +7528,7 @@
    "crypto",
    "policy"
   ],
-  "score": 0.964743,
+  "score": 0.962551,
   "first_seen": "2026-12-02T21:42:20Z",
   "last_updated": "2026-12-02T21:42:20Z",
   "pulse": [
@@ -7528,7 +7562,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.964433,
+  "score": 0.962243,
   "first_seen": "2026-12-02T21:42:00Z",
   "last_updated": "2026-12-02T21:42:00Z",
   "pulse": [
@@ -7562,7 +7596,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.961848,
+  "score": 0.959663,
   "first_seen": "2026-12-02T17:06:41Z",
   "last_updated": "2026-12-02T17:06:41Z",
   "pulse": [
@@ -7596,7 +7630,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.961513,
+  "score": 0.959329,
   "first_seen": "2026-12-02T21:38:51Z",
   "last_updated": "2026-12-02T21:38:51Z",
   "pulse": [
@@ -7630,7 +7664,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.96068,
+  "score": 0.958498,
   "first_seen": "2026-12-02T21:37:57Z",
   "last_updated": "2026-12-02T21:37:57Z",
   "pulse": [
@@ -7664,7 +7698,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.960541,
+  "score": 0.95836,
   "first_seen": "2026-12-02T21:37:48Z",
   "last_updated": "2026-12-02T21:37:48Z",
   "pulse": [
@@ -7698,7 +7732,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.956368,
+  "score": 0.954195,
   "first_seen": "2026-12-02T19:08:06Z",
   "last_updated": "2026-12-02T19:08:06Z",
   "pulse": [
@@ -7732,7 +7766,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.955886,
+  "score": 0.953715,
   "first_seen": "2026-12-02T18:01:57Z",
   "last_updated": "2026-12-02T18:01:57Z",
   "pulse": [
@@ -7767,7 +7801,7 @@
    "chips",
    "open-source"
   ],
-  "score": 0.955132,
+  "score": 0.952962,
   "first_seen": "2026-12-02T21:31:56Z",
   "last_updated": "2026-12-02T21:31:56Z",
   "pulse": [
@@ -7801,7 +7835,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.953708,
+  "score": 0.951541,
   "first_seen": "2026-12-02T21:30:23Z",
   "last_updated": "2026-12-02T21:30:23Z",
   "pulse": [
@@ -7810,40 +7844,6 @@
    0,
    0,
    1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d6b5e78395904509184c3de7842cc8b7e990c4b8",
-  "article_ids": [
-   "d6b5e78395904509184c3de7842cc8b7e990c4b8"
-  ],
-  "lead_article_id": "d6b5e78395904509184c3de7842cc8b7e990c4b8",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbVdCUWZLU2VlU1V0LWJESFhIamVxSVlpR1BVbmxUWnlsbUZWTmhfNUdyNDUwMzNMaTBtVkJtM1hGRlBPUEhvU3ZQVlc2TGpRWUI5YTBiOUVRWUhmMV9HUV95X1NtSzFCbHpNRnI3Y0F2VUx5ckVMaGk2b0cwYk9hWVFGOA",
-  "source_name": "Axios",
-  "first_reported_by": "Axios",
-  "original_headline": "Iran's hackers are gearing up for AI-powered disruption",
-  "headline": "Iran's hackers are gearing up for AI-powered disruption",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Axios"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.948026,
-  "first_seen": "2026-12-02T18:59:00Z",
-  "last_updated": "2026-12-02T18:59:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0
