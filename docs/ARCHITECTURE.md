@@ -33,6 +33,9 @@ See `tomotiki/models.py` (single source of truth): `Source`, `Article`, `Story`,
   with a Pydantic model). Model id from env `TOMOTIKI_MODEL`, default `claude-haiku-5-5`
   (owner's choice 2026-12-03, ~$1/month; `claude-opus-5-5` would be ~$30/month). Only stories shown on the page and not
   in the cache are sent. Cache key = lead article id + original headline.
+- **Topics:** detected per article from its own text by readable regex rules (`tomotiki/topics.py`),
+  not inherited from the source (broad sources made tags meaningless). Source topics only as a
+  fallback for specialist sources.
 - **Design:** static HTML, one CSS file, no JS needed, no images except `favicon.svg`.
 
 ## Future: multiple sections (owner's plan, 2026-12-03)

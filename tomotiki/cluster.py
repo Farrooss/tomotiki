@@ -40,7 +40,7 @@ Story fields
   overlapping previous story (earliest wins), else the earliest fetch time.
 - lead: highest source_weight, tie -> earliest. first_reported_by: earliest article.
 - outlets: distinct source names, by weight desc. A source posting twice counts once.
-- topics: union of member topics by frequency (max 3).
+- topics: detected per article from its own text (tomotiki/topics.py), kept if shared by >=30% of members.
 - pulse: articles per 15-min bucket over the last 2h, 8 buckets, oldest -> newest.
 - headline = original_headline = lead title; description = lead summary trimmed
   to ~220 chars (the rewrite stage may replace both).
@@ -77,6 +77,7 @@ from datetime import datetime, timedelta, timezone
 import numpy as np
 
 from . import store
+from .topics import story_topics
 from .models import Article, Story, utcnow
 
 log = logging.getLogger("tomotiki.cluster")
@@ -309,10 +310,7 @@ def build_story(members: list[Article], previous: dict[str, Story], prev_by_arti
     outlets = [name for _, (w, name) in sorted(src_weight.items(), key=lambda kv: (-kv[1][0], kv[1][1]))]
     outlets = list(dict.fromkeys(outlets))
 
-    topic_counts: Counter[str] = Counter()
-    for a in by_time:
-        topic_counts.update(dict.fromkeys(a.topics, 1))
-    topics = [t for t, _ in topic_counts.most_common(3)]
+    topics = story_topics(by_time)  # detected from the articles' own text, see topics.py
 
     return Story(
         id=story_id,

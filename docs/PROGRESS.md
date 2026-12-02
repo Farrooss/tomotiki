@@ -15,7 +15,7 @@ it is what the next Claude session starts from.
 ## Next steps
 1. ✅ Site is live: first CI run succeeded 2026-12-03 (build 1m35s, deploy 11s) →
    https://farrooss.github.io/tomotiki/. Check `gh run list` for failures each session.
-2. Fix noisy topics (known issue 1).
+2. ✅ Noisy topics fixed 2026-12-03 (see log). Review `tomotiki/topics.py` rules as new false positives show up.
 3. Owner adds the `ANTHROPIC_API_KEY` repo secret to turn on headline rewriting (Haiku 5.5).
 4. Tune clustering on a few days of real data; consider entity-based saga merging (known issue 2).
 5. Bump GitHub Actions that target deprecated Node 20 (cache@v4, configure-pages@v5,
@@ -26,9 +26,8 @@ it is what the next Claude session starts from.
    ARCHITECTURE "Future: multiple sections".
 
 ## Known issues / ideas (pick from here)
-1. **Topics are noisy**: articles inherit their *source's* default topics (e.g. a Warren Buffett story
-   tagged "Apple", Spotify tagged "Google"). Fix: per-article topic detection (keyword/entity rules
-   or embedding similarity to topic descriptions) in collect or cluster; keep source topics as a weak prior.
+1. ~~Topics are noisy~~ — fixed with keyword rules in `tomotiki/topics.py`. Remaining: no music/
+   entertainment topic (Spotify stories get weak tags); keyword rules can misfire on idioms ("game changer").
 2. **Long sagas split** into several stories (Nvidia hearings appeared as 3). Idea: second merge
    pass on shared strong entities (people/companies + event words), Techmeme-style.
 3. Google News stand-in links (Reuters/WSJ/AP/Axios/…) stay `news.google.com/...` URLs; they redirect
@@ -38,6 +37,10 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (topics)
+- Topics now come from each article's own title/summary via regex rules (`tomotiki/topics.py`):
+  title hit = 2 pts, summary hit = 1, keep >= 2; specialist sources (<= 2 topics) are a fallback.
+  Story topics = topics in >= 30% of its articles. "Heating up today" uses detected topics too.
 ### 2026-12-03 (later)
 - Three agents built the stages in parallel: collector + 143 verified sources; clustering
   (average linkage, threshold 0.74) + ranking + Haiku rewrite; site builder (templates from

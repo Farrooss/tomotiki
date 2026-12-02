@@ -89,7 +89,8 @@ def test_lead_and_rows(site):
     assert "+8" in lead_html                          # 13 other outlets: 5 chips + "+8"
     # "Also big" 02..15
     assert html.count('class="row"') == 14
-    assert ">02<" in html and ">15<" in html and ">16<" not in html
+    ranks = re.findall(r'class="num"[^>]*>(\d+)<', html)
+    assert ranks[0] == "02" and ranks[-1] == "15" and "16" not in ranks
     # rail
     assert "Just in" in html and "Heating up today" in html
     assert html.count('class="ev') == 12
