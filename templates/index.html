@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_macros.html" import row, lead_card, empty_state with context %}
+{% block main %}
+{% if empty or not lead %}
+{{ empty_state() }}
+{% else %}
+<section aria-label="Top stories">
+  <h2 class="label">{{ lead_label | default('Biggest story right now') }}</h2>
+  {{ lead_card(lead) }}
+  {% if rows %}
+  <h2 class="label gap">{{ rows_label | default('Also big') }}</h2>
+  {% for s in rows %}{{ row(s, first_rank + loop.index0) }}{% endfor %}
+  {% endif %}
+</section>
+{% include "_rail.html" %}
+{% endif %}
+{% endblock %}
