@@ -31,10 +31,14 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 <div class="strip"><div class="wrap">
   <span class="live"><span class="pulse" aria-hidden="true"></span>LIVE</span>
   {% if ticker %}
-  <div class="ticker">
+  <div class="ticker" aria-label="Newest headlines">
+    <div class="track" style="--dur:{{ ticker | length * 10 }}s">
+    {% for copy in (1, 2) %}{# second copy makes the loop seamless; hidden from screen readers and tab order #}
     {% for s in ticker %}
-    <span><b><time datetime="{{ iso(s.last_updated) }}" data-ts="{{ iso(s.last_updated) }}" data-age="short">{{ fmt_age(s.last_updated, now, 'short') }}</time></b><a href="{{ s.url }}">{{ s.headline }}</a></span>
+    <span{% if copy == 2 %} aria-hidden="true"{% endif %}><b><time datetime="{{ iso(s.last_updated) }}" data-ts="{{ iso(s.last_updated) }}" data-age="short">{{ fmt_age(s.last_updated, now, 'short') }}</time></b><a href="{{ s.url }}"{% if copy == 2 %} tabindex="-1"{% endif %}>{{ s.headline }}</a></span>
     {% endfor %}
+    {% endfor %}
+    </div>
   </div>
   {% else %}
   <div class="ticker"><span>Listening to the feeds…</span></div>
