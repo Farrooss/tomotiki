@@ -42,7 +42,7 @@ DEFAULT_BASE_URL = "https://farrooss.github.io/tomotiki/"
 
 TOP_ROWS = 15        # index shows lead + 02..15
 JUST_IN = 12
-TICKER = 3
+TICKER = 8
 HEATING = 5
 FEED_ITEMS = 30
 OUTLET_CHIPS = 5
