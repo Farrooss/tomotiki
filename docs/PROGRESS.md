@@ -60,6 +60,11 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (late)
+- LIVE ticker scrolls (8 newest, ~35 px/s, pauses on hover anywhere on the strip); LIVE word has a slow tilted
+  left-to-right light instead of a dot. CSS/favicon links carry `?v=<hash>` cache-busting.
+- Tagline dot and empty-state dot removed (owner). Lead-card outlet chips link to each outlet's own article;
+  "+N" expands (details/summary, no JS). 93 tests pass. Visitor-stats plan added as next step 8.
 ### 2026-12-03 (themes)
 - Light/dark: automatic from system settings + Auto/Light/Dark toggle in the nav (saved per browser,
   no flash). See DESIGN.md "Light / dark theme".
