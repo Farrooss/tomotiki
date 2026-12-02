@@ -22,7 +22,16 @@ it is what the next Claude session starts from.
    setup-uv@v6, deploy-pages@v4) when newer majors exist.
 6. Domain tomotiki.com: buy, add `static/CNAME`, point DNS at GitHub Pages, set repo
    variable `TOMOTIKI_BASE_URL`.
-7. Later: multi-section refactor (tech becomes one section; niche sections) — see
+7. **Blogs section (owner request 2026-12-03):** a small "From the bloggers" section with recent
+   posts from well-known tech writers (e.g. Daring Fireball/John Gruber, Stratechery/Ben Thompson,
+   Simon Willison, Benedict Evans, Platformer/Casey Newton, One Useful Thing/Ethan Mollick,
+   Pragmatic Engineer, Paul Graham, Cory Doctorow/Pluralistic, Molly White, Ed Zitron, Om Malik —
+   verify feeds and pick ~15–25). Plan: mark them `kind: blog` in sources.yaml (new optional
+   `Source.kind`, default "news"); keep blog posts OUT of clustering/ranking and the outlet counts
+   (Stratechery and Platformer are currently weighted news sources — decide which bucket); render
+   a compact list (author, post title, age, 1-line summary) in the right rail or below "Also big",
+   newest first, one post per author, ~6–8 items, plus a `blogs.html` page. Keep it small and calm.
+8. Later: multi-section refactor (tech becomes one section; niche sections) — see
    ARCHITECTURE "Future: multiple sections".
 
 ## Known issues / ideas (pick from here)
