@@ -46,6 +46,9 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (themes)
+- Light/dark: automatic from system settings + Auto/Light/Dark toggle in the nav (saved per browser,
+  no flash). See DESIGN.md "Light / dark theme".
 ### 2026-12-03 (ranking)
 - Owner saw newer stories with more outlets ranked below older ones with fewer. Cause: W**0.8 let a few
   high-weight outlets dominate, decay ran from the NEWEST article (one fresh straggler kept old stories
