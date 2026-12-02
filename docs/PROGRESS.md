@@ -31,7 +31,18 @@ it is what the next Claude session starts from.
    (Stratechery and Platformer are currently weighted news sources — decide which bucket); render
    a compact list (author, post title, age, 1-line summary) in the right rail or below "Also big",
    newest first, one post per author, ~6–8 items, plus a `blogs.html` page. Keep it small and calm.
-8. Later: multi-section refactor (tech becomes one section; niche sections) — see
+8. **Visitor stats (planned with owner 2026-12-03): GoatCounter now, Cloudflare server stats later.**
+   - Owner signs up at goatcounter.com (site code e.g. `tomotiki`) — the only manual step.
+   - Repo variable `TOMOTIKI_ANALYTICS` (empty = no tracking at all); templates add GoatCounter's script only when set.
+   - Count page views per page/topic, referrers, countries, devices, and OUTBOUND headline clicks
+     (event "outbound: <story id> <source>" via data attributes on headline links) — the click data tells
+     whether ranking matches what readers want.
+   - No cookies → no consent banner; add a one-line privacy note in the footer; ignore the owner's own visits.
+   - Not Google Analytics (cookies + consent banner + heavy — against the calm design).
+   - On the Cloudflare move: enable Cloudflare's server-side analytics too (counts RSS readers and script blockers;
+     GitHub Pages has no logs). Multi-section: one GoatCounter site per subdomain, or one combined site.
+   - Later: optional small ranking boost from clicks (keep minor), weekly summary of top pages/clicks/referrers.
+9. Later: multi-section refactor (tech becomes one section; niche sections) — see
    ARCHITECTURE "Future: multiple sections".
 
 ## Known issues / ideas (pick from here)
