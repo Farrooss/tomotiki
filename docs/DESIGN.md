@@ -8,7 +8,7 @@ Reference files: `design/mockup-2.html` (the approved page, responsive), `design
 - First `t` orange #ff6a3d. Both i's are dotless `ı` with CSS dots (0.2em circles):
   first dot orange with a slow pulse ring (3.6s, respects prefers-reduced-motion), second amber #ffb347.
 - Favicon: orange `t` followed by the two dots on its baseline (`t··`), dark #16171b rounded tile. Static.
-- Tagline (with a small pulsing orange dot before it):
+- Tagline (plain text, no dot — owner removed it 2026-12-03):
   "Tech news with a pulse. / What's hot rises to the top. What's not fades away."
 
 ## Page
