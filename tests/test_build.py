@@ -139,7 +139,7 @@ def test_empty_state(tmp_path):
     build.build([], [], out, NOW)
     for name in ("index.html", "latest/index.html"):
         html = (out / name).read_text()
-        assert "Warming up" in html and "15 minutes" in html
+        assert "Warming up" in html and "next update" in html
     root = ET.parse(out / "feed.xml").getroot()
     assert root.find("channel/item") is None
 

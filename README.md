@@ -1,6 +1,6 @@
 # tomotiki
 
-**Tech news with a pulse.** An automated tech-news front page: every ~15 minutes it reads
+**Tech news with a pulse.** An automated tech-news front page: every couple of hours it reads
 100+ tech news feeds, groups articles about the same event, ranks them by how much of the
 web is covering them, rewrites clickbait headlines into plain specific ones, and publishes a
 single fast static page.

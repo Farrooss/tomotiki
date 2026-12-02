@@ -1,6 +1,6 @@
 # Architecture
 
-## Pipeline (runs every ~15 min in GitHub Actions, `.github/workflows/update.yml`)
+## Pipeline (runs every 2 hours for now — cron `7 */2 * * *` — in GitHub Actions, `.github/workflows/update.yml`)
 
 | Stage | Module | Reads | Writes |
 |---|---|---|---|
