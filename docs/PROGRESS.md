@@ -35,6 +35,9 @@ it is what the next Claude session starts from.
    ARCHITECTURE "Future: multiple sections".
 
 ## Known issues / ideas (pick from here)
+0. **RSS out:** only one `feed.xml` (top 30 by rank). Offered to owner: per-topic feeds (`/ai/feed.xml` …)
+   and a chronological "latest" feed (ranked feeds drop stories that cool before a reader polls). Feed links
+   need `TOMOTIKI_BASE_URL` updated when the custom domain goes live.
 1. ~~Topics are noisy~~ — fixed with keyword rules in `tomotiki/topics.py`. Remaining: no music/
    entertainment topic (Spotify stories get weak tags); keyword rules can misfire on idioms ("game changer").
 2. **Long sagas split** into several stories (Nvidia hearings appeared as 3). Idea: second merge
