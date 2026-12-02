@@ -107,7 +107,15 @@ main{display:grid;grid-template-columns:1fr 340px;gap:56px;padding:34px 0 70px}
 .spark i{flex:1;border-radius:3px 3px 0 0;background:linear-gradient(var(--hot),rgba(255,106,61,.25))}
 .axis{display:flex;justify-content:space-between;font:11px/1 var(--mono);color:var(--mute)}
 .outlets{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;gap:6px}
-.outlets span{font:11px/1 var(--mono);color:var(--soft);padding:5px 8px;border-radius:6px;background:var(--tint);border:1px solid var(--rule)}
+.outlets span,.outlets a,.outlets summary{font:11px/1 var(--mono);color:var(--soft);padding:5px 8px;border-radius:6px;background:var(--tint);border:1px solid var(--rule)}
+.outlets a:hover,.outlets a:focus-visible,.outlets summary:hover{color:var(--paper);border-color:var(--mute)}
+.outlets details{display:inline-flex}
+.outlets details[open]{display:block;flex-basis:100%}
+.outlets summary{cursor:pointer;list-style:none;display:inline-block}
+.outlets summary::-webkit-details-marker{display:none}
+.outlets details[open] summary{display:none}
+.outlets details>div{display:flex;flex-wrap:wrap;gap:6px}
+.outlets a,.outlets span{white-space:nowrap}
 
 /* ranked rows */
 .row{display:grid;grid-template-columns:64px 1fr 130px;gap:22px;padding:24px 0;border-bottom:1px solid var(--rule);align-items:start}

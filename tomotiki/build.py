@@ -248,6 +248,18 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
     env = _env()
 
     by_score = ranked(stories)
+    # outlet name -> link to THAT outlet's own article on the story (its earliest one)
+    by_id = {a.id: a for a in articles}
+
+    def outlet_links(story: Story) -> dict[str, str]:
+        links: dict[str, tuple[datetime, str]] = {}
+        for aid in story.article_ids:
+            a = by_id.get(aid)
+            if a and (a.source_name not in links or _aware(a.published) < links[a.source_name][0]):
+                links[a.source_name] = (_aware(a.published), a.url)
+        return {name: url for name, (_, url) in links.items()}
+
+    env.globals["outlet_links"] = outlet_links
     by_time = newest(stories)
     topics = topic_slugs(stories)
     # cache-busting: browsers may keep style.css for a while (GitHub Pages: 10 min), so the link
