@@ -7,7 +7,10 @@
 {% set desc = "Tech news with a pulse. The stories most outlets are covering right now, ranked automatically from " ~ stats.sources ~ " sources. What’s hot rises to the top. What’s not fades away." %}
 <title>{{ full_title }}</title>
 <meta name="description" content="{{ desc }}">
-<meta name="theme-color" content="#0d0e11">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+<script>/* apply a saved theme before first paint (no flash); default = follow the system */
+try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="{{ base_url }}{{ page }}">
 <meta property="og:type" content="website">
@@ -57,6 +60,7 @@
     <a href="{{ root }}{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
     {% endfor %}
     <span class="sp"></span><a href="{{ root }}feed.xml">RSS</a>
+    <button class="theme" type="button" data-mode="auto" aria-label="Colour theme: automatic (follows your system). Click to change." hidden><span class="ti" aria-hidden="true"></span><span class="tl">Auto</span></button>
   </nav>
 
   <main id="content">
@@ -68,6 +72,23 @@
     <span>Built <time datetime="{{ iso(now) }}">{{ now.strftime('%b %-d, %Y, %H:%M UTC') }}</time> · <a href="{{ root }}feed.xml">RSS</a></span>
   </footer>
 </div>
+<script>
+(function(){ /* theme toggle: auto (system) -> light -> dark -> auto, remembered per browser */
+  var b = document.querySelector('.theme'); if (!b) return;
+  var order = ['auto', 'light', 'dark'], names = {auto: 'Auto', light: 'Light', dark: 'Dark'};
+  var desc = {auto: 'automatic (follows your system)', light: 'light', dark: 'dark'};
+  function current(){ return document.documentElement.dataset.theme || 'auto'; }
+  function show(m){ b.dataset.mode = m; b.querySelector('.tl').textContent = names[m];
+    b.setAttribute('aria-label', 'Colour theme: ' + desc[m] + '. Click to change.'); }
+  b.hidden = false; show(current());
+  b.addEventListener('click', function(){
+    var m = order[(order.indexOf(current()) + 1) % order.length];
+    if (m === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = m;
+    try { if (m === 'auto') localStorage.removeItem('theme'); else localStorage.setItem('theme', m); } catch (e) {}
+    show(m);
+  });
+})();
+</script>
 <script>
 (function(){
   function age(ms, style){

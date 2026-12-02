@@ -21,6 +21,16 @@ Reference files: `design/mockup-2.html` (the approved page, responsive), `design
   description, outlet count + heat dots) → right rail "Just in" timeline + "Heating up today".
 - Must work at phone width (no horizontal scroll), see the media queries in mockup-2.html.
 
+## Light / dark theme
+- Default follows the visitor's system setting (`prefers-color-scheme`); the site is dark when unknown.
+- A toggle at the end of the topic nav cycles **Auto → Light → Dark**; the choice is saved in
+  `localStorage` ("theme") and applied by a tiny inline script in `<head>` before first paint (no flash).
+- Light palette (warm paper): ink #f6f2ea, panels #fffdf8/#f1ebe0, rules #e2dacb, text #1a1b1f/#45423b/#6b665c,
+  accents darkened for contrast: hot #d4451a, amber #b86e05, cool #0f7f71, violet #6a52d4, green #3d8a2e.
+- All colours are CSS variables in `static/style.css` (`:root` = dark, light in the media query and
+  `[data-theme="light"]`). Never hard-code a colour in a rule; add a variable to both palettes.
+- Known gap: on phones the toggle sits at the end of the horizontally scrolling nav.
+
 ## Headline rules
 - Rewrite only clickbait (teasers, vague "this", "you won't believe", withheld subject).
 - Rewrites must be MORE specific: name people, companies, products, numbers. 1–2 lines max.
