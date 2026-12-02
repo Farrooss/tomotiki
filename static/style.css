@@ -4,7 +4,7 @@
   --ink:#0d0e11; --ink2:#14161b; --ink3:#1b1e25; --rule:#262a33;
   --paper:#efe9dd; --soft:#b8b2a6; --mute:#8a867e;
   --hot:#ff6a3d; --hot2:#ffb347; --cool:#6fd3c1; --violet:#b9a8ff; --green:#9edc8c;
-  --on-accent:#0d0e11; --strong:#fff; --orig:#8f8b83; --num-stroke:#4a4d55; --num-fill:#5d6068;
+  --on-accent:#0d0e11; --scan:#ffe2d6; --strong:#fff; --orig:#8f8b83; --num-stroke:#4a4d55; --num-fill:#5d6068;
   --tint:rgba(255,255,255,.04); --tint2:rgba(255,255,255,.06); --strip:rgba(0,0,0,.25);
   --glow1:rgba(255,106,61,.10); --glow2:rgba(111,211,193,.06);
   --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
@@ -16,7 +16,7 @@
     --ink:#f6f2ea; --ink2:#fffdf8; --ink3:#f1ebe0; --rule:#e2dacb;
     --paper:#1a1b1f; --soft:#45423b; --mute:#6b665c;
     --hot:#d4451a; --hot2:#b86e05; --cool:#0f7f71; --violet:#6a52d4; --green:#3d8a2e;
-    --strong:#000; --orig:#6f6a61; --num-stroke:#b9b1a2; --num-fill:#a39b8c;
+    --strong:#000; --scan:#ff8a5c; --orig:#6f6a61; --num-stroke:#b9b1a2; --num-fill:#a39b8c;
     --tint:rgba(0,0,0,.03); --tint2:rgba(0,0,0,.05); --strip:rgba(255,255,255,.6);
     --glow1:rgba(255,106,61,.10); --glow2:rgba(15,127,113,.06);
     color-scheme:light;
@@ -26,7 +26,7 @@
   --ink:#f6f2ea; --ink2:#fffdf8; --ink3:#f1ebe0; --rule:#e2dacb;
   --paper:#1a1b1f; --soft:#45423b; --mute:#6b665c;
   --hot:#d4451a; --hot2:#b86e05; --cool:#0f7f71; --violet:#6a52d4; --green:#3d8a2e;
-  --strong:#000; --orig:#6f6a61; --num-stroke:#b9b1a2; --num-fill:#a39b8c;
+  --strong:#000; --scan:#ff8a5c; --orig:#6f6a61; --num-stroke:#b9b1a2; --num-fill:#a39b8c;
   --tint:rgba(0,0,0,.03); --tint2:rgba(0,0,0,.05); --strip:rgba(255,255,255,.6);
   --glow1:rgba(255,106,61,.10); --glow2:rgba(15,127,113,.06);
   color-scheme:light;
@@ -47,14 +47,22 @@ ol,ul{list-style:none}
 /* live strip */
 .strip{border-bottom:1px solid var(--rule);font:12px/1 var(--mono);color:var(--mute);background:var(--strip)}
 .strip .wrap{display:flex;align-items:center;gap:28px;height:38px;overflow:hidden;white-space:nowrap}
-.live{color:var(--hot);display:flex;align-items:center;gap:8px;font-weight:600;letter-spacing:.08em;flex:none}
-.pulse{width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 0 rgba(255,106,61,.6);animation:p 1.8s infinite}
-@keyframes p{70%{box-shadow:0 0 0 9px rgba(255,106,61,0)}100%{box-shadow:0 0 0 0 rgba(255,106,61,0)}}
+/* LIVE: a Knight Rider-style light sweeps across the letters, left to right only, then restarts */
+.live{flex:none;font-weight:700;letter-spacing:.12em;color:var(--hot);
+  background:linear-gradient(90deg,
+      color-mix(in srgb,var(--hot) 60%,transparent) 0 38%,
+      var(--hot) 45%, var(--scan) 50%, var(--hot) 55%,
+      color-mix(in srgb,var(--hot) 60%,transparent) 62% 100%);
+  background-size:220% 100%;background-position:100% 0;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 3px color-mix(in srgb,var(--hot) 45%,transparent));
+  animation:scan 1.9s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes scan{0%{background-position:100% 0}75%,100%{background-position:0 0}}
 .ticker{flex:1;color:var(--soft);min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 90%,transparent)}
 /* calm continuous scroll: the item list is rendered twice, so moving by -50% loops seamlessly */
 .ticker .track{display:flex;width:max-content;animation:tick var(--dur,56s) linear infinite}
 .ticker .track>span{padding-right:44px}
-.ticker:hover .track,.ticker:focus-within .track{animation-play-state:paused}
+.strip:hover .track,.strip:focus-within .track{animation-play-state:paused}
 @keyframes tick{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
 .ticker b{color:var(--paper);font-weight:600;margin-right:8px}
@@ -222,7 +230,8 @@ h1,h2,.ev a{overflow-wrap:break-word}
   .num{font-size:22px;-webkit-text-stroke-width:1px}
 }
 @media (prefers-reduced-motion:reduce){
-  .pulse,.logo .pulse:before,.tdot:before{animation:none}
+  .logo .pulse:before,.tdot:before{animation:none}
+  .live{animation:none;background:none;-webkit-text-fill-color:currentColor;filter:none}
 }
 
 /* theme toggle (cycles auto -> light -> dark) */
