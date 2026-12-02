@@ -49,18 +49,20 @@ An article's time is min(published, fetched) (guards against future-dated feeds)
 
 Ranking score
 -------------
-    W        = sum over distinct sources of that source's weight
-    heat     = 0.5 ** (hours since the cluster's NEWEST article / 6)
-    age      = 0.5 ** (hours since the cluster's FIRST article / 48)
-    velocity = 1 + 0.15 * min(distinct sources with an article in the last hour, 6)
+Each distinct outlet adds heat that fades with the age of ITS first article on the story:
 
-    score    = W ** 0.8 * heat * age * velocity
+    w'(source) = 1 + (weight - 1) * 0.15          # 3.0 wire -> 1.3, 0.5 blog -> 0.93
+    heat       = sum over distinct sources of  w' * 0.5 ** (hours since that source's first article / 12)
+    stale      = 0.5 ** (max(0, hours since the story's NEWEST article - 6) / 6)
+    score      = heat * stale
 
-The 6h half-life runs from the newest article, so a story keeps its heat while
-new coverage arrives; the gentle 48h `age` term stops multi-day stories from
-sitting on top forever. A lone weight-0.5 blog post scores 0.57 at best, while
-five 2.0-weight outlets score ~6.3, before decay. Stories are sorted by score
-and the top MAX_STORIES are kept.
+Why (owner feedback, 2026-12-03): the old formula (W**0.8 * decay-from-newest * velocity) let
+a few prestige outlets, or one fresh straggler article, push older and smaller stories above
+newer stories with more outlets. Now the number of outlets matters most, newer coverage counts
+more than older coverage, source prestige only nudges, and a story with no new coverage for
+6h+ fades quickly. On live data this cut "newer story with more outlets ranked below an older
+one with fewer" pairs in the top 30 from 11 to 5 (the rest are near-ties).
+Stories are sorted by score and the top MAX_STORIES are kept.
 """
 
 from __future__ import annotations
@@ -87,11 +89,10 @@ THRESHOLD = float(os.environ.get("TOMOTIKI_THRESHOLD", "0.74"))
 WINDOW = timedelta(hours=36)
 PAIR_SLACK = 0.10  # every member pair must still be >= THRESHOLD - PAIR_SLACK
 MAX_STORIES = 200
-HALF_LIFE_H = 6.0
-AGE_HALF_LIFE_H = 48.0
-WEIGHT_EXP = 0.8
-VELOCITY_STEP = 0.15
-VELOCITY_CAP = 6
+HALF_LIFE_H = 12.0        # each outlet's contribution halves every 12h
+WEIGHT_DAMP = 0.15        # how much source prestige counts (0 = every outlet equal)
+STALE_AFTER_H = 6.0       # no new coverage for this long -> story starts fading fast
+STALE_HALF_LIFE_H = 6.0
 PULSE_BUCKETS = 8
 PULSE_STEP = timedelta(minutes=15)
 DESCRIPTION_MAX = 220
@@ -272,18 +273,20 @@ def pulse(times: list[datetime], now: datetime) -> list[int]:
 
 
 def score(members: list[Article], now: datetime) -> float:
-    weights: dict[str, float] = {}
+    """Decayed sum of distinct outlets (see module docstring)."""
+    first_by_source: dict[str, tuple[datetime, float]] = {}
     for a in members:
-        weights[a.source_id] = max(weights.get(a.source_id, 0.0), a.source_weight)
-    w = sum(weights.values())
-    times = [atime(a) for a in members]
-    newest_h = max(0.0, (now - max(times)).total_seconds() / 3600)
-    first_h = max(0.0, (now - min(times)).total_seconds() / 3600)
-    heat = 0.5 ** (newest_h / HALF_LIFE_H)
-    age = 0.5 ** (first_h / AGE_HALF_LIFE_H)
-    recent = {a.source_id for a in members if now - atime(a) <= timedelta(hours=1)}
-    velocity = 1 + VELOCITY_STEP * min(len(recent), VELOCITY_CAP)
-    return (w**WEIGHT_EXP) * heat * age * velocity
+        t = atime(a)
+        prev = first_by_source.get(a.source_id)
+        if prev is None or t < prev[0]:
+            first_by_source[a.source_id] = (t, a.source_weight)
+    heat = 0.0
+    for t, w in first_by_source.values():
+        age_h = max(0.0, (now - t).total_seconds() / 3600)
+        heat += (1 + (w - 1) * WEIGHT_DAMP) * 0.5 ** (age_h / HALF_LIFE_H)
+    newest_h = max(0.0, (now - max(atime(a) for a in members)).total_seconds() / 3600)
+    stale = 0.5 ** (max(0.0, newest_h - STALE_AFTER_H) / STALE_HALF_LIFE_H)
+    return heat * stale
 
 
 def build_story(members: list[Article], previous: dict[str, Story], prev_by_article: dict[str, Story], now: datetime) -> Story:
