@@ -32,6 +32,16 @@ See `tomotiki/models.py` (single source of truth): `Source`, `Article`, `Story`,
   in the cache are sent. Cache key = lead article id + original headline.
 - **Design:** static HTML, one CSS file, no JS needed, no images except `favicon.svg`.
 
+## Future: multiple sections (owner's plan, 2026-12-03)
+Tech is planned to become ONE section of a wider site with niche news sections (owner thinks
+niche topics will grow readership). Keep that path cheap:
+- Treat "section" as the top level above topics: one sources file per section
+  (e.g. `sections/tech/sources.yaml`), its own data dir (`data/tech/`) and URL prefix (`/tech/`).
+- Keep stage code section-agnostic (pass paths/config in, don't hard-code "tech").
+- Branding: the logo/wordmark stays site-wide; "Tech news with a pulse" becomes the tech
+  section's tagline, with a broader site tagline later.
+Not implemented yet — do it as a refactor once the tech pipeline runs reliably.
+
 ## File ownership (for parallel work)
 - collect: `tomotiki/collect.py`, `sources.yaml`, `tests/test_collect.py`
 - cluster/rank/rewrite: `tomotiki/cluster.py`, `tomotiki/rewrite.py`, `tests/test_cluster.py`, `tests/test_rewrite.py`
