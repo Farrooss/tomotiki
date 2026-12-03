@@ -222,3 +222,12 @@ def test_lead_outlet_chips_link_to_each_outlets_article(site):
     assert len({u for u, _ in links}) == len(links)  # each outlet points to its own article
     if "<summary" in box:  # the "+N" chip expands to the remaining outlets, also linked
         assert re.search(r"<details class=\"more\">.*<a href=", box, re.S)
+
+
+def test_density_control_present(tmp_path):
+    """The compact/comfortable/big control and its pre-paint script ship in every page."""
+    from pathlib import Path
+    base = (Path(__file__).resolve().parent.parent / "templates" / "base.html").read_text()
+    assert 'class="density"' in base and 'localStorage.getItem("density")' in base
+    css = (Path(__file__).resolve().parent.parent / "static" / "style.css").read_text()
+    assert ':root[data-density="compact"]' in css and ':root[data-density="big"]' in css
