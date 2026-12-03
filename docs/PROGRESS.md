@@ -44,6 +44,10 @@ it is what the next Claude session starts from.
    - Later: optional small ranking boost from clicks (keep minor), weekly summary of top pages/clicks/referrers.
 9. Later: multi-section refactor (tech becomes one section; niche sections) — see
    ARCHITECTURE "Future: multiple sections".
+10. **tomopress template (2026-12-04):** tomotiki's engine was generalised into a GitHub template for any niche:
+   https://github.com/Farrooss/tomopress-template (private until v0.1). tomotiki's settings are its `examples/tech`.
+   Migrating tomotiki onto it happens ONLY when the owner says the template is ready. Until then, fixes made here
+   may need porting there (and vice versa: e.g. outlet-name cleanup, threshold auto, require/exclude filters).
 
 ## Known issues / ideas (pick from here)
 0. **RSS out:** only one `feed.xml` (top 30 by rank). Offered to owner: per-topic feeds (`/ai/feed.xml` …)
