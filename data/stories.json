@@ -13,7 +13,8 @@
    "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
    "7aaa01b7ce87d011c15979ee1e1f58b301bb857f",
    "67d18cdf95b850ac650d3fc79b1bf0c9668033e0",
-   "c6fff7b5e6b3e8b5705f66e2c5d13c91fa3fb87c"
+   "c6fff7b5e6b3e8b5705f66e2c5d13c91fa3fb87c",
+   "73df32e1d00440563af043b4db47b0839f4b6335"
   ],
   "lead_article_id": "3a0e67e049c8bb028e57142fd4a02c172a21e1fc",
   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
@@ -31,19 +32,20 @@
    "Axios",
    "Engadget",
    "Fortune",
+   "The Verge",
    "The Record",
    "FedScoop",
    "Mashable",
    "The Decoder"
   ],
-  "outlet_count": 11,
+  "outlet_count": 12,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 10.249185,
+  "score": 11.387104,
   "first_seen": "2026-12-01T23:08:41Z",
-  "last_updated": "2026-12-03T10:16:12Z",
+  "last_updated": "2026-12-03T10:28:30Z",
   "pulse": [
    1,
    0,
@@ -51,7 +53,7 @@
    1,
    1,
    0,
-   2,
+   3,
    2
   ]
  },
@@ -106,17 +108,17 @@
    "security",
    "ai"
   ],
-  "score": 9.870004,
+  "score": 9.859005,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-03T10:00:54Z",
   "pulse": [
    0,
-   0,
    1,
    0,
    0,
-   1,
+   0,
    2,
+   1,
    0
   ]
  },
@@ -170,7 +172,7 @@
    "chips",
    "policy"
   ],
-  "score": 9.487873,
+  "score": 9.477299,
   "first_seen": "2026-12-02T16:43:17Z",
   "last_updated": "2026-12-03T10:04:25Z",
   "pulse": [
@@ -227,7 +229,7 @@
    "ai",
    "google"
   ],
-  "score": 6.109408,
+  "score": 6.102599,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-03T06:40:02Z",
   "pulse": [
@@ -278,7 +280,7 @@
    "apple",
    "mobile"
   ],
-  "score": 5.460516,
+  "score": 5.45443,
   "first_seen": "2026-12-02T20:23:59Z",
   "last_updated": "2026-12-03T07:28:01Z",
   "pulse": [
@@ -329,7 +331,7 @@
   "topics": [
    "chips"
   ],
-  "score": 4.729069,
+  "score": 4.723799,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-03T09:48:56Z",
   "pulse": [
@@ -377,7 +379,7 @@
    "business",
    "policy"
   ],
-  "score": 4.524166,
+  "score": 4.519124,
   "first_seen": "2026-12-01T19:01:00Z",
   "last_updated": "2026-12-03T07:06:31Z",
   "pulse": [
@@ -434,7 +436,7 @@
   "topics": [
    "ai"
   ],
-  "score": 4.492612,
+  "score": 4.487605,
   "first_seen": "2026-12-02T00:00:00Z",
   "last_updated": "2026-12-03T07:54:50Z",
   "pulse": [
@@ -482,7 +484,7 @@
    "ai",
    "science"
   ],
-  "score": 4.189805,
+  "score": 4.185136,
   "first_seen": "2026-12-02T18:42:00Z",
   "last_updated": "2026-12-03T07:44:01Z",
   "pulse": [
@@ -531,7 +533,7 @@
    "business",
    "gaming"
   ],
-  "score": 4.087757,
+  "score": 4.083201,
   "first_seen": "2026-12-02T17:29:32Z",
   "last_updated": "2026-12-03T08:46:30Z",
   "pulse": [
@@ -573,11 +575,11 @@
    "business",
    "ai"
   ],
-  "score": 3.593717,
+  "score": 3.589712,
   "first_seen": "2026-12-03T05:00:14Z",
   "last_updated": "2026-12-03T09:29:48Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -614,7 +616,7 @@
    "ai",
    "space"
   ],
-  "score": 3.559597,
+  "score": 3.55563,
   "first_seen": "2026-12-03T06:50:01Z",
   "last_updated": "2026-12-03T10:05:14Z",
   "pulse": [
@@ -658,7 +660,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.889393,
+  "score": 2.886173,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-03T10:08:18Z",
   "pulse": [
@@ -700,7 +702,7 @@
    "ai",
    "chips"
   ],
-  "score": 2.859357,
+  "score": 2.856171,
   "first_seen": "2026-12-02T08:01:58Z",
   "last_updated": "2026-12-03T09:14:25Z",
   "pulse": [
@@ -722,7 +724,8 @@
    "8e2bfda309657f4f762ba75891193f7c61d89015",
    "f3ecafd40685c57c5c582698f9e8308d5af8e589",
    "340d07be819c86746aaf7f26055d04122880f375",
-   "7924c557324f7913433ef9d341d51c7ff89cc5f4"
+   "7924c557324f7913433ef9d341d51c7ff89cc5f4",
+   "3af5304973afb288623b57dc0a412539440de330"
   ],
   "lead_article_id": "dff2a03d958443361bd8d7b0241be3aea13c2961",
   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
@@ -743,9 +746,9 @@
    "science",
    "security"
   ],
-  "score": 2.716019,
+  "score": 2.712992,
   "first_seen": "2026-12-03T05:45:09Z",
-  "last_updated": "2026-12-03T10:12:22Z",
+  "last_updated": "2026-12-03T10:27:34Z",
   "pulse": [
    0,
    1,
@@ -754,7 +757,7 @@
    0,
    1,
    2,
-   0
+   1
   ]
  },
  {
@@ -782,7 +785,7 @@
    "mobile",
    "google"
   ],
-  "score": 2.707182,
+  "score": 2.704165,
   "first_seen": "2026-12-03T08:00:00Z",
   "last_updated": "2026-12-03T09:43:34Z",
   "pulse": [
@@ -790,8 +793,8 @@
    0,
    0,
    0,
-   1,
-   1,
+   2,
+   0,
    0,
    0
   ]
@@ -823,7 +826,7 @@
    "gaming",
    "business"
   ],
-  "score": 2.676073,
+  "score": 2.67309,
   "first_seen": "2026-12-02T22:55:59Z",
   "last_updated": "2026-12-03T10:01:17Z",
   "pulse": [
@@ -881,7 +884,7 @@
    "business",
    "apple"
   ],
-  "score": 2.638173,
+  "score": 2.635233,
   "first_seen": "2026-12-01T23:28:30Z",
   "last_updated": "2026-12-03T08:02:27Z",
   "pulse": [
@@ -923,7 +926,7 @@
    "ai",
    "cloud"
   ],
-  "score": 2.473152,
+  "score": 2.470396,
   "first_seen": "2026-12-02T19:06:33Z",
   "last_updated": "2026-12-03T07:54:46Z",
   "pulse": [
@@ -1037,7 +1040,7 @@
    "chips",
    "policy"
   ],
-  "score": 2.42725,
+  "score": 2.419144,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-02T22:00:00Z",
   "pulse": [
@@ -1079,7 +1082,7 @@
    "security",
    "business"
   ],
-  "score": 2.399748,
+  "score": 2.397073,
   "first_seen": "2026-12-02T18:30:00Z",
   "last_updated": "2026-12-03T09:07:16Z",
   "pulse": [
@@ -1120,7 +1123,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.352664,
+  "score": 2.350043,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-03T10:23:11Z",
   "pulse": [
@@ -1169,7 +1172,7 @@
    "social",
    "ai"
   ],
-  "score": 2.337081,
+  "score": 2.329277,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-03T00:56:50Z",
   "pulse": [
@@ -1220,7 +1223,7 @@
    "chips",
    "security"
   ],
-  "score": 2.235153,
+  "score": 2.227689,
   "first_seen": "2026-12-01T10:00:54Z",
   "last_updated": "2026-12-03T03:25:11Z",
   "pulse": [
@@ -1281,7 +1284,7 @@
    "space",
    "ai"
   ],
-  "score": 2.232171,
+  "score": 2.224716,
   "first_seen": "2026-12-01T15:38:16Z",
   "last_updated": "2026-12-03T03:23:14Z",
   "pulse": [
@@ -1323,13 +1326,55 @@
   "topics": [
    "apple"
   ],
-  "score": 2.208476,
+  "score": 2.206015,
   "first_seen": "2026-12-02T11:17:43Z",
   "last_updated": "2026-12-03T05:56:48Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e8688e961780c2044634c42b66d11edde0a3ab13",
+  "article_ids": [
+   "e8688e961780c2044634c42b66d11edde0a3ab13",
+   "2cb553077ed6b243baae0ff207db666af528de30",
+   "0d92d442d708f2a9572e62fdfdf9004891ba2fe4",
+   "e475d0e9da744ec51a78a8c48aec5c78b3a591cc",
+   "a570ed36f927778fca84cb9b28936e7d3e676c23"
+  ],
+  "lead_article_id": "e8688e961780c2044634c42b66d11edde0a3ab13",
+  "url": "https://www.politico.com/news/2026/12/01/singleton-summit-convo-01187565",
+  "source_name": "Politico",
+  "first_reported_by": "Politico",
+  "original_headline": "Meta AI exec cautions against overreach on self-improving AI rules",
+  "headline": "Meta AI exec cautions against overreach on self-improving AI rules",
+  "rewritten": false,
+  "description": "Meta’s David Singleton said it’s on companies to ensure their models are safe before releasing them publicly.",
+  "outlets": [
+   "Axios",
+   "Politico",
+   "Wired",
+   "InfoWorld",
+   "TechRadar"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.999056,
+  "first_seen": "2026-12-01T10:00:00Z",
+  "last_updated": "2026-12-03T09:00:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -1382,55 +1427,13 @@
   "topics": [
    "google"
   ],
-  "score": 2.005084,
+  "score": 1.998388,
   "first_seen": "2026-12-02T12:16:35Z",
   "last_updated": "2026-12-02T22:30:01Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e8688e961780c2044634c42b66d11edde0a3ab13",
-  "article_ids": [
-   "e8688e961780c2044634c42b66d11edde0a3ab13",
-   "2cb553077ed6b243baae0ff207db666af528de30",
-   "0d92d442d708f2a9572e62fdfdf9004891ba2fe4",
-   "e475d0e9da744ec51a78a8c48aec5c78b3a591cc",
-   "a570ed36f927778fca84cb9b28936e7d3e676c23"
-  ],
-  "lead_article_id": "e8688e961780c2044634c42b66d11edde0a3ab13",
-  "url": "https://www.politico.com/news/2026/12/01/singleton-summit-convo-01187565",
-  "source_name": "Politico",
-  "first_reported_by": "Politico",
-  "original_headline": "Meta AI exec cautions against overreach on self-improving AI rules",
-  "headline": "Meta AI exec cautions against overreach on self-improving AI rules",
-  "rewritten": false,
-  "description": "Meta’s David Singleton said it’s on companies to ensure their models are safe before releasing them publicly.",
-  "outlets": [
-   "Axios",
-   "Politico",
-   "Wired",
-   "InfoWorld",
-   "TechRadar"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "ai"
-  ],
-  "score": 2.001287,
-  "first_seen": "2026-12-01T10:00:00Z",
-  "last_updated": "2026-12-03T09:00:00Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -1464,7 +1467,7 @@
    "microsoft",
    "chips"
   ],
-  "score": 1.96167,
+  "score": 1.959484,
   "first_seen": "2026-12-02T19:31:59Z",
   "last_updated": "2026-12-03T07:30:08Z",
   "pulse": [
@@ -1503,7 +1506,7 @@
    "ai",
    "google"
   ],
-  "score": 1.865308,
+  "score": 1.863229,
   "first_seen": "2026-12-02T19:50:58Z",
   "last_updated": "2026-12-03T06:44:48Z",
   "pulse": [
@@ -1539,15 +1542,15 @@
   "topics": [
    "ai"
   ],
-  "score": 1.863426,
+  "score": 1.86135,
   "first_seen": "2026-12-03T09:00:00Z",
   "last_updated": "2026-12-03T09:28:44Z",
   "pulse": [
    0,
    0,
    1,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -1579,7 +1582,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.861828,
+  "score": 1.859753,
   "first_seen": "2026-12-02T20:36:04Z",
   "last_updated": "2026-12-03T08:56:46Z",
   "pulse": [
@@ -1617,7 +1620,7 @@
    "ai",
    "business"
   ],
-  "score": 1.756828,
+  "score": 1.75487,
   "first_seen": "2026-12-03T04:48:06Z",
   "last_updated": "2026-12-03T09:10:00Z",
   "pulse": [
@@ -1664,7 +1667,7 @@
    "ai",
    "mobile"
   ],
-  "score": 1.740822,
+  "score": 1.738882,
   "first_seen": "2026-12-01T19:00:23Z",
   "last_updated": "2026-12-03T05:33:39Z",
   "pulse": [
@@ -1702,7 +1705,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.72226,
+  "score": 1.720341,
   "first_seen": "2026-12-02T17:15:35Z",
   "last_updated": "2026-12-03T08:45:00Z",
   "pulse": [
@@ -1744,7 +1747,7 @@
    "cloud",
    "ai"
   ],
-  "score": 1.647608,
+  "score": 1.642106,
   "first_seen": "2026-12-02T21:25:12Z",
   "last_updated": "2026-12-03T01:31:48Z",
   "pulse": [
@@ -1784,7 +1787,7 @@
    "ai",
    "chips"
   ],
-  "score": 1.57542,
+  "score": 1.573665,
   "first_seen": "2026-12-02T04:47:46Z",
   "last_updated": "2026-12-03T10:16:00Z",
   "pulse": [
@@ -1821,7 +1824,7 @@
    "chips",
    "business"
   ],
-  "score": 1.564345,
+  "score": 1.562602,
   "first_seen": "2026-12-02T19:08:50Z",
   "last_updated": "2026-12-03T07:53:41Z",
   "pulse": [
@@ -1859,7 +1862,7 @@
    "business",
    "crypto"
   ],
-  "score": 1.553809,
+  "score": 1.552077,
   "first_seen": "2026-12-03T05:14:43Z",
   "last_updated": "2026-12-03T06:54:20Z",
   "pulse": [
@@ -1895,13 +1898,51 @@
   "topics": [
    "ai"
   ],
-  "score": 1.550103,
+  "score": 1.548375,
   "first_seen": "2026-12-02T22:18:20Z",
   "last_updated": "2026-12-03T08:58:05Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
+  "article_ids": [
+   "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
+   "c798fac054bd6ae4d788197ed79a9efe8bbd6cd8"
+  ],
+  "lead_article_id": "c798fac054bd6ae4d788197ed79a9efe8bbd6cd8",
+  "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle",
+  "source_name": "Semiconductor Engineering",
+  "first_reported_by": "Hugging Face",
+  "original_headline": "Designing Automotive SoCs For The AI-Defined Vehicle",
+  "headline": "Designing Automotive SoCs For The AI-Defined Vehicle",
+  "rewritten": false,
+  "description": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.",
+  "outlets": [
+   "Semiconductor Engineering",
+   "Hugging Face"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "open-source",
+   "chips"
+  ],
+  "score": 1.546526,
+  "first_seen": "2026-12-03T05:01:31Z",
+  "last_updated": "2026-12-03T08:06:29Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -1940,7 +1981,7 @@
    "mobile",
    "google"
   ],
-  "score": 1.534002,
+  "score": 1.532292,
   "first_seen": "2026-12-01T21:59:02Z",
   "last_updated": "2026-12-03T08:30:45Z",
   "pulse": [
@@ -1984,7 +2025,7 @@
    "ai",
    "science"
   ],
-  "score": 1.530584,
+  "score": 1.525473,
   "first_seen": "2026-12-02T15:01:42Z",
   "last_updated": "2026-12-03T00:10:51Z",
   "pulse": [
@@ -2024,7 +2065,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.515018,
+  "score": 1.509958,
   "first_seen": "2026-12-02T21:04:24Z",
   "last_updated": "2026-12-03T00:56:39Z",
   "pulse": [
@@ -2062,7 +2103,7 @@
    "ev",
    "ai"
   ],
-  "score": 1.489646,
+  "score": 1.487986,
   "first_seen": "2026-12-03T00:28:09Z",
   "last_updated": "2026-12-03T07:31:53Z",
   "pulse": [
@@ -2098,7 +2139,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.449651,
+  "score": 1.448035,
   "first_seen": "2026-12-03T00:02:01Z",
   "last_updated": "2026-12-03T07:25:58Z",
   "pulse": [
@@ -2109,6 +2150,43 @@
    0,
    0,
    0,
+   0
+  ]
+ },
+ {
+  "id": "4c358f6ce45d5cfabec22f88c7e3c2320700f940",
+  "article_ids": [
+   "4c358f6ce45d5cfabec22f88c7e3c2320700f940",
+   "70997f25c2fcf72b5748f667b64fffd968719c54"
+  ],
+  "lead_article_id": "70997f25c2fcf72b5748f667b64fffd968719c54",
+  "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechSpot",
+  "original_headline": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+  "headline": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+  "rewritten": false,
+  "description": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "chips"
+  ],
+  "score": 1.44442,
+  "first_seen": "2026-12-02T18:35:00Z",
+  "last_updated": "2026-12-03T10:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -2144,7 +2222,7 @@
    "social",
    "mobile"
   ],
-  "score": 1.447191,
+  "score": 1.442358,
   "first_seen": "2026-12-01T19:11:39Z",
   "last_updated": "2026-12-03T02:20:38Z",
   "pulse": [
@@ -2155,43 +2233,6 @@
    0,
    0,
    0,
-   0
-  ]
- },
- {
-  "id": "4c358f6ce45d5cfabec22f88c7e3c2320700f940",
-  "article_ids": [
-   "4c358f6ce45d5cfabec22f88c7e3c2320700f940",
-   "70997f25c2fcf72b5748f667b64fffd968719c54"
-  ],
-  "lead_article_id": "70997f25c2fcf72b5748f667b64fffd968719c54",
-  "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "TechSpot",
-  "original_headline": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
-  "headline": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
-  "rewritten": false,
-  "description": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "microsoft",
-   "chips"
-  ],
-  "score": 1.446032,
-  "first_seen": "2026-12-02T18:35:00Z",
-  "last_updated": "2026-12-03T10:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
    0
   ]
  },
@@ -2220,7 +2261,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.44315,
+  "score": 1.441541,
   "first_seen": "2026-12-02T13:05:40Z",
   "last_updated": "2026-12-03T07:40:02Z",
   "pulse": [
@@ -2258,7 +2299,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.438505,
+  "score": 1.436902,
   "first_seen": "2026-12-01T10:03:57Z",
   "last_updated": "2026-12-03T04:29:29Z",
   "pulse": [
@@ -2292,7 +2333,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.423898,
+  "score": 1.422311,
   "first_seen": "2026-12-02T11:00:00Z",
   "last_updated": "2026-12-03T09:36:43Z",
   "pulse": [
@@ -2328,9 +2369,45 @@
   "topics": [
    "chips"
   ],
-  "score": 1.41671,
+  "score": 1.415131,
   "first_seen": "2026-12-02T21:00:00Z",
   "last_updated": "2026-12-03T08:25:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
+  "article_ids": [
+   "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
+   "59384000dfba96c2d8b2653ded55c5d22924b986"
+  ],
+  "lead_article_id": "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
+  "url": "https://www.digitimes.com/news/a20261202PD232/budget-competition-market-2027-automakers.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Tech Forum 2027: In China, even budget cars need AI",
+  "headline": "Tech Forum 2027: In China, even budget cars need AI",
+  "rewritten": false,
+  "description": "Fierce competition in China's auto market is making artificial intelligence (AI) features essential even for budget cars.",
+  "outlets": [
+   "DigiTimes",
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.406909,
+  "first_seen": "2026-12-02T23:47:20Z",
+  "last_updated": "2026-12-03T08:01:48Z",
   "pulse": [
    0,
    0,
@@ -2368,7 +2445,7 @@
    "chips",
    "ai"
   ],
-  "score": 1.406556,
+  "score": 1.404989,
   "first_seen": "2026-12-01T20:30:00Z",
   "last_updated": "2026-12-03T07:08:41Z",
   "pulse": [
@@ -2416,7 +2493,7 @@
    "cloud",
    "ai"
   ],
-  "score": 1.376218,
+  "score": 1.371622,
   "first_seen": "2026-12-01T16:30:00Z",
   "last_updated": "2026-12-03T02:55:18Z",
   "pulse": [
@@ -2453,7 +2530,7 @@
    "microsoft",
    "cloud"
   ],
-  "score": 1.36576,
+  "score": 1.364238,
   "first_seen": "2026-12-02T11:08:00Z",
   "last_updated": "2026-12-03T10:20:08Z",
   "pulse": [
@@ -2489,7 +2566,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.335284,
+  "score": 1.333796,
   "first_seen": "2026-12-02T22:43:00Z",
   "last_updated": "2026-12-03T05:31:43Z",
   "pulse": [
@@ -2527,7 +2604,7 @@
    "chips",
    "security"
   ],
-  "score": 1.328487,
+  "score": 1.327006,
   "first_seen": "2026-12-02T21:50:00Z",
   "last_updated": "2026-12-03T08:55:43Z",
   "pulse": [
@@ -2563,7 +2640,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.325537,
+  "score": 1.324059,
   "first_seen": "2026-12-02T22:02:39Z",
   "last_updated": "2026-12-03T05:48:49Z",
   "pulse": [
@@ -2600,7 +2677,7 @@
    "microsoft",
    "security"
   ],
-  "score": 1.305153,
+  "score": 1.303699,
   "first_seen": "2026-12-02T18:00:01Z",
   "last_updated": "2026-12-03T09:00:00Z",
   "pulse": [
@@ -2638,7 +2715,7 @@
    "apple",
    "ai"
   ],
-  "score": 1.295173,
+  "score": 1.29373,
   "first_seen": "2026-12-02T13:51:19Z",
   "last_updated": "2026-12-03T09:29:43Z",
   "pulse": [
@@ -2680,7 +2757,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.278986,
+  "score": 1.274714,
   "first_seen": "2026-12-02T18:32:28Z",
   "last_updated": "2026-12-02T22:13:17Z",
   "pulse": [
@@ -2714,7 +2791,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.272854,
+  "score": 1.271436,
   "first_seen": "2026-12-03T10:06:01Z",
   "last_updated": "2026-12-03T10:06:01Z",
   "pulse": [
@@ -2748,7 +2825,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.271262,
+  "score": 1.269846,
   "first_seen": "2026-12-03T10:04:43Z",
   "last_updated": "2026-12-03T10:04:43Z",
   "pulse": [
@@ -2783,7 +2860,7 @@
    "policy",
    "mobile"
   ],
-  "score": 1.271161,
+  "score": 1.269744,
   "first_seen": "2026-12-03T10:04:38Z",
   "last_updated": "2026-12-03T10:04:38Z",
   "pulse": [
@@ -2820,7 +2897,7 @@
    "business",
    "gaming"
   ],
-  "score": 1.269836,
+  "score": 1.268421,
   "first_seen": "2026-12-02T12:46:20Z",
   "last_updated": "2026-12-03T10:11:24Z",
   "pulse": [
@@ -2854,7 +2931,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.266316,
+  "score": 1.264904,
   "first_seen": "2026-12-03T10:00:40Z",
   "last_updated": "2026-12-03T10:00:40Z",
   "pulse": [
@@ -2892,7 +2969,7 @@
    "ai",
    "social"
   ],
-  "score": 1.214362,
+  "score": 1.213008,
   "first_seen": "2026-12-02T11:30:00Z",
   "last_updated": "2026-12-03T05:01:00Z",
   "pulse": [
@@ -2929,7 +3006,7 @@
    "ai",
    "business"
   ],
-  "score": 1.204855,
+  "score": 1.203512,
   "first_seen": "2026-12-02T13:01:50Z",
   "last_updated": "2026-12-03T08:05:00Z",
   "pulse": [
@@ -2963,7 +3040,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.192493,
+  "score": 1.191164,
   "first_seen": "2026-12-03T10:00:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -3012,7 +3089,7 @@
    "ai",
    "security"
   ],
-  "score": 1.190939,
+  "score": 1.186961,
   "first_seen": "2026-12-01T18:07:21Z",
   "last_updated": "2026-12-02T22:46:05Z",
   "pulse": [
@@ -3048,7 +3125,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.180446,
+  "score": 1.17913,
   "first_seen": "2026-12-02T10:00:00Z",
   "last_updated": "2026-12-03T09:00:00Z",
   "pulse": [
@@ -3083,7 +3160,7 @@
    "ai",
    "chips"
   ],
-  "score": 1.169443,
+  "score": 1.16814,
   "first_seen": "2026-12-03T08:38:00Z",
   "last_updated": "2026-12-03T08:38:00Z",
   "pulse": [
@@ -3118,7 +3195,7 @@
    "ai",
    "microsoft"
   ],
-  "score": 1.153325,
+  "score": 1.15204,
   "first_seen": "2026-12-03T08:23:35Z",
   "last_updated": "2026-12-03T08:23:35Z",
   "pulse": [
@@ -3167,7 +3244,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.141647,
+  "score": 1.137834,
   "first_seen": "2026-12-01T05:38:21Z",
   "last_updated": "2026-12-03T02:19:24Z",
   "pulse": [
@@ -3203,7 +3280,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.138262,
+  "score": 1.136993,
   "first_seen": "2026-12-02T08:03:17Z",
   "last_updated": "2026-12-03T09:02:11Z",
   "pulse": [
@@ -3238,7 +3315,7 @@
    "policy",
    "cloud"
   ],
-  "score": 1.135767,
+  "score": 1.134501,
   "first_seen": "2026-12-03T10:15:00Z",
   "last_updated": "2026-12-03T10:15:00Z",
   "pulse": [
@@ -3275,7 +3352,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.126083,
+  "score": 1.124828,
   "first_seen": "2026-12-02T15:45:00Z",
   "last_updated": "2026-12-03T05:44:47Z",
   "pulse": [
@@ -3309,7 +3386,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.121517,
+  "score": 1.120267,
   "first_seen": "2026-12-03T07:54:32Z",
   "last_updated": "2026-12-03T07:54:32Z",
   "pulse": [
@@ -3349,7 +3426,7 @@
    "gaming",
    "social"
   ],
-  "score": 1.110613,
+  "score": 1.106904,
   "first_seen": "2026-12-02T20:20:53Z",
   "last_updated": "2026-12-03T01:06:17Z",
   "pulse": [
@@ -3390,7 +3467,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.104509,
+  "score": 1.100821,
   "first_seen": "2026-12-02T11:31:04Z",
   "last_updated": "2026-12-03T01:54:35Z",
   "pulse": [
@@ -3430,7 +3507,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.095315,
+  "score": 1.091657,
   "first_seen": "2026-12-02T18:23:13Z",
   "last_updated": "2026-12-02T23:28:42Z",
   "pulse": [
@@ -3470,7 +3547,7 @@
    "business",
    "cloud"
   ],
-  "score": 1.0908,
+  "score": 1.087157,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-03T02:09:05Z",
   "pulse": [
@@ -3508,7 +3585,7 @@
    "policy",
    "ai"
   ],
-  "score": 1.087629,
+  "score": 1.086417,
   "first_seen": "2026-12-02T02:55:31Z",
   "last_updated": "2026-12-03T09:07:58Z",
   "pulse": [
@@ -3543,15 +3620,15 @@
    "apple",
    "open-source"
   ],
-  "score": 1.086567,
+  "score": 1.085357,
   "first_seen": "2026-12-03T09:29:00Z",
   "last_updated": "2026-12-03T09:29:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -3586,7 +3663,7 @@
    "open-source",
    "gaming"
   ],
-  "score": 1.083639,
+  "score": 1.080021,
   "first_seen": "2026-12-02T15:22:20Z",
   "last_updated": "2026-12-02T23:00:00Z",
   "pulse": [
@@ -3626,7 +3703,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.073385,
+  "score": 1.0698,
   "first_seen": "2026-12-02T18:34:33Z",
   "last_updated": "2026-12-02T23:42:46Z",
   "pulse": [
@@ -3663,7 +3740,7 @@
    "ai",
    "open-source"
   ],
-  "score": 1.068633,
+  "score": 1.067443,
   "first_seen": "2026-12-02T15:59:23Z",
   "last_updated": "2026-12-03T06:50:44Z",
   "pulse": [
@@ -3697,7 +3774,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.064584,
+  "score": 1.063398,
   "first_seen": "2026-12-03T07:00:25Z",
   "last_updated": "2026-12-03T07:00:25Z",
   "pulse": [
@@ -3733,7 +3810,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.061847,
+  "score": 1.060664,
   "first_seen": "2026-12-02T11:56:10Z",
   "last_updated": "2026-12-03T06:22:40Z",
   "pulse": [
@@ -3767,7 +3844,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.056821,
+  "score": 1.055644,
   "first_seen": "2026-12-03T09:00:10Z",
   "last_updated": "2026-12-03T09:00:10Z",
   "pulse": [
@@ -3803,9 +3880,43 @@
    "ai",
    "security"
   ],
-  "score": 1.042909,
+  "score": 1.041747,
   "first_seen": "2026-12-03T06:39:03Z",
   "last_updated": "2026-12-03T07:17:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a5f6c4cbdfb9152c7feaeef5d51f925ec87d22bc",
+  "article_ids": [
+   "a5f6c4cbdfb9152c7feaeef5d51f925ec87d22bc"
+  ],
+  "lead_article_id": "a5f6c4cbdfb9152c7feaeef5d51f925ec87d22bc",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-03/state-street-s-paglia-ai-trade-alive-and-well-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "State Street's Paglia: AI Trade Alive and Well",
+  "headline": "State Street's Paglia: AI Trade Alive and Well",
+  "rewritten": false,
+  "description": "Anna Paglia, Executive VP & Chief Business Officer at State Street Investment Management, says the AI trade is alive and well and will continue to be strong in 2027. She speaks on the sidelines of Bloomberg Invest Tokyo.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.006746,
+  "first_seen": "2026-12-03T06:03:33Z",
+  "last_updated": "2026-12-03T06:03:33Z",
   "pulse": [
    0,
    0,
@@ -3869,7 +3980,7 @@
    "ai",
    "security"
   ],
-  "score": 1.008007,
+  "score": 1.004641,
   "first_seen": "2026-12-01T09:00:00Z",
   "last_updated": "2026-12-02T21:19:02Z",
   "pulse": [
@@ -3884,28 +3995,66 @@
   ]
  },
  {
-  "id": "a5f6c4cbdfb9152c7feaeef5d51f925ec87d22bc",
+  "id": "290613558641f64ce6b7ec340d94b0e80396e3ef",
   "article_ids": [
-   "a5f6c4cbdfb9152c7feaeef5d51f925ec87d22bc"
+   "290613558641f64ce6b7ec340d94b0e80396e3ef"
   ],
-  "lead_article_id": "a5f6c4cbdfb9152c7feaeef5d51f925ec87d22bc",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-03/state-street-s-paglia-ai-trade-alive-and-well-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "State Street's Paglia: AI Trade Alive and Well",
-  "headline": "State Street's Paglia: AI Trade Alive and Well",
+  "lead_article_id": "290613558641f64ce6b7ec340d94b0e80396e3ef",
+  "url": "https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports",
+  "source_name": "GamesIndustry.biz",
+  "first_reported_by": "GamesIndustry.biz",
+  "original_headline": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
+  "headline": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
   "rewritten": false,
-  "description": "Anna Paglia, Executive VP & Chief Business Officer at State Street Investment Management, says the AI trade is alive and well and will continue to be strong in 2027. She speaks on the sidelines of Bloomberg Invest Tokyo.",
+  "description": "A UK parliamentary group has been formed to support esports and physical sports played in virtual settings.",
   "outlets": [
-   "Bloomberg"
+   "GamesIndustry.biz"
   ],
   "outlet_count": 1,
   "topics": [
-   "ai"
+   "gaming"
   ],
-  "score": 1.007869,
-  "first_seen": "2026-12-03T06:03:33Z",
-  "last_updated": "2026-12-03T06:03:33Z",
+  "score": 0.997505,
+  "first_seen": "2026-12-03T10:26:30Z",
+  "last_updated": "2026-12-03T10:26:30Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "b1a9ce95aa85af4bb86da45707146a70579e727e",
+  "article_ids": [
+   "b1a9ce95aa85af4bb86da45707146a70579e727e",
+   "d4a7c211f4fb5d12dc72771bdc4ef55f2f9e2bf0"
+  ],
+  "lead_article_id": "b1a9ce95aa85af4bb86da45707146a70579e727e",
+  "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+  "headline": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+  "rewritten": false,
+  "description": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+  "outlets": [
+   "Wired",
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "chips",
+   "science"
+  ],
+  "score": 0.997179,
+  "first_seen": "2026-12-01T20:42:45Z",
+  "last_updated": "2026-12-03T08:01:21Z",
   "pulse": [
    0,
    0,
@@ -3940,7 +4089,7 @@
    "mobile",
    "google"
   ],
-  "score": 0.999105,
+  "score": 0.995768,
   "first_seen": "2026-12-03T02:00:20Z",
   "last_updated": "2026-12-03T02:33:02Z",
   "pulse": [
@@ -3952,40 +4101,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "id": "290613558641f64ce6b7ec340d94b0e80396e3ef",
-  "article_ids": [
-   "290613558641f64ce6b7ec340d94b0e80396e3ef"
-  ],
-  "lead_article_id": "290613558641f64ce6b7ec340d94b0e80396e3ef",
-  "url": "https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports",
-  "source_name": "GamesIndustry.biz",
-  "first_reported_by": "GamesIndustry.biz",
-  "original_headline": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
-  "headline": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
-  "rewritten": false,
-  "description": "A UK parliamentary group has been formed to support esports and physical sports played in virtual settings.",
-  "outlets": [
-   "GamesIndustry.biz"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.998618,
-  "first_seen": "2026-12-03T10:26:30Z",
-  "last_updated": "2026-12-03T10:26:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
   ]
  },
  {
@@ -4008,7 +4123,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.995919,
+  "score": 0.99481,
   "first_seen": "2026-12-03T09:08:34Z",
   "last_updated": "2026-12-03T09:08:34Z",
   "pulse": [
@@ -4044,49 +4159,9 @@
   "topics": [
    "social"
   ],
-  "score": 0.995886,
+  "score": 0.994776,
   "first_seen": "2026-12-01T19:49:50Z",
   "last_updated": "2026-12-03T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f2921a4160401be42a4d31b053a4f89959b12001",
-  "article_ids": [
-   "f2921a4160401be42a4d31b053a4f89959b12001",
-   "d69b557088622a8252bcad1c32a471dfeb3a540b",
-   "c23cc0924ba8e3c869dbd4c54268595d51982c4c"
-  ],
-  "lead_article_id": "c23cc0924ba8e3c869dbd4c54268595d51982c4c",
-  "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
-  "source_name": "The Register",
-  "first_reported_by": "OpenAI",
-  "original_headline": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
-  "headline": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
-  "rewritten": false,
-  "description": "Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too",
-  "outlets": [
-   "The Register",
-   "OpenAI",
-   "The New Stack"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "cloud",
-   "open-source"
-  ],
-  "score": 0.995326,
-  "first_seen": "2026-12-02T20:00:00Z",
-  "last_updated": "2026-12-03T00:35:26Z",
   "pulse": [
    0,
    0,
@@ -4118,7 +4193,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.994333,
+  "score": 0.993225,
   "first_seen": "2026-12-03T10:22:02Z",
   "last_updated": "2026-12-03T10:22:02Z",
   "pulse": [
@@ -4130,6 +4205,46 @@
    0,
    0,
    1
+  ]
+ },
+ {
+  "id": "f2921a4160401be42a4d31b053a4f89959b12001",
+  "article_ids": [
+   "f2921a4160401be42a4d31b053a4f89959b12001",
+   "d69b557088622a8252bcad1c32a471dfeb3a540b",
+   "c23cc0924ba8e3c869dbd4c54268595d51982c4c"
+  ],
+  "lead_article_id": "c23cc0924ba8e3c869dbd4c54268595d51982c4c",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+  "source_name": "The Register",
+  "first_reported_by": "OpenAI",
+  "original_headline": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+  "headline": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+  "rewritten": false,
+  "description": "Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too",
+  "outlets": [
+   "The Register",
+   "OpenAI",
+   "The New Stack"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "cloud",
+   "open-source"
+  ],
+  "score": 0.992002,
+  "first_seen": "2026-12-02T20:00:00Z",
+  "last_updated": "2026-12-03T00:35:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -4152,49 +4267,9 @@
   "topics": [
    "business"
   ],
-  "score": 0.991668,
+  "score": 0.990563,
   "first_seen": "2026-12-03T05:46:43Z",
   "last_updated": "2026-12-03T05:46:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e64caa3d20e18a874bf26a8869839ef122a801a4",
-  "article_ids": [
-   "e64caa3d20e18a874bf26a8869839ef122a801a4",
-   "1806a9a0d54e137cf61e74dbb542a916a53c4555",
-   "6a16a0b575c7c92a887b4281e36b611bc2ac9bcf"
-  ],
-  "lead_article_id": "1806a9a0d54e137cf61e74dbb542a916a53c4555",
-  "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-  "source_name": "Financial Times",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Flock to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
-  "headline": "Flock to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
-  "rewritten": false,
-  "description": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
-  "outlets": [
-   "Financial Times",
-   "The Guardian",
-   "Slashdot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "security",
-   "business"
-  ],
-  "score": 0.981004,
-  "first_seen": "2026-12-02T20:01:10Z",
-  "last_updated": "2026-12-03T00:00:00Z",
   "pulse": [
    0,
    0,
@@ -4227,7 +4302,7 @@
    "apple",
    "microsoft"
   ],
-  "score": 0.979135,
+  "score": 0.978043,
   "first_seen": "2026-12-03T10:06:02Z",
   "last_updated": "2026-12-03T10:06:02Z",
   "pulse": [
@@ -4238,6 +4313,46 @@
    0,
    0,
    1,
+   0
+  ]
+ },
+ {
+  "id": "e64caa3d20e18a874bf26a8869839ef122a801a4",
+  "article_ids": [
+   "e64caa3d20e18a874bf26a8869839ef122a801a4",
+   "1806a9a0d54e137cf61e74dbb542a916a53c4555",
+   "6a16a0b575c7c92a887b4281e36b611bc2ac9bcf"
+  ],
+  "lead_article_id": "1806a9a0d54e137cf61e74dbb542a916a53c4555",
+  "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Flock to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
+  "headline": "Flock to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
+  "rewritten": false,
+  "description": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
+  "outlets": [
+   "Financial Times",
+   "The Guardian",
+   "Slashdot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "security",
+   "business"
+  ],
+  "score": 0.977728,
+  "first_seen": "2026-12-02T20:01:10Z",
+  "last_updated": "2026-12-03T00:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -4261,7 +4376,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.973464,
+  "score": 0.972379,
   "first_seen": "2026-12-03T10:00:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -4293,7 +4408,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.973464,
+  "score": 0.972379,
   "first_seen": "2026-12-03T10:00:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -4327,7 +4442,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.973464,
+  "score": 0.972379,
   "first_seen": "2026-12-03T10:00:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -4359,7 +4474,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.973464,
+  "score": 0.972379,
   "first_seen": "2026-12-03T10:00:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -4393,7 +4508,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.970999,
+  "score": 0.969917,
   "first_seen": "2026-12-03T09:57:22Z",
   "last_updated": "2026-12-03T09:57:22Z",
   "pulse": [
@@ -4427,9 +4542,1619 @@
   "topics": [
    "business"
   ],
-  "score": 0.967154,
+  "score": 0.966076,
   "first_seen": "2026-12-03T05:20:43Z",
   "last_updated": "2026-12-03T05:20:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4c7ca548155af543f0355e7ce764d7ad326ff9fd",
+  "article_ids": [
+   "4c7ca548155af543f0355e7ce764d7ad326ff9fd"
+  ],
+  "lead_article_id": "4c7ca548155af543f0355e7ce764d7ad326ff9fd",
+  "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package",
+  "source_name": "Electrek",
+  "first_reported_by": "Electrek",
+  "original_headline": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+  "headline": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+  "rewritten": false,
+  "description": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward .",
+  "outlets": [
+   "Electrek"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.958377,
+  "first_seen": "2026-12-03T09:44:56Z",
+  "last_updated": "2026-12-03T09:44:56Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3ba72da32487c991e9fbd15625c694b2d838565e",
+  "article_ids": [
+   "3ba72da32487c991e9fbd15625c694b2d838565e"
+  ],
+  "lead_article_id": "3ba72da32487c991e9fbd15625c694b2d838565e",
+  "url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output",
+  "source_name": "InsideEVs",
+  "first_reported_by": "InsideEVs",
+  "original_headline": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
+  "headline": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
+  "rewritten": false,
+  "description": "It’s the company’s first new factory in South Korea in three decades, and the first Genesis GV90 SUVs have already rolled off the line.",
+  "outlets": [
+   "InsideEVs"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business",
+   "ev"
+  ],
+  "score": 0.954264,
+  "first_seen": "2026-12-03T09:40:28Z",
+  "last_updated": "2026-12-03T09:40:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9c84580871f91930cfc72d4ebb17a1ba8114c7ac",
+  "article_ids": [
+   "9c84580871f91930cfc72d4ebb17a1ba8114c7ac"
+  ],
+  "lead_article_id": "9c84580871f91930cfc72d4ebb17a1ba8114c7ac",
+  "url": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+  "headline": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+  "rewritten": false,
+  "description": "Rene Haas’s package at chip group could make him among highest-paid bosses in US",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 0.947212,
+  "first_seen": "2026-12-03T05:00:14Z",
+  "last_updated": "2026-12-03T05:00:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2ed76e8281fa34d7eae34b095ba6e7838ecaf945",
+  "article_ids": [
+   "2ed76e8281fa34d7eae34b095ba6e7838ecaf945"
+  ],
+  "lead_article_id": "2ed76e8281fa34d7eae34b095ba6e7838ecaf945",
+  "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+  "source_name": "Eurogamer",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+  "headline": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+  "rewritten": false,
+  "description": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
+  "outlets": [
+   "Eurogamer"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.946822,
+  "first_seen": "2026-12-03T09:32:20Z",
+  "last_updated": "2026-12-03T09:32:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "46188344b98070968e5cae0d801405ae94038a55",
+  "article_ids": [
+   "46188344b98070968e5cae0d801405ae94038a55"
+  ],
+  "lead_article_id": "46188344b98070968e5cae0d801405ae94038a55",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/nigeria-seeks-partners-for-1-6-billion-fiber-network-expansion",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nigeria Seeks Partners for $1.6 Billion Fiber-Network Expansion",
+  "headline": "Nigeria Seeks Partners for $1.6 Billion Fiber-Network Expansion",
+  "rewritten": false,
+  "description": "Nigeria is partnering with telecommunications companies to build a $1.6 billion fiber-optic network to boost digital infrastructure and connectivity.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.944829,
+  "first_seen": "2026-12-03T04:57:37Z",
+  "last_updated": "2026-12-03T04:57:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1418dd4099dd4a9f3130b12e88d53d28ce7650a2",
+  "article_ids": [
+   "1418dd4099dd4a9f3130b12e88d53d28ce7650a2"
+  ],
+  "lead_article_id": "1418dd4099dd4a9f3130b12e88d53d28ce7650a2",
+  "url": "https://thenextweb.com/news/suprema-25m-superconducting-tape-factory",
+  "source_name": "The Next Web",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Italian superconductor startup Suprema raises €25M for factory near Rome",
+  "headline": "Italian superconductor startup Suprema raises €25M for factory near Rome",
+  "rewritten": false,
+  "description": "Suprema, an Italian company that makes high-temperature superconducting tape, has raised €25M in a seed round co-led by Vsquared Ventures and Balderton Capital.",
+  "outlets": [
+   "The Next Web"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.944531,
+  "first_seen": "2026-12-03T09:29:49Z",
+  "last_updated": "2026-12-03T09:29:49Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c61b161ad9b08486343c7a2f750c66adf6ee6a06",
+  "article_ids": [
+   "c61b161ad9b08486343c7a2f750c66adf6ee6a06"
+  ],
+  "lead_article_id": "c61b161ad9b08486343c7a2f750c66adf6ee6a06",
+  "url": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+  "source_name": "Decrypt",
+  "first_reported_by": "Decrypt",
+  "original_headline": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+  "headline": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+  "rewritten": false,
+  "description": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
+  "outlets": [
+   "Decrypt"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "crypto"
+  ],
+  "score": 0.936172,
+  "first_seen": "2026-12-03T09:20:35Z",
+  "last_updated": "2026-12-03T09:20:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "25c37c8344026cc48e1aea3f010cdb666f06295d",
+  "article_ids": [
+   "25c37c8344026cc48e1aea3f010cdb666f06295d"
+  ],
+  "lead_article_id": "25c37c8344026cc48e1aea3f010cdb666f06295d",
+  "url": "https://www.digitimes.com/news/a20261203VL230/qualcomm-data-center-demand-revenue-chips.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Qualcomm faces supply limits in US$5 billion data center push",
+  "headline": "Qualcomm faces supply limits in US$5 billion data center push",
+  "rewritten": false,
+  "description": "Qualcomm is facing stronger demand for its data center chips than it can supply, with Amazon expected to account for most of the company's US$5 billion data center revenue target for fiscal 2027.",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "business",
+   "cloud"
+  ],
+  "score": 0.929362,
+  "first_seen": "2026-12-03T09:13:00Z",
+  "last_updated": "2026-12-03T09:13:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cf99fe1b4e8e04b81db171c3c1c177c7fbd52a66",
+  "article_ids": [
+   "cf99fe1b4e8e04b81db171c3c1c177c7fbd52a66",
+   "3adc58de0a4708eda8633d7790c1e0518075febc"
+  ],
+  "lead_article_id": "cf99fe1b4e8e04b81db171c3c1c177c7fbd52a66",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Sakana AI CEO Says ‘Perfect Time’ to Build Japanese Model",
+  "headline": "Sakana AI CEO Says ‘Perfect Time’ to Build Japanese Model",
+  "rewritten": false,
+  "description": "Sakana AI Chief Executive Officer David Ha said the moment is right to build a Japan-specific large language model from scratch, pushing back against reliance on models from the US and China.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 0.925667,
+  "first_seen": "2026-12-03T04:36:20Z",
+  "last_updated": "2026-12-03T04:37:50Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7e1b5ff4682ac84656427f7b87845bbf4a1646d5",
+  "article_ids": [
+   "7e1b5ff4682ac84656427f7b87845bbf4a1646d5"
+  ],
+  "lead_article_id": "7e1b5ff4682ac84656427f7b87845bbf4a1646d5",
+  "url": "https://www.siliconrepublic.com/start-ups/robotic-cells-start-up-sunrise-raises-40m-ai-automation",
+  "source_name": "Silicon Republic",
+  "first_reported_by": "Silicon Republic",
+  "original_headline": "Irish co-founded robotic cell start-up Sunrise raises $40m in Series A",
+  "headline": "Irish co-founded robotic cell start-up Sunrise raises $40m in Series A",
+  "rewritten": false,
+  "description": "Irish man Joe Perrott is one of three co-founders of the Slovenian-based company.",
+  "outlets": [
+   "Silicon Republic"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.925627,
+  "first_seen": "2026-12-03T09:08:49Z",
+  "last_updated": "2026-12-03T09:08:49Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4396f833d9d4071764b065152eacc72cfb9285d5",
+  "article_ids": [
+   "4396f833d9d4071764b065152eacc72cfb9285d5",
+   "6db4d613f9cb5c3bac4e5581d54a20b2ab445424"
+  ],
+  "lead_article_id": "4396f833d9d4071764b065152eacc72cfb9285d5",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-03/nuveen-cio-on-global-markets-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nuveen CIO on Global Markets",
+  "headline": "Nuveen CIO on Global Markets",
+  "rewritten": false,
+  "description": "Saira Malik, CIO of Nuveen, discusses her investments strategies and outlook for global markets. She speaks with David Ingles on the sidelines of Bloomberg Invest Tokyo on \"Bloomberg: The Asia Trade\". (Source: Bloomberg)",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.924257,
+  "first_seen": "2026-12-03T04:34:45Z",
+  "last_updated": "2026-12-03T04:35:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "206da15cc04f174dd749543aa9e7726139bf744c",
+  "article_ids": [
+   "206da15cc04f174dd749543aa9e7726139bf744c"
+  ],
+  "lead_article_id": "206da15cc04f174dd749543aa9e7726139bf744c",
+  "url": "https://thenextweb.com/news/alice-bob-joins-hpe-quantum-scaling-alliance",
+  "source_name": "The Next Web",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Alice & Bob joins HPE alliance to connect cat qubits to supercomputers",
+  "headline": "Alice & Bob joins HPE alliance to connect cat qubits to supercomputers",
+  "rewritten": false,
+  "description": "Alice & Bob, the quantum computing startup known for its error-resistant cat qubits, has joined the Quantum Scaling Alliance, a coalition HPE launched last year to make quantum computing practical.",
+  "outlets": [
+   "The Next Web"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.922676,
+  "first_seen": "2026-12-03T09:05:30Z",
+  "last_updated": "2026-12-03T09:05:30Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bf23ebcd5d7c787341becfb2bcc466dbc79e7b65",
+  "article_ids": [
+   "bf23ebcd5d7c787341becfb2bcc466dbc79e7b65"
+  ],
+  "lead_article_id": "bf23ebcd5d7c787341becfb2bcc466dbc79e7b65",
+  "url": "https://www.siliconrepublic.com/business/maynooths-hts-labs-expand-team-multi-million-euro-bgf-investment",
+  "source_name": "Silicon Republic",
+  "first_reported_by": "Silicon Republic",
+  "original_headline": "Maynooth’s HTS Labs to expand team with multimillion-euro BGF investment",
+  "headline": "Maynooth’s HTS Labs to expand team with multimillion-euro BGF investment",
+  "rewritten": false,
+  "description": "The team expansion is part of a wider strategy to meet the rising demand for diagnostic services among Ireland’s public and private healthcare providers.",
+  "outlets": [
+   "Silicon Republic"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.920296,
+  "first_seen": "2026-12-03T09:02:49Z",
+  "last_updated": "2026-12-03T09:02:49Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a7d4d200c39f60558258c79867c2f5bba64b1955",
+  "article_ids": [
+   "a7d4d200c39f60558258c79867c2f5bba64b1955"
+  ],
+  "lead_article_id": "a7d4d200c39f60558258c79867c2f5bba64b1955",
+  "url": "https://www.siliconrepublic.com/business/the-leaders-room-from-start-up-to-jj-medtech-with-michael-gilvarry",
+  "source_name": "Silicon Republic",
+  "first_reported_by": "Silicon Republic",
+  "original_headline": "The Leaders’ Room: From start-up to J&J MedTech with Michael Gilvarry",
+  "headline": "The Leaders’ Room: From start-up to J&J MedTech with Michael Gilvarry",
+  "rewritten": false,
+  "description": "The latest episode of The Leaders’ Room podcast season five features Michael Gilvarry, head of R&D for neurovascular and general manager at Johnson & Johnson MedTech’s Galway site.",
+  "outlets": [
+   "Silicon Republic"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.918658,
+  "first_seen": "2026-12-03T09:00:58Z",
+  "last_updated": "2026-12-03T09:00:58Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d2118b8f1b2ab01ac35b573e5fddd3c71a320d96",
+  "article_ids": [
+   "d2118b8f1b2ab01ac35b573e5fddd3c71a320d96"
+  ],
+  "lead_article_id": "d2118b8f1b2ab01ac35b573e5fddd3c71a320d96",
+  "url": "https://www.polygon.com/5-best-peanuts-comics-about-christmas",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "5 Best Peanuts Comics About Christmas",
+  "headline": "5 Best Peanuts Comics About Christmas",
+  "rewritten": false,
+  "description": "During his 50 years drawing Peanuts, Charles Schulz published many Chistmas-themed comics. These are the five best.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.918054,
+  "first_seen": "2026-12-03T09:00:17Z",
+  "last_updated": "2026-12-03T09:00:17Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1cac765dca4ccc868e9be1435bef315eff084510",
+  "article_ids": [
+   "1cac765dca4ccc868e9be1435bef315eff084510"
+  ],
+  "lead_article_id": "1cac765dca4ccc868e9be1435bef315eff084510",
+  "url": "https://www.techradar.com/entertainment/sport/watch-european-womens-handball-championship-2026-free",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "How to watch European Women's Handball Championship 2026 for FREE: live streams, TV channels and fixture list",
+  "headline": "How to watch European Women's Handball Championship 2026 for FREE: live streams, TV channels and fixture list",
+  "rewritten": false,
+  "description": "All the ways to watch European Women's Handball Championship 2026 for free, with Denmark, Germany and France looking to stop Henny Reistad's Norway.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.917804,
+  "first_seen": "2026-12-03T09:00:00Z",
+  "last_updated": "2026-12-03T09:00:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "db7dee070e0a819813fcb49ef168b24c12c8710e",
+  "article_ids": [
+   "db7dee070e0a819813fcb49ef168b24c12c8710e"
+  ],
+  "lead_article_id": "db7dee070e0a819813fcb49ef168b24c12c8710e",
+  "url": "https://www.infoq.com/articles/scoring-ai-test-automation",
+  "source_name": "InfoQ",
+  "first_reported_by": "InfoQ",
+  "original_headline": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+  "headline": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+  "rewritten": false,
+  "description": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate.",
+  "outlets": [
+   "InfoQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.917804,
+  "first_seen": "2026-12-03T09:00:00Z",
+  "last_updated": "2026-12-03T09:00:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f4fccf13d75fd26f55a5645dee609773adf8f9d2",
+  "article_ids": [
+   "f4fccf13d75fd26f55a5645dee609773adf8f9d2"
+  ],
+  "lead_article_id": "f4fccf13d75fd26f55a5645dee609773adf8f9d2",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+  "source_name": "Dark Reading",
+  "first_reported_by": "Dark Reading",
+  "original_headline": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+  "headline": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+  "rewritten": false,
+  "description": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+  "outlets": [
+   "Dark Reading"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 0.917804,
+  "first_seen": "2026-12-03T09:00:00Z",
+  "last_updated": "2026-12-03T09:00:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3e638058ea48af8305b95b7336f291929c1e7d8d",
+  "article_ids": [
+   "3e638058ea48af8305b95b7336f291929c1e7d8d"
+  ],
+  "lead_article_id": "3e638058ea48af8305b95b7336f291929c1e7d8d",
+  "url": "https://www.digitimes.com/news/a20261203PD234/qualcomm-chips-robot-software-industrial.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Qualcomm bets on Japan's robot makers to shape its next physical AI chips",
+  "headline": "Qualcomm bets on Japan's robot makers to shape its next physical AI chips",
+  "rewritten": false,
+  "description": "Qualcomm has launched the Qualcomm Japan Robotics Center (QJRC), holding an opening event in Japan on December 1.",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "chips"
+  ],
+  "score": 0.915157,
+  "first_seen": "2026-12-03T08:57:00Z",
+  "last_updated": "2026-12-03T08:57:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "99599ad47b25ae98e594cfed822014fc5450afa8",
+  "article_ids": [
+   "99599ad47b25ae98e594cfed822014fc5450afa8"
+  ],
+  "lead_article_id": "99599ad47b25ae98e594cfed822014fc5450afa8",
+  "url": "https://www.digitimes.com/news/a20261203PD215/taiwan-power-company-smart-meters-2026-2027-demand.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Arch Meter's Taipower backlog tops NT$1.18B as it develops smart meters for Japan",
+  "headline": "Arch Meter's Taipower backlog tops NT$1.18B as it develops smart meters for Japan",
+  "rewritten": false,
+  "description": "Arch Meter Corporation said its Taiwan Power Company (Taipower) orders for delivery from 2027 onward exceed NT$1.18 billion (US$35.87 million).",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 0.90901,
+  "first_seen": "2026-12-03T08:50:00Z",
+  "last_updated": "2026-12-03T08:50:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a3246b9718428bd82e8145991f4f1ef35e4ed0ea",
+  "article_ids": [
+   "a3246b9718428bd82e8145991f4f1ef35e4ed0ea"
+  ],
+  "lead_article_id": "a3246b9718428bd82e8145991f4f1ef35e4ed0ea",
+  "url": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "vivo X500 series and Watch GT 2 go on sale in India",
+  "headline": "vivo X500 series and Watch GT 2 go on sale in India",
+  "rewritten": false,
+  "description": "The vivo X500 series smartphones and Watch GT 2, which debuted in India last week, are now on sale in the country through vivo's Indian website, Amazon.in, Flipkart (X500 series only), and partner retail stores.",
+  "outlets": [
+   "GSMArena"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.899464,
+  "first_seen": "2026-12-03T08:39:02Z",
+  "last_updated": "2026-12-03T08:39:02Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3cc348898decdce73f1f676c1b8c2b8472be5cb5",
+  "article_ids": [
+   "3cc348898decdce73f1f676c1b8c2b8472be5cb5"
+  ],
+  "lead_article_id": "3cc348898decdce73f1f676c1b8c2b8472be5cb5",
+  "url": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free",
+  "source_name": "InsideEVs",
+  "first_reported_by": "InsideEVs",
+  "original_headline": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+  "headline": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+  "rewritten": false,
+  "description": "The first version of Ford’s answer to Tesla’s FSD debuted on the Mustang Mach-E electric crossover in 2021.",
+  "outlets": [
+   "InsideEVs"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.899392,
+  "first_seen": "2026-12-03T08:38:57Z",
+  "last_updated": "2026-12-03T08:38:57Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bec0b31d3104793fd83c6911e32ff2a8da8541e6",
+  "article_ids": [
+   "bec0b31d3104793fd83c6911e32ff2a8da8541e6"
+  ],
+  "lead_article_id": "bec0b31d3104793fd83c6911e32ff2a8da8541e6",
+  "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "AI boom in Europe could create as much annual pollution as Belgium",
+  "headline": "AI boom in Europe could create as much annual pollution as Belgium",
+  "rewritten": false,
+  "description": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a year Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.892995,
+  "first_seen": "2026-12-03T05:00:44Z",
+  "last_updated": "2026-12-03T05:00:44Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7727f117ebddeb411d3bcf41c67ef15636ba9dcf",
+  "article_ids": [
+   "7727f117ebddeb411d3bcf41c67ef15636ba9dcf"
+  ],
+  "lead_article_id": "7727f117ebddeb411d3bcf41c67ef15636ba9dcf",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released",
+  "source_name": "Help Net Security",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+  "headline": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+  "rewritten": false,
+  "description": "Wireshark 5.0.0, the first release of the 5.0 branch, can tag each captured packet with the process on the capturing host that sent or received it.",
+  "outlets": [
+   "Help Net Security"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 0.892751,
+  "first_seen": "2026-12-03T09:52:14Z",
+  "last_updated": "2026-12-03T09:52:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b8310a1b5372475f468c4d900dd0c531abafa2d8",
+  "article_ids": [
+   "b8310a1b5372475f468c4d900dd0c531abafa2d8"
+  ],
+  "lead_article_id": "b8310a1b5372475f468c4d900dd0c531abafa2d8",
+  "url": "https://www.digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
+  "headline": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
+  "rewritten": false,
+  "description": "During its earnings call for the third quarter of fiscal 2027, which covered the period through late October, Marvell Technology declared that \"there is no longer a market for dedicated UALink switches.\"",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 0.891676,
+  "first_seen": "2026-12-03T08:30:00Z",
+  "last_updated": "2026-12-03T08:30:00Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c9ac183792355dac25024d3cdb0428b16182ad1e",
+  "article_ids": [
+   "c9ac183792355dac25024d3cdb0428b16182ad1e"
+  ],
+  "lead_article_id": "c9ac183792355dac25024d3cdb0428b16182ad1e",
+  "url": "https://www.lightreading.com/6g/6g-kitchen-menaced-by-rat-infestation",
+  "source_name": "Light Reading",
+  "first_reported_by": "Light Reading",
+  "original_headline": "6G kitchen menaced by RAT infestation",
+  "headline": "6G kitchen menaced by RAT infestation",
+  "rewritten": false,
+  "description": "Telcos are demanding to know what 5G hardware can be upgraded to 6G. Without certainty, they want to keep their options open.",
+  "outlets": [
+   "Light Reading"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile",
+   "business"
+  ],
+  "score": 0.891676,
+  "first_seen": "2026-12-03T08:30:00Z",
+  "last_updated": "2026-12-03T08:30:00Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5067141041e9ed050f9d5faf97d169ed102683cf",
+  "article_ids": [
+   "5067141041e9ed050f9d5faf97d169ed102683cf"
+  ],
+  "lead_article_id": "5067141041e9ed050f9d5faf97d169ed102683cf",
+  "url": "https://www.wired.com/story/vitamix-promo-code",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Vitamix Promo Codes and Deals: $25 Off + Free Shipping",
+  "headline": "Vitamix Promo Codes and Deals: $25 Off + Free Shipping",
+  "rewritten": false,
+  "description": "Score discounts on blenders, food processors, immersion blenders, and more with our selection of Vitamix coupons and deals.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.887544,
+  "first_seen": "2026-12-03T06:00:00Z",
+  "last_updated": "2026-12-03T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8f305c0e5cae2a60ef5456ca1a82add97530c946",
+  "article_ids": [
+   "8f305c0e5cae2a60ef5456ca1a82add97530c946"
+  ],
+  "lead_article_id": "8f305c0e5cae2a60ef5456ca1a82add97530c946",
+  "url": "https://www.wired.com/story/bh-photo-coupon",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "B&H Photo Promo Codes and Deals This December 2026",
+  "headline": "B&H Photo Promo Codes and Deals This December 2026",
+  "rewritten": false,
+  "description": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.887544,
+  "first_seen": "2026-12-03T06:00:00Z",
+  "last_updated": "2026-12-03T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f998b740225a76d6c86a3071d1a692e020f17c31",
+  "article_ids": [
+   "f998b740225a76d6c86a3071d1a692e020f17c31"
+  ],
+  "lead_article_id": "f998b740225a76d6c86a3071d1a692e020f17c31",
+  "url": "https://www.wired.com/story/tuft-and-needle-promo-code",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Top Tuft & Needle Promo Codes for December 2026",
+  "headline": "Top Tuft & Needle Promo Codes for December 2026",
+  "rewritten": false,
+  "description": "Save 30% on best-selling mattresses with our top Tuft & Needle coupon codes.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.887544,
+  "first_seen": "2026-12-03T06:00:00Z",
+  "last_updated": "2026-12-03T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "eefe99c11b638404fcfb0cfba7815034c41f89df",
+  "article_ids": [
+   "eefe99c11b638404fcfb0cfba7815034c41f89df"
+  ],
+  "lead_article_id": "eefe99c11b638404fcfb0cfba7815034c41f89df",
+  "url": "https://www.digitimes.com/news/a20261203PD223/data-center-component-fuel-capacity-infrastructure.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Gas turbine delays boost SOFC advantage toward GW-scale deployment",
+  "headline": "Gas turbine delays boost SOFC advantage toward GW-scale deployment",
+  "rewritten": false,
+  "description": "On-site power generation has become a key infrastructure component for AI data centers, helping operators avoid grid-connection bottlenecks and accelerate construction.",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 0.883133,
+  "first_seen": "2026-12-03T08:20:00Z",
+  "last_updated": "2026-12-03T08:20:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c828257dce4d4215a973c17b86bed2ccb04562b1",
+  "article_ids": [
+   "c828257dce4d4215a973c17b86bed2ccb04562b1"
+  ],
+  "lead_article_id": "c828257dce4d4215a973c17b86bed2ccb04562b1",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released",
+  "source_name": "Help Net Security",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+  "headline": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+  "rewritten": false,
+  "description": "The team behind CrushFTP released CrushMFT 27, a rebuilt managed file transfer server that takes the place of a CrushFTP 12 release.",
+  "outlets": [
+   "Help Net Security"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 0.876302,
+  "first_seen": "2026-12-03T09:32:55Z",
+  "last_updated": "2026-12-03T09:32:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d595a726da6229dee94610aa65c75c2b9da0ee8e",
+  "article_ids": [
+   "d595a726da6229dee94610aa65c75c2b9da0ee8e",
+   "0604a4d3d2977f12ab2805e137fe2a2d19d086e0",
+   "c0db88452789c61bf1af59145500f13089222be1"
+  ],
+  "lead_article_id": "d595a726da6229dee94610aa65c75c2b9da0ee8e",
+  "url": "https://www.lightreading.com/ai-machine-learning/south-korea-to-roll-out-public-ai-services-nationwide",
+  "source_name": "Light Reading",
+  "first_reported_by": "Light Reading",
+  "original_headline": "South Korea to roll out public AI services nationwide",
+  "headline": "South Korea to roll out public AI services nationwide",
+  "rewritten": false,
+  "description": "The upcoming services, dubbed 'AI for All,' are developed using South Korea's homegrown AI models and will be launched on December 15.",
+  "outlets": [
+   "DigiTimes",
+   "Light Reading"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "chips",
+   "cloud"
+  ],
+  "score": 0.872136,
+  "first_seen": "2026-12-02T10:37:24Z",
+  "last_updated": "2026-12-03T04:16:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a97e734804b2eb4bb97c152dc82c8bc5073d4e67",
+  "article_ids": [
+   "a97e734804b2eb4bb97c152dc82c8bc5073d4e67",
+   "8a10c42df41481cb0562b9b86cc7ffcf19af9494"
+  ],
+  "lead_article_id": "a97e734804b2eb4bb97c152dc82c8bc5073d4e67",
+  "url": "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center",
+  "source_name": "The Information",
+  "first_reported_by": "The Information",
+  "original_headline": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+  "headline": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+  "rewritten": false,
+  "description": "OpenAI is in talks with SB Energy about putting some 300 megawatts of the AI company’s custom-designed Jalapeño chips in a data center that it will lease from the Softbank-backed company, according to people familiar…",
+  "outlets": [
+   "The Information",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "chips",
+   "cloud"
+  ],
+  "score": 0.871333,
+  "first_seen": "2026-12-02T00:53:03Z",
+  "last_updated": "2026-12-03T04:28:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bf2d8f6594237518500d0d78c5871a4b0eb80fc5",
+  "article_ids": [
+   "bf2d8f6594237518500d0d78c5871a4b0eb80fc5"
+  ],
+  "lead_article_id": "bf2d8f6594237518500d0d78c5871a4b0eb80fc5",
+  "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai",
+  "source_name": "Semiconductor Engineering",
+  "first_reported_by": "Semiconductor Engineering",
+  "original_headline": "The Peripheral Challenge Of Physical AI",
+  "headline": "The Peripheral Challenge Of Physical AI",
+  "rewritten": false,
+  "description": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.",
+  "outlets": [
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.869299,
+  "first_seen": "2026-12-03T08:03:36Z",
+  "last_updated": "2026-12-03T08:03:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "595b2387040a83dd087137f7a561084a1930c41a",
+  "article_ids": [
+   "595b2387040a83dd087137f7a561084a1930c41a"
+  ],
+  "lead_article_id": "595b2387040a83dd087137f7a561084a1930c41a",
+  "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground",
+  "source_name": "Semiconductor Engineering",
+  "first_reported_by": "Semiconductor Engineering",
+  "original_headline": "Data Center Power Systems Become A Cybersecurity Battleground",
+  "headline": "Data Center Power Systems Become A Cybersecurity Battleground",
+  "rewritten": false,
+  "description": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.",
+  "outlets": [
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "cloud"
+  ],
+  "score": 0.868769,
+  "first_seen": "2026-12-03T08:02:58Z",
+  "last_updated": "2026-12-03T08:02:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "63cdef3ab3f9ef255d3d9cefd71a25e81e53745b",
+  "article_ids": [
+   "63cdef3ab3f9ef255d3d9cefd71a25e81e53745b",
+   "4000472911ea7fae3ecaece5675bf90617976814"
+  ],
+  "lead_article_id": "63cdef3ab3f9ef255d3d9cefd71a25e81e53745b",
+  "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems",
+  "source_name": "Semiconductor Engineering",
+  "first_reported_by": "Semiconductor Engineering",
+  "original_headline": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+  "headline": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+  "rewritten": false,
+  "description": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
+  "outlets": [
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.867836,
+  "first_seen": "2026-12-03T08:01:51Z",
+  "last_updated": "2026-12-03T08:04:06Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "125e215d7d2fa46f3f29789653fe6128861f8c7e",
+  "article_ids": [
+   "125e215d7d2fa46f3f29789653fe6128861f8c7e"
+  ],
+  "lead_article_id": "125e215d7d2fa46f3f29789653fe6128861f8c7e",
+  "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design",
+  "source_name": "Semiconductor Engineering",
+  "first_reported_by": "Semiconductor Engineering",
+  "original_headline": "Accelerating High-Reliability PoL Converter Design",
+  "headline": "Accelerating High-Reliability PoL Converter Design",
+  "rewritten": false,
+  "description": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance.",
+  "outlets": [
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.867571,
+  "first_seen": "2026-12-03T08:01:32Z",
+  "last_updated": "2026-12-03T08:01:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5d190f24220afbdecf4b188f88362b3e4a0b32f6",
+  "article_ids": [
+   "5d190f24220afbdecf4b188f88362b3e4a0b32f6"
+  ],
+  "lead_article_id": "5d190f24220afbdecf4b188f88362b3e4a0b32f6",
+  "url": "https://www.pcworld.com/article/3304064/next-level-gifting-get-5-mystery-gadgets-for-119-99-and-a-chance-for-the-big-prize.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "Next-level gifting—get 5 mystery gadgets for $119.99 and a chance for the big prize",
+  "headline": "Next-level gifting—get 5 mystery gadgets for $119.99 and a chance for the big prize",
+  "rewritten": false,
+  "description": "TL;DR: Save $50 on the mystery five-gadget DropCrate Luxe for a limited time, as part of this Cyber Monday 2.0 price drop. Shopping for someone who is into tech?",
+  "outlets": [
+   "PCWorld"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.866291,
+  "first_seen": "2026-12-03T08:00:00Z",
+  "last_updated": "2026-12-03T08:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cf64e714dfc0f1d9a2acbd6afc4c9bd24fb67056",
+  "article_ids": [
+   "cf64e714dfc0f1d9a2acbd6afc4c9bd24fb67056"
+  ],
+  "lead_article_id": "cf64e714dfc0f1d9a2acbd6afc4c9bd24fb67056",
+  "url": "https://www.digitimes.com/news/a20261203VL222/nvidia-jensen-huang-shipments-chips-nikkei.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Nvidia server buyers reportedly face eight-week-plus delays as shipments halt for compliance rechecks",
+  "headline": "Nvidia server buyers reportedly face eight-week-plus delays as shipments halt for compliance rechecks",
+  "rewritten": false,
+  "description": "As lawmakers question Jensen Huang over his ties to a suspected Chinese intelligence asset and the Commerce Department tightens rules on where advanced chips may go, Nvidia has told its server partners to stop shipping…",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "cloud"
+  ],
+  "score": 0.857317,
+  "first_seen": "2026-12-03T07:49:11Z",
+  "last_updated": "2026-12-03T07:49:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b0b075c8b8bc2218ee8c7dd087d56eb99ae292c5",
+  "article_ids": [
+   "b0b075c8b8bc2218ee8c7dd087d56eb99ae292c5",
+   "6e50bde3818874d4dd6bca74098ab902fe7b4070"
+  ],
+  "lead_article_id": "6e50bde3818874d4dd6bca74098ab902fe7b4070",
+  "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+  "source_name": "The Guardian",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+  "headline": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+  "rewritten": false,
+  "description": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers…",
+  "outlets": [
+   "The Guardian",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.848367,
+  "first_seen": "2026-12-02T07:30:00Z",
+  "last_updated": "2026-12-03T03:00:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9867909605b296216fcfd3636e9ed956d19ce8f0",
+  "article_ids": [
+   "9867909605b296216fcfd3636e9ed956d19ce8f0"
+  ],
+  "lead_article_id": "9867909605b296216fcfd3636e9ed956d19ce8f0",
+  "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning",
+  "source_name": "MarkTechPost",
+  "first_reported_by": "MarkTechPost",
+  "original_headline": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+  "headline": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+  "rewritten": false,
+  "description": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data.",
+  "outlets": [
+   "MarkTechPost"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.842928,
+  "first_seen": "2026-12-03T08:52:35Z",
+  "last_updated": "2026-12-03T08:52:35Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "91f20b5041d4ab06b9a812114764ec75d5941e04",
+  "article_ids": [
+   "91f20b5041d4ab06b9a812114764ec75d5941e04"
+  ],
+  "lead_article_id": "91f20b5041d4ab06b9a812114764ec75d5941e04",
+  "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+  "headline": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+  "rewritten": false,
+  "description": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.83773,
+  "first_seen": "2026-12-03T05:00:00Z",
+  "last_updated": "2026-12-03T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "05fd95cd3c2b2bc42dad04d7fc53e85dbb9663e1",
+  "article_ids": [
+   "05fd95cd3c2b2bc42dad04d7fc53e85dbb9663e1"
+  ],
+  "lead_article_id": "05fd95cd3c2b2bc42dad04d7fc53e85dbb9663e1",
+  "url": "https://www.androidauthority.com/grapheneos-pixel-11-december-update-3742435",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Pixel 11 gains the missing security feature that held back GrapheneOS support",
+  "headline": "Pixel 11 gains the missing security feature that held back GrapheneOS support",
+  "rewritten": false,
+  "description": "But there's still no firm release date.",
+  "outlets": [
+   "Android Authority"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "google",
+   "mobile"
+  ],
+  "score": 0.834061,
+  "first_seen": "2026-12-03T07:20:37Z",
+  "last_updated": "2026-12-03T07:20:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6cf8ca23f545c5010e3da225239e6e2688ca354d",
+  "article_ids": [
+   "6cf8ca23f545c5010e3da225239e6e2688ca354d"
+  ],
+  "lead_article_id": "6cf8ca23f545c5010e3da225239e6e2688ca354d",
+  "url": "https://www.digitimes.com/news/a20261203VL226/sk-group-sk-hynix-2027-semiconductors-development.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "SK Group names 112 new executives as SK Hynix sets up US teams for Big Tech customers",
+  "headline": "SK Group names 112 new executives as SK Hynix sets up US teams for Big Tech customers",
+  "rewritten": false,
+  "description": "On December 3, SK Group named 112 new executives for 2027, up from 85 a year earlier, and reorganized its affiliates around semiconductors, AI infrastructure, and energy solutions.",
+  "outlets": [
+   "DigiTimes"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.833579,
+  "first_seen": "2026-12-03T07:20:01Z",
+  "last_updated": "2026-12-03T07:20:01Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "87839112c49c63f1adeb0cb44d721c622281dad4",
+  "article_ids": [
+   "87839112c49c63f1adeb0cb44d721c622281dad4"
+  ],
+  "lead_article_id": "87839112c49c63f1adeb0cb44d721c622281dad4",
+  "url": "https://www.androidpolice.com/samsung-galaxy-s27-might-miss-out-on-ultra-bold-new-feature",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "Samsung's Galaxy S27 might miss out on the Ultra's bold new feature",
+  "headline": "Samsung's Galaxy S27 might miss out on the Ultra's bold new feature",
+  "rewritten": false,
+  "description": "A special shade may be reserved for the S27 Ultra",
+  "outlets": [
+   "Android Police"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.830962,
+  "first_seen": "2026-12-03T07:16:45Z",
+  "last_updated": "2026-12-03T07:16:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b9a3c762c3ee4bf39fe588393e6fa1811e20c06d",
+  "article_ids": [
+   "b9a3c762c3ee4bf39fe588393e6fa1811e20c06d"
+  ],
+  "lead_article_id": "b9a3c762c3ee4bf39fe588393e6fa1811e20c06d",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence",
+  "source_name": "Help Net Security",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "Akeyless traces exposed credentials to the systems they put at risk",
+  "headline": "Akeyless traces exposed credentials to the systems they put at risk",
+  "rewritten": false,
+  "description": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments.",
+  "outlets": [
+   "Help Net Security"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 0.829152,
+  "first_seen": "2026-12-03T08:35:28Z",
+  "last_updated": "2026-12-03T08:35:28Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7033f691b4ecc0bf488d5625bf48b364a849c056",
+  "article_ids": [
+   "7033f691b4ecc0bf488d5625bf48b364a849c056"
+  ],
+  "lead_article_id": "7033f691b4ecc0bf488d5625bf48b364a849c056",
+  "url": "https://www.neowin.net/news/microsoft-shares-powershell-script-and-steps-to-remove-windows-update-client-broker",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "Microsoft shares PowerShell script and steps to remove Windows Update client broker",
+  "headline": "Microsoft shares PowerShell script and steps to remove Windows Update client broker",
+  "rewritten": false,
+  "description": "Microsoft announces a significant Autopatch change, as it has published guidance for admins managing a retiring component called Client Broker.",
+  "outlets": [
+   "Neowin"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft",
+   "business"
+  ],
+  "score": 0.827184,
+  "first_seen": "2026-12-03T07:12:01Z",
+  "last_updated": "2026-12-03T07:12:01Z",
   "pulse": [
    0,
    0,
@@ -5910,44 +7635,9 @@
   "topics": [
    "ev"
   ],
-  "score": 0.829952,
+  "score": 0.82718,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-02T19:09:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7033f691b4ecc0bf488d5625bf48b364a849c056",
-  "article_ids": [
-   "7033f691b4ecc0bf488d5625bf48b364a849c056"
-  ],
-  "lead_article_id": "7033f691b4ecc0bf488d5625bf48b364a849c056",
-  "url": "https://www.neowin.net/news/microsoft-shares-powershell-script-and-steps-to-remove-windows-update-client-broker",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "Microsoft shares PowerShell script and steps to remove Windows Update client broker",
-  "headline": "Microsoft shares PowerShell script and steps to remove Windows Update client broker",
-  "rewritten": false,
-  "description": "Microsoft announces a significant Autopatch change, as it has published guidance for admins managing a retiring component called Client Broker.",
-  "outlets": [
-   "Neowin"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft",
-   "business"
-  ],
-  "score": 0.828107,
-  "first_seen": "2026-12-03T07:12:01Z",
-  "last_updated": "2026-12-03T07:12:01Z",
   "pulse": [
    0,
    0,
@@ -5979,7 +7669,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.824019,
+  "score": 0.823101,
   "first_seen": "2026-12-03T04:41:42Z",
   "last_updated": "2026-12-03T04:41:42Z",
   "pulse": [
@@ -6013,7 +7703,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.822941,
+  "score": 0.822024,
   "first_seen": "2026-12-03T07:05:31Z",
   "last_updated": "2026-12-03T07:05:31Z",
   "pulse": [
@@ -6047,7 +7737,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.822299,
+  "score": 0.819553,
   "first_seen": "2026-12-03T03:49:21Z",
   "last_updated": "2026-12-03T03:49:21Z",
   "pulse": [
@@ -6107,7 +7797,7 @@
    "policy",
    "cloud"
   ],
-  "score": 0.820749,
+  "score": 0.818008,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-02T19:44:02Z",
   "pulse": [
@@ -6168,9 +7858,43 @@
    "ai",
    "open-source"
   ],
-  "score": 0.820688,
+  "score": 0.817947,
   "first_seen": "2026-12-01T17:35:16Z",
   "last_updated": "2026-12-02T20:13:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "87ea2bae23506884c774a0f0f9f27157b98891ce",
+  "article_ids": [
+   "87ea2bae23506884c774a0f0f9f27157b98891ce"
+  ],
+  "lead_article_id": "87ea2bae23506884c774a0f0f9f27157b98891ce",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius",
+  "source_name": "Help Net Security",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
+  "headline": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
+  "rewritten": false,
+  "description": "DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it.",
+  "outlets": [
+   "Help Net Security"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 0.812414,
+  "first_seen": "2026-12-03T08:14:17Z",
+  "last_updated": "2026-12-03T08:14:17Z",
   "pulse": [
    0,
    0,
@@ -6210,43 +7934,9 @@
   "topics": [
    "policy"
   ],
-  "score": 0.814646,
+  "score": 0.811925,
   "first_seen": "2026-12-02T07:13:47Z",
   "last_updated": "2026-12-02T20:38:48Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "87ea2bae23506884c774a0f0f9f27157b98891ce",
-  "article_ids": [
-   "87ea2bae23506884c774a0f0f9f27157b98891ce"
-  ],
-  "lead_article_id": "87ea2bae23506884c774a0f0f9f27157b98891ce",
-  "url": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius",
-  "source_name": "Help Net Security",
-  "first_reported_by": "Help Net Security",
-  "original_headline": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
-  "headline": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
-  "rewritten": false,
-  "description": "DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it.",
-  "outlets": [
-   "Help Net Security"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.813321,
-  "first_seen": "2026-12-03T08:14:17Z",
-  "last_updated": "2026-12-03T08:14:17Z",
   "pulse": [
    0,
    0,
@@ -6276,9 +7966,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.812654,
+  "score": 0.811748,
   "first_seen": "2026-12-03T06:52:27Z",
   "last_updated": "2026-12-03T06:52:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "faabb0317bf28eb66067076be65507946c13ebd3",
+  "article_ids": [
+   "faabb0317bf28eb66067076be65507946c13ebd3"
+  ],
+  "lead_article_id": "faabb0317bf28eb66067076be65507946c13ebd3",
+  "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+  "source_name": "CoinDesk",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+  "headline": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "CoinDesk"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "crypto"
+  ],
+  "score": 0.806995,
+  "first_seen": "2026-12-03T06:46:21Z",
+  "last_updated": "2026-12-03T06:46:21Z",
   "pulse": [
    0,
    0,
@@ -6315,44 +8040,9 @@
    "social",
    "ai"
   ],
-  "score": 0.809489,
+  "score": 0.806785,
   "first_seen": "2026-12-02T18:00:51Z",
   "last_updated": "2026-12-02T23:52:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "faabb0317bf28eb66067076be65507946c13ebd3",
-  "article_ids": [
-   "faabb0317bf28eb66067076be65507946c13ebd3"
-  ],
-  "lead_article_id": "faabb0317bf28eb66067076be65507946c13ebd3",
-  "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-  "headline": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "crypto"
-  ],
-  "score": 0.807896,
-  "first_seen": "2026-12-03T06:46:21Z",
-  "last_updated": "2026-12-03T06:46:21Z",
   "pulse": [
    0,
    0,
@@ -6385,7 +8075,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.806613,
+  "score": 0.805715,
   "first_seen": "2026-12-03T06:44:42Z",
   "last_updated": "2026-12-03T09:33:45Z",
   "pulse": [
@@ -6419,7 +8109,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.802213,
+  "score": 0.801319,
   "first_seen": "2026-12-03T08:00:00Z",
   "last_updated": "2026-12-03T08:00:00Z",
   "pulse": [
@@ -6453,7 +8143,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.800605,
+  "score": 0.799713,
   "first_seen": "2026-12-03T06:36:56Z",
   "last_updated": "2026-12-03T06:36:56Z",
   "pulse": [
@@ -6488,7 +8178,7 @@
    "apple",
    "social"
   ],
-  "score": 0.790711,
+  "score": 0.78983,
   "first_seen": "2026-12-03T06:24:01Z",
   "last_updated": "2026-12-03T06:24:01Z",
   "pulse": [
@@ -6525,7 +8215,7 @@
    "policy",
    "security"
   ],
-  "score": 0.781359,
+  "score": 0.77875,
   "first_seen": "2026-12-02T19:04:04Z",
   "last_updated": "2026-12-03T02:05:42Z",
   "pulse": [
@@ -6559,7 +8249,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.779288,
+  "score": 0.77842,
   "first_seen": "2026-12-03T07:29:53Z",
   "last_updated": "2026-12-03T07:29:53Z",
   "pulse": [
@@ -6602,7 +8292,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.775779,
+  "score": 0.773188,
   "first_seen": "2026-12-01T15:45:00Z",
   "last_updated": "2026-12-03T00:34:57Z",
   "pulse": [
@@ -6636,7 +8326,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.773147,
+  "score": 0.772286,
   "first_seen": "2026-12-03T06:00:41Z",
   "last_updated": "2026-12-03T06:00:41Z",
   "pulse": [
@@ -6670,7 +8360,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.773073,
+  "score": 0.772211,
   "first_seen": "2026-12-03T06:00:35Z",
   "last_updated": "2026-12-03T06:00:35Z",
   "pulse": [
@@ -6702,9 +8392,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.772639,
+  "score": 0.771778,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-03T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fa8b4119afdc54db3bfd973c55379daffd787afc",
+  "article_ids": [
+   "fa8b4119afdc54db3bfd973c55379daffd787afc"
+  ],
+  "lead_article_id": "fa8b4119afdc54db3bfd973c55379daffd787afc",
+  "url": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam",
+  "source_name": "Light Reading",
+  "first_reported_by": "Light Reading",
+  "original_headline": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
+  "headline": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
+  "rewritten": false,
+  "description": "Viettel Telecom and FPT Telecom have both rolled out commercial Starlink satellite broadband services, marking a significant expansion of Starlink's presence in Vietnam.",
+  "outlets": [
+   "Light Reading"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "space"
+  ],
+  "score": 0.768084,
+  "first_seen": "2026-12-03T05:55:01Z",
+  "last_updated": "2026-12-03T05:55:01Z",
   "pulse": [
    0,
    0,
@@ -6739,43 +8463,9 @@
    "ai",
    "business"
   ],
-  "score": 0.770007,
+  "score": 0.767436,
   "first_seen": "2026-12-02T05:22:51Z",
   "last_updated": "2026-12-03T03:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fa8b4119afdc54db3bfd973c55379daffd787afc",
-  "article_ids": [
-   "fa8b4119afdc54db3bfd973c55379daffd787afc"
-  ],
-  "lead_article_id": "fa8b4119afdc54db3bfd973c55379daffd787afc",
-  "url": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam",
-  "source_name": "Light Reading",
-  "first_reported_by": "Light Reading",
-  "original_headline": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
-  "headline": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
-  "rewritten": false,
-  "description": "Viettel Telecom and FPT Telecom have both rolled out commercial Starlink satellite broadband services, marking a significant expansion of Starlink's presence in Vietnam.",
-  "outlets": [
-   "Light Reading"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "space"
-  ],
-  "score": 0.768941,
-  "first_seen": "2026-12-03T05:55:01Z",
-  "last_updated": "2026-12-03T05:55:01Z",
   "pulse": [
    0,
    0,
@@ -6809,7 +8499,7 @@
    "space",
    "science"
   ],
-  "score": 0.766368,
+  "score": 0.765514,
   "first_seen": "2026-12-03T07:12:31Z",
   "last_updated": "2026-12-03T07:56:43Z",
   "pulse": [
@@ -6843,7 +8533,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.765249,
+  "score": 0.764396,
   "first_seen": "2026-12-03T05:50:01Z",
   "last_updated": "2026-12-03T05:50:01Z",
   "pulse": [
@@ -6875,7 +8565,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.757189,
+  "score": 0.756345,
   "first_seen": "2026-12-03T07:00:00Z",
   "last_updated": "2026-12-03T07:00:00Z",
   "pulse": [
@@ -6917,7 +8607,7 @@
    "ai",
    "policy"
   ],
-  "score": 0.756721,
+  "score": 0.754194,
   "first_seen": "2026-12-02T10:41:48Z",
   "last_updated": "2026-12-02T21:12:38Z",
   "pulse": [
@@ -6951,7 +8641,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.746464,
+  "score": 0.745632,
   "first_seen": "2026-12-03T05:24:12Z",
   "last_updated": "2026-12-03T05:24:12Z",
   "pulse": [
@@ -6985,7 +8675,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.735704,
+  "score": 0.734884,
   "first_seen": "2026-12-03T06:30:06Z",
   "last_updated": "2026-12-03T06:30:06Z",
   "pulse": [
@@ -7019,7 +8709,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.729274,
+  "score": 0.728461,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-03T05:00:00Z",
   "pulse": [
@@ -7057,7 +8747,7 @@
    "chips",
    "cloud"
   ],
-  "score": 0.729259,
+  "score": 0.728446,
   "first_seen": "2026-12-02T09:25:23Z",
   "last_updated": "2026-12-03T05:57:15Z",
   "pulse": [
@@ -7091,7 +8781,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.715058,
+  "score": 0.714261,
   "first_seen": "2026-12-03T06:00:32Z",
   "last_updated": "2026-12-03T06:00:32Z",
   "pulse": [
@@ -7129,7 +8819,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.712958,
+  "score": 0.710578,
   "first_seen": "2026-12-02T19:33:33Z",
   "last_updated": "2026-12-02T21:54:21Z",
   "pulse": [
@@ -7163,7 +8853,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.707015,
+  "score": 0.706227,
   "first_seen": "2026-12-03T05:48:47Z",
   "last_updated": "2026-12-03T05:48:47Z",
   "pulse": [
@@ -7205,7 +8895,7 @@
    "cloud",
    "google"
   ],
-  "score": 0.706953,
+  "score": 0.704592,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-02T22:18:45Z",
   "pulse": [
@@ -7244,7 +8934,7 @@
    "ai",
    "space"
   ],
-  "score": 0.699514,
+  "score": 0.697178,
   "first_seen": "2026-12-01T16:10:18Z",
   "last_updated": "2026-12-03T02:10:36Z",
   "pulse": [
@@ -7278,7 +8968,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.694612,
+  "score": 0.693838,
   "first_seen": "2026-12-03T05:30:24Z",
   "last_updated": "2026-12-03T05:30:24Z",
   "pulse": [
@@ -7316,7 +9006,7 @@
    "ai",
    "business"
   ],
-  "score": 0.692408,
+  "score": 0.691637,
   "first_seen": "2026-12-03T04:06:07Z",
   "last_updated": "2026-12-03T07:50:29Z",
   "pulse": [
@@ -7354,7 +9044,7 @@
    "business",
    "policy"
   ],
-  "score": 0.691597,
+  "score": 0.689287,
   "first_seen": "2026-12-02T12:06:01Z",
   "last_updated": "2026-12-03T01:55:54Z",
   "pulse": [
@@ -7390,44 +9080,9 @@
    "chips",
    "business"
   ],
-  "score": 0.679727,
+  "score": 0.67897,
   "first_seen": "2026-12-03T03:46:55Z",
   "last_updated": "2026-12-03T06:43:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
-  "article_ids": [
-   "89c5d2b005a4a44c70d21cfe81d71008fa4190fc"
-  ],
-  "lead_article_id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
-  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-  "source_name": "Hugging Face",
-  "first_reported_by": "Hugging Face",
-  "original_headline": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "headline": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Hugging Face"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "score": 0.675564,
-  "first_seen": "2026-12-03T05:01:31Z",
-  "last_updated": "2026-12-03T05:01:31Z",
   "pulse": [
    0,
    0,
@@ -7460,7 +9115,7 @@
    "space",
    "science"
   ],
-  "score": 0.675228,
+  "score": 0.674476,
   "first_seen": "2026-12-03T05:01:00Z",
   "last_updated": "2026-12-03T05:01:00Z",
   "pulse": [
@@ -7497,7 +9152,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.663556,
+  "score": 0.662816,
   "first_seen": "2026-12-02T12:35:43Z",
   "last_updated": "2026-12-03T10:15:29Z",
   "pulse": [
@@ -7531,225 +9186,9 @@
   "topics": [
    "apple"
   ],
-  "score": 0.66102,
+  "score": 0.658812,
   "first_seen": "2026-12-03T04:04:36Z",
   "last_updated": "2026-12-03T04:04:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "80420cdc0be8da460e2b6565897ac1ad9cc5760d",
-  "article_ids": [
-   "80420cdc0be8da460e2b6565897ac1ad9cc5760d"
-  ],
-  "lead_article_id": "80420cdc0be8da460e2b6565897ac1ad9cc5760d",
-  "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "Zoho stops training developers because it doesn’t think they’ll get jobs",
-  "headline": "Zoho stops training developers because it doesn’t think they’ll get jobs",
-  "rewritten": false,
-  "description": "Company’s private training college to focus on medical instruments and chips instead",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.65967,
-  "first_seen": "2026-12-03T03:15:30Z",
-  "last_updated": "2026-12-03T03:15:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4f7d8c1f93f58170ede5c2266b102bd0f6b63a0f",
-  "article_ids": [
-   "4f7d8c1f93f58170ede5c2266b102bd0f6b63a0f"
-  ],
-  "lead_article_id": "4f7d8c1f93f58170ede5c2266b102bd0f6b63a0f",
-  "url": "https://www.digitimes.com/news/a20261203PD214/technology-apple-ibm-market-byd.html",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Commentary: Buffett's wins, misses in tech hold a lesson for the AI age",
-  "headline": "Commentary: Buffett's wins, misses in tech hold a lesson for the AI age",
-  "rewritten": false,
-  "description": "Throughout his life, Warren Buffett maintained a delicate distance from the technology industry.",
-  "outlets": [
-   "DigiTimes"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.658511,
-  "first_seen": "2026-12-03T04:03:17Z",
-  "last_updated": "2026-12-03T04:03:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "49d371c1cc52697499fdff8c55357eec1e0658be",
-  "article_ids": [
-   "bf1b106509b65216645bf1181386bd0935143bab",
-   "49d371c1cc52697499fdff8c55357eec1e0658be",
-   "808751681e051d35d42648b4416cd27446c2a041",
-   "7a0adfd50062894f54b3b667622409e0cdac6703"
-  ],
-  "lead_article_id": "bf1b106509b65216645bf1181386bd0935143bab",
-  "url": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate",
-  "source_name": "GamesIndustry.biz",
-  "first_reported_by": "GamesIndustry.biz",
-  "original_headline": "Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate",
-  "headline": "Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate",
-  "rewritten": false,
-  "description": "Dan Houser's Absurd Ventures is developing another open-world AAA game with South Korean developer Smilegate based on its Absurdaverse comedy IP.",
-  "outlets": [
-   "Eurogamer",
-   "GamesIndustry.biz",
-   "Kotaku",
-   "PC Gamer"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "gaming",
-   "business"
-  ],
-  "score": 0.655007,
-  "first_seen": "2026-12-02T14:00:00Z",
-  "last_updated": "2026-12-02T21:13:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3a5c23e904f62063b2982e3523b7cccae108b174",
-  "article_ids": [
-   "3a5c23e904f62063b2982e3523b7cccae108b174"
-  ],
-  "lead_article_id": "3a5c23e904f62063b2982e3523b7cccae108b174",
-  "url": "https://www.androidpolice.com/logitech-keys-to-go-2-tablet-productivity-upgrade-near-lowest-price",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "Logitech's Keys-To-Go 2 keyboard drops to $60",
-  "headline": "Logitech's Keys-To-Go 2 keyboard drops to $60",
-  "rewritten": false,
-  "description": "Close to its all-time low",
-  "outlets": [
-   "Android Police"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "score": 0.649539,
-  "first_seen": "2026-12-03T03:58:32Z",
-  "last_updated": "2026-12-03T03:58:32Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fed95370caa052f0d76f0751f69fb3e7fc8763f2",
-  "article_ids": [
-   "fed95370caa052f0d76f0751f69fb3e7fc8763f2",
-   "99149be8069abdcdd588cb8c5e793a154dff4542",
-   "95c4781f5a1d7d0b8f7101b34fe7a2197149216f"
-  ],
-  "lead_article_id": "fed95370caa052f0d76f0751f69fb3e7fc8763f2",
-  "url": "https://www.digitaltrends.com/cars/mercedes-benz-and-meta-are-teaming-up-so-calls-and-gps-directions-dont-interrupt-your-road-trip-playlist",
-  "source_name": "Digital Trends",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "Mercedes-Benz and Meta are teaming up so calls and GPS directions don’t interrupt your road trip playlist",
-  "headline": "Mercedes-Benz and Meta are teaming up so calls and GPS directions don’t interrupt your road trip playlist",
-  "rewritten": false,
-  "description": "Mercedes drivers will soon take calls and directions through Meta AI glasses while the music keeps playing in the cabin.",
-  "outlets": [
-   "Android Authority",
-   "Digital Trends",
-   "InsideEVs"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "social"
-  ],
-  "score": 0.643847,
-  "first_seen": "2026-12-02T08:30:43Z",
-  "last_updated": "2026-12-02T23:37:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "819eaeca312daa1323b296ec3d2bf809015ff215",
-  "article_ids": [
-   "819eaeca312daa1323b296ec3d2bf809015ff215",
-   "1a782db6336333b7e2f576d0d76bd7080f39f810"
-  ],
-  "lead_article_id": "819eaeca312daa1323b296ec3d2bf809015ff215",
-  "url": "https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028",
-  "source_name": "CNET",
-  "first_reported_by": "CNET",
-  "original_headline": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
-  "headline": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
-  "rewritten": false,
-  "description": "Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.",
-  "outlets": [
-   "CNET",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "cloud"
-  ],
-  "score": 0.640681,
-  "first_seen": "2026-12-02T23:01:42Z",
-  "last_updated": "2026-12-02T23:49:08Z",
   "pulse": [
    0,
    0,
