@@ -2,8 +2,8 @@ name: update
 
 on:
   schedule:
-    # every 2 hours for now (owner, 2026-12-03); minute 7 avoids the busy top of the hour
-    - cron: "7 */2 * * *"
+    # every 2 hours for now (owner, 2026-12-03); minute 13 avoids the busy top of the hour
+    - cron: "13 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
