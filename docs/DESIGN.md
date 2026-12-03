@@ -14,7 +14,14 @@ Reference files: `design/mockup-2.html` (the approved page, responsive), `design
 ## Page
 - Dark theme: ink #0d0e11, panels #14161b/#1b1e25, rules #262a33, paper text #efe9dd,
   accents hot #ff6a3d, amber #ffb347, cool #6fd3c1, violet #b9a8ff.
-- Fonts: Fraunces (headlines), Inter (body), JetBrains Mono (meta/numbers), Space Grotesk (logo).
+- Fonts (refreshed 2026-12-03; owner's son found Fraunces old-fashioned and the wide mono letter-spacing odd):
+  **Bricolage Grotesque** (headlines, big numbers, section labels; tight tracking -.016 to -.05em),
+  **Geist** (body, meta, chips, rail headlines), **Geist Mono** (only tiny numbers: ticker times, chart axis),
+  Space Grotesk (logo only). No wide-tracked uppercase mono labels: section labels are sentence case
+  with a small orange diamond. Old serif look is in `design/mockup-2.*` for reference only.
+- Character touches: faint film grain over the page (`--grain`), warm glow in the lead card's corner,
+  ranks 02–03 in an amber→orange gradient (others grey), round heat dots and pill chips, pulse-chart bars
+  rise once on load (none with reduced motion).
 - LIVE strip: the 8 newest headlines scroll slowly right-to-left (~35 px/s, 16s per item, rendered twice
   for a seamless loop); hovering/focusing ANYWHERE on the strip pauses it; static with prefers-reduced-motion.
 - The word LIVE has no dot; a soft, slightly tilted (110deg) light sweeps across its letters left-to-right

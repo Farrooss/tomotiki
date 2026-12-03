@@ -14,7 +14,7 @@
 
 {% macro row(s, rank) %}
 <article class="row">
-  <div class="num" aria-hidden="true">{{ '%02d' % rank }}</div>
+  <div class="num{% if rank <= 3 %} top{% endif %}" aria-hidden="true">{{ '%02d' % rank }}</div>
   <div>
     <div class="meta">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>· {{ ts(s.first_seen, 'ago') }}{% if s.topics %} <a class="chip {{ topic_class(s.topics[0]) }}" href="{{ root }}{{ topic_page(s.topics[0]) }}">{{ topic_label(s.topics[0]) }}</a>{% endif %}</div>
     <h2><a href="{{ s.url }}">{{ s.headline }}</a></h2>
@@ -39,7 +39,7 @@
     {% set bars = pulse_bars(s.pulse) %}
     {% if bars %}
     <div class="spark" role="img" aria-label="Articles per 15 minutes over the last 2 hours: {{ s.pulse | join(', ') }}">
-      {% for h in bars %}<i style="height:{{ h }}%"></i>{% endfor %}
+      {% for h in bars %}<i style="height:{{ h }}%;--i:{{ loop.index0 }}"></i>{% endfor %}
     </div>
     <div class="axis" aria-hidden="true"><span>-2h</span><span>-1h</span><span>now</span></div>
     {% endif %}

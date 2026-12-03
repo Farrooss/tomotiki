@@ -22,7 +22,7 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 <link rel="icon" href="{{ root }}favicon.svg?v={{ asset_v['favicon.svg'] }}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="tomotiki" href="{{ root }}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500;1,9..144,700&family=Space+Grotesk:wght@700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}style.css?v={{ asset_v['style.css'] }}">
 </head>
 <body>
@@ -50,7 +50,7 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
     <div class="brand">
       <a href="{{ root }}" class="word logo" aria-label="tomotiki, home"><span aria-hidden="true"><span class="lt">t</span>omot<span class="li hot pulse">ı</span>k<span class="li amb">ı</span></span></a>
     </div>
-    <p class="tag">Tech news with a pulse.<br>What’s hot rises to the top. What’s not fades away.</p>
+    <p class="tag"><em>Tech news with a pulse.</em><br>What’s hot rises to the top. What’s not fades away.</p>
     <div class="stats">
       <div><b>{{ stats.sources | thousands }}</b>{{ plural(stats.sources, 'source') }}</div>
       <div><b>{{ stats.today | thousands }}</b>articles today</div>
