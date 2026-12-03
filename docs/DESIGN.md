@@ -36,6 +36,15 @@ Reference files: `design/mockup-2.html` (the approved page, responsive), `design
   `[data-theme="light"]`). Never hard-code a colour in a rule; add a variable to both palettes.
 - Known gap: on phones the toggle sits at the end of the horizontally scrolling nav.
 
+## Density (text size and spacing)
+- A `− <level> +` control sits before the theme toggle and steps **Compact ← Comfortable → Big**.
+  Comfortable is the default (the approved look, no attribute). Saved in `localStorage` ("density"),
+  applied as `data-density` on `<html>` by the same pre-paint `<head>` script (no flash).
+- Compact: smaller type, tighter rows, row descriptions clamped to 1 line (lead: 3). Big: larger type, more air.
+  Same fonts and colours in every level. Rules are the `:root[data-density=…]` blocks in `style.css`,
+  with phone-specific values inside the 760px media query.
+- On phones it shares the nav's known gap (owner accepted 2026-12-03).
+
 ## Headline rules
 - Rewrite only clickbait (teasers, vague "this", "you won't believe", withheld subject).
 - Rewrites must be MORE specific: name people, companies, products, numbers. 1–2 lines max.

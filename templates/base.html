@@ -10,7 +10,8 @@
 <meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
 <script>/* apply a saved theme before first paint (no flash); default = follow the system */
-try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;
+ var d=localStorage.getItem("density");if(d==="compact"||d==="big")document.documentElement.dataset.density=d}catch(e){}</script>
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="{{ base_url }}{{ page }}">
 <meta property="og:type" content="website">
@@ -64,6 +65,7 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
     <a href="{{ root }}{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
     {% endfor %}
     <span class="sp"></span><a href="{{ root }}feed.xml">RSS</a>
+    <div class="density" role="group" aria-label="Text size and spacing" hidden><button type="button" data-step="-1" aria-label="More compact">&minus;</button><span class="dl" aria-live="polite">Comfortable</span><button type="button" data-step="1" aria-label="Bigger">+</button></div>
     <button class="theme" type="button" data-mode="auto" aria-label="Colour theme: automatic (follows your system). Click to change." hidden><span class="ti" aria-hidden="true"></span><span class="tl">Auto</span></button>
   </nav>
 
@@ -90,6 +92,25 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
     if (m === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = m;
     try { if (m === 'auto') localStorage.removeItem('theme'); else localStorage.setItem('theme', m); } catch (e) {}
     show(m);
+  });
+})();
+</script>
+<script>
+(function(){ /* density: compact <- comfortable (default) -> big, remembered per browser */
+  var g = document.querySelector('.density'); if (!g) return;
+  var order = ['compact', 'comfortable', 'big'], names = {compact: 'Compact', comfortable: 'Comfortable', big: 'Big'};
+  var root = document.documentElement, btns = g.querySelectorAll('button');
+  function current(){ return root.dataset.density || 'comfortable'; }
+  function show(){ var i = order.indexOf(current());
+    g.querySelector('.dl').textContent = names[order[i]];
+    btns[0].disabled = i === 0; btns[1].disabled = i === order.length - 1; }
+  g.hidden = false; show();
+  g.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if (!b || b.disabled) return;
+    var m = order[Math.max(0, Math.min(order.length - 1, order.indexOf(current()) + (+b.dataset.step)))];
+    if (m === 'comfortable') delete root.dataset.density; else root.dataset.density = m;
+    try { if (m === 'comfortable') localStorage.removeItem('density'); else localStorage.setItem('density', m); } catch (e) {}
+    show();
   });
 })();
 </script>

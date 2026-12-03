@@ -60,6 +60,11 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (density option)
+- Added a Compact / Comfortable / Big control (− / + next to the theme toggle), remembered per browser.
+  Owner approved from screenshots; phone placement at the end of the scrolling nav accepted. 94 tests pass.
+- Earlier the same day a font refresh (Bricolage Grotesque + Geist) was tried and reverted at the owner's
+  request: the Fraunces/Inter/JetBrains Mono look stays.
 ### 2026-12-03 (scheduled runs never fired)
 - GitHub never fired the `schedule` trigger (0 scheduled runs in the repo's first ~13 h; every run was a
   push). Config was fine; GitHub is slow to register cron on brand-new repos. Ran `update` by hand and moved

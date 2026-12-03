@@ -248,3 +248,64 @@ h1,h2,.ev a{overflow-wrap:break-word}
   background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
 .theme[data-mode="light"] .ti{background:none}
 .theme[data-mode="dark"] .ti{background:currentColor}
+
+/* density control (compact / comfortable / big) — sits beside the theme toggle */
+.density{display:inline-flex;align-items:center;border:1px solid var(--rule);border-radius:999px;margin-right:6px;flex:none}
+.density button{font:500 16px/1 var(--sans);color:var(--soft);background:none;border:0;width:32px;height:32px;border-radius:999px;cursor:pointer}
+.density button:hover:not(:disabled){color:var(--paper);background:var(--tint2)}
+.density button:disabled{opacity:.35;cursor:default}
+.density button:focus-visible{outline:2px solid var(--hot);outline-offset:1px}
+.density .dl{font:500 12px/1 var(--mono);color:var(--mute);min-width:84px;text-align:center}
+
+/* compact: smaller type, tighter rows, descriptions clipped to a couple of lines */
+:root[data-density="compact"] body{font-size:14px;line-height:1.5}
+:root[data-density="compact"] .label{margin-bottom:12px}
+:root[data-density="compact"] .label.gap{margin-top:22px}
+:root[data-density="compact"] main{padding-top:24px}
+:root[data-density="compact"] .lead{padding:20px;gap:26px;grid-template-columns:1fr 290px}
+:root[data-density="compact"] .lead h1{font-size:30px;margin-bottom:10px}
+:root[data-density="compact"] .lead p{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+:root[data-density="compact"] .src{margin-top:12px}
+:root[data-density="compact"] .big{font-size:44px}
+:root[data-density="compact"] .big small{margin-top:4px}
+:root[data-density="compact"] .outlets{padding-top:10px}
+:root[data-density="compact"] .spark{margin:12px 0 8px;min-height:56px;max-height:72px}
+:root[data-density="compact"] .row{grid-template-columns:44px 1fr 96px;gap:14px;padding:13px 0}
+:root[data-density="compact"] .num{font-size:28px}
+:root[data-density="compact"] .row h2{font-size:18.5px;margin:4px 0 3px}
+:root[data-density="compact"] .row p{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+:root[data-density="compact"] .orig{margin-bottom:4px;font-size:11.5px}
+:root[data-density="compact"] .heat{padding-top:4px}
+:root[data-density="compact"] .heat .n{font-size:17px}
+:root[data-density="compact"] .dots{margin-top:6px}
+:root[data-density="compact"] .dots i{width:7px;height:7px}
+:root[data-density="compact"] .card{padding:16px;margin-bottom:16px}
+:root[data-density="compact"] .ev{padding-bottom:11px}
+:root[data-density="compact"] .ev a{font-size:13.5px}
+
+/* big: larger type and more air */
+:root[data-density="big"] body{font-size:17px;line-height:1.6}
+:root[data-density="big"] .lead h1{font-size:48px}
+:root[data-density="big"] .lead p{font-size:19px}
+:root[data-density="big"] .row{padding:30px 0;grid-template-columns:72px 1fr 140px}
+:root[data-density="big"] .num{font-size:54px}
+:root[data-density="big"] .row h2{font-size:29px}
+:root[data-density="big"] .row p{font-size:17.5px}
+:root[data-density="big"] .meta{font-size:13px}
+:root[data-density="big"] .ev a{font-size:16.5px}
+
+/* phones: keep the steps, but scaled from the phone sizes */
+@media (max-width:760px){
+  :root[data-density="compact"] .lead{grid-template-columns:1fr;padding:16px;gap:14px}
+  :root[data-density="compact"] .lead h1{font-size:24px}
+  :root[data-density="compact"] .big{font-size:36px}
+  :root[data-density="compact"] .spark{height:48px;min-height:0;max-height:none;margin:0}
+  :root[data-density="compact"] .row{grid-template-columns:28px 1fr;gap:8px;padding:12px 0}
+  :root[data-density="compact"] .num{font-size:20px}
+  :root[data-density="compact"] .row h2{font-size:17px}
+  :root[data-density="big"] .lead h1{font-size:34px}
+  :root[data-density="big"] .row{grid-template-columns:38px 1fr;gap:10px;padding:24px 0}
+  :root[data-density="big"] .num{font-size:28px}
+  :root[data-density="big"] .row h2{font-size:24px}
+  :root[data-density="big"] .row p{font-size:17px}
+}
