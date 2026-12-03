@@ -52,7 +52,7 @@
    "security",
    "ai"
   ],
-  "score": 15.776033,
+  "score": 15.724597,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-03T14:47:08Z",
   "pulse": [
@@ -60,8 +60,8 @@
    1,
    0,
    0,
-   0,
    1,
+   0,
    0,
    1
   ]
@@ -111,7 +111,7 @@
    "security",
    "ai"
   ],
-  "score": 8.754042,
+  "score": 8.725499,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-03T14:48:08Z",
   "pulse": [
@@ -178,7 +178,7 @@
    "security",
    "ai"
   ],
-  "score": 8.449196,
+  "score": 8.421648,
   "first_seen": "2026-12-01T23:08:41Z",
   "last_updated": "2026-12-03T11:06:56Z",
   "pulse": [
@@ -240,11 +240,11 @@
    "policy",
    "business"
   ],
-  "score": 8.141337,
+  "score": 8.114793,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-03T13:00:33Z",
   "pulse": [
-   2,
+   1,
    0,
    0,
    0,
@@ -303,7 +303,7 @@
    "chips",
    "policy"
   ],
-  "score": 7.864922,
+  "score": 7.839279,
   "first_seen": "2026-12-01T19:01:00Z",
   "last_updated": "2026-12-03T11:37:02Z",
   "pulse": [
@@ -354,7 +354,7 @@
    "crypto",
    "security"
   ],
-  "score": 6.519302,
+  "score": 6.498046,
   "first_seen": "2026-12-03T05:45:09Z",
   "last_updated": "2026-12-03T14:48:40Z",
   "pulse": [
@@ -401,7 +401,7 @@
    "security",
    "policy"
   ],
-  "score": 6.18668,
+  "score": 6.166508,
   "first_seen": "2026-12-03T00:52:38Z",
   "last_updated": "2026-12-03T14:44:00Z",
   "pulse": [
@@ -461,7 +461,7 @@
    "ai",
    "google"
   ],
-  "score": 5.594436,
+  "score": 5.576196,
   "first_seen": "2026-12-02T17:00:00Z",
   "last_updated": "2026-12-03T13:01:25Z",
   "pulse": [
@@ -504,7 +504,7 @@
    "ai",
    "science"
   ],
-  "score": 5.483713,
+  "score": 5.465834,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:50:23Z",
   "pulse": [
@@ -513,8 +513,53 @@
    0,
    0,
    3,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "87839112c49c63f1adeb0cb44d721c622281dad4",
+  "article_ids": [
+   "87839112c49c63f1adeb0cb44d721c622281dad4",
+   "7e576495a268e4c28c4ce07bfe63f9ea82e7df05",
+   "99d3daa6b232643ffe51b2da891b1095f8c4b2ae",
+   "1c0816994f4236510c6c505163e19f0d1a669e73",
+   "712bb135dbc974802e907660c6e5d2d891b45168",
+   "d9389e3eec061efd5659a706148fc342d7de709f",
+   "7060096c6528fb888f09bb481910dc484170e9b3"
+  ],
+  "lead_article_id": "87839112c49c63f1adeb0cb44d721c622281dad4",
+  "url": "https://www.androidpolice.com/samsung-galaxy-s27-might-miss-out-on-ultra-bold-new-feature",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "Samsung's Galaxy S27 might miss out on the Ultra's bold new feature",
+  "headline": "Samsung's Galaxy S27 might miss out on the Ultra's bold new feature",
+  "rewritten": false,
+  "description": "A special shade may be reserved for the S27 Ultra",
+  "outlets": [
+   "9to5Google",
+   "Android Authority",
+   "Android Central",
+   "Android Police",
+   "Digital Trends",
+   "GSMArena"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "mobile"
+  ],
+  "score": 5.234434,
+  "first_seen": "2026-12-03T07:16:45Z",
+  "last_updated": "2026-12-03T14:55:00Z",
+  "pulse": [
+   1,
    0,
    1,
+   1,
+   0,
+   0,
+   0,
    1
   ]
  },
@@ -557,7 +602,7 @@
    "apple",
    "mobile"
   ],
-  "score": 5.217822,
+  "score": 5.200809,
   "first_seen": "2026-12-02T20:23:59Z",
   "last_updated": "2026-12-03T14:41:02Z",
   "pulse": [
@@ -567,8 +612,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -600,7 +645,7 @@
   "topics": [
    "ev"
   ],
-  "score": 5.006003,
+  "score": 4.989681,
   "first_seen": "2026-12-03T08:38:57Z",
   "last_updated": "2026-12-03T14:09:00Z",
   "pulse": [
@@ -608,8 +653,8 @@
    0,
    0,
    0,
-   4,
-   1,
+   5,
+   0,
    0,
    0
   ]
@@ -643,7 +688,7 @@
    "apple",
    "mobile"
   ],
-  "score": 4.867243,
+  "score": 4.851374,
   "first_seen": "2026-12-03T13:59:23Z",
   "last_updated": "2026-12-03T14:49:06Z",
   "pulse": [
@@ -655,49 +700,6 @@
    0,
    0,
    1
-  ]
- },
- {
-  "id": "87839112c49c63f1adeb0cb44d721c622281dad4",
-  "article_ids": [
-   "87839112c49c63f1adeb0cb44d721c622281dad4",
-   "7e576495a268e4c28c4ce07bfe63f9ea82e7df05",
-   "99d3daa6b232643ffe51b2da891b1095f8c4b2ae",
-   "1c0816994f4236510c6c505163e19f0d1a669e73",
-   "712bb135dbc974802e907660c6e5d2d891b45168",
-   "d9389e3eec061efd5659a706148fc342d7de709f"
-  ],
-  "lead_article_id": "87839112c49c63f1adeb0cb44d721c622281dad4",
-  "url": "https://www.androidpolice.com/samsung-galaxy-s27-might-miss-out-on-ultra-bold-new-feature",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "Samsung's Galaxy S27 might miss out on the Ultra's bold new feature",
-  "headline": "Samsung's Galaxy S27 might miss out on the Ultra's bold new feature",
-  "rewritten": false,
-  "description": "A special shade may be reserved for the S27 Ultra",
-  "outlets": [
-   "Android Authority",
-   "Android Central",
-   "Android Police",
-   "Digital Trends",
-   "GSMArena"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "mobile"
-  ],
-  "score": 4.249901,
-  "first_seen": "2026-12-03T07:16:45Z",
-  "last_updated": "2026-12-03T13:53:08Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   2,
-   0,
-   0,
-   0,
-   0
   ]
  },
  {
@@ -726,7 +728,7 @@
   "topics": [
    "social"
   ],
-  "score": 4.228182,
+  "score": 4.214397,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:23Z",
   "pulse": [
@@ -777,7 +779,7 @@
    "social",
    "ai"
   ],
-  "score": 3.756553,
+  "score": 3.744305,
   "first_seen": "2026-12-02T16:00:00Z",
   "last_updated": "2026-12-03T11:00:00Z",
   "pulse": [
@@ -817,7 +819,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 3.639598,
+  "score": 3.627732,
   "first_seen": "2026-12-03T09:32:20Z",
   "last_updated": "2026-12-03T14:00:16Z",
   "pulse": [
@@ -826,6 +828,47 @@
    0,
    0,
    1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8e7afe5f363652cb4350d40a257364f950ea3c76",
+  "article_ids": [
+   "8e7afe5f363652cb4350d40a257364f950ea3c76",
+   "0febee9f780ed0d763b2aea377503a8dbc836162",
+   "1f940296011454537f5fd36ac7fe35e2d251b83e",
+   "26faac5e91769c7266b7263228be50a844bd4621"
+  ],
+  "lead_article_id": "0febee9f780ed0d763b2aea377503a8dbc836162",
+  "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority",
+  "source_name": "Engadget",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Motorola Signature 27 review: Technical superiority",
+  "headline": "Motorola Signature 27 review: Technical superiority",
+  "rewritten": false,
+  "description": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.",
+  "outlets": [
+   "Engadget",
+   "Wired",
+   "9to5Google",
+   "Digital Trends"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "mobile",
+   "apple"
+  ],
+  "score": 3.34733,
+  "first_seen": "2026-12-02T12:55:53Z",
+  "last_updated": "2026-12-03T14:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   3,
    0,
    0,
    0
@@ -875,7 +918,7 @@
    "chips",
    "security"
   ],
-  "score": 3.367586,
+  "score": 3.334754,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-03T06:43:27Z",
   "pulse": [
@@ -884,47 +927,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8e7afe5f363652cb4350d40a257364f950ea3c76",
-  "article_ids": [
-   "8e7afe5f363652cb4350d40a257364f950ea3c76",
-   "0febee9f780ed0d763b2aea377503a8dbc836162",
-   "1f940296011454537f5fd36ac7fe35e2d251b83e",
-   "26faac5e91769c7266b7263228be50a844bd4621"
-  ],
-  "lead_article_id": "0febee9f780ed0d763b2aea377503a8dbc836162",
-  "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority",
-  "source_name": "Engadget",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "Motorola Signature 27 review: Technical superiority",
-  "headline": "Motorola Signature 27 review: Technical superiority",
-  "rewritten": false,
-  "description": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.",
-  "outlets": [
-   "Engadget",
-   "Wired",
-   "9to5Google",
-   "Digital Trends"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "mobile",
-   "apple"
-  ],
-  "score": 3.358279,
-  "first_seen": "2026-12-02T12:55:53Z",
-  "last_updated": "2026-12-03T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   3,
    0,
    0,
    0
@@ -958,7 +960,7 @@
   "topics": [
    "business"
   ],
-  "score": 3.210522,
+  "score": 3.200054,
   "first_seen": "2026-12-02T19:33:33Z",
   "last_updated": "2026-12-03T14:50:20Z",
   "pulse": [
@@ -998,7 +1000,7 @@
    "policy",
    "ai"
   ],
-  "score": 3.15588,
+  "score": 3.145591,
   "first_seen": "2026-12-03T12:19:00Z",
   "last_updated": "2026-12-03T13:01:02Z",
   "pulse": [
@@ -1047,66 +1049,9 @@
    "business",
    "gaming"
   ],
-  "score": 3.125174,
+  "score": 3.094705,
   "first_seen": "2026-12-02T17:29:32Z",
   "last_updated": "2026-12-03T08:46:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "472e764eb88a464dfe06092658e962e337314572",
-  "article_ids": [
-   "472e764eb88a464dfe06092658e962e337314572",
-   "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
-   "6236d7393d74b511cd29ed73693f338fa7cfd933",
-   "61409e223940b57cdf37a3346d43a4d3d8108b75",
-   "bf55831474d78237ad18a5b1cff81d0621a6eb60",
-   "943ab3d436231c1cce2843bd1f8a90e1819d6d77",
-   "d1f9da54cc8ccd5c2f755a07530a5d12c5647144",
-   "d2712df8c5ba69dac0cf6287cb37d4047e8913a5",
-   "7c07962c4540e23a9a610c1cc6a3d5ba4b9a536e",
-   "eb8767092eadfb36cc3837f0c2d84b39f104e8f9",
-   "cac0c164fdc45af637afc58fcc4c3923d4e7c4d5",
-   "ecc1df899116e3cc1dbaa683de2a3db80ce17855",
-   "9d9bbffc0e2d1ffeef97a20e87038b7feeb477ee"
-  ],
-  "lead_article_id": "bf55831474d78237ad18a5b1cff81d0621a6eb60",
-  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-  "source_name": "TechCrunch",
-  "first_reported_by": "OpenAI",
-  "original_headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
-  "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
-  "rewritten": false,
-  "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-  "outlets": [
-   "TechCrunch",
-   "9to5Google",
-   "9to5Mac",
-   "Android Authority",
-   "Digital Trends",
-   "GSMArena",
-   "MacRumors",
-   "Neowin",
-   "OpenAI",
-   "TechRadar",
-   "The Decoder",
-   "The New Stack"
-  ],
-  "outlet_count": 12,
-  "topics": [
-   "ai"
-  ],
-  "score": 3.109457,
-  "first_seen": "2026-12-02T00:00:00Z",
-  "last_updated": "2026-12-03T07:54:50Z",
   "pulse": [
    0,
    0,
@@ -1164,9 +1109,66 @@
   "topics": [
    "google"
   ],
-  "score": 3.093734,
+  "score": 3.083647,
   "first_seen": "2026-12-02T12:16:35Z",
   "last_updated": "2026-12-03T11:18:03Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "472e764eb88a464dfe06092658e962e337314572",
+  "article_ids": [
+   "472e764eb88a464dfe06092658e962e337314572",
+   "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
+   "6236d7393d74b511cd29ed73693f338fa7cfd933",
+   "61409e223940b57cdf37a3346d43a4d3d8108b75",
+   "bf55831474d78237ad18a5b1cff81d0621a6eb60",
+   "943ab3d436231c1cce2843bd1f8a90e1819d6d77",
+   "d1f9da54cc8ccd5c2f755a07530a5d12c5647144",
+   "d2712df8c5ba69dac0cf6287cb37d4047e8913a5",
+   "7c07962c4540e23a9a610c1cc6a3d5ba4b9a536e",
+   "eb8767092eadfb36cc3837f0c2d84b39f104e8f9",
+   "cac0c164fdc45af637afc58fcc4c3923d4e7c4d5",
+   "ecc1df899116e3cc1dbaa683de2a3db80ce17855",
+   "9d9bbffc0e2d1ffeef97a20e87038b7feeb477ee"
+  ],
+  "lead_article_id": "bf55831474d78237ad18a5b1cff81d0621a6eb60",
+  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+  "source_name": "TechCrunch",
+  "first_reported_by": "OpenAI",
+  "original_headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "rewritten": false,
+  "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+  "outlets": [
+   "TechCrunch",
+   "9to5Google",
+   "9to5Mac",
+   "Android Authority",
+   "Digital Trends",
+   "GSMArena",
+   "MacRumors",
+   "Neowin",
+   "OpenAI",
+   "TechRadar",
+   "The Decoder",
+   "The New Stack"
+  ],
+  "outlet_count": 12,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.079142,
+  "first_seen": "2026-12-02T00:00:00Z",
+  "last_updated": "2026-12-03T07:54:50Z",
   "pulse": [
    0,
    0,
@@ -1205,7 +1207,7 @@
    "mobile",
    "google"
   ],
-  "score": 3.026123,
+  "score": 3.016256,
   "first_seen": "2026-12-03T08:00:00Z",
   "last_updated": "2026-12-03T13:37:02Z",
   "pulse": [
@@ -1249,7 +1251,7 @@
    "ai",
    "cloud"
   ],
-  "score": 2.794317,
+  "score": 2.785206,
   "first_seen": "2026-12-02T19:06:33Z",
   "last_updated": "2026-12-03T12:38:57Z",
   "pulse": [
@@ -1291,7 +1293,7 @@
    "business",
    "ai"
   ],
-  "score": 2.78358,
+  "score": 2.774505,
   "first_seen": "2026-12-03T05:00:14Z",
   "last_updated": "2026-12-03T09:29:48Z",
   "pulse": [
@@ -1332,7 +1334,7 @@
    "ai",
    "space"
   ],
-  "score": 2.757152,
+  "score": 2.748162,
   "first_seen": "2026-12-03T06:50:01Z",
   "last_updated": "2026-12-03T10:05:14Z",
   "pulse": [
@@ -1371,7 +1373,7 @@
    "apple",
    "mobile"
   ],
-  "score": 2.74849,
+  "score": 2.739529,
   "first_seen": "2026-12-03T11:54:16Z",
   "last_updated": "2026-12-03T14:37:16Z",
   "pulse": [
@@ -1409,7 +1411,7 @@
   "topics": [
    "apple"
   ],
-  "score": 2.733711,
+  "score": 2.724798,
   "first_seen": "2026-12-03T12:19:03Z",
   "last_updated": "2026-12-03T14:07:22Z",
   "pulse": [
@@ -1449,7 +1451,7 @@
    "cloud",
    "ai"
   ],
-  "score": 2.712928,
+  "score": 2.704082,
   "first_seen": "2026-12-03T12:13:29Z",
   "last_updated": "2026-12-03T14:21:39Z",
   "pulse": [
@@ -1493,7 +1495,7 @@
    "security",
    "business"
   ],
-  "score": 2.706603,
+  "score": 2.697779,
   "first_seen": "2026-12-02T18:30:00Z",
   "last_updated": "2026-12-03T12:01:49Z",
   "pulse": [
@@ -1538,7 +1540,7 @@
    "open-source",
    "gaming"
   ],
-  "score": 2.462133,
+  "score": 2.454105,
   "first_seen": "2026-12-02T15:22:20Z",
   "last_updated": "2026-12-03T11:30:00Z",
   "pulse": [
@@ -1548,6 +1550,48 @@
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6f912070974a4dbc8994d44e0b80a4b1e8266bf1",
+  "article_ids": [
+   "38c5918d211bd837790ee9127e9736d45ce95600",
+   "5ecab7d6b805d16eaa843511113bc06a20ab3c71",
+   "6f912070974a4dbc8994d44e0b80a4b1e8266bf1",
+   "40cc796b013e724a90cf195517f461aad091c367"
+  ],
+  "lead_article_id": "40cc796b013e724a90cf195517f461aad091c367",
+  "url": "https://www.cnet.com/tech/services-and-software/amazon-ai-open-weight-ergo",
+  "source_name": "CNET",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
+  "headline": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
+  "rewritten": false,
+  "description": "Ergo was built to run enterprise agents or assist in software development.",
+  "outlets": [
+   "CNET",
+   "CoinDesk",
+   "Decrypt",
+   "The New Stack"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "google",
+   "open-source"
+  ],
+  "score": 2.412816,
+  "first_seen": "2026-12-02T11:22:38Z",
+  "last_updated": "2026-12-03T14:14:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
    0,
    0
   ]
@@ -1577,7 +1621,7 @@
    "chips",
    "policy"
   ],
-  "score": 2.384766,
+  "score": 2.376991,
   "first_seen": "2026-12-03T02:29:19Z",
   "last_updated": "2026-12-03T14:30:00Z",
   "pulse": [
@@ -1613,7 +1657,7 @@
   "topics": [
    "ai"
   ],
-  "score": 2.327794,
+  "score": 2.320205,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:15Z",
   "pulse": [
@@ -1653,7 +1697,7 @@
    "business",
    "crypto"
   ],
-  "score": 2.320508,
+  "score": 2.312942,
   "first_seen": "2026-12-03T05:14:43Z",
   "last_updated": "2026-12-03T14:23:01Z",
   "pulse": [
@@ -1691,7 +1735,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.291853,
+  "score": 2.28438,
   "first_seen": "2026-12-03T07:05:31Z",
   "last_updated": "2026-12-03T12:12:47Z",
   "pulse": [
@@ -1731,7 +1775,7 @@
    "security",
    "apple"
   ],
-  "score": 2.242202,
+  "score": 2.234892,
   "first_seen": "2026-12-03T09:00:00Z",
   "last_updated": "2026-12-03T11:00:00Z",
   "pulse": [
@@ -1771,7 +1815,7 @@
    "apple",
    "mobile"
   ],
-  "score": 2.239514,
+  "score": 2.232212,
   "first_seen": "2026-12-02T23:24:14Z",
   "last_updated": "2026-12-03T13:42:01Z",
   "pulse": [
@@ -1815,7 +1859,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.238033,
+  "score": 2.230736,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-03T10:08:18Z",
   "pulse": [
@@ -1859,7 +1903,7 @@
    "ai",
    "policy"
   ],
-  "score": 2.227959,
+  "score": 2.220695,
   "first_seen": "2026-12-02T10:41:48Z",
   "last_updated": "2026-12-03T12:31:57Z",
   "pulse": [
@@ -1897,7 +1941,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 2.170042,
+  "score": 2.162967,
   "first_seen": "2026-12-03T00:02:01Z",
   "last_updated": "2026-12-03T13:16:00Z",
   "pulse": [
@@ -1939,7 +1983,7 @@
    "security",
    "cloud"
   ],
-  "score": 2.168985,
+  "score": 2.161913,
   "first_seen": "2026-12-02T20:36:04Z",
   "last_updated": "2026-12-03T10:42:54Z",
   "pulse": [
@@ -1979,7 +2023,7 @@
    "chips",
    "security"
   ],
-  "score": 2.161366,
+  "score": 2.154319,
   "first_seen": "2026-12-02T08:01:58Z",
   "last_updated": "2026-12-03T12:58:00Z",
   "pulse": [
@@ -2021,7 +2065,7 @@
    "gaming",
    "social"
   ],
-  "score": 2.104191,
+  "score": 2.09733,
   "first_seen": "2026-12-02T20:20:53Z",
   "last_updated": "2026-12-03T11:47:00Z",
   "pulse": [
@@ -2059,7 +2103,7 @@
    "mobile",
    "gaming"
   ],
-  "score": 2.102347,
+  "score": 2.095493,
   "first_seen": "2026-12-03T14:30:00Z",
   "last_updated": "2026-12-03T14:30:00Z",
   "pulse": [
@@ -2101,7 +2145,7 @@
    "space",
    "ev"
   ],
-  "score": 2.092073,
+  "score": 2.085252,
   "first_seen": "2026-12-02T14:00:47Z",
   "last_updated": "2026-12-03T11:15:35Z",
   "pulse": [
@@ -2143,7 +2187,7 @@
    "business",
    "gaming"
   ],
-  "score": 2.072802,
+  "score": 2.066044,
   "first_seen": "2026-12-02T22:55:59Z",
   "last_updated": "2026-12-03T14:27:07Z",
   "pulse": [
@@ -2185,7 +2229,7 @@
    "business",
    "security"
   ],
-  "score": 2.067726,
+  "score": 2.060984,
   "first_seen": "2026-12-02T20:01:10Z",
   "last_updated": "2026-12-03T10:54:49Z",
   "pulse": [
@@ -2224,7 +2268,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.052906,
+  "score": 2.046212,
   "first_seen": "2026-12-02T11:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -2262,7 +2306,7 @@
    "science",
    "policy"
   ],
-  "score": 2.026969,
+  "score": 2.02036,
   "first_seen": "2026-12-03T12:25:08Z",
   "last_updated": "2026-12-03T13:03:34Z",
   "pulse": [
@@ -2305,7 +2349,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 2.003635,
+  "score": 1.997102,
   "first_seen": "2026-12-02T15:55:56Z",
   "last_updated": "2026-12-03T12:39:20Z",
   "pulse": [
@@ -2343,7 +2387,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.965755,
+  "score": 1.959346,
   "first_seen": "2026-12-02T15:00:26Z",
   "last_updated": "2026-12-03T12:15:30Z",
   "pulse": [
@@ -2381,7 +2425,7 @@
    "cloud",
    "chips"
   ],
-  "score": 1.954668,
+  "score": 1.948295,
   "first_seen": "2026-12-03T14:28:56Z",
   "last_updated": "2026-12-03T14:30:00Z",
   "pulse": [
@@ -2423,7 +2467,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.943868,
+  "score": 1.93753,
   "first_seen": "2026-12-02T11:31:04Z",
   "last_updated": "2026-12-03T10:54:19Z",
   "pulse": [
@@ -2459,7 +2503,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.936296,
+  "score": 1.929983,
   "first_seen": "2026-12-03T10:04:43Z",
   "last_updated": "2026-12-03T14:01:46Z",
   "pulse": [
@@ -2498,7 +2542,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.923438,
+  "score": 1.917167,
   "first_seen": "2026-12-02T13:30:23Z",
   "last_updated": "2026-12-03T12:13:50Z",
   "pulse": [
@@ -2539,7 +2583,7 @@
    "security",
    "policy"
   ],
-  "score": 1.909871,
+  "score": 1.903644,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-03T09:59:37Z",
   "pulse": [
@@ -2575,7 +2619,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.897666,
+  "score": 1.891479,
   "first_seen": "2026-12-03T10:37:35Z",
   "last_updated": "2026-12-03T12:42:04Z",
   "pulse": [
@@ -2633,7 +2677,7 @@
    "business",
    "apple"
   ],
-  "score": 1.852926,
+  "score": 1.834861,
   "first_seen": "2026-12-01T23:28:30Z",
   "last_updated": "2026-12-03T08:02:27Z",
   "pulse": [
@@ -2674,7 +2718,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.8223,
+  "score": 1.816359,
   "first_seen": "2026-12-02T18:59:00Z",
   "last_updated": "2026-12-03T10:23:11Z",
   "pulse": [
@@ -2710,7 +2754,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.814872,
+  "score": 1.808955,
   "first_seen": "2026-12-03T11:30:42Z",
   "last_updated": "2026-12-03T14:45:00Z",
   "pulse": [
@@ -2750,7 +2794,7 @@
    "ai",
    "policy"
   ],
-  "score": 1.780578,
+  "score": 1.774772,
   "first_seen": "2026-12-02T02:55:31Z",
   "last_updated": "2026-12-03T09:14:25Z",
   "pulse": [
@@ -2788,7 +2832,7 @@
    "security",
    "space"
   ],
-  "score": 1.761405,
+  "score": 1.755662,
   "first_seen": "2026-12-03T10:45:13Z",
   "last_updated": "2026-12-03T14:25:45Z",
   "pulse": [
@@ -2797,8 +2841,45 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9be3be9242543382879db612815f99a19f4454ea",
+  "article_ids": [
+   "9be3be9242543382879db612815f99a19f4454ea",
+   "17e2434eebf3bd3deba18a9a36fe050223352ead"
+  ],
+  "lead_article_id": "9be3be9242543382879db612815f99a19f4454ea",
+  "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+  "headline": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+  "rewritten": false,
+  "description": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "ai"
+  ],
+  "score": 1.752459,
+  "first_seen": "2026-12-03T10:54:09Z",
+  "last_updated": "2026-12-03T13:08:44Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -2892,49 +2973,12 @@
   "topics": [
    "chips"
   ],
-  "score": 1.760754,
+  "score": 1.743587,
   "first_seen": "2026-11-30T22:00:17Z",
   "last_updated": "2026-12-03T00:31:16Z",
   "pulse": [
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9be3be9242543382879db612815f99a19f4454ea",
-  "article_ids": [
-   "9be3be9242543382879db612815f99a19f4454ea",
-   "17e2434eebf3bd3deba18a9a36fe050223352ead"
-  ],
-  "lead_article_id": "9be3be9242543382879db612815f99a19f4454ea",
-  "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
-  "headline": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
-  "rewritten": false,
-  "description": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming",
-   "ai"
-  ],
-  "score": 1.758192,
-  "first_seen": "2026-12-03T10:54:09Z",
-  "last_updated": "2026-12-03T13:08:44Z",
-  "pulse": [
-   0,
-   1,
    0,
    0,
    0,
@@ -2965,7 +3009,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.74144,
+  "score": 1.735762,
   "first_seen": "2026-12-03T11:00:00Z",
   "last_updated": "2026-12-03T13:51:52Z",
   "pulse": [
@@ -3012,7 +3056,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.713089,
+  "score": 1.707504,
   "first_seen": "2026-12-02T04:49:30Z",
   "last_updated": "2026-12-03T14:49:09Z",
   "pulse": [
@@ -3055,7 +3099,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.710616,
+  "score": 1.705039,
   "first_seen": "2026-12-02T11:17:43Z",
   "last_updated": "2026-12-03T09:29:48Z",
   "pulse": [
@@ -3092,7 +3136,7 @@
    "chips",
    "business"
   ],
-  "score": 1.707689,
+  "score": 1.702122,
   "first_seen": "2026-12-03T05:00:14Z",
   "last_updated": "2026-12-03T10:54:15Z",
   "pulse": [
@@ -3128,7 +3172,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.679269,
+  "score": 1.673794,
   "first_seen": "2026-12-03T11:14:10Z",
   "last_updated": "2026-12-03T12:27:58Z",
   "pulse": [
@@ -3172,7 +3216,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.666883,
+  "score": 1.661449,
   "first_seen": "2026-12-02T08:54:02Z",
   "last_updated": "2026-12-03T10:32:11Z",
   "pulse": [
@@ -3209,7 +3253,7 @@
    "mobile",
    "google"
   ],
-  "score": 1.654869,
+  "score": 1.649473,
   "first_seen": "2026-12-03T11:06:20Z",
   "last_updated": "2026-12-03T12:05:51Z",
   "pulse": [
@@ -3245,7 +3289,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.64624,
+  "score": 1.640873,
   "first_seen": "2026-12-03T04:03:17Z",
   "last_updated": "2026-12-03T12:10:27Z",
   "pulse": [
@@ -3283,7 +3327,7 @@
   "topics": [
    "space"
   ],
-  "score": 1.622451,
+  "score": 1.617161,
   "first_seen": "2026-12-02T11:00:00Z",
   "last_updated": "2026-12-03T12:00:00Z",
   "pulse": [
@@ -3321,7 +3365,7 @@
    "business",
    "policy"
   ],
-  "score": 1.566664,
+  "score": 1.561556,
   "first_seen": "2026-12-03T01:40:55Z",
   "last_updated": "2026-12-03T12:00:03Z",
   "pulse": [
@@ -3363,7 +3407,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.550134,
+  "score": 1.54508,
   "first_seen": "2026-12-01T10:00:00Z",
   "last_updated": "2026-12-03T09:00:00Z",
   "pulse": [
@@ -3403,7 +3447,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.544124,
+  "score": 1.53909,
   "first_seen": "2026-12-02T00:53:03Z",
   "last_updated": "2026-12-03T12:26:12Z",
   "pulse": [
@@ -3440,7 +3484,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.541902,
+  "score": 1.536875,
   "first_seen": "2026-12-03T06:44:42Z",
   "last_updated": "2026-12-03T14:44:24Z",
   "pulse": [
@@ -3480,7 +3524,7 @@
    "chips",
    "policy"
   ],
-  "score": 1.535262,
+  "score": 1.530256,
   "first_seen": "2026-12-01T16:30:00Z",
   "last_updated": "2026-12-03T11:36:02Z",
   "pulse": [
@@ -3518,7 +3562,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.53354,
+  "score": 1.52854,
   "first_seen": "2026-12-02T10:56:25Z",
   "last_updated": "2026-12-03T14:44:01Z",
   "pulse": [
@@ -3556,7 +3600,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.525543,
+  "score": 1.520569,
   "first_seen": "2026-12-02T13:10:16Z",
   "last_updated": "2026-12-03T11:46:00Z",
   "pulse": [
@@ -3595,7 +3639,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 1.521731,
+  "score": 1.516769,
   "first_seen": "2026-12-02T19:00:00Z",
   "last_updated": "2026-12-03T11:52:20Z",
   "pulse": [
@@ -3635,7 +3679,7 @@
    "chips",
    "google"
   ],
-  "score": 1.47873,
+  "score": 1.473909,
   "first_seen": "2026-12-02T12:35:43Z",
   "last_updated": "2026-12-03T14:16:01Z",
   "pulse": [
@@ -3671,7 +3715,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.476825,
+  "score": 1.47201,
   "first_seen": "2026-12-02T19:27:44Z",
   "last_updated": "2026-12-03T13:22:17Z",
   "pulse": [
@@ -3710,7 +3754,7 @@
    "gaming",
    "microsoft"
   ],
-  "score": 1.435422,
+  "score": 1.430741,
   "first_seen": "2026-12-02T12:27:13Z",
   "last_updated": "2026-12-03T12:00:00Z",
   "pulse": [
@@ -3746,7 +3790,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.38181,
+  "score": 1.377305,
   "first_seen": "2026-12-02T21:30:00Z",
   "last_updated": "2026-12-03T12:15:38Z",
   "pulse": [
@@ -3784,7 +3828,7 @@
    "ai",
    "business"
   ],
-  "score": 1.360784,
+  "score": 1.356347,
   "first_seen": "2026-12-03T04:48:06Z",
   "last_updated": "2026-12-03T09:10:00Z",
   "pulse": [
@@ -3820,7 +3864,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.320403,
+  "score": 1.316098,
   "first_seen": "2026-12-02T22:52:01Z",
   "last_updated": "2026-12-03T13:31:13Z",
   "pulse": [
@@ -3858,49 +3902,9 @@
   "topics": [
    "ev"
   ],
-  "score": 1.312906,
+  "score": 1.300106,
   "first_seen": "2026-12-02T17:15:35Z",
   "last_updated": "2026-12-03T08:45:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "14f1a08a332cc1d2ec4f4e13bcdc5190447c4dc7",
-  "article_ids": [
-   "14f1a08a332cc1d2ec4f4e13bcdc5190447c4dc7",
-   "45ba1d71eae499c34ee4a643076be655e0420f92",
-   "eaac166382a2867f448bc79b0f05401fd6d9398c"
-  ],
-  "lead_article_id": "eaac166382a2867f448bc79b0f05401fd6d9398c",
-  "url": "https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "Windows Central",
-  "original_headline": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
-  "headline": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
-  "rewritten": false,
-  "description": "Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments below 1 billion units next year for the first time since 2012…",
-  "outlets": [
-   "South China Morning Post",
-   "CNET",
-   "Windows Central"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "mobile",
-   "microsoft",
-   "chips"
-  ],
-  "score": 1.294666,
-  "first_seen": "2026-12-02T19:31:59Z",
-  "last_updated": "2026-12-03T07:30:08Z",
   "pulse": [
    0,
    0,
@@ -3934,7 +3938,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.287194,
+  "score": 1.282997,
   "first_seen": "2026-12-02T20:26:20Z",
   "last_updated": "2026-12-03T13:51:59Z",
   "pulse": [
@@ -3942,6 +3946,46 @@
    0,
    0,
    1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "14f1a08a332cc1d2ec4f4e13bcdc5190447c4dc7",
+  "article_ids": [
+   "14f1a08a332cc1d2ec4f4e13bcdc5190447c4dc7",
+   "45ba1d71eae499c34ee4a643076be655e0420f92",
+   "eaac166382a2867f448bc79b0f05401fd6d9398c"
+  ],
+  "lead_article_id": "eaac166382a2867f448bc79b0f05401fd6d9398c",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "Windows Central",
+  "original_headline": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
+  "headline": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
+  "rewritten": false,
+  "description": "Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments below 1 billion units next year for the first time since 2012…",
+  "outlets": [
+   "South China Morning Post",
+   "CNET",
+   "Windows Central"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "mobile",
+   "microsoft",
+   "chips"
+  ],
+  "score": 1.282043,
+  "first_seen": "2026-12-02T19:31:59Z",
+  "last_updated": "2026-12-03T07:30:08Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -3972,7 +4016,7 @@
    "security",
    "cloud"
   ],
-  "score": 1.271394,
+  "score": 1.267249,
   "first_seen": "2026-12-02T23:31:42Z",
   "last_updated": "2026-12-03T11:01:00Z",
   "pulse": [
@@ -4006,7 +4050,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 1.234999,
+  "score": 1.230972,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -4043,7 +4087,7 @@
    "microsoft",
    "open-source"
   ],
-  "score": 1.219183,
+  "score": 1.215208,
   "first_seen": "2026-12-02T14:16:01Z",
   "last_updated": "2026-12-03T14:30:10Z",
   "pulse": [
@@ -4081,11 +4125,11 @@
    "cloud",
    "google"
   ],
-  "score": 1.21438,
+  "score": 1.210421,
   "first_seen": "2026-12-02T14:45:42Z",
   "last_updated": "2026-12-03T12:54:16Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -4118,7 +4162,7 @@
    "policy",
    "security"
   ],
-  "score": 1.213739,
+  "score": 1.209781,
   "first_seen": "2026-12-02T18:03:55Z",
   "last_updated": "2026-12-03T11:59:19Z",
   "pulse": [
@@ -4154,7 +4198,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.201099,
+  "score": 1.197183,
   "first_seen": "2026-12-02T18:26:13Z",
   "last_updated": "2026-12-03T12:02:15Z",
   "pulse": [
@@ -4190,7 +4234,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.200661,
+  "score": 1.196746,
   "first_seen": "2026-12-02T22:18:20Z",
   "last_updated": "2026-12-03T08:58:05Z",
   "pulse": [
@@ -4224,7 +4268,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 1.172455,
+  "score": 1.168632,
   "first_seen": "2026-12-03T13:06:01Z",
   "last_updated": "2026-12-03T13:06:01Z",
   "pulse": [
@@ -4259,7 +4303,7 @@
    "ai",
    "security"
   ],
-  "score": 1.170838,
+  "score": 1.167021,
   "first_seen": "2026-12-03T13:04:35Z",
   "last_updated": "2026-12-03T13:04:35Z",
   "pulse": [
@@ -4293,7 +4337,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.165777,
+  "score": 1.161976,
   "first_seen": "2026-12-03T13:00:05Z",
   "last_updated": "2026-12-03T13:00:05Z",
   "pulse": [
@@ -4329,7 +4373,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.16491,
+  "score": 1.161112,
   "first_seen": "2026-12-02T21:41:40Z",
   "last_updated": "2026-12-03T11:00:00Z",
   "pulse": [
@@ -4367,7 +4411,7 @@
    "open-source",
    "mobile"
   ],
-  "score": 1.16395,
+  "score": 1.160155,
   "first_seen": "2026-12-02T19:01:26Z",
   "last_updated": "2026-12-03T12:00:10Z",
   "pulse": [
@@ -4403,7 +4447,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.158344,
+  "score": 1.154567,
   "first_seen": "2026-12-02T18:48:47Z",
   "last_updated": "2026-12-03T11:58:00Z",
   "pulse": [
@@ -4435,7 +4479,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.141106,
+  "score": 1.137385,
   "first_seen": "2026-12-03T14:45:13Z",
   "last_updated": "2026-12-03T14:45:13Z",
   "pulse": [
@@ -4474,7 +4518,7 @@
    "business",
    "ai"
   ],
-  "score": 1.140195,
+  "score": 1.136478,
   "first_seen": "2026-12-02T14:24:38Z",
   "last_updated": "2026-12-03T13:00:22Z",
   "pulse": [
@@ -4510,7 +4554,7 @@
    "chips",
    "space"
   ],
-  "score": 1.139185,
+  "score": 1.135471,
   "first_seen": "2026-12-03T14:43:28Z",
   "last_updated": "2026-12-03T14:43:28Z",
   "pulse": [
@@ -4522,6 +4566,42 @@
    0,
    0,
    1
+  ]
+ },
+ {
+  "id": "0f9b367d54e5c1b1c18fc9a1f53b538310e7785d",
+  "article_ids": [
+   "0f9b367d54e5c1b1c18fc9a1f53b538310e7785d",
+   "a2f6f6233c87cac74e286e98d6c342f234dea5ed",
+   "8299b8e303e1d6511f0278f3e7d43b0e649d1e2e"
+  ],
+  "lead_article_id": "0f9b367d54e5c1b1c18fc9a1f53b538310e7785d",
+  "url": "https://www.bloomberg.com/news/features/2026-12-03/startups-rintin-aviva-apuntan-al-mercado-informal-en-mexico-mx7j8w64",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Startups Rintin, Aviva apuntan al mercado informal en México",
+  "headline": "Startups Rintin, Aviva apuntan al mercado informal en México",
+  "rewritten": false,
+  "description": "Una nueva generación de startups recurre a la IA para convertir a un segmento históricamente desatendido por la banca tradicional en una oportunidad de crecimiento.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.129114,
+  "first_seen": "2026-12-03T12:30:17Z",
+  "last_updated": "2026-12-03T12:30:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -4555,84 +4635,9 @@
    "mobile",
    "google"
   ],
-  "score": 1.137745,
+  "score": 1.126653,
   "first_seen": "2026-12-01T21:59:02Z",
   "last_updated": "2026-12-03T08:30:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0f9b367d54e5c1b1c18fc9a1f53b538310e7785d",
-  "article_ids": [
-   "0f9b367d54e5c1b1c18fc9a1f53b538310e7785d",
-   "a2f6f6233c87cac74e286e98d6c342f234dea5ed",
-   "8299b8e303e1d6511f0278f3e7d43b0e649d1e2e"
-  ],
-  "lead_article_id": "0f9b367d54e5c1b1c18fc9a1f53b538310e7785d",
-  "url": "https://www.bloomberg.com/news/features/2026-12-03/startups-rintin-aviva-apuntan-al-mercado-informal-en-mexico-mx7j8w64",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Startups Rintin, Aviva apuntan al mercado informal en México",
-  "headline": "Startups Rintin, Aviva apuntan al mercado informal en México",
-  "rewritten": false,
-  "description": "Una nueva generación de startups recurre a la IA para convertir a un segmento históricamente desatendido por la banca tradicional en una oportunidad de crecimiento.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.132808,
-  "first_seen": "2026-12-03T12:30:17Z",
-  "last_updated": "2026-12-03T12:30:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cfd9267d3b63cb08e76879e148dd7695126fe9a0",
-  "article_ids": [
-   "cfd9267d3b63cb08e76879e148dd7695126fe9a0",
-   "05ed0184ec956c6a733ad3c525b342e95cee2de8",
-   "01b3c1bd77eefff189fed0b20417da14bb841c2e"
-  ],
-  "lead_article_id": "05ed0184ec956c6a733ad3c525b342e95cee2de8",
-  "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
-  "source_name": "The Information",
-  "first_reported_by": "9to5Google",
-  "original_headline": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
-  "headline": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
-  "rewritten": false,
-  "description": "Chinese AI developers are rushing to extract capabilities from Google ’s latest Gemini models through distillation after Anthropic and OpenAI cracked down on similar attempts in recent months, according to people with…",
-  "outlets": [
-   "The Information",
-   "9to5Google",
-   "Android Authority"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "google"
-  ],
-  "score": 1.128171,
-  "first_seen": "2026-12-02T19:50:58Z",
-  "last_updated": "2026-12-03T06:44:48Z",
   "pulse": [
    0,
    0,
@@ -4664,7 +4669,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.124511,
+  "score": 1.120845,
   "first_seen": "2026-12-03T14:30:00Z",
   "last_updated": "2026-12-03T14:30:00Z",
   "pulse": [
@@ -4701,9 +4706,48 @@
    "cloud",
    "business"
   ],
-  "score": 1.121198,
+  "score": 1.117543,
   "first_seen": "2026-12-02T15:43:42Z",
   "last_updated": "2026-12-03T11:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cfd9267d3b63cb08e76879e148dd7695126fe9a0",
+  "article_ids": [
+   "cfd9267d3b63cb08e76879e148dd7695126fe9a0",
+   "05ed0184ec956c6a733ad3c525b342e95cee2de8",
+   "01b3c1bd77eefff189fed0b20417da14bb841c2e"
+  ],
+  "lead_article_id": "05ed0184ec956c6a733ad3c525b342e95cee2de8",
+  "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+  "source_name": "The Information",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
+  "headline": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
+  "rewritten": false,
+  "description": "Chinese AI developers are rushing to extract capabilities from Google ’s latest Gemini models through distillation after Anthropic and OpenAI cracked down on similar attempts in recent months, according to people with…",
+  "outlets": [
+   "The Information",
+   "9to5Google",
+   "Android Authority"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 1.117172,
+  "first_seen": "2026-12-02T19:50:58Z",
+  "last_updated": "2026-12-03T06:44:48Z",
   "pulse": [
    0,
    0,
@@ -4738,7 +4782,7 @@
    "microsoft",
    "chips"
   ],
-  "score": 1.120051,
+  "score": 1.116399,
   "first_seen": "2026-12-02T18:35:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -4772,7 +4816,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.114327,
+  "score": 1.110694,
   "first_seen": "2026-12-03T14:20:33Z",
   "last_updated": "2026-12-03T14:20:33Z",
   "pulse": [
@@ -4806,7 +4850,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.114169,
+  "score": 1.110536,
   "first_seen": "2026-12-03T12:13:03Z",
   "last_updated": "2026-12-03T12:13:03Z",
   "pulse": [
@@ -4845,7 +4889,7 @@
    "chips",
    "cloud"
   ],
-  "score": 1.113198,
+  "score": 1.109569,
   "first_seen": "2026-12-02T04:47:46Z",
   "last_updated": "2026-12-03T12:00:21Z",
   "pulse": [
@@ -4881,7 +4925,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.104283,
+  "score": 1.100683,
   "first_seen": "2026-12-02T16:06:23Z",
   "last_updated": "2026-12-03T12:42:58Z",
   "pulse": [
@@ -4916,49 +4960,11 @@
    "policy",
    "cloud"
   ],
-  "score": 1.099349,
+  "score": 1.095765,
   "first_seen": "2026-12-03T13:00:52Z",
   "last_updated": "2026-12-03T13:00:52Z",
   "pulse": [
    1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
-  "article_ids": [
-   "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
-   "c798fac054bd6ae4d788197ed79a9efe8bbd6cd8"
-  ],
-  "lead_article_id": "c798fac054bd6ae4d788197ed79a9efe8bbd6cd8",
-  "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle",
-  "source_name": "Semiconductor Engineering",
-  "first_reported_by": "Hugging Face",
-  "original_headline": "Designing Automotive SoCs For The AI-Defined Vehicle",
-  "headline": "Designing Automotive SoCs For The AI-Defined Vehicle",
-  "rewritten": false,
-  "description": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.",
-  "outlets": [
-   "Semiconductor Engineering",
-   "Hugging Face"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "open-source",
-   "chips"
-  ],
-  "score": 1.095895,
-  "first_seen": "2026-12-03T05:01:31Z",
-  "last_updated": "2026-12-03T08:06:29Z",
-  "pulse": [
-   0,
    0,
    0,
    0,
@@ -4992,7 +4998,7 @@
    "cloud",
    "ai"
   ],
-  "score": 1.095001,
+  "score": 1.091431,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-03T12:34:57Z",
   "pulse": [
@@ -5027,7 +5033,7 @@
    "security",
    "business"
   ],
-  "score": 1.093551,
+  "score": 1.089985,
   "first_seen": "2026-12-03T14:01:00Z",
   "last_updated": "2026-12-03T14:01:00Z",
   "pulse": [
@@ -5061,7 +5067,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.093428,
+  "score": 1.089863,
   "first_seen": "2026-12-03T14:00:53Z",
   "last_updated": "2026-12-03T14:00:53Z",
   "pulse": [
@@ -5095,7 +5101,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.092516,
+  "score": 1.088954,
   "first_seen": "2026-12-03T14:00:01Z",
   "last_updated": "2026-12-03T14:00:01Z",
   "pulse": [
@@ -5129,7 +5135,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.092499,
+  "score": 1.088937,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -5161,7 +5167,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.092499,
+  "score": 1.088937,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -5193,7 +5199,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.092499,
+  "score": 1.088937,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -5227,7 +5233,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.092499,
+  "score": 1.088937,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -5259,7 +5265,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.092499,
+  "score": 1.088937,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -5268,6 +5274,44 @@
    0,
    0,
    1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
+  "article_ids": [
+   "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
+   "c798fac054bd6ae4d788197ed79a9efe8bbd6cd8"
+  ],
+  "lead_article_id": "c798fac054bd6ae4d788197ed79a9efe8bbd6cd8",
+  "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle",
+  "source_name": "Semiconductor Engineering",
+  "first_reported_by": "Hugging Face",
+  "original_headline": "Designing Automotive SoCs For The AI-Defined Vehicle",
+  "headline": "Designing Automotive SoCs For The AI-Defined Vehicle",
+  "rewritten": false,
+  "description": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.",
+  "outlets": [
+   "Semiconductor Engineering",
+   "Hugging Face"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "open-source",
+   "chips"
+  ],
+  "score": 1.085211,
+  "first_seen": "2026-12-03T05:01:31Z",
+  "last_updated": "2026-12-03T08:06:29Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -5293,7 +5337,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.084952,
+  "score": 1.081415,
   "first_seen": "2026-12-03T13:52:48Z",
   "last_updated": "2026-12-03T13:52:48Z",
   "pulse": [
@@ -5329,7 +5373,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.083852,
+  "score": 1.080319,
   "first_seen": "2026-12-02T14:00:00Z",
   "last_updated": "2026-12-03T12:00:00Z",
   "pulse": [
@@ -5366,7 +5410,7 @@
    "cloud",
    "ai"
   ],
-  "score": 1.080706,
+  "score": 1.077183,
   "first_seen": "2026-12-02T04:47:46Z",
   "last_updated": "2026-12-03T10:16:00Z",
   "pulse": [
@@ -5403,7 +5447,7 @@
    "chips",
    "business"
   ],
-  "score": 1.080331,
+  "score": 1.069798,
   "first_seen": "2026-12-02T19:08:50Z",
   "last_updated": "2026-12-03T07:53:41Z",
   "pulse": [
@@ -5440,7 +5484,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.066226,
+  "score": 1.06275,
   "first_seen": "2026-12-02T16:00:11Z",
   "last_updated": "2026-12-03T11:00:58Z",
   "pulse": [
@@ -5477,45 +5521,9 @@
    "microsoft",
    "cloud"
   ],
-  "score": 1.057875,
+  "score": 1.054426,
   "first_seen": "2026-12-02T11:08:00Z",
   "last_updated": "2026-12-03T10:20:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "91366e5c782889b5820e0e3257c996e1f8a56a56",
-  "article_ids": [
-   "91366e5c782889b5820e0e3257c996e1f8a56a56",
-   "551cdc18fa78171a0157b436c48fbbe23827c19a"
-  ],
-  "lead_article_id": "91366e5c782889b5820e0e3257c996e1f8a56a56",
-  "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
-  "headline": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
-  "rewritten": false,
-  "description": "Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters",
-  "outlets": [
-   "The Register",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.039182,
-  "first_seen": "2026-12-02T21:00:00Z",
-  "last_updated": "2026-12-03T08:25:00Z",
   "pulse": [
    0,
    0,
@@ -5547,11 +5555,115 @@
   "topics": [
    "chips"
   ],
-  "score": 1.038672,
+  "score": 1.035286,
   "first_seen": "2026-12-03T11:00:10Z",
   "last_updated": "2026-12-03T11:00:10Z",
   "pulse": [
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9998d6f06f9752d174588ae44e00a30b9cc329e2",
+  "article_ids": [
+   "9998d6f06f9752d174588ae44e00a30b9cc329e2"
+  ],
+  "lead_article_id": "9998d6f06f9752d174588ae44e00a30b9cc329e2",
+  "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+  "headline": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+  "rewritten": false,
+  "description": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
+  "outlets": [
+   "BleepingComputer"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 1.032013,
+  "first_seen": "2026-12-03T14:14:17Z",
+  "last_updated": "2026-12-03T14:14:17Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "91366e5c782889b5820e0e3257c996e1f8a56a56",
+  "article_ids": [
+   "91366e5c782889b5820e0e3257c996e1f8a56a56",
+   "551cdc18fa78171a0157b436c48fbbe23827c19a"
+  ],
+  "lead_article_id": "91366e5c782889b5820e0e3257c996e1f8a56a56",
+  "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+  "headline": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+  "rewritten": false,
+  "description": "Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters",
+  "outlets": [
+   "The Register",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.029051,
+  "first_seen": "2026-12-02T21:00:00Z",
+  "last_updated": "2026-12-03T08:25:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "21931130f487d38f29f362f490780abd681c34cc",
+  "article_ids": [
+   "21931130f487d38f29f362f490780abd681c34cc"
+  ],
+  "lead_article_id": "21931130f487d38f29f362f490780abd681c34cc",
+  "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+  "headline": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+  "rewritten": false,
+  "description": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "science"
+  ],
+  "score": 1.027819,
+  "first_seen": "2026-12-03T13:00:00Z",
+  "last_updated": "2026-12-03T13:00:00Z",
+  "pulse": [
+   1,
    0,
    0,
    0,
@@ -5608,115 +5720,9 @@
    "space",
    "ai"
   ],
-  "score": 1.037306,
+  "score": 1.027193,
   "first_seen": "2026-12-01T15:38:16Z",
   "last_updated": "2026-12-03T03:23:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9998d6f06f9752d174588ae44e00a30b9cc329e2",
-  "article_ids": [
-   "9998d6f06f9752d174588ae44e00a30b9cc329e2"
-  ],
-  "lead_article_id": "9998d6f06f9752d174588ae44e00a30b9cc329e2",
-  "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-  "headline": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-  "rewritten": false,
-  "description": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
-  "outlets": [
-   "BleepingComputer"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 1.035389,
-  "first_seen": "2026-12-03T14:14:17Z",
-  "last_updated": "2026-12-03T14:14:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "21931130f487d38f29f362f490780abd681c34cc",
-  "article_ids": [
-   "21931130f487d38f29f362f490780abd681c34cc"
-  ],
-  "lead_article_id": "21931130f487d38f29f362f490780abd681c34cc",
-  "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
-  "headline": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
-  "rewritten": false,
-  "description": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
-  "outlets": [
-   "TechCrunch"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "science"
-  ],
-  "score": 1.031181,
-  "first_seen": "2026-12-03T13:00:00Z",
-  "last_updated": "2026-12-03T13:00:00Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b9b5675a01f96e34efc35794536d424cd28a00f0",
-  "article_ids": [
-   "b9b5675a01f96e34efc35794536d424cd28a00f0",
-   "fdb14a0b520cdba4ccf956b02a65844a1268208c"
-  ],
-  "lead_article_id": "b9b5675a01f96e34efc35794536d424cd28a00f0",
-  "url": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
-  "headline": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
-  "rewritten": false,
-  "description": "In recent years the FreeBSD Foundation has been receiving significant funding from Germany's Sovereign Tech Agency / Sovereign Tech Fund for improving FreeBSD infrastructure, reproducible builds, and other initiatives.",
-  "outlets": [
-   "Phoronix",
-   "Help Net Security"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "open-source",
-   "chips",
-   "security"
-  ],
-  "score": 1.029004,
-  "first_seen": "2026-12-02T21:50:00Z",
-  "last_updated": "2026-12-03T08:55:43Z",
   "pulse": [
    0,
    0,
@@ -5748,7 +5754,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 1.028138,
+  "score": 1.024785,
   "first_seen": "2026-12-03T14:06:59Z",
   "last_updated": "2026-12-03T14:06:59Z",
   "pulse": [
@@ -5757,6 +5763,44 @@
    0,
    0,
    1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b9b5675a01f96e34efc35794536d424cd28a00f0",
+  "article_ids": [
+   "b9b5675a01f96e34efc35794536d424cd28a00f0",
+   "fdb14a0b520cdba4ccf956b02a65844a1268208c"
+  ],
+  "lead_article_id": "b9b5675a01f96e34efc35794536d424cd28a00f0",
+  "url": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
+  "headline": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
+  "rewritten": false,
+  "description": "In recent years the FreeBSD Foundation has been receiving significant funding from Germany's Sovereign Tech Agency / Sovereign Tech Fund for improving FreeBSD infrastructure, reproducible builds, and other initiatives.",
+  "outlets": [
+   "Phoronix",
+   "Help Net Security"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "chips",
+   "security"
+  ],
+  "score": 1.02376,
+  "first_seen": "2026-12-02T21:50:00Z",
+  "last_updated": "2026-12-03T08:55:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -5785,7 +5829,7 @@
    "chips",
    "gaming"
   ],
-  "score": 1.025113,
+  "score": 1.02177,
   "first_seen": "2026-12-02T13:00:00Z",
   "last_updated": "2026-12-03T11:02:43Z",
   "pulse": [
@@ -5823,7 +5867,7 @@
    "open-source",
    "social"
   ],
-  "score": 1.024645,
+  "score": 1.021304,
   "first_seen": "2026-12-02T10:57:20Z",
   "last_updated": "2026-12-03T11:34:01Z",
   "pulse": [
@@ -5857,7 +5901,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.013967,
+  "score": 1.010661,
   "first_seen": "2026-12-03T13:52:34Z",
   "last_updated": "2026-12-03T13:52:34Z",
   "pulse": [
@@ -5894,7 +5938,7 @@
    "microsoft",
    "security"
   ],
-  "score": 1.010931,
+  "score": 1.007635,
   "first_seen": "2026-12-02T18:00:01Z",
   "last_updated": "2026-12-03T09:00:00Z",
   "pulse": [
@@ -5928,7 +5972,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.003306,
+  "score": 1.000034,
   "first_seen": "2026-12-03T12:31:32Z",
   "last_updated": "2026-12-03T12:31:32Z",
   "pulse": [
@@ -5966,7 +6010,7 @@
    "apple",
    "ai"
   ],
-  "score": 1.0032,
+  "score": 0.99993,
   "first_seen": "2026-12-02T13:51:19Z",
   "last_updated": "2026-12-03T09:29:43Z",
   "pulse": [
@@ -6000,7 +6044,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.002678,
+  "score": 0.999409,
   "first_seen": "2026-12-03T12:30:53Z",
   "last_updated": "2026-12-03T12:30:53Z",
   "pulse": [
@@ -6034,7 +6078,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.000862,
+  "score": 0.997598,
   "first_seen": "2026-12-03T12:29:00Z",
   "last_updated": "2026-12-03T12:29:00Z",
   "pulse": [
@@ -6069,49 +6113,13 @@
    "ai",
    "microsoft"
   ],
-  "score": 0.992176,
+  "score": 0.988941,
   "first_seen": "2026-12-03T13:30:00Z",
   "last_updated": "2026-12-03T13:30:00Z",
   "pulse": [
    0,
    0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
-  "article_ids": [
-   "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
-   "59384000dfba96c2d8b2653ded55c5d22924b986"
-  ],
-  "lead_article_id": "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
-  "url": "https://www.digitimes.com/news/a20261202PD232/budget-competition-market-2027-automakers.html",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Tech Forum 2027: In China, even budget cars need AI",
-  "headline": "Tech Forum 2027: In China, even budget cars need AI",
-  "rewritten": false,
-  "description": "Fierce competition in China's auto market is making artificial intelligence (AI) features essential even for budget cars.",
-  "outlets": [
-   "DigiTimes",
-   "Semiconductor Engineering"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.98801,
-  "first_seen": "2026-12-02T23:47:20Z",
-  "last_updated": "2026-12-03T08:01:48Z",
-  "pulse": [
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -6139,7 +6147,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.987818,
+  "score": 0.984597,
   "first_seen": "2026-12-03T14:40:33Z",
   "last_updated": "2026-12-03T14:40:33Z",
   "pulse": [
@@ -6149,45 +6157,7 @@
    0,
    0,
    0,
-   0,
-   1
-  ]
- },
- {
-  "id": "d0528c620a59ff732bf4e06eed7dfff81d9a7446",
-  "article_ids": [
-   "d0528c620a59ff732bf4e06eed7dfff81d9a7446",
-   "448ae15f91c354bf708d5b0a525dfb065d6f4458"
-  ],
-  "lead_article_id": "d0528c620a59ff732bf4e06eed7dfff81d9a7446",
-  "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
-  "headline": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
-  "rewritten": false,
-  "description": "Tesla has scrapped its planned next chip to power full self-driving capabilities, according to two people familiar with the matter, forcing the company to rethink its hardware strategy for its vehicles.",
-  "outlets": [
-   "The Information",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "ev",
-   "ai"
-  ],
-  "score": 0.986457,
-  "first_seen": "2026-12-03T00:28:09Z",
-  "last_updated": "2026-12-03T07:31:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   1,
    0
   ]
  },
@@ -6211,7 +6181,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.985913,
+  "score": 0.982699,
   "first_seen": "2026-12-03T10:06:01Z",
   "last_updated": "2026-12-03T10:06:01Z",
   "pulse": [
@@ -6246,7 +6216,7 @@
    "policy",
    "mobile"
   ],
-  "score": 0.984601,
+  "score": 0.981391,
   "first_seen": "2026-12-03T10:04:38Z",
   "last_updated": "2026-12-03T10:04:38Z",
   "pulse": [
@@ -6283,7 +6253,7 @@
    "business",
    "gaming"
   ],
-  "score": 0.983575,
+  "score": 0.980368,
   "first_seen": "2026-12-02T12:46:20Z",
   "last_updated": "2026-12-03T10:11:24Z",
   "pulse": [
@@ -6317,7 +6287,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.981971,
+  "score": 0.978769,
   "first_seen": "2026-12-03T14:34:23Z",
   "last_updated": "2026-12-03T14:34:23Z",
   "pulse": [
@@ -6328,6 +6298,42 @@
    0,
    0,
    1,
+   0
+  ]
+ },
+ {
+  "id": "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
+  "article_ids": [
+   "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
+   "59384000dfba96c2d8b2653ded55c5d22924b986"
+  ],
+  "lead_article_id": "701487aa91427dc97dfdf0f16d6d5dbc43daa5b9",
+  "url": "https://www.digitimes.com/news/a20261202PD232/budget-competition-market-2027-automakers.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Tech Forum 2027: In China, even budget cars need AI",
+  "headline": "Tech Forum 2027: In China, even budget cars need AI",
+  "rewritten": false,
+  "description": "Fierce competition in China's auto market is making artificial intelligence (AI) features essential even for budget cars.",
+  "outlets": [
+   "DigiTimes",
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.978378,
+  "first_seen": "2026-12-02T23:47:20Z",
+  "last_updated": "2026-12-03T08:01:48Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -6351,7 +6357,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.981136,
+  "score": 0.977937,
   "first_seen": "2026-12-03T14:33:30Z",
   "last_updated": "2026-12-03T14:33:30Z",
   "pulse": [
@@ -6385,9 +6391,47 @@
   "topics": [
    "ai"
   ],
-  "score": 0.980848,
+  "score": 0.97765,
   "first_seen": "2026-12-03T10:00:40Z",
   "last_updated": "2026-12-03T10:00:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d0528c620a59ff732bf4e06eed7dfff81d9a7446",
+  "article_ids": [
+   "d0528c620a59ff732bf4e06eed7dfff81d9a7446",
+   "448ae15f91c354bf708d5b0a525dfb065d6f4458"
+  ],
+  "lead_article_id": "d0528c620a59ff732bf4e06eed7dfff81d9a7446",
+  "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+  "source_name": "The Information",
+  "first_reported_by": "The Information",
+  "original_headline": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+  "headline": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+  "rewritten": false,
+  "description": "Tesla has scrapped its planned next chip to power full self-driving capabilities, according to two people familiar with the matter, forcing the company to rethink its hardware strategy for its vehicles.",
+  "outlets": [
+   "The Information",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "ev",
+   "ai"
+  ],
+  "score": 0.97684,
+  "first_seen": "2026-12-03T00:28:09Z",
+  "last_updated": "2026-12-03T07:31:53Z",
   "pulse": [
    0,
    0,
@@ -6419,7 +6463,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.979893,
+  "score": 0.976699,
   "first_seen": "2026-12-03T14:32:11Z",
   "last_updated": "2026-12-03T14:32:11Z",
   "pulse": [
@@ -6453,7 +6497,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.979362,
+  "score": 0.976169,
   "first_seen": "2026-12-03T11:00:49Z",
   "last_updated": "2026-12-03T11:00:49Z",
   "pulse": [
@@ -6485,7 +6529,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.975182,
+  "score": 0.972002,
   "first_seen": "2026-12-03T12:02:00Z",
   "last_updated": "2026-12-03T12:02:00Z",
   "pulse": [
@@ -6520,48 +6564,9 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.973306,
+  "score": 0.970132,
   "first_seen": "2026-12-03T12:00:00Z",
   "last_updated": "2026-12-03T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "514805646eee6b2f1aaccd651f0a2022ec849340",
-  "article_ids": [
-   "514805646eee6b2f1aaccd651f0a2022ec849340",
-   "e9d8ab82b4b9327aa2938b87decf227553ec7f6d",
-   "c09538e272679c271e2bd7348afa5a596d30c4b3"
-  ],
-  "lead_article_id": "514805646eee6b2f1aaccd651f0a2022ec849340",
-  "url": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "iPhone 20 Pro's Redesign May Be Less Radical Than Expected",
-  "headline": "iPhone 20 Pro's Redesign May Be Less Radical Than Expected",
-  "rewritten": false,
-  "description": "Apple's 20th-anniversary iPhone is unlikely to achieve a completely bezel-free design due to manufacturing costs and production challenges, according to a new rumor from South Korea.",
-  "outlets": [
-   "AppleInsider",
-   "GSMArena",
-   "MacRumors"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 0.970781,
-  "first_seen": "2026-12-02T13:05:40Z",
-  "last_updated": "2026-12-03T07:40:02Z",
   "pulse": [
    0,
    0,
@@ -6591,7 +6596,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.968467,
+  "score": 0.96531,
   "first_seen": "2026-12-03T14:20:00Z",
   "last_updated": "2026-12-03T14:20:00Z",
   "pulse": [
@@ -6601,6 +6606,45 @@
    0,
    0,
    1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "514805646eee6b2f1aaccd651f0a2022ec849340",
+  "article_ids": [
+   "514805646eee6b2f1aaccd651f0a2022ec849340",
+   "e9d8ab82b4b9327aa2938b87decf227553ec7f6d",
+   "c09538e272679c271e2bd7348afa5a596d30c4b3"
+  ],
+  "lead_article_id": "514805646eee6b2f1aaccd651f0a2022ec849340",
+  "url": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "iPhone 20 Pro's Redesign May Be Less Radical Than Expected",
+  "headline": "iPhone 20 Pro's Redesign May Be Less Radical Than Expected",
+  "rewritten": false,
+  "description": "Apple's 20th-anniversary iPhone is unlikely to achieve a completely bezel-free design due to manufacturing costs and production challenges, according to a new rumor from South Korea.",
+  "outlets": [
+   "AppleInsider",
+   "GSMArena",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 0.961317,
+  "first_seen": "2026-12-02T13:05:40Z",
+  "last_updated": "2026-12-03T07:40:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ]
@@ -6625,7 +6669,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.964188,
+  "score": 0.961044,
   "first_seen": "2026-12-03T14:15:24Z",
   "last_updated": "2026-12-03T14:15:24Z",
   "pulse": [
@@ -6659,7 +6703,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.962272,
+  "score": 0.959134,
   "first_seen": "2026-12-03T14:13:20Z",
   "last_updated": "2026-12-03T14:13:20Z",
   "pulse": [
@@ -6693,7 +6737,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.962102,
+  "score": 0.958965,
   "first_seen": "2026-12-03T14:13:09Z",
   "last_updated": "2026-12-03T14:13:09Z",
   "pulse": [
@@ -6728,7 +6772,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.955226,
+  "score": 0.952112,
   "first_seen": "2026-12-03T14:05:42Z",
   "last_updated": "2026-12-03T14:05:42Z",
   "pulse": [
@@ -6762,7 +6806,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.954613,
+  "score": 0.951501,
   "first_seen": "2026-12-03T14:05:02Z",
   "last_updated": "2026-12-03T14:05:02Z",
   "pulse": [
@@ -6796,7 +6840,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.952945,
+  "score": 0.949838,
   "first_seen": "2026-12-03T14:03:13Z",
   "last_updated": "2026-12-03T14:03:13Z",
   "pulse": [
@@ -6830,7 +6874,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.951265,
+  "score": 0.948163,
   "first_seen": "2026-12-03T14:01:23Z",
   "last_updated": "2026-12-03T14:01:23Z",
   "pulse": [
@@ -6864,7 +6908,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.951204,
+  "score": 0.948102,
   "first_seen": "2026-12-03T14:01:19Z",
   "last_updated": "2026-12-03T14:01:19Z",
   "pulse": [
@@ -6898,7 +6942,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.95096,
+  "score": 0.947859,
   "first_seen": "2026-12-03T14:01:03Z",
   "last_updated": "2026-12-03T14:01:03Z",
   "pulse": [
@@ -6932,7 +6976,7 @@
   "topics": [
    "social"
   ],
-  "score": 0.950411,
+  "score": 0.947312,
   "first_seen": "2026-12-03T14:00:27Z",
   "last_updated": "2026-12-03T14:00:27Z",
   "pulse": [
@@ -6966,7 +7010,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.950289,
+  "score": 0.94719,
   "first_seen": "2026-12-03T14:00:19Z",
   "last_updated": "2026-12-03T14:00:19Z",
   "pulse": [
@@ -7002,7 +7046,7 @@
    "business",
    "google"
   ],
-  "score": 0.950121,
+  "score": 0.947023,
   "first_seen": "2026-12-03T14:00:08Z",
   "last_updated": "2026-12-03T14:00:08Z",
   "pulse": [
@@ -7036,7 +7080,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.95006,
+  "score": 0.946962,
   "first_seen": "2026-12-03T14:00:04Z",
   "last_updated": "2026-12-03T14:00:04Z",
   "pulse": [
@@ -7070,7 +7114,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.950014,
+  "score": 0.946917,
   "first_seen": "2026-12-03T14:00:01Z",
   "last_updated": "2026-12-03T14:00:01Z",
   "pulse": [
@@ -7104,7 +7148,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.949999,
+  "score": 0.946901,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -7138,41 +7182,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.949999,
-  "first_seen": "2026-12-03T14:00:00Z",
-  "last_updated": "2026-12-03T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6f912070974a4dbc8994d44e0b80a4b1e8266bf1",
-  "article_ids": [
-   "6f912070974a4dbc8994d44e0b80a4b1e8266bf1"
-  ],
-  "lead_article_id": "6f912070974a4dbc8994d44e0b80a4b1e8266bf1",
-  "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
-  "source_name": "The New Stack",
-  "first_reported_by": "The New Stack",
-  "original_headline": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
-  "headline": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
-  "rewritten": false,
-  "description": "AWS launched Ergo on Tuesday at its annual re:Invent conference. An AI model that AWS is pitching for coding work,",
-  "outlets": [
-   "The New Stack"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.949999,
+  "score": 0.946901,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -7204,7 +7214,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.949999,
+  "score": 0.946901,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -7238,7 +7248,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.949999,
+  "score": 0.946901,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -7272,7 +7282,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.949999,
+  "score": 0.946901,
   "first_seen": "2026-12-03T14:00:00Z",
   "last_updated": "2026-12-03T14:00:00Z",
   "pulse": [
@@ -7304,7 +7314,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.949246,
+  "score": 0.946151,
   "first_seen": "2026-12-03T11:34:00Z",
   "last_updated": "2026-12-03T11:34:00Z",
   "pulse": [
@@ -7336,7 +7346,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.948658,
+  "score": 0.945565,
   "first_seen": "2026-12-03T13:58:32Z",
   "last_updated": "2026-12-03T13:58:32Z",
   "pulse": [
@@ -7374,7 +7384,7 @@
    "chips",
    "open-source"
   ],
-  "score": 0.948087,
+  "score": 0.944996,
   "first_seen": "2026-12-02T01:15:30Z",
   "last_updated": "2026-12-03T10:30:00Z",
   "pulse": [
@@ -7409,7 +7419,7 @@
    "mobile",
    "google"
   ],
-  "score": 0.947578,
+  "score": 0.944489,
   "first_seen": "2026-12-03T13:57:21Z",
   "last_updated": "2026-12-03T13:57:21Z",
   "pulse": [
@@ -7443,7 +7453,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.943618,
+  "score": 0.940542,
   "first_seen": "2026-12-03T13:53:00Z",
   "last_updated": "2026-12-03T13:53:00Z",
   "pulse": [
@@ -7477,7 +7487,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.943376,
+  "score": 0.9403,
   "first_seen": "2026-12-03T13:52:44Z",
   "last_updated": "2026-12-03T13:52:44Z",
   "pulse": [
@@ -7512,7 +7522,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.940324,
+  "score": 0.937258,
   "first_seen": "2026-12-03T13:49:22Z",
   "last_updated": "2026-12-03T13:49:22Z",
   "pulse": [
@@ -7547,7 +7557,7 @@
    "chips",
    "ai"
   ],
-  "score": 0.936489,
+  "score": 0.933436,
   "first_seen": "2026-12-03T12:30:00Z",
   "last_updated": "2026-12-03T12:30:00Z",
   "pulse": [
@@ -7581,7 +7591,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.936409,
+  "score": 0.933356,
   "first_seen": "2026-12-03T13:45:02Z",
   "last_updated": "2026-12-03T13:45:02Z",
   "pulse": [
@@ -7615,7 +7625,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.935412,
+  "score": 0.932362,
   "first_seen": "2026-12-03T11:18:45Z",
   "last_updated": "2026-12-03T11:18:45Z",
   "pulse": [
@@ -7650,7 +7660,7 @@
    "mobile",
    "google"
   ],
-  "score": 0.933993,
+  "score": 0.930948,
   "first_seen": "2026-12-03T13:42:21Z",
   "last_updated": "2026-12-03T13:42:21Z",
   "pulse": [
@@ -7684,7 +7694,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.929553,
+  "score": 0.926522,
   "first_seen": "2026-12-03T13:37:24Z",
   "last_updated": "2026-12-03T13:37:24Z",
   "pulse": [
@@ -7716,7 +7726,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.92489,
+  "score": 0.921874,
   "first_seen": "2026-12-03T11:07:00Z",
   "last_updated": "2026-12-03T11:07:00Z",
   "pulse": [
@@ -7750,7 +7760,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.923668,
+  "score": 0.920656,
   "first_seen": "2026-12-03T10:00:00Z",
   "last_updated": "2026-12-03T10:00:00Z",
   "pulse": [
@@ -7784,7 +7794,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.923295,
+  "score": 0.920285,
   "first_seen": "2026-12-03T13:30:23Z",
   "last_updated": "2026-12-03T13:30:23Z",
   "pulse": [

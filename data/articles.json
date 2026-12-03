@@ -1,5 +1,19 @@
 [
  {
+  "id": "7060096c6528fb888f09bb481910dc484170e9b3",
+  "url": "https://9to5google.com/2026/12/03/samsung-galaxy-s27-privacy-display-report",
+  "title": "Galaxy S27 Ultra reportedly gets upgraded Privacy Display, smaller Pro does not",
+  "summary": "The key feature on Samsung’s Galaxy S26 Ultra was the Privacy Display, but while there’s an expansion coming in the Galaxy S27 series, only the Ultra will see improvements. more…",
+  "source_id": "9to5google",
+  "source_name": "9to5Google",
+  "source_weight": 1.0,
+  "topics": [
+   "google"
+  ],
+  "published": "2026-12-03T14:55:00Z",
+  "fetched": "2026-12-03T14:56:26.910963Z"
+ },
+ {
   "id": "5964d0025b210c422236586f6b9a062bda3c7329",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM",
   "title": "Mistral unveils new AI model for car crash simulation",
@@ -505,6 +519,18 @@
   ],
   "published": "2026-12-03T14:14:17Z",
   "fetched": "2026-12-03T14:52:58.417717Z"
+ },
+ {
+  "id": "40cc796b013e724a90cf195517f461aad091c367",
+  "url": "https://www.cnet.com/tech/services-and-software/amazon-ai-open-weight-ergo",
+  "title": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
+  "summary": "Ergo was built to run enterprise agents or assist in software development.",
+  "source_id": "cnet",
+  "source_name": "CNET",
+  "source_weight": 1.5,
+  "topics": [],
+  "published": "2026-12-03T14:14:00Z",
+  "fetched": "2026-12-03T14:56:26.910963Z"
  },
  {
   "id": "241df9a466bb7c2b5d75733c6d4108ab0777c6a1",
@@ -31377,63 +31403,6 @@
    "business"
   ],
   "published": "2026-12-01T14:57:36Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "50d3c9a6c8580de767755679392e26d8746208a4",
-  "url": "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography",
-  "title": "Anthropic Releases Papers on Lattice Cryptography",
-  "summary": "Anthropic on Monday released four theoretical papers on lattice cryptography, a technique that uses extremely difficult math problems to encrypt information. The announcement comes after a cryptic post from an Anthropic engineer that triggered fears among corporate cybersecurity executives and ...",
-  "source_id": "theinformation",
-  "source_name": "The Information",
-  "source_weight": 2.0,
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-01T14:55:14Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "ee0c11598bdd012ea0b68d5216aa0b8398241208",
-  "url": "https://www.techspot.com/news/114771-google-finally-you-keep-search-history-without-using.html",
-  "title": "Google will finally let you keep your search history without using it to train AI",
-  "summary": "The company described the move in a short post. It said the new setting lets users opt out of having their \"future activity in Search services ... used to train generative AI models.\" Google said the control will roll out globally over the coming months, and it did not specify... Read Entire Article",
-  "source_id": "techspot",
-  "source_name": "TechSpot",
-  "source_weight": 1.0,
-  "topics": [
-   "chips"
-  ],
-  "published": "2026-12-01T14:54:00Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "dbf39e632c05f6a7c889b52e22737c1c94a45c8c",
-  "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai",
-  "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
-  "summary": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX.",
-  "source_id": "cyberscoop",
-  "source_name": "CyberScoop",
-  "source_weight": 1.5,
-  "topics": [
-   "security",
-   "policy"
-  ],
-  "published": "2026-12-01T14:53:36Z",
-  "fetched": "2026-12-02T21:44:16.461110Z"
- },
- {
-  "id": "5c6ff346eaa66edd2e12991f8c28e4f3bba87e8b",
-  "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted",
-  "title": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
-  "summary": "iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings. more…",
-  "source_id": "9to5mac",
-  "source_name": "9to5Mac",
-  "source_weight": 1.0,
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-01T14:53:29Z",
   "fetched": "2026-12-02T21:44:16.461110Z"
  }
 ]
