@@ -60,6 +60,11 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-03 (scheduled runs never fired)
+- GitHub never fired the `schedule` trigger (0 scheduled runs in the repo's first ~13 h; every run was a
+  push). Config was fine; GitHub is slow to register cron on brand-new repos. Ran `update` by hand and moved
+  the cron minute 7 → 13 to re-register it. If scheduled runs still don't appear, add an outside trigger
+  that calls `workflow_dispatch` every 2 h.
 ### 2026-12-03 (schedule)
 - Update schedule changed from every 15 min to every 2 hours (owner: "for now"). Revert = cron back to
   `*/15 * * * *` in update.yml. Pushes to main still trigger a run.
