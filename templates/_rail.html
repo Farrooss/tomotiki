@@ -1,8 +1,8 @@
-{% from "_macros.html" import ts, orig with context %}
-<aside aria-label="Just in and trending topics">
+{% from "_macros.html" import ts, orig, badge with context %}
+<aside aria-label="{{ L.rail_aria }}">
   {% if just_in %}
   <section class="card">
-    <h2 class="label">Just in</h2>
+    <h2 class="label">{{ L.just_in }}</h2>
     <ol class="tl">
       {% for s in just_in %}
       <li class="ev{% if (now - s.last_updated).total_seconds() < 1200 %} new{% endif %}"><div class="t">{{ ts(s.last_updated, 'long') }} · <b>{{ s.source_name }}</b></div><a href="{{ s.url }}">{{ s.headline }}</a>
@@ -13,10 +13,20 @@
   {% endif %}
   {% if heating %}
   <section class="card">
-    <h2 class="label">Heating up today</h2>
+    <h2 class="label">{{ L.heating }}</h2>
     <ul class="topics">
       {% for t in heating %}
       <li>{{ t.label }} <small>{{ t.count | thousands }}</small><span class="bar" aria-hidden="true"><i style="width:{{ t.pct }}%;background:{{ t.colour }}"></i></span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if blogs %}
+  <section class="card blogs">
+    <h2 class="label">{{ L.blogs }}</h2>
+    <ul class="bl">
+      {% for a in blogs %}
+      <li><div class="by">{{ badge(a.source_name) }}<b>{{ a.source_name }}</b><span aria-hidden="true">·</span>{{ ts(a.published, 'long') }}</div><a href="{{ a.url }}">{{ a.title }}</a></li>
       {% endfor %}
     </ul>
   </section>

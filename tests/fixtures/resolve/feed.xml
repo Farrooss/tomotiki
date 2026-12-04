@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Example Blog - RSS Feed</title>
+  <link>https://example.com/</link>
+  <description>Fixture</description>
+  <item><title>First post about widgets</title><link>https://example.com/1</link><pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate></item>
+  <item><title>Second post &amp; more</title><link>https://example.com/2</link><pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate></item>
+  <item><title>Third post</title><link>https://example.com/3</link><pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate></item>
+</channel>
+</rss>

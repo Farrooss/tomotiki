@@ -1,0 +1,35 @@
+/* tomopress theme "dusk": evening violet. Plum dark, rose and lavender accents, display serif.
+   Loaded after style.css; only overrides. Accent colours come from site.yml / tomopress/themes.py. */
+:root{
+  --ink:#120f1a; --ink2:#191524; --ink3:#211b2f; --rule:#2e2740;
+  --paper:#ede8f5; --soft:#b9b0c9; --mute:#8a8199;
+  --cool:#7dd3c0; --violet:#c9b6ff; --green:#a7d98a;
+  --strong:#fff; --orig:#938aa3; --num-stroke:#433a58; --num-fill:#5c5272;
+  --tint:rgba(255,255,255,.04); --tint2:rgba(255,255,255,.065); --strip:rgba(0,0,0,.25);
+  --glow2:rgba(178,141,255,.07);
+  --serif:"Playfair Display",Georgia,serif; --sans:"DM Sans",system-ui,sans-serif;
+  --mono:"DM Mono",ui-monospace,monospace; --brand:"Playfair Display",Georgia,serif;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --ink:#faf6fb; --ink2:#ffffff; --ink3:#f4edf6; --rule:#e4d9e8;
+    --paper:#1d1626; --soft:#4a3f57; --mute:#6e6380;
+    --cool:#0f766e; --violet:#5b3fc4; --green:#3f7a1f;
+    --strong:#000; --orig:#6e6380; --num-stroke:#cdbfd6; --num-fill:#ab9bb8;
+    --tint:rgba(40,0,60,.03); --tint2:rgba(40,0,60,.05); --strip:rgba(255,255,255,.6);
+    --glow2:rgba(109,79,199,.05);
+  }
+}
+:root[data-theme="light"]{
+  --ink:#faf6fb; --ink2:#ffffff; --ink3:#f4edf6; --rule:#e4d9e8;
+  --paper:#1d1626; --soft:#4a3f57; --mute:#6e6380;
+  --cool:#0f766e; --violet:#5b3fc4; --green:#3f7a1f;
+  --strong:#000; --orig:#6e6380; --num-stroke:#cdbfd6; --num-fill:#ab9bb8;
+  --tint:rgba(40,0,60,.03); --tint2:rgba(40,0,60,.05); --strip:rgba(255,255,255,.6);
+  --glow2:rgba(109,79,199,.05);
+}
+.lead h1{font-weight:800;letter-spacing:0}
+.row h2{font-weight:600;letter-spacing:0}
+.word.logo{font-weight:800;letter-spacing:-.02em}
+.lead{border-radius:20px}
+.card{border-radius:20px}

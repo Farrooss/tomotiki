@@ -4,21 +4,23 @@ Reads data/articles.json (+ previous data/stories.json), writes data/stories.jso
 
 Embeddings
 ----------
-fastembed ``BAAI/bge-small-en-v1.5`` (ONNX, CPU) on ``title + ". " + summary[:300]``,
-L2-normalised so a dot product is cosine similarity. Vectors are cached by
-article id in ``.cache/embeddings.npz`` so a run only embeds new articles; the
-model itself is cached in ``.cache/fastembed``. Tests replace ``embed_texts``.
+fastembed (ONNX, CPU) on ``title + ". " + summary[:300]``; the model comes from
+config/site.yml (``embedding_model: auto`` = ``BAAI/bge-small-en-v1.5`` for English,
+``paraphrase-multilingual-MiniLM-L12-v2`` for any other language). L2-normalised so a dot
+product is cosine similarity. Vectors are cached by article id in
+``.cache/embeddings-<model>.npz`` so a run only embeds new articles; the model itself is
+cached in ``.cache/fastembed``. Tests replace ``embed_texts``.
 
 Clustering (average linkage with a pairwise floor)
 --------------------------------------------------
 1. Walk articles oldest -> newest. Each article joins the existing cluster with
    the highest MEAN cosine similarity to its members (dot product with the
    unnormalised mean vector) if that mean is >= THRESHOLD, no single member is
-   below THRESHOLD - PAIR_SLACK, and the cluster's time span stays <= 36h.
+   below THRESHOLD - PAIR_SLACK, and the cluster's time span stays <= the pace's span.
    Otherwise it starts a new cluster.
 2. Merge pass: repeatedly merge the pair of clusters with the highest mean
    cross-pair similarity while it is >= THRESHOLD, under the same floor and
-   36h span rules. This fixes order effects (two early articles that started
+   span rules. This fixes order effects (two early articles that started
    separate clusters).
 
 Why: comparing with a *normalised* centroid inflates similarity as a cluster
@@ -28,7 +30,10 @@ Plain mean similarity (average linkage) has no such inflation, and the
 pairwise floor stops loosely-related hitchhikers (complete-linkage-ish), so
 there is no single-linkage chaining either.
 
-THRESHOLD defaults to 0.74 (env TOMOTIKI_THRESHOLD), PAIR_SLACK to 0.10. Tuned on
+THRESHOLD comes from site.yml `threshold` or env TOMOPRESS_THRESHOLD; the default `auto` takes
+the model's base (0.74 for bge-small-en) and raises it for narrow subjects, measured as the
+length of the mean article vector (config.auto_threshold): a one-club football site, where every
+article shares "Manchester United", needs ~0.78. PAIR_SLACK is 0.10. The English value was tuned on
 2,314 real articles (Dec 2026): 0.72 merged topic blobs ("Gemini anything"),
 0.77+ split single events across several stories. bge-small similarities: random
 tech pairs ~0.47, same-company-different-event up to ~0.72, same event 0.75-0.95.
@@ -40,7 +45,7 @@ Story fields
   overlapping previous story (earliest wins), else the earliest fetch time.
 - lead: highest source_weight, tie -> earliest. first_reported_by: earliest article.
 - outlets: distinct source names, by weight desc. A source posting twice counts once.
-- topics: detected per article from its own text (tomotiki/topics.py), kept if shared by >=30% of members.
+- topics: detected per article from its own text (tomopress/topics.py + config/topics.yml), kept if shared by >=30% of members.
 - pulse: articles per 15-min bucket over the last 2h, 8 buckets, oldest -> newest.
 - headline = original_headline = lead title; description = lead summary trimmed
   to ~220 chars (the rewrite stage may replace both).
@@ -49,14 +54,19 @@ An article's time is min(published, fetched) (guards against future-dated feeds)
 
 Ranking score
 -------------
-Each distinct outlet adds heat that fades with the age of ITS first article on the story:
+Each distinct outlet adds heat that fades with the age of ITS first article on the story
+(H = half-life, S = stale-after, SH = stale half-life; all from the pace in site.yml,
+"fast" = 12h / 6h / 6h):
 
-    w'(source) = 1 + (weight - 1) * 0.15          # 3.0 wire -> 1.3, 0.5 blog -> 0.93
-    heat       = sum over distinct sources of  w' * 0.5 ** (hours since that source's first article / 12)
-    stale      = 0.5 ** (max(0, hours since the story's NEWEST article - 6) / 6)
+    w'(source) = 1 + (weight - 1) * D             # D = pace weight_damp: fast 0.15 (3.0 wire -> 1.3)
+    heat       = sum over distinct sources of  w' * 0.5 ** (hours since that source's first article / H)
+    stale      = 0.5 ** (max(0, hours since the story's NEWEST article - S) / SH)
     score      = heat * stale
 
-Why (owner feedback, 2026-12-03): the old formula (W**0.8 * decay-from-newest * velocity) let
+With few sources (a small niche) most stories have one outlet; the same formula then ranks
+them by recency and source weight, which is what a reader expects.
+
+Why (tomotiki owner feedback, 2026-12-03): the old formula (W**0.8 * decay-from-newest * velocity) let
 a few prestige outlets, or one fresh straggler article, push older and smaller stories above
 newer stories with more outlets. Now the number of outlets matters most, newer coverage counts
 more than older coverage, source prestige only nudges, and a story with no new coverage for
@@ -69,7 +79,6 @@ from __future__ import annotations
 
 import logging
 import math
-import os
 import re
 import sys
 from collections import Counter
@@ -78,21 +87,14 @@ from datetime import datetime, timedelta, timezone
 
 import numpy as np
 
-from . import store
+from . import config, store
 from .topics import story_topics
 from .models import Article, Story, utcnow
 
-log = logging.getLogger("tomotiki.cluster")
+log = logging.getLogger("tomopress.cluster")
 
-MODEL_NAME = "BAAI/bge-small-en-v1.5"
-THRESHOLD = float(os.environ.get("TOMOTIKI_THRESHOLD", "0.74"))
-WINDOW = timedelta(hours=36)
 PAIR_SLACK = 0.10  # every member pair must still be >= THRESHOLD - PAIR_SLACK
 MAX_STORIES = 200
-HALF_LIFE_H = 12.0        # each outlet's contribution halves every 12h
-WEIGHT_DAMP = 0.15        # how much source prestige counts (0 = every outlet equal)
-STALE_AFTER_H = 6.0       # no new coverage for this long -> story starts fading fast
-STALE_HALF_LIFE_H = 6.0
 PULSE_BUCKETS = 8
 PULSE_STEP = timedelta(minutes=15)
 DESCRIPTION_MAX = 220
@@ -100,7 +102,41 @@ DESCRIPTION_MAX = 220
 
 # --------------------------------------------------------------------------- embeddings
 
-_model = None
+def model_name() -> str:
+    return config.load().site.embedding
+
+
+_last_threshold: float | None = None
+
+
+def narrowness(vecs: np.ndarray) -> float:
+    """Length of the mean normalised vector: ~0.7 for a broad subject, ~0.8+ for one club."""
+    if vecs.ndim != 2 or len(vecs) == 0:
+        return 0.0
+    return float(np.linalg.norm(vecs.mean(axis=0)))
+
+
+def similarity_threshold(vecs: np.ndarray | None = None) -> float:
+    """The fixed threshold from config, or (threshold: auto) one measured from the articles."""
+    fixed = config.load().site.similarity_threshold
+    if fixed is not None:
+        return fixed
+    model = model_name()
+    if vecs is None or len(vecs) < 20:   # too few articles to measure: use the model's base
+        return config.THRESHOLDS.get(model, config.DEFAULT_THRESHOLD)
+    return config.auto_threshold(model, narrowness(vecs))
+
+
+def _pace():
+    return config.load().site.pace_settings
+
+
+def span() -> timedelta:
+    """Max time between a story's first and last article."""
+    return timedelta(hours=_pace().span_h)
+
+
+_models: dict = {}
 
 
 def cache_dir():
@@ -109,12 +145,18 @@ def cache_dir():
 
 def embed_texts(texts: list[str]) -> np.ndarray:
     """Embed texts with fastembed. Replaced in tests with a fake."""
-    global _model
-    if _model is None:
+    name = model_name()
+    if name not in _models:
         from fastembed import TextEmbedding
 
-        _model = TextEmbedding(MODEL_NAME, cache_dir=str(cache_dir() / "fastembed"))
-    return np.array(list(_model.embed(texts)), dtype=np.float32)
+        _models[name] = TextEmbedding(name, cache_dir=str(cache_dir() / "fastembed"))
+    return np.array(list(_models[name].embed(texts)), dtype=np.float32)
+
+
+def _cache_file():
+    """One vector cache per model: switching models must not mix vector spaces."""
+    slug = re.sub(r"[^a-z0-9]+", "-", model_name().lower()).strip("-")
+    return cache_dir() / f"embeddings-{slug}.npz"
 
 
 def article_text(a: Article) -> str:
@@ -129,7 +171,7 @@ def _normalise(m: np.ndarray) -> np.ndarray:
 
 def get_vectors(articles: list[Article]) -> np.ndarray:
     """Normalised embedding per article (rows aligned with `articles`), cached on disk."""
-    path = cache_dir() / "embeddings.npz"
+    path = _cache_file()
     cached: dict[str, np.ndarray] = {}
     if path.exists():
         try:
@@ -149,7 +191,7 @@ def get_vectors(articles: list[Article]) -> np.ndarray:
     if missing or len(cached) != len(articles):
         path.parent.mkdir(parents=True, exist_ok=True)
         ids = np.array([a.id for a in articles])
-        tmp = path.with_name("embeddings.tmp.npz")
+        tmp = path.with_name(path.stem + ".tmp.npz")
         np.savez(tmp, ids=ids, vecs=out)
         tmp.replace(path)
     return out
@@ -182,7 +224,8 @@ class _Cluster:
 
 def group(articles: list[Article], vecs: np.ndarray, threshold: float | None = None) -> list[list[int]]:
     """Return clusters as lists of indices into `articles`."""
-    thr = THRESHOLD if threshold is None else threshold
+    thr = similarity_threshold(vecs) if threshold is None else threshold
+    window = span()
     order = sorted(range(len(articles)), key=lambda i: atime(articles[i]))
     clusters: list[_Cluster] = []
     cents = np.zeros((len(articles), vecs.shape[1] if vecs.ndim == 2 else 0), dtype=np.float32)
@@ -194,7 +237,7 @@ def group(articles: list[Article], vecs: np.ndarray, threshold: float | None = N
             cand = np.nonzero(sims >= thr)[0]
             for j in cand[np.argsort(-sims[cand])]:
                 c = clusters[j]
-                if (max(c.t_max, t) - min(c.t_min, t) <= WINDOW
+                if (max(c.t_max, t) - min(c.t_min, t) <= window
                         and float((vecs[c.members] @ vecs[i]).min()) >= thr - PAIR_SLACK):
                     best = int(j)
                     break
@@ -239,8 +282,8 @@ def _span(a: _Cluster, b: _Cluster) -> timedelta:
 
 
 def _compatible(a: _Cluster, b: _Cluster, vecs: np.ndarray, thr: float) -> bool:
-    """Merged span stays within WINDOW and no cross pair is below thr - PAIR_SLACK."""
-    if _span(a, b) > WINDOW:
+    """Merged span stays within the pace's span and no cross pair is below thr - PAIR_SLACK."""
+    if _span(a, b) > span():
         return False
     return float((vecs[a.members] @ vecs[b.members].T).min()) >= thr - PAIR_SLACK
 
@@ -280,12 +323,13 @@ def score(members: list[Article], now: datetime) -> float:
         prev = first_by_source.get(a.source_id)
         if prev is None or t < prev[0]:
             first_by_source[a.source_id] = (t, a.source_weight)
+    pace = _pace()
     heat = 0.0
     for t, w in first_by_source.values():
         age_h = max(0.0, (now - t).total_seconds() / 3600)
-        heat += (1 + (w - 1) * WEIGHT_DAMP) * 0.5 ** (age_h / HALF_LIFE_H)
+        heat += (1 + (w - 1) * pace.weight_damp) * 0.5 ** (age_h / pace.half_life_h)
     newest_h = max(0.0, (now - max(atime(a) for a in members)).total_seconds() / 3600)
-    stale = 0.5 ** (max(0.0, newest_h - STALE_AFTER_H) / STALE_HALF_LIFE_H)
+    stale = 0.5 ** (max(0.0, newest_h - pace.stale_after_h) / pace.stale_half_life_h)
     return heat * stale
 
 
@@ -341,15 +385,20 @@ def cluster_articles(articles: list[Article], previous: list[Story] | None = Non
     now = now or utcnow()
     if not articles:
         return []
-    # one entry per article id (collector dedups, but be safe)
-    articles = list({a.id: a for a in articles}.values())
+    # one entry per article id (collector dedups, but be safe); blog posts are listed
+    # separately by the build stage and never clustered or ranked
+    articles = list({a.id: a for a in articles if a.kind == "news"}.values())
+    if not articles:
+        return []
     if vecs is None:
         vecs = get_vectors(articles)
+    global _last_threshold
+    _last_threshold = similarity_threshold(vecs)   # remembered for the log line in main()
     prev = {s.id: s for s in previous or []}
     prev_by_article = {aid: s for s in previous or [] for aid in s.article_ids}
     stories = [
         build_story([articles[i] for i in grp], prev, prev_by_article, now)
-        for grp in group(articles, vecs)
+        for grp in group(articles, vecs, threshold=_last_threshold)
     ]
     stories.sort(key=lambda s: (-s.score, s.id))
     return stories[:MAX_STORIES]
@@ -370,8 +419,8 @@ def main() -> None:
     stories = cluster_articles(articles, store.load_stories())
     store.save_stories(stories)
     multi = sum(1 for s in stories if len(s.article_ids) > 1)
-    log.info("cluster: %d articles -> %d stories (%d multi-article), threshold %.2f",
-             len(articles), len(stories), multi, THRESHOLD)
+    log.info("cluster: %d articles -> %d stories (%d multi-article), model %s, threshold %.2f",
+             len(articles), len(stories), multi, model_name(), _last_threshold or 0.0)
     if log.isEnabledFor(logging.DEBUG) or "--explain" in sys.argv:
         debug_dump(stories, articles)
 

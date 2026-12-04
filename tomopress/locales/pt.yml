@@ -1,0 +1,69 @@
+# Built-in Portuguese translation. A site with `language: pt` (or pt-BR, pt-PT) uses it
+# automatically; any key under `labels:` in config/site.yml still wins.
+name: Português
+thousands: "."
+labels:
+  live: AO VIVO
+  listening: Lendo os feeds…
+  skip: Ir para as notícias
+  top: Destaques
+  latest: Últimas
+  rss: RSS
+  sources: fontes
+  source: fonte
+  articles_today: artigos hoje
+  updated_utc: atualizado (UTC)
+  since_refresh: desde a atualização
+  biggest: A notícia do momento
+  also_big: Também em destaque
+  biggest_in: "O mais acompanhado agora em {topic}"
+  more_in: "Mais sobre {topic}"
+  just_in: Acabou de chegar
+  heating: Em alta hoje
+  outlet: veículo
+  outlets: veículos
+  covering: noticiam
+  first_to_report: primeiro a publicar
+  first_reported_by: "publicado primeiro por {source}"
+  rewritten: reescrito
+  rewritten_short: reesc.
+  rewritten_title: Título reescrito para ser específico; o original está abaixo
+  original_headline: "Título original:"
+  warming_title: Aquecendo
+  warming_body: As primeiras notícias chegam na próxima atualização. O site está lendo os feeds e descobrindo do que todos estão falando.
+  footer_ranked: "Ordenado automaticamente a partir de {count} {sources} · cada título leva ao seu veículo"
+  built: Gerado
+  now: agora
+  just_now: agora mesmo
+  ago: "há {age}"
+  min: min
+  theme_auto: Auto
+  theme_light: Claro
+  theme_dark: Escuro
+  contact: Contato
+  credit: Feito com tomopress
+  blogs: Dos blogs
+  age_m: "{n} min"
+  age_h: "{n} h"
+  age_d: "{n} d"
+  home_aria: "{name}, início"
+  nav_aria: Seções
+  ticker_aria: Títulos mais recentes
+  top_aria: Principais notícias
+  rail_aria: Acabou de chegar, temas e blogs
+  theme_aria: "Tema de cores: {mode}. Clique para mudar."
+  theme_auto_long: automático (segue o sistema)
+  density_aria: "Tamanho do texto e espaçamento"
+  density_smaller: "Mais compacto"
+  density_bigger: "Maior"
+  density_compact: "Compacto"
+  density_comfortable: "Confortável"
+  density_big: "Grande"
+  pulse_aria: "Artigos a cada 15 minutos nas últimas 2 horas: {counts}"
+  outlet_story: "A notícia de {outlet}"
+  more_outlets: "Mostrar mais {n} veículos"
+  reported_by: Publicado por
+  read_story: Ler a notícia
+  not_found_title: Página não encontrada
+  not_found_body: Esta página não existe ou foi movida. As notícias de hoje estão na página inicial.
+  back_home: Ir para a página inicial

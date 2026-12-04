@@ -5,8 +5,8 @@ import anthropic
 import httpx
 import pytest
 
-from tomotiki import rewrite, store
-from tomotiki.models import Article, Rewrite, Story, utcnow
+from tomopress import rewrite, store
+from tomopress.models import Article, Rewrite, Story, utcnow
 
 NOW = utcnow()
 
@@ -16,7 +16,7 @@ def tmp_store(tmp_path, monkeypatch):
     monkeypatch.setattr(store, "ROOT", tmp_path)
     monkeypatch.setattr(store, "DATA", tmp_path / "data")
     monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
-    monkeypatch.delenv("TOMOTIKI_MODEL", raising=False)
+    monkeypatch.delenv("TOMOPRESS_MODEL", raising=False)
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test-key")
 
 
@@ -124,7 +124,7 @@ def test_rewrites_batches_and_request_shape(monkeypatch):
 
 
 def test_model_env_override(monkeypatch):
-    monkeypatch.setenv("TOMOTIKI_MODEL", "claude-opus-5-5")
+    monkeypatch.setenv("TOMOPRESS_MODEL", "claude-opus-5-5")
     seed(1)
     client = install(monkeypatch, clickbait_everything)
     rewrite.main()

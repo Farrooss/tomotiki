@@ -1,0 +1,121 @@
+# Topics for the football example (Manchester United), written by hand.
+# Each topic: slug (used in the URL: /transfers/), label (shown on the page),
+# words (case-insensitive patterns) and optional case_words (case-sensitive).
+# A title match gives 2 points, a summary match 1; an article gets a topic at 2 points.
+# Patterns are regular expressions: \w* matches any word ending.
+- slug: transfers
+  label: Transfers
+  words:
+  - 'transfers?'
+  - 'signings?'
+  - 'sign(?:s|ed)?'
+  - 'bids?'
+  - 'fees?'
+  - 'loans?'
+  - 'targets?'
+  - 'deals?'
+  - 'contracts?'
+  - 'release clause'
+  - 'january window'
+  - 'transfer window'
+  - 'swoop'
+  - 'medical'
+  - '£\d+(?:\.\d+)?m'
+  - 'agree(?:s|d)? terms'
+  - 'exit'
+  - 'sell(?:s|ing)?'
+- slug: injuries
+  label: Injuries
+  words:
+  - 'injur(?:y|ies|ed)'
+  - 'hamstring'
+  - 'knee'
+  - 'ankle'
+  - 'groin'
+  - 'fitness'
+  - 'ruled out'
+  - 'sidelined'
+  - 'setback'
+  - 'surgery'
+  - 'team news'
+  - 'return(?:s|ing)? to training'
+  - 'blow'
+  - 'suspen(?:ded|sion)'
+- slug: matches
+  label: Matches
+  words:
+  - '\d+-\d+'
+  - 'vs?\.?'
+  - 'player ratings'
+  - 'match report'
+  - 'preview'
+  - 'predicted line-?up'
+  - 'line-?ups?'
+  - 'kick-?off'
+  - 'draw'
+  - 'defeat'
+  - 'win(?:s|ning)?'
+  - 'beat(?:s|en)?'
+  - 'goals?'
+  - 'premier league'
+  - 'europa league'
+  - 'fa cup'
+  - 'carabao cup'
+  - 'derby'
+  - 'old trafford'
+- slug: manager
+  label: Manager
+  words:
+  - 'manager'
+  - 'head coach'
+  - 'boss'
+  - 'pochettino'
+  - 'amorim'
+  - 'press conference'
+  - 'sack(?:ed|ing)?'
+  - 'tactics?'
+  - 'formation'
+  - 'assistant'
+- slug: academy
+  label: Academy
+  words:
+  - 'academy'
+  - 'youth'
+  - 'under-?(?:18|21)s?'
+  - 'u18s?|u21s?'
+  - 'teenager'
+  - 'wonderkid'
+  - 'carrington'
+  - 'prospect'
+  - 'debut'
+  - 'fa youth cup'
+- slug: women
+  label: Women
+  words:
+  - 'women'
+  - 'wsl'
+  - "women's super league"
+  - 'lionesses'
+  - 'marc skinner'
+  case_words:
+  - WSL
+- slug: ownership
+  label: Ownership
+  words:
+  - 'ratcliffe'
+  - 'ineos'
+  - 'glazers?'
+  - 'takeover'
+  - 'owners?(?:ship)?'
+  - 'berrada'
+  - 'finances?'
+  - 'financial'
+  - 'revenue'
+  - 'debt'
+  - 'profits?'
+  - 'losses'
+  - 'stadium'
+  - 'new old trafford'
+  - 'redundanc(?:y|ies)'
+  - 'ticket prices?'
+  - 'beckham'

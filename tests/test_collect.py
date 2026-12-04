@@ -10,8 +10,10 @@ from pathlib import Path
 import httpx
 import pytest
 
-from tomotiki import collect, store
-from tomotiki.collect import (
+from tests.conftest import use_config
+
+from tomopress import collect, store
+from tomopress.collect import (
     article_id,
     canonical_url,
     clean_text,
@@ -19,7 +21,7 @@ from tomotiki.collect import (
     merge,
     parse_feed,
 )
-from tomotiki.models import Article, Source
+from tomopress.models import Article, Source
 
 FIXTURES = Path(__file__).parent / "fixtures" / "feeds"
 NOW = datetime(2026, 12, 3, 12, 0, tzinfo=timezone.utc)
@@ -251,7 +253,7 @@ def root(tmp_path, monkeypatch):
     monkeypatch.setattr(store, "ROOT", tmp_path)
     monkeypatch.setattr(store, "DATA", tmp_path / "data")
     monkeypatch.setattr(collect, "utcnow", lambda: NOW)
-    (tmp_path / "sources.yaml").write_text(SOURCES_YAML)
+    use_config(monkeypatch, tmp_path / "config", "name: Test\nsubject: tests\npace: fast\n", SOURCES_YAML)
     return tmp_path
 
 
@@ -278,14 +280,14 @@ def make_transport(requests: list[httpx.Request]):
 
 def test_main_end_to_end(root, caplog):
     requests: list[httpx.Request] = []
-    caplog.set_level("INFO", logger="tomotiki.collect")
+    caplog.set_level("INFO", logger="tomopress.collect")
     collect.main(transport=make_transport(requests))
 
     articles = store.load_articles()
     assert len(articles) == 6  # 4 from RSS + 2 from Atom
     assert articles == sorted(articles, key=lambda a: a.published, reverse=True)
     assert {r.url.host for r in requests} == {"example.com", "example.org", "down.example", "err.example"}
-    assert requests[0].headers["user-agent"] == collect.USER_AGENT
+    assert requests[0].headers["user-agent"] == collect.config.user_agent()
 
     state = json.loads((root / "data" / "feed_state.json").read_text())
     assert state == {

@@ -44,10 +44,9 @@ it is what the next Claude session starts from.
    - Later: optional small ranking boost from clicks (keep minor), weekly summary of top pages/clicks/referrers.
 9. Later: multi-section refactor (tech becomes one section; niche sections) — see
    ARCHITECTURE "Future: multiple sections".
-10. **tomopress template (2026-12-04):** tomotiki's engine was generalised into a GitHub template for any niche:
-   https://github.com/Farrooss/tomopress-template (private until v0.1). tomotiki's settings are its `examples/tech`.
-   Migrating tomotiki onto it happens ONLY when the owner says the template is ready. Until then, fixes made here
-   may need porting there (and vice versa: e.g. outlet-name cleanup, threshold auto, require/exclude filters).
+10. **tomopress (2026-12-04):** tomotiki now runs on the tomopress template's engine (owner asked to rebase it).
+   Engine fixes go to https://github.com/Farrooss/tomopress-template, then come here with Actions → Update engine
+   (needs the template public with a release; until then copy the engine paths by hand). See the log entry below.
 
 ## Known issues / ideas (pick from here)
 0. **RSS out:** only one `feed.xml` (top 30 by rank). Offered to owner: per-topic feeds (`/ai/feed.xml` …)
@@ -64,6 +63,30 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-04 (moved onto tomopress)
+- At the owner's request ("Rebase tomotiki on tomopress"), the `tomotiki/` package, `templates/`, `static/`,
+  `tests/` and `sources.yaml` were replaced by the tomopress template's engine (template `main` at 2579a0b
+  plus f9974d1 on its branch `ccr-938817f4-c9pwb1`: the density option and owner logo files).
+  tomotiki's own settings are in `config/`:
+  - `site.yml`: name, tagline, fast pace, 2-hour updates, threshold 0.74, `credit: false`. The footer
+    link would point at a private repo.
+  - `sources.yml`: the same 143 feeds. `topics.yml`: the same 17 topics.
+  - `logo.html`, `custom.css`, `favicon.svg`: the "Pulse v1" logo and the `t··` favicon, unchanged.
+- `data/*.json` carries over as it is (same schema). The first CI run re-embeds once, because the cache key
+  is now `tomopress-cache-`.
+- Workflows are now the template's `update.yml` (hourly cron, `tomopress due` skips until 2 h have passed),
+  `test.yml`, `update-engine.yml` and `add-source.yml`. `update.yml` still reads the old `TOMOTIKI_MODEL` and
+  `TOMOTIKI_BASE_URL` variables if the `TOMOPRESS_*` ones aren't set.
+- Side by side with the old build from the same data, the page looks the same at desktop and phone width.
+  Small differences come from the template:
+  - The header counts configured sources (143), not sources with articles in the window (131).
+  - The nav orders topics slightly differently.
+  - Some topic chips have different colours (chips use `c-1…c-6`).
+  - New: 404 page, sitemap.xml and robots.txt.
+- 269 tests pass. Feeds and the embedding model couldn't be fetched from the cloud session, so the first full
+  run happens in CI.
+- **Not merged yet:** the work is on branch `ccr-938817f4-c9pwb1`. The site keeps running from `main` until
+  the owner merges.
 ### 2026-12-03 (density option)
 - Added a Compact / Comfortable / Big control (− / + next to the theme toggle), remembered per browser.
   Owner approved from screenshots; phone placement at the end of the scrolling nav accepted. 94 tests pass.

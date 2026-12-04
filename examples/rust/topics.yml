@@ -1,0 +1,147 @@
+# Topics for the Rust example, written by hand. Six, not eight: ~3 articles a day
+# left separate Async and Embedded pages empty for days.
+# Each topic: slug (used in the URL: /linux/), label (shown on the page),
+# words (case-insensitive patterns) and optional case_words (case-sensitive).
+# A title match gives 2 points, a summary match 1; an article gets a topic at 2 points.
+# Patterns are regular expressions: crates? matches crate and crates; \d matches a digit.
+- slug: releases
+  label: Releases
+  words:
+  - rust 1\.\d+
+  - v?\d+\.\d+(\.\d+)? (is )?(released|is out|now available)
+  - announcing [\w-]+ \d
+  - released?
+  - release candidate
+  - changelog
+  - edition 20\d\d
+  - 20\d\d edition
+- slug: language
+  label: Language, compiler & async
+  words:
+  - rustc
+  - compiler
+  - borrow checker
+  - traits?
+  - generics
+  - lifetimes?
+  - type system
+  - unsafe
+  - const (fn|generics|eval)
+  - specialization
+  - polonius
+  - miri
+  - rfcs?
+  - nightly
+  - stabili[sz](e|ed|ation)
+  - macros?
+  - llvm
+  - gcc
+  - cranelift
+  - language design
+  - types team
+  - lang team
+  - never type
+  - editions?
+  - async
+  - await
+  - futures?
+  - tokio
+  - async-std
+  - smol
+  - executors?
+  - runtimes?
+  - hyper
+  - axum
+- slug: linux
+  label: Linux & systems
+  words:
+  - linux
+  - kernel
+  - rust for linux
+  - rust-for-linux
+  - drivers?
+  - nova
+  - binder
+  - linus torvalds
+  - debian
+  - fedora
+  - ubuntu
+  - apt
+  - coreutils
+  - uutils
+  - sudo-rs
+- slug: security
+  label: Security
+  words:
+  - security
+  - vulnerabilit(y|ies)
+  - cve-\d+
+  - memory[- ]safe(ty)?
+  - exploits?
+  - supply[- ]chain
+  - malicious
+  - malware
+  - typosquat\w*
+  - advisory
+  - rustsec
+  - cisa
+  - audit
+  case_words:
+  - CVE
+- slug: community
+  label: Foundation & community
+  words:
+  - rust foundation
+  - foundation
+  - rustconf
+  - rustnl
+  - eurorust
+  - rustweek
+  - conference
+  - grants?
+  - fellowship
+  - governance
+  - leadership council
+  - survey
+  - trademark
+  - project goals?
+  - maintainers?
+  - this week in rust
+  - hiring
+  - jobs?
+- slug: tooling
+  label: Tooling, crates & embedded
+  words:
+  - cargo
+  - crates?
+  - crates\.io
+  - clippy
+  - rustfmt
+  - rust-analyzer
+  - rustup
+  - docs\.rs
+  - ides?
+  - lsp
+  - wasm
+  - webassembly
+  - bevy
+  - tauri
+  - build times?
+  - linker
+  - debugger
+  - profil(er|ing)
+  - embedded
+  - microcontrollers?
+  - firmware
+  - no_std
+  - bare[- ]metal
+  - esp32
+  - stm32
+  - rp2040
+  - risc-?v
+  - arm cortex
+  - embassy
+  - rtos
+  - automotive
+  - safety[- ]critical
+  - ferrocene

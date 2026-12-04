@@ -4,11 +4,11 @@
 {% if empty or not lead %}
 {{ empty_state() }}
 {% else %}
-<section aria-label="Top stories">
-  <h2 class="label">{{ lead_label | default('Biggest story right now') }}</h2>
+<section aria-label="{{ L.top_aria }}">
+  <h2 class="label">{{ lead_label | default(L.biggest) }}</h2>
   {{ lead_card(lead) }}
   {% if rows %}
-  <h2 class="label gap">{{ rows_label | default('Also big') }}</h2>
+  <h2 class="label gap">{{ rows_label | default(L.also_big) }}</h2>
   {% for s in rows %}{{ row(s, first_rank + loop.index0) }}{% endfor %}
   {% endif %}
 </section>

@@ -1,38 +1,57 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ site.language }}" dir="{{ dir }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-{% set full_title = (title ~ " · tomotiki") if title else "tomotiki — Tech news with a pulse" %}
-{% set desc = "Tech news with a pulse. The stories most outlets are covering right now, ranked automatically from " ~ stats.sources ~ " sources. What’s hot rises to the top. What’s not fades away." %}
+{% set full_title = (title ~ " · " ~ site.name) if title else (site.name ~ (" — " ~ site.tagline_lines[0] if site.tagline_lines else "")) %}
+{% set desc = description | default(site.meta_description) %}
 <title>{{ full_title }}</title>
 <meta name="description" content="{{ desc }}">
-<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+{% if site.google_site_verification and page == "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{% endif %}
+{% if site.bing_site_verification and page == "" %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+{% endif %}
+{% if noindex %}<meta name="robots" content="noindex">
+{% endif %}
+<meta name="theme-color" content="{{ theme.ink_dark }}" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="{{ theme.ink_light }}" media="(prefers-color-scheme: light)">
 <script>/* apply a saved theme before first paint (no flash); default = follow the system */
 try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;
  var d=localStorage.getItem("density");if(d==="compact"||d==="big")document.documentElement.dataset.density=d}catch(e){}</script>
-<meta name="color-scheme" content="dark">
-<link rel="canonical" href="{{ base_url }}{{ page }}">
+<meta name="color-scheme" content="dark light">
+{% if not noindex %}<link rel="canonical" href="{{ base_url }}{{ page }}">
+{% endif %}
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="tomotiki">
+<meta property="og:locale" content="{{ og_locale }}">
+<meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ full_title }}">
 <meta property="og:description" content="{{ desc }}">
-<meta property="og:url" content="{{ base_url }}{{ page }}">
+{% if not noindex %}<meta property="og:url" content="{{ base_url }}{{ page }}">
+{% endif %}
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ full_title }}">
+<meta name="twitter:description" content="{{ desc }}">
 <link rel="icon" href="{{ root }}favicon.svg?v={{ asset_v['favicon.svg'] }}" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="tomotiki" href="{{ root }}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ root }}feed.xml">
+<link rel="sitemap" type="application/xml" href="{{ root }}sitemap.xml">
+{% for block in jsonld | default([]) %}<script type="application/ld+json">{{ block | tojson }}</script>
+{% endfor %}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500;1,9..144,700&family=Space+Grotesk:wght@700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="{{ theme.fonts_url }}" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}style.css?v={{ asset_v['style.css'] }}">
+{% if theme_css %}<link rel="stylesheet" href="{{ root }}theme.css?v={{ asset_v['theme.css'] }}">
+{% endif %}
+{% if custom_css %}<link rel="stylesheet" href="{{ root }}custom.css?v={{ asset_v['custom.css'] }}">
+{% endif %}
+<style>{{ accent_css | safe }}</style>
 </head>
 <body>
-<a class="skip" href="#content">Skip to stories</a>
+<a class="skip" href="#content">{{ L.skip }}</a>
 
 <div class="strip"><div class="wrap">
-  <span class="live">LIVE</span>
+  <span class="live">{{ L.live }}</span>
   {% if ticker %}
-  <div class="ticker" aria-label="Newest headlines">
+  <div class="ticker" role="region" aria-label="{{ L.ticker_aria }}">
     <div class="track" style="--dur:{{ ticker | length * 16 }}s">
     {% for copy in (1, 2) %}{# second copy makes the loop seamless; hidden from screen readers and tab order #}
     {% for s in ticker %}
@@ -42,31 +61,31 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
     </div>
   </div>
   {% else %}
-  <div class="ticker"><span>Listening to the feeds…</span></div>
+  <div class="ticker"><span>{{ L.listening }}</span></div>
   {% endif %}
 </div></div>
 
 <div class="wrap">
   <header class="mast">
     <div class="brand">
-      <a href="{{ root }}" class="word logo" aria-label="tomotiki, home"><span aria-hidden="true"><span class="lt">t</span>omot<span class="li hot pulse">ı</span>k<span class="li amb">ı</span></span></a>
+      <a href="{{ root }}" class="word logo {{ wordmark_class }}" aria-label="{{ L.home_aria.format(name=site.name) }}"><span aria-hidden="true">{% if logo_html %}{{ logo_html }}{% else %}{{ site.name }}<span class="dot"></span>{% endif %}</span></a>
     </div>
-    <p class="tag">Tech news with a pulse.<br>What’s hot rises to the top. What’s not fades away.</p>
+    {% if site.tagline_lines %}<p class="tag">{{ site.tagline_lines | join('<br>' | safe) }}</p>{% endif %}
     <div class="stats">
-      <div><b>{{ stats.sources | thousands }}</b>{{ plural(stats.sources, 'source') }}</div>
-      <div><b>{{ stats.today | thousands }}</b>articles today</div>
-      <div><b><time datetime="{{ iso(now) }}" data-ts="{{ iso(now) }}" data-age="since">{{ now.strftime('%H:%M') }}</time></b><span class="updl">updated UTC</span></div>
+      <div><b>{{ stats.sources | thousands }}</b>{{ L.source if stats.sources == 1 else L.sources }}</div>
+      <div><b>{{ stats.today | thousands }}</b>{{ L.articles_today }}</div>
+      <div><b><time datetime="{{ iso(now) }}" data-ts="{{ iso(now) }}" data-age="since">{{ now.strftime('%H:%M') }}</time></b><span class="updl">{{ L.updated_utc }}</span></div>
     </div>
   </header>
-  <nav aria-label="Sections">
-    <a href="{{ root }}"{% if current == 'top' %} class="on" aria-current="page"{% endif %}>Top</a>
-    <a href="{{ root }}latest/"{% if current == 'latest' %} class="on" aria-current="page"{% endif %}>Latest</a>
+  <nav aria-label="{{ L.nav_aria }}">
+    <a href="{{ root }}"{% if current == 'top' %} class="on" aria-current="page"{% endif %}>{{ L.top }}</a>
+    <a href="{{ root }}latest/"{% if current == 'latest' %} class="on" aria-current="page"{% endif %}>{{ L.latest }}</a>
     {% for t in nav %}
     <a href="{{ root }}{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
     {% endfor %}
-    <span class="sp"></span><a href="{{ root }}feed.xml">RSS</a>
-    <div class="density" role="group" aria-label="Text size and spacing" hidden><button type="button" data-step="-1" aria-label="More compact">&minus;</button><span class="dl" aria-live="polite">Comfortable</span><button type="button" data-step="1" aria-label="Bigger">+</button></div>
-    <button class="theme" type="button" data-mode="auto" aria-label="Colour theme: automatic (follows your system). Click to change." hidden><span class="ti" aria-hidden="true"></span><span class="tl">Auto</span></button>
+    <span class="sp"></span><a href="{{ root }}feed.xml">{{ L.rss }}</a>
+    <div class="density" role="group" aria-label="{{ L.density_aria }}" hidden><button type="button" data-step="-1" aria-label="{{ L.density_smaller }}">&minus;</button><span class="dl" aria-live="polite">{{ L.density_comfortable }}</span><button type="button" data-step="1" aria-label="{{ L.density_bigger }}">+</button></div>
+    <button class="theme" type="button" data-mode="auto" aria-label="{{ L.theme_aria.format(mode=L.theme_auto_long) }}" hidden><span class="ti" aria-hidden="true"></span><span class="tl">{{ L.theme_auto }}</span></button>
   </nav>
 
   <main id="content">
@@ -74,18 +93,18 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
   </main>
 
   <footer>
-    <span>Ranked automatically from {{ stats.sources | thousands }} {{ plural(stats.sources, 'source') }} · every headline links to the source</span>
-    <span>Built <time datetime="{{ iso(now) }}">{{ now.strftime('%b %-d, %Y, %H:%M UTC') }}</time> · <a href="{{ root }}feed.xml">RSS</a></span>
+    <span>{{ L.footer_ranked.format(count=stats.sources | thousands, sources=(L.source if stats.sources == 1 else L.sources)) }}</span>
+    <span>{{ L.built }} <bdi><time datetime="{{ iso(now) }}">{{ now.strftime('%Y-%m-%d %H:%M') }} UTC</time></bdi> · <a href="{{ root }}feed.xml">{{ L.rss }}</a>{% if site.contact %} · <a href="{{ ('mailto:' ~ site.contact) if '@' in site.contact and '://' not in site.contact else site.contact }}">{{ L.contact }}</a>{% endif %}{% if site.credit %} · <a class="credit" href="https://github.com/Farrooss/tomopress-template">{{ L.credit }}</a>{% endif %}</span>
   </footer>
 </div>
 <script>
 (function(){ /* theme toggle: auto (system) -> light -> dark -> auto, remembered per browser */
   var b = document.querySelector('.theme'); if (!b) return;
-  var order = ['auto', 'light', 'dark'], names = {auto: 'Auto', light: 'Light', dark: 'Dark'};
-  var desc = {auto: 'automatic (follows your system)', light: 'light', dark: 'dark'};
+  var order = ['auto', 'light', 'dark'], names = {auto: {{ L.theme_auto | tojson }}, light: {{ L.theme_light | tojson }}, dark: {{ L.theme_dark | tojson }}};
+  var desc = {auto: {{ L.theme_auto_long | tojson }}, light: {{ L.theme_light | tojson }}, dark: {{ L.theme_dark | tojson }}}, aria = {{ L.theme_aria | tojson }};
   function current(){ return document.documentElement.dataset.theme || 'auto'; }
   function show(m){ b.dataset.mode = m; b.querySelector('.tl').textContent = names[m];
-    b.setAttribute('aria-label', 'Colour theme: ' + desc[m] + '. Click to change.'); }
+    b.setAttribute('aria-label', aria.replace('{mode}', desc[m])); }
   b.hidden = false; show(current());
   b.addEventListener('click', function(){
     var m = order[(order.indexOf(current()) + 1) % order.length];
@@ -98,7 +117,7 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 <script>
 (function(){ /* density: compact <- comfortable (default) -> big, remembered per browser */
   var g = document.querySelector('.density'); if (!g) return;
-  var order = ['compact', 'comfortable', 'big'], names = {compact: 'Compact', comfortable: 'Comfortable', big: 'Big'};
+  var order = ['compact', 'comfortable', 'big'], names = {compact: {{ L.density_compact | tojson }}, comfortable: {{ L.density_comfortable | tojson }}, big: {{ L.density_big | tojson }}};
   var root = document.documentElement, btns = g.querySelectorAll('button');
   function current(){ return root.dataset.density || 'comfortable'; }
   function show(){ var i = order.indexOf(current());
@@ -116,13 +135,14 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 </script>
 <script>
 (function(){
+  var T = {{ {"now": L.now, "just_now": L.just_now, "ago": L.ago, "min": L.min, "since": L.since_refresh, "m": L.age_m, "h": L.age_h, "d": L.age_d} | tojson }};
   function age(ms, style){
     var m = Math.max(0, Math.floor(ms / 60000)), v;
-    if (m < 1) return style === 'ago' ? 'just now' : 'now';
-    if (m < 60) v = style === 'short' || style === 'since' ? m + 'm' : m + ' min';
-    else if (m < 2880) v = Math.floor(m / 60) + 'h';
-    else v = Math.floor(m / 1440) + 'd';
-    return style === 'ago' ? v + ' ago' : v;
+    if (m < 1) return style === 'ago' ? T.just_now : T.now;
+    if (m < 60) v = style === 'short' || style === 'since' ? T.m.replace('{n}', m) : m + ' ' + T.min;
+    else if (m < 2880) v = T.h.replace('{n}', Math.floor(m / 60));
+    else v = T.d.replace('{n}', Math.floor(m / 1440));
+    return style === 'ago' ? T.ago.replace('{age}', v) : v;
   }
   function tick(){
     var now = Date.now(), els = document.querySelectorAll('[data-ts]');
@@ -131,7 +151,7 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
       if (!isNaN(t)) els[i].textContent = age(now - t, els[i].getAttribute('data-age'));
     }
     var u = document.querySelector('.updl');
-    if (u) u.textContent = 'since refresh';
+    if (u) u.textContent = T.since;
   }
   tick(); setInterval(tick, 60000);
 })();

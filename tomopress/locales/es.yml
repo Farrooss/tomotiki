@@ -1,0 +1,69 @@
+# Built-in Spanish translation. A site with `language: es` (or es-MX, es-AR ...) uses it
+# automatically; any key under `labels:` in config/site.yml still wins.
+name: Español
+thousands: "."
+labels:
+  live: EN VIVO
+  listening: Leyendo los feeds…
+  skip: Ir a las noticias
+  top: Portada
+  latest: Lo último
+  rss: RSS
+  sources: fuentes
+  source: fuente
+  articles_today: artículos hoy
+  updated_utc: actualizado (UTC)
+  since_refresh: desde la actualización
+  biggest: La noticia del momento
+  also_big: También destacado
+  biggest_in: "Lo más seguido ahora en {topic}"
+  more_in: "Más sobre {topic}"
+  just_in: Recién llegado
+  heating: En alza hoy
+  outlet: medio
+  outlets: medios
+  covering: lo cubren
+  first_to_report: primero en publicar
+  first_reported_by: "publicado primero por {source}"
+  rewritten: reescrito
+  rewritten_short: reesc.
+  rewritten_title: Titular reescrito para ser concreto; el original, debajo
+  original_headline: "Titular original:"
+  warming_title: Calentando motores
+  warming_body: Las primeras noticias llegan con la próxima actualización. El sitio está leyendo los feeds y averiguando de qué habla todo el mundo.
+  footer_ranked: "Ordenado automáticamente a partir de {count} {sources} · cada titular enlaza a su medio"
+  built: Generado
+  now: ahora
+  just_now: justo ahora
+  ago: "hace {age}"
+  min: min
+  theme_auto: Auto
+  theme_light: Claro
+  theme_dark: Oscuro
+  contact: Contacto
+  credit: Funciona con tomopress
+  blogs: Desde los blogs
+  age_m: "{n} min"
+  age_h: "{n} h"
+  age_d: "{n} d"
+  home_aria: "{name}, inicio"
+  nav_aria: Secciones
+  ticker_aria: Titulares más recientes
+  top_aria: Noticias principales
+  rail_aria: Recién llegado, temas y blogs
+  theme_aria: "Tema de color: {mode}. Haz clic para cambiar."
+  theme_auto_long: automático (según el sistema)
+  density_aria: "Tamaño del texto y espaciado"
+  density_smaller: "Más compacto"
+  density_bigger: "Más grande"
+  density_compact: "Compacto"
+  density_comfortable: "Cómodo"
+  density_big: "Grande"
+  pulse_aria: "Artículos cada 15 minutos en las últimas 2 horas: {counts}"
+  outlet_story: "La noticia de {outlet}"
+  more_outlets: "Mostrar {n} medios más"
+  reported_by: Publicado por
+  read_story: Leer la noticia
+  not_found_title: Página no encontrada
+  not_found_body: Esta página no existe o se ha movido. Las noticias de hoy están en la portada.
+  back_home: Ir a la portada

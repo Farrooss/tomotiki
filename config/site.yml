@@ -1,0 +1,20 @@
+# tomotiki's settings. The engine is tomopress (https://github.com/Farrooss/tomopress-template);
+# every option is explained in docs/CONFIG.md. Only config/ is tomotiki's own: tomopress/,
+# templates/ and static/ come from the template and are replaced by the "Update engine" workflow.
+name: tomotiki
+tagline: |
+  Tech news with a pulse.
+  What’s hot rises to the top. What’s not fades away.
+subject: technology news (AI, chips, big tech, security, policy, science)
+language: en
+# fast = 48h window, 12h half-life: tomotiki's original tuning
+pace: fast
+# every 2 hours for now (owner, 2026-12-03)
+update_every_hours: 2
+entities: people, companies, products and numbers
+# 0.74 is the value tomotiki was tuned with; "auto" would also give 0.74 for this broad subject
+threshold: 0.74
+rewrite: true
+# The "Runs on tomopress" footer link points at the template repo, which is private until v0.1.
+credit: false
+# base_url: https://tomotiki.com/   (when the domain is live; or the TOMOPRESS_BASE_URL variable)

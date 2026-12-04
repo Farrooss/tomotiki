@@ -3,8 +3,8 @@ from datetime import datetime, timedelta, timezone
 import numpy as np
 import pytest
 
-from tomotiki import cluster, store
-from tomotiki.models import Article
+from tomopress import cluster, store
+from tomopress.models import Article
 
 NOW = datetime(2026, 12, 3, 12, 0, tzinfo=timezone.utc)
 DIM = 16
@@ -150,7 +150,7 @@ def test_embedding_cache_only_embeds_new(tmp_store):
     run(arts)
     run(arts + [art(3, "c", "z")])
     assert [len(c) for c in calls] == [2, 1]
-    assert (store.ROOT / ".cache" / "embeddings.npz").exists()
+    assert (store.ROOT / ".cache" / "embeddings-baai-bge-small-en-v1-5.npz").exists()
 
 
 def test_main_roundtrip():

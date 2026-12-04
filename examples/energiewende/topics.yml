@@ -1,0 +1,112 @@
+# Topics for the German energy/climate example.
+# German builds compound nouns (Windkraftausbau, Industriestrompreis) and hyphenated
+# compounds (Wärmepumpen-Absatz, EEG-Novelle). Topic words must stand alone: the engine
+# rejects a match with a letter OR a hyphen directly before/after it. So a plain
+# "windkraft" matches neither "Windkraftausbau" nor "Windkraft-Ausbau". Every pattern
+# here therefore allows compound parts on both sides with [\w-]* :
+#   '[\w-]*strompreis[\w-]*' -> Strompreis, Industriestrompreis, Strompreis-Schock
+# Keep stems specific: '[\w-]*wind[\w-]*' would also match Windows and verschwinden.
+- slug: wind-solar
+  label: Wind & Solar
+  words:
+  - '[\w-]*windkraft[\w-]*'
+  - '[\w-]*windenergie[\w-]*'
+  - '[\w-]*windpark[\w-]*'
+  - '[\w-]*windr(?:a|ä)d[\w-]*'
+  - '[\w-]*windanlage[\w-]*'
+  - 'offshore[\w-]*'
+  - '[\w-]*solar[\w-]*'
+  - '[\w-]*photovoltaik[\w-]*'
+  - 'pv-\w+'
+  - '[\w-]*balkonkraftwerk[\w-]*'
+  - 'erneuerbare[\w-]*'
+  - 'eeg(?:-\w+)?'
+  case_words:
+  - PV
+  - EEG
+- slug: strom
+  label: Strom & Netze
+  words:
+  - '[\w-]*strompreis[\w-]*'
+  - '[\w-]*stromnetz[\w-]*'
+  - '[\w-]*netzausbau[\w-]*'
+  - '[\w-]*netzentgelt[\w-]*'
+  - 'übertragungsnetz[\w-]*'
+  - 'stromtrasse[\w-]*'
+  - 'suedlink|südlink'
+  - '[\w-]*stromspeicher[\w-]*'
+  - '[\w-]*batteriespeicher[\w-]*'
+  - 'dunkelflaute[\w-]*'
+  - 'strombörse|strommarkt[\w-]*'
+  - 'bundesnetzagentur'
+  - 'tennet|amprion|50hertz|transnetbw'
+  - 'smart[- ]meter[\w-]*'
+- slug: kraftwerke
+  label: Gas, Kohle & Kraftwerke
+  words:
+  - '[\w-]*kraftwerk[\w-]*'
+  - '[\w-]*kohleausstieg[\w-]*'
+  - '[\w-]*braunkohle[\w-]*'
+  - '[\w-]*steinkohle[\w-]*'
+  - '[\w-]*erdgas[\w-]*'
+  - 'gaspreis[\w-]*|gasspeicher[\w-]*|gasversorgung'
+  - 'lng[\w-]*'
+  - 'atomkraft[\w-]*|kernkraft[\w-]*|kernenergie|akw'
+  - 'kraftwerksstrategie'
+  case_words:
+  - LNG
+  - AKW
+- slug: waerme
+  label: Wärme & Gebäude
+  words:
+  - '[\w-]*wärmepumpe[\w-]*'
+  - '[\w-]*heizung[\w-]*'
+  - '[\w-]*heizungsgesetz[\w-]*'
+  - 'gebäudeenergiegesetz'
+  - '[\w-]*wärmewende[\w-]*'
+  - '[\w-]*fernwärme[\w-]*'
+  - '[\w-]*wärmeplanung[\w-]*'
+  - 'energetische[n]? sanierung\w*|sanierungspflicht\w*'
+  - 'dämmung|gebäudesanierung'
+  case_words:
+  - GEG
+- slug: wasserstoff
+  label: Wasserstoff & Industrie
+  words:
+  - '[\w-]*wasserstoff[\w-]*'
+  - 'elektrolyse[\w-]*|elektrolyseur[\w-]*'
+  - '[\w-]*industriestrom[\w-]*'
+  - 'grüner stahl|[\w-]*stahlindustrie|thyssenkrupp|salzgitter'
+  - 'carbon management|ccs|co2-speicherung|co₂-speicherung'
+  case_words:
+  - CCS
+- slug: verkehr
+  label: Verkehr & E-Autos
+  words:
+  - 'e-autos?|elektroautos?|e-mobilität|elektromobilität'
+  - '[\w-]*ladesäule[\w-]*|[\w-]*ladestation[\w-]*|[\w-]*ladeinfrastruktur[\w-]*'
+  - 'verbrenner[\w-]*'
+  - 'deutschlandticket|tempolimit'
+  - '[\w-]*verkehrswende[\w-]*'
+- slug: klimapolitik
+  label: Klimapolitik
+  words:
+  - '[\w-]*klimaschutz[\w-]*'
+  - '[\w-]*klimapolitik[\w-]*'
+  - '[\w-]*klimaziel[\w-]*'
+  - '[\w-]*klimagipfel[\w-]*|cop\s?\d\d|weltklimakonferenz'
+  - '[\w-]*klimaneutral[\w-]*'
+  - '[\w-]*emissionshandel[\w-]*|ets\s?2?'
+  - 'co2-preis[\w-]*|co₂-preis[\w-]*|co2-abgabe|co₂-abgabe'
+  - '[\w-]*klimageld[\w-]*'
+  - '[\w-]*klimaschutzprogramm[\w-]*|klimaschutzgesetz'
+  - 'treibhausgas[\w-]*|[\w-]*emissionen'
+  case_words:
+  - ETS
+- slug: klima
+  label: Klimawandel & Wetter
+  words:
+  - '[\w-]*klimawandel[\w-]*|[\w-]*klimakrise[\w-]*|erderwärmung|erderhitzung'
+  - '[\w-]*hitzewelle[\w-]*|[\w-]*dürre[\w-]*|[\w-]*hochwasser[\w-]*|[\w-]*unwetter[\w-]*|[\w-]*extremwetter[\w-]*'
+  - 'meeresspiegel[\w-]*|gletscher[\w-]*|[\w-]*eisschmelze|permafrost'
+  - 'wärmste[\w-]*|rekordtemperatur[\w-]*|rekordjahr'

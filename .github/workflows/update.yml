@@ -1,17 +1,22 @@
 name: update
 
+# Collects the news, ranks it and publishes the site to GitHub Pages.
+# The cron runs every hour, but `tomopress due` skips the run until update_every_hours
+# (config/site.yml) has passed, so the interval is set in config/, not here.
+# Manual runs (Actions → update → Run workflow) and pushes always update.
+
 on:
   schedule:
-    # every 2 hours for now (owner, 2026-12-03); minute 13 avoids the busy top of the hour
-    - cron: "13 */2 * * *"
+    # Minute 7 avoids the busy top of the hour.
+    - cron: "7 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "tomotiki/**"
+      - "tomopress/**"
       - "templates/**"
       - "static/**"
-      - "sources.yaml"
+      - "config/**"
       - ".github/workflows/update.yml"
 
 concurrency:
@@ -23,40 +28,80 @@ permissions:
   pages: write
   id-token: write
 
+env:
+  # Download the embedding model over plain HTTPS: the Hugging Face "Xet" transfer stalled
+  # in testing (Dec 2026).
+  HF_HUB_DISABLE_XET: "1"
+
 jobs:
   build:
+    # Never in the template itself: it has no config/ and no site.
+    if: ${{ github.repository != 'Farrooss/tomopress-template' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      run: ${{ steps.due.outputs.run }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v6
+      - name: Is the site set up?
+        id: setup
+        run: |
+          if [ -f config/site.yml ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Not set up yet::Run Actions → Set up my site first. This update was skipped."
+          fi
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        if: ${{ steps.setup.outputs.ready == 'true' }}
         with:
           enable-cache: true
 
-      - name: Restore embedding model and caches
-        uses: actions/cache@v4
-        with:
-          path: .cache
-          key: tomotiki-cache-${{ github.run_id }}
-          restore-keys: tomotiki-cache-
-
       - name: Install
+        if: ${{ steps.setup.outputs.ready == 'true' }}
         run: |
           if [ -f uv.lock ]; then uv sync --frozen; else uv sync; fi
 
+      - name: Is an update due?
+        id: due
+        if: ${{ steps.setup.outputs.ready == 'true' }}
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif uv run tomopress due; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Not due yet (update_every_hours in config/site.yml)."
+          fi
+
+      - name: Restore embedding model and caches
+        if: ${{ steps.due.outputs.run == 'true' }}
+        uses: actions/cache@v6
+        with:
+          path: .cache
+          key: tomopress-cache-${{ github.run_id }}
+          restore-keys: tomopress-cache-
+
       - name: Run pipeline
+        if: ${{ steps.due.outputs.run == 'true' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          TOMOTIKI_MODEL: ${{ vars.TOMOTIKI_MODEL }}
-          TOMOTIKI_BASE_URL: ${{ vars.TOMOTIKI_BASE_URL }}
-        run: uv run python -m tomotiki run
+          TOMOPRESS_MODEL: ${{ vars.TOMOPRESS_MODEL || vars.TOMOTIKI_MODEL }}
+          TOMOPRESS_BASE_URL: ${{ vars.TOMOPRESS_BASE_URL || vars.TOMOTIKI_BASE_URL }}
+        run: uv run tomopress run
 
       - name: Commit data
+        if: ${{ steps.due.outputs.run == 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/*.json 2>/dev/null || true
+          # data/ is gitignored in the template, so force-add: it is the site's memory.
+          if compgen -G "data/*.json" > /dev/null; then git add -f data/*.json; fi
           if git diff --cached --quiet; then
             echo "No data changes"
             exit 0
@@ -67,18 +112,42 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v5
+      - name: Check GitHub Pages
+        id: pages
+        if: ${{ steps.due.outputs.run == 'true' }}
+        continue-on-error: true
+        uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v4
+      - name: Explain how to turn on Pages
+        if: ${{ steps.due.outputs.run == 'true' && steps.pages.outcome == 'failure' }}
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          msg="Turn on Pages: Settings → Pages → Source: GitHub Actions (https://github.com/$REPO/settings/pages). Then run this workflow again (Actions → update → Run workflow)."
+          echo "::error title=GitHub Pages is not turned on::$msg"
+          {
+            echo "## GitHub Pages is not turned on"
+            echo
+            echo "The news was collected, but the site can't be published yet."
+            echo
+            echo "1. Open **Settings → Pages**: https://github.com/$REPO/settings/pages"
+            echo "2. Under **Build and deployment**, set **Source** to **GitHub Actions**."
+            echo "3. Run this workflow again: **Actions → update → Run workflow**."
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
+      - uses: actions/upload-pages-artifact@v5
+        if: ${{ steps.due.outputs.run == 'true' }}
         with:
           path: site
 
   deploy:
     needs: build
+    if: ${{ needs.build.outputs.run == 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,17 @@
+# Rust example: a small, slow niche (~20 feeds, mostly project blogs and personal
+# blogs, few outlets covering the same event). Tests the small-niche behaviour.
+name: oxidised
+tagline: |
+  Rust news, from the project and the people who build it.
+  Releases, RFCs, crates and the odd kernel patch.
+subject: news about the Rust programming language (releases, compiler and language design, crates, tooling, the Rust Foundation, Rust in Linux and industry)
+language: en
+pace: slow
+theme: terminal       # monospace look; the copper accent below replaces its green
+threshold: 0.80       # every article says "Rust": 0.74 chained unrelated posts into fake multi-outlet stories
+entities: people, projects, crates, versions and companies
+accent:
+  hot: "#ce5d2a"        # rust / copper
+  warm: "#d9a066"
+  hot_light: "#a2431a"
+  warm_light: "#8a5a22"

@@ -9,11 +9,12 @@ from typing import TypeVar
 
 from pydantic import BaseModel, TypeAdapter
 
+from .config import root_dir
 from .models import Article, Rewrite, Story
 
-ROOT = Path(os.environ.get("TOMOTIKI_ROOT", Path(__file__).resolve().parent.parent))
-DATA = ROOT / "data"
-SITE = ROOT / "site"
+ROOT = root_dir()
+DATA = Path(os.environ.get("TOMOPRESS_DATA") or ROOT / "data")
+SITE = Path(os.environ.get("TOMOPRESS_SITE") or ROOT / "site")
 
 T = TypeVar("T", bound=BaseModel)
 
