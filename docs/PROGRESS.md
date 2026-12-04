@@ -17,6 +17,9 @@ it is what the next Claude session starts from.
    https://farrooss.github.io/tomotiki/. Check `gh run list` for failures each session.
 2. ✅ Noisy topics fixed 2026-12-03 (see log). Review `tomotiki/topics.py` rules as new false positives show up.
 3. Owner adds the `ANTHROPIC_API_KEY` repo secret to turn on headline rewriting (Haiku 5.5).
+   Checked 2026-12-04: still not set (log: `rewrite skipped: no API key`); no headline has ever been rewritten.
+   Also: the 10:49 UTC 2026-12-04 update run failed to push its data commit (race with an engine push) yet
+   reported success — check later runs commit data; consider pull --rebase + retry in the commit step.
 4. Tune clustering on a few days of real data; consider entity-based saga merging (known issue 2).
 5. Bump GitHub Actions that target deprecated Node 20 (cache@v4, configure-pages@v5,
    setup-uv@v6, deploy-pages@v4) when newer majors exist.
