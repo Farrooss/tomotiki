@@ -1,5 +1,9 @@
 # Design (approved by the owner, Dec 2026)
 
+**Where it lives now (2026-12-04):** tomotiki runs on the tomopress engine. The page design below is
+tomopress's default `pulse` theme (`static/style.css`, engine-owned: change it in tomopress-template).
+tomotiki's logo is in `config/logo.html` + `config/custom.css`, its favicon in `config/favicon.svg`.
+
 Reference files: `design/mockup-2.html` (the approved page, responsive), `design/mockup-2.png`,
 `design/mockup-2-phone.png`. Logo explorations: `design/logos.html`, `design/logo-iterations/`.
 
@@ -32,7 +36,7 @@ Reference files: `design/mockup-2.html` (the approved page, responsive), `design
   `localStorage` ("theme") and applied by a tiny inline script in `<head>` before first paint (no flash).
 - Light palette (warm paper): ink #f6f2ea, panels #fffdf8/#f1ebe0, rules #e2dacb, text #1a1b1f/#45423b/#6b665c,
   accents darkened for contrast: hot #d4451a, amber #b86e05, cool #0f7f71, violet #6a52d4, green #3d8a2e.
-- All colours are CSS variables in `static/style.css` (`:root` = dark, light in the media query and
+- All colours are CSS variables in the engine's `static/style.css` (`:root` = dark, light in the media query and
   `[data-theme="light"]`). Never hard-code a colour in a rule; add a variable to both palettes.
 - Known gap: on phones the toggle sits at the end of the horizontally scrolling nav.
 
