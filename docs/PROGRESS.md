@@ -76,7 +76,7 @@ it is what the next Claude session starts from.
     existing `data/*.json` step); pages at `/archive/` and `/archive/YYYY-MM-DD/`, footer link,
     sitemap. Days end at midnight UTC: set `timezone:` in config/site.yml to change that.
 - 295 tests pass (the template's 297 minus its first-run/setup workflow checks). Archive and build
-  ran on a copy of the live data: today's file holds 60 stories (48 KB).
+  ran on a copy of the live data: one run stored 30 stories (48 KB).
 ### 2026-12-04 (moved onto tomopress)
 - At the owner's request ("Rebase tomotiki on tomopress"), the `tomotiki/` package, `templates/`, `static/`,
   `tests/` and `sources.yaml` were replaced by the tomopress template's engine (template `main` at 2579a0b
