@@ -1,0 +1,174 @@
+name: Edit a story
+
+# Runs when the "Edit a story" issue form is submitted (or edited). Only issues opened by the
+# repository owner, organisation members or collaborators are acted on, so strangers can't
+# change the site. Writes the change to config/edits.yml with `tomopress edit`, starts an
+# update so the site shows it within minutes, comments the result and closes the issue.
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write     # to start the update workflow (a push from this workflow doesn't)
+
+concurrency:
+  group: site-config
+  cancel-in-progress: false
+
+jobs:
+  edit:
+    if: >-
+      ${{ github.repository != 'Farrooss/tomopress-template'
+      && github.event.issue.state == 'open'
+      && (contains(github.event.issue.labels.*.name, 'edit-story') || github.event.issue.title == 'Edit a story')
+      && contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: |
+          if [ -f uv.lock ]; then uv sync --frozen; else uv sync; fi
+
+      - name: Read the form
+        id: form
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 - <<'PY'
+          import os, re
+
+          body = os.environ.get("BODY", "")
+          fields, current = {}, None
+          for line in body.splitlines():
+              m = re.match(r"^###\s+(.*)$", line)
+              if m:
+                  current = m.group(1).strip().lower()
+                  fields[current] = []
+              elif current is not None:
+                  fields[current].append(line)
+
+          def get(prefix):
+              for k, v in fields.items():
+                  if k.startswith(prefix):
+                      text = "\n".join(v).strip()
+                      return "" if text == "_No response_" else text
+              return ""
+
+          actions = {
+              "hide this story": "hide", "pin it to the top": "pin", "fix the headline": "headline",
+              "block this article for good": "block", "take this article out of its story": "split",
+              "unpin": "unpin", "show it again (unhide)": "unhide",
+              "use the automatic headline again": "unheadline",
+          }
+          action = actions.get(get("what should happen").lower(), "")
+          url = (get("story link").split() or [""])[0]
+          headline = " ".join(get("new headline").split())[:300]
+          description = " ".join(get("new description").split())[:600]
+          hours = {"12 hours": "12", "6 hours": "6", "24 hours": "24", "3 days": "72"}.get(get("how long").lower(), "")
+          ok = bool(action) and bool(re.fullmatch(r"https?://\S+", url))
+          problem = ""
+          if not action:
+              problem = "Choose what should happen."
+          elif not ok:
+              problem = "Paste the full link of the story, starting with https://."
+          elif action == "headline" and not headline:
+              ok, problem = False, "Write the new headline in its box."
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"ok={'true' if ok else 'false'}\n")
+              for k, v in (("action", action), ("url", url), ("headline", headline),
+                           ("description", description), ("hours", hours), ("problem", problem)):
+                  f.write(f"{k}={v.replace(chr(10), ' ')}\n")
+          PY
+
+      - name: Change config/edits.yml
+        id: edit
+        if: ${{ steps.form.outputs.ok == 'true' }}
+        env:
+          ACTION: ${{ steps.form.outputs.action }}
+          URL: ${{ steps.form.outputs.url }}
+          HEADLINE: ${{ steps.form.outputs.headline }}
+          DESCRIPTION: ${{ steps.form.outputs.description }}
+          HOURS: ${{ steps.form.outputs.hours }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          args=(edit "$ACTION" "--note=issue #$NUM")
+          [ "$ACTION" = "pin" ] && [ -n "$HOURS" ] && args+=("--hours=$HOURS")
+          [ "$ACTION" = "headline" ] && [ -n "$DESCRIPTION" ] && args+=("--description=$DESCRIPTION")
+          args+=(-- "$URL")   # "--": nothing from the form is read as an option
+          [ "$ACTION" = "headline" ] && args+=("$HEADLINE")
+          set +e
+          uv run tomopress "${args[@]}" > "$RUNNER_TEMP/out.txt" 2>&1
+          rc=$?
+          set -e
+          cat "$RUNNER_TEMP/out.txt"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ -z "$(git status --porcelain -- config/edits.yml)" ]; then echo "changed=false"; else echo "changed=true"; fi >> "$GITHUB_OUTPUT"
+          # show whether the address matches a story the site shows now
+          uv run tomopress edit list > "$RUNNER_TEMP/list.txt" 2>&1 || true
+
+      - name: Commit and update the site
+        if: ${{ steps.edit.outputs.rc == '0' && steps.edit.outputs.changed == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTION: ${{ steps.form.outputs.action }}
+          URL: ${{ steps.form.outputs.url }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/edits.yml
+          git commit -m "Edit story: $ACTION $URL (issue #${{ github.event.issue.number }})"
+          if ! git push; then
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+          gh workflow run update.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::Could not start the update; the change shows with the next scheduled update."
+
+      - name: Reply
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          FORM_OK: ${{ steps.form.outputs.ok }}
+          FORM_OUTCOME: ${{ steps.form.outcome }}
+          PROBLEM: ${{ steps.form.outputs.problem }}
+          RC: ${{ steps.edit.outputs.rc }}
+          CHANGED: ${{ steps.edit.outputs.changed }}
+          URL: ${{ steps.form.outputs.url }}
+        run: |
+          out="$RUNNER_TEMP/out.txt"
+          msg="$RUNNER_TEMP/msg.md"
+          details() { if [ -s "$out" ]; then printf '\n```\n'; tail -n 20 "$out"; printf '```\n'; fi; }
+          if [ "$FORM_OUTCOME" != "success" ]; then
+            printf "Something went wrong before the form could be read (see the workflow run log). Edit and save this issue to try again.\n" > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+          elif [ "$FORM_OK" != "true" ]; then
+            printf "%s Edit this issue (… menu → Edit); saving the edit tries again.\n" "$PROBLEM" > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+          elif [ "$RC" = "0" ]; then
+            { if [ "$CHANGED" = "true" ]; then
+                echo "✅ Saved in \`config/edits.yml\`. The site is updating now and shows the change in a few minutes."
+              else
+                echo "Nothing changed: \`config/edits.yml\` already says this."
+              fi
+              details
+              if grep -qF -- "$URL" "$RUNNER_TEMP/list.txt" && grep -A1 -F -- "$URL" "$RUNNER_TEMP/list.txt" | grep -q "no current story"; then
+                echo
+                echo "Note: no story on the site right now contains this link. The edit applies if it appears; check that you copied the headline's link."
+              fi
+            } > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+            gh issue close "$NUM" --repo "$REPO" --reason completed
+          else
+            { echo "❌ The edit couldn't be saved. The reason is below. Edit this issue to try again."; details; } > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+          fi

@@ -69,3 +69,13 @@ labels:
   not_found_title: Nie znaleziono strony
   not_found_body: Ta strona nie istnieje albo została przeniesiona. Dzisiejsze wiadomości są na stronie głównej.
   back_home: Przejdź do strony głównej
+  archive: "Archiwum"
+  archive_title: "Najważniejsze wiadomości z {date}"
+  archive_intro: "Wiadomości, które {date} były najwyżej. Godziny: {zone}."
+  archive_index_intro: "Najważniejsze wiadomości z każdego dnia od startu strony."
+  archive_empty: "Archiwum jest jeszcze puste. Pierwszy dzień pojawi się po następnej aktualizacji."
+  archive_prev: "Poprzedni dzień"
+  archive_next: "Następny dzień"
+  archive_more: "Wcześniejsze dni"
+  date_long: "{day} {month} {year}"
+  months: "stycznia, lutego, marca, kwietnia, maja, czerwca, lipca, sierpnia, września, października, listopada, grudnia"

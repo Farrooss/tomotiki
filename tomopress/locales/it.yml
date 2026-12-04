@@ -67,3 +67,13 @@ labels:
   not_found_title: Pagina non trovata
   not_found_body: Questa pagina non esiste o è stata spostata. Le notizie di oggi sono in prima pagina.
   back_home: Vai alla prima pagina
+  archive: "Archivio"
+  archive_title: "Le notizie principali del {date}"
+  archive_intro: "Le notizie più in alto il {date}. Orari in {zone}."
+  archive_index_intro: "Le notizie principali di ogni giorno da quando il sito è nato."
+  archive_empty: "Ancora niente in archivio. Il primo giorno compare dopo il prossimo aggiornamento."
+  archive_prev: "Giorno precedente"
+  archive_next: "Giorno successivo"
+  archive_more: "Giorni precedenti"
+  date_long: "{day} {month} {year}"
+  months: "gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre"

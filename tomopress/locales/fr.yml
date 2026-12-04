@@ -67,3 +67,13 @@ labels:
   not_found_title: Page introuvable
   not_found_body: Cette page n’existe pas ou a été déplacée. Les articles du jour sont en page d’accueil.
   back_home: Aller à l’accueil
+  archive: "Archives"
+  archive_title: "Les grandes nouvelles du {date}"
+  archive_intro: "Les nouvelles les mieux classées le {date}. Heures en {zone}."
+  archive_index_intro: "Les grandes nouvelles de chaque jour depuis le lancement du site."
+  archive_empty: "Rien d’archivé pour l’instant. Le premier jour apparaîtra après la prochaine mise à jour."
+  archive_prev: "Jour précédent"
+  archive_next: "Jour suivant"
+  archive_more: "Jours précédents"
+  date_long: "{day} {month} {year}"
+  months: "janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre"

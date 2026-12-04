@@ -16,7 +16,7 @@
 <article class="row{% if solo %} solo{% endif %}">
   <div class="num" aria-hidden="true">{{ '%02d' % rank }}</div>
   <div>
-    <div class="meta">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>· {{ ts(s.first_seen, 'ago') }}{% if s.topics %} <a class="chip {{ topic_class(s.topics[0]) }}" href="{{ root }}{{ topic_page(s.topics[0]) }}">{{ topic_label(s.topics[0]) }}</a>{% endif %}</div>
+    <div class="meta">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>· {% if day_iso is defined and day_iso %}<time class="clock" datetime="{{ iso(s.first_seen) }}">{{ local_stamp(s.first_seen, day_iso) }}</time>{% else %}{{ ts(s.first_seen, 'ago') }}{% endif %}{% if s.topics %} <a class="chip {{ topic_class(s.topics[0]) }}" href="{{ root }}{{ topic_page(s.topics[0]) }}">{{ topic_label(s.topics[0]) }}</a>{% endif %}</div>
     <h2><a href="{{ s.url }}">{{ s.headline }}</a></h2>
     {{ orig(s) }}
     {% if s.description %}<p>{{ s.description }}</p>{% endif %}

@@ -50,6 +50,9 @@ Story fields
 - headline = original_headline = lead title; description = lead summary trimmed
   to ~220 chars (the rewrite stage may replace both).
 
+Owner edits (config/edits.yml, tomopress/edits.py): `block` drops articles before grouping;
+`split` and `merge` change the groups before stories are built.
+
 An article's time is min(published, fetched) (guards against future-dated feeds).
 
 Ranking score
@@ -89,6 +92,8 @@ import numpy as np
 
 from . import config, store
 from .topics import story_topics
+from .edits import Edits, regroup
+from .edits import load_active as load_edits
 from .models import Article, Story, utcnow
 
 log = logging.getLogger("tomopress.cluster")
@@ -381,13 +386,20 @@ def build_story(members: list[Article], previous: dict[str, Story], prev_by_arti
 
 
 def cluster_articles(articles: list[Article], previous: list[Story] | None = None,
-                     now: datetime | None = None, vecs: np.ndarray | None = None) -> list[Story]:
+                     now: datetime | None = None, vecs: np.ndarray | None = None,
+                     owner_edits: Edits | None = None) -> list[Story]:
+    """owner_edits (config/edits.yml): `block` drops articles, `split`/`merge` fix the grouping."""
     now = now or utcnow()
     if not articles:
         return []
     # one entry per article id (collector dedups, but be safe); blog posts are listed
     # separately by the build stage and never clustered or ranked
     articles = list({a.id: a for a in articles if a.kind == "news"}.values())
+    if owner_edits and owner_edits.block:
+        keep = [i for i, a in enumerate(articles) if not owner_edits.blocked(a)]
+        if vecs is not None:
+            vecs = vecs[keep]
+        articles = [articles[i] for i in keep]
     if not articles:
         return []
     if vecs is None:
@@ -396,10 +408,10 @@ def cluster_articles(articles: list[Article], previous: list[Story] | None = Non
     _last_threshold = similarity_threshold(vecs)   # remembered for the log line in main()
     prev = {s.id: s for s in previous or []}
     prev_by_article = {aid: s for s in previous or [] for aid in s.article_ids}
-    stories = [
-        build_story([articles[i] for i in grp], prev, prev_by_article, now)
-        for grp in group(articles, vecs, threshold=_last_threshold)
-    ]
+    groups = group(articles, vecs, threshold=_last_threshold)
+    if owner_edits:
+        groups = regroup(groups, articles, owner_edits)
+    stories = [build_story([articles[i] for i in grp], prev, prev_by_article, now) for grp in groups]
     stories.sort(key=lambda s: (-s.score, s.id))
     return stories[:MAX_STORIES]
 
@@ -416,7 +428,7 @@ def debug_dump(stories: list[Story], articles: list[Article], n: int = 15) -> No
 
 def main() -> None:
     articles = store.load_articles()
-    stories = cluster_articles(articles, store.load_stories())
+    stories = cluster_articles(articles, store.load_stories(), owner_edits=load_edits())
     store.save_stories(stories)
     multi = sum(1 for s in stories if len(s.article_ids) > 1)
     log.info("cluster: %d articles -> %d stories (%d multi-article), model %s, threshold %.2f",

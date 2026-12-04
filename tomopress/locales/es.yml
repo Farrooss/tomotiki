@@ -67,3 +67,13 @@ labels:
   not_found_title: Página no encontrada
   not_found_body: Esta página no existe o se ha movido. Las noticias de hoy están en la portada.
   back_home: Ir a la portada
+  archive: "Archivo"
+  archive_title: "Las noticias principales del {date}"
+  archive_intro: "Las noticias mejor situadas el {date}. Horas en {zone}."
+  archive_index_intro: "Las noticias principales de cada día desde que empezó el sitio."
+  archive_empty: "Todavía no hay nada archivado. El primer día aparecerá tras la próxima actualización."
+  archive_prev: "Día anterior"
+  archive_next: "Día siguiente"
+  archive_more: "Días anteriores"
+  date_long: "{day} de {month} de {year}"
+  months: "enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre"

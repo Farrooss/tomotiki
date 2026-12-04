@@ -3,10 +3,11 @@
 Usage: tomopress <command>   (or: uv run python -m tomopress <command>)
 
 Pipeline
-  run        collect -> cluster -> rewrite -> build (the default)
+  run        collect -> cluster -> rewrite -> archive -> build (the default)
   collect    read every feed in config/sources.yml
   cluster    group articles about the same event and rank them
   rewrite    rewrite clickbait headlines with Claude (needs ANTHROPIC_API_KEY)
+  archive    add the current top stories to today's archive (data/archive-YYYY-MM-DD.json)
   build      render the site into site/
 
 Site owner tools
@@ -18,6 +19,7 @@ Site owner tools
   check-sources    fetch every configured feed and report broken or silent ones
   suggest-sources  ask Claude for outlets on the subject, verify them (needs a key)
   topics           generate or check config/topics.yml (`topics --help`)
+  edit             pin, hide, fix headlines, merge, split, block (config/edits.yml; `edit --help`)
   due              exit 0 if an update is due (update_every_hours in site.yml), else 1
 
 Each stage is a module with a `main() -> None` that reads/writes state via
@@ -35,8 +37,8 @@ from datetime import datetime, timedelta
 
 from . import config
 
-STAGES = ["collect", "cluster", "rewrite", "build"]
-OPTIONAL = {"rewrite"}
+STAGES = ["collect", "cluster", "rewrite", "archive", "build"]
+OPTIONAL = {"rewrite", "archive"}
 # Commands implemented in their own modules: name -> module. Each module has
 # main(args: list[str]) -> int, where args[0] is the command name.
 TOOLS: dict[str, str] = {
@@ -47,6 +49,7 @@ TOOLS: dict[str, str] = {
     "remove-source": "sources_cli",
     "suggest-sources": "sources_cli",
     "topics": "topicgen",
+    "edit": "edits",
 }
 
 log = logging.getLogger("tomopress")
@@ -105,6 +108,14 @@ def check() -> int:
     thr = site.similarity_threshold
     print(f"embedding {site.embedding} (threshold {'auto' if thr is None else f'{thr:.2f}'})")
     print(f"base url  {config.base_url(site)}")
+    from . import edits as edits_mod
+
+    e = edits_mod.load()
+    if not e.is_empty():
+        live = e.active()
+        print("edits     " + ", ".join(f"{len(getattr(live, k))} {k}" for k in edits_mod.SECTIONS if getattr(live, k))
+              + (f" ({sum(len(getattr(e, k)) for k in edits_mod.SECTIONS) - sum(len(getattr(live, k)) for k in edits_mod.SECTIONS)} expired)"
+                 if live != e else ""))
     if not news:
         print("warning: no enabled news sources; the site will stay empty", file=sys.stderr)
     return 0
@@ -117,6 +128,9 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if cmd == "run":
             config.load()  # fail early with a readable message
+            from . import edits as edits_mod
+
+            edits_mod.load()
             for stage in STAGES:
                 try:
                     run_stage(stage)

@@ -1,0 +1,64 @@
+name: Edit a story
+description: Pin, hide or fix the headline of a story on your site. Works from a phone.
+title: "Edit a story"
+labels: ["edit-story"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Copy the link of the story's headline on your site (long-press it on a phone) and paste
+        it below. When you submit this issue, a workflow writes the change to `config/edits.yml`,
+        updates the site and closes the issue. The result is posted here as a comment.
+
+        Only the owner and collaborators of this repository can edit stories this way.
+  - type: dropdown
+    id: action
+    attributes:
+      label: What should happen?
+      options:
+        - Hide this story
+        - Pin it to the top
+        - Fix the headline
+        - Block this article for good
+        - Take this article out of its story
+        - Unpin
+        - Show it again (unhide)
+        - Use the automatic headline again
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Story link
+      description: The address the headline links to (any article in the story works).
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: headline
+    attributes:
+      label: New headline (only for "Fix the headline")
+      description: Plain and specific. Name the people, companies and numbers.
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: New description (optional, only for "Fix the headline")
+      description: One or two sentences. Leave empty to keep the current one.
+    validations:
+      required: false
+  - type: dropdown
+    id: hours
+    attributes:
+      label: How long should a pin last? (only for "Pin it to the top")
+      options:
+        - "12 hours"
+        - "6 hours"
+        - "24 hours"
+        - "3 days"
+        - "Until I unpin it"
+      default: 0
+    validations:
+      required: false

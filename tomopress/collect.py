@@ -429,6 +429,15 @@ def main(transport: httpx.AsyncBaseTransport | None = None) -> None:
 
     known = {a.id for a in existing}
     merged = merge(existing, fresh, now)
+    # config/edits.yml `block:` drops articles for good (stored ones too)
+    from . import edits as edits_mod
+
+    owner_edits = edits_mod.load_active(now)
+    if owner_edits.block:
+        before = len(merged)
+        merged = [a for a in merged if not owner_edits.blocked(a)]
+        if before != len(merged):
+            log.info("collect: %d article(s) blocked by edits.yml", before - len(merged))
     added = sum(1 for a in merged if a.id not in known)
     store.save_articles(merged)
     # Only keep validators for feeds still configured.

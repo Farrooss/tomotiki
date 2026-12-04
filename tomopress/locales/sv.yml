@@ -67,3 +67,13 @@ labels:
   not_found_title: Sidan hittades inte
   not_found_body: Den här sidan finns inte, eller har flyttats. Dagens nyheter finns på förstasidan.
   back_home: Till förstasidan
+  archive: "Arkiv"
+  archive_title: "Toppnyheterna {date}"
+  archive_intro: "Nyheterna som rankades högst {date}. Tider i {zone}."
+  archive_index_intro: "Toppnyheterna från varje dag sedan sajten startade."
+  archive_empty: "Inget arkiverat än. Den första dagen visas efter nästa uppdatering."
+  archive_prev: "Föregående dag"
+  archive_next: "Nästa dag"
+  archive_more: "Tidigare dagar"
+  date_long: "{day} {month} {year}"
+  months: "januari, februari, mars, april, maj, juni, juli, augusti, september, oktober, november, december"
