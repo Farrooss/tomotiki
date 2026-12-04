@@ -85,8 +85,8 @@ it is what the next Claude session starts from.
   - New: 404 page, sitemap.xml and robots.txt.
 - 269 tests pass. Feeds and the embedding model couldn't be fetched from the cloud session, so the first full
   run happens in CI.
-- **Not merged yet:** the work is on branch `ccr-938817f4-c9pwb1`. The site keeps running from `main` until
-  the owner merges.
+- Merged to `main` the same day at the owner's request ("Merge and test"); the template's branch was merged
+  to its `main` too.
 ### 2026-12-03 (density option)
 - Added a Compact / Comfortable / Big control (− / + next to the theme toggle), remembered per browser.
   Owner approved from screenshots; phone placement at the end of the scrolling nav accepted. 94 tests pass.
