@@ -160,6 +160,16 @@ DEFAULT_LABELS: dict[str, str] = {
     "density_compact": "Compact",
     "density_comfortable": "Comfortable",
     "density_big": "Big",
+    "archive": "Archive",
+    "archive_title": "Top stories of {date}",
+    "archive_intro": "The stories that ranked highest on {date}. Times are {zone}.",
+    "archive_index_intro": "The top stories of every day since the site began.",
+    "archive_empty": "Nothing archived yet. The first day appears after the next update.",
+    "archive_prev": "Previous day",
+    "archive_next": "Next day",
+    "archive_more": "Earlier days",
+    "date_long": "{day} {month} {year}",
+    "months": "January, February, March, April, May, June, July, August, September, October, November, December",
     # theme-builder: add new labels above this line
 }
 
@@ -233,6 +243,7 @@ class SiteConfig(BaseModel):
     credit: bool = True                        # small "Runs on tomopress" link in the footer
     google_site_verification: str = ""         # Search Console "HTML tag" code (content="..." only)
     bing_site_verification: str = ""           # Bing Webmaster Tools msvalidate.01 code
+    timezone: str = "UTC"                      # IANA name, e.g. Europe/Berlin: when an archive day starts
     labels: dict[str, str] = Field(default_factory=dict)  # override any DEFAULT_LABELS entry
 
     @field_validator("name", "subject")
@@ -249,6 +260,24 @@ class SiteConfig(BaseModel):
         if v not in themes.THEMES:
             raise ValueError(f"unknown theme {v!r}; choose one of: {', '.join(themes.THEMES)}")
         return v
+
+    @field_validator("timezone")
+    @classmethod
+    def _known_timezone(cls, v: str) -> str:
+        from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+
+        v = (v or "UTC").strip()
+        try:
+            ZoneInfo(v)
+        except (ZoneInfoNotFoundError, ValueError):
+            raise ValueError(f"unknown time zone {v!r}; use a name like Europe/Berlin or America/New_York") from None
+        return v
+
+    @property
+    def tz(self):
+        from zoneinfo import ZoneInfo
+
+        return ZoneInfo(self.timezone)
 
     @field_validator("google_site_verification", "bing_site_verification")
     @classmethod

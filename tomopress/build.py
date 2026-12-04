@@ -17,6 +17,12 @@ at the root of a (sub)domain.
                    optional owner branding: replace the generated favicon and wordmark, and add a
                    stylesheet loaded after the theme (see docs/CONFIG.md "Your own logo")
     theme.css      static/themes/<theme>.css when site.yml picks a theme other than pulse
+    archive/index.html              every archived day, newest first          -> /archive/
+    archive/YYYY-MM-DD/index.html   that day's top stories (tomopress/archive.py)
+
+Owner edits (config/edits.yml, tomopress/edits.py) apply to every page: hidden stories are
+dropped, fixed headlines replace the automatic ones, pinned stories lead the front page, their
+topic pages and the feed. Archive pages get hide and headline fixes, never pins.
 
 Ages are computed at build time from `now`; a tiny optional inline script
 refreshes them from `data-ts` attributes so an open tab stays correct.
@@ -26,6 +32,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+from datetime import date
 import shutil
 import unicodedata
 from collections import Counter
@@ -37,7 +44,9 @@ from xml.etree import ElementTree as ET
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
+from . import archive as archive_mod
 from . import brand, config, store
+from . import edits as edits_mod
 from .models import Article, Story, utcnow
 from .topics import detect as detect_topics
 
@@ -68,7 +77,8 @@ BADGE_COLOURS = ["var(--badge-hot)", "#b9a8ff", "#6fd3c1", "var(--badge-warm)", 
 # Right-to-left scripts: the page gets dir="rtl" and the layout mirrors.
 RTL_LANGS = {"ar", "he", "iw", "fa", "ur", "ps", "sd", "ug", "yi", "dv", "ckb"}
 RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "sitemap", "robots",
-                  "404", "theme"}
+                  "404", "theme", "archive"}
+NEARBY_DAYS = 14        # days listed beside an archive day
 DESCRIPTION_MAX = 160   # search engines cut meta descriptions around here
 JSONLD_ITEMS = 10       # stories listed in each page's structured data
 # og:locale needs language_TERRITORY; used when site.yml's language has no region
@@ -207,13 +217,15 @@ def page_jsonld(site: config.SiteConfig, base_url: str, page_url: str, title: st
     return out
 
 
-def sitemap(base_url: str, pages: list[str], now: datetime) -> bytes:
+def sitemap(base_url: str, pages: list[str], now: datetime, lastmod: dict[str, datetime] | None = None) -> bytes:
+    """lastmod: pages that changed earlier than now (past archive days)."""
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     root = ET.Element("urlset", xmlns=ns)
+    lastmod = lastmod or {}
     for page in pages:
         u = ET.SubElement(root, "url")
         ET.SubElement(u, "loc").text = base_url + page
-        ET.SubElement(u, "lastmod").text = iso(now)
+        ET.SubElement(u, "lastmod").text = iso(lastmod.get(page, now))
     ET.indent(root)
     return ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n"
 
@@ -244,6 +256,20 @@ def wordmark_class(name: str) -> str:
     if w <= 26:
         return "w-l"
     return "w-xl"
+
+
+def long_date(d: date, labels: dict[str, str] | None = None) -> str:
+    """'4 December 2026' in the site's language (labels date_long and months)."""
+    L = labels or config.DEFAULT_LABELS
+    months = [m.strip() for m in L["months"].split(",")]
+    month = months[d.month - 1] if len(months) == 12 else f"{d.month:02d}"
+    return L["date_long"].format(day=d.day, month=month, year=d.year)
+
+
+def local_stamp(d: datetime, day_iso: str, tz=timezone.utc) -> str:
+    """'14:05' in the site's time zone, with the date when it is not day_iso ('3 Dec 14:05' style: 12-03 14:05)."""
+    t = _aware(d).astimezone(tz)
+    return t.strftime("%H:%M") if t.date().isoformat() == day_iso else t.strftime("%m-%d %H:%M")
 
 
 def plural(n: int, word: str) -> str:
@@ -376,10 +402,17 @@ def _feed(stories: list[Story], base_url: str, now: datetime, site: config.SiteC
 
 
 def build(stories: list[Story], articles: list[Article], out: Path, now: datetime,
-          base_url: str | None = None) -> list[Path]:
-    """Render the whole site into `out`. Returns the written paths."""
+          base_url: str | None = None, owner_edits: edits_mod.Edits | None = None,
+          archive: dict[date, list[Story]] | None = None) -> list[Path]:
+    """Render the whole site into `out`. Returns the written paths.
+
+    owner_edits: config/edits.yml (default: read it). archive: day -> stories (default: none;
+    main() passes the archived days)."""
     now = _aware(now)
     site = config.load().site
+    owner_edits = owner_edits if owner_edits is not None else edits_mod.load_active(now)
+    stories = edits_mod.apply_text(stories, owner_edits)
+    archive = archive or {}
     base_url = base_url or config.base_url(site)
     if not base_url.endswith("/"):
         base_url += "/"
@@ -392,7 +425,7 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
     brand_files = owner_branding()
     favicon = brand_files.get("favicon.svg") or brand.favicon_svg(site)
 
-    by_score = ranked(stories)
+    by_score = edits_mod.pinned_first(ranked(stories), owner_edits)
     # outlet name -> link to THAT outlet's own article on the story (its earliest one)
     by_id = {a.id: a for a in articles}
 
@@ -405,6 +438,7 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         return {name: url for name, (_, url) in links.items()}
 
     env.globals["outlet_links"] = outlet_links
+    env.globals["local_stamp"] = lambda d, day_iso: local_stamp(d, day_iso, site.tz)
     by_time = newest(stories)
     topics = topic_slugs(stories)
     # small niches: when no story has a second outlet, outlet counts and heat dots are noise
@@ -445,6 +479,7 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         "og_locale": og_locale(site.language),
         "wordmark_class": wordmark_class(site.name),
         "empty": not stories,
+        "has_archive": bool(archive),
     }
 
     written: list[Path] = []
@@ -478,6 +513,32 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
                lead_label=L["biggest_in"].format(topic=topic_label(t)),
                rows_label=L["more_in"].format(topic=topic_label(t)))
 
+    lastmod: dict[str, datetime] = {}
+    if archive:
+        day_keys = sorted(archive)
+        info = [{"iso": d.isoformat(), "label": long_date(d, L)} for d in day_keys]
+        today = archive_mod.local_day(now, site)
+        index_rows = []
+        for i, d in enumerate(day_keys):
+            shown = edits_mod.apply_text(archive[d], owner_edits)[:archive_mod.DAY_SHOW]
+            label = info[i]["label"]
+            index_rows.append({**info[i], "top": shown[0].headline if shown else ""})
+            lo = max(0, min(i - NEARBY_DAYS // 2, len(day_keys) - NEARBY_DAYS))
+            page = f"archive/{d.isoformat()}/"
+            render("archive_day.html", page, shown, current="archive",
+                   title=L["archive_title"].format(date=label), heading=L["archive_title"].format(date=label),
+                   intro=L["archive_intro"].format(date=label, zone=site.timezone),
+                   rows=shown, day_iso=d.isoformat(),
+                   prev_day=info[i - 1] if i > 0 else None,
+                   next_day=info[i + 1] if i + 1 < len(day_keys) else None,
+                   nearby=list(reversed(info[lo:lo + NEARBY_DAYS])))
+            seen = [getattr(s, "last_seen", None) for s in archive[d]]
+            seen = [_aware(x) for x in seen if x]
+            if d < today and seen:
+                lastmod[page] = max(seen)
+        render("archive_index.html", "archive/", None, current="archive", title=L["archive"],
+               day_list=list(reversed(index_rows)))
+
     # 404 page: GitHub Pages serves it for any missing address, at that address, so its links
     # must be absolute. Not indexed, not in the sitemap.
     nf = env.get_template("404.html").render(**common, page="404.html", root=base_url, current="",
@@ -485,7 +546,7 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
                                              jsonld=[], noindex=True)
     (out / "404.html").write_text(nf, encoding="utf-8")
     written.append(out / "404.html")
-    (out / "sitemap.xml").write_bytes(sitemap(base_url, pages, now))
+    (out / "sitemap.xml").write_bytes(sitemap(base_url, pages, now, lastmod))
     (out / "robots.txt").write_text(robots_txt(base_url), encoding="utf-8")
     written += [out / "sitemap.xml", out / "robots.txt"]
 
@@ -519,5 +580,5 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
 def main() -> None:
     stories = store.load_stories()
     articles = store.load_articles()
-    written = build(stories, articles, store.SITE, utcnow())
+    written = build(stories, articles, store.SITE, utcnow(), archive=archive_mod.load_all())
     log.info("built %d files from %d stories into %s", len(written), len(stories), store.SITE)

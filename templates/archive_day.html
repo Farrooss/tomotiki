@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% from "_macros.html" import row with context %}
+{% block main %}
+<section aria-labelledby="day-title">
+  <h1 class="label" id="day-title">{{ heading }}</h1>
+  <p class="arch-intro">{{ intro }}</p>
+  {% for s in rows %}{{ row(s, loop.index) }}{% endfor %}
+  <nav class="daynav" aria-label="{{ L.archive }}">
+    {% if prev_day %}<a rel="prev" href="{{ root }}archive/{{ prev_day.iso }}/"><span aria-hidden="true">← </span>{{ L.archive_prev }}<small>{{ prev_day.label }}</small></a>{% else %}<span></span>{% endif %}
+    {% if next_day %}<a rel="next" class="nx" href="{{ root }}archive/{{ next_day.iso }}/">{{ L.archive_next }}<span aria-hidden="true"> →</span><small>{{ next_day.label }}</small></a>{% endif %}
+  </nav>
+</section>
+<aside aria-label="{{ L.archive_more }}">
+  <section class="card">
+    <h2 class="label">{{ L.archive_more }}</h2>
+    <ul class="daylist">
+      {% for d in nearby %}
+      <li>{% if d.iso == day_iso %}<b aria-current="page">{{ d.label }}</b>{% else %}<a href="{{ root }}archive/{{ d.iso }}/">{{ d.label }}</a>{% endif %}</li>
+      {% endfor %}
+      <li class="all"><a href="{{ root }}archive/">{{ L.archive }}</a></li>
+    </ul>
+  </section>
+</aside>
+{% endblock %}

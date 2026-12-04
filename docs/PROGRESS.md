@@ -63,6 +63,20 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-04 (evening: editor overrides and archive)
+- Took the new tomopress engine from the template (main 81c5d18) by hand: engine paths
+  (tomopress/, templates/, static/, tests/, examples/, pyproject.toml, uv.lock) copied as Update
+  engine would, plus `.github/workflows/edit-story.yml` and `.github/ISSUE_TEMPLATE/edit-story.yml`
+  (Update engine never copies `.github/`).
+- New for tomotiki:
+  - **Editor overrides:** optional `config/edits.yml` (pin, hide, headlines, merge, split, block),
+    `uv run tomopress edit ...`, and the **Edit a story** issue form, which works from a phone.
+    The template's docs/CONFIG.md has the details ("edits.yml").
+  - **Daily archive:** the new `archive` stage writes `data/archive-YYYY-MM-DD.json` (committed by the
+    existing `data/*.json` step); pages at `/archive/` and `/archive/YYYY-MM-DD/`, footer link,
+    sitemap. Days end at midnight UTC: set `timezone:` in config/site.yml to change that.
+- 295 tests pass (the template's 297 minus its first-run/setup workflow checks). Archive and build
+  ran on a copy of the live data: today's file holds 60 stories (48 KB).
 ### 2026-12-04 (moved onto tomopress)
 - At the owner's request ("Rebase tomotiki on tomopress"), the `tomotiki/` package, `templates/`, `static/`,
   `tests/` and `sources.yaml` were replaced by the tomopress template's engine (template `main` at 2579a0b

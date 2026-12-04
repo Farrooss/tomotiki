@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="arch-all" aria-labelledby="arch-title">
+  <h1 class="label" id="arch-title">{{ L.archive }}</h1>
+  {% if not day_list %}
+  <p class="arch-intro">{{ L.archive_empty }}</p>
+  {% else %}
+  <p class="arch-intro">{{ L.archive_index_intro }}</p>
+  <ol class="days">
+    {% for d in day_list %}
+    <li><a class="d" href="{{ root }}archive/{{ d.iso }}/">{{ d.label }}</a>{% if d.top %}<span class="h">{{ d.top }}</span>{% endif %}</li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+</section>
+{% endblock %}

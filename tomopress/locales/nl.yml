@@ -67,3 +67,13 @@ labels:
   not_found_title: Pagina niet gevonden
   not_found_body: Deze pagina bestaat niet (meer) of is verplaatst. Het nieuws van vandaag staat op de voorpagina.
   back_home: Naar de voorpagina
+  archive: "Archief"
+  archive_title: "Het belangrijkste nieuws van {date}"
+  archive_intro: "De verhalen die op {date} het hoogst stonden. Tijden in {zone}."
+  archive_index_intro: "Het belangrijkste nieuws van elke dag sinds de start van de site."
+  archive_empty: "Nog niets gearchiveerd. De eerste dag verschijnt na de volgende update."
+  archive_prev: "Vorige dag"
+  archive_next: "Volgende dag"
+  archive_more: "Eerdere dagen"
+  date_long: "{day} {month} {year}"
+  months: "januari, februari, maart, april, mei, juni, juli, augustus, september, oktober, november, december"

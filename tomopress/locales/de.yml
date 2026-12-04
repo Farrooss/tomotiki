@@ -67,3 +67,13 @@ labels:
   not_found_title: Seite nicht gefunden
   not_found_body: Diese Seite gibt es nicht oder nicht mehr. Die Meldungen von heute stehen auf der Startseite.
   back_home: Zur Startseite
+  archive: "Archiv"
+  archive_title: "Die Top-Meldungen vom {date}"
+  archive_intro: "Die Meldungen, die am {date} am höchsten standen. Zeiten in {zone}."
+  archive_index_intro: "Die Top-Meldungen jedes Tages seit dem Start der Seite."
+  archive_empty: "Noch nichts archiviert. Der erste Tag erscheint nach dem nächsten Update."
+  archive_prev: "Vorheriger Tag"
+  archive_next: "Nächster Tag"
+  archive_more: "Frühere Tage"
+  date_long: "{day}. {month} {year}"
+  months: "Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember"
