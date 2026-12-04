@@ -1,54 +1,93 @@
 [
  {
-  "id": "690b30ac6c387e000bfa7a0ef4784caef44e6308",
+  "id": "97d92961235ea657874aba958c01c6a00513751f",
   "article_ids": [
-   "690b30ac6c387e000bfa7a0ef4784caef44e6308",
-   "6b633e62c6af6a73cb20d606d4e9e9cbd3a63bf8",
-   "e7d034729dfb3703fe1960a2d7e5de285cbf722d",
+   "97d92961235ea657874aba958c01c6a00513751f",
+   "6a2ac09a1bb6a50fd7f6b93eee0bba822b0607a9",
    "5903d3b3a205994fbf2f379bdacd0b5767223c31",
+   "a9a9d5e638d8397edfced50f87e753ad404e3ac3",
    "76b134e9ac51bc4250588b6bb87b608cccbb152c",
-   "89d78138c29016712a341d44680824b9b1130c28",
-   "2aa6ef13f8832c15e4204c92b1e7d97685306d5f",
-   "9617ba9e2e2242025d6bcfa52f08d0d86fb9f259",
-   "3a2206d467b8498a5613850b2ea22127ee5b0a39",
-   "689746cd5a84e577d869da3a10509e1ee2f84b72",
-   "b8cf1332affe5f4d07a035df2ee1127887401215",
    "4e03d7c8ebea7e89e7d2b157255ce2660fb39dc8",
-   "7a60c726d017902f7a175eb00f2ba8f64f8c8059",
-   "16a3fd395f1e02ab45138667880e14dc60e3c39e"
+   "e6e5063bc333dfe95f10f26fbb570e158298ac5b",
+   "a5921d26da7200b9c7b721fc8ed84fcc4090f2b2",
+   "b979f60c8da843d4f0fb9eaa9290d5953daed323"
   ],
-  "lead_article_id": "690b30ac6c387e000bfa7a0ef4784caef44e6308",
-  "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+  "lead_article_id": "97d92961235ea657874aba958c01c6a00513751f",
+  "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
   "source_name": "The New York Times",
   "first_reported_by": "The New York Times",
-  "original_headline": "The Woman at the Center of the Nvidia Spy Saga",
-  "headline": "The Woman at the Center of the Nvidia Spy Saga",
+  "original_headline": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+  "headline": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
   "rewritten": false,
-  "description": "Our reporter explains what we know about Alice Huang, who U.S. officials believe spied on Jensen Huang during their affair.",
+  "description": "Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.",
   "outlets": [
-   "Financial Times",
    "The New York Times",
-   "BBC News",
-   "South China Morning Post",
    "The Information",
+   "The Verge",
    "Wired",
-   "CNET",
    "Fast Company",
-   "Decrypt",
-   "DigiTimes",
-   "SiliconANGLE"
+   "Big Technology",
+   "PC Gamer"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "chips"
+  ],
+  "score": 2.970376,
+  "first_seen": "2026-11-30T22:00:17Z",
+  "last_updated": "2026-12-04T16:01:22Z",
+  "peak_score": 8.031874,
+  "best_rank": 1,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "34918c2b6142d984e11c031cf417437f0ea32e0e",
+  "article_ids": [
+   "34918c2b6142d984e11c031cf417437f0ea32e0e",
+   "9413be869ff6a4fc92497d0705534d9695b4af85",
+   "f505ff16267837a4d04ce3eb0f20d53d6038023c",
+   "337fea1e8a570a8d9670dab794af19392195caee",
+   "d5fa4c713c6e8b47c525c6073a650c76ac7bdd77",
+   "a95e8e55f30ed0dd61533e5cbe5cba5e45dcacdf",
+   "c22025c2e00b320165103764491d72636be8b59c",
+   "d6a2804a8d84ff0d4283b0c8bacd63ca782bc422",
+   "35af7180c5b69d29c5263d355b49e737bfd33858",
+   "66fe5f15f145af5221a163167dc775e70a6f948c",
+   "3acae8b22898041ed5bd4c6f5003a4a03ade3fb2",
+   "8c7df99845ca3be937c09e8af1c992192ce946d7"
+  ],
+  "lead_article_id": "66fe5f15f145af5221a163167dc775e70a6f948c",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+  "headline": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "Engadget",
+   "The Verge",
+   "BleepingComputer",
+   "The Record",
+   "Android Authority",
+   "Digital Trends",
+   "Neowin",
+   "SecurityWeek",
+   "The Next Web",
+   "Help Net Security"
   ],
   "outlet_count": 11,
   "topics": [
-   "chips",
-   "policy"
+   "security",
+   "ai"
   ],
-  "score": 7.741725,
-  "first_seen": "2026-11-30T22:00:17Z",
-  "last_updated": "2026-12-04T10:36:15Z",
-  "peak_score": 7.741725,
-  "best_rank": 1,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "score": 6.791888,
+  "first_seen": "2026-12-03T21:39:06Z",
+  "last_updated": "2026-12-04T16:47:00Z",
+  "peak_score": 6.791888,
+  "best_rank": 2,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "dd6be4b091e1029a736a45a9de1061be4aa8a957",
@@ -97,6 +136,48 @@
   "last_seen": "2026-12-04T10:49:53.197295Z"
  },
  {
+  "id": "5da0a5d172cdf75f3c310a2ef84c4c388c87b4f6",
+  "article_ids": [
+   "5da0a5d172cdf75f3c310a2ef84c4c388c87b4f6",
+   "2ce1bfce29ede572db8932fc5fed85dca2aa335f",
+   "200284c795e316f76a6fa556b25fc7e20ec483bc",
+   "06fa326a8f9561455e6ab91f7a3955d87772dabc",
+   "d75a151fb41d0502dedcad0007589692b005c76c",
+   "9632142edcad0248c82d823ee03e21653f490467",
+   "284809332b35cc9502f9577afa1286f3e4cdfadf",
+   "ecbd4c202bd565b41d72beec157b310399311e4a"
+  ],
+  "lead_article_id": "9632142edcad0248c82d823ee03e21653f490467",
+  "url": "https://therecord.media/cryptography-google-chrome-security",
+  "source_name": "The Record",
+  "first_reported_by": "Neowin",
+  "original_headline": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+  "headline": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+  "rewritten": false,
+  "description": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic…",
+  "outlets": [
+   "BleepingComputer",
+   "The Record",
+   "Android Authority",
+   "Neowin",
+   "The Decoder",
+   "The Hacker News",
+   "Help Net Security",
+   "Slashdot"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "google",
+   "security"
+  ],
+  "score": 5.852165,
+  "first_seen": "2026-12-04T09:24:01Z",
+  "last_updated": "2026-12-04T18:15:00Z",
+  "peak_score": 5.852165,
+  "best_rank": 3,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
   "id": "26e1f0109740a1c689c70846d43aec95688e543d",
   "article_ids": [
    "26e1f0109740a1c689c70846d43aec95688e543d",
@@ -109,7 +190,8 @@
    "88b42c40be4f4dad4d9e2f708ab20969f625765d",
    "519291289ac1aaa6ff9c44af5bb7a4d6388cd2ab",
    "36cdb970c149d6659ec4c7945b8105f254f0d6fa",
-   "f5ad68a5e51bcdc414855f1e0f139cd7161084af"
+   "f5ad68a5e51bcdc414855f1e0f139cd7161084af",
+   "c22c078164424b747f72ceb1c288b50b1dad00ea"
   ],
   "lead_article_id": "26e1f0109740a1c689c70846d43aec95688e543d",
   "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
@@ -130,59 +212,19 @@
    "Android Police",
    "Digital Trends",
    "MacRumors",
-   "Neowin"
+   "Neowin",
+   "Thurrott"
   ],
-  "outlet_count": 11,
+  "outlet_count": 12,
   "topics": [
    "google"
   ],
-  "score": 5.526966,
+  "score": 4.302416,
   "first_seen": "2026-12-03T16:45:45Z",
-  "last_updated": "2026-12-04T10:09:10Z",
+  "last_updated": "2026-12-04T15:38:59Z",
   "peak_score": 5.526966,
   "best_rank": 3,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
- },
- {
-  "id": "34918c2b6142d984e11c031cf417437f0ea32e0e",
-  "article_ids": [
-   "34918c2b6142d984e11c031cf417437f0ea32e0e",
-   "9413be869ff6a4fc92497d0705534d9695b4af85",
-   "f505ff16267837a4d04ce3eb0f20d53d6038023c",
-   "337fea1e8a570a8d9670dab794af19392195caee",
-   "d5fa4c713c6e8b47c525c6073a650c76ac7bdd77",
-   "a95e8e55f30ed0dd61533e5cbe5cba5e45dcacdf",
-   "c22025c2e00b320165103764491d72636be8b59c",
-   "d6a2804a8d84ff0d4283b0c8bacd63ca782bc422"
-  ],
-  "lead_article_id": "a95e8e55f30ed0dd61533e5cbe5cba5e45dcacdf",
-  "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach",
-  "source_name": "Engadget",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "DoorDash confirms user data was lost in AI-enabled data breach",
-  "headline": "DoorDash confirms user data was lost in AI-enabled data breach",
-  "rewritten": false,
-  "description": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
-  "outlets": [
-   "Engadget",
-   "BleepingComputer",
-   "Android Authority",
-   "Digital Trends",
-   "Neowin",
-   "The Next Web",
-   "Help Net Security"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "score": 5.398306,
-  "first_seen": "2026-12-03T21:39:06Z",
-  "last_updated": "2026-12-04T09:37:08Z",
-  "peak_score": 5.398306,
-  "best_rank": 4,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "1d75caa60296423a3e1b4a51f2df020121c6848a",
@@ -264,55 +306,59 @@
   "article_ids": [
    "703b11840bf8ca7e8705e8a99dcfe44893cf33bf",
    "f4fcf0557b30ca47be0b35423ff0c9b30186d3cb",
+   "3a0e67e049c8bb028e57142fd4a02c172a21e1fc",
    "3a9141989bb819c01ff91a178e945239efcff4f5",
    "a59cc0ceb3fea7545483a2ab78c6d7712ee74aaa",
+   "99852b7eb241239df5ec0aa37c4f1ddf2c412b70",
    "67ba908493e00d3399004eab3f4f065073dc9950",
    "c6fff7b5e6b3e8b5705f66e2c5d13c91fa3fb87c",
+   "73df32e1d00440563af043b4db47b0839f4b6335",
+   "e04210cfc18717bf60680aacbd10242741e71e51",
    "e0f4dc8add1588ebe8ddc18cf0a7ddc3b5a837c7",
    "25e7b237b3c3a0b67603c5acf586f23dbc3112c9",
    "8b511a4df2aa5efa7f1069886461f129f422d93b",
    "3f29a38846f9d43f1b685f7a61cbb0a85cf691f1",
    "dc2d0b400caa1648986f3f13365b252c14b1e969",
    "4f16b3ee0248cd9e73703a6d7587abbccede701d",
-   "f2b6507cdbe8e15df295b0f28716ad78ad3f92aa",
    "1c1bbf510bb819ad4d812f337e1f1e9f31e20182",
-   "22f7d674684ad57575603f30f7b724126a236088",
    "c2304a70b7ebe01522314e4ec2baa5c255d323f8",
-   "33acc1e8fee310bbd3df676b7b7bf6983606ee40"
+   "33acc1e8fee310bbd3df676b7b7bf6983606ee40",
+   "8b0143c36c920daf051e52512ed53a84a974cdc8",
+   "04161675e605193e6ff63df81cf9b8a1e60e90bf"
   ],
-  "lead_article_id": "c6fff7b5e6b3e8b5705f66e2c5d13c91fa3fb87c",
-  "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc",
-  "source_name": "Financial Times",
+  "lead_article_id": "3a0e67e049c8bb028e57142fd4a02c172a21e1fc",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
+  "source_name": "Bloomberg",
   "first_reported_by": "Axios",
-  "original_headline": "Tech firms and US warn of urgent encryption threat",
-  "headline": "Tech firms and US warn of urgent encryption threat",
+  "original_headline": "Anthropic, Apple Join Call for Encryption Overhaul on AI Threat",
+  "headline": "Anthropic, Apple Join Call for Encryption Overhaul on AI Threat",
   "rewritten": false,
-  "description": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
+  "description": "Anthropic PBC, Apple Inc. and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence.",
   "outlets": [
+   "Bloomberg",
    "Financial Times",
    "Reuters",
    "The New York Times",
    "BBC News",
-   "The Guardian",
    "The Washington Post",
    "Axios",
    "Business Insider",
    "Engadget",
    "Fortune",
-   "Android Authority",
-   "CIO Dive"
+   "The Verge",
+   "Android Authority"
   ],
-  "outlet_count": 16,
+  "outlet_count": 19,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 5.129931,
+  "score": 4.658793,
   "first_seen": "2026-12-01T05:11:00Z",
-  "last_updated": "2026-12-04T10:00:00Z",
+  "last_updated": "2026-12-04T14:14:58Z",
   "peak_score": 5.129931,
-  "best_rank": 6,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "best_rank": 4,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "023331245c8bf7944f61c8a865f05e9d2d1c8bf1",
@@ -322,7 +368,8 @@
    "c52ff0143a44f924043dfcd19f13a48b283b70aa",
    "4f5bd0c1e5526ea4f66b04b5bc387ff6cdb63ede",
    "6d873e0e9df8ff3a4e4c4ef3051d1af8b42e368e",
-   "e6928d919a04a2d57119fb6fbd5fcbf432648310"
+   "e6928d919a04a2d57119fb6fbd5fcbf432648310",
+   "9af6a3fdaffd16e47434bdace9ad36bfcd606add"
   ],
   "lead_article_id": "06fb1d223c941a1fd4695c54c4ef321b5bfdc4ba",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0",
@@ -338,19 +385,58 @@
    "The Guardian",
    "CNBC",
    "CoinDesk",
-   "TechSpot"
+   "TechSpot",
+   "The Decoder"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "ai",
    "business"
   ],
-  "score": 5.025531,
+  "score": 3.207155,
   "first_seen": "2026-12-03T01:06:00Z",
-  "last_updated": "2026-12-04T10:35:14Z",
+  "last_updated": "2026-12-04T11:23:35Z",
   "peak_score": 5.025531,
   "best_rank": 7,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "57192aaebbda44e206371a0d51be42591477162c",
+  "article_ids": [
+   "57192aaebbda44e206371a0d51be42591477162c",
+   "d1558e387409d50b1497efcd32b0e699dc6285ea",
+   "5c7076ccb373e612483b24ec0f452dfd284963de",
+   "e2f89330c7c42409b9f2f8fa807db40b8154254f",
+   "0d8e9de7b909d931b3a5077e81d63a90065dd233",
+   "f620a8c00e5c7ecc8d71f1c4ab8def11e481b36f"
+  ],
+  "lead_article_id": "5c7076ccb373e612483b24ec0f452dfd284963de",
+  "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps",
+  "source_name": "Engadget",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Meta opens up WhatsApp group chats to third-party EU message apps",
+  "headline": "Meta opens up WhatsApp group chats to third-party EU message apps",
+  "rewritten": false,
+  "description": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+  "outlets": [
+   "Engadget",
+   "MacRumors",
+   "Meta",
+   "Neowin",
+   "The Next Web",
+   "Thurrott"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "social",
+   "policy"
+  ],
+  "score": 4.608483,
+  "first_seen": "2026-12-04T10:00:11Z",
+  "last_updated": "2026-12-04T17:20:31Z",
+  "peak_score": 4.608483,
+  "best_rank": 5,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "56048ee0c8d58d1d7bfcd9eb4760b46ff4425769",
@@ -365,7 +451,8 @@
    "eea2ba60db89a75256db29b70dec928ca171deaf",
    "c3333b047b3c688141492313cadf36ea908e4f22",
    "650d13c048f8c6b5286b0636f0c12261bcb6695f",
-   "b4cc7641668dd37beab53c4eb806804f55b36861"
+   "b4cc7641668dd37beab53c4eb806804f55b36861",
+   "07ded8a2cb89af0170c99cd65fafaee7b90f88bd"
   ],
   "lead_article_id": "525a43346eeb53b580940fd2fd6cf9f37d32cac7",
   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai",
@@ -385,20 +472,20 @@
    "Digital Trends",
    "GSMArena",
    "MacRumors",
+   "Mashable",
    "Neowin",
    "TechRadar"
   ],
-  "outlet_count": 11,
+  "outlet_count": 12,
   "topics": [
-   "apple",
-   "mobile"
+   "apple"
   ],
-  "score": 4.529979,
+  "score": 3.481515,
   "first_seen": "2026-12-03T13:59:23Z",
-  "last_updated": "2026-12-04T06:04:02Z",
+  "last_updated": "2026-12-04T12:42:56Z",
   "peak_score": 4.529979,
   "best_rank": 8,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "7b430bd297c978eebd4e96e8ab757781982ec36c",
@@ -413,10 +500,14 @@
    "cae9c2c8957cfbf222c652f19aba6766c81277d0",
    "cd71ad316d709f3cea8310c51717c9a382017556",
    "54e7846cf76098b60644c2d4ed5959124520206d",
+   "56aacdec0114e0b6f67893b31c4d20af4409225e",
    "08ae5f4ac9367b8185271bd6c44935407b8f6084",
    "c60e94b527819ae4728f9193b8ec9adb0dec5125",
-   "f7dc60d375ea287ebb0374f429b5d169167f845f",
-   "038094963f6a14dd18a99e181e5fe823ce88460b"
+   "341865a71f44d7ee474e7178cd5104d499a2c8d9",
+   "038094963f6a14dd18a99e181e5fe823ce88460b",
+   "401ef496a940a570f582f40826ffbee3e1345a3c",
+   "bf5e020607fca8189c93f65445d4c52017202a82",
+   "3972d3c45098a8291663f104d62a0b05ebf643e0"
   ],
   "lead_article_id": "4da26cc78dbcfb20242c67a2ee913cb6bf1ce4ad",
   "url": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video",
@@ -436,20 +527,68 @@
    "CNBC",
    "CoinDesk",
    "Decrypt",
+   "Kotaku",
+   "The Block",
    "The Next Web"
   ],
-  "outlet_count": 10,
+  "outlet_count": 12,
   "topics": [
    "crypto",
    "security",
    "ai"
   ],
-  "score": 4.415202,
+  "score": 3.723655,
   "first_seen": "2026-12-03T05:45:09Z",
-  "last_updated": "2026-12-04T07:45:17Z",
+  "last_updated": "2026-12-04T13:00:57Z",
   "peak_score": 4.415202,
   "best_rank": 9,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "76f3bfb42f72754dffe183673e061856022a3592",
+  "article_ids": [
+   "76f3bfb42f72754dffe183673e061856022a3592",
+   "8a58f9792e7d159505098e7d188414b280aa1657",
+   "53cdee80983c02d4d13b9d2fdf3d164f0fbe553f",
+   "dbeb687fabb4fee11d148a6f52d3a67f431c0fc0",
+   "df65d9e305244a0ca98d825ccb360ecd048a7677",
+   "498b2da3b8b37e707b2b23a7d84fa40661248a99",
+   "75dfa771cd186ac59c9b03aa8ea0d4660d8e030a",
+   "9ec6c79df9c55ad0b4b9d909abf2e63f12c552ce",
+   "3ef59167fc5aad597c1a55147221fb899eda5777",
+   "9a83870b861dbdf9c79661d68eae4fd6582102f6"
+  ],
+  "lead_article_id": "498b2da3b8b37e707b2b23a7d84fa40661248a99",
+  "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
+  "source_name": "Financial Times",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "OpenAI and Anthropic disclosures triggered US encryption warning",
+  "headline": "OpenAI and Anthropic disclosures triggered US encryption warning",
+  "rewritten": false,
+  "description": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+  "outlets": [
+   "Financial Times",
+   "The Information",
+   "The Record",
+   "Tom's Hardware",
+   "9to5Google",
+   "AppleInsider",
+   "Decrypt",
+   "SecurityWeek",
+   "Techdirt",
+   "The Decoder"
+  ],
+  "outlet_count": 10,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 4.228726,
+  "first_seen": "2026-12-01T05:11:00Z",
+  "last_updated": "2026-12-04T17:25:00Z",
+  "peak_score": 4.228726,
+  "best_rank": 7,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "115d1915b4cc7838d2b221825cff0f37dca43643",
@@ -496,6 +635,199 @@
   "peak_score": 4.216369,
   "best_rank": 10,
   "last_seen": "2026-12-04T10:49:53.197295Z"
+ },
+ {
+  "id": "4d749874dce44a553e2fccc416eec400ee0c75e6",
+  "article_ids": [
+   "4d749874dce44a553e2fccc416eec400ee0c75e6",
+   "8b2d6cd10160f325b892d1d728bf2f6e12d7caa9",
+   "f0bb00e28db6fb070e60da0db7a15ea678b6cbbd",
+   "a24a88877aadbb0c3aed076d9c5b81d22137c2d1",
+   "0f943d1fc666cb8825f7c7428f00b442cab018d8",
+   "4601b7f2262779874a691e3dbe581951a60a5281",
+   "4afb2d92228004c467ba34a6da7622b24437ab76",
+   "c0cc966f07d8cdf58103e7ce9a34fcc62cb9408b",
+   "6eabd466775a7f3ffc10b0ff2dbe99f4c78af225",
+   "5e24a23b20f583410245105845886224619475e1",
+   "1e01562060d2ea1b176f5fa4e1dd8b21dd2d43fd",
+   "71c774435db22e4f2ccecdfed3577d29df6bb3e0",
+   "7353e0c861df426c4fec46e95b8ccca5eddca105"
+  ],
+  "lead_article_id": "f0bb00e28db6fb070e60da0db7a15ea678b6cbbd",
+  "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+  "source_name": "The Verge",
+  "first_reported_by": "Windows Central",
+  "original_headline": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+  "headline": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+  "rewritten": false,
+  "description": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022…",
+  "outlets": [
+   "The Verge",
+   "GeekWire",
+   "Digital Trends",
+   "Eurogamer",
+   "GamesIndustry.biz",
+   "Kotaku",
+   "Neowin",
+   "PC Gamer",
+   "Polygon",
+   "Thurrott",
+   "Video Games Chronicle",
+   "Windows Central"
+  ],
+  "outlet_count": 12,
+  "topics": [
+   "gaming",
+   "microsoft"
+  ],
+  "score": 4.17365,
+  "first_seen": "2026-12-02T13:00:00Z",
+  "last_updated": "2026-12-04T15:24:34Z",
+  "peak_score": 4.17365,
+  "best_rank": 8,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "9359b9ce38cd769723ee641e538886654c1b424e",
+  "article_ids": [
+   "9359b9ce38cd769723ee641e538886654c1b424e",
+   "83e9b89b078956bffd3becfa0659d2a348e4b5e0",
+   "fa1f0e5421ffdb714560dc81a7a125cc4b9224e5",
+   "80d22801f85a4ff45ef1191bf160e713edc020ad"
+  ],
+  "lead_article_id": "9359b9ce38cd769723ee641e538886654c1b424e",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "King Charles Gathers Nvidia, Anthropic in AI Guardrails Push",
+  "headline": "King Charles Gathers Nvidia, Anthropic in AI Guardrails Push",
+  "rewritten": false,
+  "description": "King Charles III gathered executives from leading artificial intelligence firms as Britain seeks a role in drafting global guardrails to develop the technology while avoiding its worst harms.",
+  "outlets": [
+   "Bloomberg",
+   "Associated Press",
+   "BBC News",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "chips"
+  ],
+  "score": 3.760004,
+  "first_seen": "2026-12-04T12:31:40Z",
+  "last_updated": "2026-12-04T18:26:00Z",
+  "peak_score": 3.760004,
+  "best_rank": 9,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "55ee1ba85b80aecfc5d3c31f5ac1ff546c13f8dc",
+  "article_ids": [
+   "55ee1ba85b80aecfc5d3c31f5ac1ff546c13f8dc",
+   "331adcb39cf11fc28891ec420c6ebf1a3006520a",
+   "ca588baabf0c1a40bb7d9350ac26e20e6f5019a5",
+   "ccc5a56007d8a0a8aeb9048438c7c688671edccd"
+  ],
+  "lead_article_id": "55ee1ba85b80aecfc5d3c31f5ac1ff546c13f8dc",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Emerging Market Stocks Slide as AI Doubts Grow Ahead of US Data",
+  "headline": "Emerging Market Stocks Slide as AI Doubts Grow Ahead of US Data",
+  "rewritten": false,
+  "description": "Emerging-market stocks fell as fresh doubts over the artificial intelligence trade weighed on sentiment, while investors awaited US jobs data for clues on the Federal Reserve’s next interest-rate moves.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Associated Press",
+   "BBC News"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "business",
+   "chips"
+  ],
+  "score": 3.629564,
+  "first_seen": "2026-12-04T06:10:12Z",
+  "last_updated": "2026-12-04T18:33:59Z",
+  "peak_score": 3.629564,
+  "best_rank": 11,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "f1b50b634a8513ac874f3cfa06c5d04f04698bb5",
+  "article_ids": [
+   "f1b50b634a8513ac874f3cfa06c5d04f04698bb5",
+   "b980fca38ef6f7ba3d882523955191fa2b4a23be",
+   "3bb5b1b3fe08376a47e797a9172f317d7885b4c5",
+   "3c0ebfd63ed02850341437a2933a65180250f186",
+   "d54ffdc76d628a8a52400d34311c72e5d2ba0263",
+   "f328f51ec033331fb87631a0d412abed73a8cf71",
+   "262e74b7bc8621cb5e07f5a6152af3abe4427ecb"
+  ],
+  "lead_article_id": "b980fca38ef6f7ba3d882523955191fa2b4a23be",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Meta",
+  "original_headline": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
+  "headline": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
+  "rewritten": false,
+  "description": "Meta Platforms Inc. is open to developing a smartphone-like device and is reviving previously shelved hardware projects as part of an overhaul centered on the Muse artificial intelligence agent.",
+  "outlets": [
+   "Bloomberg",
+   "Engadget",
+   "CNET",
+   "Android Authority",
+   "Android Central",
+   "GSMArena",
+   "Meta"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "social",
+   "mobile",
+   "ai"
+  ],
+  "score": 3.595034,
+  "first_seen": "2026-12-02T12:43:38Z",
+  "last_updated": "2026-12-04T18:44:08Z",
+  "peak_score": 3.595034,
+  "best_rank": 12,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "74fad682b232ec6d8a3798b2a66d4f5a76cf49a3",
+  "article_ids": [
+   "74fad682b232ec6d8a3798b2a66d4f5a76cf49a3",
+   "23c255f8ae9d34f3ddfe5c16a58fd6bb3c062d4d",
+   "4e02ed2490cfa889c35ed9c4dedbbffaf18338b5"
+  ],
+  "lead_article_id": "74fad682b232ec6d8a3798b2a66d4f5a76cf49a3",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/buck-stops-with-nvidia-s-board-hassett-says-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Buck Stops With Nvidia's Board, Says Kevin Hassett",
+  "headline": "Buck Stops With Nvidia's Board, Says Kevin Hassett",
+  "rewritten": false,
+  "description": "White House National Economic Council Director Kevin Hassett says President Donald Trump's position on the future of Nvidia CEO Jensen Huang has been consistent.",
+  "outlets": [
+   "Bloomberg",
+   "Reuters",
+   "The Verge"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 3.523387,
+  "first_seen": "2026-12-04T16:26:14Z",
+  "last_updated": "2026-12-04T18:45:03Z",
+  "peak_score": 3.523387,
+  "best_rank": 13,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "78b675b2820f7c34f2709dc39fc113f19038ae8c",
@@ -571,6 +903,76 @@
   "last_seen": "2026-12-04T10:49:53.197295Z"
  },
  {
+  "id": "bc0d0fc2b9a1e7f14514fcc78050587a4a7f7633",
+  "article_ids": [
+   "bc0d0fc2b9a1e7f14514fcc78050587a4a7f7633",
+   "3c7f40e790ca7b4e059014ad6ff354525f711042",
+   "62f7b7ca3c433eb584b16fe659b996678cc8d1ee",
+   "2ea08dbc8576ea612d0422b2d08164ea1c32b2bd"
+  ],
+  "lead_article_id": "2ea08dbc8576ea612d0422b2d08164ea1c32b2bd",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJwenQzYnVLaE4xQ1lMRDBxOGtvSmF1Ml9yanlkVngyTHhCS1Flb1BxamF6eFVxNFYtOTdZMUpxYWk5YjA3aFFBSDQxMl9sX0NaZmtuSmZfVWJaY1RnNXlYcTAzNkxzMl9OVnhpQ3ZZdjE0b29CNU9uQzBrYldrU1Itb1d1NzI3dWVwRm1WcEpxeldKLW9HT2ZGejA4MlAxelBORFdCOA",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+  "headline": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "The Information",
+   "DatacenterDynamics",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "chips",
+   "cloud"
+  ],
+  "score": 3.467349,
+  "first_seen": "2026-12-04T03:35:03Z",
+  "last_updated": "2026-12-04T17:13:02Z",
+  "peak_score": 3.467349,
+  "best_rank": 15,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "18b40654734d1f05a1f5b47f7792da7adfd1f02c",
+  "article_ids": [
+   "18b40654734d1f05a1f5b47f7792da7adfd1f02c",
+   "0635ad53fa4c05ca133e8d13f0dd6c8f48bf1cdb",
+   "bdc0364704cb0d8cb6bc54f62873cb707964916b",
+   "02b3b1c7994f4ef05f5b57501769fb68cfe826e3",
+   "37b173a38aec575cec05814ba4d09f76da0b7a96"
+  ],
+  "lead_article_id": "18b40654734d1f05a1f5b47f7792da7adfd1f02c",
+  "url": "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory",
+  "headline": "Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory",
+  "rewritten": false,
+  "description": "Prepare your wallets.",
+  "outlets": [
+   "9to5Google",
+   "Android Authority",
+   "Android Central",
+   "Android Police",
+   "Digital Trends"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "mobile"
+  ],
+  "score": 3.320464,
+  "first_seen": "2026-12-04T08:21:13Z",
+  "last_updated": "2026-12-04T14:45:00Z",
+  "peak_score": 3.320464,
+  "best_rank": 16,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
   "id": "ad69e83854c1f8a3557421fb712946525c232a20",
   "article_ids": [
    "ad69e83854c1f8a3557421fb712946525c232a20",
@@ -616,7 +1018,8 @@
    "98eaccad4c38008f78784db11abafb252a265f02",
    "6ed67ca5853847a94b33e14272b1362718bf56ef",
    "af273c212a7740279a3a32ea712c700c2951d466",
-   "7a91871384f7e251d50140d99cc83f07d6a3850a"
+   "7a91871384f7e251d50140d99cc83f07d6a3850a",
+   "fa856f66ba7c1dece3a3a66dabc1541d6c97955e"
   ],
   "lead_article_id": "3fc48b6b1997bf629cbae06f6e9dc8cb36ed775f",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdjdORU1hRzhwcUN5Tmlla1FzbDBTVktVdzZDMUd2RXg2T1ZHNXg0QnhESGIxVElTcGZENGhaRjdoVjJjSk41b2dRSjZFbXE3QV9uT0ZLYmt5NnRzdV9QXzYyQ0s4N1Q3Z0kzZXl1Z0MzNnI1WTQyTTJiLW1RNG9kWk93Y0JyUlBjQWhpU1Q1NmZRc0lmOXg2V1BYbks5MzlTNDBNdHFvQ20",
@@ -633,86 +1036,176 @@
    "BleepingComputer",
    "The Record",
    "Digital Trends",
-   "The Next Web"
+   "The Next Web",
+   "Help Net Security"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "social",
    "policy",
    "ai"
   ],
-  "score": 3.226548,
+  "score": 2.700492,
   "first_seen": "2026-12-03T12:19:00Z",
-  "last_updated": "2026-12-04T09:44:22Z",
+  "last_updated": "2026-12-04T13:22:43Z",
   "peak_score": 3.226548,
   "best_rank": 13,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
-  "id": "32c6a19611542650cfffdf6a8104306f592b7665",
+  "id": "d79ba2dda9142d08d544f1ffa0f1987fcfb77b7a",
   "article_ids": [
-   "32c6a19611542650cfffdf6a8104306f592b7665",
-   "89e461bb482b4d1c0965fdd9eef7952f24350e35",
-   "051f0d1d3e9add2b3e5ad23db3fc4720442b1581",
-   "11537319a32a4e236fd96164526a911d4f6d5833",
-   "0bc90dbdbad29b2478f7bbf6448189dd097bbf93",
-   "0df68636b385470325a220c0da168c273a3bf86e",
-   "3a0e67e049c8bb028e57142fd4a02c172a21e1fc",
-   "99852b7eb241239df5ec0aa37c4f1ddf2c412b70",
-   "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
-   "67d18cdf95b850ac650d3fc79b1bf0c9668033e0",
-   "73df32e1d00440563af043b4db47b0839f4b6335",
-   "e04210cfc18717bf60680aacbd10242741e71e51",
-   "c5f1c8c1b241dc32cfa9a63e46b4fc54681098af",
-   "76f3bfb42f72754dffe183673e061856022a3592",
-   "8a58f9792e7d159505098e7d188414b280aa1657",
-   "53cdee80983c02d4d13b9d2fdf3d164f0fbe553f",
-   "dbeb687fabb4fee11d148a6f52d3a67f431c0fc0",
-   "cafc19674e9a69d8bf20881e13ee2c88553741e9",
-   "df65d9e305244a0ca98d825ccb360ecd048a7677",
-   "498b2da3b8b37e707b2b23a7d84fa40661248a99",
-   "75dfa771cd186ac59c9b03aa8ea0d4660d8e030a"
+   "d79ba2dda9142d08d544f1ffa0f1987fcfb77b7a",
+   "c8cac8eabcaf055404abdb55e1e65d225862aa21",
+   "61b3b3004f5852e449702dd7660236bd6d04ece6",
+   "c4cf72ed177b25237af1788aa32479f12cc99774",
+   "a4258fce25dc5a1aea64bba90096e9d49074b8cd",
+   "532dbb82caf9f234834df0c52f477259ce8465ee"
   ],
-  "lead_article_id": "3a0e67e049c8bb028e57142fd4a02c172a21e1fc",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
-  "source_name": "Bloomberg",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Anthropic, Apple Join Call for Encryption Overhaul on AI Threat",
-  "headline": "Anthropic, Apple Join Call for Encryption Overhaul on AI Threat",
+  "lead_article_id": "c4cf72ed177b25237af1788aa32479f12cc99774",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "Neowin",
+  "original_headline": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+  "headline": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
   "rewritten": false,
-  "description": "Anthropic PBC, Apple Inc. and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence.",
+  "description": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption of its AI models in research.",
+  "outlets": [
+   "South China Morning Post",
+   "Neowin",
+   "The Decoder",
+   "The New Stack",
+   "MarkTechPost"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "open-source"
+  ],
+  "score": 3.224733,
+  "first_seen": "2026-12-03T22:00:10Z",
+  "last_updated": "2026-12-04T17:12:56Z",
+  "peak_score": 3.224733,
+  "best_rank": 17,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "83def2ce5b8864e2eed06b61763fdae548bceec3",
+  "article_ids": [
+   "83def2ce5b8864e2eed06b61763fdae548bceec3",
+   "d5b8497c38e94106bc0f811b5a580fc6626c9ac3",
+   "af5a04108aea765c9c01ed01dd960250a96da212",
+   "23ff7b0178bcf5020aa7fcad82fc56ff494ea514"
+  ],
+  "lead_article_id": "83def2ce5b8864e2eed06b61763fdae548bceec3",
+  "url": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding",
+  "headline": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding",
+  "rewritten": false,
+  "description": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
+  "outlets": [
+   "Tom's Hardware",
+   "Kotaku",
+   "TechSpot",
+   "XDA"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "business",
+   "gaming"
+  ],
+  "score": 3.213591,
+  "first_seen": "2026-12-04T11:41:55Z",
+  "last_updated": "2026-12-04T16:30:04Z",
+  "peak_score": 3.213591,
+  "best_rank": 18,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "b8496102640471a4477a04dde7c556a90ee75dad",
+  "article_ids": [
+   "e587b9e910a78c68a6a76d0fdc8eefb9772012b6",
+   "95d122f4190808452fd71c4660f19d2879cde4c0",
+   "5efc2ffd98a8c1bc4da2ac354fc862b1db573b7e",
+   "b8496102640471a4477a04dde7c556a90ee75dad",
+   "08ca8b00afb5d30e038ebb2c06971bb421eab93c",
+   "46c0bd5d3842dceed6d3feb3568ef2887af56ef3",
+   "6b250d32cb06857cbd5e1d118c68deeab6d2cfec",
+   "903a258f0eb670a8e41ae9564cb17875716105b0"
+  ],
+  "lead_article_id": "95d122f4190808452fd71c4660f19d2879cde4c0",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round",
+  "source_name": "Bloomberg",
+  "first_reported_by": "The Next Web",
+  "original_headline": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
+  "headline": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
+  "rewritten": false,
+  "description": "Cognition AI Inc. has raised more than $3 billion in funding at a $78 billion valuation, propelling the artificial intelligence coding company into the upper ranks of the most valuable startups.",
   "outlets": [
    "Bloomberg",
-   "Financial Times",
-   "The Guardian",
+   "Axios",
+   "TechCrunch",
    "The Information",
-   "The Verge",
-   "Wired",
-   "The Record",
-   "Tom's Hardware",
-   "9to5Google",
-   "9to5Mac",
-   "AppleInsider",
-   "Computerworld"
+   "Silicon Republic",
+   "SiliconANGLE",
+   "The Next Web"
   ],
-  "outlet_count": 17,
+  "outlet_count": 7,
   "topics": [
-   "security",
+   "business",
    "ai"
   ],
-  "score": 2.949088,
-  "first_seen": "2026-12-01T05:11:00Z",
-  "last_updated": "2026-12-04T00:35:05Z",
-  "peak_score": 2.949088,
-  "best_rank": 14,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "score": 3.075432,
+  "first_seen": "2026-12-03T14:00:08Z",
+  "last_updated": "2026-12-04T15:34:03Z",
+  "peak_score": 3.075432,
+  "best_rank": 16,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "00eb51171ea8a03ce2df67c28947199f8f7c7799",
+  "article_ids": [
+   "00eb51171ea8a03ce2df67c28947199f8f7c7799",
+   "5651d18fc940908888364ab064c7f97a4fed2935",
+   "51db490dcba4d33a622792fdbe024008ad71fc60",
+   "921f9d3fd7c5ef63bcd5bdcbd59c7cff03a88f8c",
+   "389a276e63de38eddf082e2fc1d826c5b96fc643"
+  ],
+  "lead_article_id": "5651d18fc940908888364ab064c7f97a4fed2935",
+  "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "headline": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "rewritten": false,
+  "description": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin",
+   "SecurityWeek",
+   "The Hacker News",
+   "Help Net Security"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security"
+  ],
+  "score": 3.013102,
+  "first_seen": "2026-12-04T04:19:14Z",
+  "last_updated": "2026-12-04T17:04:01Z",
+  "peak_score": 3.013102,
+  "best_rank": 19,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "ac95da57db285714150b641d089a1ac7e69f858f",
   "article_ids": [
    "ac95da57db285714150b641d089a1ac7e69f858f",
    "b9864cb2277fbdcaee45bd1d1e107dfa9563d765",
-   "33a61b4299f0f0283b43c3155a46b12056d8bbb4"
+   "33a61b4299f0f0283b43c3155a46b12056d8bbb4",
+   "e0b709b8f7b1a4b8c0b6a82c654a0a6fd3446973"
   ],
   "lead_article_id": "ac95da57db285714150b641d089a1ac7e69f858f",
   "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
@@ -725,52 +1218,131 @@
   "outlets": [
    "The Register",
    "BleepingComputer",
+   "Neowin",
    "The Next Web"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "security"
-  ],
-  "score": 2.828432,
-  "first_seen": "2026-12-04T07:03:00Z",
-  "last_updated": "2026-12-04T10:03:31Z",
-  "peak_score": 2.828432,
-  "best_rank": 15,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
- },
- {
-  "id": "b8496102640471a4477a04dde7c556a90ee75dad",
-  "article_ids": [
-   "b8496102640471a4477a04dde7c556a90ee75dad",
-   "08ca8b00afb5d30e038ebb2c06971bb421eab93c",
-   "46c0bd5d3842dceed6d3feb3568ef2887af56ef3",
-   "6b250d32cb06857cbd5e1d118c68deeab6d2cfec"
-  ],
-  "lead_article_id": "b8496102640471a4477a04dde7c556a90ee75dad",
-  "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-  "headline": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-  "rewritten": false,
-  "description": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-  "outlets": [
-   "TechCrunch",
-   "The Information",
-   "Silicon Republic",
-   "SiliconANGLE"
   ],
   "outlet_count": 4,
   "topics": [
-   "business",
-   "ai"
+   "security"
   ],
-  "score": 2.590911,
-  "first_seen": "2026-12-03T21:43:28Z",
-  "last_updated": "2026-12-04T09:18:21Z",
-  "peak_score": 2.590911,
-  "best_rank": 16,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "score": 2.520043,
+  "first_seen": "2026-12-04T07:03:00Z",
+  "last_updated": "2026-12-04T13:44:01Z",
+  "peak_score": 2.828432,
+  "best_rank": 15,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "bcc1b68a28fdaaf7dd710f44d2bcf333c1a5e9ec",
+  "article_ids": [
+   "bcc1b68a28fdaaf7dd710f44d2bcf333c1a5e9ec",
+   "cfe0954149543be99aef7aa3d462d1ff61a4587b",
+   "e213f3d071c2d9f1179429c630cc4318fff71654",
+   "887c67b8a0601dbd3bd45e8515415189e7bf03ec",
+   "e954c2d6c3da1f8cce6c4f21726a9d7371594c34",
+   "39c89a7b3e32d2cf612db3d9bc49c8906078d390",
+   "0eb56a34d52596191bb2dc42c11e40d27364b246",
+   "13fec1ec3d57f896164bcd81d2657f3eee2e525d",
+   "c8a3a40f41db1686b71c72715260f116606c046a"
+  ],
+  "lead_article_id": "bcc1b68a28fdaaf7dd710f44d2bcf333c1a5e9ec",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0VBNHRhaWFEaFBXUnBiSzVXQ3NJS090bmNabW9Wekwxa2FQdHVmWnNUZ2dWMEVSdmJERHJ1al9QT3k4czIwRFQzczJBVVBaMDA2UFhhQWhIeWs0VmQ2RDI0QjJHWFo4bVNLSE9SajhuU1NoTHJaX2dYM3hKN3BDSmZNSDdLQTRiOXJQUXlXWVREM3k5QVBIYnhpbGRoeU90WU5KNDd4UGFpamlzcVV4UjUxYnVZbk5NcHBmaTBHdjR1X1FZMnRoTg",
+  "source_name": "Reuters",
+  "first_reported_by": "Reuters",
+  "original_headline": "NEWSLETTER: Q&A: Inside AI's impact on hacking, defense, and the race to break encryption",
+  "headline": "NEWSLETTER: Q&A: Inside AI's impact on hacking, defense, and the race to break encryption",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Financial Times",
+   "Reuters",
+   "Associated Press",
+   "Axios",
+   "Business Insider",
+   "CNBC",
+   "Fortune",
+   "Semafor",
+   "The Register"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 2.549391,
+  "first_seen": "2026-12-01T23:08:41Z",
+  "last_updated": "2026-12-04T11:23:00Z",
+  "peak_score": 2.549391,
+  "best_rank": 24,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "01b2845d15378bef62a54024d8cfcab43ca13c48",
+  "article_ids": [
+   "01b2845d15378bef62a54024d8cfcab43ca13c48",
+   "03db0d3f0674be942c2e7d3beaae41b7eb3a5463",
+   "e44e3080556269f05b3b494fb5fb0b9c60469ed6",
+   "96d6a4ada7cd443566d39328578c962a1fb96af2"
+  ],
+  "lead_article_id": "96d6a4ada7cd443566d39328578c962a1fb96af2",
+  "url": "https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales",
+  "source_name": "ZDNET",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
+  "headline": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
+  "rewritten": false,
+  "description": "Screenless fitness bands are more popular than ever – and they have a surprising new leader.",
+  "outlets": [
+   "ZDNET",
+   "9to5Google",
+   "Android Authority",
+   "Android Police"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "google"
+  ],
+  "score": 2.549093,
+  "first_seen": "2026-12-04T04:15:00Z",
+  "last_updated": "2026-12-04T17:39:06Z",
+  "peak_score": 2.549093,
+  "best_rank": 18,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "57a932e86c53364454d21a1c20ccd90689ff8993",
+  "article_ids": [
+   "57a932e86c53364454d21a1c20ccd90689ff8993",
+   "2ce2250d9dcb1e48d8b276b1222c2c5cd8fd8062",
+   "ab29dbbf78182fcfd06ccc98965b5341fc98a81a",
+   "d44b1ba72082d7f8a496e14b301eccf238467d2a",
+   "f2dd0ad9d8638fe395b20b4482e11402cd2dd392"
+  ],
+  "lead_article_id": "57a932e86c53364454d21a1c20ccd90689ff8993",
+  "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
+  "source_name": "Eurogamer",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+  "headline": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+  "rewritten": false,
+  "description": "Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles.",
+  "outlets": [
+   "Eurogamer",
+   "Kotaku",
+   "Neowin",
+   "PC Gamer",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "gaming"
+  ],
+  "score": 2.514573,
+  "first_seen": "2026-12-04T10:14:00Z",
+  "last_updated": "2026-12-04T11:00:20Z",
+  "peak_score": 2.514573,
+  "best_rank": 27,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "15c99e97f8cc186437223d483ad91786509448a1",
@@ -811,66 +1383,115 @@
   "last_seen": "2026-12-04T10:49:53.197295Z"
  },
  {
-  "id": "01b2845d15378bef62a54024d8cfcab43ca13c48",
+  "id": "463e9549549c831a402fd13fee9dc7fa171f4d8b",
   "article_ids": [
-   "01b2845d15378bef62a54024d8cfcab43ca13c48",
-   "03db0d3f0674be942c2e7d3beaae41b7eb3a5463",
-   "e44e3080556269f05b3b494fb5fb0b9c60469ed6"
+   "463e9549549c831a402fd13fee9dc7fa171f4d8b",
+   "36a5b94ef2f1f8d5bc257fda3f4760b1be5bfcdc",
+   "c9136e72e097e42b073d11834c3ca376e5f9bee5",
+   "dd6541651691b1f1c5bb433be7ad5509f7abf94f",
+   "a14a54a282a36cdfec48b5dee59a8857752f46cc"
   ],
-  "lead_article_id": "01b2845d15378bef62a54024d8cfcab43ca13c48",
-  "url": "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket",
-  "source_name": "9to5Google",
-  "first_reported_by": "9to5Google",
-  "original_headline": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
-  "headline": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
+  "lead_article_id": "a14a54a282a36cdfec48b5dee59a8857752f46cc",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "VentureBeat",
+  "original_headline": "Crypto’s Crisis of Faith Grows Over AI Threat",
+  "headline": "Crypto’s Crisis of Faith Grows Over AI Threat",
   "rewritten": false,
-  "description": "Google’s Fitbit Air is a hit, with the screenless tracker now outselling the Whoop band that launched the category, while the Pixel Watch is also growing too. more…",
+  "description": "Could AI eventually crack the code that keeps your Bitcoin safe? Anna Irrera explains what's behind the latest crisis of confidence in crypto. (Source: Bloomberg)",
   "outlets": [
-   "9to5Google",
-   "Android Authority",
-   "Android Police"
+   "Bloomberg",
+   "The Verge",
+   "Fast Company",
+   "VentureBeat",
+   "EFF"
   ],
-  "outlet_count": 3,
+  "outlet_count": 5,
   "topics": [
-   "google"
+   "security",
+   "ai"
   ],
-  "score": 2.46309,
-  "first_seen": "2026-12-04T04:15:00Z",
-  "last_updated": "2026-12-04T09:33:48Z",
-  "peak_score": 2.46309,
-  "best_rank": 18,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "score": 2.414953,
+  "first_seen": "2026-12-03T17:05:19Z",
+  "last_updated": "2026-12-04T17:37:24Z",
+  "peak_score": 2.414953,
+  "best_rank": 28,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
-  "id": "00eb51171ea8a03ce2df67c28947199f8f7c7799",
+  "id": "6cb7d80d50d4d53e8d80e95ffe34b32c78451a9b",
   "article_ids": [
-   "00eb51171ea8a03ce2df67c28947199f8f7c7799",
-   "5651d18fc940908888364ab064c7f97a4fed2935",
-   "51db490dcba4d33a622792fdbe024008ad71fc60"
+   "6cb7d80d50d4d53e8d80e95ffe34b32c78451a9b",
+   "5a5414a4babcb76c9a91a0568ec2cd7fa2dbc4ec",
+   "6c2977ca2e230c482f3ea43d27d6d0cac4f16325",
+   "735d217662643109cb881a363de7178900154e1d"
   ],
-  "lead_article_id": "5651d18fc940908888364ab064c7f97a4fed2935",
-  "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "Hackers exploit new Acronis Backup vulnerability in the wild",
-  "headline": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "lead_article_id": "6c2977ca2e230c482f3ea43d27d6d0cac4f16325",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc",
+  "source_name": "Reuters",
+  "first_reported_by": "Teslarati",
+  "original_headline": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
+  "headline": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
   "rewritten": false,
-  "description": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
+  "description": "",
   "outlets": [
-   "BleepingComputer",
-   "SecurityWeek",
-   "The Hacker News"
+   "Reuters",
+   "Electrek",
+   "Teslarati"
   ],
   "outlet_count": 3,
   "topics": [
-   "security"
+   "ev",
+   "policy"
   ],
-  "score": 2.431207,
-  "first_seen": "2026-12-04T04:19:14Z",
-  "last_updated": "2026-12-04T08:02:45Z",
-  "peak_score": 2.431207,
-  "best_rank": 19,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
+  "score": 2.36032,
+  "first_seen": "2026-12-03T21:59:06Z",
+  "last_updated": "2026-12-04T17:13:34Z",
+  "peak_score": 2.36032,
+  "best_rank": 29,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
+ },
+ {
+  "id": "82f1a5532d24a81cd7e640cf694597d1a79cbe6d",
+  "article_ids": [
+   "82f1a5532d24a81cd7e640cf694597d1a79cbe6d",
+   "8e6210ade2404cdceaeb049f0c547a2c79b0dfe3",
+   "fefa54f464ae8f1c21d69a9e998887a6d14ff1c6",
+   "fbb603900ebadf99b580c6f02d80fedcb61c513f",
+   "0ffe660b6edb7c4c400c6db4224775e53e81bde5",
+   "e31dc6ee5b8f17c9237abdb8199344722ca10de0",
+   "0ba7139386893cebae3f2fcdcb67aa0a5f6d713c",
+   "9fc8794a78a74674f9159b60cd1d9dcc41ca2fe8"
+  ],
+  "lead_article_id": "82f1a5532d24a81cd7e640cf694597d1a79cbe6d",
+  "url": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock",
+  "headline": "Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock",
+  "rewritten": false,
+  "description": "When Backbone debuted the PlayStation version of its clamp-on smartphone controller four years ago, it left some Sony fans confused with the company's decision to use an asymmetrical thumbstick layout commonly found on…",
+  "outlets": [
+   "TechCrunch",
+   "The Verge",
+   "Android Authority",
+   "Android Central",
+   "Digital Trends",
+   "PCWorld",
+   "TechSpot"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "mobile",
+   "gaming",
+   "google"
+  ],
+  "score": 2.320149,
+  "first_seen": "2026-12-03T14:30:00Z",
+  "last_updated": "2026-12-04T17:05:58Z",
+  "peak_score": 2.320149,
+  "best_rank": 30,
+  "last_seen": "2026-12-04T18:52:56.692739Z"
  },
  {
   "id": "4a6cbfe237d5f95ac30ee391f7fe970d5994dccb",
@@ -901,53 +1522,6 @@
   "last_updated": "2026-12-04T05:00:13Z",
   "peak_score": 2.279563,
   "best_rank": 20,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
- },
- {
-  "id": "796afa130be9a7d80195bdf9f2fb42480c4f595f",
-  "article_ids": [
-   "796afa130be9a7d80195bdf9f2fb42480c4f595f",
-   "4d749874dce44a553e2fccc416eec400ee0c75e6",
-   "8b2d6cd10160f325b892d1d728bf2f6e12d7caa9",
-   "f0bb00e28db6fb070e60da0db7a15ea678b6cbbd",
-   "a24a88877aadbb0c3aed076d9c5b81d22137c2d1",
-   "0f943d1fc666cb8825f7c7428f00b442cab018d8",
-   "4601b7f2262779874a691e3dbe581951a60a5281",
-   "4afb2d92228004c467ba34a6da7622b24437ab76",
-   "c0cc966f07d8cdf58103e7ce9a34fcc62cb9408b",
-   "6eabd466775a7f3ffc10b0ff2dbe99f4c78af225",
-   "5e24a23b20f583410245105845886224619475e1"
-  ],
-  "lead_article_id": "f0bb00e28db6fb070e60da0db7a15ea678b6cbbd",
-  "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
-  "source_name": "The Verge",
-  "first_reported_by": "Windows Central",
-  "original_headline": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-  "headline": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-  "rewritten": false,
-  "description": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022…",
-  "outlets": [
-   "The Verge",
-   "Digital Trends",
-   "Eurogamer",
-   "Kotaku",
-   "Neowin",
-   "PC Gamer",
-   "Polygon",
-   "Thurrott",
-   "Video Games Chronicle",
-   "Windows Central"
-  ],
-  "outlet_count": 10,
-  "topics": [
-   "gaming",
-   "microsoft"
-  ],
-  "score": 2.241107,
-  "first_seen": "2026-12-02T13:00:00Z",
-  "last_updated": "2026-12-04T00:24:28Z",
-  "peak_score": 2.241107,
-  "best_rank": 21,
   "last_seen": "2026-12-04T10:49:53.197295Z"
  },
  {
@@ -1124,36 +1698,6 @@
   "last_seen": "2026-12-04T10:49:53.197295Z"
  },
  {
-  "id": "55ee1ba85b80aecfc5d3c31f5ac1ff546c13f8dc",
-  "article_ids": [
-   "55ee1ba85b80aecfc5d3c31f5ac1ff546c13f8dc",
-   "331adcb39cf11fc28891ec420c6ebf1a3006520a"
-  ],
-  "lead_article_id": "55ee1ba85b80aecfc5d3c31f5ac1ff546c13f8dc",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Emerging Market Stocks Slide as AI Doubts Grow Ahead of US Data",
-  "headline": "Emerging Market Stocks Slide as AI Doubts Grow Ahead of US Data",
-  "rewritten": false,
-  "description": "Emerging-market stocks fell as fresh doubts over the artificial intelligence trade weighed on sentiment, while investors awaited US jobs data for clues on the Federal Reserve’s next interest-rate moves.",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "score": 2.036568,
-  "first_seen": "2026-12-04T06:10:12Z",
-  "last_updated": "2026-12-04T07:01:18Z",
-  "peak_score": 2.036568,
-  "best_rank": 26,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
- },
- {
   "id": "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
   "article_ids": [
    "c741229bca88f82e1b7ddc92679f8f2532bb5b2c",
@@ -1237,88 +1781,6 @@
   "last_updated": "2026-12-04T04:00:54Z",
   "peak_score": 1.977848,
   "best_rank": 28,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
- },
- {
-  "id": "f1b50b634a8513ac874f3cfa06c5d04f04698bb5",
-  "article_ids": [
-   "14fb1dd5c7687cba276902c823a64e41e14c82ca",
-   "30e0e336a51af9ce31ab451a9434ac3a78aaa565",
-   "92752257cf96812195338a19c7df62574a2da51d",
-   "8eecd1ee1b46a46e02338f89cf69b3134e4b6bdd",
-   "f1b50b634a8513ac874f3cfa06c5d04f04698bb5",
-   "f3ca0dd1953de5ddca466370d0a9058199a12f4d",
-   "b980fca38ef6f7ba3d882523955191fa2b4a23be",
-   "d1b6720883f022e4e042228bdbb84bfa3f2ab174",
-   "85d28585355d7dc05e0a44a7da749172853b6b73",
-   "570280011e5d5be3bfb16bc19ccfbed3b75a41a1",
-   "a32f8bcfa04fea7b62f88beb88469b4ebc5d3567",
-   "3bb5b1b3fe08376a47e797a9172f317d7885b4c5",
-   "3c0ebfd63ed02850341437a2933a65180250f186",
-   "8f2046ee4bbfe1b4230a0bcc385d7ba15c202897",
-   "c76c0cf9c7d475b65a3d53a1c29f062ed76ccb28"
-  ],
-  "lead_article_id": "f3ca0dd1953de5ddca466370d0a9058199a12f4d",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWNaZl9FTjUzckQ2WGhDcXNBNkU4cFA5R3Q0SDFOVEo2Um5OdEtPdmFjekQ3d3RMM1ktQ2ZSdGg1cC1OS2pEYkVzOU9wOWxwaExZcXl5ZHRsY0tOb0lqczJ2RTJRR0tXUjNWT0k0b3hDMldBTWxKakVzbWZCUGtoaTNYRXRSN3lWX3UtLXc3MzEtZFZIUHc",
-  "source_name": "Reuters",
-  "first_reported_by": "The Decoder",
-  "original_headline": "Meta starts selling $299 Muse Charm AI device",
-  "headline": "Meta starts selling $299 Muse Charm AI device",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Bloomberg",
-   "Reuters",
-   "Engadget",
-   "9to5Google",
-   "Android Authority",
-   "Android Police",
-   "Digital Trends",
-   "Meta",
-   "Social Media Today",
-   "TechRadar",
-   "TechSpot",
-   "The Decoder"
-  ],
-  "outlet_count": 14,
-  "topics": [
-   "social",
-   "ai"
-  ],
-  "score": 1.963877,
-  "first_seen": "2026-12-02T12:43:38Z",
-  "last_updated": "2026-12-03T21:49:36Z",
-  "peak_score": 1.963877,
-  "best_rank": 29,
-  "last_seen": "2026-12-04T10:49:53.197295Z"
- },
- {
-  "id": "57a932e86c53364454d21a1c20ccd90689ff8993",
-  "article_ids": [
-   "57a932e86c53364454d21a1c20ccd90689ff8993",
-   "2ce2250d9dcb1e48d8b276b1222c2c5cd8fd8062"
-  ],
-  "lead_article_id": "57a932e86c53364454d21a1c20ccd90689ff8993",
-  "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-  "source_name": "Eurogamer",
-  "first_reported_by": "Eurogamer",
-  "original_headline": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
-  "headline": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
-  "rewritten": false,
-  "description": "Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles.",
-  "outlets": [
-   "Eurogamer",
-   "Video Games Chronicle"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming"
-  ],
-  "score": 1.946617,
-  "first_seen": "2026-12-04T10:14:00Z",
-  "last_updated": "2026-12-04T10:29:17Z",
-  "peak_score": 1.946617,
-  "best_rank": 30,
   "last_seen": "2026-12-04T10:49:53.197295Z"
  }
 ]
