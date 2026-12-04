@@ -1,6 +1,6 @@
-"""Shared data model for the tomotiki pipeline.
+"""Shared data model for the tomopress pipeline.
 
-Every stage reads and writes these types through tomotiki.store. Changing a
+Every stage reads and writes these types through tomopress.store. Changing a
 field here is a contract change: update docs/ARCHITECTURE.md and every stage.
 
 Pipeline:  collect -> cluster/rank -> rewrite -> build
@@ -22,7 +22,7 @@ def utcnow() -> datetime:
 
 
 class Source(BaseModel):
-    """One RSS/Atom feed, defined in sources.yaml."""
+    """One RSS/Atom feed (built from config/sources.yml by tomopress.config)."""
 
     id: str                      # short slug, e.g. "theverge"
     name: str                    # display name, e.g. "The Verge"
@@ -30,6 +30,9 @@ class Source(BaseModel):
     weight: float = 1.0          # importance, 0.5 (minor blog) .. 3.0 (wire/major outlet)
     topics: list[str] = Field(default_factory=list)  # default topics, e.g. ["ai"]
     enabled: bool = True
+    kind: str = "news"           # "news" is clustered and ranked; "blog" is listed separately
+    require: str = ""            # regex an article must match to be kept ("" = keep all)
+    exclude: str = ""            # regex that drops an article
 
 
 class Article(BaseModel):
@@ -42,6 +45,7 @@ class Article(BaseModel):
     source_id: str
     source_name: str
     source_weight: float = 1.0
+    kind: str = "news"
     topics: list[str] = Field(default_factory=list)
     published: datetime          # UTC; falls back to fetched time if feed has none
     fetched: datetime            # UTC, first time we saw it

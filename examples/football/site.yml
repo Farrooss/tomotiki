@@ -1,0 +1,21 @@
+# Football example: a single-club news site (Manchester United), built with the
+# add-source / check-sources / topics tools during dogfooding (Dec 2026).
+# Independent fan-made name and colours; no club crest or branding.
+name: United Pulse
+tagline: |
+  Manchester United news, ranked by how many outlets cover it.
+  Transfers, injuries, results and the noise in between.
+subject: Manchester United football club (men's and women's teams, transfers, matches, manager, academy, ownership)
+language: en
+pace: normal
+accent:
+  hot: "#e0262f"
+  warm: "#f2b705"
+  hot_light: "#b5121b"
+  warm_light: "#9a6c00"
+entities: players, managers, clubs, fees and scores
+# Single-club sites: every article mentions the club and manager, so embeddings sit close
+# together. 0.74 (the tech default) merged opinion pieces into topic blobs; 0.80 split match
+# reports. Tuned on 264 articles, Dec 2026.
+threshold: 0.78
+contact: ""

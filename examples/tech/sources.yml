@@ -1,0 +1,768 @@
+# Sources for the tech example: tomotiki's 143 verified feeds. One entry per feed
+# (see docs/CONFIG.md for every field):
+#   id      short slug, unique
+#   name    display name shown on the page
+#   feed    RSS/Atom URL (every URL here was fetched and parsed on 2026-12-03)
+#   weight  0.5 (minor/company blog) .. 3.0 (wire/major outlet)
+#   topics  default topics for every article from this feed
+#   enabled optional, default true
+#
+# Outlets without a public tech feed (Reuters, AP, WSJ, Axios, Semafor, Business
+# Insider, Fortune) are read through a Google News search limited to the last
+# two days: a section path where the outlet has one (reuters.com/technology,
+# wsj.com/tech), otherwise site: plus intitle: tech keywords (plain keywords
+# matched body text and let politics/sports through). Their links point at
+# news.google.com (the redirect target is not recoverable offline); collect.py
+# strips the " - Outlet" title suffix.
+
+# --- Wires and major outlets (3.0 / 2.5) ------------------------------------
+- id: reuters
+  name: Reuters
+  feed: https://news.google.com/rss/search?q=site%3Areuters.com%2Ftechnology+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 3.0
+  topics: [business]
+- id: bloomberg
+  name: Bloomberg
+  feed: https://feeds.bloomberg.com/technology/news.rss
+  weight: 3.0
+  topics: [business]
+- id: ft
+  name: Financial Times
+  feed: https://www.ft.com/technology?format=rss
+  weight: 3.0
+  topics: [business]
+- id: nyt
+  name: The New York Times
+  feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
+  weight: 3.0
+  topics: []
+- id: wsj
+  name: The Wall Street Journal
+  feed: https://news.google.com/rss/search?q=site%3Awsj.com%2Ftech+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 3.0
+  topics: [business]
+- id: ap
+  name: Associated Press
+  feed: https://news.google.com/rss/search?q=site%3Aapnews.com+%28intitle%3AAI+OR+intitle%3Atech+OR+intitle%3Asoftware+OR+intitle%3Achip+OR+intitle%3Achips+OR+intitle%3Asemiconductor+OR+intitle%3Acyber+OR+intitle%3Ahackers+OR+intitle%3Astartup+OR+intitle%3AApple+OR+intitle%3AGoogle+OR+intitle%3AMicrosoft+OR+intitle%3ANvidia+OR+intitle%3AMeta+OR+intitle%3AAmazon+OR+intitle%3AOpenAI+OR+intitle%3AAnthropic+OR+intitle%3ATesla+OR+intitle%3ATikTok+OR+intitle%3ASpaceX+OR+intitle%3Arobot+OR+intitle%3Adata%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 2.5
+  topics: []
+- id: wapo
+  name: The Washington Post
+  feed: https://feeds.washingtonpost.com/rss/business/technology
+  weight: 2.5
+  topics: []
+- id: guardian
+  name: The Guardian
+  feed: https://www.theguardian.com/uk/technology/rss
+  weight: 2.5
+  topics: []
+- id: bbc
+  name: BBC News
+  feed: https://feeds.bbci.co.uk/news/technology/rss.xml
+  weight: 2.5
+  topics: []
+- id: economist
+  name: The Economist
+  feed: https://www.economist.com/science-and-technology/rss.xml
+  weight: 2.5
+  topics: [science]
+
+# --- Big tech and business outlets (2.0) ------------------------------------
+- id: cnbc
+  name: CNBC
+  feed: https://www.cnbc.com/id/19854910/device/rss/rss.html
+  weight: 2.0
+  topics: [business]
+- id: theverge
+  name: The Verge
+  feed: https://www.theverge.com/rss/index.xml
+  weight: 2.0
+  topics: []
+- id: techcrunch
+  name: TechCrunch
+  feed: https://techcrunch.com/feed/
+  weight: 2.0
+  topics: [business]
+- id: arstechnica
+  name: Ars Technica
+  feed: https://feeds.arstechnica.com/arstechnica/index
+  weight: 2.0
+  topics: []
+- id: wired
+  name: Wired
+  feed: https://www.wired.com/feed/rss
+  weight: 2.0
+  topics: []
+- id: engadget
+  name: Engadget
+  feed: https://www.engadget.com/rss.xml
+  weight: 2.0
+  topics: []
+- id: theinformation
+  name: The Information
+  feed: https://www.theinformation.com/feed
+  weight: 2.0
+  topics: [business]
+- id: axios
+  name: Axios
+  feed: https://news.google.com/rss/search?q=site%3Aaxios.com+%28intitle%3AAI+OR+intitle%3Atech+OR+intitle%3Asoftware+OR+intitle%3Achip+OR+intitle%3Achips+OR+intitle%3Asemiconductor+OR+intitle%3Acyber+OR+intitle%3Ahackers+OR+intitle%3Astartup+OR+intitle%3AApple+OR+intitle%3AGoogle+OR+intitle%3AMicrosoft+OR+intitle%3ANvidia+OR+intitle%3AMeta+OR+intitle%3AAmazon+OR+intitle%3AOpenAI+OR+intitle%3AAnthropic+OR+intitle%3ATesla+OR+intitle%3ATikTok+OR+intitle%3ASpaceX+OR+intitle%3Arobot+OR+intitle%3Adata%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 2.0
+  topics: [business]
+- id: theregister
+  name: The Register
+  feed: https://www.theregister.com/headlines.atom
+  weight: 2.0
+  topics: []
+- id: 404media
+  name: 404 Media
+  feed: https://www.404media.co/rss/
+  weight: 2.0
+  topics: []
+- id: platformer
+  name: Platformer
+  feed: https://www.platformer.news/rss/
+  weight: 2.0
+  topics: [social]
+- id: semafor
+  name: Semafor
+  feed: https://news.google.com/rss/search?q=site%3Asemafor.com+%28intitle%3AAI+OR+intitle%3Atech+OR+intitle%3Asoftware+OR+intitle%3Achip+OR+intitle%3Achips+OR+intitle%3Asemiconductor+OR+intitle%3Acyber+OR+intitle%3Ahackers+OR+intitle%3Astartup+OR+intitle%3AApple+OR+intitle%3AGoogle+OR+intitle%3AMicrosoft+OR+intitle%3ANvidia+OR+intitle%3AMeta+OR+intitle%3AAmazon+OR+intitle%3AOpenAI+OR+intitle%3AAnthropic+OR+intitle%3ATesla+OR+intitle%3ATikTok+OR+intitle%3ASpaceX+OR+intitle%3Arobot+OR+intitle%3Adata%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 2.0
+  topics: [business]
+- id: businessinsider
+  name: Business Insider
+  feed: https://news.google.com/rss/search?q=site%3Abusinessinsider.com+%28intitle%3AAI+OR+intitle%3Atech+OR+intitle%3Asoftware+OR+intitle%3Achip+OR+intitle%3Achips+OR+intitle%3Asemiconductor+OR+intitle%3Acyber+OR+intitle%3Ahackers+OR+intitle%3Astartup+OR+intitle%3AApple+OR+intitle%3AGoogle+OR+intitle%3AMicrosoft+OR+intitle%3ANvidia+OR+intitle%3AMeta+OR+intitle%3AAmazon+OR+intitle%3AOpenAI+OR+intitle%3AAnthropic+OR+intitle%3ATesla+OR+intitle%3ATikTok+OR+intitle%3ASpaceX+OR+intitle%3Arobot+OR+intitle%3Adata%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 2.0
+  topics: [business]
+- id: fortune
+  name: Fortune
+  feed: https://news.google.com/rss/search?q=site%3Afortune.com+%28intitle%3AAI+OR+intitle%3Atech+OR+intitle%3Asoftware+OR+intitle%3Achip+OR+intitle%3Achips+OR+intitle%3Asemiconductor+OR+intitle%3Acyber+OR+intitle%3Ahackers+OR+intitle%3Astartup+OR+intitle%3AApple+OR+intitle%3AGoogle+OR+intitle%3AMicrosoft+OR+intitle%3ANvidia+OR+intitle%3AMeta+OR+intitle%3AAmazon+OR+intitle%3AOpenAI+OR+intitle%3AAnthropic+OR+intitle%3ATesla+OR+intitle%3ATikTok+OR+intitle%3ASpaceX+OR+intitle%3Arobot+OR+intitle%3Adata%29+when%3A2d&hl=en-US&gl=US&ceid=US:en
+  weight: 2.0
+  topics: [business]
+- id: politico
+  name: Politico
+  feed: https://rss.politico.com/technology.xml
+  weight: 2.0
+  topics: [policy]
+- id: scmp
+  name: South China Morning Post
+  feed: https://www.scmp.com/rss/36/feed
+  weight: 2.0
+  topics: []
+- id: theatlantic
+  name: The Atlantic
+  feed: https://www.theatlantic.com/feed/channel/technology/
+  weight: 1.5
+  topics: []
+
+# --- General tech news (1.0 - 1.5) ------------------------------------------
+- id: cnet
+  name: CNET
+  feed: https://www.cnet.com/rss/news/
+  weight: 1.5
+  topics: []
+- id: zdnet
+  name: ZDNET
+  feed: https://www.zdnet.com/news/rss.xml
+  weight: 1.5
+  topics: []
+- id: fastcompany
+  name: Fast Company
+  feed: https://www.fastcompany.com/technology/rss
+  weight: 1.5
+  topics: [business]
+- id: geekwire
+  name: GeekWire
+  feed: https://www.geekwire.com/feed/
+  weight: 1.5
+  topics: [business]
+- id: restofworld
+  name: Rest of World
+  feed: https://restofworld.org/feed/latest
+  weight: 1.5
+  topics: []
+- id: techradar
+  name: TechRadar
+  feed: https://www.techradar.com/rss
+  weight: 1.0
+  topics: []
+- id: mashable
+  name: Mashable
+  feed: https://mashable.com/feeds/rss/tech
+  weight: 1.0
+  topics: []
+- id: digitaltrends
+  name: Digital Trends
+  feed: https://www.digitaltrends.com/feed/
+  weight: 1.0
+  topics: []
+- id: pcworld
+  name: PCWorld
+  feed: https://www.pcworld.com/feed
+  weight: 1.0
+  topics: []
+- id: tnw
+  name: The Next Web
+  feed: https://thenextweb.com/feed
+  weight: 1.0
+  topics: []
+- id: siliconrepublic
+  name: Silicon Republic
+  feed: https://www.siliconrepublic.com/feed
+  weight: 1.0
+  topics: []
+- id: techdirt
+  name: Techdirt
+  feed: https://feeds.feedburner.com/techdirt/feed
+  weight: 1.0
+  topics: [policy]
+- id: slashdot
+  name: Slashdot
+  feed: https://rss.slashdot.org/Slashdot/slashdotMain
+  weight: 0.5
+  topics: []
+
+# --- Analysis and newsletters (1.0 - 1.5) -----------------------------------
+- id: mittr
+  name: MIT Technology Review
+  feed: https://www.technologyreview.com/feed/
+  weight: 1.5
+  topics: [science]
+- id: ieeespectrum
+  name: IEEE Spectrum
+  feed: https://spectrum.ieee.org/feeds/feed.rss
+  weight: 1.5
+  topics: [science]
+- id: stratechery
+  name: Stratechery
+  feed: https://stratechery.com/feed/
+  weight: 1.5
+  topics: [business]
+- id: bigtechnology
+  name: Big Technology
+  feed: https://www.bigtechnology.com/feed
+  weight: 1.0
+  topics: [business]
+- id: pragmaticengineer
+  name: The Pragmatic Engineer
+  feed: https://newsletter.pragmaticengineer.com/feed
+  weight: 1.0
+  topics: []
+
+# --- AI (0.5 - 1.5) ---------------------------------------------------------
+- id: venturebeat
+  name: VentureBeat
+  feed: https://feeds.feedburner.com/venturebeat/SZYF
+  weight: 1.5
+  topics: [ai]
+- id: thedecoder
+  name: The Decoder
+  feed: https://the-decoder.com/feed/
+  weight: 1.0
+  topics: [ai]
+- id: simonwillison
+  name: Simon Willison
+  feed: https://simonwillison.net/atom/everything/
+  weight: 1.0
+  topics: [ai]
+- id: importai
+  name: Import AI
+  feed: https://importai.substack.com/feed
+  weight: 1.0
+  topics: [ai]
+- id: aibusiness
+  name: AI Business
+  feed: https://aibusiness.com/rss.xml
+  weight: 0.5
+  topics: [ai]
+- id: marktechpost
+  name: MarkTechPost
+  feed: https://www.marktechpost.com/feed/
+  weight: 0.5
+  topics: [ai]
+
+# --- Chips and hardware (1.0 - 1.5) -----------------------------------------
+- id: tomshardware
+  name: Tom's Hardware
+  feed: https://www.tomshardware.com/feeds/all
+  weight: 1.5
+  topics: [chips]
+- id: phoronix
+  name: Phoronix
+  feed: https://www.phoronix.com/rss.php
+  weight: 1.0
+  topics: [open-source, chips]
+- id: techspot
+  name: TechSpot
+  feed: https://www.techspot.com/backend.xml
+  weight: 1.0
+  topics: [chips]
+- id: servethehome
+  name: ServeTheHome
+  feed: https://www.servethehome.com/feed/
+  weight: 1.0
+  topics: [chips, cloud]
+- id: eetimes
+  name: EE Times
+  feed: https://www.eetimes.com/feed/
+  weight: 1.0
+  topics: [chips]
+- id: semiengineering
+  name: Semiconductor Engineering
+  feed: https://semiengineering.com/feed/
+  weight: 1.0
+  topics: [chips]
+- id: digitimes
+  name: DigiTimes
+  feed: https://www.digitimes.com/rss/daily.xml
+  weight: 1.0
+  topics: [chips, business]
+- id: nextplatform
+  name: The Next Platform
+  feed: https://www.nextplatform.com/feed/
+  weight: 1.0
+  topics: [chips, cloud]
+
+# --- Cloud, enterprise and developers (1.0) ---------------------------------
+- id: thenewstack
+  name: The New Stack
+  feed: https://thenewstack.io/feed/
+  weight: 1.0
+  topics: [cloud, open-source]
+- id: infoq
+  name: InfoQ
+  feed: https://feed.infoq.com/
+  weight: 1.0
+  topics: [cloud]
+- id: lwn
+  name: LWN.net
+  feed: https://lwn.net/headlines/rss
+  weight: 1.5
+  topics: [open-source]
+- id: siliconangle
+  name: SiliconANGLE
+  feed: https://siliconangle.com/feed/
+  weight: 1.0
+  topics: [cloud, business]
+- id: datacenterdynamics
+  name: DatacenterDynamics
+  feed: https://www.datacenterdynamics.com/en/rss/
+  weight: 1.0
+  topics: [cloud]
+- id: computerworld
+  name: Computerworld
+  feed: https://www.computerworld.com/feed/
+  weight: 1.0
+  topics: [business]
+- id: infoworld
+  name: InfoWorld
+  feed: https://www.infoworld.com/feed/
+  weight: 1.0
+  topics: [cloud]
+- id: networkworld
+  name: Network World
+  feed: https://www.networkworld.com/feed/
+  weight: 1.0
+  topics: [cloud]
+- id: ciodive
+  name: CIO Dive
+  feed: https://www.ciodive.com/feeds/news/
+  weight: 1.0
+  topics: [business]
+- id: lightreading
+  name: Light Reading
+  feed: https://www.lightreading.com/rss.xml
+  weight: 1.0
+  topics: [mobile, business]
+
+# --- Apple (1.0) ------------------------------------------------------------
+- id: 9to5mac
+  name: 9to5Mac
+  feed: https://9to5mac.com/feed/
+  weight: 1.0
+  topics: [apple]
+- id: macrumors
+  name: MacRumors
+  feed: https://feeds.macrumors.com/MacRumors-All
+  weight: 1.0
+  topics: [apple]
+- id: appleinsider
+  name: AppleInsider
+  feed: https://appleinsider.com/rss/news/
+  weight: 1.0
+  topics: [apple]
+- id: sixcolors
+  name: Six Colors
+  feed: https://sixcolors.com/feed/
+  weight: 1.0
+  topics: [apple]
+- id: daringfireball
+  name: Daring Fireball
+  feed: https://daringfireball.net/feeds/main
+  weight: 1.0
+  topics: [apple]
+
+# --- Google, Android and mobile (1.0) ---------------------------------------
+- id: 9to5google
+  name: 9to5Google
+  feed: https://9to5google.com/feed/
+  weight: 1.0
+  topics: [google]
+- id: androidauthority
+  name: Android Authority
+  feed: https://www.androidauthority.com/feed/
+  weight: 1.0
+  topics: [mobile, google]
+- id: androidpolice
+  name: Android Police
+  feed: https://www.androidpolice.com/feed/
+  weight: 1.0
+  topics: [mobile, google]
+- id: androidcentral
+  name: Android Central
+  feed: https://www.androidcentral.com/feed
+  weight: 1.0
+  topics: [mobile, google]
+- id: xda
+  name: XDA
+  feed: https://www.xda-developers.com/feed/
+  weight: 1.0
+  topics: [mobile]
+- id: gsmarena
+  name: GSMArena
+  feed: https://www.gsmarena.com/rss-news-reviews.php3
+  weight: 1.0
+  topics: [mobile]
+
+# --- Microsoft and Windows (1.0) --------------------------------------------
+- id: windowscentral
+  name: Windows Central
+  feed: https://www.windowscentral.com/feed
+  weight: 1.0
+  topics: [microsoft]
+- id: neowin
+  name: Neowin
+  feed: https://www.neowin.net/news/rss/
+  weight: 1.0
+  topics: [microsoft]
+- id: thurrott
+  name: Thurrott
+  feed: https://www.thurrott.com/feed
+  weight: 1.0
+  topics: [microsoft]
+
+# --- Security (0.5 - 1.5) ---------------------------------------------------
+- id: therecord
+  name: The Record
+  feed: https://therecord.media/feed/
+  weight: 1.5
+  topics: [security]
+- id: bleepingcomputer
+  name: BleepingComputer
+  feed: https://www.bleepingcomputer.com/feed/
+  weight: 1.5
+  topics: [security]
+- id: krebs
+  name: Krebs on Security
+  feed: https://krebsonsecurity.com/feed/
+  weight: 1.5
+  topics: [security]
+- id: cyberscoop
+  name: CyberScoop
+  feed: https://cyberscoop.com/feed/
+  weight: 1.5
+  topics: [security, policy]
+- id: securityweek
+  name: SecurityWeek
+  feed: https://www.securityweek.com/feed/
+  weight: 1.0
+  topics: [security]
+- id: darkreading
+  name: Dark Reading
+  feed: https://www.darkreading.com/rss.xml
+  weight: 1.0
+  topics: [security]
+- id: thehackernews
+  name: The Hacker News
+  feed: https://feeds.feedburner.com/TheHackersNews
+  weight: 1.0
+  topics: [security]
+- id: schneier
+  name: Schneier on Security
+  feed: https://www.schneier.com/feed/atom/
+  weight: 1.0
+  topics: [security]
+- id: riskybiz
+  name: Risky Business
+  feed: https://risky.biz/feeds/risky-business-news/
+  weight: 1.0
+  topics: [security]
+- id: helpnetsecurity
+  name: Help Net Security
+  feed: https://www.helpnetsecurity.com/feed/
+  weight: 0.5
+  topics: [security]
+
+# --- Policy and government (1.0) --------------------------------------------
+- id: nextgov
+  name: Nextgov/FCW
+  feed: https://www.nextgov.com/rss/all/
+  weight: 1.0
+  topics: [policy]
+- id: statescoop
+  name: StateScoop
+  feed: https://statescoop.com/feed/
+  weight: 1.0
+  topics: [policy]
+- id: fedscoop
+  name: FedScoop
+  feed: https://fedscoop.com/feed/
+  weight: 1.0
+  topics: [policy]
+- id: eff
+  name: EFF
+  feed: https://www.eff.org/rss/updates.xml
+  weight: 1.0
+  topics: [policy]
+- id: cisa
+  name: CISA
+  feed: https://www.cisa.gov/news.xml
+  weight: 1.0
+  topics: [security, policy]
+
+# --- Science and space (1.0) ------------------------------------------------
+- id: newscientist
+  name: New Scientist
+  feed: https://www.newscientist.com/subject/technology/feed/
+  weight: 1.0
+  topics: [science]
+- id: quanta
+  name: Quanta Magazine
+  feed: https://www.quantamagazine.org/feed/
+  weight: 1.0
+  topics: [science]
+- id: spacenews
+  name: SpaceNews
+  feed: https://spacenews.com/feed/
+  weight: 1.0
+  topics: [space]
+- id: spacecom
+  name: Space.com
+  feed: https://www.space.com/feeds/all
+  weight: 1.0
+  topics: [space]
+- id: nasaspaceflight
+  name: NASASpaceflight
+  feed: https://www.nasaspaceflight.com/feed/
+  weight: 1.0
+  topics: [space]
+
+# --- Electric vehicles (0.5 - 1.0) ------------------------------------------
+- id: electrek
+  name: Electrek
+  feed: https://electrek.co/feed/
+  weight: 1.0
+  topics: [ev]
+- id: insideevs
+  name: InsideEVs
+  feed: https://insideevs.com/rss/news/all/
+  weight: 1.0
+  topics: [ev]
+- id: teslarati
+  name: Teslarati
+  feed: https://www.teslarati.com/feed/
+  weight: 0.5
+  topics: [ev]
+
+# --- Crypto (1.0) -----------------------------------------------------------
+- id: coindesk
+  name: CoinDesk
+  feed: https://www.coindesk.com/arc/outboundfeeds/rss/
+  weight: 1.0
+  topics: [crypto]
+- id: theblock
+  name: The Block
+  feed: https://www.theblock.co/rss.xml
+  weight: 1.0
+  topics: [crypto]
+- id: decrypt
+  name: Decrypt
+  feed: https://decrypt.co/feed
+  weight: 1.0
+  topics: [crypto]
+
+# --- Gaming (1.0) -----------------------------------------------------------
+- id: gamesindustry
+  name: GamesIndustry.biz
+  feed: https://www.gamesindustry.biz/feed
+  weight: 1.0
+  topics: [gaming, business]
+- id: polygon
+  name: Polygon
+  feed: https://www.polygon.com/rss/index.xml
+  weight: 1.0
+  topics: [gaming]
+- id: vgc
+  name: Video Games Chronicle
+  feed: https://www.videogameschronicle.com/feed/
+  weight: 1.0
+  topics: [gaming]
+- id: eurogamer
+  name: Eurogamer
+  feed: https://www.eurogamer.net/feed
+  weight: 1.0
+  topics: [gaming]
+- id: kotaku
+  name: Kotaku
+  feed: https://kotaku.com/rss
+  weight: 1.0
+  topics: [gaming]
+- id: pcgamer
+  name: PC Gamer
+  feed: https://www.pcgamer.com/rss/
+  weight: 1.0
+  topics: [gaming]
+
+# --- Social media (1.0) -----------------------------------------------------
+- id: socialmediatoday
+  name: Social Media Today
+  feed: https://www.socialmediatoday.com/feeds/news/
+  weight: 1.0
+  topics: [social]
+
+# --- Company blogs and newsrooms (0.5 - 1.0) --------------------------------
+- id: openai
+  name: OpenAI
+  feed: https://openai.com/news/rss.xml
+  weight: 1.0
+  topics: [ai]
+- id: anthropic
+  name: Anthropic
+  # Anthropic publishes no RSS; this is a community-maintained scrape of anthropic.com/news.
+  feed: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+  weight: 1.0
+  topics: [ai]
+- id: google
+  name: Google
+  feed: https://blog.google/rss/
+  weight: 1.0
+  topics: [google]
+- id: deepmind
+  name: Google DeepMind
+  feed: https://deepmind.google/blog/rss.xml
+  weight: 1.0
+  topics: [ai, google]
+- id: microsoft
+  name: Microsoft
+  feed: https://blogs.microsoft.com/feed/
+  weight: 1.0
+  topics: [microsoft]
+- id: meta
+  name: Meta
+  feed: https://about.fb.com/news/feed/
+  weight: 1.0
+  topics: [social]
+- id: apple
+  name: Apple Newsroom
+  feed: https://www.apple.com/newsroom/rss-feed.rss
+  weight: 1.0
+  topics: [apple]
+- id: nvidia
+  name: NVIDIA
+  feed: https://nvidianews.nvidia.com/releases.xml
+  weight: 1.0
+  topics: [chips, ai]
+- id: amazon
+  name: Amazon
+  feed: https://www.aboutamazon.com/news/rss
+  weight: 1.0
+  topics: [business]
+- id: samsung
+  name: Samsung Newsroom
+  feed: https://news.samsung.com/global/feed
+  weight: 0.5
+  topics: [mobile]
+- id: nasa
+  name: NASA
+  feed: https://www.nasa.gov/news-release/feed/
+  weight: 0.5
+  topics: [space, science]
+- id: google-research
+  name: Google Research
+  feed: https://research.google/blog/rss/
+  weight: 0.5
+  topics: [ai, google]
+- id: google-security
+  name: Google Security Blog
+  feed: https://security.googleblog.com/feeds/posts/default
+  weight: 0.5
+  topics: [security, google]
+- id: google-cloud
+  name: Google Cloud
+  feed: https://cloudblog.withgoogle.com/rss/
+  weight: 0.5
+  topics: [cloud, google]
+- id: android-developers
+  name: Android Developers
+  feed: https://android-developers.googleblog.com/feeds/posts/default
+  weight: 0.5
+  topics: [mobile, google]
+- id: chromium
+  name: Chromium Blog
+  feed: https://blog.chromium.org/feeds/posts/default
+  weight: 0.5
+  topics: [google, open-source]
+- id: microsoft-security
+  name: Microsoft Security
+  feed: https://www.microsoft.com/en-us/security/blog/feed/
+  weight: 0.5
+  topics: [security, microsoft]
+- id: meta-engineering
+  name: Meta Engineering
+  feed: https://engineering.fb.com/feed/
+  weight: 0.5
+  topics: [social]
+- id: nvidia-blog
+  name: NVIDIA Blog
+  feed: https://blogs.nvidia.com/feed/
+  weight: 0.5
+  topics: [chips, ai]
+- id: amd
+  name: AMD
+  feed: https://ir.amd.com/news-events/press-releases/rss
+  weight: 0.5
+  topics: [chips]
+- id: aws
+  name: AWS News Blog
+  feed: https://aws.amazon.com/blogs/aws/feed/
+  weight: 0.5
+  topics: [cloud]
+- id: github
+  name: GitHub Blog
+  feed: https://github.blog/feed/
+  weight: 0.5
+  topics: [open-source]
+- id: cloudflare
+  name: Cloudflare Blog
+  feed: https://blog.cloudflare.com/rss/
+  weight: 0.5
+  topics: [cloud, security]
+- id: huggingface
+  name: Hugging Face
+  feed: https://huggingface.co/blog/feed.xml
+  weight: 0.5
+  topics: [ai, open-source]
+- id: mozilla
+  name: Mozilla
+  feed: https://blog.mozilla.org/en/feed/
+  weight: 0.5
+  topics: [open-source]
+- id: rust
+  name: Rust Blog
+  feed: https://blog.rust-lang.org/feed.xml
+  weight: 0.5
+  topics: [open-source]
+- id: python
+  name: Python Insider
+  feed: https://blog.python.org/feeds/posts/default
+  weight: 0.5
+  topics: [open-source]

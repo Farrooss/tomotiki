@@ -1,8 +1,8 @@
-"""Collect stage: read every feed in sources.yaml into data/articles.json.
+"""Collect stage: read every feed in config/sources.yml into data/articles.json.
 
 Flow: load enabled sources -> fetch all feeds concurrently (conditional GET with
 ETag/Last-Modified kept in data/feed_state.json) -> parse each feed into
-Articles -> merge with the existing 48h window -> save.
+Articles -> merge with the existing window (pace setting: 48h for "fast") -> save.
 
 One broken feed never fails the run: it is logged and skipped.
 
@@ -11,7 +11,7 @@ Filtering rules (deliberately conservative, see is_sponsored):
   (Google News) entries whose title is under three words (section pages);
 - sponsored / partner / advertorial posts and obvious shopping-deal posts
   are skipped;
-- entries published more than 48h ago are skipped;
+- entries older than the window are skipped;
 - duplicates are dropped by article id (sha1 of the canonical URL) and by
   near-identical title within the same source.
 """
@@ -31,18 +31,38 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import feedparser
 import httpx
-import yaml
 
-from . import store
+from . import config, store
 from .models import Article, Source, utcnow
 
-log = logging.getLogger("tomotiki.collect")
+log = logging.getLogger("tomopress.collect")
 
-WINDOW = timedelta(hours=48)
 SUMMARY_MAX = 600
 CONCURRENCY = 16
 TIMEOUT = 15.0
-USER_AGENT = "tomotiki/0.1 (+https://github.com/Farrooss/tomotiki)"
+
+
+def window(kind: str = "news") -> timedelta:
+    """How long articles are kept: the pace setting in config/site.yml (blogs: 60 days)."""
+    if kind == "blog":
+        return timedelta(hours=max(config.BLOG_WINDOW_H, config.load().site.pace_settings.window_h))
+    return timedelta(hours=config.load().site.pace_settings.window_h)
+
+
+def keep(title: str, summary: str, source: Source) -> bool:
+    """Apply the require/exclude patterns from sources.yml and site.yml.
+
+    Why: a general feed (all of ESPN football) brings stories about other clubs; `require`
+    keeps only articles that mention the subject. `exclude` drops spam such as betting tips.
+    Site-wide `require` applies to news sources only (blogs are on-topic by choice).
+    """
+    site = config.load().site
+    text = f"{title} {summary}"
+    for pattern in (source.exclude, site.exclude):
+        if pattern and re.search(pattern, text, re.IGNORECASE):
+            return False
+    required = [source.require] + ([site.require] if source.kind == "news" else [])
+    return all(re.search(p, text, re.IGNORECASE) for p in required if p)
 
 # --- URLs ---------------------------------------------------------------------
 
@@ -134,10 +154,22 @@ def article_id(url: str) -> str:
 _DROP_BLOCKS = re.compile(r"<(script|style|figure|figcaption)\b.*?</\1\s*>", re.S | re.I)
 _TAG = re.compile(r"<[^>]+>")
 _SPACE = re.compile(r"\s+")
-# WordPress and newsletter boilerplate at the end of summaries.
+# WordPress and newsletter boilerplate at the end of summaries, in the built-in languages
+# (tomopress/locales): WordPress's "The post X appeared first on Y" and "Read more" links.
 _BOILERPLATE = re.compile(
     r"(The post .{1,300}? appeared first on .{1,120}?\.?"
-    r"|\b(Continue reading|Read more|Read the full story|Read full article)\b.*"
+    r"|Der Beitrag .{1,300}? erschien zuerst auf .{1,120}?\.?"
+    r"|L[’'](?:article|entrée) .{1,300}? est apparu en premier sur .{1,120}?\.?"
+    r"|La entrada .{1,300}? se publicó primero en .{1,120}?\.?"
+    r"|L[’']articolo .{1,300}? proviene da .{1,120}?\.?"
+    r"|O post .{1,300}? apareceu primeiro em .{1,120}?\.?"
+    r"|Het bericht .{1,300}? verscheen eerst op .{1,120}?\.?"
+    r"|Wpis .{1,300}? pochodzi z serwisu .{1,120}?\.?"
+    r"|Inlägget .{1,300}? dök först upp på .{1,120}?\.?"
+    r"|\b(Continue reading|Read more|Read the full story|Read full article"
+    r"|Weiterlesen|Mehr lesen|Lire la suite|Leer más|Seguir leyendo|Continuar leyendo"
+    r"|Leggi tutto|Leggi di più|Continua a leggere|Leia mais|Continue lendo|Continuar a ler"
+    r"|Lees meer|Lees verder|Czytaj dalej|Czytaj więcej|Läs mer|Läs vidare)\b.*"
     r"|\[(…|\.\.\.)\])\s*$",
     re.I | re.S,
 )
@@ -172,7 +204,16 @@ def _title_key(title: str) -> str:
 
 _SPONSORED_TEXT = re.compile(
     r"\[sponsor(ed)?\]|\(sponsor(ed)?\)|^sponsor(ed)?\b|\bsponsored (post|content|by)\b"
-    r"|\bpartner content\b|\bpaid (post|content)\b|\badvertorial\b|\bbrandvoice\b",
+    r"|\bpartner content\b|\bpaid (post|content)\b|\badvertorial\b|\bbrandvoice\b"
+    # the same explicit markers in the built-in languages (never a bare "sponsored" word in news)
+    r"|^\[?(anzeige|werbung|publicité|publicidad|pubblicità|publicidade|advertentie|reklama|annons)\b\]?\s*[:\-–|\]]"
+    r"|\[(anzeige|werbung|publicité|publicidad|pubblicità|publicidade|advertentie|reklama|annons)\]"
+    r"|\bgesponserter? (beitrag|inhalt|artikel)\b|\bcontenu sponsorisé\b|\barticle sponsorisé\b|\bpublireportage\b"
+    r"|\bcontenido patrocinado\b|\bartículo patrocinado\b|\bpublirreportaje\b"
+    r"|\bcontenuto sponsorizzato\b|\barticolo sponsorizzato\b|\bpubbliredazionale\b"
+    r"|\bconteúdo patrocinado\b|\bpublieditorial\b"
+    r"|\bgesponsorde? (inhoud|artikel|bericht)\b|\bbetaalde samenwerking\b"
+    r"|\bartykuł sponsorowany\b|\bmateriał partnera\b|\bsponsrad (artikel|text)\b",
     re.I,
 )
 _DEAL_TITLE = re.compile(
@@ -212,7 +253,7 @@ def _entry_time(entry, now: datetime) -> datetime:
 
 
 def parse_feed(content: bytes, source: Source, now: datetime) -> list[Article]:
-    """Parse raw RSS/Atom bytes into Articles from the last 48h.
+    """Parse raw RSS/Atom bytes into Articles inside the window.
 
     Skips entries without title/link, sponsored posts and old items, and
     drops duplicates (same id or near-identical title) within the feed.
@@ -241,10 +282,10 @@ def parse_feed(content: bytes, source: Source, now: datetime) -> list[Article]:
             summary = ""  # aggregator summaries that only repeat the headline
 
         tags = [t.get("term", "") for t in entry.get("tags") or []]
-        if is_sponsored(title, summary, tags):
+        if is_sponsored(title, summary, tags) or not keep(title, summary, source):
             continue
         published = _entry_time(entry, now)
-        if published < now - WINDOW:
+        if published < now - window(source.kind):
             continue
 
         url = canonical_url(link)
@@ -263,6 +304,7 @@ def parse_feed(content: bytes, source: Source, now: datetime) -> list[Article]:
                 source_id=source.id,
                 source_name=source.name,
                 source_weight=source.weight,
+                kind=source.kind,
                 topics=list(source.topics),
                 published=published,
                 fetched=now,
@@ -276,13 +318,13 @@ def merge(existing: list[Article], new: list[Article], now: datetime) -> list[Ar
 
     Existing articles win (their first `fetched` time is kept), duplicates by
     id or by near-identical title from the same source are dropped, anything
-    published more than 48h before `now` is removed. Newest first.
+    published before the window is removed. Newest first.
     """
-    cutoff = now - WINDOW
+    cutoffs = {"news": now - window("news"), "blog": now - window("blog")}
     by_id: dict[str, Article] = {}
     title_keys: set[tuple[str, str]] = set()
     for article in [*existing, *new]:
-        if article.published < cutoff or article.id in by_id:
+        if article.published < cutoffs.get(article.kind, cutoffs["news"]) or article.id in by_id:
             continue
         key = (article.source_id, _title_key(article.title))
         if key in title_keys:
@@ -295,9 +337,8 @@ def merge(existing: list[Article], new: list[Article], now: datetime) -> list[Ar
 # --- Fetching -----------------------------------------------------------------
 
 def load_sources() -> list[Source]:
-    """Enabled sources from sources.yaml at the project root."""
-    raw = yaml.safe_load((store.ROOT / "sources.yaml").read_text()) or []
-    return [s for s in (Source(**item) for item in raw) if s.enabled]
+    """Enabled sources from config/sources.yml."""
+    return config.load().enabled_sources()
 
 
 def _state_path():
@@ -343,7 +384,7 @@ async def fetch_all(sources: list[Source], state: dict, transport: httpx.AsyncBa
     async with httpx.AsyncClient(
         timeout=TIMEOUT,
         follow_redirects=True,
-        headers={"User-Agent": USER_AGENT},
+        headers={"User-Agent": config.user_agent()},
         transport=transport,
     ) as client:
         results = await asyncio.gather(
@@ -359,8 +400,11 @@ def main(transport: httpx.AsyncBaseTransport | None = None) -> None:
     sources = load_sources()
     state = load_feed_state()
     # Articles from sources that were removed or disabled leave with them.
-    enabled = {s.id for s in sources}
-    existing = [a for a in store.load_articles() if a.source_id in enabled]
+    by_id = {s.id: s for s in sources}
+    # Re-apply require/exclude to stored articles too, so a filter added today takes effect now
+    # (not only for new articles, and also for feeds that answer "not modified").
+    existing = [a for a in store.load_articles()
+                if a.source_id in by_id and keep(a.title, a.summary, by_id[a.source_id])]
 
     counts = {"ok": 0, "not-modified": 0, "failed": 0}
     fresh: list[Article] = []

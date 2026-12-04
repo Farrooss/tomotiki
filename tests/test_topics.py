@@ -2,8 +2,8 @@
 
 from datetime import datetime, timezone
 
-from tomotiki.models import Article
-from tomotiki.topics import detect, story_topics
+from tomopress.models import Article
+from tomopress.topics import detect, story_topics
 
 NOW = datetime(2026, 12, 2, tzinfo=timezone.utc)
 
@@ -44,3 +44,22 @@ def test_story_topics_need_shared_support():
                art("Lawmakers grill Nvidia CEO over chips", "The Senate hearing ran 11 hours.")]
     topics = story_topics(members)
     assert topics[0] == "chips" and "policy" in topics
+
+
+def test_explicit_rule_list_ignores_loaded_config():
+    from tomopress.config import TopicRule
+    from tomopress.topics import compile_rules, matches, topic_points
+
+    pats = compile_rules([TopicRule(slug="owls", words=["owls?"])], "en")
+    assert topic_points("Rare owl seen in Leeds", "", pats) == {"owls": 2}
+    assert detect(art("Nvidia owl chip"), pats) == ["owls"]          # tech rules not used
+    assert matches(art("Weekly roundup", topics=["owls"]), pats) == []  # no specialist fallback
+    assert detect(art("Weekly roundup", topics=["owls"]), pats, fallback=False) == []
+
+
+def test_explicit_rules_substring_match_for_cjk():
+    from tomopress.config import TopicRule
+    from tomopress.topics import compile_rules, topic_points
+
+    pats = compile_rules([TopicRule(slug="owls", words=["フクロウ"])], "ja")
+    assert topic_points("珍しいフクロウが東京で見つかる", "", pats) == {"owls": 2}

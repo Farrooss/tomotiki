@@ -1,0 +1,130 @@
+name: Update engine
+
+# Brings a newer tomopress engine into this site. Run it by hand: Actions → Update engine →
+# Run workflow. It downloads a release of Farrooss/tomopress-template, replaces the engine
+# files and opens a pull request for you to look at and merge.
+# Your settings (config/), your data (data/) and the workflow files (.github/) are never touched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release to install, e.g. v0.2.0 (latest = the newest release)"
+        required: true
+        default: latest
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  UPSTREAM: Farrooss/tomopress-template
+
+jobs:
+  update:
+    if: ${{ github.repository != 'Farrooss/tomopress-template' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Find the release
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          if [ "$VERSION" = "latest" ] || [ -z "$VERSION" ]; then
+            tag=$(gh release view --repo "$UPSTREAM" --json tagName --jq .tagName) || {
+              echo "::error title=No release found::Could not read the releases of $UPSTREAM. The template must be public and have at least one release."
+              exit 1
+            }
+          else
+            tag="$VERSION"
+          fi
+          if ! [[ "$tag" =~ ^[A-Za-z0-9._-]+$ ]]; then
+            echo "::error title=Odd version::'$tag' is not a release name like v0.2.0."
+            exit 1
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Download and replace the engine
+        id: swap
+        env:
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: |
+          src="$RUNNER_TEMP/engine"
+          mkdir -p "$src"
+          curl -fsSL "https://github.com/$UPSTREAM/archive/refs/tags/$TAG.tar.gz" \
+            | tar -xz -C "$src" --strip-components=1 || {
+              echo "::error title=Download failed::Could not download release $TAG of $UPSTREAM."
+              exit 1
+            }
+          for d in tomopress templates static tests examples; do
+            rm -rf "./$d"
+            [ -d "$src/$d" ] && cp -r "$src/$d" "./$d"
+          done
+          for f in pyproject.toml uv.lock; do
+            [ -f "$src/$f" ] && cp "$src/$f" "./$f"
+          done
+          # Workflow files can't be changed by a workflow. List the ones that differ.
+          changed=""
+          if [ -d "$src/.github/workflows" ]; then
+            for f in "$src"/.github/workflows/*.yml; do
+              name=$(basename "$f")
+              if ! cmp -s "$f" ".github/workflows/$name"; then changed="$changed $name"; fi
+            done
+          fi
+          echo "workflows=${changed# }" >> "$GITHUB_OUTPUT"
+
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.rel.outputs.tag }}
+          WORKFLOWS: ${{ steps.swap.outputs.workflows }}
+          REPO: ${{ github.repository }}
+          BASE: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tomopress templates static tests examples pyproject.toml uv.lock
+          if git diff --cached --quiet; then
+            echo "::notice title=Already up to date::This site already runs engine $TAG."
+            exit 0
+          fi
+          branch="update-engine-$TAG"
+          git switch -c "$branch"
+          git commit -m "Update engine to $TAG"
+          git push --force origin "$branch"
+
+          body="$RUNNER_TEMP/body.md"
+          {
+            echo "This pull request updates the tomopress engine to **$TAG**."
+            echo
+            echo "Release notes: https://github.com/$UPSTREAM/releases/tag/$TAG"
+            echo
+            echo "**Changed:** \`tomopress/\`, \`templates/\`, \`static/\`, \`tests/\`, \`examples/\`, \`pyproject.toml\`, \`uv.lock\`."
+            echo "**Not touched:** your settings in \`config/\`, your data in \`data/\`, and \`.github/\`."
+            echo
+            if [ -n "$WORKFLOWS" ]; then
+              echo "### Workflow files to update by hand"
+              echo
+              echo "These workflow files are different in $TAG: \`$WORKFLOWS\`."
+              echo "A workflow isn't allowed to change workflow files, so if the release notes say so, copy them by hand:"
+              echo "open each file in https://github.com/$UPSTREAM/tree/$TAG/.github/workflows, copy its text,"
+              echo "and paste it over the same file in your repository (pencil icon → Commit changes)."
+              echo
+            fi
+            echo "Tests don't start by themselves on pull requests opened by a workflow. To run them, click **Close pull request**, then **Reopen pull request**, and wait for the green check."
+            echo "Then click **Merge pull request**. Your site updates with the next run."
+          } > "$body"
+
+          if gh pr view "$branch" --repo "$REPO" > /dev/null 2>&1; then
+            gh pr edit "$branch" --repo "$REPO" --body-file "$body"
+          elif ! gh pr create --repo "$REPO" --base "$BASE" --head "$branch" \
+                 --title "Update engine to $TAG" --body-file "$body"; then
+            url="https://github.com/$REPO/compare/$BASE...$branch?expand=1"
+            echo "::warning title=Open the pull request yourself::GitHub didn't let this workflow open a pull request. Open $url and click 'Create pull request'. (To let it next time: Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests'.)"
+            cat "$body" >> "$GITHUB_STEP_SUMMARY"
+          fi

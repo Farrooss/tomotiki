@@ -1,0 +1,69 @@
+# Built-in German translation. A site with `language: de` uses it automatically;
+# any key under `labels:` in config/site.yml still wins.
+name: Deutsch
+thousands: "."
+labels:
+  live: LIVE
+  listening: Die Feeds werden gelesen…
+  skip: Zu den Meldungen springen
+  top: Top
+  latest: Neueste
+  rss: RSS
+  sources: Quellen
+  source: Quelle
+  articles_today: Artikel heute
+  updated_utc: aktualisiert (UTC)
+  since_refresh: seit Aktualisierung
+  biggest: Das größte Thema gerade
+  also_big: Ebenfalls groß
+  biggest_in: 'Gerade am größten: {topic}'
+  more_in: Mehr zu {topic}
+  just_in: Gerade eingetroffen
+  heating: Heute im Kommen
+  outlet: Redaktion
+  outlets: Redaktionen
+  covering: berichten
+  first_to_report: zuerst gemeldet
+  first_reported_by: zuerst gemeldet von {source}
+  rewritten: umformuliert
+  rewritten_short: umf.
+  rewritten_title: Überschrift präziser umformuliert; Original darunter
+  original_headline: 'Original-Überschrift:'
+  warming_title: Gleich geht’s los
+  warming_body: Die ersten Meldungen kommen mit der nächsten Aktualisierung. Die Seite liest gerade die Feeds und ermittelt, worüber alle berichten.
+  footer_ranked: Automatisch sortiert aus {count} {sources} · jede Überschrift verlinkt auf die Originalquelle
+  built: Erstellt
+  now: jetzt
+  just_now: gerade eben
+  ago: vor {age}
+  min: Min.
+  theme_auto: Auto
+  theme_light: Hell
+  theme_dark: Dunkel
+  contact: Kontakt
+  credit: Läuft mit tomopress
+  blogs: Aus den Blogs
+  age_m: '{n} Min.'
+  age_h: '{n} Std.'
+  age_d: '{n} T.'
+  home_aria: '{name}, Startseite'
+  nav_aria: Rubriken
+  ticker_aria: Neueste Schlagzeilen
+  top_aria: Top-Meldungen
+  rail_aria: Gerade eingetroffen, Themen und Blogs
+  theme_aria: 'Farbschema: {mode}. Klicken zum Wechseln.'
+  theme_auto_long: automatisch (wie im System eingestellt)
+  density_aria: "Textgröße und Abstände"
+  density_smaller: "Kompakter"
+  density_bigger: "Größer"
+  density_compact: "Kompakt"
+  density_comfortable: "Normal"
+  density_big: "Groß"
+  pulse_aria: 'Artikel pro 15 Minuten in den letzten 2 Stunden: {counts}'
+  outlet_story: Bericht von {outlet}
+  more_outlets: '{n} weitere Redaktionen anzeigen'
+  reported_by: Berichtet von
+  read_story: Zum Artikel
+  not_found_title: Seite nicht gefunden
+  not_found_body: Diese Seite gibt es nicht oder nicht mehr. Die Meldungen von heute stehen auf der Startseite.
+  back_home: Zur Startseite

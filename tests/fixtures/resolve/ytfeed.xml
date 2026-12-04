@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <title>Widget Channel</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCabcdefghijklmnopqrstuv"/>
+ <id>yt:channel:abc</id>
+ <entry><id>yt:video:1</id><title>Building a widget</title><link rel="alternate" href="https://www.youtube.com/watch?v=1"/><published>2026-12-01T10:00:00+00:00</published></entry>
+</feed>

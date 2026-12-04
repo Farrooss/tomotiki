@@ -1,0 +1,145 @@
+# Sources for this site: one entry per feed (see docs/CONFIG.md for every field).
+#   name    display name     feed    RSS/Atom URL (or a google_news: block)
+#   weight  0.5 (minor blog) .. 3.0 (major outlet)    kind  news | blog
+# Add more with `uv run tomopress add-source <website or feed URL>`.
+- id: rust-blog
+  name: Rust Blog
+  feed: https://blog.rust-lang.org/feed.xml
+  weight: 3.0
+  site: https://blog.rust-lang.org/
+- id: inside-rust
+  name: Inside Rust
+  feed: https://blog.rust-lang.org/inside-rust/feed.xml
+  weight: 2.0
+  site: https://blog.rust-lang.org/inside-rust/
+- id: this-week-in-rust
+  name: This Week in Rust
+  feed: https://this-week-in-rust.org/rss.xml
+  weight: 2.0
+  site: https://this-week-in-rust.org/
+- id: rust-foundation
+  name: Rust Foundation
+  feed: https://rustfoundation.org/feed/
+  weight: 2.0
+  site: https://rustfoundation.org
+- id: r-rust
+  name: r/rust
+  google_news:          # reddit.com/r/rust/.rss answers HTTP 429 to bots
+    site: reddit.com/r/rust
+    days: 10
+    lang: en-US         # engine builds hl=en otherwise, which makes Google News return 0 items
+  weight: 0.5
+  enabled: false        # ~7 posts/day of questions and show-and-tell took 10 of the top 12 slots
+  site: https://www.reddit.com/r/rust/
+- id: fasterthanlime
+  name: fasterthanlime
+  feed: https://fasterthanli.me/index.xml
+  weight: 1.0
+  kind: blog
+  site: https://fasterthanli.me
+- id: baby-steps-niko-matsakis
+  name: Baby Steps (Niko Matsakis)
+  feed: https://smallcultfollowing.com/babysteps/index.xml
+  weight: 1.0
+  kind: blog
+  site: https://smallcultfollowing.com/babysteps/
+- id: ralf-jung
+  name: Ralf Jung
+  feed: https://www.ralfj.de/blog/feed.xml
+  weight: 1.0
+  kind: blog
+  site: https://www.ralfj.de/blog/
+- id: lwn
+  name: LWN
+  google_news:          # LWN's own feed is all of Linux; keep only Rust headlines
+    site: lwn.net
+    keywords: intitle:Rust
+    days: 10
+    lang: en-US         # engine builds hl=en otherwise, which makes Google News return 0 items
+  weight: 2.0
+  site: https://lwn.net
+- id: phoronix
+  name: Phoronix
+  google_news:          # /linux/Rust has no feed; the resolver picked the site-wide rss.php
+    site: phoronix.com
+    keywords: intitle:Rust
+    days: 10
+    lang: en-US         # engine builds hl=en otherwise, which makes Google News return 0 items
+  weight: 1.5
+  site: https://www.phoronix.com/
+- id: infoq
+  name: InfoQ
+  feed: https://feed.infoq.com/Rust/
+  weight: 1.5
+  site: https://www.infoq.com
+- id: the-register
+  name: The Register
+  google_news:          # /Tag/rust/ has no feed; the resolver picked the site-wide /feed
+    site: theregister.com
+    keywords: intitle:Rust
+    days: 10
+    lang: en-US         # engine builds hl=en otherwise, which makes Google News return 0 items
+  weight: 2.0
+  enabled: false        # no Rust headline at The Register in the last 30 days (2026-12-04)
+  site: https://www.theregister.com
+- id: seanmonstar
+  name: seanmonstar
+  feed: https://seanmonstar.com/rss
+  weight: 1.0
+  kind: blog
+  site: https://seanmonstar.com/
+- id: yoshua-wuyts
+  name: Yoshua Wuyts
+  feed: https://blog.yoshuawuyts.com/rss.xml
+  weight: 1.0
+  kind: blog
+  site: https://blog.yoshuawuyts.com
+- id: armin-ronacher
+  name: Armin Ronacher
+  feed: https://lucumr.pocoo.org/feed.atom
+  weight: 1.0
+  kind: blog
+  site: https://lucumr.pocoo.org/
+- id: corrode
+  name: corrode
+  feed: https://corrode.dev/rss.xml
+  weight: 1.0
+  kind: blog
+  site: https://corrode.dev
+- id: tokio
+  name: Tokio
+  feed: https://tokio.rs/blog/index.xml
+  weight: 1.5
+  site: https://tokio.rs
+- id: rust-analyzer
+  name: rust-analyzer
+  feed: https://rust-analyzer.github.io/feed.xml
+  weight: 1.0
+  site: https://rust-analyzer.github.io//
+- id: ferrous-systems
+  name: Ferrous Systems
+  feed: https://ferrous-systems.com/blog/feed.xml
+  weight: 1.0
+  kind: blog
+  site: https://ferrous-systems.com/blog
+- id: infoworld
+  name: InfoWorld
+  google_news:          # /rust/ has no feed; the resolver picked the site-wide /feed/
+    site: infoworld.com
+    keywords: intitle:Rust
+    days: 10
+    lang: en-US         # engine builds hl=en otherwise, which makes Google News return 0 items
+  weight: 1.5
+  site: https://www.infoworld.com
+- id: bevy
+  name: Bevy
+  feed: https://bevy.org/atom.xml
+  weight: 1.0
+  site: https://bevy.org
+- id: google-news-rust
+  name: Google News
+  google_news:          # catch-all for outlets not listed; "programming" keeps out Rust the game
+    keywords: '"Rust programming" OR "Rust language" OR "rustc" OR "Rust compiler"'
+    days: 10
+    lang: en-US         # engine builds hl=en otherwise, which makes Google News return 0 items
+  weight: 1.0

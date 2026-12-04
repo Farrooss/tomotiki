@@ -1,0 +1,140 @@
+# Sources for this site: one entry per feed (see docs/CONFIG.md for every field).
+#   name    display name     feed    RSS/Atom URL (or a google_news: block)
+#   weight  0.5 (minor blog) .. 3.0 (major outlet)    kind  news | blog
+# General outlets without an energy/climate section feed are read through a Google News
+# search: site: plus intitle: keywords (plain keywords also match body text and let
+# handball and traffic news through). add-source cannot set keywords; added by hand.
+# Add more with `uv run tomopress add-source <website or feed URL>`.
+- id: tagesschau-energie
+  name: tagesschau Energie
+  feed: https://www.tagesschau.de/wirtschaft/energie/index~atom.xml
+  weight: 3.0
+  site: https://www.tagesschau.de/wirtschaft/energie
+- id: tagesschau-klima
+  name: tagesschau Klima
+  feed: https://www.tagesschau.de/wissen/klima/index~atom.xml
+  weight: 3.0
+  site: https://www.tagesschau.de/wissen/klima
+- id: spiegel-energiewende
+  name: Spiegel Energiewende
+  feed: https://www.spiegel.de/thema/energiewende/index.rss
+  weight: 2.5
+  site: https://www.spiegel.de/
+- id: spiegel-klimawandel
+  name: Spiegel Klimawandel
+  feed: https://www.spiegel.de/thema/klimawandel/index.rss
+  weight: 2.5
+  site: https://www.spiegel.de/
+- id: taz-oeko
+  name: taz Öko
+  # add-source resolved this section feed to the whole-site taz.de/rss.xml; fixed by hand
+  feed: https://taz.de/!p4610;rss/
+  weight: 2.0
+  site: https://taz.de/Oeko/!p4610/
+- id: klimareporter
+  name: klimareporter°
+  feed: https://klimareporter.de/?format=feed&type=rss
+  weight: 1.5
+  site: https://klimareporter.de/klimareporter
+- id: heise-energiewende
+  name: heise Energiewende
+  feed: https://www.heise.de/thema/energiewende.xml
+  weight: 1.5
+  site: https://www.heise.de/thema/energiewende.xml
+- id: mdr-umwelt-klima
+  name: MDR Umwelt & Klima
+  feed: https://www.mdr.de/wissen/umwelt-klima/index~atom.xml
+  weight: 1.5
+  site: https://www.mdr.de/wissen/umwelt-klima
+- id: pv-magazine
+  name: pv magazine
+  feed: https://www.pv-magazine.de/feed/
+  weight: 1.0
+  site: https://www.pv-magazine.de/
+- id: energate-messenger
+  name: energate messenger
+  google_news:
+    site: energate-messenger.de
+  weight: 1.5
+  site: https://www.energate-messenger.de/
+- id: erneuerbare-energien
+  name: Erneuerbare Energien
+  google_news:
+    site: erneuerbareenergien.de
+  weight: 1.0
+  site: https://www.erneuerbareenergien.de/
+- id: tagesspiegel-background
+  name: Tagesspiegel Background
+  google_news:
+    site: background.tagesspiegel.de/energie-und-klima
+  weight: 2.0
+  site: https://background.tagesspiegel.de/
+- id: energiezukunft
+  name: energiezukunft
+  feed: https://www.energiezukunft.eu/rss
+  weight: 0.8
+  site: http://www.energiezukunft.eu/rss
+- id: solarserver
+  name: Solarserver
+  feed: https://www.solarserver.de/feed/
+  weight: 0.8
+  site: https://www.solarserver.de/
+- id: windkraft-journal
+  name: Windkraft-Journal
+  feed: https://www.windkraft-journal.de/feed
+  weight: 0.8
+  site: https://www.windkraft-journal.de
+- id: sz
+  name: Süddeutsche Zeitung
+  google_news:
+    site: sueddeutsche.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2.5
+- id: faz
+  name: FAZ
+  google_news:
+    site: faz.net
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2.5
+- id: zeit
+  name: ZEIT ONLINE
+  google_news:
+    site: zeit.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2.5
+- id: handelsblatt
+  name: Handelsblatt
+  google_news:
+    site: handelsblatt.com
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2
+- id: deutschlandfunk
+  name: Deutschlandfunk
+  google_news:
+    site: deutschlandfunk.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2.5
+- id: zdfheute
+  name: ZDFheute
+  google_news:
+    site: zdfheute.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2.5
+- id: welt
+  name: WELT
+  google_news:
+    site: welt.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 2
+- id: br24
+  name: BR24
+  google_news:
+    site: br.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 1.5
+- id: ndr
+  name: NDR
+  google_news:
+    site: ndr.de
+    keywords: '(intitle:Energiewende OR intitle:Klimaschutz OR intitle:Klimapolitik OR intitle:Klima OR intitle:Klimawandel OR intitle:Strompreis OR intitle:Strompreise OR intitle:Strom OR intitle:Windkraft OR intitle:Windpark OR intitle:Solar OR intitle:Photovoltaik OR intitle:Wärmepumpe OR intitle:Heizungsgesetz OR intitle:Wasserstoff OR intitle:Kohleausstieg OR intitle:Gaskraftwerke OR intitle:Kraftwerke OR intitle:Stromnetz OR intitle:Netzausbau OR intitle:CO2-Preis OR intitle:Emissionshandel OR intitle:Klimaziel OR intitle:Erneuerbare OR intitle:Dunkelflaute)'
+  weight: 1.5

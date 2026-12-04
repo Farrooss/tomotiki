@@ -1,0 +1,69 @@
+# Built-in French translation. A site with `language: fr` uses it automatically;
+# any key under `labels:` in config/site.yml still wins.
+name: Français
+thousands: "\u202f"   # narrow no-break space
+labels:
+  live: DIRECT
+  listening: Lecture des flux…
+  skip: Aller aux articles
+  top: À la une
+  latest: Dernières
+  rss: RSS
+  sources: sources
+  source: source
+  articles_today: articles aujourd’hui
+  updated_utc: mis à jour (UTC)
+  since_refresh: depuis l’actualisation
+  biggest: Le sujet du moment
+  also_big: Également à la une
+  biggest_in: "Le plus suivi en ce moment : {topic}"
+  more_in: "Plus : {topic}"
+  just_in: À l’instant
+  heating: Monte aujourd’hui
+  outlet: média
+  outlets: médias
+  covering: en parlent
+  first_to_report: premier à publier
+  first_reported_by: "publié d’abord par {source}"
+  rewritten: reformulé
+  rewritten_short: réf.
+  rewritten_title: Titre reformulé pour être précis ; l’original est en dessous
+  original_headline: "Titre original :"
+  warming_title: Ça arrive
+  warming_body: Les premiers articles arrivent à la prochaine mise à jour. Le site lit les flux et repère ce dont tout le monde parle.
+  footer_ranked: "Classé automatiquement à partir de {count} {sources} · chaque titre renvoie vers son éditeur"
+  built: Généré le
+  now: maintenant
+  just_now: à l’instant
+  ago: "il y a {age}"
+  min: min
+  theme_auto: Auto
+  theme_light: Clair
+  theme_dark: Sombre
+  contact: Contact
+  credit: Propulsé par tomopress
+  blogs: Les blogs
+  age_m: "{n} min"
+  age_h: "{n} h"
+  age_d: "{n} j"
+  home_aria: "{name}, accueil"
+  nav_aria: Rubriques
+  ticker_aria: Derniers titres
+  top_aria: Articles à la une
+  rail_aria: À l’instant, sujets et blogs
+  theme_aria: "Thème de couleur : {mode}. Cliquer pour changer."
+  theme_auto_long: automatique (suit le système)
+  density_aria: "Taille du texte et espacement"
+  density_smaller: "Plus compact"
+  density_bigger: "Plus grand"
+  density_compact: "Compact"
+  density_comfortable: "Confortable"
+  density_big: "Grand"
+  pulse_aria: "Articles par tranche de 15 minutes sur les 2 dernières heures : {counts}"
+  outlet_story: "L’article de {outlet}"
+  more_outlets: "Afficher {n} médias de plus"
+  reported_by: Publié par
+  read_story: Lire l’article
+  not_found_title: Page introuvable
+  not_found_body: Cette page n’existe pas ou a été déplacée. Les articles du jour sont en page d’accueil.
+  back_home: Aller à l’accueil

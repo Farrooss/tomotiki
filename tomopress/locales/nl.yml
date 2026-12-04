@@ -1,0 +1,69 @@
+# Built-in Dutch translation. A site with `language: nl` uses it automatically;
+# any key under `labels:` in config/site.yml still wins.
+name: Nederlands
+thousands: "."
+labels:
+  live: LIVE
+  listening: De feeds worden gelezen…
+  skip: Naar de berichten
+  top: Top
+  latest: Nieuwste
+  rss: RSS
+  sources: bronnen
+  source: bron
+  articles_today: artikelen vandaag
+  updated_utc: bijgewerkt (UTC)
+  since_refresh: sinds verversen
+  biggest: Het grootste verhaal nu
+  also_big: Ook groot
+  biggest_in: "Nu het grootst: {topic}"
+  more_in: "Meer over {topic}"
+  just_in: Net binnen
+  heating: Vandaag in opkomst
+  outlet: medium
+  outlets: media
+  covering: berichten
+  first_to_report: als eerste gemeld
+  first_reported_by: "als eerste gemeld door {source}"
+  rewritten: herschreven
+  rewritten_short: herschr.
+  rewritten_title: Kop herschreven om concreet te zijn; het origineel staat eronder
+  original_headline: "Oorspronkelijke kop:"
+  warming_title: Even opwarmen
+  warming_body: De eerste berichten komen bij de volgende update. De site leest de feeds en zoekt uit waar iedereen over schrijft.
+  footer_ranked: "Automatisch gerangschikt uit {count} {sources} · elke kop linkt naar de uitgever"
+  built: Gemaakt
+  now: nu
+  just_now: zojuist
+  ago: "{age} geleden"
+  min: min
+  theme_auto: Auto
+  theme_light: Licht
+  theme_dark: Donker
+  contact: Contact
+  credit: Draait op tomopress
+  blogs: Uit de blogs
+  age_m: "{n} min"
+  age_h: "{n} u"
+  age_d: "{n} d"
+  home_aria: "{name}, home"
+  nav_aria: Rubrieken
+  ticker_aria: Nieuwste koppen
+  top_aria: Topberichten
+  rail_aria: Net binnen, onderwerpen en blogs
+  theme_aria: "Kleurthema: {mode}. Klik om te wisselen."
+  theme_auto_long: automatisch (volgt je systeem)
+  density_aria: "Tekstgrootte en ruimte"
+  density_smaller: "Compacter"
+  density_bigger: "Groter"
+  density_compact: "Compact"
+  density_comfortable: "Ruim"
+  density_big: "Groot"
+  pulse_aria: "Artikelen per 15 minuten in de laatste 2 uur: {counts}"
+  outlet_story: "Het bericht van {outlet}"
+  more_outlets: "Nog {n} media tonen"
+  reported_by: Gemeld door
+  read_story: Lees het bericht
+  not_found_title: Pagina niet gevonden
+  not_found_body: Deze pagina bestaat niet (meer) of is verplaatst. Het nieuws van vandaag staat op de voorpagina.
+  back_home: Naar de voorpagina

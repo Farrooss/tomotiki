@@ -8,12 +8,12 @@
 
 {% macro orig(s, short=False) -%}
 {% if s.rewritten and s.original_headline and s.original_headline != s.headline %}
-<div class="orig"><span class="rw" title="Headline rewritten to be specific; original below">{{ 'rw' if short else 'rewritten' }}</span><s><span class="sr">Original headline: </span>“{{ s.original_headline }}”</s></div>
+<div class="orig"><span class="rw" title="{{ L.rewritten_title }}">{{ L.rewritten_short if short else L.rewritten }}</span><s><span class="sr">{{ L.original_headline }} </span>“{{ s.original_headline }}”</s></div>
 {% endif %}
 {%- endmacro %}
 
 {% macro row(s, rank) %}
-<article class="row">
+<article class="row{% if solo %} solo{% endif %}">
   <div class="num" aria-hidden="true">{{ '%02d' % rank }}</div>
   <div>
     <div class="meta">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>· {{ ts(s.first_seen, 'ago') }}{% if s.topics %} <a class="chip {{ topic_class(s.topics[0]) }}" href="{{ root }}{{ topic_page(s.topics[0]) }}">{{ topic_label(s.topics[0]) }}</a>{% endif %}</div>
@@ -21,41 +21,56 @@
     {{ orig(s) }}
     {% if s.description %}<p>{{ s.description }}</p>{% endif %}
   </div>
-  <div class="heat"><div class="n">{{ s.outlet_count }}</div><div class="l">{{ plural(s.outlet_count, 'outlet') }}</div><div class="dots" aria-hidden="true">{% for d in heat_dots(s.outlet_count) %}<i{% if d %} class="{{ d }}"{% endif %}></i>{% endfor %}</div></div>
+  {% if not solo %}
+  <div class="heat"><div class="n">{{ s.outlet_count }}</div><div class="l">{{ L.outlet if s.outlet_count == 1 else L.outlets }}</div><div class="dots" aria-hidden="true">{% for d in heat_dots(s.outlet_count) %}<i{% if d %} class="{{ d }}"{% endif %}></i>{% endfor %}</div></div>
+  {% endif %}
 </article>
 {% endmacro %}
 
 {% macro lead_card(s) %}
-<article class="lead">
+{% set single = s.outlet_count <= 1 %}
+<article class="lead{% if single %} single{% endif %}">
   <div>
-    <div class="kicker">{% for t in s.topics[:3] %}<a class="chip {{ topic_class(t) }}" href="{{ root }}{{ topic_page(t) }}">{{ topic_label(t) }}</a>{% endfor %}<i>· {{ ts(s.first_seen, 'ago') }}</i></div>
+    <div class="kicker">{% for t in s.topics[:3] %}<a class="chip {{ topic_class(t) }}" href="{{ root }}{{ topic_page(t) }}">{{ topic_label(t) }}</a>{% endfor %}<i>{% if s.topics %}· {% endif %}{{ ts(s.first_seen, 'ago') }}</i></div>
     <h1><a href="{{ s.url }}">{{ s.headline }}</a></h1>
     {{ orig(s) }}
     {% if s.description %}<p>{{ s.description }}</p>{% endif %}
-    <div class="src">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>{% if s.source_name == s.first_reported_by %} · first to report{% elif s.first_reported_by %} · first reported by {{ s.first_reported_by }}{% endif %}</div>
+    {% if not single %}
+    <div class="src">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>{% if s.source_name == s.first_reported_by %} · {{ L.first_to_report }}{% elif s.first_reported_by %} · {{ L.first_reported_by.format(source=s.first_reported_by) }}{% endif %}</div>
+    {% endif %}
   </div>
+  {% if single %}
+  {# one outlet: no pulse or outlet count to show, so the box names the source, calmly and truthfully #}
+  <div class="srcbox">
+    <div class="who">{{ badge(s.source_name) }}<div><small>{{ L.reported_by }}</small><b>{{ s.source_name }}</b></div></div>
+    <div class="when">{{ ts(s.first_seen, 'ago') }}<span aria-hidden="true"> · </span><bdi>{{ s.first_seen.strftime('%H:%M') }} UTC</bdi></div>
+    <a class="read" href="{{ s.url }}">{{ L.read_story }}<span class="arr" aria-hidden="true"></span></a>
+  </div>
+  {% else %}
   <div class="pulsebox">
-    <div class="big">{{ s.outlet_count }}<small>{{ 'outlet' if s.outlet_count == 1 else 'outlets' }} covering</small></div>
-    {% set bars = pulse_bars(s.pulse) %}
+    <div class="big">{{ s.outlet_count }}<small>{{ L.outlets }} {{ L.covering }}</small></div>
+    {# no chart when nothing arrived in the last 2 hours: a row of empty bars looks broken #}
+    {% set bars = pulse_bars(s.pulse) if pulse_on and s.pulse | sum > 0 else [] %}
     {% if bars %}
-    <div class="spark" role="img" aria-label="Articles per 15 minutes over the last 2 hours: {{ s.pulse | join(', ') }}">
+    <div class="spark" role="img" aria-label="{{ L.pulse_aria.format(counts=s.pulse | join(', ')) }}">
       {% for h in bars %}<i style="height:{{ h }}%"></i>{% endfor %}
     </div>
-    <div class="axis" aria-hidden="true"><span>-2h</span><span>-1h</span><span>now</span></div>
+    <div class="axis" aria-hidden="true"><bdi>-{{ L.age_h.format(n=2) }}</bdi><bdi>-{{ L.age_h.format(n=1) }}</bdi><span>{{ L.now }}</span></div>
     {% endif %}
     {% set others = s.outlets | reject('equalto', s.source_name) | list %}
     {% if others %}
     {% set links = outlet_links(s) %}
-    {% macro chip(o) %}{% if links[o] %}<a href="{{ links[o] }}" title="{{ o }}’s story">{{ o }}</a>{% else %}<span>{{ o }}</span>{% endif %}{% endmacro %}
-    <div class="outlets">{% for o in others[:5] %}{{ chip(o) }}{% endfor %}{% if others | length > 5 %}<details class="more"><summary aria-label="Show {{ others | length - 5 }} more outlets">+{{ others | length - 5 }}</summary><div>{% for o in others[5:] %}{{ chip(o) }}{% endfor %}</div></details>{% endif %}</div>
+    {% macro chip(o) %}{% if links[o] %}<a href="{{ links[o] }}" title="{{ L.outlet_story.format(outlet=o) }}">{{ o }}</a>{% else %}<span>{{ o }}</span>{% endif %}{% endmacro %}
+    <div class="outlets">{% for o in others[:5] %}{{ chip(o) }}{% endfor %}{% if others | length > 5 %}<details class="more"><summary aria-label="{{ L.more_outlets.format(n=others | length - 5) }}">+{{ others | length - 5 }}</summary><div>{% for o in others[5:] %}{{ chip(o) }}{% endfor %}</div></details>{% endif %}</div>
     {% endif %}
   </div>
+  {% endif %}
 </article>
 {% endmacro %}
 
 {% macro empty_state() %}
 <section class="empty">
-  <h1>Warming up</h1>
-  <p>First stories arrive within the next update. tomotiki is reading the feeds and working out what everyone is covering.</p>
+  <h1>{{ L.warming_title }}</h1>
+  <p>{{ L.warming_body }}</p>
 </section>
 {% endmacro %}

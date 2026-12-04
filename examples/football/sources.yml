@@ -1,0 +1,124 @@
+# Sources for this site: one entry per feed (see docs/CONFIG.md for every field).
+#   name    display name     feed    RSS/Atom URL (or a google_news: block)
+#   weight  0.5 (minor blog) .. 3.0 (major outlet)    kind  news | blog
+# Add more with `uv run tomopress add-source <website or feed URL>`.
+- id: bbc-sport
+  name: BBC Sport
+  feed: https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml
+  weight: 3.0
+  site: https://www.bbc.co.uk/sport/football/teams/manchester-united
+- id: the-guardian
+  name: The Guardian
+  feed: https://www.theguardian.com/football/manchester-united/rss
+  weight: 3.0
+  site: https://www.theguardian.com/football/manchester-united
+- id: men-united
+  name: MEN United
+  feed: https://www.manchestereveningnews.co.uk/all-about/manchester-united-fc?service=rss
+  weight: 2.5
+  site: https://www.manchestereveningnews.co.uk
+- id: sky-sports
+  name: Sky Sports
+  feed: https://www.skysports.com/rss/11667
+  weight: 2.5
+  site: https://www.skysports.com/manchester-united
+- id: espn-fc
+  name: ESPN FC
+  feed: https://www.espn.co.uk/espn/rss/football/news
+  weight: 2.0
+  site: https://www.espn.co.uk
+  enabled: false   # general football feed: ~65% other clubs, disabled
+- id: the-independent
+  name: The Independent
+  feed: https://www.independent.co.uk/topic/manchester-united/rss
+  weight: 2.0
+  site: https://www.independent.co.uk/topic/manchester-united
+- id: mirror-football
+  name: Mirror Football
+  feed: https://www.mirror.co.uk/all-about/manchester-united-fc?service=rss
+  weight: 1.5
+  site: https://www.mirror.co.uk
+- id: the-athletic
+  name: The Athletic
+  feed: https://www.nytimes.com/athletic/rss/football/manchester-united/
+  weight: 2.5
+  site: https://www.nytimes.com/athletic/football/team/manchester-united/
+- id: the-peoples-person
+  name: The Peoples Person
+  feed: https://thepeoplesperson.com/feed/
+  weight: 0.8
+  kind: blog
+  site: https://thepeoplesperson.com/
+- id: stretty-news
+  name: Stretty News
+  feed: https://strettynews.com/feed/
+  weight: 0.7
+  kind: blog
+  site: https://strettynews.com/
+- id: united-in-focus
+  name: United in Focus
+  feed: https://www.unitedinfocus.com/feed/
+  weight: 0.7
+  kind: blog
+  site: https://www.unitedinfocus.com/
+- id: club-site
+  name: Club site
+  google_news:
+    site: manutd.com/en/news
+  weight: 2.0
+  site: https://www.manutd.com/
+- id: guardian-football
+  name: Guardian Football
+  feed: https://www.theguardian.com/football/rss
+  weight: 2.0
+  site: https://www.theguardian.com/football
+  enabled: false   # general football feed: ~80% other clubs, disabled
+- id: the-telegraph
+  name: The Telegraph
+  google_news:
+    site: telegraph.co.uk
+    keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
+    country: GB
+  weight: 2.5
+- id: the-times
+  name: The Times
+  google_news:
+    site: thetimes.com
+    keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
+    country: GB
+  weight: 2.5
+- id: goal
+  name: Goal
+  google_news:
+    site: goal.com
+    keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
+    country: GB
+  weight: 1.5
+- id: football-london
+  name: football.london
+  google_news:
+    site: football.london
+    keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
+    country: GB
+  weight: 1.0
+- id: express
+  name: Express Sport
+  google_news:
+    site: express.co.uk
+    keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
+    country: GB
+  weight: 1.0
+- id: the-sun
+  name: The Sun
+  google_news:
+    site: thesun.co.uk
+    keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
+    country: GB
+  weight: 1.0
+- id: united-women
+  name: Google News (United Women)
+  google_news:
+    keywords: 'intitle:"Manchester United Women" OR intitle:"Man Utd Women" OR intitle:"Man United Women"'
+    country: GB
+    days: 4
+  weight: 0.8

@@ -1,0 +1,52 @@
+name: Add a source
+description: Add a website or feed to your site. It is checked and added for you.
+title: "Add a source"
+labels: ["add-source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the address of a website or its RSS/Atom feed. When you submit this issue, a
+        workflow looks for the feed, checks it works and adds it to `config/sources.yml`.
+        The result is posted here as a comment, and the issue closes itself if it worked.
+
+        Only the owner and collaborators of this repository can add sources this way.
+  - type: input
+    id: url
+    attributes:
+      label: Website or feed address
+      description: For example https://www.example.com/news or https://www.example.com/feed
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name (optional)
+      description: How the source is shown on the page. Leave empty to use the name from its feed.
+    validations:
+      required: false
+  - type: dropdown
+    id: weight
+    attributes:
+      label: How much should it count?
+      description: Bigger outlets count more when stories are ranked.
+      options:
+        - "1 - a normal outlet"
+        - "0.5 - a small blog or company site"
+        - "2 - a big outlet"
+        - "3 - a wire service or one of the biggest outlets"
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      description: Blogs get their own small section; news sources make the main stories.
+      options:
+        - news
+        - blog
+      default: 0
+    validations:
+      required: true

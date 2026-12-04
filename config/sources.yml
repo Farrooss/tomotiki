@@ -1,5 +1,5 @@
-# Feeds read by the collect stage (tomotiki/collect.py). One entry per feed,
-# fields match tomotiki.models.Source:
+# Sources for the tech example: tomotiki's 143 verified feeds. One entry per feed
+# (see docs/CONFIG.md for every field):
 #   id      short slug, unique
 #   name    display name shown on the page
 #   feed    RSS/Atom URL (every URL here was fetched and parsed on 2026-12-03)

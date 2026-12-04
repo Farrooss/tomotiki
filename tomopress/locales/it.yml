@@ -1,0 +1,69 @@
+# Built-in Italian translation. A site with `language: it` uses it automatically;
+# any key under `labels:` in config/site.yml still wins.
+name: Italiano
+thousands: "."
+labels:
+  live: LIVE
+  listening: Lettura dei feed in corso…
+  skip: Vai alle notizie
+  top: In evidenza
+  latest: Ultime
+  rss: RSS
+  sources: fonti
+  source: fonte
+  articles_today: articoli oggi
+  updated_utc: aggiornato (UTC)
+  since_refresh: dall’aggiornamento
+  biggest: La notizia del momento
+  also_big: Anche in evidenza
+  biggest_in: "La più seguita ora in {topic}"
+  more_in: "Altro su {topic}"
+  just_in: Appena arrivate
+  heating: In crescita oggi
+  outlet: testata
+  outlets: testate
+  covering: ne parlano
+  first_to_report: prima a pubblicare
+  first_reported_by: "pubblicata per prima da {source}"
+  rewritten: riscritto
+  rewritten_short: risc.
+  rewritten_title: Titolo riscritto per essere preciso; l’originale è sotto
+  original_headline: "Titolo originale:"
+  warming_title: Si parte
+  warming_body: Le prime notizie arrivano con il prossimo aggiornamento. Il sito sta leggendo i feed e capendo di cosa parlano tutti.
+  footer_ranked: "Ordinato automaticamente da {count} {sources} · ogni titolo rimanda all’editore"
+  built: Generato
+  now: ora
+  just_now: proprio ora
+  ago: "{age} fa"
+  min: min
+  theme_auto: Auto
+  theme_light: Chiaro
+  theme_dark: Scuro
+  contact: Contatti
+  credit: Funziona con tomopress
+  blogs: Dai blog
+  age_m: "{n} min"
+  age_h: "{n} h"
+  age_d: "{n} g"
+  home_aria: "{name}, home"
+  nav_aria: Sezioni
+  ticker_aria: Ultimi titoli
+  top_aria: Notizie principali
+  rail_aria: Appena arrivate, argomenti e blog
+  theme_aria: "Tema colori: {mode}. Clicca per cambiare."
+  theme_auto_long: automatico (segue il sistema)
+  density_aria: "Dimensione del testo e spaziatura"
+  density_smaller: "Più compatto"
+  density_bigger: "Più grande"
+  density_compact: "Compatto"
+  density_comfortable: "Comodo"
+  density_big: "Grande"
+  pulse_aria: "Articoli ogni 15 minuti nelle ultime 2 ore: {counts}"
+  outlet_story: "L’articolo di {outlet}"
+  more_outlets: "Mostra altre {n} testate"
+  reported_by: Pubblicato da
+  read_story: Leggi l’articolo
+  not_found_title: Pagina non trovata
+  not_found_body: Questa pagina non esiste o è stata spostata. Le notizie di oggi sono in prima pagina.
+  back_home: Vai alla prima pagina

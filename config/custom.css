@@ -1,0 +1,9 @@
+/* tomotiki's own logo (config/logo.html): "Pulse v1, orange t" — see docs/DESIGN.md.
+   Dotless ı letters carry an accent dot each; the first one pulses. */
+.logo .lt{color:var(--hot)}
+.logo .li{position:relative;display:inline-block;color:var(--paper)}
+.logo .li:after,.logo .li.pulse:before{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;border-radius:50%;transform:translateX(-50%)}
+.logo .hot:after{background:var(--hot)} .logo .amb:after{background:var(--hot2)}
+.logo .pulse:before{border:.025em solid var(--hot);box-sizing:border-box;opacity:0;animation:logo-ring-i 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes logo-ring-i{0%{transform:translateX(-50%) scale(1);opacity:.7}70%{opacity:0}100%{transform:translateX(-50%) scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.logo .pulse:before{animation:none}}

@@ -1,0 +1,69 @@
+# Built-in Swedish translation. A site with `language: sv` uses it automatically;
+# any key under `labels:` in config/site.yml still wins.
+name: Svenska
+thousands: "\u202f"   # narrow no-break space
+labels:
+  live: LIVE
+  listening: Läser flödena…
+  skip: Hoppa till nyheterna
+  top: Topp
+  latest: Senaste
+  rss: RSS
+  sources: källor
+  source: källa
+  articles_today: artiklar i dag
+  updated_utc: uppdaterad (UTC)
+  since_refresh: sedan uppdatering
+  biggest: Största nyheten just nu
+  also_big: Också stort
+  biggest_in: "Störst just nu: {topic}"
+  more_in: "Mer om {topic}"
+  just_in: Precis inkommet
+  heating: På väg upp i dag
+  outlet: redaktion
+  outlets: redaktioner
+  covering: rapporterar
+  first_to_report: först ute
+  first_reported_by: "först ute: {source}"
+  rewritten: omskriven
+  rewritten_short: omskr.
+  rewritten_title: Rubriken omskriven för att vara konkret; originalet står under
+  original_headline: "Ursprunglig rubrik:"
+  warming_title: Snart igång
+  warming_body: De första nyheterna kommer med nästa uppdatering. Sajten läser flödena och tar reda på vad alla skriver om.
+  footer_ranked: "Rankat automatiskt från {count} {sources} · varje rubrik länkar till utgivaren"
+  built: Skapad
+  now: nu
+  just_now: nyss
+  ago: "för {age} sedan"
+  min: min
+  theme_auto: Auto
+  theme_light: Ljust
+  theme_dark: Mörkt
+  contact: Kontakt
+  credit: Drivs av tomopress
+  blogs: Från bloggarna
+  age_m: "{n} min"
+  age_h: "{n} tim"
+  age_d: "{n} d"
+  home_aria: "{name}, startsida"
+  nav_aria: Avdelningar
+  ticker_aria: Senaste rubrikerna
+  top_aria: Toppnyheter
+  rail_aria: Precis inkommet, ämnen och bloggar
+  theme_aria: "Färgtema: {mode}. Klicka för att byta."
+  theme_auto_long: automatiskt (följer systemet)
+  density_aria: "Textstorlek och avstånd"
+  density_smaller: "Mer kompakt"
+  density_bigger: "Större"
+  density_compact: "Kompakt"
+  density_comfortable: "Bekväm"
+  density_big: "Stor"
+  pulse_aria: "Artiklar per 15 minuter de senaste 2 timmarna: {counts}"
+  outlet_story: "{outlet}s artikel"
+  more_outlets: "Visa {n} redaktioner till"
+  reported_by: Rapporterat av
+  read_story: Läs artikeln
+  not_found_title: Sidan hittades inte
+  not_found_body: Den här sidan finns inte, eller har flyttats. Dagens nyheter finns på förstasidan.
+  back_home: Till förstasidan

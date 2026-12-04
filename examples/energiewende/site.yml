@@ -1,0 +1,23 @@
+# German example: energy transition and climate policy in Germany.
+# Tests the non-English path: language de -> multilingual embedding model,
+# built-in German page text (tomopress/locales/de.yml), German topic patterns (compound words!).
+# STATUS: untested. Sources were checked, but clustering with the multilingual model was not
+# tuned yet (threshold auto is a first estimate for non-English sites).
+name: Wendepunkt
+tagline: |
+  Energiewende und Klimapolitik, sortiert danach, wie viele Redaktionen berichten.
+  Was viele bewegt, steigt nach oben. Was keiner mehr aufgreift, sinkt.
+subject: Energiewende und Klimapolitik in Deutschland (Strom, Wärme, Verkehr, Industrie, Klimaschutz)
+language: de
+pace: normal
+theme: paper          # broadsheet look; accent below keeps it green
+accent:
+  hot: "#2fbf71"
+  warm: "#f2c14e"
+  hot_light: "#1a8a4f"
+  warm_light: "#9a6b00"
+entities: Personen, Ministerien, Unternehmen, Gesetze, Orte und Zahlen (GW, Euro, Tonnen CO₂)
+# Page text: the built-in German translation (tomopress/locales/de.yml) is used automatically.
+# Change any single word here, e.g.:
+# labels:
+#   just_in: Neu eingetroffen

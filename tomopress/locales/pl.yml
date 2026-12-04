@@ -1,0 +1,71 @@
+# Built-in Polish translation. A site with `language: pl` uses it automatically;
+# any key under `labels:` in config/site.yml still wins.
+# Polish has several plural forms; the site only has singular and plural slots, so the
+# labels use forms that read naturally with any number ("źródła", "artykuły dziś").
+name: Polski
+thousands: "\u202f"   # narrow no-break space
+labels:
+  live: NA ŻYWO
+  listening: Czytanie kanałów…
+  skip: Przejdź do wiadomości
+  top: Najważniejsze
+  latest: Najnowsze
+  rss: RSS
+  sources: źródła
+  source: źródło
+  articles_today: artykuły dziś
+  updated_utc: aktualizacja (UTC)
+  since_refresh: od odświeżenia
+  biggest: Najważniejsza wiadomość teraz
+  also_big: Również ważne
+  biggest_in: "Teraz najważniejsze: {topic}"
+  more_in: "Więcej: {topic}"
+  just_in: Właśnie napłynęło
+  heating: Dziś zyskuje
+  outlet: redakcja
+  outlets: redakcje
+  covering: piszą o tym
+  first_to_report: pierwsza informacja
+  first_reported_by: "jako pierwsze: {source}"
+  rewritten: przeredagowany
+  rewritten_short: red.
+  rewritten_title: Tytuł przeredagowany, by był konkretny; oryginał poniżej
+  original_headline: "Oryginalny tytuł:"
+  warming_title: Rozgrzewka
+  warming_body: Pierwsze wiadomości pojawią się przy następnej aktualizacji. Strona czyta kanały i sprawdza, o czym piszą wszyscy.
+  footer_ranked: "Ranking tworzony automatycznie z {count} {sources} · każdy tytuł prowadzi do wydawcy"
+  built: Wygenerowano
+  now: teraz
+  just_now: przed chwilą
+  ago: "{age} temu"
+  min: min
+  theme_auto: Auto
+  theme_light: Jasny
+  theme_dark: Ciemny
+  contact: Kontakt
+  credit: Działa na tomopress
+  blogs: Z blogów
+  age_m: "{n} min"
+  age_h: "{n} godz."
+  age_d: "{n} dn."
+  home_aria: "{name}, strona główna"
+  nav_aria: Działy
+  ticker_aria: Najnowsze tytuły
+  top_aria: Najważniejsze wiadomości
+  rail_aria: Właśnie napłynęło, tematy i blogi
+  theme_aria: "Motyw kolorów: {mode}. Kliknij, aby zmienić."
+  theme_auto_long: automatyczny (jak w systemie)
+  density_aria: "Rozmiar tekstu i odstępy"
+  density_smaller: "Bardziej zwarty"
+  density_bigger: "Większy"
+  density_compact: "Zwarty"
+  density_comfortable: "Wygodny"
+  density_big: "Duży"
+  pulse_aria: "Artykuły na 15 minut w ostatnich 2 godzinach: {counts}"
+  outlet_story: "Tekst: {outlet}"
+  more_outlets: "Pokaż więcej redakcji ({n})"
+  reported_by: Źródło
+  read_story: Czytaj tekst
+  not_found_title: Nie znaleziono strony
+  not_found_body: Ta strona nie istnieje albo została przeniesiona. Dzisiejsze wiadomości są na stronie głównej.
+  back_home: Przejdź do strony głównej

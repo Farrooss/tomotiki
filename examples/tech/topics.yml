@@ -1,0 +1,368 @@
+# Topics for the tech example (the rules tomotiki uses).
+# Each topic: slug (used in the URL: /ai/), label (shown on the page),
+# words (case-insensitive patterns) and optional case_words (case-sensitive, for acronyms).
+# A title match gives 2 points, a summary match 1; an article gets a topic at 2 points.
+# Patterns are regular expressions: chips? matches chip and chips; \w* matches any word ending.
+- slug: ai
+  label: AI
+  words:
+  - artificial intelligence
+  - machine learning
+  - generative
+  - 'chatbots?'
+  - chatgpt
+  - openai
+  - anthropic
+  - claude
+  - gemini
+  - copilot
+  - deepmind
+  - mistral
+  - 'llms?'
+  - 'large language models?'
+  - 'gpt-?\d'
+  - grok
+  - xai
+  - llama
+  - perplexity
+  - superintelligence
+  - agi
+  - 'ai agents?'
+  - agentic
+  - open-weight
+  - 'frontier models?'
+  - neural
+  - intelligence explosion
+  - 'hugging ?face'
+  - sora
+  - midjourney
+  case_words:
+  - AI
+  - 'A\.I\.'
+- slug: chips
+  label: Chips
+  words:
+  - nvidia
+  - 'chips?'
+  - 'chipmakers?'
+  - 'semiconductors?'
+  - tsmc
+  - intel
+  - amd
+  - qualcomm
+  - 'gpus?'
+  - 'processors?'
+  - foundry
+  - asml
+  - 'wafers?'
+  - hbm
+  - broadcom
+  - sk hynix
+  - micron
+  - 'export controls?'
+  - jensen huang
+  - 'cpus?'
+  - 'socs?'
+  case_words: [Arm]
+- slug: security
+  label: Security
+  words:
+  - security
+  - 'cyber\w*'
+  - 'hack(?:ed|er|ers|ing|s)?'
+  - 'breach(?:es|ed)?'
+  - ransomware
+  - malware
+  - 'vulnerabilit(?:y|ies)'
+  - 'exploit(?:s|ed)?'
+  - 'zero-days?'
+  - phishing
+  - 'encrypt(?:ion|ed)?'
+  - 'cryptograph\w*'
+  - post-quantum
+  - cisa
+  - nsa
+  - spyware
+  - 'passwords?'
+  - 'data leaks?'
+  - surveillance
+  - espionage
+  - spying
+  - 'smuggl\w*'
+- slug: policy
+  label: Policy
+  words:
+  - 'congress\w*'
+  - senate
+  - 'senators?'
+  - 'lawmakers?'
+  - 'regulators?'
+  - 'regulat\w+'
+  - ftc
+  - fcc
+  - doj
+  - antitrust
+  - european commission
+  - 'lawsuits?'
+  - sued
+  - sues
+  - 'courts?'
+  - 'judges?'
+  - legislation
+  - white house
+  - trump
+  - administration
+  - government
+  - ministry
+  - 'testif\w+'
+  - 'tariffs?'
+  - 'sanctions?'
+  - gdpr
+  - digital markets act
+  - 'bans?'
+  - banned
+  - watchdog
+  - national emergency
+  - moratorium
+  - 'house (?:panel|committee|foreign affairs)'
+  - commerce secretary
+  case_words:
+  - EU
+  - DMA
+  - 'Rep\.'
+  - 'Sen\.'
+- slug: business
+  label: Business
+  words:
+  - earnings
+  - revenue
+  - 'profits?'
+  - ipo
+  - 'acquisitions?'
+  - 'acquires?'
+  - acquired
+  - 'mergers?'
+  - funding
+  - 'raises \$?[\d.]+'
+  - valuation
+  - valued at
+  - 'lay(?:s)? off'
+  - 'layoffs?'
+  - 'cuts? \d+%'
+  - 'steps? down'
+  - stock
+  - shares
+  - 'investors?'
+  - 'series [a-f]\b'
+  - seed round
+  - quarterly
+  - outlook
+  - estimates
+  - billion
+  - '\$[\d.]+ ?(?:bn|billion|m|million)'
+  - workforce
+  - 'unions?'
+  - bonuses
+  case_words: [CEO]
+- slug: apple
+  label: Apple
+  words:
+  - apple
+  - 'iphones?'
+  - 'ipads?'
+  - 'macs?'
+  - 'macbooks?'
+  - macos
+  - 'ios \d+'
+  - vision pro
+  - airpods
+  - tim cook
+  - app store
+  - apple watch
+  - siri
+  case_words: [iOS]
+- slug: google
+  label: Google
+  words:
+  - google
+  - alphabet
+  - android
+  - pixel
+  - gemini
+  - youtube
+  - 'chrome(?:os|book)?'
+  - deepmind
+  - sundar pichai
+  - waymo
+- slug: microsoft
+  label: Microsoft
+  words: [microsoft, windows, azure, xbox, copilot, satya nadella, office 365, linkedin, bing]
+- slug: open-source
+  label: Open source
+  words:
+  - 'open[- ]source'
+  - linux
+  - kernel
+  - github
+  - open-weight
+  - mesa
+  - gnome
+  - kde
+  - debian
+  - ubuntu
+  - fedora
+  - arch linux
+  - mozilla
+  - firefox
+  - apache
+  - 'rust (?:language|compiler|project)'
+  - 'python \d'
+  - 'postgres\w*'
+  - duckdb
+- slug: mobile
+  label: Mobile
+  words:
+  - 'smartphones?'
+  - 'phones?'
+  - 'iphones?'
+  - android
+  - 'pixel \d+'
+  - galaxy
+  - 'foldables?'
+  - 5g
+  - 'carriers?'
+  - 'tablets?'
+  - 'wearables?'
+  - 'smartwatch(?:es)?'
+  - kindle
+- slug: cloud
+  label: Cloud
+  words:
+  - cloud
+  - aws
+  - amazon web services
+  - azure
+  - 'data ?cent(?:er|re)s?'
+  - 'outages?'
+  - kubernetes
+  - 'servers?'
+  - cloudflare
+  - snowflake
+  - coreweave
+  - 'hyperscalers?'
+  - compute capacity
+  - 're:invent'
+  - bedrock
+  - 'tpus?'
+- slug: gaming
+  label: Gaming
+  words:
+  - 'video ?games?'
+  - 'games? (?:studio|developer|publisher)s?'
+  - gaming
+  - 'gamers?'
+  - xbox
+  - playstation
+  - nintendo
+  - 'steam (?:deck|store|machine)'
+  - valve
+  - twitch
+  - esports
+  - gta
+  - rockstar
+  - epic games
+  - roblox
+  - 'consoles?'
+  - steam machine
+  - switch 2
+- slug: science
+  label: Science
+  words:
+  - 'scientists?'
+  - 'researchers?'
+  - study
+  - physics
+  - biology
+  - climate
+  - quantum
+  - medical
+  - medicine
+  - 'drugs?'
+  - crispr
+  - 'genom\w*'
+  - fda
+  - epa
+  - scientific
+  - 'lab(?:oratory)?'
+  - fusion
+- slug: space
+  label: Space
+  words:
+  - spacex
+  - nasa
+  - 'rockets?'
+  - 'satellites?'
+  - starlink
+  - 'orbit\w*'
+  - blue origin
+  - moon
+  - lunar
+  - mars
+  - 'astronauts?'
+  - spacecraft
+  - iss
+- slug: ev
+  label: EVs
+  words:
+  - 'electric vehicles?'
+  - 'electric cars?'
+  - tesla
+  - rivian
+  - lucid
+  - byd
+  - 'batter(?:y|ies)'
+  - charging
+  - self-driving
+  - driverless
+  - 'robotaxis?'
+  - 'autonomous (?:vehicles?|cars?|driving)'
+  - waymo
+  - zoox
+  case_words:
+  - 'EVs?'
+- slug: social
+  label: Social
+  words:
+  - meta
+  - facebook
+  - instagram
+  - whatsapp
+  - threads
+  - tiktok
+  - twitter
+  - bluesky
+  - reddit
+  - 'snap(?:chat)?'
+  - social media
+  - 'social network\w*'
+  - discord
+  - 'influencers?'
+  - 'creators?'
+  - mark zuckerberg
+  - elon musk's x
+- slug: crypto
+  label: Crypto
+  words:
+  - crypto
+  - 'cryptocurrenc(?:y|ies)'
+  - bitcoin
+  - ethereum
+  - blockchain
+  - 'stablecoins?'
+  - coinbase
+  - binance
+  - defi
+  - 'nfts?'
+  - ripple
+  - xrp
+  - solana

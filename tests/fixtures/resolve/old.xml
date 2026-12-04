@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sleepy Atom</title>
+  <link href="https://sleepy.example/"/>
+  <id>urn:sleepy</id>
+  <updated>2020-01-02T00:00:00Z</updated>
+  <entry><title>An old entry</title><link href="https://sleepy.example/a"/><id>urn:a</id><updated>2020-01-02T00:00:00Z</updated></entry>
+</feed>

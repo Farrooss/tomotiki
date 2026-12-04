@@ -1,0 +1,151 @@
+name: Add a source
+
+# Runs when the "Add a source" issue form is submitted (or edited). Only issues opened by
+# the repository owner, organisation members or collaborators are acted on, so strangers
+# can't change the site. Adds the source to config/sources.yml, comments the result and
+# closes the issue when it worked.
+
+on:
+  issues:
+    # not "labeled": an issue form fires opened + labeled together, and the second run would
+    # report a duplicate on an issue the first run just closed
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: site-config
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: >-
+      ${{ github.repository != 'Farrooss/tomopress-template'
+      && github.event.issue.state == 'open'
+      && (contains(github.event.issue.labels.*.name, 'add-source') || github.event.issue.title == 'Add a source')
+      && contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: |
+          if [ -f uv.lock ]; then uv sync --frozen; else uv sync; fi
+
+      - name: Read the form
+        id: form
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 - <<'PY'
+          import os, re
+
+          body = os.environ.get("BODY", "")
+          fields, current = {}, None
+          for line in body.splitlines():
+              m = re.match(r"^###\s+(.*)$", line)
+              if m:
+                  current = m.group(1).strip().lower()
+                  fields[current] = []
+              elif current is not None:
+                  fields[current].append(line)
+
+          def get(prefix):
+              for k, v in fields.items():
+                  if k.startswith(prefix):
+                      text = "\n".join(v).strip()
+                      return "" if text == "_No response_" else text
+              return ""
+
+          url = get("website or feed").split()[0] if get("website or feed") else ""
+          name = " ".join(get("name").split())[:80]
+          weight = (re.match(r"[0-9.]+", get("how much")) or [None])[0] or "1"
+          kind = get("kind").lower()
+          kind = kind if kind in ("news", "blog") else "news"
+          ok = bool(re.fullmatch(r"(https?://)?[\w.-]+\.[a-z]{2,}\S*", url, re.I))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"ok={'true' if ok else 'false'}\n")
+              for k, v in (("url", url), ("name", name), ("weight", weight), ("kind", kind)):
+                  f.write(f"{k}={v.replace(chr(10), ' ')}\n")
+          PY
+
+      - name: Add the source
+        id: add
+        if: ${{ steps.form.outputs.ok == 'true' }}
+        env:
+          URL: ${{ steps.form.outputs.url }}
+          NAME: ${{ steps.form.outputs.name }}
+          WEIGHT: ${{ steps.form.outputs.weight }}
+          KIND: ${{ steps.form.outputs.kind }}
+        run: |
+          args=(add-source "--weight=$WEIGHT")
+          [ "$KIND" = "blog" ] && args+=(--blog)
+          [ -n "$NAME" ] && args+=("--name=$NAME")
+          args+=(-- "$URL")   # "--": an address starting with "-" is not an option
+          set +e
+          uv run tomopress "${args[@]}" > "$RUNNER_TEMP/out.txt" 2>&1
+          rc=$?
+          set -e
+          cat "$RUNNER_TEMP/out.txt"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          if git diff --quiet -- config/sources.yml; then echo "changed=false"; else echo "changed=true"; fi >> "$GITHUB_OUTPUT"
+          # add-source exits 1 for a duplicate too; tell the two apart.
+          if grep -q "already has this source" "$RUNNER_TEMP/out.txt"; then echo "dup=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Commit
+        if: ${{ steps.add.outputs.rc == '0' && steps.add.outputs.changed == 'true' }}
+        env:
+          URL: ${{ steps.form.outputs.url }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/sources.yml
+          git commit -m "Add source: $URL (issue #${{ github.event.issue.number }})"
+          if ! git push; then
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
+      - name: Reply
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          FORM_OK: ${{ steps.form.outputs.ok }}
+          FORM_OUTCOME: ${{ steps.form.outcome }}
+          RC: ${{ steps.add.outputs.rc }}
+          CHANGED: ${{ steps.add.outputs.changed }}
+          DUP: ${{ steps.add.outputs.dup }}
+        run: |
+          out="$RUNNER_TEMP/out.txt"
+          msg="$RUNNER_TEMP/msg.md"
+          details() { if [ -s "$out" ]; then printf '\n```\n'; tail -n 40 "$out"; printf '```\n'; fi; }
+          if [ "$FORM_OUTCOME" != "success" ]; then
+            printf "Something went wrong before the form could be read (see the workflow run log). Edit and save this issue to try again.\n" > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+          elif [ "$FORM_OK" != "true" ]; then
+            printf "That doesn't look like a web address. Edit this issue (… menu → Edit) and put a full address like \`https://www.example.com\` in the first box. Saving the edit tries again.\n" > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+          elif [ "$RC" = "0" ] && [ "$CHANGED" = "true" ]; then
+            { echo "✅ Added to \`config/sources.yml\`. Its headlines appear with the next update."; details; } > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+            gh issue close "$NUM" --repo "$REPO" --reason completed
+          elif [ "$DUP" = "true" ] || [ "$RC" = "0" ]; then
+            { echo "This source is already in \`config/sources.yml\`, so nothing changed."; details; } > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+            gh issue close "$NUM" --repo "$REPO" --reason "not planned"
+          else
+            { echo "❌ This source couldn't be added. The reason is below."
+              echo
+              echo "Often the site has no feed at that address. Try its news or blog page, or look for an \"RSS\" link on the site. Edit this issue to try another address."
+              details; } > "$msg"
+            gh issue comment "$NUM" --repo "$REPO" --body-file "$msg"
+          fi

@@ -1,8 +1,11 @@
 """Rewrite stage: replace clickbait headlines with plain, specific ones (Claude API).
 
 Reads data/stories.json + data/rewrites.json (+ data/articles.json for context),
-writes both back. Optional: without ANTHROPIC_API_KEY / ANTHROPIC_AUTH_TOKEN it
-logs "rewrite skipped: no API key" and returns.
+writes both back. Optional: without ANTHROPIC_API_KEY / ANTHROPIC_AUTH_TOKEN, or with
+`rewrite: false` in config/site.yml, it logs "rewrite skipped" and returns.
+
+The prompt is built from config/site.yml: the subject, the language headlines are written
+in, and the kinds of names a good headline should contain (`entities`).
 
 - Only stories that will be shown are considered: top SHOWN_TOP by score plus the
   SHOWN_NEWEST newest (by first_seen).
@@ -12,7 +15,8 @@ logs "rewrite skipped: no API key" and returns.
 - Requests: BATCH_SIZE stories per call via `client.messages.parse` with a Pydantic
   output model, effort "low", stable system prompt (cache_control set, though it is
   below the minimum cacheable size today), volatile story data in the user message.
-- Model: env TOMOTIKI_MODEL, default "claude-haiku-5-5". No thinking/sampling params.
+- Model: env TOMOPRESS_MODEL, else site.yml `model` (default "claude-haiku-5-5"). No
+  thinking/sampling params.
 - Without a key, cached rewrites are still applied (nothing is sent).
 - Token totals are logged with an estimated cost (an upper bound: cache reads are
   priced as normal input).
@@ -33,10 +37,10 @@ from datetime import timedelta
 import anthropic
 from pydantic import BaseModel
 
-from . import store
+from . import config, store
 from .models import Article, Rewrite, Story, utcnow
 
-log = logging.getLogger("tomotiki.rewrite")
+log = logging.getLogger("tomopress.rewrite")
 
 DEFAULT_MODEL = "claude-haiku-5-5"
 SHOWN_TOP = 40
@@ -54,9 +58,19 @@ PRICES = {
     "claude-opus-5-5": (4.00, 20.00),
 }
 
-SYSTEM_PROMPT = """\
-You edit headlines for a tech-news front page that lists one headline and one short \
-description per story. Readers should understand the news from the headline alone.
+LANGUAGE_NAMES = {
+    "en": "English", "de": "German", "fr": "French", "es": "Spanish", "pt": "Portuguese",
+    "it": "Italian", "nl": "Dutch", "sv": "Swedish", "da": "Danish", "nb": "Norwegian",
+    "no": "Norwegian", "fi": "Finnish", "pl": "Polish", "cs": "Czech", "tr": "Turkish",
+    "ru": "Russian", "uk": "Ukrainian", "el": "Greek", "ar": "Arabic", "he": "Hebrew",
+    "fa": "Persian", "hi": "Hindi", "ja": "Japanese", "ko": "Korean", "zh": "Chinese",
+    "id": "Indonesian", "vi": "Vietnamese", "th": "Thai",
+}
+
+SYSTEM_PROMPT_TEMPLATE = """\
+You edit headlines for a news front page about {subject}. It lists one headline and one \
+short description per story. Readers should understand the news from the headline alone. \
+Write headlines and descriptions in {language}.
 
 For each story you receive its id, lead source, original headline, lead summary, and \
 headlines from other outlets covering the same event. Return one result per story id.
@@ -68,8 +82,8 @@ question. Otherwise false. A plain, informative headline is not clickbait even i
 
 headline:
 - If clickbait is false, return the original headline exactly, unchanged.
-- If clickbait is true, write ONE plain declarative sentence that names the people, \
-companies, products and numbers involved. Aim for 14 words or fewer; never more than \
+- If clickbait is true, write ONE plain declarative sentence that names the \
+{entities} involved. Aim for 14 words or fewer; never more than \
 110 characters. Present tense, sentence case, no trailing period, no hype words \
 (e.g. "huge", "massive", "game-changing", "shocking", "finally").
 - Use only facts stated in the provided texts. Never invent names, numbers or outcomes. \
@@ -79,6 +93,13 @@ description: 1-2 sentences, at most 220 characters, that ADD facts beyond the he
 who said it, how much, when, what happens next. Never restate the headline. Neutral tone, \
 only facts from the provided texts. If the texts contain nothing beyond the headline, \
 return an empty string."""
+
+
+def system_prompt(site: config.SiteConfig | None = None) -> str:
+    """The rewrite instructions for this site (subject, language, entity types from site.yml)."""
+    site = site or config.load().site
+    language = LANGUAGE_NAMES.get(site.lang, site.language)
+    return SYSTEM_PROMPT_TEMPLATE.format(subject=site.subject, language=language, entities=site.entities)
 
 
 class StoryRewrite(BaseModel):
@@ -191,7 +212,7 @@ def rewrite_batch(client, model: str, batch: list[Story], articles: dict[str, Ar
         resp = client.messages.parse(
             model=model,
             max_tokens=MAX_TOKENS,
-            system=[{"type": "text", "text": SYSTEM_PROMPT, "cache_control": {"type": "ephemeral"}}],
+            system=[{"type": "text", "text": system_prompt(), "cache_control": {"type": "ephemeral"}}],
             messages=[{"role": "user", "content": build_user_message(batch, articles)}],
             output_format=RewriteBatch,
             output_config={"effort": "low"},
@@ -238,8 +259,9 @@ def rewrite_batch(client, model: str, batch: list[Story], articles: dict[str, Ar
 def main() -> None:
     stories = store.load_stories()
     cache = store.load_rewrites()
-    if not has_api_key():
-        log.info("rewrite skipped: no API key")
+    site = config.load().site
+    if not has_api_key() or not site.rewrite:
+        log.info("rewrite skipped: %s", "turned off in site.yml" if not site.rewrite else "no API key")
         if stories and cache:  # still show what was already paid for
             for s in stories:
                 if (rw := cache.get(cache_key(s))):
@@ -249,7 +271,7 @@ def main() -> None:
     if not stories:
         log.info("rewrite: no stories")
         return
-    model = os.environ.get("TOMOTIKI_MODEL", DEFAULT_MODEL)
+    model = os.environ.get("TOMOPRESS_MODEL") or site.model or DEFAULT_MODEL
     cutoff = utcnow() - timedelta(days=CACHE_DAYS)
     cache = {k: v for k, v in cache.items() if v.created >= cutoff}
 
