@@ -87,6 +87,8 @@ it is what the next Claude session starts from.
   run happens in CI.
 - Merged to `main` the same day at the owner's request ("Merge and test"); the template's branch was merged
   to its `main` too.
+- First CI run on tomopress (push of dfadc3f, 2026-12-04 09:16 UTC): tests, build (2 min 27 s, including the one-off
+  re-embed) and deploy passed. It committed data: 2,641 articles from 130 active sources → 200 stories.
 ### 2026-12-03 (density option)
 - Added a Compact / Comfortable / Big control (− / + next to the theme toggle), remembered per browser.
   Owner approved from screenshots; phone placement at the end of the scrolling nav accepted. 94 tests pass.
