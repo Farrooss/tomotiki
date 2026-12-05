@@ -15,7 +15,9 @@
    "34756709733f0578005032356d7449546579820a",
    "f16f242c7d5fb88a419810b388bb246ab2e8b763",
    "786c94f4905a6f288d74316a47378cf35c2a4a38",
-   "0d110e9354efd7cdc91eaf5d031ee543a38f59f3"
+   "0d110e9354efd7cdc91eaf5d031ee543a38f59f3",
+   "4f2494e1278e7347c89e05c07393eba3132cb966",
+   "8c6a075378a0ee181324d550201ec0dbf6368192"
   ],
   "lead_article_id": "8fe2b7c1ffd0a37198c976de664a42ea68ae03d6",
   "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-shares-fall-on-report-of-delayed-10-q-filing-video",
@@ -36,19 +38,20 @@
    "The Information",
    "DigiTimes",
    "SiliconANGLE",
+   "The Next Web",
    "Slashdot"
   ],
-  "outlet_count": 11,
+  "outlet_count": 12,
   "topics": [
    "chips",
    "business"
   ],
-  "score": 7.228414,
+  "score": 5.241549,
   "first_seen": "2026-12-04T15:48:24Z",
-  "last_updated": "2026-12-05T10:19:00Z",
+  "last_updated": "2026-12-05T16:52:39Z",
   "peak_score": 8.984105,
   "best_rank": 1,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "690b30ac6c387e000bfa7a0ef4784caef44e6308",
@@ -182,6 +185,50 @@
   "last_seen": "2026-12-05T10:27:02.603463Z"
  },
  {
+  "id": "179a4b4f39f9c796e7e75e4585aaf2e6e0abd0c1",
+  "article_ids": [
+   "179a4b4f39f9c796e7e75e4585aaf2e6e0abd0c1",
+   "c8f2731201b139b3712f30e052b1cb15d452273d",
+   "9a83870b861dbdf9c79661d68eae4fd6582102f6",
+   "8bcc8d770c9164448eb16ab4d503f6e14ad77439",
+   "7e442898978c61300bac486db425cd0f5defee28",
+   "7755d50a484a7cd34d1908ca6bc7455b26e2ad59",
+   "50afcaf81d82fd0a708a85f16fda73aaafd2d354",
+   "9ed20d42d186332fc9a0aa9597b50361371ad456",
+   "9c364be1ba44dcc3969d59d08c63d1b56713f3bd"
+  ],
+  "lead_article_id": "7755d50a484a7cd34d1908ca6bc7455b26e2ad59",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+  "source_name": "Bloomberg",
+  "first_reported_by": "EE Times",
+  "original_headline": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+  "headline": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+  "rewritten": false,
+  "description": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current…",
+  "outlets": [
+   "Bloomberg",
+   "Reuters",
+   "Wired",
+   "Decrypt",
+   "EE Times",
+   "Simon Willison",
+   "Techdirt",
+   "The Hacker News",
+   "The Next Web"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 6.440453,
+  "first_seen": "2026-12-01T05:11:00Z",
+  "last_updated": "2026-12-05T18:45:44Z",
+  "peak_score": 6.440453,
+  "best_rank": 1,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
   "id": "dcee3352f1db797c0507464f1631d8729f69b5d1",
   "article_ids": [
    "dcee3352f1db797c0507464f1631d8729f69b5d1",
@@ -193,7 +240,8 @@
    "cf36b2cbb6c11258e3e92141466c870cf80b4f8a",
    "7f80e7b90bf6f62eec7cd876abf5ec8c0768b47f",
    "fa3d2a1a01b8b34285e47698aaf428957ec68de8",
-   "0d26e879d9f6e7189e99da77be2a7012578cd6ef"
+   "0d26e879d9f6e7189e99da77be2a7012578cd6ef",
+   "071bfe293eb8db683658c0017cf2da98dda69b5c"
   ],
   "lead_article_id": "dcee3352f1db797c0507464f1631d8729f69b5d1",
   "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
@@ -211,19 +259,58 @@
    "9to5Mac",
    "AppleInsider",
    "DigiTimes",
-   "SiliconANGLE"
+   "SiliconANGLE",
+   "Slashdot"
   ],
-  "outlet_count": 8,
+  "outlet_count": 9,
   "topics": [
    "chips",
    "policy"
   ],
-  "score": 4.262031,
+  "score": 3.344157,
   "first_seen": "2026-12-04T15:08:25Z",
-  "last_updated": "2026-12-05T04:33:24Z",
+  "last_updated": "2026-12-05T16:00:00Z",
   "peak_score": 6.081169,
   "best_rank": 3,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "076efb34acb6e42b3382bf0b9eb0f292adf5a571",
+  "article_ids": [
+   "076efb34acb6e42b3382bf0b9eb0f292adf5a571",
+   "3049e26bcf2538497a04eddbc077c6b8b8167aa6",
+   "3e786faff5df52560fbc0155d758cf669a7306df",
+   "1cdee4c67fb1b2695513fcb5ff397875952a13c9",
+   "d9ec4a07689eb0296f11c872aa19f80e587738e2",
+   "cd02a77fd4001d08eb3d62930a6f688ff0f585c9"
+  ],
+  "lead_article_id": "076efb34acb6e42b3382bf0b9eb0f292adf5a571",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
+  "headline": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
+  "rewritten": false,
+  "description": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Associated Press",
+   "The Guardian",
+   "SecurityWeek",
+   "The Next Web"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 5.357671,
+  "first_seen": "2026-12-05T08:45:26Z",
+  "last_updated": "2026-12-05T18:48:22Z",
+  "peak_score": 5.357671,
+  "best_rank": 2,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "06fb1d223c941a1fd4695c54c4ef321b5bfdc4ba",
@@ -358,53 +445,125 @@
   "last_seen": "2026-12-05T10:27:02.603463Z"
  },
  {
-  "id": "76f3bfb42f72754dffe183673e061856022a3592",
+  "id": "df65d9e305244a0ca98d825ccb360ecd048a7677",
   "article_ids": [
-   "76f3bfb42f72754dffe183673e061856022a3592",
-   "8a58f9792e7d159505098e7d188414b280aa1657",
-   "53cdee80983c02d4d13b9d2fdf3d164f0fbe553f",
-   "dbeb687fabb4fee11d148a6f52d3a67f431c0fc0",
    "df65d9e305244a0ca98d825ccb360ecd048a7677",
    "498b2da3b8b37e707b2b23a7d84fa40661248a99",
    "75dfa771cd186ac59c9b03aa8ea0d4660d8e030a",
+   "8b0143c36c920daf051e52512ed53a84a974cdc8",
    "9ec6c79df9c55ad0b4b9d909abf2e63f12c552ce",
    "3ef59167fc5aad597c1a55147221fb899eda5777",
-   "9a83870b861dbdf9c79661d68eae4fd6582102f6",
+   "2838219ebca6688a2bae19cf330a709212ca5300",
    "d1405b67d2f17d5b86b6bce315674d354d2ff43e",
-   "23ef1b7d2f21e50c75ff566058560e7caa1823f5"
+   "23ef1b7d2f21e50c75ff566058560e7caa1823f5",
+   "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
+   "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51"
   ],
   "lead_article_id": "498b2da3b8b37e707b2b23a7d84fa40661248a99",
   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
   "source_name": "Financial Times",
-  "first_reported_by": "Tom's Hardware",
+  "first_reported_by": "Decrypt",
   "original_headline": "OpenAI and Anthropic disclosures triggered US encryption warning",
   "headline": "OpenAI and Anthropic disclosures triggered US encryption warning",
   "rewritten": false,
   "description": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
   "outlets": [
    "Financial Times",
+   "Fortune",
    "The Information",
-   "The Record",
-   "Tom's Hardware",
-   "9to5Google",
-   "AppleInsider",
+   "Anthropic",
    "Decrypt",
+   "OpenAI",
+   "PC Gamer",
    "PCWorld",
    "SecurityWeek",
-   "Techdirt",
    "The Decoder"
   ],
-  "outlet_count": 11,
+  "outlet_count": 10,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 3.557901,
+  "score": 1.320129,
   "first_seen": "2026-12-01T05:11:00Z",
-  "last_updated": "2026-12-04T21:53:10Z",
+  "last_updated": "2026-12-05T09:00:00Z",
   "peak_score": 3.557901,
   "best_rank": 8,
-  "last_seen": "2026-12-05T01:39:40.819125Z"
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
+  "article_ids": [
+   "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
+   "fca1ed81be38cf9cb74cd4993a9abf8b4512cbc7",
+   "9deba7805b76f5c06a2e475d42d790c662a2ce44",
+   "026c8e7bffdf05849bfe549c40242507b7af826a",
+   "4c2446b1dea1156da24b4bebedbbb6eda3b661c1",
+   "7a276583ac01b2a727e82eb0b0c3b8c3f29750b8"
+  ],
+  "lead_article_id": "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
+  "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "YouTube to stop paying subscription royalties for AI-made music",
+  "headline": "YouTube to stop paying subscription royalties for AI-made music",
+  "rewritten": false,
+  "description": "Platform says ‘low-effort music’ has been drawing money away from ‘human artists’",
+  "outlets": [
+   "Financial Times",
+   "Axios",
+   "Engadget",
+   "TechCrunch",
+   "Digital Trends",
+   "The Decoder"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "google",
+   "ai"
+  ],
+  "score": 3.35332,
+  "first_seen": "2026-12-04T21:34:18Z",
+  "last_updated": "2026-12-05T18:51:03Z",
+  "peak_score": 3.35332,
+  "best_rank": 4,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "46fce45dffb7e592dad3adff754a4066f104c557",
+  "article_ids": [
+   "46fce45dffb7e592dad3adff754a4066f104c557",
+   "482274fa422c64ebe4103a374e2d38a5f10139df",
+   "090c28e8015324772d1850a668b59fec73955e2a",
+   "e3090b11ad553bce66ffdfeb3dd5b9caa57ab7e2",
+   "adfec11ac3ac94f20c98af0b9b1b5c5579c614f6"
+  ],
+  "lead_article_id": "e3090b11ad553bce66ffdfeb3dd5b9caa57ab7e2",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+  "source_name": "Bloomberg",
+  "first_reported_by": "CIO Dive",
+  "original_headline": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+  "headline": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+  "rewritten": false,
+  "description": "The Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer…",
+  "outlets": [
+   "Bloomberg",
+   "CIO Dive",
+   "Digital Trends",
+   "The Hacker News",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 3.338315,
+  "first_seen": "2026-12-04T20:56:00Z",
+  "last_updated": "2026-12-05T17:28:53Z",
+  "peak_score": 3.338315,
+  "best_rank": 6,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "5903d3b3a205994fbf2f379bdacd0b5767223c31",
@@ -449,7 +608,9 @@
   "article_ids": [
    "5d50cf55b9fc5ea084ac91d557e28d9f21bb991c",
    "df8c1a7eda259ead84492397e044293317926535",
-   "85ee51bfd4b44615e92ef5b9a870a970d17a0316"
+   "1531a4cd5cd2d9592bb74c06c5d368c68ef18aa7",
+   "85ee51bfd4b44615e92ef5b9a870a970d17a0316",
+   "8b4d2f15222ee673c73b8df9e0d3ab810b5b27ec"
   ],
   "lead_article_id": "5d50cf55b9fc5ea084ac91d557e28d9f21bb991c",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4WGlYcWtHTUJYelBtRjhsWVVjZEZwNHZxUjhQNS0zQVA5eF9KaTNpU1I2eUtjaHNBcHBWVUhXYXU2TElLWWpkblotNnVsUDdxZlRXZGxJY1I5eUhVMmE5TEVkT2ZNZS1mZWVtTF96czZqdHZjejEtbGJpbFQ5UQ",
@@ -462,54 +623,20 @@
   "outlets": [
    "The Wall Street Journal",
    "The Washington Post",
+   "Business Insider",
+   "CNBC",
    "Politico"
   ],
-  "outlet_count": 3,
+  "outlet_count": 5,
   "topics": [
-   "chips",
-   "policy"
+   "chips"
   ],
-  "score": 3.049293,
+  "score": 2.861438,
   "first_seen": "2026-12-05T02:00:00Z",
-  "last_updated": "2026-12-05T10:00:00Z",
+  "last_updated": "2026-12-05T12:00:01Z",
   "peak_score": 3.049293,
   "best_rank": 5,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
-  "article_ids": [
-   "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
-   "fca1ed81be38cf9cb74cd4993a9abf8b4512cbc7",
-   "9deba7805b76f5c06a2e475d42d790c662a2ce44",
-   "026c8e7bffdf05849bfe549c40242507b7af826a"
-  ],
-  "lead_article_id": "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
-  "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "YouTube to stop paying subscription royalties for AI-made music",
-  "headline": "YouTube to stop paying subscription royalties for AI-made music",
-  "rewritten": false,
-  "description": "Platform says ‘low-effort music’ has been drawing money away from ‘human artists’",
-  "outlets": [
-   "Financial Times",
-   "Axios",
-   "Engadget",
-   "Digital Trends"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "google",
-   "ai",
-   "business"
-  ],
-  "score": 2.172484,
-  "first_seen": "2026-12-04T21:34:18Z",
-  "last_updated": "2026-12-05T03:23:46Z",
-  "peak_score": 2.971025,
-  "best_rank": 7,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "7e06e320dd5c4ea91b7c77c92745d084d1f03d73",
@@ -552,6 +679,48 @@
   "peak_score": 2.866719,
   "best_rank": 11,
   "last_seen": "2026-12-05T01:39:40.819125Z"
+ },
+ {
+  "id": "2902711742928e0794d1ae35ed6ded459229b82d",
+  "article_ids": [
+   "f7dc60d375ea287ebb0374f429b5d169167f845f",
+   "928d192134844c9808f0085ecf9856843396084c",
+   "ac7713f21ddd0ce62a208390668128be0bdf044e",
+   "4d6a83e5f7d468c57ae91c1769e874210f19d791",
+   "ebf3d2b97571a01020392bbcb904a0fa7b407168",
+   "2902711742928e0794d1ae35ed6ded459229b82d",
+   "c8655d5904c89bed82de7392a69b0ccd9dea231d",
+   "83b060e9cb303234ddb0d5fd2974f18c06a0cfc5",
+   "b61a4d35d9dd1fb0846b7b7daf983645a92065e5"
+  ],
+  "lead_article_id": "f7dc60d375ea287ebb0374f429b5d169167f845f",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-market-value-falls-below-2-trillion-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Crypto Market Value Falls Below $2 Trillion",
+  "headline": "Crypto Market Value Falls Below $2 Trillion",
+  "rewritten": false,
+  "description": "The selloff in digital assets deepened Friday as the cryptocurrency market’s total value fell below $2 trillion for the first time in two years.",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "The Information",
+   "CoinDesk",
+   "Decrypt",
+   "The Block",
+   "Slashdot"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "crypto",
+   "security"
+  ],
+  "score": 2.849181,
+  "first_seen": "2026-12-03T05:45:09Z",
+  "last_updated": "2026-12-05T15:23:35Z",
+  "peak_score": 2.849181,
+  "best_rank": 8,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "66f5083adf4df6dd0ecce86a7abd9a8f13bd2196",
@@ -631,6 +800,39 @@
   "last_seen": "2026-12-05T01:39:40.819125Z"
  },
  {
+  "id": "1011bb35b005462828006b18026a7a78370f4d4c",
+  "article_ids": [
+   "1011bb35b005462828006b18026a7a78370f4d4c",
+   "3f586b0e65d97f538e6b47c068617bf1326cff58",
+   "7a8762607f9674f774e586c48929e4764e8470a1"
+  ],
+  "lead_article_id": "1011bb35b005462828006b18026a7a78370f4d4c",
+  "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+  "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+  "rewritten": false,
+  "description": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+  "outlets": [
+   "CNBC",
+   "TechCrunch",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "policy",
+   "business"
+  ],
+  "score": 2.713705,
+  "first_seen": "2026-12-05T13:52:30Z",
+  "last_updated": "2026-12-05T16:45:11Z",
+  "peak_score": 2.713705,
+  "best_rank": 9,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
   "id": "c8cac8eabcaf055404abdb55e1e65d225862aa21",
   "article_ids": [
    "c8cac8eabcaf055404abdb55e1e65d225862aa21",
@@ -703,49 +905,6 @@
   "last_updated": "2026-12-04T22:50:41Z",
   "peak_score": 2.625141,
   "best_rank": 15,
-  "last_seen": "2026-12-05T01:39:40.819125Z"
- },
- {
-  "id": "276e5717eafe2f109be16feef303f4d9aaa7dd74",
-  "article_ids": [
-   "81b772761ea6f931f7372378fd08ff6690bdcd8f",
-   "d451cda2ff9c2878b290c51e2d576b1ff5ff9586",
-   "1d5d69814e1320c280851edeb6f73ab8993f60ea",
-   "276e5717eafe2f109be16feef303f4d9aaa7dd74",
-   "a11a05476d47ee44474694916dd1ab09120c4f1c",
-   "c8f2731201b139b3712f30e052b1cb15d452273d",
-   "f2ee67caf9c0c447f871bdf9772166c4f04a6d6a",
-   "c1039d6adca587a299208908021c032dbf687072"
-  ],
-  "lead_article_id": "a11a05476d47ee44474694916dd1ab09120c4f1c",
-  "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Cloudflare Blog",
-  "original_headline": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-  "headline": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-  "rewritten": false,
-  "description": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-  "outlets": [
-   "Tom's Hardware",
-   "AppleInsider",
-   "Daring Fireball",
-   "Google",
-   "SiliconANGLE",
-   "The Decoder",
-   "The Next Web",
-   "Cloudflare Blog"
-  ],
-  "outlet_count": 8,
-  "topics": [
-   "security",
-   "cloud",
-   "science"
-  ],
-  "score": 2.507046,
-  "first_seen": "2026-12-01T23:08:41Z",
-  "last_updated": "2026-12-04T19:41:45Z",
-  "peak_score": 2.507046,
-  "best_rank": 16,
   "last_seen": "2026-12-05T01:39:40.819125Z"
  },
  {
@@ -824,7 +983,8 @@
    "5c7076ccb373e612483b24ec0f452dfd284963de",
    "e2f89330c7c42409b9f2f8fa807db40b8154254f",
    "0d8e9de7b909d931b3a5077e81d63a90065dd233",
-   "f620a8c00e5c7ecc8d71f1c4ab8def11e481b36f"
+   "f620a8c00e5c7ecc8d71f1c4ab8def11e481b36f",
+   "043057081958777371034439e5a04fc41caed9d0"
   ],
   "lead_article_id": "5c7076ccb373e612483b24ec0f452dfd284963de",
   "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps",
@@ -836,57 +996,90 @@
   "description": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
   "outlets": [
    "Engadget",
+   "GSMArena",
    "MacRumors",
    "Meta",
    "Neowin",
    "The Next Web",
    "Thurrott"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "social",
    "policy"
   ],
-  "score": 2.383412,
+  "score": 1.923168,
   "first_seen": "2026-12-04T10:00:11Z",
-  "last_updated": "2026-12-04T17:20:31Z",
+  "last_updated": "2026-12-05T15:07:02Z",
   "peak_score": 2.383412,
-  "best_rank": 19,
-  "last_seen": "2026-12-05T01:39:40.819125Z"
+  "best_rank": 13,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
-  "id": "faeb44e60c896c30a83e94603d5148632b3dd2f0",
+  "id": "b5ed1ee73df7a4a19e04d1e2fc24ec6ee2ef4f63",
   "article_ids": [
-   "faeb44e60c896c30a83e94603d5148632b3dd2f0",
+   "b5ed1ee73df7a4a19e04d1e2fc24ec6ee2ef4f63",
+   "b243c63d8eef006625f5838bd8b1cfac46c58a59",
+   "91bc110aaab9dd2954d0e6dae88a977c956b07f7"
+  ],
+  "lead_article_id": "b5ed1ee73df7a4a19e04d1e2fc24ec6ee2ef4f63",
+  "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
+  "headline": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
+  "rewritten": false,
+  "description": "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\" Google says this build kicks off its bi-weekly Android 18 Beta release cycle, running in parallel with the…",
+  "outlets": [
+   "GSMArena",
+   "Neowin",
+   "Thurrott"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 2.381613,
+  "first_seen": "2026-12-05T12:07:02Z",
+  "last_updated": "2026-12-05T18:56:01Z",
+  "peak_score": 2.381613,
+  "best_rank": 10,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "1b0c12e9f633f45c13eede85f993655db33e8d96",
+  "article_ids": [
    "1b0c12e9f633f45c13eede85f993655db33e8d96",
    "cc39eff5bae80db09962c655e2d009140a82fb1f",
-   "e7d5e4fa882e14e5229bd12eab0d61c829644516"
+   "e7d5e4fa882e14e5229bd12eab0d61c829644516",
+   "465610b726dbee8c5091f4ac12f0cd6a75634645"
   ],
-  "lead_article_id": "faeb44e60c896c30a83e94603d5148632b3dd2f0",
-  "url": "https://www.xda-developers.com/free-app-makes-it-easy-to-install-android-auto-apps-google-wont-allow-playstore",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "This free app makes it easy to install the Android Auto apps Google won't allow in the Play Store",
-  "headline": "This free app makes it easy to install the Android Auto apps Google won't allow in the Play Store",
+  "lead_article_id": "1b0c12e9f633f45c13eede85f993655db33e8d96",
+  "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto",
+  "source_name": "9to5Google",
+  "first_reported_by": "9to5Google",
+  "original_headline": "YouTube finally starts rolling out for Android Auto",
+  "headline": "YouTube finally starts rolling out for Android Auto",
   "rewritten": false,
-  "description": "As far as sideloaded Android Auto app catalogs go, Android Auto Apps Installer is the best I've found.",
+  "description": "After being announced at Google IO earlier this year , it looks like YouTube for Android Auto is finally rolling out. more…",
   "outlets": [
    "9to5Google",
    "Android Authority",
    "Android Police",
-   "XDA"
+   "Digital Trends"
   ],
   "outlet_count": 4,
   "topics": [
    "google",
    "mobile"
   ],
-  "score": 2.306569,
+  "score": 1.362854,
   "first_seen": "2026-12-03T16:30:24Z",
-  "last_updated": "2026-12-05T00:31:50Z",
+  "last_updated": "2026-12-05T12:32:34Z",
   "peak_score": 2.306569,
   "best_rank": 20,
-  "last_seen": "2026-12-05T01:39:40.819125Z"
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "9359b9ce38cd769723ee641e538886654c1b424e",
@@ -1143,72 +1336,6 @@
   "last_seen": "2026-12-05T10:27:02.603463Z"
  },
  {
-  "id": "7b430bd297c978eebd4e96e8ab757781982ec36c",
-  "article_ids": [
-   "f3ecafd40685c57c5c582698f9e8308d5af8e589",
-   "7924c557324f7913433ef9d341d51c7ff89cc5f4",
-   "02469e22b047fccb34331490b173eb770180078b",
-   "3ca9a71ba8d92a23c797574c5c513704a2fe659f",
-   "7b430bd297c978eebd4e96e8ab757781982ec36c",
-   "5e8e16c48e79fbe15b8369bd005c33afc76b73f6",
-   "3a4e71e4ca3f91e114b45e49745aaf43cb11a95e",
-   "370f087b539e40ab5173918c0e1928ff5b187661",
-   "4da26cc78dbcfb20242c67a2ee913cb6bf1ce4ad",
-   "7d24cdd2147e016ce59f6ed5bd59e83290d9fead",
-   "4f41a60912ceebceab8599ce016d613f19cd07ee",
-   "1bac1389e89b316d54e8465f8638aad0db5a21b1",
-   "232994741374673052f19239a7e264373a0c1dbd",
-   "cae9c2c8957cfbf222c652f19aba6766c81277d0",
-   "cd71ad316d709f3cea8310c51717c9a382017556",
-   "54e7846cf76098b60644c2d4ed5959124520206d",
-   "860c9bc1c43e887e7baa01305341eeef0e915e01",
-   "56aacdec0114e0b6f67893b31c4d20af4409225e",
-   "08ae5f4ac9367b8185271bd6c44935407b8f6084",
-   "0f0703a693d8a03788e1178730ad6999f76f0660",
-   "c60e94b527819ae4728f9193b8ec9adb0dec5125",
-   "341865a71f44d7ee474e7178cd5104d499a2c8d9",
-   "b1116d0f833c4b162894314b5e32610633f836a5",
-   "038094963f6a14dd18a99e181e5fe823ce88460b",
-   "401ef496a940a570f582f40826ffbee3e1345a3c",
-   "928d192134844c9808f0085ecf9856843396084c",
-   "284c5ac538baeea3a100fbfe13acedca85e49b84",
-   "0aba0cc549c4e40fbeed5b575ec66745211985a4"
-  ],
-  "lead_article_id": "4da26cc78dbcfb20242c67a2ee913cb6bf1ce4ad",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "The Block",
-  "original_headline": "Bitcoin Hits Two-Year Low on AI Security Fears; Huang Faces Public Senate Hearing",
-  "headline": "Bitcoin Hits Two-Year Low on AI Security Fears; Huang Faces Public Senate Hearing",
-  "rewritten": false,
-  "description": "Bitcoin falls to its lowest since 2024 amid growing concerns that AI could threaten the security of cryptocurrencies, sending US equity futures lower.",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "BBC News",
-   "The Guardian",
-   "Axios",
-   "Business Insider",
-   "CNBC",
-   "CoinDesk",
-   "Decrypt",
-   "Mashable",
-   "The Block",
-   "The Next Web"
-  ],
-  "outlet_count": 12,
-  "topics": [
-   "crypto",
-   "security"
-  ],
-  "score": 2.062019,
-  "first_seen": "2026-12-03T05:45:09Z",
-  "last_updated": "2026-12-04T20:22:40Z",
-  "peak_score": 2.062019,
-  "best_rank": 28,
-  "last_seen": "2026-12-05T01:39:40.819125Z"
- },
- {
   "id": "2b2ba3f994c0060e4f62ea3532accbd398e62923",
   "article_ids": [
    "2b2ba3f994c0060e4f62ea3532accbd398e62923",
@@ -1243,6 +1370,41 @@
   "last_seen": "2026-12-05T01:39:40.819125Z"
  },
  {
+  "id": "849c97984f52cf5f581b74b26d6f569619bea244",
+  "article_ids": [
+   "849c97984f52cf5f581b74b26d6f569619bea244",
+   "cd06b11df59583ad41991763e0c539ac52b796b0",
+   "2bc70cf294caafcc3ed569ab66482b8fa7d27fdc",
+   "d326feedc246a4753fb2a8af019a0ab81848e38e"
+  ],
+  "lead_article_id": "d326feedc246a4753fb2a8af019a0ab81848e38e",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Fortune",
+  "original_headline": "Bitcoin’s Security Faces a Test From New Technology",
+  "headline": "Bitcoin’s Security Faces a Test From New Technology",
+  "rewritten": false,
+  "description": "Bloomberg News senior executive editor stacy-marie ishmael tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend how advances in artificial intelligence and quantum computing are fueling fears about…",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "Fortune",
+   "South China Morning Post"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security",
+   "ai",
+   "science"
+  ],
+  "score": 2.036736,
+  "first_seen": "2026-12-01T05:11:00Z",
+  "last_updated": "2026-12-05T13:31:41Z",
+  "peak_score": 2.036736,
+  "best_rank": 9,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
   "id": "f9db1fd17a205954ea095d0e532c48a2e015afca",
   "article_ids": [
    "f9db1fd17a205954ea095d0e532c48a2e015afca",
@@ -1275,42 +1437,398 @@
   "last_seen": "2026-12-05T01:39:40.819125Z"
  },
  {
-  "id": "266cb4246d934be71332f2fbc7a02d38e4a52aca",
+  "id": "8d4645dcb90461a96272328e54b814357ac96eef",
   "article_ids": [
-   "266cb4246d934be71332f2fbc7a02d38e4a52aca",
-   "0eb56a34d52596191bb2dc42c11e40d27364b246",
-   "d78a3913ffa9239a7992efa8db12492c3a7bcc7f",
-   "381b00d205a40087764b862a5d3a8ca67bd3b092",
-   "c8a3a40f41db1686b71c72715260f116606c046a",
-   "2bc70cf294caafcc3ed569ab66482b8fa7d27fdc"
+   "8d4645dcb90461a96272328e54b814357ac96eef",
+   "7bfc8ba2d7ae0d447321404e4218b7d61401ce10"
   ],
-  "lead_article_id": "266cb4246d934be71332f2fbc7a02d38e4a52aca",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRk5KZDdXZlVfMi1LSndtT1pleUhqRE1pZUJyM1p6VHBlYmZINTBmOWdocllMNGllVkI5RjNrSkhxeTZmeGc2dkM2dkwxVjRRN0RJOFhyWHZQV3U3ekE4Xy00YlRnQ3dabTUtZ1Z5N1dzeWcxMmFaa1RhckVQWWE2c3ZrNUk3dGVYeVE",
-  "source_name": "Fortune",
-  "first_reported_by": "Fortune",
-  "original_headline": "‘This isn’t over’: Cloudflare’s CEO says AI, not quantum computers, may be the real threat to the internet’s security",
-  "headline": "‘This isn’t over’: Cloudflare’s CEO says AI, not quantum computers, may be the real threat to the internet’s security",
+  "lead_article_id": "7bfc8ba2d7ae0d447321404e4218b7d61401ce10",
+  "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault",
+  "source_name": "Engadget",
+  "first_reported_by": "CNET",
+  "original_headline": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
+  "headline": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
   "rewritten": false,
-  "description": "",
+  "description": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
   "outlets": [
-   "Axios",
-   "CNBC",
-   "Fortune",
-   "South China Morning Post",
-   "The Register"
+   "Engadget",
+   "CNET"
   ],
-  "outlet_count": 5,
+  "outlet_count": 2,
   "topics": [
-   "security",
-   "ai",
    "business"
   ],
-  "score": 1.855468,
-  "first_seen": "2026-12-01T05:11:00Z",
-  "last_updated": "2026-12-05T08:00:13Z",
-  "peak_score": 1.855468,
-  "best_rank": 9,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
+  "score": 2.022937,
+  "first_seen": "2026-12-05T17:31:32Z",
+  "last_updated": "2026-12-05T17:31:58Z",
+  "peak_score": 2.022937,
+  "best_rank": 12,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "e1cb77e3e5dee42e3b380d959c28b8831fdd815f",
+  "article_ids": [
+   "faf9929ac0fc250f2e34aa19e640b778f3152519",
+   "bd7104b832e7ffe1ebbbb1607ad55f6fcef5f0a3",
+   "e1cb77e3e5dee42e3b380d959c28b8831fdd815f",
+   "f9fe27b8a16a3e99acb0d18a69abb73c72ba5759"
+  ],
+  "lead_article_id": "f9fe27b8a16a3e99acb0d18a69abb73c72ba5759",
+  "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use",
+  "source_name": "TechCrunch",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "8 more iPhone Duo apps that put its foldable screen to good use",
+  "headline": "8 more iPhone Duo apps that put its foldable screen to good use",
+  "rewritten": false,
+  "description": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+  "outlets": [
+   "TechCrunch",
+   "Fast Company",
+   "AppleInsider",
+   "DigiTimes"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.837623,
+  "first_seen": "2026-12-04T06:20:00Z",
+  "last_updated": "2026-12-05T15:18:36Z",
+  "peak_score": 1.837623,
+  "best_rank": 14,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "4a6563c48add6b3adf30730a72be8a78f78bb3f1",
+  "article_ids": [
+   "4a6563c48add6b3adf30730a72be8a78f78bb3f1",
+   "39b38ea9aaf2a7892cb00956528146f8949a7280"
+  ],
+  "lead_article_id": "4a6563c48add6b3adf30730a72be8a78f78bb3f1",
+  "url": "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
+  "headline": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
+  "rewritten": false,
+  "description": "Wholesome Games more than delivered with its latest showcase. We picked 10 of the best games you need to watch.",
+  "outlets": [
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.819953,
+  "first_seen": "2026-12-05T17:30:19Z",
+  "last_updated": "2026-12-05T17:35:00Z",
+  "peak_score": 1.819953,
+  "best_rank": 15,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "76d66459d9a2d1fdcbe39cf94ec11bb0250505af",
+  "article_ids": [
+   "76d66459d9a2d1fdcbe39cf94ec11bb0250505af",
+   "4b13a3e496309243a75273ac6fb29a191333cfcf",
+   "481c37ad7d9a220a436e47029a6ed3b4148c5eed"
+  ],
+  "lead_article_id": "76d66459d9a2d1fdcbe39cf94ec11bb0250505af",
+  "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+  "headline": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+  "rewritten": false,
+  "description": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+  "outlets": [
+   "Ars Technica",
+   "Wired",
+   "Digital Trends"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "social",
+   "science"
+  ],
+  "score": 1.778237,
+  "first_seen": "2026-12-04T12:00:00Z",
+  "last_updated": "2026-12-05T15:54:45Z",
+  "peak_score": 1.778237,
+  "best_rank": 16,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "f7243eabcc7248a2c4ad9b9bdff2899468b8df98",
+  "article_ids": [
+   "f7243eabcc7248a2c4ad9b9bdff2899468b8df98",
+   "f0e6b1ec073e80fc9aa11b7d808d11a8ef8765c6"
+  ],
+  "lead_article_id": "f7243eabcc7248a2c4ad9b9bdff2899468b8df98",
+  "url": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+  "headline": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+  "rewritten": false,
+  "description": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to DIGITIMES analyst Henry Chang.",
+  "outlets": [
+   "DigiTimes",
+   "Windows Central"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "business",
+   "microsoft"
+  ],
+  "score": 1.751814,
+  "first_seen": "2026-12-05T16:46:00Z",
+  "last_updated": "2026-12-05T17:00:00Z",
+  "peak_score": 1.751814,
+  "best_rank": 17,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "aa6d97bce24790aff12a7d9a66392c668645721c",
+  "article_ids": [
+   "aa6d97bce24790aff12a7d9a66392c668645721c",
+   "15700c820d0d6288e65b222d91b058bb93d0f8e1"
+  ],
+  "lead_article_id": "aa6d97bce24790aff12a7d9a66392c668645721c",
+  "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+  "headline": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+  "rewritten": false,
+  "description": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week.",
+  "outlets": [
+   "9to5Mac",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.725229,
+  "first_seen": "2026-12-05T14:00:12Z",
+  "last_updated": "2026-12-05T18:53:27Z",
+  "peak_score": 1.725229,
+  "best_rank": 18,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "477547e61531bd46777efddbeb57c70ad98ad507",
+  "article_ids": [
+   "477547e61531bd46777efddbeb57c70ad98ad507",
+   "5a2c1d667643774a2420d861a957cd645b45b9a2"
+  ],
+  "lead_article_id": "477547e61531bd46777efddbeb57c70ad98ad507",
+  "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+  "headline": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+  "rewritten": false,
+  "description": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+  "outlets": [
+   "Tom's Hardware",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "space",
+   "science"
+  ],
+  "score": 1.717343,
+  "first_seen": "2026-12-05T14:06:03Z",
+  "last_updated": "2026-12-05T19:00:00Z",
+  "peak_score": 1.717343,
+  "best_rank": 19,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "b8272cee4964846c06e057c7b92d678ea5f894b0",
+  "article_ids": [
+   "b8272cee4964846c06e057c7b92d678ea5f894b0",
+   "7aef692973583d00790dedf4b8823ee26db9b055"
+  ],
+  "lead_article_id": "b8272cee4964846c06e057c7b92d678ea5f894b0",
+  "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+  "headline": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+  "rewritten": false,
+  "description": "Offline modes will still be playable for those who own nWay's fighter.",
+  "outlets": [
+   "Kotaku",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.715651,
+  "first_seen": "2026-12-05T15:36:54Z",
+  "last_updated": "2026-12-05T17:23:06Z",
+  "peak_score": 1.715651,
+  "best_rank": 20,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "f3180e39e8c0ed5821da5ea503d2919c66949dd1",
+  "article_ids": [
+   "f3180e39e8c0ed5821da5ea503d2919c66949dd1",
+   "e5feae474a879f88f73663887f5f7e8ea10a0ca6"
+  ],
+  "lead_article_id": "f3180e39e8c0ed5821da5ea503d2919c66949dd1",
+  "url": "https://www.techradar.com/tech/china-proposes-limits-on-excessive-emotional-companionship-for-robots-government-says-humanoids-need-one-click-off-switch-for-intimate-interactions",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "China proposes limits on 'excessive emotional companionship' for robots",
+  "headline": "China proposes limits on 'excessive emotional companionship' for robots",
+  "rewritten": false,
+  "description": "China is proposing regulations that would make manufacturers ensure their robots don't get too friendly with their humans.",
+  "outlets": [
+   "TechRadar",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.672692,
+  "first_seen": "2026-12-05T15:00:00Z",
+  "last_updated": "2026-12-05T17:06:12Z",
+  "peak_score": 1.672692,
+  "best_rank": 21,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "fb67a0b34527d75ff9b6f308da658bfaed602894",
+  "article_ids": [
+   "fb67a0b34527d75ff9b6f308da658bfaed602894",
+   "ac63c9e765bdb536afb79185465d11e81aef7150"
+  ],
+  "lead_article_id": "ac63c9e765bdb536afb79185465d11e81aef7150",
+  "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch",
+  "source_name": "Engadget",
+  "first_reported_by": "Fast Company",
+  "original_headline": "The pros and cons of using a Fitbit instead of a full smartwatch",
+  "headline": "The pros and cons of using a Fitbit instead of a full smartwatch",
+  "rewritten": false,
+  "description": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+  "outlets": [
+   "Engadget",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.671549,
+  "first_seen": "2026-12-05T09:00:00Z",
+  "last_updated": "2026-12-05T18:00:00Z",
+  "peak_score": 1.671549,
+  "best_rank": 22,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "3565d828593a78afda275b5896e6ce44c0358e10",
+  "article_ids": [
+   "3565d828593a78afda275b5896e6ce44c0358e10",
+   "695a4739b28f9e4a1bd65b2bdecc737eb5bbaf76",
+   "1abd45f1f0b1b6931339a5bc551b9aaf9853db76"
+  ],
+  "lead_article_id": "695a4739b28f9e4a1bd65b2bdecc737eb5bbaf76",
+  "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast",
+  "source_name": "The Decoder",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+  "headline": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+  "rewritten": false,
+  "description": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve.",
+  "outlets": [
+   "The Decoder",
+   "The New Stack",
+   "Help Net Security"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "apple",
+   "open-source"
+  ],
+  "score": 1.661522,
+  "first_seen": "2026-12-04T09:17:04Z",
+  "last_updated": "2026-12-05T15:30:00Z",
+  "peak_score": 1.661522,
+  "best_rank": 23,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "5999ad3eaa00881174a1f3f750541f939e0cb5b1",
+  "article_ids": [
+   "5999ad3eaa00881174a1f3f750541f939e0cb5b1",
+   "8df93aee0f89797c68aa84d3ce1e7655860efcd9",
+   "f9ad4ad9df19744daa8971bd30fa24721fd50907"
+  ],
+  "lead_article_id": "5999ad3eaa00881174a1f3f750541f939e0cb5b1",
+  "url": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
+  "headline": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
+  "rewritten": false,
+  "description": "A senior US lawmaker told Nvidia CEO Jensen Huang that the company's push to sell H200 chips to China has given allies grounds to resist aligning their export controls with Washington's, as Congress seeks to bring…",
+  "outlets": [
+   "DigiTimes",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 1.622392,
+  "first_seen": "2026-12-05T15:27:33Z",
+  "last_updated": "2026-12-05T17:00:00Z",
+  "peak_score": 1.622392,
+  "best_rank": 24,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
+  "id": "6df6b2e6f01b1876032a07b7f14bee03369fe5d6",
+  "article_ids": [
+   "6df6b2e6f01b1876032a07b7f14bee03369fe5d6",
+   "b5f43a68dd8a0cad9eb10232111cea4e61af1387"
+  ],
+  "lead_article_id": "6df6b2e6f01b1876032a07b7f14bee03369fe5d6",
+  "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+  "headline": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+  "rewritten": false,
+  "description": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
+  "outlets": [
+   "Tom's Hardware",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "mobile"
+  ],
+  "score": 1.618774,
+  "first_seen": "2026-12-05T11:30:00Z",
+  "last_updated": "2026-12-05T17:53:58Z",
+  "peak_score": 1.618774,
+  "best_rank": 25,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "8dd2846f849e8043250c2900cde7564ffb98467b",
@@ -1371,6 +1889,36 @@
   "last_seen": "2026-12-05T10:27:02.603463Z"
  },
  {
+  "id": "363dde0aacfd7c077b4f3ec265d7441ee5260b2d",
+  "article_ids": [
+   "363dde0aacfd7c077b4f3ec265d7441ee5260b2d",
+   "9f3f0adfccfb4b53fd575ec7c1876b88a18a9f2e"
+  ],
+  "lead_article_id": "363dde0aacfd7c077b4f3ec265d7441ee5260b2d",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent",
+  "headline": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent",
+  "rewritten": false,
+  "description": "This essay was published in the China Future Tech newsletter, a free weekly look at the SCMP’s in-depth coverage of EVs, AI, semiconductors, aerospace, robotics and biomedicine. Sign up for free here!",
+  "outlets": [
+   "South China Morning Post",
+   "The Information"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "business"
+  ],
+  "score": 1.389322,
+  "first_seen": "2026-12-05T02:10:34Z",
+  "last_updated": "2026-12-05T16:01:33Z",
+  "peak_score": 1.389322,
+  "best_rank": 26,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
   "id": "f5e909dc88a5f57b19e7da2b32cafdd27c837a2b",
   "article_ids": [
    "f5e909dc88a5f57b19e7da2b32cafdd27c837a2b",
@@ -1401,6 +1949,35 @@
   "last_seen": "2026-12-05T10:27:02.603463Z"
  },
  {
+  "id": "cc8be51ea572c9aca866fdb8eeddcfce231ccdf2",
+  "article_ids": [
+   "cc8be51ea572c9aca866fdb8eeddcfce231ccdf2",
+   "a7ff31b4fa0d7bae56539f8c94879006cd0f5c22"
+  ],
+  "lead_article_id": "cc8be51ea572c9aca866fdb8eeddcfce231ccdf2",
+  "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Yo is back to remind us of a time when the internet was fun",
+  "headline": "Yo is back to remind us of a time when the internet was fun",
+  "rewritten": false,
+  "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+  "outlets": [
+   "TechCrunch",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 1.329033,
+  "first_seen": "2026-12-04T22:22:13Z",
+  "last_updated": "2026-12-05T18:53:10Z",
+  "peak_score": 1.329033,
+  "best_rank": 28,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
+ },
+ {
   "id": "c7e1380b71bd92c43b4b364ecd2e66cae235dca9",
   "article_ids": [
    "c7e1380b71bd92c43b4b364ecd2e66cae235dca9",
@@ -1428,6 +2005,37 @@
   "peak_score": 1.324012,
   "best_rank": 15,
   "last_seen": "2026-12-05T10:27:02.603463Z"
+ },
+ {
+  "id": "99bce3b8063abb841417f05c3dce8983f02c3560",
+  "article_ids": [
+   "99bce3b8063abb841417f05c3dce8983f02c3560",
+   "4ea851bda62b85dfbc5336188acaabc47e199b71",
+   "8878759e7c4c61329b7ff3a3af0ca54121ec2af3"
+  ],
+  "lead_article_id": "4ea851bda62b85dfbc5336188acaabc47e199b71",
+  "url": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
+  "headline": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
+  "rewritten": false,
+  "description": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
+  "outlets": [
+   "Tom's Hardware",
+   "Polygon",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.280792,
+  "first_seen": "2026-12-04T16:24:15Z",
+  "last_updated": "2026-12-05T15:53:48Z",
+  "peak_score": 1.280792,
+  "best_rank": 30,
+  "last_seen": "2026-12-05T19:10:46.225426Z"
  },
  {
   "id": "4ffe6035cc77ea3031744395454f584cb2936c18",
@@ -1541,294 +2149,6 @@
   "last_updated": "2026-12-05T10:00:24Z",
   "peak_score": 1.1941,
   "best_rank": 19,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "bf88e0541eb4c324a781078445de16934f841778",
-  "article_ids": [
-   "bf88e0541eb4c324a781078445de16934f841778"
-  ],
-  "lead_article_id": "bf88e0541eb4c324a781078445de16934f841778",
-  "url": "https://www.washingtonpost.com/technology/2026/12/05/trump-legal-theory-could-put-corporate-america-beyond-congresss-reach",
-  "source_name": "The Washington Post",
-  "first_reported_by": "The Washington Post",
-  "original_headline": "A Trump legal theory could put corporate America beyond Congress’s reach",
-  "headline": "A Trump legal theory could put corporate America beyond Congress’s reach",
-  "rewritten": false,
-  "description": "The Trump administration has argued that executive privilege could extend to private-sector advisers, potentially giving companies a weapon against congressional investigators.",
-  "outlets": [
-   "The Washington Post"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "policy"
-  ],
-  "score": 1.193641,
-  "first_seen": "2026-12-05T10:00:00Z",
-  "last_updated": "2026-12-05T10:00:00Z",
-  "peak_score": 1.193641,
-  "best_rank": 20,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "076efb34acb6e42b3382bf0b9eb0f292adf5a571",
-  "article_ids": [
-   "076efb34acb6e42b3382bf0b9eb0f292adf5a571"
-  ],
-  "lead_article_id": "076efb34acb6e42b3382bf0b9eb0f292adf5a571",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
-  "headline": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
-  "rewritten": false,
-  "description": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.178975,
-  "first_seen": "2026-12-05T08:45:26Z",
-  "last_updated": "2026-12-05T08:45:26Z",
-  "peak_score": 1.178975,
-  "best_rank": 21,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "958077005a71d1c676ba7747f699025fdfd961d4",
-  "article_ids": [
-   "958077005a71d1c676ba7747f699025fdfd961d4",
-   "39bdbcb844cfb85d0e2428d63c6ec29e726f5ae0",
-   "4ca14ee25dddf4a23ced146cc24630cf05a3ca69"
-  ],
-  "lead_article_id": "958077005a71d1c676ba7747f699025fdfd961d4",
-  "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "Apple Raises AppleCare+ Prices for Several Macs",
-  "headline": "Apple Raises AppleCare+ Prices for Several Macs",
-  "rewritten": false,
-  "description": "Apple this week adjusted the price of some of its AppleCare + for Mac plans, changing monthly, yearly, and fixed-term pricing options.",
-  "outlets": [
-   "9to5Mac",
-   "Digital Trends",
-   "MacRumors"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.158161,
-  "first_seen": "2026-12-04T21:48:28Z",
-  "last_updated": "2026-12-05T01:39:53Z",
-  "peak_score": 1.158161,
-  "best_rank": 22,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "e7bc1a6d404e2e91b494ac1a5c17b198e909a4b5",
-  "article_ids": [
-   "e7bc1a6d404e2e91b494ac1a5c17b198e909a4b5",
-   "039ad646545ebbdc69609e89e6df31e0fe2983dd",
-   "b84b2f2bf12b8ec5f982c62596653d23d1001732"
-  ],
-  "lead_article_id": "039ad646545ebbdc69609e89e6df31e0fe2983dd",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uMDVrSUFJRFhDUzh1QVV5aFJEamtMOU5EOWNGQmN2a0RyaGY1dU5IXzJONzZtdDlKeXljWXRHS0JyT3lIaW5TXzBNRkxOWnBwcEVrU0xtN01YVW11MU5tdVJFVjJXTnE4NkJrQjQwT3lDVHMwbGF3UTJaNWo",
-  "source_name": "Fortune",
-  "first_reported_by": "Decrypt",
-  "original_headline": "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin",
-  "headline": "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Fortune",
-   "South China Morning Post",
-   "Decrypt"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "security",
-   "business",
-   "crypto"
-  ],
-  "score": 1.151337,
-  "first_seen": "2026-12-03T21:16:02Z",
-  "last_updated": "2026-12-05T06:00:13Z",
-  "peak_score": 1.151337,
-  "best_rank": 23,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "a67d3f3af19eb19d766f8059d4bf6b893bda79a2",
-  "article_ids": [
-   "a67d3f3af19eb19d766f8059d4bf6b893bda79a2"
-  ],
-  "lead_article_id": "a67d3f3af19eb19d766f8059d4bf6b893bda79a2",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-  "headline": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-  "rewritten": false,
-  "description": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite…",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.091654,
-  "first_seen": "2026-12-05T07:25:30Z",
-  "last_updated": "2026-12-05T07:25:30Z",
-  "peak_score": 1.091654,
-  "best_rank": 25,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "a2c3dadb72db8e36fccf27c826da285f2b3e137c",
-  "article_ids": [
-   "a2c3dadb72db8e36fccf27c826da285f2b3e137c",
-   "1af38bf15291fef0f02c424fc13e3d7544cfcf61"
-  ],
-  "lead_article_id": "a2c3dadb72db8e36fccf27c826da285f2b3e137c",
-  "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-  "headline": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-  "rewritten": false,
-  "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
-  "outlets": [
-   "Ars Technica",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 1.082801,
-  "first_seen": "2026-12-04T22:52:03Z",
-  "last_updated": "2026-12-05T03:30:00Z",
-  "peak_score": 1.082801,
-  "best_rank": 26,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "3eaf57e880257dcf85eadad5f82d99437b0ebb08",
-  "article_ids": [
-   "3eaf57e880257dcf85eadad5f82d99437b0ebb08"
-  ],
-  "lead_article_id": "3eaf57e880257dcf85eadad5f82d99437b0ebb08",
-  "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "MPs probe the price of Britain's AI infrastructure ambitions",
-  "headline": "MPs probe the price of Britain's AI infrastructure ambitions",
-  "rewritten": false,
-  "description": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.08239,
-  "first_seen": "2026-12-05T09:24:00Z",
-  "last_updated": "2026-12-05T09:24:00Z",
-  "peak_score": 1.08239,
-  "best_rank": 27,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "29f934f37c21b8629ff83d120fe26ee1671e34ab",
-  "article_ids": [
-   "29f934f37c21b8629ff83d120fe26ee1671e34ab",
-   "b75540e1ccf4cfe61dd80dd72f5c57941a2c2815",
-   "575b9c8621ce90d1b79b2e9c8b76e0ae8d0f4f88",
-   "1a54aea29b07efefbb957d27386a0ffd37a5f453"
-  ],
-  "lead_article_id": "29f934f37c21b8629ff83d120fe26ee1671e34ab",
-  "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "Inference startup Baseten raises $3B at $30B valuation",
-  "headline": "Inference startup Baseten raises $3B at $30B valuation",
-  "rewritten": false,
-  "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-  "outlets": [
-   "TechCrunch",
-   "DatacenterDynamics",
-   "SiliconANGLE"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "business",
-   "ai",
-   "cloud"
-  ],
-  "score": 1.07893,
-  "first_seen": "2026-12-03T23:49:46Z",
-  "last_updated": "2026-12-05T06:00:38Z",
-  "peak_score": 1.07893,
-  "best_rank": 28,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "346c36d1318888d93cfcb520f22e7260395f41ef",
-  "article_ids": [
-   "346c36d1318888d93cfcb520f22e7260395f41ef"
-  ],
-  "lead_article_id": "346c36d1318888d93cfcb520f22e7260395f41ef",
-  "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko",
-  "source_name": "BBC News",
-  "first_reported_by": "BBC News",
-  "original_headline": "Meet the face behind a viral AI chatbot",
-  "headline": "Meet the face behind a viral AI chatbot",
-  "rewritten": false,
-  "description": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-  "outlets": [
-   "BBC News"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.051755,
-  "first_seen": "2026-12-05T07:48:33Z",
-  "last_updated": "2026-12-05T07:48:33Z",
-  "peak_score": 1.051755,
-  "best_rank": 29,
-  "last_seen": "2026-12-05T10:27:02.603463Z"
- },
- {
-  "id": "e1cb77e3e5dee42e3b380d959c28b8831fdd815f",
-  "article_ids": [
-   "e1cb77e3e5dee42e3b380d959c28b8831fdd815f"
-  ],
-  "lead_article_id": "e1cb77e3e5dee42e3b380d959c28b8831fdd815f",
-  "url": "https://www.fastcompany.com/91644897/how-to-find-apple-iphone-duo-christmas-verizon-att-t-mobile-best-buy-walmart-ebay",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "How to find an iPhone Duo for Christmas",
-  "headline": "How to find an iPhone Duo for Christmas",
-  "rewritten": false,
-  "description": "Without a doubt, Apple’s iPhone Duo is sure to be the hottest tech gift for Christmas this year. But Apple’s first foldable sold out nearly instantly when preorders began in October, and shipping times stretched into…",
-  "outlets": [
-   "Fast Company"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 1.047481,
-  "first_seen": "2026-12-05T10:00:00Z",
-  "last_updated": "2026-12-05T10:00:00Z",
-  "peak_score": 1.047481,
-  "best_rank": 30,
   "last_seen": "2026-12-05T10:27:02.603463Z"
  }
 ]
