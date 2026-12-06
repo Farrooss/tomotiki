@@ -17,4 +17,5 @@ threshold: 0.74
 rewrite: true
 # The "Runs on tomopress" footer link points at the template repo, which is private until v0.1.
 credit: false
-# base_url: https://tomotiki.com/   (when the domain is live; or the TOMOPRESS_BASE_URL variable)
+# Custom domain (bought 2026-12-07 at Cloudflare; DNS: CNAME tech -> farrooss.github.io, DNS only)
+base_url: https://tech.tomotiki.app/
