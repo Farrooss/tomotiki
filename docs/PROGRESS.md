@@ -23,8 +23,12 @@ it is what the next Claude session starts from.
 4. Tune clustering on a few days of real data; consider entity-based saga merging (known issue 2).
 5. Bump GitHub Actions that target deprecated Node 20 (cache@v4, configure-pages@v5,
    setup-uv@v6, deploy-pages@v4) when newer majors exist.
-6. Domain tomotiki.com: buy, add `static/CNAME`, point DNS at GitHub Pages, set repo
-   variable `TOMOTIKI_BASE_URL`.
+6. ✅ **Custom domain live 2026-12-07: https://tech.tomotiki.app/** (tomotiki.com is held by a gambling-spam
+   network, not for sale). tomotiki.app registered at Cloudflare (owner's account, auto-renew, expires 2027-12-06).
+   DNS: `CNAME tech -> farrooss.github.io`, **DNS only** (grey cloud; GitHub must see it to renew the cert).
+   Pages custom domain set via API, HTTPS enforced, cert approved; farrooss.github.io/tomotiki/ 301s to it.
+   `base_url` set in config/site.yml. Open: apex tomotiki.app → tech.tomotiki.app redirect (Cloudflare
+   Redirect Rule, owner doing it), and verifying tomotiki.app at github.com/settings/pages (owner).
 7. **Blogs section (owner request 2026-12-03):** a small "From the bloggers" section with recent
    posts from well-known tech writers (e.g. Daring Fireball/John Gruber, Stratechery/Ben Thompson,
    Simon Willison, Benedict Evans, Platformer/Casey Newton, One Useful Thing/Ethan Mollick,
