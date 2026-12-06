@@ -1,6 +1,20 @@
 {% extends "base.html" %}
 {% block main %}
 <section class="empty">
+  {#- The site's logo, big, over a frowny face whose eyes are the two accent colours. -#}
+  <div class="nf-mark" aria-hidden="true">
+    <span class="word logo nf-logo">{% if logo_html %}{{ logo_html }}{% else %}{{ site.name }}<span class="dot"></span>{% endif %}</span>
+    <svg class="nf-face" viewBox="0 0 120 120" width="120" height="120">
+      <circle class="nf-head" cx="60" cy="60" r="54"/>
+      <path class="nf-brow" d="M30 38 L48 31"/>
+      <path class="nf-brow" d="M90 38 L72 31"/>
+      <g class="nf-eyes">
+        <circle class="nf-eye-l" cx="42" cy="50" r="7"/>
+        <circle class="nf-eye-r" cx="78" cy="50" r="7"/>
+      </g>
+      <path class="nf-mouth" d="M38 90 Q60 70 82 90"/>
+    </svg>
+  </div>
   <h1>{{ L.not_found_title }}</h1>
   <p>{{ L.not_found_body }}</p>
   <p><a class="home-link" href="{{ root }}">{{ L.back_home }}</a></p>

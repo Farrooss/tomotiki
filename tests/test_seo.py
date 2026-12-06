@@ -73,6 +73,7 @@ def test_404_page(tmp_path):
     html = (_build(tmp_path) / "404.html").read_text()
     assert '<meta name="robots" content="noindex">' in html and 'rel="canonical"' not in html
     assert "Page not found" in html and f'href="{BASE}"' in html and f'href="{BASE}latest/"' in html
+    assert 'class="nf-face"' in html and 'class="word logo nf-logo"' in html
 
 
 def test_404_translated(tmp_path, monkeypatch):

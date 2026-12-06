@@ -425,3 +425,15 @@ h1,h2,.ev a{overflow-wrap:break-word}
 .days .d:hover{color:var(--hot)}
 .days .h{color:var(--soft);font:15px/1.45 var(--serif)}
 @media (max-width:760px){ .days li{grid-template-columns:1fr} }
+
+/* 404 page: big logo over a frowny face (eyes = the two accent colours, a slow blink) */
+.nf-mark{display:flex;flex-direction:column;align-items:center;gap:22px;margin-bottom:6px}
+.word.logo.nf-logo{font-size:72px;white-space:normal}
+.nf-face{width:120px;height:120px;overflow:visible}
+.nf-head{fill:var(--tint);stroke:var(--rule);stroke-width:2}
+.nf-brow,.nf-mouth{fill:none;stroke:var(--paper);stroke-width:5;stroke-linecap:round}
+.nf-eye-l{fill:var(--hot)} .nf-eye-r{fill:var(--hot2)}
+.nf-eyes{transform-box:fill-box;transform-origin:center;animation:nf-blink 5s ease-in-out infinite}
+@keyframes nf-blink{0%,90%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@media (max-width:720px){.word.logo.nf-logo{font-size:52px}.nf-face{width:96px;height:96px}}
+@media (prefers-reduced-motion:reduce){.nf-eyes{animation:none}}
