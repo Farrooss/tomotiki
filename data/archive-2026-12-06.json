@@ -1,15 +1,19 @@
 [
  {
-  "id": "849c97984f52cf5f581b74b26d6f569619bea244",
+  "id": "d517f7376b406b378dceabad957d35a6882bac7f",
   "article_ids": [
-   "8b0143c36c920daf051e52512ed53a84a974cdc8",
+   "d517f7376b406b378dceabad957d35a6882bac7f",
+   "9ec6c79df9c55ad0b4b9d909abf2e63f12c552ce",
    "3ef59167fc5aad597c1a55147221fb899eda5777",
-   "2838219ebca6688a2bae19cf330a709212ca5300",
-   "849c97984f52cf5f581b74b26d6f569619bea244",
+   "c8f2731201b139b3712f30e052b1cb15d452273d",
+   "9a83870b861dbdf9c79661d68eae4fd6582102f6",
    "d1405b67d2f17d5b86b6bce315674d354d2ff43e",
+   "27d5cb337d6152c23335bc8b0df11de45239dff5",
+   "c1039d6adca587a299208908021c032dbf687072",
    "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
    "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
    "7755d50a484a7cd34d1908ca6bc7455b26e2ad59",
+   "50afcaf81d82fd0a708a85f16fda73aaafd2d354",
    "9ed20d42d186332fc9a0aa9597b50361371ad456",
    "9c364be1ba44dcc3969d59d08c63d1b56713f3bd",
    "ed84570214287f93587e948ca0d4b5c5843e88e0",
@@ -26,7 +30,7 @@
   "lead_article_id": "7755d50a484a7cd34d1908ca6bc7455b26e2ad59",
   "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
   "source_name": "Bloomberg",
-  "first_reported_by": "PC Gamer",
+  "first_reported_by": "The Next Web",
   "original_headline": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
   "headline": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
   "rewritten": false,
@@ -38,24 +42,24 @@
    "The Wall Street Journal",
    "BBC News",
    "The Guardian",
-   "Fortune",
    "TechCrunch",
    "The Information",
    "The Verge",
    "BleepingComputer",
-   "Anthropic"
+   "Anthropic",
+   "OpenAI"
   ],
-  "outlet_count": 19,
+  "outlet_count": 21,
   "topics": [
    "ai",
    "security"
   ],
-  "score": 12.017504,
+  "score": 3.300798,
   "first_seen": "2026-12-01T05:11:00Z",
   "last_updated": "2026-12-05T21:31:28Z",
   "peak_score": 12.017504,
   "best_rank": 1,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "1dd18e1c230e5325279c0ac9beb4954ec266ca2c",
@@ -92,12 +96,12 @@
    "google",
    "ai"
   ],
-  "score": 3.827168,
+  "score": 1.038066,
   "first_seen": "2026-12-04T21:34:18Z",
   "last_updated": "2026-12-05T21:07:17Z",
   "peak_score": 3.827168,
   "best_rank": 2,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "8fe2b7c1ffd0a37198c976de664a42ea68ae03d6",
@@ -147,12 +151,12 @@
    "chips",
    "business"
   ],
-  "score": 3.621501,
+  "score": 1.00392,
   "first_seen": "2026-12-04T15:48:24Z",
   "last_updated": "2026-12-05T21:18:36Z",
   "peak_score": 3.621501,
   "best_rank": 3,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "076efb34acb6e42b3382bf0b9eb0f292adf5a571",
@@ -226,6 +230,38 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "81786aa1e7ae8a33db7aaae6242a186d0c9f6a3c",
+  "article_ids": [
+   "81786aa1e7ae8a33db7aaae6242a186d0c9f6a3c",
+   "db0134d3d13800d845d6944092e4203481a3ff7a",
+   "9831b2eedd42232f64aeed3b8895df39adc3d5f0"
+  ],
+  "lead_article_id": "81786aa1e7ae8a33db7aaae6242a186d0c9f6a3c",
+  "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Mathematicians must emerge from the stages of AI grief",
+  "headline": "Mathematicians must emerge from the stages of AI grief",
+  "rewritten": false,
+  "description": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
+  "outlets": [
+   "Financial Times",
+   "Digital Trends",
+   "The Decoder"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 2.806648,
+  "first_seen": "2026-12-06T05:00:06Z",
+  "last_updated": "2026-12-06T09:57:43Z",
+  "peak_score": 2.806648,
+  "best_rank": 2,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
   "id": "477547e61531bd46777efddbeb57c70ad98ad507",
   "article_ids": [
    "477547e61531bd46777efddbeb57c70ad98ad507",
@@ -256,6 +292,41 @@
   "peak_score": 2.039682,
   "best_rank": 6,
   "last_seen": "2026-12-06T01:34:47.163854Z"
+ },
+ {
+  "id": "5d50cf55b9fc5ea084ac91d557e28d9f21bb991c",
+  "article_ids": [
+   "5d50cf55b9fc5ea084ac91d557e28d9f21bb991c",
+   "df8c1a7eda259ead84492397e044293317926535",
+   "1531a4cd5cd2d9592bb74c06c5d368c68ef18aa7",
+   "85ee51bfd4b44615e92ef5b9a870a970d17a0316",
+   "4804d9bbb0c3a13eedc5da84a316de321fd95c5b"
+  ],
+  "lead_article_id": "5d50cf55b9fc5ea084ac91d557e28d9f21bb991c",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4WGlYcWtHTUJYelBtRjhsWVVjZEZwNHZxUjhQNS0zQVA5eF9KaTNpU1I2eUtjaHNBcHBWVUhXYXU2TElLWWpkblotNnVsUDdxZlRXZGxJY1I5eUhVMmE5TEVkT2ZNZS1mZWVtTF96czZqdHZjejEtbGJpbFQ5UQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Nvidia Should Not Be Too Big to Fail",
+  "headline": "Nvidia Should Not Be Too Big to Fail",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Financial Times",
+   "The Wall Street Journal",
+   "The Washington Post",
+   "Business Insider",
+   "Politico"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips"
+  ],
+  "score": 2.027784,
+  "first_seen": "2026-12-05T02:00:00Z",
+  "last_updated": "2026-12-06T05:00:06Z",
+  "peak_score": 2.027784,
+  "best_rank": 3,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "83def2ce5b8864e2eed06b61763fdae548bceec3",
@@ -438,25 +509,12 @@
  {
   "id": "1011bb35b005462828006b18026a7a78370f4d4c",
   "article_ids": [
-   "a0db19ea9685b82466995114e2c0586f92ddcba2",
-   "2aa6ef13f8832c15e4204c92b1e7d97685306d5f",
-   "b2546c2e8f39a62aabc50d614c263eadcdf47aed",
-   "9617ba9e2e2242025d6bcfa52f08d0d86fb9f259",
-   "0b346d8ab67ecaee2d4e6824a3286600b717d419",
-   "3a2206d467b8498a5613850b2ea22127ee5b0a39",
-   "015f7e01742be93496779347ff220d9c2cfa018f",
-   "f6a0cc166effb1a5cb140d7663e34792ca484981",
-   "1b3e322726c4bc12390447d5679af7bd9b2b4d53",
-   "689746cd5a84e577d869da3a10509e1ee2f84b72",
-   "37b4922ee370c36d739792e36df83477e96668cb",
-   "b8cf1332affe5f4d07a035df2ee1127887401215",
-   "4e03d7c8ebea7e89e7d2b157255ce2660fb39dc8",
-   "7a60c726d017902f7a175eb00f2ba8f64f8c8059",
    "0bb5e1417a12457a5cd749d58074af2b329be4d1",
    "16a3fd395f1e02ab45138667880e14dc60e3c39e",
    "2fd249601452680e849632b24fa50bb51d6ace32",
    "b832c894f1400a2930a3d4286052ff5ca1688279",
    "d4bd73fb28656c461e3fc982fc1265f2e4433ef2",
+   "689746cd5a84e577d869da3a10509e1ee2f84b72",
    "c4adfe1206cfd9c551284c885aec5de8ea35d8e2",
    "16be707787b9f9a2d223f32b9c23f1be82763a31",
    "824c17669a42d48873bde418428e24a9227a4a19",
@@ -470,23 +528,36 @@
    "ad6780d841e2a65b6e0d0602e14c1b9acd871968",
    "4e02ed2490cfa889c35ed9c4dedbbffaf18338b5",
    "7bbc7bca5d173b6556c1195f8ae4758dc34a7595",
+   "5f608a09d0fea4d9c0c1ed6ba480f639586886da",
    "645cc5938de5e2318c0e72312f977ee5b56916f9",
    "cb0c9ce795b127de94da08e72e7d08b07802122f",
    "2c3d9d57f40d1b49daae79560f78bac6272c2887",
    "d1922a78b178ec3704c95a6be92266f0d8ced0cf",
    "a8bf0a56c5eccfca9f8c2d90696c8bc9c775e48a",
    "fe8f1a0d2989275b1a452436faf70a1c0e9e41b4",
+   "a0db19ea9685b82466995114e2c0586f92ddcba2",
    "658e42c57496e4a688ddcd7d69a80cfea34045dc",
-   "e4d49192f8a28f1035d9c0df5e9308422063073b"
+   "7a60c726d017902f7a175eb00f2ba8f64f8c8059",
+   "e4d49192f8a28f1035d9c0df5e9308422063073b",
+   "02c6c4826afc7265b7c8f19098f2cc59d40a7117",
+   "cbc219fef8e876b9f1749af84b1f656b99087ef2",
+   "d62d9dbe579be4b20ce0fcd3282a365e5e49889e",
+   "df7ec576ff8757886d2804fa76150a4b1ea70f22",
+   "8a2186c41d38d852f833617d34422b01dbd6dea0",
+   "feb1d1deaad6f9a5162acd89bafde36472f40f15",
+   "e0cba4f0f0c6d28bfb876e3f9f341e43e455feb3",
+   "8b4d2f15222ee673c73b8df9e0d3ab810b5b27ec",
+   "1011bb35b005462828006b18026a7a78370f4d4c",
+   "3f586b0e65d97f538e6b47c068617bf1326cff58"
   ],
-  "lead_article_id": "3a2206d467b8498a5613850b2ea22127ee5b0a39",
-  "url": "https://www.ft.com/content/fb9bc002-1ad3-447d-9eea-9693820178b0",
+  "lead_article_id": "b832c894f1400a2930a3d4286052ff5ca1688279",
+  "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46",
   "source_name": "Financial Times",
-  "first_reported_by": "CNBC",
-  "original_headline": "US senators eviscerate Jensen Huang over AI chip smuggling",
-  "headline": "US senators eviscerate Jensen Huang over AI chip smuggling",
+  "first_reported_by": "Engadget",
+  "original_headline": "The humbling of Jensen Huang",
+  "headline": "The humbling of Jensen Huang",
   "rewritten": false,
-  "description": "Nvidia’s CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+  "description": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
   "outlets": [
    "Bloomberg",
    "Financial Times",
@@ -501,17 +572,17 @@
    "Engadget",
    "Politico"
   ],
-  "outlet_count": 23,
+  "outlet_count": 22,
   "topics": [
    "chips",
    "policy"
   ],
-  "score": 1.660601,
+  "score": 1.326304,
   "first_seen": "2026-11-30T22:00:17Z",
-  "last_updated": "2026-12-05T13:52:30Z",
+  "last_updated": "2026-12-05T21:00:00Z",
   "peak_score": 1.660601,
-  "best_rank": 12,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "best_rank": 4,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "935b818982db1d3348600ef56ad2b82415430edc",
@@ -654,6 +725,87 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "ad69e83854c1f8a3557421fb712946525c232a20",
+  "article_ids": [
+   "ad69e83854c1f8a3557421fb712946525c232a20"
+  ],
+  "lead_article_id": "ad69e83854c1f8a3557421fb712946525c232a20",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+  "headline": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 1.284189,
+  "first_seen": "2026-12-06T09:55:29Z",
+  "last_updated": "2026-12-06T09:55:29Z",
+  "peak_score": 1.284189,
+  "best_rank": 5,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "b050c5f06b1e88190474ac5fafc132d2460a4182",
+  "article_ids": [
+   "b050c5f06b1e88190474ac5fafc132d2460a4182",
+   "2a44d06048e91164d9ae3e971d7dba1ba82babd5"
+  ],
+  "lead_article_id": "b050c5f06b1e88190474ac5fafc132d2460a4182",
+  "url": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "The improbable maths of Elon Musk’s mega-merger",
+  "headline": "The improbable maths of Elon Musk’s mega-merger",
+  "rewritten": false,
+  "description": "The directors hammering out a deal between Tesla and SpaceX have to please two sets of shareholders",
+  "outlets": [
+   "Financial Times",
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 1.274839,
+  "first_seen": "2026-12-05T05:00:05Z",
+  "last_updated": "2026-12-06T06:09:39Z",
+  "peak_score": 1.274839,
+  "best_rank": 6,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "75a016122ea5a123d019bcad4be67b523d2d5c24",
+  "article_ids": [
+   "75a016122ea5a123d019bcad4be67b523d2d5c24"
+  ],
+  "lead_article_id": "75a016122ea5a123d019bcad4be67b523d2d5c24",
+  "url": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
+  "headline": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
+  "rewritten": false,
+  "description": "What this running machine lacks in entertainment and touchscreens, it makes up for in power • The best treadmills for your home JTX has long offered reasonably priced home fitness equipment that combines features from…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.216389,
+  "first_seen": "2026-12-06T10:00:52Z",
+  "last_updated": "2026-12-06T10:00:52Z",
+  "peak_score": 1.216389,
+  "best_rank": 7,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
   "id": "2902711742928e0794d1ae35ed6ded459229b82d",
   "article_ids": [
    "f7dc60d375ea287ebb0374f429b5d169167f845f",
@@ -696,13 +848,44 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "4ec0f50f1970d0edba8ac4985b4ef7a84af72abc",
+  "article_ids": [
+   "4ec0f50f1970d0edba8ac4985b4ef7a84af72abc",
+   "220fd891c23863395b20cf754c89c8ed44d5adf5"
+  ],
+  "lead_article_id": "4ec0f50f1970d0edba8ac4985b4ef7a84af72abc",
+  "url": "https://www.servethehome.com/intel-arc-pro-b65-super",
+  "source_name": "ServeTheHome",
+  "first_reported_by": "ServeTheHome",
+  "original_headline": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
+  "headline": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
+  "rewritten": false,
+  "description": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market",
+  "outlets": [
+   "Digital Trends",
+   "ServeTheHome"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "ai"
+  ],
+  "score": 1.205839,
+  "first_seen": "2026-12-05T18:00:01Z",
+  "last_updated": "2026-12-06T06:32:00Z",
+  "peak_score": 1.205839,
+  "best_rank": 8,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
   "id": "5999ad3eaa00881174a1f3f750541f939e0cb5b1",
   "article_ids": [
    "a67d3f3af19eb19d766f8059d4bf6b893bda79a2",
    "5999ad3eaa00881174a1f3f750541f939e0cb5b1",
    "990e57138878453fa936c0f86ad5dc91c5762fd7",
    "8df93aee0f89797c68aa84d3ce1e7655860efcd9",
-   "f9ad4ad9df19744daa8971bd30fa24721fd50907"
+   "f9ad4ad9df19744daa8971bd30fa24721fd50907",
+   "a42e0688d5e381960d5310459937ebb6ec9c3d6b"
   ],
   "lead_article_id": "a67d3f3af19eb19d766f8059d4bf6b893bda79a2",
   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
@@ -721,12 +904,12 @@
   "topics": [
    "chips"
   ],
-  "score": 1.170401,
+  "score": 0.900357,
   "first_seen": "2026-12-05T07:25:30Z",
-  "last_updated": "2026-12-05T17:00:00Z",
+  "last_updated": "2026-12-06T03:34:00Z",
   "peak_score": 1.170401,
   "best_rank": 18,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "60e8cb1e11f104cc24e7e4a311f08a152929266d",
@@ -780,6 +963,60 @@
   "peak_score": 1.144804,
   "best_rank": 20,
   "last_seen": "2026-12-06T01:34:47.163854Z"
+ },
+ {
+  "id": "3eda83dbdb1ad4fdb190573cf56d8b52d4cfacd6",
+  "article_ids": [
+   "3eda83dbdb1ad4fdb190573cf56d8b52d4cfacd6",
+   "2fba1c892806e00029d77f3ef58968ad1f8298c9"
+  ],
+  "lead_article_id": "3eda83dbdb1ad4fdb190573cf56d8b52d4cfacd6",
+  "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+  "headline": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+  "rewritten": false,
+  "description": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+  "outlets": [
+   "404 Media",
+   "Wired"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "science"
+  ],
+  "score": 1.14179,
+  "first_seen": "2026-12-05T11:00:00Z",
+  "last_updated": "2026-12-06T04:41:24Z",
+  "peak_score": 1.14179,
+  "best_rank": 9,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "fb96c07250317848a8c11bfbbc527cd020ed2d4a",
+  "article_ids": [
+   "fb96c07250317848a8c11bfbbc527cd020ed2d4a"
+  ],
+  "lead_article_id": "fb96c07250317848a8c11bfbbc527cd020ed2d4a",
+  "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+  "headline": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+  "rewritten": false,
+  "description": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.140964,
+  "first_seen": "2026-12-06T10:00:00Z",
+  "last_updated": "2026-12-06T10:00:00Z",
+  "peak_score": 1.140964,
+  "best_rank": 10,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "36b64b12a8e5bb79989bbd15ff6d5bbc51624a87",
@@ -837,6 +1074,35 @@
   "peak_score": 1.112214,
   "best_rank": 22,
   "last_seen": "2026-12-06T01:34:47.163854Z"
+ },
+ {
+  "id": "920dbf71c3d0337dcfa28d4cc9a2741b2b31c0d0",
+  "article_ids": [
+   "920dbf71c3d0337dcfa28d4cc9a2741b2b31c0d0",
+   "faf7f866426d4f380c732fbb823d2f690b8790c9"
+  ],
+  "lead_article_id": "faf7f866426d4f380c732fbb823d2f690b8790c9",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Nextgov/FCW",
+  "original_headline": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+  "headline": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+  "rewritten": false,
+  "description": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
+  "outlets": [
+   "Bloomberg",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.106616,
+  "first_seen": "2026-12-04T19:27:00Z",
+  "last_updated": "2026-12-06T05:35:14Z",
+  "peak_score": 1.106616,
+  "best_rank": 11,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
   "id": "aa6d97bce24790aff12a7d9a66392c668645721c",
@@ -923,6 +1189,33 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "1ed78d5e817fc0cd3c3c21fc746206943ce8bb9b",
+  "article_ids": [
+   "1ed78d5e817fc0cd3c3c21fc746206943ce8bb9b"
+  ],
+  "lead_article_id": "1ed78d5e817fc0cd3c3c21fc746206943ce8bb9b",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+  "headline": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+  "rewritten": false,
+  "description": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered…",
+  "outlets": [
+   "South China Morning Post"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.077099,
+  "first_seen": "2026-12-06T09:00:10Z",
+  "last_updated": "2026-12-06T09:00:10Z",
+  "peak_score": 1.077099,
+  "best_rank": 12,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
   "id": "0f00f0116c3b57a13d07997628ae057cba0d30c4",
   "article_ids": [
    "0f00f0116c3b57a13d07997628ae057cba0d30c4"
@@ -1004,6 +1297,35 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "0b6bc5345a01b9c1971e315d2a533aa686b40cab",
+  "article_ids": [
+   "0b6bc5345a01b9c1971e315d2a533aa686b40cab",
+   "facc8ee5fa6d58ae2de1f48af9a80bfbd340f596"
+  ],
+  "lead_article_id": "0b6bc5345a01b9c1971e315d2a533aa686b40cab",
+  "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
+  "headline": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
+  "rewritten": false,
+  "description": "It's been another busy week in the KDE Plasma development world in working toward the official Plasma 6.9 desktop release in late February...",
+  "outlets": [
+   "Phoronix",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source"
+  ],
+  "score": 1.047898,
+  "first_seen": "2026-12-05T11:00:29Z",
+  "last_updated": "2026-12-06T05:56:44Z",
+  "peak_score": 1.047898,
+  "best_rank": 13,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
   "id": "dae30de5b4dd357cd77144d762d015725e90b835",
   "article_ids": [
    "dae30de5b4dd357cd77144d762d015725e90b835"
@@ -1057,5 +1379,378 @@
   "peak_score": 1.019905,
   "best_rank": 30,
   "last_seen": "2026-12-06T01:34:47.163854Z"
+ },
+ {
+  "id": "16b0e2cfdd356df7b1b2b4f2bb7b2c5aae03b43b",
+  "article_ids": [
+   "16b0e2cfdd356df7b1b2b4f2bb7b2c5aae03b43b"
+  ],
+  "lead_article_id": "16b0e2cfdd356df7b1b2b4f2bb7b2c5aae03b43b",
+  "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
+  "headline": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
+  "rewritten": false,
+  "description": "Bellroy's leather cases are among the best I've used, and they're ideal for the Pixel 11 series.",
+  "outlets": [
+   "Android Authority"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 0.992492,
+  "first_seen": "2026-12-06T10:00:22Z",
+  "last_updated": "2026-12-06T10:00:22Z",
+  "peak_score": 0.992492,
+  "best_rank": 16,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "34a22b454aee9abe2c6c92e3a0cbd03d74cd07bf",
+  "article_ids": [
+   "34a22b454aee9abe2c6c92e3a0cbd03d74cd07bf"
+  ],
+  "lead_article_id": "34a22b454aee9abe2c6c92e3a0cbd03d74cd07bf",
+  "url": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+  "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+  "rewritten": false,
+  "description": "Here is a collection of all 11 Calvin and Hobbes comics which ran on Christmas Day",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.992413,
+  "first_seen": "2026-12-06T10:00:17Z",
+  "last_updated": "2026-12-06T10:00:17Z",
+  "peak_score": 0.992413,
+  "best_rank": 17,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "9a8d269404468d87e67ecb19e471e0b51bf54f3b",
+  "article_ids": [
+   "9a8d269404468d87e67ecb19e471e0b51bf54f3b"
+  ],
+  "lead_article_id": "9a8d269404468d87e67ecb19e471e0b51bf54f3b",
+  "url": "https://www.techradar.com/entertainment/sport/how-to-watch-uk-championship-snooker-final-2026-trump-vs-wu-free",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
+  "headline": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
+  "rewritten": false,
+  "description": "All the ways to watch UK Championship snooker final 2026 for free, with Trump vs Wu set to decide the outcome of the Triple Crown event at the York Barbican.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "policy"
+  ],
+  "score": 0.992142,
+  "first_seen": "2026-12-06T10:00:00Z",
+  "last_updated": "2026-12-06T10:00:00Z",
+  "peak_score": 0.992142,
+  "best_rank": 18,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "a6b0562f6ace3781f8c6745671b2aabd59ac26dd",
+  "article_ids": [
+   "a6b0562f6ace3781f8c6745671b2aabd59ac26dd"
+  ],
+  "lead_article_id": "a6b0562f6ace3781f8c6745671b2aabd59ac26dd",
+  "url": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
+  "headline": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
+  "rewritten": false,
+  "description": "Businesses are demanding more control over their data and who can access it, but they're not willing to make the compromises.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.992142,
+  "first_seen": "2026-12-06T10:00:00Z",
+  "last_updated": "2026-12-06T10:00:00Z",
+  "peak_score": 0.992142,
+  "best_rank": 19,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4",
+  "article_ids": [
+   "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4"
+  ],
+  "lead_article_id": "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+  "headline": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+  "rewritten": false,
+  "description": "In a tiny village near Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "cloud"
+  ],
+  "score": 0.965386,
+  "first_seen": "2026-12-06T06:00:48Z",
+  "last_updated": "2026-12-06T06:00:48Z",
+  "peak_score": 0.965386,
+  "best_rank": 20,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "9221cf7a3dd8adfc4110a58a000719351e9d4a37",
+  "article_ids": [
+   "9221cf7a3dd8adfc4110a58a000719351e9d4a37"
+  ],
+  "lead_article_id": "9221cf7a3dd8adfc4110a58a000719351e9d4a37",
+  "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
+  "headline": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
+  "rewritten": false,
+  "description": "Here is something that might simplify your holiday shopping – Samsung UK is offering up to £350 cashback for select Galaxy devices. The money will go into your Samsung Wallet.",
+  "outlets": [
+   "GSMArena"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.941913,
+  "first_seen": "2026-12-06T09:06:02Z",
+  "last_updated": "2026-12-06T09:06:02Z",
+  "peak_score": 0.941913,
+  "best_rank": 21,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "78c4bb804a0c8d1fe86d5916ae128b196d2aaada",
+  "article_ids": [
+   "78c4bb804a0c8d1fe86d5916ae128b196d2aaada"
+  ],
+  "lead_article_id": "78c4bb804a0c8d1fe86d5916ae128b196d2aaada",
+  "url": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
+  "headline": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
+  "rewritten": false,
+  "description": "Here’s when the king of the monsters will arrive in your living room",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.936728,
+  "first_seen": "2026-12-06T09:00:18Z",
+  "last_updated": "2026-12-06T09:00:18Z",
+  "peak_score": 0.936728,
+  "best_rank": 22,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "a44e6971f4cc522bc75e6decea5a5cd973332341",
+  "article_ids": [
+   "a44e6971f4cc522bc75e6decea5a5cd973332341"
+  ],
+  "lead_article_id": "a44e6971f4cc522bc75e6decea5a5cd973332341",
+  "url": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+  "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+  "rewritten": false,
+  "description": "In Bill Watterson's comic strip Calvin and Hobbes, Calvin's arch-enemy was Rosalyn the babysitter. Here is her best quote ever.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.936728,
+  "first_seen": "2026-12-06T09:00:18Z",
+  "last_updated": "2026-12-06T09:00:18Z",
+  "peak_score": 0.936728,
+  "best_rank": 23,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "dd127c4b01a9c14fb144c397d53fffdba83d3e66",
+  "article_ids": [
+   "dd127c4b01a9c14fb144c397d53fffdba83d3e66"
+  ],
+  "lead_article_id": "dd127c4b01a9c14fb144c397d53fffdba83d3e66",
+  "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Baseus U2 Pro review: two 3K lenses and a motion-tracking spotlight so you don't miss a thing",
+  "headline": "Baseus U2 Pro review: two 3K lenses and a motion-tracking spotlight so you don't miss a thing",
+  "rewritten": false,
+  "description": "Boasting two 3K cameras, one with a fixed lens and one with motorized tracking, this is an affordable and versatile outdoor camera packed with innovative features.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.936458,
+  "first_seen": "2026-12-06T09:00:00Z",
+  "last_updated": "2026-12-06T09:00:00Z",
+  "peak_score": 0.936458,
+  "best_rank": 24,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+  "article_ids": [
+   "a14eb00927c8463bfad2bcb1ac8378e68cc10f85"
+  ],
+  "lead_article_id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+  "url": "https://appleinsider.com/articles/26/12/06/apple-watch-series-12-hits-299-save-100-on-gps-cellular-styles",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+  "headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+  "rewritten": false,
+  "description": "Amazon's Apple Watch Series 12 sale delivers prices as low as $299 today, with a $100 discount extending to multiple styles.",
+  "outlets": [
+   "AppleInsider"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 0.935917,
+  "first_seen": "2026-12-06T08:59:24Z",
+  "last_updated": "2026-12-06T08:59:24Z",
+  "peak_score": 0.935917,
+  "best_rank": 25,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "3143fbb39e40b6f412508a371c56c19218c97d2e",
+  "article_ids": [
+   "3143fbb39e40b6f412508a371c56c19218c97d2e"
+  ],
+  "lead_article_id": "3143fbb39e40b6f412508a371c56c19218c97d2e",
+  "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+  "headline": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+  "rewritten": false,
+  "description": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+  "outlets": [
+   "CNBC"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.905598,
+  "first_seen": "2026-12-06T06:00:01Z",
+  "last_updated": "2026-12-06T06:00:01Z",
+  "peak_score": 0.905598,
+  "best_rank": 26,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "e784cbd34a922fcb4020f0456df1f443ff19e27b",
+  "article_ids": [
+   "e784cbd34a922fcb4020f0456df1f443ff19e27b"
+  ],
+  "lead_article_id": "e784cbd34a922fcb4020f0456df1f443ff19e27b",
+  "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+  "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+  "rewritten": false,
+  "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+  "outlets": [
+   "CNBC"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 0.905598,
+  "first_seen": "2026-12-06T06:00:01Z",
+  "last_updated": "2026-12-06T06:00:01Z",
+  "peak_score": 0.905598,
+  "best_rank": 27,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "71b486721f43b639d240bf56bded58b7ba861641",
+  "article_ids": [
+   "71b486721f43b639d240bf56bded58b7ba861641"
+  ],
+  "lead_article_id": "71b486721f43b639d240bf56bded58b7ba861641",
+  "url": "https://www.pcworld.com/article/3304159/picked-up-a-new-pc-on-black-friday-give-it-windows-11-pro-for-just-10.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "Picked up a new PC on Black Friday? Give it Windows 11 Pro for just $10",
+  "headline": "Picked up a new PC on Black Friday? Give it Windows 11 Pro for just $10",
+  "rewritten": false,
+  "description": "TL;DR: Get BitLocker, Hyper-V, and Windows Sandbox with a lifetime Windows 11 Pro license , now $9.97 (reg. $199).",
+  "outlets": [
+   "PCWorld"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 0.884239,
+  "first_seen": "2026-12-06T08:00:24Z",
+  "last_updated": "2026-12-06T08:00:24Z",
+  "peak_score": 0.884239,
+  "best_rank": 29,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "c81aa2002fc37d374ce85da0bf6f2fe6ec2d7243",
+  "article_ids": [
+   "c81aa2002fc37d374ce85da0bf6f2fe6ec2d7243"
+  ],
+  "lead_article_id": "c81aa2002fc37d374ce85da0bf6f2fe6ec2d7243",
+  "url": "https://www.pcworld.com/article/3304994/for-25-you-can-get-a-vpn-antivirus-and-identity-protection-from-mcafee.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "For $25, you can get a VPN, antivirus, and identity protection from McAfee",
+  "headline": "For $25, you can get a VPN, antivirus, and identity protection from McAfee",
+  "rewritten": false,
+  "description": "TL;DR: McAfee Total Protection guards five devices with antivirus, a VPN, and identity tools, and two years are on sale for $24.97 (reg. $149.99).",
+  "outlets": [
+   "PCWorld"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.883898,
+  "first_seen": "2026-12-06T08:00:00Z",
+  "last_updated": "2026-12-06T08:00:00Z",
+  "peak_score": 0.883898,
+  "best_rank": 30,
+  "last_seen": "2026-12-06T10:08:16.742053Z"
  }
 ]
