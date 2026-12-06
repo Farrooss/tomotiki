@@ -27,8 +27,9 @@ it is what the next Claude session starts from.
    network, not for sale). tomotiki.app registered at Cloudflare (owner's account, auto-renew, expires 2027-12-06).
    DNS: `CNAME tech -> farrooss.github.io`, **DNS only** (grey cloud; GitHub must see it to renew the cert).
    Pages custom domain set via API, HTTPS enforced, cert approved; farrooss.github.io/tomotiki/ 301s to it.
-   `base_url` set in config/site.yml. Open: apex tomotiki.app → tech.tomotiki.app redirect (Cloudflare
-   Redirect Rule, owner doing it), and verifying tomotiki.app at github.com/settings/pages (owner).
+   `base_url` set in config/site.yml. Apex tomotiki.app → tech.tomotiki.app: proxied `A @ 192.0.2.1` placeholder + Cloudflare
+   Single Redirect "tomotiki.app to tech" (`https://tomotiki.app/*` → `https://tech.tomotiki.app/${1}`, 301,
+   query kept) — verified. Open: owner verifies tomotiki.app at github.com/settings/pages (TXT record).
 7. **Blogs section (owner request 2026-12-03):** a small "From the bloggers" section with recent
    posts from well-known tech writers (e.g. Daring Fireball/John Gruber, Stratechery/Ben Thompson,
    Simon Willison, Benedict Evans, Platformer/Casey Newton, One Useful Thing/Ethan Mollick,
