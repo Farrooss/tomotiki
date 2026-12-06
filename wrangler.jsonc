@@ -1,0 +1,11 @@
+// Cloudflare Workers static-assets config for tomotiki. The site is built into site/ by
+// `uv run tomopress run` (CI: .github/workflows/update.yml) and uploaded with `wrangler deploy`.
+{
+  "name": "tomotiki",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "site",
+    "not_found_handling": "404-page"
+  }
+}
