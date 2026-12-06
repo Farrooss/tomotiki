@@ -230,43 +230,260 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
-  "id": "81786aa1e7ae8a33db7aaae6242a186d0c9f6a3c",
+  "id": "ac261975db694c7399e9f861d09a06c0369fe3dd",
   "article_ids": [
-   "81786aa1e7ae8a33db7aaae6242a186d0c9f6a3c",
-   "db0134d3d13800d845d6944092e4203481a3ff7a",
-   "9831b2eedd42232f64aeed3b8895df39adc3d5f0"
+   "ac261975db694c7399e9f861d09a06c0369fe3dd",
+   "9831b2eedd42232f64aeed3b8895df39adc3d5f0",
+   "c76f82cf29ba145d69ba3a8393a813b78f612cb9",
+   "8c063fafacdd468ec09e37266340e23bf11fe8a6",
+   "1762402e94e8e93a169ef708613a34eb6e72e0ae"
   ],
-  "lead_article_id": "81786aa1e7ae8a33db7aaae6242a186d0c9f6a3c",
-  "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+  "lead_article_id": "8c063fafacdd468ec09e37266340e23bf11fe8a6",
+  "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration",
+  "source_name": "CyberScoop",
+  "first_reported_by": "The Decoder",
+  "original_headline": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+  "headline": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+  "rewritten": false,
+  "description": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration.",
+  "outlets": [
+   "CyberScoop",
+   "Decrypt",
+   "TechRadar",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 2.509948,
+  "first_seen": "2026-12-05T10:50:03Z",
+  "last_updated": "2026-12-06T16:05:00Z",
+  "peak_score": 2.806648,
+  "best_rank": 2,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "683b20f2ea2daabd86d73b5ab115e7845a7aea4c",
+  "article_ids": [
+   "683b20f2ea2daabd86d73b5ab115e7845a7aea4c",
+   "03895170d32b525f6e8e9aafb74d121a1e22bb42",
+   "f15d6bc6d832dfd766977f8ae64bea841cc548c4"
+  ],
+  "lead_article_id": "683b20f2ea2daabd86d73b5ab115e7845a7aea4c",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc",
+  "source_name": "Reuters",
+  "first_reported_by": "Reuters",
+  "original_headline": "Blanche says US is investigating Nvidia 'because of who they are'",
+  "headline": "Blanche says US is investigating Nvidia 'because of who they are'",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "Mashable",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 2.765762,
+  "first_seen": "2026-12-06T14:48:32Z",
+  "last_updated": "2026-12-06T16:53:21Z",
+  "peak_score": 2.765762,
+  "best_rank": 1,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "131e893001ae458c937598eab6c2b332e259b025",
+  "article_ids": [
+   "131e893001ae458c937598eab6c2b332e259b025",
+   "59c6f2f7c7dfd345026d467cd347f0641d7d2ce5",
+   "d757e2e2fdceaf1656bc7468d0cc6e63b9ddb738"
+  ],
+  "lead_article_id": "131e893001ae458c937598eab6c2b332e259b025",
+  "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+  "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+  "rewritten": false,
+  "description": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+  "outlets": [
+   "The Verge",
+   "Wired",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 2.602082,
+  "first_seen": "2026-12-06T12:00:00Z",
+  "last_updated": "2026-12-06T16:33:27Z",
+  "peak_score": 2.602082,
+  "best_rank": 2,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "6265d860e276b0cb46bc96b831b8f7ac7e3cd91a",
+  "article_ids": [
+   "6265d860e276b0cb46bc96b831b8f7ac7e3cd91a",
+   "63ddac7c72842d94a69c108dc9db6b4a0af131ae",
+   "99396b02880718afe358c0f15a650e20f7cb2833"
+  ],
+  "lead_article_id": "6265d860e276b0cb46bc96b831b8f7ac7e3cd91a",
+  "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Apple developing new fake leather material to replace TechWoven: report",
+  "headline": "Apple developing new fake leather material to replace TechWoven: report",
+  "rewritten": false,
+  "description": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple"
+  ],
+  "score": 2.55878,
+  "first_seen": "2026-12-06T15:21:36Z",
+  "last_updated": "2026-12-06T17:49:42Z",
+  "peak_score": 2.55878,
+  "best_rank": 3,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "316d76c06b3a0ab739ed02fea19503903f08a90c",
+  "article_ids": [
+   "23ef1b7d2f21e50c75ff566058560e7caa1823f5",
+   "c84f93d5d6a50cda0d8dcf67d804cd24d06abe0a",
+   "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
+   "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+   "695a4739b28f9e4a1bd65b2bdecc737eb5bbaf76",
+   "7755d50a484a7cd34d1908ca6bc7455b26e2ad59",
+   "50afcaf81d82fd0a708a85f16fda73aaafd2d354",
+   "9ed20d42d186332fc9a0aa9597b50361371ad456",
+   "9c364be1ba44dcc3969d59d08c63d1b56713f3bd",
+   "ed84570214287f93587e948ca0d4b5c5843e88e0",
+   "929e0001186b7035f7e276169a0802dbe3c70b14",
+   "4af130fd360f65faa69ad635f83077e34acddcc3",
+   "53db8631f680180ab9f05c36c241a9ee8fa55168",
+   "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
+   "71430ecc648cb262964966e71173c57b0b23d9af",
+   "4e3a8ed43e49733cbe3160d4831fcab2b74726ca",
+   "f2053faebd90f81d9861c2552c85aee4e1397ce1",
+   "316d76c06b3a0ab739ed02fea19503903f08a90c",
+   "ca47f1e58267918c81249babcffd0d8b7b584c8e",
+   "db0134d3d13800d845d6944092e4203481a3ff7a"
+  ],
+  "lead_article_id": "23ef1b7d2f21e50c75ff566058560e7caa1823f5",
+  "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
   "source_name": "Financial Times",
   "first_reported_by": "Financial Times",
-  "original_headline": "Mathematicians must emerge from the stages of AI grief",
-  "headline": "Mathematicians must emerge from the stages of AI grief",
+  "original_headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+  "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
   "rewritten": false,
-  "description": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
+  "description": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
   "outlets": [
+   "Bloomberg",
    "Financial Times",
-   "Digital Trends",
+   "Reuters",
+   "Associated Press",
+   "BBC News",
+   "The Guardian",
+   "TechCrunch",
+   "The Information",
+   "The Verge",
+   "BleepingComputer",
+   "Anthropic",
+   "Digital Trends"
+  ],
+  "outlet_count": 17,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 2.221947,
+  "first_seen": "2026-12-01T05:11:00Z",
+  "last_updated": "2026-12-06T07:19:48Z",
+  "peak_score": 2.221947,
+  "best_rank": 5,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "f7852617873002da97ace97845d0bc363a03eeca",
+  "article_ids": [
+   "f7852617873002da97ace97845d0bc363a03eeca",
+   "356d99c3a25bd2887717ea35a2558eac132907fb"
+  ],
+  "lead_article_id": "f7852617873002da97ace97845d0bc363a03eeca",
+  "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+  "headline": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+  "rewritten": false,
+  "description": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+  "outlets": [
+   "The New York Times",
+   "The Verge"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 2.214222,
+  "first_seen": "2026-12-06T16:24:50Z",
+  "last_updated": "2026-12-06T18:25:27Z",
+  "peak_score": 2.214222,
+  "best_rank": 6,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "0c9256870519257975a701a9501414667e0d1e39",
+  "article_ids": [
+   "0c9256870519257975a701a9501414667e0d1e39",
+   "154ff855da805e8b9046d05efeee34fc928724dd",
+   "972534bd791a18040e2767c028e739bfb20c5e58"
+  ],
+  "lead_article_id": "972534bd791a18040e2767c028e739bfb20c5e58",
+  "url": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+  "source_name": "The Information",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+  "headline": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+  "rewritten": false,
+  "description": "Businesses are starting to embrace Google ’s new crop of Gemini models, propelling the company’s resurgence as a competitor to Anthropic and OpenAI on the AI frontier.",
+  "outlets": [
+   "The Information",
+   "9to5Google",
    "The Decoder"
   ],
   "outlet_count": 3,
   "topics": [
    "ai",
+   "google",
    "security"
   ],
-  "score": 2.806648,
-  "first_seen": "2026-12-06T05:00:06Z",
-  "last_updated": "2026-12-06T09:57:43Z",
-  "peak_score": 2.806648,
-  "best_rank": 2,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
+  "score": 2.094937,
+  "first_seen": "2026-12-05T16:07:52Z",
+  "last_updated": "2026-12-06T19:00:42Z",
+  "peak_score": 2.094937,
+  "best_rank": 7,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
  },
  {
   "id": "477547e61531bd46777efddbeb57c70ad98ad507",
   "article_ids": [
    "477547e61531bd46777efddbeb57c70ad98ad507",
    "5a2c1d667643774a2420d861a957cd645b45b9a2",
-   "203a76cb981e2713dafbff1b9383814a0485ee4e"
+   "203a76cb981e2713dafbff1b9383814a0485ee4e",
+   "b5e97e5ce932f4a5b386d2dd4e5113bc482e18bb"
   ],
   "lead_article_id": "203a76cb981e2713dafbff1b9383814a0485ee4e",
   "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
@@ -278,20 +495,21 @@
   "description": "\"China appears to have done something the United States has not done.\"",
   "outlets": [
    "Ars Technica",
+   "Engadget",
    "Tom's Hardware",
    "Slashdot"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
    "space",
    "science"
   ],
-  "score": 2.039682,
+  "score": 1.717932,
   "first_seen": "2026-12-05T14:06:03Z",
-  "last_updated": "2026-12-05T20:24:32Z",
+  "last_updated": "2026-12-06T16:20:16Z",
   "peak_score": 2.039682,
   "best_rank": 6,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "last_seen": "2026-12-06T19:08:29.891723Z"
  },
  {
   "id": "5d50cf55b9fc5ea084ac91d557e28d9f21bb991c",
@@ -439,6 +657,37 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "d9f55ff1876536d1b380be76b5166aae370919e6",
+  "article_ids": [
+   "d9f55ff1876536d1b380be76b5166aae370919e6",
+   "0208bd2989cb0cdeae4504c324b5c73d1b7a8646"
+  ],
+  "lead_article_id": "0208bd2989cb0cdeae4504c324b5c73d1b7a8646",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Next Web",
+  "original_headline": "FBI urges automated defenses against AI-powered cyberattacks",
+  "headline": "FBI urges automated defenses against AI-powered cyberattacks",
+  "rewritten": false,
+  "description": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…",
+  "outlets": [
+   "BleepingComputer",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "ai",
+   "policy"
+  ],
+  "score": 1.753385,
+  "first_seen": "2026-12-06T14:52:37Z",
+  "last_updated": "2026-12-06T17:23:14Z",
+  "peak_score": 1.753385,
+  "best_rank": 8,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
   "id": "522bd8ee1c33eef6f18c448aabf30dbc0abc47f2",
   "article_ids": [
    "522bd8ee1c33eef6f18c448aabf30dbc0abc47f2",
@@ -469,42 +718,93 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
-  "id": "3565d828593a78afda275b5896e6ce44c0358e10",
+  "id": "236f7a0a819b26b07bc27f2c56f0ee430d49a33c",
   "article_ids": [
-   "3565d828593a78afda275b5896e6ce44c0358e10",
-   "3a0cc7ceb15514af1472d5db7201e5edc4a4a1d4",
-   "23ef1b7d2f21e50c75ff566058560e7caa1823f5",
-   "c84f93d5d6a50cda0d8dcf67d804cd24d06abe0a",
-   "695a4739b28f9e4a1bd65b2bdecc737eb5bbaf76",
-   "50afcaf81d82fd0a708a85f16fda73aaafd2d354"
+   "236f7a0a819b26b07bc27f2c56f0ee430d49a33c",
+   "3031e3fafe1d917e9a23ddb978b5497aa37e81c9"
   ],
-  "lead_article_id": "3a0cc7ceb15514af1472d5db7201e5edc4a4a1d4",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Help Net Security",
-  "original_headline": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-  "headline": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+  "lead_article_id": "236f7a0a819b26b07bc27f2c56f0ee430d49a33c",
+  "url": "https://www.androidpolice.com/this-free-automation-app-does-what-samsung-modes-and-routines-cannot-do",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "I created 3 highly sought-after Galaxy automations that anyone can install for free",
+  "headline": "I created 3 highly sought-after Galaxy automations that anyone can install for free",
   "rewritten": false,
-  "description": "Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during the summer where artificial intelligence agents breached testing environments and conducted…",
+  "description": "Three macros cover the gaps Samsung's Modes and Routines couldn't",
   "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "The Information",
-   "The Decoder",
-   "The Hacker News",
-   "Help Net Security"
+   "Android Police",
+   "XDA"
   ],
-  "outlet_count": 6,
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.701793,
+  "first_seen": "2026-12-06T14:30:10Z",
+  "last_updated": "2026-12-06T18:00:23Z",
+  "peak_score": 1.701793,
+  "best_rank": 10,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "e9bbf077d115feb5fc9de6b9ae3cdf6ebdbeb81b",
+  "article_ids": [
+   "e9bbf077d115feb5fc9de6b9ae3cdf6ebdbeb81b",
+   "480508466bcd48359a8ac6bfa5741c2df753da01"
+  ],
+  "lead_article_id": "480508466bcd48359a8ac6bfa5741c2df753da01",
+  "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Guardian",
+  "original_headline": "UK business secretary rejects calls to regulate frontier AI models",
+  "headline": "UK business secretary rejects calls to regulate frontier AI models",
+  "rewritten": false,
+  "description": "Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release",
+  "outlets": [
+   "Financial Times",
+   "The Guardian"
+  ],
+  "outlet_count": 2,
   "topics": [
    "ai",
+   "policy"
+  ],
+  "score": 1.699771,
+  "first_seen": "2026-12-06T10:28:41Z",
+  "last_updated": "2026-12-06T13:50:04Z",
+  "peak_score": 1.699771,
+  "best_rank": 11,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "043549a482c6e6705b489210cc564c0d6c73140a",
+  "article_ids": [
+   "043549a482c6e6705b489210cc564c0d6c73140a",
+   "b41344e9a81596d6c2f3fff67585a22468f0c219"
+  ],
+  "lead_article_id": "043549a482c6e6705b489210cc564c0d6c73140a",
+  "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+  "source_name": "Decrypt",
+  "first_reported_by": "Decrypt",
+  "original_headline": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+  "headline": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+  "rewritten": false,
+  "description": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+  "outlets": [
+   "Decrypt",
+   "The Block"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "crypto",
    "security"
   ],
-  "score": 1.666178,
-  "first_seen": "2026-12-01T05:11:00Z",
-  "last_updated": "2026-12-05T18:12:30Z",
-  "peak_score": 1.666178,
-  "best_rank": 11,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "score": 1.697831,
+  "first_seen": "2026-12-06T15:18:20Z",
+  "last_updated": "2026-12-06T17:14:44Z",
+  "peak_score": 1.697831,
+  "best_rank": 12,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
  },
  {
   "id": "1011bb35b005462828006b18026a7a78370f4d4c",
@@ -617,6 +917,96 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "2f16e512c7df470234daf8f793c025cd10399a93",
+  "article_ids": [
+   "2f16e512c7df470234daf8f793c025cd10399a93",
+   "fb3623615be25da79a5e8b7820aa8643824c6ee8"
+  ],
+  "lead_article_id": "fb3623615be25da79a5e8b7820aa8643824c6ee8",
+  "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+  "source_name": "TechCrunch",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "rewritten": false,
+  "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+  "outlets": [
+   "TechCrunch",
+   "The Decoder"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.642352,
+  "first_seen": "2026-12-06T11:44:43Z",
+  "last_updated": "2026-12-06T16:32:36Z",
+  "peak_score": 1.642352,
+  "best_rank": 13,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "1379adaa45adff72bf86396280fcc90fb1bd5bff",
+  "article_ids": [
+   "1379adaa45adff72bf86396280fcc90fb1bd5bff",
+   "b3502cfbb7d5f2213956930eb89317b3b290e662"
+  ],
+  "lead_article_id": "1379adaa45adff72bf86396280fcc90fb1bd5bff",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE",
+  "source_name": "Axios",
+  "first_reported_by": "Axios",
+  "original_headline": "Exclusive: The NSA's secret scramble to slow down AI",
+  "headline": "Exclusive: The NSA's secret scramble to slow down AI",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Axios",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.63748,
+  "first_seen": "2026-12-06T14:12:31Z",
+  "last_updated": "2026-12-06T14:40:07Z",
+  "peak_score": 1.63748,
+  "best_rank": 14,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "d73fc03f5d2a0082dfdd977f98825759ba8682b1",
+  "article_ids": [
+   "d73fc03f5d2a0082dfdd977f98825759ba8682b1",
+   "fd79c2a39fa798314d6cf42f490692ba7275b3ba"
+  ],
+  "lead_article_id": "d73fc03f5d2a0082dfdd977f98825759ba8682b1",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Standard Chartered Suffers Widespread Digital Banking Outage",
+  "headline": "Standard Chartered Suffers Widespread Digital Banking Outage",
+  "rewritten": false,
+  "description": "Standard Chartered Plc’s digital banking services suffered outages at the weekend affecting customers across Asia and Africa, with one regulator saying the lender suspended some services after implementing new…",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "cloud",
+   "security"
+  ],
+  "score": 1.545196,
+  "first_seen": "2026-12-06T01:57:10Z",
+  "last_updated": "2026-12-06T15:39:40Z",
+  "peak_score": 1.545196,
+  "best_rank": 15,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
   "id": "dcee3352f1db797c0507464f1631d8729f69b5d1",
   "article_ids": [
    "dcee3352f1db797c0507464f1631d8729f69b5d1",
@@ -699,7 +1089,8 @@
   "id": "c1bdfac4794a194afe9977c6f69b6ac507f4fe24",
   "article_ids": [
    "c1bdfac4794a194afe9977c6f69b6ac507f4fe24",
-   "e273e1b0f95e0bb24a59e6874f3b915370cadd1c"
+   "e273e1b0f95e0bb24a59e6874f3b915370cadd1c",
+   "35c4864b93062fb6950317edfa1c9faff5676f95"
   ],
   "lead_article_id": "e273e1b0f95e0bb24a59e6874f3b915370cadd1c",
   "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
@@ -711,18 +1102,170 @@
   "description": "Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year.",
   "outlets": [
    "VentureBeat",
+   "The Decoder",
    "The New Stack"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
    "ai"
   ],
-  "score": 1.380901,
-  "first_seen": "2026-12-05T17:00:00Z",
-  "last_updated": "2026-12-05T19:50:18Z",
-  "peak_score": 1.380901,
+  "score": 1.414838,
+  "first_seen": "2026-12-04T16:21:00Z",
+  "last_updated": "2026-12-06T17:34:57Z",
+  "peak_score": 1.414838,
   "best_rank": 16,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "e784cbd34a922fcb4020f0456df1f443ff19e27b",
+  "article_ids": [
+   "e784cbd34a922fcb4020f0456df1f443ff19e27b",
+   "ce0eea3d6757abd21f0dd7127b3e15e694048620"
+  ],
+  "lead_article_id": "e784cbd34a922fcb4020f0456df1f443ff19e27b",
+  "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+  "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+  "rewritten": false,
+  "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+  "outlets": [
+   "CNBC",
+   "BleepingComputer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 1.395853,
+  "first_seen": "2026-12-06T06:00:01Z",
+  "last_updated": "2026-12-06T15:13:25Z",
+  "peak_score": 1.395853,
+  "best_rank": 17,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "b8272cee4964846c06e057c7b92d678ea5f894b0",
+  "article_ids": [
+   "b8272cee4964846c06e057c7b92d678ea5f894b0",
+   "7aef692973583d00790dedf4b8823ee26db9b055",
+   "c9ab8d8380fd72603638ef615e25131103c0a8cb"
+  ],
+  "lead_article_id": "b8272cee4964846c06e057c7b92d678ea5f894b0",
+  "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+  "headline": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+  "rewritten": false,
+  "description": "Offline modes will still be playable for those who own nWay's fighter.",
+  "outlets": [
+   "Kotaku",
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.346487,
+  "first_seen": "2026-12-05T15:36:54Z",
+  "last_updated": "2026-12-06T17:37:51Z",
+  "peak_score": 1.346487,
+  "best_rank": 18,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "4eb568730a6864e32ff9a56e6cd230154b26e4cd",
+  "article_ids": [
+   "4eb568730a6864e32ff9a56e6cd230154b26e4cd",
+   "5e381fb521152ff712ebba3a82f47a60aa8e2c4c"
+  ],
+  "lead_article_id": "4eb568730a6864e32ff9a56e6cd230154b26e4cd",
+  "url": "https://appleinsider.com/articles/26/12/06/amazon-slashes-airpods-5-to-89-revives-149-airpods-pro-3-deal",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Amazon's best $149 AirPods Pro 3 deal is back",
+  "headline": "Amazon's best $149 AirPods Pro 3 deal is back",
+  "rewritten": false,
+  "description": "Amazon has slashed AirPods 5 to a record-low $89 and replenished its best $149 AirPods Pro 3 deal. But inventory may be limited and the offers could sell out quickly. Amazon's best $149 AirPods Pro 3 deal has returned.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.338002,
+  "first_seen": "2026-12-06T10:24:34Z",
+  "last_updated": "2026-12-06T13:47:06Z",
+  "peak_score": 1.338002,
+  "best_rank": 19,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+  "article_ids": [
+   "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+   "932fbdbda88acb49d0b799c0e7c83a636ee2edd7"
+  ],
+  "lead_article_id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+  "url": "https://appleinsider.com/articles/26/12/06/apple-watch-series-12-hits-299-save-100-on-gps-cellular-styles",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+  "headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+  "rewritten": false,
+  "description": "Amazon's Apple Watch Series 12 sale delivers prices as low as $299 today, with a $100 discount extending to multiple styles.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.312074,
+  "first_seen": "2026-12-06T08:59:24Z",
+  "last_updated": "2026-12-06T14:17:15Z",
+  "peak_score": 1.312074,
+  "best_rank": 20,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "f7243eabcc7248a2c4ad9b9bdff2899468b8df98",
+  "article_ids": [
+   "f7243eabcc7248a2c4ad9b9bdff2899468b8df98",
+   "f0e6b1ec073e80fc9aa11b7d808d11a8ef8765c6",
+   "ffc6897fceed6c9b3ed819bb23a431c832ce4e0b"
+  ],
+  "lead_article_id": "f7243eabcc7248a2c4ad9b9bdff2899468b8df98",
+  "url": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+  "headline": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+  "rewritten": false,
+  "description": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to DIGITIMES analyst Henry Chang.",
+  "outlets": [
+   "DigiTimes",
+   "TechSpot",
+   "Windows Central"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "business",
+   "microsoft"
+  ],
+  "score": 1.300073,
+  "first_seen": "2026-12-05T16:46:00Z",
+  "last_updated": "2026-12-06T16:33:00Z",
+  "peak_score": 1.300073,
+  "best_rank": 21,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
  },
  {
   "id": "ad69e83854c1f8a3557421fb712946525c232a20",
@@ -752,6 +1295,35 @@
   "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
+  "id": "a150476a163c736613c516cd9e82fd410652fd66",
+  "article_ids": [
+   "a150476a163c736613c516cd9e82fd410652fd66",
+   "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24"
+  ],
+  "lead_article_id": "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24",
+  "url": "https://lwn.net/Articles/1111654",
+  "source_name": "LWN.net",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Five more stable kernel updates",
+  "headline": "Five more stable kernel updates",
+  "rewritten": false,
+  "description": "The 7.3.8 , 6.18.67 , 6.12.121 , 6.6.164 , and 6.1.194 stable kernel updates have been released; each contains another large set of important fixes.",
+  "outlets": [
+   "LWN.net",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source"
+  ],
+  "score": 1.276832,
+  "first_seen": "2026-12-06T05:34:00Z",
+  "last_updated": "2026-12-06T15:09:49Z",
+  "peak_score": 1.276832,
+  "best_rank": 22,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
   "id": "b050c5f06b1e88190474ac5fafc132d2460a4182",
   "article_ids": [
    "b050c5f06b1e88190474ac5fafc132d2460a4182",
@@ -779,6 +1351,36 @@
   "peak_score": 1.274839,
   "best_rank": 6,
   "last_seen": "2026-12-06T10:08:16.742053Z"
+ },
+ {
+  "id": "38e2ac651a499f6aece8ba829ca16fe6b45ec4e7",
+  "article_ids": [
+   "38e2ac651a499f6aece8ba829ca16fe6b45ec4e7",
+   "88fbf62a116b4c0225f239e781a51da305851a7c"
+  ],
+  "lead_article_id": "88fbf62a116b4c0225f239e781a51da305851a7c",
+  "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "Neowin",
+  "original_headline": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "headline": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "rewritten": false,
+  "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "cloud",
+   "security"
+  ],
+  "score": 1.242038,
+  "first_seen": "2026-12-05T15:12:01Z",
+  "last_updated": "2026-12-06T18:36:49Z",
+  "peak_score": 1.242038,
+  "best_rank": 23,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
  },
  {
   "id": "75a016122ea5a123d019bcad4be67b523d2d5c24",
@@ -937,6 +1539,94 @@
   "last_seen": "2026-12-06T01:34:47.163854Z"
  },
  {
+  "id": "e6870b5effa67029de15f581b59b6b1fc1a09d6b",
+  "article_ids": [
+   "e6870b5effa67029de15f581b59b6b1fc1a09d6b",
+   "c6c3e416c454168ba88552a2a16e0e0f9764dd0e"
+  ],
+  "lead_article_id": "c6c3e416c454168ba88552a2a16e0e0f9764dd0e",
+  "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-11-29",
+  "source_name": "GeekWire",
+  "first_reported_by": "Techdirt",
+  "original_headline": "Week in Review: Most popular stories on GeekWire for the week of Nov. 29, 2026",
+  "headline": "Week in Review: Most popular stories on GeekWire for the week of Nov. 29, 2026",
+  "rewritten": false,
+  "description": "See the technology stories that people were reading on GeekWire for the week of Nov. 29, 2026.",
+  "outlets": [
+   "GeekWire",
+   "Techdirt"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "policy",
+   "business"
+  ],
+  "score": 1.159552,
+  "first_seen": "2026-12-05T20:00:00Z",
+  "last_updated": "2026-12-06T16:00:02Z",
+  "peak_score": 1.159552,
+  "best_rank": 24,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "1c83ad7a7ead331bdbdd17d31f149bf8376cf685",
+  "article_ids": [
+   "1c83ad7a7ead331bdbdd17d31f149bf8376cf685"
+  ],
+  "lead_article_id": "1c83ad7a7ead331bdbdd17d31f149bf8376cf685",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXRmUFh5LVJfeENlYUg1OU15MkcxSzA3bnV6ekhjenNVYWUxZUlMRzZqS0N5SkVlbzhJdjBIYjhLZl9JYXFUOEZmR2l2Yl85bVUxVldKUlZIYXl6VXVzQXgwNU1xLXprMXpiTlB4VEJLd2dkbWxWbjN2Rmh5MTM4b2tXbm0xbzQ0dXNUM1hTM2ZwX1pGY2p6eVh3VVF6eVJOakJpdnpB",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Senate Democratic Leader Chuck Schumer Won’t Run in 2028",
+  "headline": "Senate Democratic Leader Chuck Schumer Won’t Run in 2028",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "policy"
+  ],
+  "score": 1.148449,
+  "first_seen": "2026-12-06T16:59:33Z",
+  "last_updated": "2026-12-06T16:59:33Z",
+  "peak_score": 1.148449,
+  "best_rank": 25,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "938f9fe26eb6de0c7946e956deb10f341438f31b",
+  "article_ids": [
+   "938f9fe26eb6de0c7946e956deb10f341438f31b",
+   "20de919849e7788fc279936406018fd49bc18a0b",
+   "3fbd0eb4590cd2cdd27cb6565da1d30a8bb42efe"
+  ],
+  "lead_article_id": "938f9fe26eb6de0c7946e956deb10f341438f31b",
+  "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+  "source_name": "The Decoder",
+  "first_reported_by": "The Decoder",
+  "original_headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+  "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+  "rewritten": false,
+  "description": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half…",
+  "outlets": [
+   "Neowin",
+   "The Decoder"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "open-source"
+  ],
+  "score": 1.146635,
+  "first_seen": "2026-12-05T20:00:14Z",
+  "last_updated": "2026-12-06T17:00:01Z",
+  "peak_score": 1.146635,
+  "best_rank": 26,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
   "id": "eb947edd5a0bf0e2e33a2142610b772c9a408381",
   "article_ids": [
    "eb947edd5a0bf0e2e33a2142610b772c9a408381"
@@ -1019,6 +1709,89 @@
   "last_seen": "2026-12-06T10:08:16.742053Z"
  },
  {
+  "id": "b3e921bbcf6774f6bc509a786fc818da7d7fa545",
+  "article_ids": [
+   "b3e921bbcf6774f6bc509a786fc818da7d7fa545"
+  ],
+  "lead_article_id": "b3e921bbcf6774f6bc509a786fc818da7d7fa545",
+  "url": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "6 old tech habits you can finally let go of",
+  "headline": "6 old tech habits you can finally let go of",
+  "rewritten": false,
+  "description": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.140843,
+  "first_seen": "2026-12-06T19:00:00Z",
+  "last_updated": "2026-12-06T19:00:00Z",
+  "peak_score": 1.140843,
+  "best_rank": 27,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "bb382e1875ce4e72035db4cdc602aa9cfc8fd8cb",
+  "article_ids": [
+   "bb382e1875ce4e72035db4cdc602aa9cfc8fd8cb",
+   "93ee06f3eb92c14bf3f4ceaacab7f436db3b4670"
+  ],
+  "lead_article_id": "93ee06f3eb92c14bf3f4ceaacab7f436db3b4670",
+  "url": "https://www.engadget.com/2333639/chance-nintendo-switch-2-plugged-into-wrong-hdmi-port",
+  "source_name": "Engadget",
+  "first_reported_by": "XDA",
+  "original_headline": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port",
+  "headline": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port",
+  "rewritten": false,
+  "description": "Using the right port will lead to a better gaming experience.",
+  "outlets": [
+   "Engadget",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.133396,
+  "first_seen": "2026-12-05T16:30:22Z",
+  "last_updated": "2026-12-06T15:15:00Z",
+  "peak_score": 1.133396,
+  "best_rank": 28,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
+  "id": "dd36bb974fc75c7c52c7670c88a9c1165e1164e5",
+  "article_ids": [
+   "dd36bb974fc75c7c52c7670c88a9c1165e1164e5",
+   "6ff2b9649b7fda748705611b6a08bb98944643b1"
+  ],
+  "lead_article_id": "dd36bb974fc75c7c52c7670c88a9c1165e1164e5",
+  "url": "https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "External vs. internal antenna: Does it really matter which your router uses?",
+  "headline": "External vs. internal antenna: Does it really matter which your router uses?",
+  "rewritten": false,
+  "description": "External antennas aren't always the better choice.",
+  "outlets": [
+   "Engadget",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.126821,
+  "first_seen": "2026-12-05T22:00:00Z",
+  "last_updated": "2026-12-06T15:00:21Z",
+  "peak_score": 1.126821,
+  "best_rank": 29,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
+ },
+ {
   "id": "36b64b12a8e5bb79989bbd15ff6d5bbc51624a87",
   "article_ids": [
    "36b64b12a8e5bb79989bbd15ff6d5bbc51624a87",
@@ -1047,6 +1820,31 @@
   "peak_score": 1.125658,
   "best_rank": 21,
   "last_seen": "2026-12-06T01:34:47.163854Z"
+ },
+ {
+  "id": "0343a22d8596636a5fd0ba67b243ffba2d015940",
+  "article_ids": [
+   "0343a22d8596636a5fd0ba67b243ffba2d015940"
+  ],
+  "lead_article_id": "0343a22d8596636a5fd0ba67b243ffba2d015940",
+  "url": "https://www.engadget.com/2334233/how-to-cancel-siriusxm-account",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "How to cancel your SiriusXM account",
+  "headline": "How to cancel your SiriusXM account",
+  "rewritten": false,
+  "description": "Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.124487,
+  "first_seen": "2026-12-06T18:45:00Z",
+  "last_updated": "2026-12-06T18:45:00Z",
+  "peak_score": 1.124487,
+  "best_rank": 30,
+  "last_seen": "2026-12-06T19:08:29.891723Z"
  },
  {
   "id": "1a1f9cd5d4744bb47473c37bf6bbd17b06c0672a",
@@ -1187,570 +1985,5 @@
   "peak_score": 1.080551,
   "best_rank": 25,
   "last_seen": "2026-12-06T01:34:47.163854Z"
- },
- {
-  "id": "1ed78d5e817fc0cd3c3c21fc746206943ce8bb9b",
-  "article_ids": [
-   "1ed78d5e817fc0cd3c3c21fc746206943ce8bb9b"
-  ],
-  "lead_article_id": "1ed78d5e817fc0cd3c3c21fc746206943ce8bb9b",
-  "url": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "South China Morning Post",
-  "original_headline": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
-  "headline": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
-  "rewritten": false,
-  "description": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered…",
-  "outlets": [
-   "South China Morning Post"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.077099,
-  "first_seen": "2026-12-06T09:00:10Z",
-  "last_updated": "2026-12-06T09:00:10Z",
-  "peak_score": 1.077099,
-  "best_rank": 12,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "0f00f0116c3b57a13d07997628ae057cba0d30c4",
-  "article_ids": [
-   "0f00f0116c3b57a13d07997628ae057cba0d30c4"
-  ],
-  "lead_article_id": "0f00f0116c3b57a13d07997628ae057cba0d30c4",
-  "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "10 fun tiny gadgets you've probably never heard of",
-  "headline": "10 fun tiny gadgets you've probably never heard of",
-  "rewritten": false,
-  "description": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.06506,
-  "first_seen": "2026-12-06T00:15:00Z",
-  "last_updated": "2026-12-06T00:15:00Z",
-  "peak_score": 1.06506,
-  "best_rank": 26,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
- },
- {
-  "id": "57b526c8588a90431b5f226ce6a0a897675af3c7",
-  "article_ids": [
-   "57b526c8588a90431b5f226ce6a0a897675af3c7"
-  ],
-  "lead_article_id": "57b526c8588a90431b5f226ce6a0a897675af3c7",
-  "url": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "What is a solar inverter and how does it work?",
-  "headline": "What is a solar inverter and how does it work?",
-  "rewritten": false,
-  "description": "Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.04979,
-  "first_seen": "2026-12-06T00:00:00Z",
-  "last_updated": "2026-12-06T00:00:00Z",
-  "peak_score": 1.04979,
-  "best_rank": 27,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
- },
- {
-  "id": "58b43199daed9ab2c7e2094db553c5c856934d1b",
-  "article_ids": [
-   "58b43199daed9ab2c7e2094db553c5c856934d1b",
-   "c1a9e87a2c46081e958574a865c6110b2b9a44a1"
-  ],
-  "lead_article_id": "58b43199daed9ab2c7e2094db553c5c856934d1b",
-  "url": "https://www.xda-developers.com/claude-read-home-assistant-logs-found-automation-been-failing-for-months",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "Claude read my Home Assistant logs and found an automation that had been failing silently for months",
-  "headline": "Claude read my Home Assistant logs and found an automation that had been failing silently for months",
-  "rewritten": false,
-  "description": "Claude over MCP finds the smart home failures my logs never made obvious",
-  "outlets": [
-   "Android Police",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "google",
-   "mobile"
-  ],
-  "score": 1.048882,
-  "first_seen": "2026-12-04T15:01:21Z",
-  "last_updated": "2026-12-06T00:00:10Z",
-  "peak_score": 1.048882,
-  "best_rank": 28,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
- },
- {
-  "id": "0b6bc5345a01b9c1971e315d2a533aa686b40cab",
-  "article_ids": [
-   "0b6bc5345a01b9c1971e315d2a533aa686b40cab",
-   "facc8ee5fa6d58ae2de1f48af9a80bfbd340f596"
-  ],
-  "lead_article_id": "0b6bc5345a01b9c1971e315d2a533aa686b40cab",
-  "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
-  "headline": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
-  "rewritten": false,
-  "description": "It's been another busy week in the KDE Plasma development world in working toward the official Plasma 6.9 desktop release in late February...",
-  "outlets": [
-   "Phoronix",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "open-source"
-  ],
-  "score": 1.047898,
-  "first_seen": "2026-12-05T11:00:29Z",
-  "last_updated": "2026-12-06T05:56:44Z",
-  "peak_score": 1.047898,
-  "best_rank": 13,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "dae30de5b4dd357cd77144d762d015725e90b835",
-  "article_ids": [
-   "dae30de5b4dd357cd77144d762d015725e90b835"
-  ],
-  "lead_article_id": "dae30de5b4dd357cd77144d762d015725e90b835",
-  "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "How to resize and annotate an image on Mac Preview",
-  "headline": "How to resize and annotate an image on Mac Preview",
-  "rewritten": false,
-  "description": "If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.034739,
-  "first_seen": "2026-12-05T23:45:00Z",
-  "last_updated": "2026-12-05T23:45:00Z",
-  "peak_score": 1.034739,
-  "best_rank": 29,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
- },
- {
-  "id": "88c80adc4bb540d2c1b3ba8e59a47da4cc02b191",
-  "article_ids": [
-   "88c80adc4bb540d2c1b3ba8e59a47da4cc02b191"
-  ],
-  "lead_article_id": "88c80adc4bb540d2c1b3ba8e59a47da4cc02b191",
-  "url": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Clear cache vs. clear storage on Android: What's the difference?",
-  "headline": "Clear cache vs. clear storage on Android: What's the difference?",
-  "rewritten": false,
-  "description": "You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.019905,
-  "first_seen": "2026-12-05T23:30:00Z",
-  "last_updated": "2026-12-05T23:30:00Z",
-  "peak_score": 1.019905,
-  "best_rank": 30,
-  "last_seen": "2026-12-06T01:34:47.163854Z"
- },
- {
-  "id": "16b0e2cfdd356df7b1b2b4f2bb7b2c5aae03b43b",
-  "article_ids": [
-   "16b0e2cfdd356df7b1b2b4f2bb7b2c5aae03b43b"
-  ],
-  "lead_article_id": "16b0e2cfdd356df7b1b2b4f2bb7b2c5aae03b43b",
-  "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
-  "headline": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
-  "rewritten": false,
-  "description": "Bellroy's leather cases are among the best I've used, and they're ideal for the Pixel 11 series.",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 0.992492,
-  "first_seen": "2026-12-06T10:00:22Z",
-  "last_updated": "2026-12-06T10:00:22Z",
-  "peak_score": 0.992492,
-  "best_rank": 16,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "34a22b454aee9abe2c6c92e3a0cbd03d74cd07bf",
-  "article_ids": [
-   "34a22b454aee9abe2c6c92e3a0cbd03d74cd07bf"
-  ],
-  "lead_article_id": "34a22b454aee9abe2c6c92e3a0cbd03d74cd07bf",
-  "url": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-  "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-  "rewritten": false,
-  "description": "Here is a collection of all 11 Calvin and Hobbes comics which ran on Christmas Day",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.992413,
-  "first_seen": "2026-12-06T10:00:17Z",
-  "last_updated": "2026-12-06T10:00:17Z",
-  "peak_score": 0.992413,
-  "best_rank": 17,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "9a8d269404468d87e67ecb19e471e0b51bf54f3b",
-  "article_ids": [
-   "9a8d269404468d87e67ecb19e471e0b51bf54f3b"
-  ],
-  "lead_article_id": "9a8d269404468d87e67ecb19e471e0b51bf54f3b",
-  "url": "https://www.techradar.com/entertainment/sport/how-to-watch-uk-championship-snooker-final-2026-trump-vs-wu-free",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
-  "headline": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
-  "rewritten": false,
-  "description": "All the ways to watch UK Championship snooker final 2026 for free, with Trump vs Wu set to decide the outcome of the Triple Crown event at the York Barbican.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "policy"
-  ],
-  "score": 0.992142,
-  "first_seen": "2026-12-06T10:00:00Z",
-  "last_updated": "2026-12-06T10:00:00Z",
-  "peak_score": 0.992142,
-  "best_rank": 18,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "a6b0562f6ace3781f8c6745671b2aabd59ac26dd",
-  "article_ids": [
-   "a6b0562f6ace3781f8c6745671b2aabd59ac26dd"
-  ],
-  "lead_article_id": "a6b0562f6ace3781f8c6745671b2aabd59ac26dd",
-  "url": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
-  "headline": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
-  "rewritten": false,
-  "description": "Businesses are demanding more control over their data and who can access it, but they're not willing to make the compromises.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.992142,
-  "first_seen": "2026-12-06T10:00:00Z",
-  "last_updated": "2026-12-06T10:00:00Z",
-  "peak_score": 0.992142,
-  "best_rank": 19,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4",
-  "article_ids": [
-   "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4"
-  ],
-  "lead_article_id": "2bdd4de40c4955619e7a519fcfff2d23e5d1a4f4",
-  "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-  "headline": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-  "rewritten": false,
-  "description": "In a tiny village near Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "cloud"
-  ],
-  "score": 0.965386,
-  "first_seen": "2026-12-06T06:00:48Z",
-  "last_updated": "2026-12-06T06:00:48Z",
-  "peak_score": 0.965386,
-  "best_rank": 20,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "9221cf7a3dd8adfc4110a58a000719351e9d4a37",
-  "article_ids": [
-   "9221cf7a3dd8adfc4110a58a000719351e9d4a37"
-  ],
-  "lead_article_id": "9221cf7a3dd8adfc4110a58a000719351e9d4a37",
-  "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
-  "headline": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
-  "rewritten": false,
-  "description": "Here is something that might simplify your holiday shopping – Samsung UK is offering up to £350 cashback for select Galaxy devices. The money will go into your Samsung Wallet.",
-  "outlets": [
-   "GSMArena"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.941913,
-  "first_seen": "2026-12-06T09:06:02Z",
-  "last_updated": "2026-12-06T09:06:02Z",
-  "peak_score": 0.941913,
-  "best_rank": 21,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "78c4bb804a0c8d1fe86d5916ae128b196d2aaada",
-  "article_ids": [
-   "78c4bb804a0c8d1fe86d5916ae128b196d2aaada"
-  ],
-  "lead_article_id": "78c4bb804a0c8d1fe86d5916ae128b196d2aaada",
-  "url": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
-  "headline": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
-  "rewritten": false,
-  "description": "Here’s when the king of the monsters will arrive in your living room",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.936728,
-  "first_seen": "2026-12-06T09:00:18Z",
-  "last_updated": "2026-12-06T09:00:18Z",
-  "peak_score": 0.936728,
-  "best_rank": 22,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "a44e6971f4cc522bc75e6decea5a5cd973332341",
-  "article_ids": [
-   "a44e6971f4cc522bc75e6decea5a5cd973332341"
-  ],
-  "lead_article_id": "a44e6971f4cc522bc75e6decea5a5cd973332341",
-  "url": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-  "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-  "rewritten": false,
-  "description": "In Bill Watterson's comic strip Calvin and Hobbes, Calvin's arch-enemy was Rosalyn the babysitter. Here is her best quote ever.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.936728,
-  "first_seen": "2026-12-06T09:00:18Z",
-  "last_updated": "2026-12-06T09:00:18Z",
-  "peak_score": 0.936728,
-  "best_rank": 23,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "dd127c4b01a9c14fb144c397d53fffdba83d3e66",
-  "article_ids": [
-   "dd127c4b01a9c14fb144c397d53fffdba83d3e66"
-  ],
-  "lead_article_id": "dd127c4b01a9c14fb144c397d53fffdba83d3e66",
-  "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Baseus U2 Pro review: two 3K lenses and a motion-tracking spotlight so you don't miss a thing",
-  "headline": "Baseus U2 Pro review: two 3K lenses and a motion-tracking spotlight so you don't miss a thing",
-  "rewritten": false,
-  "description": "Boasting two 3K cameras, one with a fixed lens and one with motorized tracking, this is an affordable and versatile outdoor camera packed with innovative features.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.936458,
-  "first_seen": "2026-12-06T09:00:00Z",
-  "last_updated": "2026-12-06T09:00:00Z",
-  "peak_score": 0.936458,
-  "best_rank": 24,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
-  "article_ids": [
-   "a14eb00927c8463bfad2bcb1ac8378e68cc10f85"
-  ],
-  "lead_article_id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
-  "url": "https://appleinsider.com/articles/26/12/06/apple-watch-series-12-hits-299-save-100-on-gps-cellular-styles",
-  "source_name": "AppleInsider",
-  "first_reported_by": "AppleInsider",
-  "original_headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
-  "headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
-  "rewritten": false,
-  "description": "Amazon's Apple Watch Series 12 sale delivers prices as low as $299 today, with a $100 discount extending to multiple styles.",
-  "outlets": [
-   "AppleInsider"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.935917,
-  "first_seen": "2026-12-06T08:59:24Z",
-  "last_updated": "2026-12-06T08:59:24Z",
-  "peak_score": 0.935917,
-  "best_rank": 25,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "3143fbb39e40b6f412508a371c56c19218c97d2e",
-  "article_ids": [
-   "3143fbb39e40b6f412508a371c56c19218c97d2e"
-  ],
-  "lead_article_id": "3143fbb39e40b6f412508a371c56c19218c97d2e",
-  "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-  "source_name": "CNBC",
-  "first_reported_by": "CNBC",
-  "original_headline": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-  "headline": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-  "rewritten": false,
-  "description": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
-  "outlets": [
-   "CNBC"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.905598,
-  "first_seen": "2026-12-06T06:00:01Z",
-  "last_updated": "2026-12-06T06:00:01Z",
-  "peak_score": 0.905598,
-  "best_rank": 26,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "e784cbd34a922fcb4020f0456df1f443ff19e27b",
-  "article_ids": [
-   "e784cbd34a922fcb4020f0456df1f443ff19e27b"
-  ],
-  "lead_article_id": "e784cbd34a922fcb4020f0456df1f443ff19e27b",
-  "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-  "source_name": "CNBC",
-  "first_reported_by": "CNBC",
-  "original_headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-  "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-  "rewritten": false,
-  "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-  "outlets": [
-   "CNBC"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.905598,
-  "first_seen": "2026-12-06T06:00:01Z",
-  "last_updated": "2026-12-06T06:00:01Z",
-  "peak_score": 0.905598,
-  "best_rank": 27,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "71b486721f43b639d240bf56bded58b7ba861641",
-  "article_ids": [
-   "71b486721f43b639d240bf56bded58b7ba861641"
-  ],
-  "lead_article_id": "71b486721f43b639d240bf56bded58b7ba861641",
-  "url": "https://www.pcworld.com/article/3304159/picked-up-a-new-pc-on-black-friday-give-it-windows-11-pro-for-just-10.html",
-  "source_name": "PCWorld",
-  "first_reported_by": "PCWorld",
-  "original_headline": "Picked up a new PC on Black Friday? Give it Windows 11 Pro for just $10",
-  "headline": "Picked up a new PC on Black Friday? Give it Windows 11 Pro for just $10",
-  "rewritten": false,
-  "description": "TL;DR: Get BitLocker, Hyper-V, and Windows Sandbox with a lifetime Windows 11 Pro license , now $9.97 (reg. $199).",
-  "outlets": [
-   "PCWorld"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.884239,
-  "first_seen": "2026-12-06T08:00:24Z",
-  "last_updated": "2026-12-06T08:00:24Z",
-  "peak_score": 0.884239,
-  "best_rank": 29,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
- },
- {
-  "id": "c81aa2002fc37d374ce85da0bf6f2fe6ec2d7243",
-  "article_ids": [
-   "c81aa2002fc37d374ce85da0bf6f2fe6ec2d7243"
-  ],
-  "lead_article_id": "c81aa2002fc37d374ce85da0bf6f2fe6ec2d7243",
-  "url": "https://www.pcworld.com/article/3304994/for-25-you-can-get-a-vpn-antivirus-and-identity-protection-from-mcafee.html",
-  "source_name": "PCWorld",
-  "first_reported_by": "PCWorld",
-  "original_headline": "For $25, you can get a VPN, antivirus, and identity protection from McAfee",
-  "headline": "For $25, you can get a VPN, antivirus, and identity protection from McAfee",
-  "rewritten": false,
-  "description": "TL;DR: McAfee Total Protection guards five devices with antivirus, a VPN, and identity tools, and two years are on sale for $24.97 (reg. $149.99).",
-  "outlets": [
-   "PCWorld"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.883898,
-  "first_seen": "2026-12-06T08:00:00Z",
-  "last_updated": "2026-12-06T08:00:00Z",
-  "peak_score": 0.883898,
-  "best_rank": 30,
-  "last_seen": "2026-12-06T10:08:16.742053Z"
  }
 ]
