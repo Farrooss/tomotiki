@@ -72,6 +72,7 @@
   feed: https://gamingbolt.com/tag/steam-deck/feed
   weight: 1.0
   site: https://gamingbolt.com/
+  enabled: false   # tag feed silent for 95 days (2026-12-07 check)
 
 # --- Bloggers ----------------------------------------------------------------
 - id: retro-game-corps  # unverified
@@ -80,12 +81,14 @@
   weight: 1.5
   site: https://retrogamecorps.com/
   kind: blog
+  enabled: false   # newest post 405 days old (2026-12-07 check)
 - id: obscure-handhelds  # unverified
   name: Obscure Handhelds
   feed: https://obscurehandhelds.com/feed/
   weight: 0.5
   site: https://obscurehandhelds.com/
   kind: blog
+  enabled: false   # feed host does not resolve (2026-12-07 check)
 
 # --- Nintendo and PlayStation sites ------------------------------------------
 - id: nintendo-life  # verified
@@ -212,11 +215,13 @@
     site: ign.com
     keywords: 'intitle:"Steam Deck" OR intitle:handheld OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"Switch 2" OR intitle:"PlayStation Portal"'
   weight: 2.5
+  enabled: false   # Google News search returned nothing (2026-12-07 check)
 - id: gamesradar-gn  # unverified
   name: GamesRadar+
   google_news:
     site: gamesradar.com/hardware/handhelds
   weight: 2.0
+  enabled: false   # Google News search returned nothing (2026-12-07 check)
 - id: videocardz-gn  # unverified
   name: VideoCardz
   google_news:
