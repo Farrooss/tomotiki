@@ -1,0 +1,94 @@
+# Topics for the handhelds section.
+# Each topic: slug (used in the URL), label (shown on the page),
+# words (case-insensitive patterns) and optional case_words (case-sensitive, for acronyms).
+# A title match gives 2 points, a summary match 1; an article gets a topic at 2 points.
+# Patterns are regular expressions.
+- slug: steam-deck
+  label: Steam Deck
+  words:
+  - 'steam ?deck'
+  - steamos
+  - 'steam machine'
+  - proton
+  - 'deck verified'
+- slug: pc-handhelds
+  label: PC handhelds
+  words:
+  - 'rog (xbox )?ally'
+  - 'xbox ally'
+  - 'legion go'
+  - 'msi claw'
+  - ayaneo
+  - onexplayer
+  - onexfly
+  - 'gpd win'
+  - 'zotac zone'
+  - 'handheld (gaming )?pcs?'
+  case_words:
+  - GPD
+- slug: nintendo
+  label: Switch 2
+  words:
+  - 'switch 2'
+  - 'nintendo switch'
+  - 'joy-?cons?'
+  - 'switch lite'
+  - 'switch oled'
+- slug: retro
+  label: Retro & emulation
+  words:
+  - anbernic
+  - 'retroid( pocket)?'
+  - 'ayn (odin|thor)'
+  - 'odin [23]'
+  - miyoo
+  - 'analogue (pocket|3d)'
+  - playdate
+  - 'emulat\w*'
+  - 'retroarch'
+  - 'fpga'
+  - 'game boy'
+  - powkiddy
+  - trimui
+- slug: playstation
+  label: PlayStation
+  words:
+  - 'playstation portal'
+  - 'ps portal'
+  - 'playstation handheld'
+  - 'ps vita'
+  - 'remote play'
+  case_words:
+  - PSP
+- slug: chips
+  label: Chips & hardware
+  words:
+  - 'z2 extreme'
+  - 'z1 extreme'
+  - 'ryzen z\d'
+  - 'lunar lake'
+  - 'panther lake'
+  - 'snapdragon g\d'
+  - 'core ultra'
+  - 'oled screen'
+  - battery
+  - teardown
+  - 'mods?'
+- slug: deals
+  label: Deals
+  words:
+  - deals?
+  - 'discount\w*'
+  - 'on sale'
+  - 'lowest price'
+  - 'price (cut|drop)'
+  - 'black friday'
+  - 'cyber monday'
+- slug: reviews
+  label: Reviews
+  words:
+  - 'reviews?'
+  - 'hands-on'
+  - 'tested'
+  - 'benchmarks?'
+  - 'vs\.?'
