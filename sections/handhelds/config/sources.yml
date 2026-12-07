@@ -165,6 +165,7 @@
   google_news:
     keywords: 'intitle:Retroid OR intitle:AYN OR intitle:"AYANEO Pocket" OR intitle:"Android handheld"'
   weight: 0.8
+  require: '(?i)retroid|\bayn (thor|odin|loki)|\bodin ?[0-9]|ayaneo pocket|android (gaming )?handheld'   # "AYN" alone also matched place names
 - id: gn-linux-handhelds
   name: Google News (Linux handhelds)
   google_news:
