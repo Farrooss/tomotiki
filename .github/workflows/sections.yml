@@ -12,9 +12,10 @@ name: sections
 # CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (docs/HOSTING-PLAN.md, step 1). Until they
 # exist the job still collects and commits data, and says that it skipped the deploy.
 #
-# Branches other than main: the pipeline runs and commits data to that branch (so a branch
-# can be tried before merging), and with the Cloudflare secrets a preview version is uploaded
-# instead of a deploy: https://<branch>-tomotiki-<section>.<account>.workers.dev
+# Branches other than main only build the site from the data already in the branch (no
+# collecting, no Claude API calls, no data commits: a branch that collected its own data would
+# conflict with main's hourly data commits when merged). With the Cloudflare secrets a preview
+# version is uploaded instead of a deploy: https://<branch>-tomotiki-<section>.<account>.workers.dev
 #
 # To add a section: create sections/<name>/ (config/, data/.gitkeep, wrangler.jsonc) and add
 # <name> to the matrix below.
@@ -68,15 +69,21 @@ jobs:
       - name: Check config
         run: uv run tomopress check
 
+      # run:   collect, rank, build and commit data (main only)
+      # build: build from the committed data (other branches: preview only)
       - name: Is an update due?
         id: due
         env:
           EVENT: ${{ github.event_name }}
+          BRANCH: ${{ github.ref_name }}
         run: |
-          if [ "$EVENT" != "schedule" ] || uv run tomopress due; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
+          if [ "$BRANCH" != "main" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "build=true" >> "$GITHUB_OUTPUT"
+            echo "Branch $BRANCH: building from committed data only (data is collected on main)."
+          elif [ "$EVENT" != "schedule" ] || uv run tomopress due; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "build=true" >> "$GITHUB_OUTPUT"
           else
-            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "build=false" >> "$GITHUB_OUTPUT"
             echo "Not due yet (update_every_hours in sections/$SECTION/config/site.yml)."
           fi
 
@@ -94,6 +101,10 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TOMOPRESS_MODEL: ${{ vars.TOMOPRESS_MODEL || vars.TOMOTIKI_MODEL }}
         run: uv run tomopress run
+
+      - name: Build from committed data
+        if: ${{ steps.due.outputs.run != 'true' && steps.due.outputs.build == 'true' }}
+        run: uv run tomopress build
 
       - name: Report sources
         if: ${{ steps.due.outputs.run == 'true' }}
@@ -125,7 +136,7 @@ jobs:
           exit 1
 
       - name: Deploy to Cloudflare
-        if: ${{ steps.due.outputs.run == 'true' }}
+        if: ${{ steps.due.outputs.build == 'true' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
