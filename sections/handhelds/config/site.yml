@@ -1,0 +1,26 @@
+# tomotiki's handheld gaming section: https://handhelds.tomotiki.app/ (planned 2026-12-07).
+# Same engine and options as the tech site (config/site.yml); every option is in docs/CONFIG.md.
+# Built with TOMOPRESS_ROOT=sections/handhelds, so this section's data/ and site/ live next to
+# this config/ folder.
+name: tomotiki handhelds
+tagline: |
+  Handheld gaming news with a pulse.
+  Steam Deck, Switch 2, PC handhelds and retro pocket consoles, ranked by how many outlets cover them.
+subject: handheld gaming (Steam Deck and SteamOS, Nintendo Switch 2, Windows handheld PCs like ROG Ally and Legion Go, PlayStation Portal, retro and emulation handhelds like Anbernic, Retroid, AYN and Miyoo)
+language: en
+# normal = 4-day window: a niche with fewer stories per day than tech
+pace: normal
+update_every_hours: 2
+entities: devices, companies, chips, prices and games
+# Niche sites sit closer together in embedding space than broad tech; start like the
+# football section and tune after a few days of real data.
+threshold: 0.78
+rewrite: true
+credit: false
+# Teal, the colour of a screen glow; the logo's "t" and the hottest stories take it.
+accent:
+  hot: "#2ec4b6"
+  warm: "#a78bfa"
+  hot_light: "#0f8a80"
+  warm_light: "#6a52d4"
+base_url: https://handhelds.tomotiki.app/
