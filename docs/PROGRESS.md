@@ -74,6 +74,15 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-07 (morning: owner's direction for both sections)
+- **handhelds:** "no Nintendo, less mainstream": Android and Linux handhelds (AYN, Retroid, Anbernic,
+  Miyoo, TrimUI...), emulation on them, mods and niche devices. Nintendo/Switch/PlayStation sources removed;
+  site-wide `exclude` drops Nintendo/console stories unless they are about emulation or an enthusiast
+  device. Added CNX Software, Hackaday, Android Police, Android Central and Google News searches for
+  Android handhelds, Linux handhelds, emulation (gaming only) and the niche PC makers. New topics.
+  After the change: 26 sources (25 ok), 46 stories, led by Anbernic, MANGMI, AYANEO, emulation and Proton news.
+- **manutd:** "the team, not tabloid celebrity stories": The Sun and Express paused; site-wide `exclude`
+  drops celebrity, cars, partners, reality TV and betting stories; club site weight 2.5. 88 stories.
 ### 2026-12-07 (sections and the Cloudflare plan)
 - docs/HOSTING-PLAN.md: how to move hosting from GitHub Pages to Cloudflare Workers, step by step.
   Code is still merged to `main` here (engine: tomopress-template first); Cloudflare only serves.
