@@ -50,7 +50,7 @@ it is what the next Claude session starts from.
    - On the Cloudflare move: enable Cloudflare's server-side analytics too (counts RSS readers and script blockers;
      GitHub Pages has no logs). Multi-section: one GoatCounter site per subdomain, or one combined site.
    - Later: optional small ranking boost from clicks (keep minor), weekly summary of top pages/clicks/referrers.
-9. **Sections (2026-12-07, branch `ccr-c6c79cf6-lgvtph`, not merged):** manutd.tomotiki.app and
+9. **Sections (2026-12-07, merged to `main` the same day):** manutd.tomotiki.app and
    handhelds.tomotiki.app live in `sections/<name>/` (see sections/README.md), built by
    `.github/workflows/sections.yml`. They go live on Cloudflare Workers once the owner adds the
    `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` secrets and merges. Moving tech itself to Cloudflare:
@@ -74,6 +74,14 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-07 (evening: review fixes, merged)
+- `sections.yml`: only `main` collects and commits section data. Other branches build from the data
+  they already have and upload a preview; before this, branch runs committed data that would have
+  conflicted with main's hourly data commits on every merge (and spent API credits on test branches).
+- manutd topics: "carrington" removed from Academy (it tagged every protest story as Academy); new
+  **Fans** topic (protests, supporters' groups, the 1958, boycotts, banners, ticket prices).
+- manutd `exclude` narrowed so club news is not dropped: no plain "car", "instagram", "tiktok",
+  "holiday", "dinner", "snapped" or "7/10 to" (player statements, holiday fixtures, "snapped up").
 ### 2026-12-07 (morning: owner's direction for both sections)
 - **handhelds:** "no Nintendo, less mainstream": Android and Linux handhelds (AYN, Retroid, Anbernic,
   Miyoo, TrimUI...), emulation on them, mods and niche devices. Nintendo/Switch/PlayStation sources removed;
@@ -95,7 +103,8 @@ it is what the next Claude session starts from.
   - Logo: the tomotiki wordmark plus the section name; favicon in the section's colours.
 - `sections.yml`: hourly, `tomopress due` per section, own Actions cache per section, commits
   `sections/<name>/data/*.json`, deploys with wrangler when the Cloudflare secrets exist (else a notice).
-  Branches `ccr-*` / `claude/*` also run and commit data there; with secrets they upload a preview version.
+  Branches `ccr-*` / `claude/*` only build from their committed data (no collecting, no data commits);
+  with secrets they upload a preview version.
 - tomopress SUGGESTIONS gained items 11 (blogs page) and 12 (podcasts with an audio player), owner request.
 ### 2026-12-04 (evening: editor overrides and archive)
 - Took the new tomopress engine from the template (main 81c5d18) by hand: engine paths
