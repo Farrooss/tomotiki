@@ -91,15 +91,15 @@
 - id: nintendo-life  # verified
   name: Nintendo Life
   feed: https://www.nintendolife.com/feeds/latest
-  weight: 2.0
+  weight: 1.5
   site: https://www.nintendolife.com/
-  require: '(?i)switch 2|switch lite|switch oled|joy-?con|handheld|hardware|console|firmware|system update|nintendo direct|price'
+  require: '(?i)switch 2 (price|sales|sold|update|firmware|system|hardware|console|bundle|dock|battery|screen|display|stock|shortage|edition|model|lite|pro|oled)|joy-?con|system update|firmware|handheld mode|nintendo (hardware|console|handheld)|new nintendo hardware'
 - id: nintendo-everything  # verified
   name: Nintendo Everything
   feed: https://nintendoeverything.com/feed/
-  weight: 1.5
+  weight: 1.0
   site: https://nintendoeverything.com/
-  require: '(?i)switch 2|switch lite|switch oled|joy-?con|handheld|hardware|console|firmware|system update|nintendo direct|price'
+  require: '(?i)switch 2 (price|sales|sold|update|firmware|system|hardware|console|bundle|dock|battery|screen|display|stock|shortage|edition|model|lite|pro|oled)|joy-?con|system update|firmware|handheld mode|nintendo (hardware|console|handheld)|new nintendo hardware'
 - id: push-square  # verified
   name: Push Square
   feed: https://www.pushsquare.com/feeds/latest
@@ -129,7 +129,7 @@
   feed: https://www.tomsguide.com/feeds/tag/nintendo-switch
   weight: 1.5
   site: https://www.tomsguide.com/
-  require: '(?i)switch 2|switch lite|switch oled|joy-?con|handheld|console|firmware|system update|price'
+  require: '(?i)switch 2 (price|sales|sold|update|firmware|system|hardware|console|bundle|dock|battery|screen|display|stock|shortage|edition|model|lite|pro|oled)|joy-?con|system update|firmware|handheld mode|nintendo (hardware|console|handheld)|new nintendo hardware'
 
 # --- Whole-site feeds of big outlets, filtered to handheld stories -----------
 - id: the-verge  # verified
@@ -229,3 +229,15 @@
     site: digitalfoundry.net
     keywords: 'intitle:"Steam Deck" OR intitle:handheld OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"Switch 2"'
   weight: 2.0
+
+# --- Whole-web Google News searches (added 2026-12-07 after the first run was thin) ---
+- id: gn-pc-handhelds
+  name: Google News (PC handhelds)
+  google_news:
+    keywords: 'intitle:"Steam Deck" OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"MSI Claw" OR intitle:"SteamOS"'
+  weight: 0.8
+- id: gn-retro-handhelds
+  name: Google News (retro handhelds)
+  google_news:
+    keywords: 'intitle:Anbernic OR intitle:Retroid OR intitle:"AYN Thor" OR intitle:"AYN Odin" OR intitle:Miyoo OR intitle:"Analogue Pocket" OR intitle:Playdate'
+  weight: 0.8

@@ -61,7 +61,9 @@ Keep that path cheap:
 - Hosting: GitHub Pages serves one custom domain per repo (one repo per section, or move to
   Cloudflare Pages/Workers which handle many subdomains from one project).
 - Branding: the logo stays site-wide; "Tech news with a pulse" is the tech section's tagline.
-Not implemented yet — do it as a refactor once the tech pipeline runs reliably.
+**Started 2026-12-07** without an engine change: tech stays at the repo root (`config/`, `data/`);
+each other section is `sections/<name>/` built with `TOMOPRESS_ROOT` (see sections/README.md) and served
+by Cloudflare Workers (docs/HOSTING-PLAN.md). Moving tech into `sections/tech/` is optional later.
 
 ## File ownership
 - tomotiki: `config/` (settings, sources, topics, logo), `docs/`, `design/`, `.github/workflows/update.yml`

@@ -99,12 +99,11 @@ jobs:
         if: ${{ steps.due.outputs.run == 'true' }}
         continue-on-error: true
         run: |
-          {
-            echo "## $SECTION: sources"
-            echo '```'
-            uv run tomopress check-sources 2>&1 | tail -n 80
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          out=$(uv run tomopress check-sources 2>&1 | tail -n 150)
+          { echo "## $SECTION: sources"; echo '```'; echo "$out"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # Also as one annotation, which the API and the run page show without opening logs.
+          body=$(echo "$out" | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          echo "::notice title=$SECTION sources::$body"
 
       - name: Commit data
         if: ${{ steps.due.outputs.run == 'true' }}
