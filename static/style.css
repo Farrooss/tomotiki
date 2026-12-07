@@ -258,11 +258,13 @@ h1,h2,.ev a{overflow-wrap:break-word}
   .word.logo.w-l{font-size:32px}
   .word.logo.w-xl{font-size:27px}
 }
-@media (max-width:1024px) and (min-width:761px){
-  /* long names: the tagline moves under the wordmark instead of being squeezed beside it */
-  .mast:has(.w-l,.w-xl){grid-template-columns:1fr auto;row-gap:10px}
-  .mast:has(.w-l,.w-xl) .stats{grid-column:2;grid-row:1}
-  .mast:has(.w-l,.w-xl) .tag{grid-column:1/-1;grid-row:2;max-width:none}
+@media (max-width:1200px) and (min-width:761px){
+  /* below full desktop width the tagline moves under the wordmark instead of being squeezed
+     between it and the stats (it fell to 1-3 words per line at ~770px, worse with a logo.html
+     that is wider than the site name) */
+  .mast{grid-template-columns:1fr auto;row-gap:10px}
+  .mast .stats{grid-column:2;grid-row:1}
+  .mast .tag{grid-column:1/-1;grid-row:2;max-width:none}
 }
 @media (max-width:760px){
   .word.logo,.word.logo.w-s{font-size:38px}
