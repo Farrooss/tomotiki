@@ -85,7 +85,6 @@
   - 'u18s?|u21s?'
   - 'teenager'
   - 'wonderkid'
-  - 'carrington'
   - 'prospect'
   - 'debut'
   - 'fa youth cup'
@@ -99,6 +98,18 @@
   - 'marc skinner'
   case_words:
   - WSL
+- slug: fans
+  label: Fans
+  # Added 2026-12-07: the Carrington protests had no topic and landed in Academy/Ownership.
+  words:
+  - 'protest\w*'
+  - 'supporters?'
+  - "supporters'? (group|trust)"
+  - 'fan (group|groups|march|revolt|revolution)'
+  - 'the 1958'
+  - 'boycott\w*'
+  - 'banners?'
+  - 'ticket prices?'
 - slug: ownership
   label: Ownership
   words:
@@ -117,5 +128,4 @@
   - 'stadium'
   - 'new old trafford'
   - 'redundanc(?:y|ies)'
-  - 'ticket prices?'
   - 'beckham'
