@@ -73,6 +73,22 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-07 (late evening: sections live, header fix, cron problem)
+- **Sections live:** CLOUDFLARE_API_TOKEN (token "tomotiki-sections-deploy": Workers Scripts/Routes
+  edit + DNS edit, no expiry) and CLOUDFLARE_ACCOUNT_ID added as repo secrets. First deploy 21:21 local:
+  https://manutd.tomotiki.app/ and https://handhelds.tomotiki.app/ (also
+  tomotiki-<section>.farrooss.workers.dev). Custom domains were created by `wrangler deploy` itself.
+- **Header at medium widths (engine, template 2db498a):** from 761 to 1200px the tagline now sits under
+  the wordmark on every site. It used to sit between wordmark and stats and fell to 1-3 words per line
+  at ~770px (5 lines on tech, 22 on handhelds). Full desktop width is unchanged; tech's header is ~40px
+  taller at medium widths.
+- **handhelds:** gn-emulation `require` no longer contains a bare "azahar": it matched Castellon Costa
+  Azahar airport. Azahar emulator stories still pass via "3DS"/"emulator".
+- **Domain:** tomotiki.app is the only domain; tomotiki.com mentions removed (the owner does not own it).
+- **Scheduled updates are unreliable:** GitHub has fired update.yml's hourly cron only ~3 times a day
+  since 2026-12-04 (every 8-9 h), and not at all from 01:48Z to 18:20Z today. Manual runs work. Planned
+  fix if it keeps happening: a Cloudflare Worker cron trigger that calls `workflow_dispatch` for
+  `update` and `sections` hourly, using a fine-grained GitHub token (Actions: write on this repo only).
 ### 2026-12-07 (evening: review fixes, merged)
 - `sections.yml`: only `main` collects and commits section data. Other branches build from the data
   they already have and upload a preview; before this, branch runs committed data that would have
