@@ -23,8 +23,7 @@ it is what the next Claude session starts from.
 4. Tune clustering on a few days of real data; consider entity-based saga merging (known issue 2).
 5. Bump GitHub Actions that target deprecated Node 20 (cache@v4, configure-pages@v5,
    setup-uv@v6, deploy-pages@v4) when newer majors exist.
-6. ✅ **Custom domain live 2026-12-07: https://tech.tomotiki.app/** (tomotiki.com is held by a gambling-spam
-   network, not for sale). tomotiki.app registered at Cloudflare (owner's account, auto-renew, expires 2027-12-06).
+6. ✅ **Custom domain live 2026-12-07: https://tech.tomotiki.app/**. tomotiki.app registered at Cloudflare (owner's account, auto-renew, expires 2027-12-06).
    DNS: `CNAME tech -> farrooss.github.io`, **DNS only** (grey cloud; GitHub must see it to renew the cert).
    Pages custom domain set via API, HTTPS enforced, cert approved; farrooss.github.io/tomotiki/ 301s to it.
    `base_url` set in config/site.yml. Apex tomotiki.app → tech.tomotiki.app: proxied `A @ 192.0.2.1` placeholder + Cloudflare
@@ -175,7 +174,7 @@ it is what the next Claude session starts from.
   Eval script idea: count pairs (A above B, B has more outlets and is newer) — keep it low when tuning.
 ### 2026-12-03 (clean URLs)
 - Pages are folders now: `/ai/`, `/latest/` instead of `ai.html` (owner wants clean URLs; future
-  form `tech.tomotiki.com/ai`). Links are relative with a `root` prefix. Old `*.html` URLs were live
+  form `tech.tomotiki.app/ai`). Links are relative with a `root` prefix. Old `*.html` URLs were live
   for ~1 hour only, so no redirects were added.
 ### 2026-12-03 (topics)
 - Topics now come from each article's own title/summary via regex rules (`tomotiki/topics.py`):

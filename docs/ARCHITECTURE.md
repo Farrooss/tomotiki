@@ -51,7 +51,7 @@ See `tomopress/models.py` (single source of truth): `Source`, `Article`, `Story`
 ## Future: multiple sections (owner's plan, 2026-12-03)
 Tech is planned to become ONE section of a wider site with niche news sections (owner thinks
 niche topics will grow readership). **Each section gets its own subdomain**, topics are paths:
-`tech.tomotiki.com/ai`, `manutd.tomotiki.com/transfers`; `tomotiki.com` becomes a hub.
+`tech.tomotiki.app/ai`, `manutd.tomotiki.app/transfers`; `tomotiki.app` becomes a hub.
 Keep that path cheap:
 - One sources file + data dir + built site per section (e.g. `sections/tech/sources.yml`,
   `data/tech/`, `site/tech/`); each section's site is deployed at the ROOT of its subdomain, so
