@@ -36,7 +36,7 @@
 - id: mirror-football
   name: Mirror Football
   feed: https://www.mirror.co.uk/all-about/manchester-united-fc?service=rss
-  weight: 1.5
+  weight: 1.0   # tabloid; kept for its volume of club news, celebrity stories filtered by site.yml exclude
   site: https://www.mirror.co.uk
 - id: the-athletic
   name: The Athletic
@@ -65,7 +65,7 @@
   name: Club site
   google_news:
     site: manutd.com/en/news
-  weight: 2.0
+  weight: 2.5   # the club's own news, raised 2026-12-07
   site: https://www.manutd.com/
 - id: guardian-football
   name: Guardian Football
@@ -108,6 +108,7 @@
     keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
     country: GB
   weight: 1.0
+  enabled: false   # tabloid: celebrity and gossip stories, removed at the owner's request 2026-12-07
 - id: the-sun
   name: The Sun
   google_news:
@@ -115,6 +116,7 @@
     keywords: 'intitle:"Man Utd" OR intitle:"Manchester United" OR intitle:"Man United"'
     country: GB
   weight: 1.0
+  enabled: false   # tabloid: celebrity and gossip stories, removed at the owner's request 2026-12-07
 - id: united-women
   name: Google News (United Women)
   google_news:

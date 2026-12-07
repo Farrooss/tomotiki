@@ -5,8 +5,8 @@
 name: tomotiki handhelds
 tagline: |
   Handheld gaming news with a pulse.
-  Steam Deck, Switch 2, PC handhelds and retro pocket consoles, ranked by how many outlets cover them.
-subject: handheld gaming (Steam Deck and SteamOS, Nintendo Switch 2, Windows handheld PCs like ROG Ally and Legion Go, PlayStation Portal, retro and emulation handhelds like Anbernic, Retroid, AYN and Miyoo)
+  Android and Linux handhelds, emulation, mods and odd little devices, ranked by how many outlets cover them.
+subject: enthusiast handheld gaming (Android handhelds like AYN Thor/Odin, Retroid and AYANEO Pocket; Linux retro handhelds like Anbernic, Miyoo, TrimUI and PowKiddy; emulation, custom firmware and mods; Steam Deck and PC handhelds). Not Nintendo or console news.
 language: en
 # normal = 4-day window: a niche with fewer stories per day than tech
 pace: normal
@@ -24,3 +24,7 @@ accent:
   hot_light: "#0f8a80"
   warm_light: "#6a52d4"
 base_url: https://handhelds.tomotiki.app/
+# Owner, 2026-12-07: no Nintendo or console news, less mainstream. Drop articles about Nintendo,
+# Switch and PlayStation, unless they are about emulation or one of the enthusiast devices
+# (then "GameCube on the Retroid Pocket 6" stays). Applies to stored articles on the next run too.
+exclude: '(?s)^(?!.*(?:emulat|retroid|anbernic|\bayn\b|\bodin\b|\bthor\b|miyoo|trimui|powkiddy|ayaneo|rocknix|knulli|muos|batocera|arkos|winlator)).*(?:nintendo|switch 2|switch lite|switch oled|joy-?con|eshop|zelda|super mario|pok[eé]mon|kirby|xenoblade|\bmetroid\b|playstation|\bps5\b|ps portal)'

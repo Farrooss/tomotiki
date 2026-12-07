@@ -1,248 +1,182 @@
-# Sources for the handhelds section (handheld gaming: Steam Deck, PC handhelds,
-# Switch 2, PlayStation Portal, retro handhelds, emulation). One entry per feed
-# (see docs/CONFIG.md for every field):
-#   id          short lowercase slug, unique
-#   name        display name shown on the page
-#   feed        RSS/Atom URL  (or a google_news: block instead, for outlets without a usable feed)
-#   google_news site: (domain, optionally with a section path) + keywords: (Google News search words)
-#   weight      0.5 small blog .. 3.0 biggest outlets
-#   site        the website the feed belongs to (informational)
-#   kind        blog for single-author/opinion blogs (shown in a "From the bloggers" box); default news
-#   require     regex; only articles whose title/summary match it are kept (used on general feeds)
+# Sources for the handhelds section: Android and Linux handhelds (AYN, Retroid, Anbernic, Miyoo,
+# TrimUI, AYANEO...), emulation on them, tinkering and niche devices, plus Steam Deck and PC
+# handhelds. Owner's direction 2026-12-07: no Nintendo or console news, less mainstream.
+# Nintendo/console stories are dropped site-wide by `exclude` in site.yml (emulation stories stay).
 #
-# Trailing comment on the id line: "# verified" = the feed URL was seen cited as a feed (the
-# site's own page, a feed directory, or the XML itself in search results) on 2026-12-07, or
-# was fetched and parsed for tomotiki's main config on 2026-12-03; "# unverified" = the usual
-# path for that site's CMS, not confirmed. Direct fetching was not possible from this session,
-# so run `uv run tomopress check` / a test collect before relying on the unverified ones.
+#   id       short lowercase slug, unique
+#   name     display name shown on the page
+#   feed     RSS/Atom URL, or a google_news: block for a Google News search
+#   weight   0.5 small blog .. 3.0 biggest outlets. The niche handheld sites weigh most here.
+#   require  regex; only articles whose title/summary match it are kept (general feeds)
+#   enabled  false pauses a source
+#
+# Checked by CI on every run (sections.yml "Report sources" annotation).
 
-# --- Dedicated handheld sites ------------------------------------------------
-- id: retro-dodo  # unverified
+# --- Dedicated handheld and emulation sites -----------------------------------
+- id: retro-handhelds
+  name: Retro Handhelds
+  feed: https://retrohandhelds.gg/feed/
+  weight: 2.5
+  site: https://retrohandhelds.gg/
+- id: retro-dodo
   name: Retro Dodo
   feed: https://retrododo.com/feed/
   weight: 2.0
   site: https://retrododo.com/
-- id: retro-handhelds  # unverified
-  name: Retro Handhelds
-  feed: https://retrohandhelds.gg/feed/
-  weight: 2.0
-  site: https://retrohandhelds.gg/
-- id: steam-deck-hq  # verified
-  name: Steam Deck HQ
-  feed: https://steamdeckhq.com/feed/
-  weight: 2.0
-  site: https://steamdeckhq.com/
-- id: gamingonlinux  # verified
-  name: GamingOnLinux
-  feed: https://www.gamingonlinux.com/article_rss.php
-  weight: 2.0
-  site: https://www.gamingonlinux.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|steam machine|anbernic|retroid|miyoo|emulat'
-- id: boiling-steam  # unverified
-  name: Boiling Steam
-  feed: https://boilingsteam.com/feed/
-  weight: 1.0
-  site: https://boilingsteam.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|anbernic|retroid|miyoo|emulat'
-- id: liliputing  # verified
-  name: Liliputing
-  feed: https://liliputing.com/feed/
-  weight: 1.5
-  site: https://liliputing.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|switch 2|anbernic|retroid|ayn (odin|thor)|odin [23]|miyoo|analogue pocket|playdate|emulat'
-- id: notebookcheck  # verified
-  name: Notebookcheck
-  feed: https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html
-  weight: 1.5   # all-articles feed with a filter; lowered after the first run (one-outlet stories led)
-  site: https://www.notebookcheck.net/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|switch 2|playstation portal|anbernic|retroid|ayn (odin|thor)|odin [23]|miyoo|analogue pocket|playdate|emulat'
-- id: droix  # unverified
+- id: droix
   name: DROIX
   feed: https://droix.net/blogs/feed/
   weight: 1.0
-  site: https://droix.net/blogs/
-- id: time-extension  # unverified
-  name: Time Extension
-  feed: https://www.timeextension.com/feeds/latest
+  site: https://droix.net/
+- id: steam-deck-hq
+  name: Steam Deck HQ
+  feed: https://steamdeckhq.com/feed/
   weight: 1.5
-  site: https://www.timeextension.com/
-  require: '(?i)handheld|anbernic|retroid|ayn (odin|thor)|odin [23]|miyoo|analogue|playdate|fpga|emulat|game boy|pocket|steam ?deck|switch 2|portable'
-- id: gamingbolt-steam-deck  # verified
-  name: GamingBolt
-  feed: https://gamingbolt.com/tag/steam-deck/feed
-  weight: 1.0
-  site: https://gamingbolt.com/
-  enabled: false   # tag feed silent for 95 days (2026-12-07 check)
-
-# --- Bloggers ----------------------------------------------------------------
-- id: retro-game-corps  # unverified
+  site: https://steamdeckhq.com/
+- id: retro-game-corps
   name: Retro Game Corps
   feed: https://retrogamecorps.com/feed/
   weight: 1.5
   site: https://retrogamecorps.com/
-  kind: blog
   enabled: false   # newest post 405 days old (2026-12-07 check)
-- id: obscure-handhelds  # unverified
+- id: obscure-handhelds
   name: Obscure Handhelds
   feed: https://obscurehandhelds.com/feed/
   weight: 0.5
-  site: https://obscurehandhelds.com/
   kind: blog
   enabled: false   # feed host does not resolve (2026-12-07 check)
 
-# --- Nintendo and PlayStation sites ------------------------------------------
-- id: nintendo-life  # verified
-  name: Nintendo Life
-  feed: https://www.nintendolife.com/feeds/latest
+# --- Linux, hardware and tinkering sites (filtered) ----------------------------
+- id: gamingonlinux
+  name: GamingOnLinux
+  feed: https://www.gamingonlinux.com/article_rss.php
+  weight: 2.0
+  site: https://www.gamingonlinux.com/
+  require: '(?i)steam ?deck|steamos|handheld|anbernic|retroid|miyoo|trimui|powkiddy|rocknix|knulli|muos|batocera|arkos|emulat|retroarch|proton|legion go|rog (xbox )?ally|xbox ally|msi claw|ayaneo|\bgpd\b|onexplayer'
+- id: boiling-steam
+  name: Boiling Steam
+  feed: https://boilingsteam.com/feed/
+  weight: 1.0
+  site: https://boilingsteam.com/
+  require: '(?i)steam ?deck|steamos|handheld|anbernic|retroid|miyoo|emulat|legion go|rog (xbox )?ally|ayaneo|\bgpd\b'
+- id: liliputing
+  name: Liliputing
+  feed: https://liliputing.com/feed/
+  weight: 2.0
+  site: https://liliputing.com/
+  require: '(?i)handheld|retroid|\bayn\b|odin [0-9]|\bthor\b|anbernic|miyoo|trimui|powkiddy|ayaneo|\bgpd\b|onexplayer|onexfly|steam ?deck|steamos|legion go|rog (xbox )?ally|xbox ally|msi claw|snapdragon g[0-9]|game ?boy|emulat|playdate'
+- id: cnx-software
+  name: CNX Software
+  feed: https://www.cnx-software.com/feed/
   weight: 1.5
-  site: https://www.nintendolife.com/
-  require: '(?i)switch 2 (price|sales|sold|update|firmware|system|hardware|console|bundle|dock|battery|screen|display|stock|shortage|edition|model|lite|pro|oled)|joy-?con|system update|firmware|handheld mode|nintendo (hardware|console|handheld)|new nintendo hardware'
-- id: nintendo-everything  # verified
-  name: Nintendo Everything
-  feed: https://nintendoeverything.com/feed/
-  weight: 1.0
-  site: https://nintendoeverything.com/
-  require: '(?i)switch 2 (price|sales|sold|update|firmware|system|hardware|console|bundle|dock|battery|screen|display|stock|shortage|edition|model|lite|pro|oled)|joy-?con|system update|firmware|handheld mode|nintendo (hardware|console|handheld)|new nintendo hardware'
-- id: push-square  # verified
-  name: Push Square
-  feed: https://www.pushsquare.com/feeds/latest
-  weight: 1.0
-  site: https://www.pushsquare.com/
-  require: '(?i)playstation portal|ps portal|\bportal\b|handheld|portable|ps vita|\bpsp\b|remote play'
-- id: pocket-tactics  # verified
-  name: Pocket Tactics
-  feed: https://www.pockettactics.com/mainrss.xml
-  weight: 1.0
-  site: https://www.pockettactics.com/
-  require: '(?i)steam ?deck|handheld|rog (xbox )?ally|xbox ally|legion go|switch 2|retroid|anbernic|ayn (odin|thor)|odin [23]|playstation portal|backbone|controller'
-
-# --- Handheld tag feeds of big outlets ---------------------------------------
-- id: toms-hardware-handhelds  # verified
+  site: https://www.cnx-software.com/
+  require: '(?i)handheld|game console|gaming console|retro gam|emulat|anbernic|retroid|\bayn\b|miyoo|trimui|powkiddy|ayaneo|\bgpd\b|game ?boy|batocera|rocknix|knulli|muos'
+- id: hackaday
+  name: Hackaday
+  feed: https://hackaday.com/blog/feed/
+  weight: 1.5
+  site: https://hackaday.com/
+  require: '(?i)handheld|game ?boy|emulat|retro ?(game|gaming|console)|anbernic|miyoo|retroid|steam ?deck|game console|playdate|psp|\bvita\b'
+- id: notebookcheck
+  name: Notebookcheck
+  feed: https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html
+  weight: 1.5
+  site: https://www.notebookcheck.net/
+  require: '(?i)handheld|retroid|\bayn\b|odin [0-9]|\bthor\b|anbernic|miyoo|trimui|powkiddy|ayaneo|\bgpd\b|onexplayer|onexfly|steam ?deck|steamos|legion go|rog (xbox )?ally|xbox ally|msi claw|snapdragon g[0-9]|emulat'
+- id: toms-hardware-handhelds
   name: Tom's Hardware
   feed: https://www.tomshardware.com/feeds/tag/handheld-gaming
-  weight: 2.5
+  weight: 2.0
   site: https://www.tomshardware.com/
-- id: techradar-steam-deck  # unverified (the same feed was seen at the /sg/ edition path)
-  name: TechRadar
-  feed: https://www.techradar.com/feeds/tag/steam-deck
-  weight: 2.0
-  site: https://www.techradar.com/
-- id: toms-guide-switch  # verified
-  name: Tom's Guide
-  feed: https://www.tomsguide.com/feeds/tag/nintendo-switch
-  weight: 1.5
-  site: https://www.tomsguide.com/
-  require: '(?i)switch 2 (price|sales|sold|update|firmware|system|hardware|console|bundle|dock|battery|screen|display|stock|shortage|edition|model|lite|pro|oled)|joy-?con|system update|firmware|handheld mode|nintendo (hardware|console|handheld)|new nintendo hardware'
 
-# --- Whole-site feeds of big outlets, filtered to handheld stories -----------
-- id: the-verge  # verified
-  name: The Verge
-  feed: https://www.theverge.com/rss/index.xml
-  weight: 2.5
-  site: https://www.theverge.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|switch 2|playstation portal|anbernic|retroid|ayn (odin|thor)|odin [23]|miyoo|analogue pocket|playdate|emulat'
-- id: pc-gamer  # verified
-  name: PC Gamer
-  feed: https://www.pcgamer.com/rss/
-  weight: 2.5
-  site: https://www.pcgamer.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|z2 extreme|lunar lake'
-- id: windows-central  # verified
-  name: Windows Central
-  feed: https://www.windowscentral.com/feed
-  weight: 2.0
-  site: https://www.windowscentral.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|z2 extreme|lunar lake'
-- id: ars-technica-gaming  # verified
-  name: Ars Technica
-  feed: https://feeds.arstechnica.com/arstechnica/gaming
-  weight: 2.0
-  site: https://arstechnica.com/gaming/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|switch 2|playstation portal|anbernic|retroid|analogue pocket|playdate|emulat'
-- id: engadget  # verified
-  name: Engadget
-  feed: https://www.engadget.com/rss.xml
-  weight: 2.0
-  site: https://www.engadget.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|switch 2|playstation portal|anbernic|retroid|analogue pocket|playdate|emulat'
-- id: eurogamer  # verified
-  name: Eurogamer / Digital Foundry
-  feed: https://www.eurogamer.net/feed
-  weight: 2.0
-  site: https://www.eurogamer.net/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|switch 2|playstation portal|anbernic|retroid|analogue pocket|playdate|emulat'
-- id: vgc  # verified
-  name: Video Games Chronicle
-  feed: https://www.videogameschronicle.com/feed/
-  weight: 2.0
-  site: https://www.videogameschronicle.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|switch 2|playstation portal|ps portal|analogue pocket|playdate'
-- id: polygon  # verified
-  name: Polygon
-  feed: https://www.polygon.com/rss/index.xml
-  weight: 2.0
-  site: https://www.polygon.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|switch 2|playstation portal|anbernic|retroid|analogue pocket|playdate|emulat'
-- id: xda  # verified
-  name: XDA
-  feed: https://www.xda-developers.com/feed/
-  weight: 1.5
-  site: https://www.xda-developers.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|retroid|anbernic|ayn (odin|thor)|odin [23]|emulat'
-- id: android-authority  # verified
+# --- Android sites (filtered) ---------------------------------------------------
+- id: android-authority
   name: Android Authority
   feed: https://www.androidauthority.com/feed/
   weight: 1.5
   site: https://www.androidauthority.com/
-  require: '(?i)handheld|retroid|anbernic|ayn (odin|thor)|odin [23]|ayaneo pocket|snapdragon g3|steam ?deck|switch 2|emulat'
-- id: wccftech  # verified
+  require: '(?i)handheld|retroid|\bayn\b|odin [0-9]|\bthor\b|anbernic|ayaneo|snapdragon g[0-9]|emulat|gamehub|winlator|game controller'
+- id: android-police
+  name: Android Police
+  feed: https://www.androidpolice.com/feed/
+  weight: 1.5
+  site: https://www.androidpolice.com/
+  require: '(?i)handheld|retroid|\bayn\b|odin [0-9]|\bthor\b|anbernic|ayaneo|snapdragon g[0-9]|emulat|gamehub|winlator'
+- id: android-central
+  name: Android Central
+  feed: https://www.androidcentral.com/feed
+  weight: 1.5
+  site: https://www.androidcentral.com/
+  require: '(?i)handheld|retroid|\bayn\b|odin [0-9]|\bthor\b|anbernic|ayaneo|snapdragon g[0-9]|emulat|gamehub|winlator'
+- id: xda
+  name: XDA
+  feed: https://www.xda-developers.com/feed/
+  weight: 1.5
+  site: https://www.xda-developers.com/
+  require: '(?i)handheld|retroid|\bayn\b|odin [0-9]|\bthor\b|anbernic|miyoo|ayaneo|\bgpd\b|steam ?deck|steamos|legion go|rog (xbox )?ally|emulat|winlator'
+
+# --- General tech and PC gaming (filtered to handhelds) ------------------------
+- id: the-verge
+  name: The Verge
+  feed: https://www.theverge.com/rss/index.xml
+  weight: 1.5
+  site: https://www.theverge.com/
+  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|anbernic|retroid|\bayn\b|miyoo|playdate|emulat'
+- id: pc-gamer
+  name: PC Gamer
+  feed: https://www.pcgamer.com/rss/
+  weight: 1.5
+  site: https://www.pcgamer.com/
+  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|anbernic|retroid|emulat'
+- id: windows-central
+  name: Windows Central
+  feed: https://www.windowscentral.com/feed
+  weight: 1.0
+  site: https://www.windowscentral.com/
+  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer'
+- id: ars-technica-gaming
+  name: Ars Technica
+  feed: https://feeds.arstechnica.com/arstechnica/gaming
+  weight: 1.5
+  site: https://arstechnica.com/gaming/
+  require: '(?i)steam ?deck|steamos|handheld|anbernic|retroid|\bayn\b|playdate|emulat'
+- id: engadget
+  name: Engadget
+  feed: https://www.engadget.com/rss.xml
+  weight: 1.0
+  site: https://www.engadget.com/
+  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|anbernic|retroid|\bayn\b|playdate|emulat'
+- id: wccftech
   name: Wccftech
   feed: https://wccftech.com/feed/
-  weight: 1.5
-  site: https://wccftech.com/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|switch 2|playstation portal|z2 extreme|snapdragon g3'
-- id: neowin  # verified
-  name: Neowin
-  feed: https://www.neowin.net/news/rss/
   weight: 1.0
-  site: https://www.neowin.net/
-  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|switch 2'
-
-# --- Google News searches (outlets without a usable handheld feed) -----------
-- id: ign-gn  # unverified
-  name: IGN
-  google_news:
-    site: ign.com
-    keywords: 'intitle:"Steam Deck" OR intitle:handheld OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"Switch 2" OR intitle:"PlayStation Portal"'
-  weight: 2.5
-  enabled: false   # Google News search returned nothing (2026-12-07 check)
-- id: gamesradar-gn  # unverified
-  name: GamesRadar+
-  google_news:
-    site: gamesradar.com/hardware/handhelds
-  weight: 2.0
-  enabled: false   # Google News search returned nothing (2026-12-07 check)
-- id: videocardz-gn  # unverified
+  site: https://wccftech.com/
+  require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|retroid|\bayn\b|snapdragon g[0-9]'
+- id: videocardz-gn
   name: VideoCardz
   google_news:
     site: videocardz.com
-    keywords: 'intitle:"Steam Deck" OR intitle:handheld OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"MSI Claw" OR intitle:"Z2 Extreme"'
-  weight: 1.5
-- id: digital-foundry-gn  # unverified
-  name: Digital Foundry
-  google_news:
-    site: digitalfoundry.net
-    keywords: 'intitle:"Steam Deck" OR intitle:handheld OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"Switch 2"'
-  weight: 2.0
+    keywords: 'intitle:handheld OR intitle:"Steam Deck" OR intitle:AYANEO OR intitle:GPD OR intitle:OneXPlayer OR intitle:Retroid OR intitle:AYN'
+  weight: 1.0
 
-# --- Whole-web Google News searches (added 2026-12-07 after the first run was thin) ---
+# --- Google News searches across the web ---------------------------------------
+- id: gn-android-handhelds
+  name: Google News (Android handhelds)
+  google_news:
+    keywords: 'intitle:Retroid OR intitle:"AYN Thor" OR intitle:"AYN Odin" OR intitle:"Odin 3" OR intitle:"AYANEO Pocket" OR intitle:"Android handheld" OR intitle:"Snapdragon G3"'
+  weight: 0.8
+- id: gn-linux-handhelds
+  name: Google News (Linux handhelds)
+  google_news:
+    keywords: 'intitle:Anbernic OR intitle:Miyoo OR intitle:TrimUI OR intitle:PowKiddy OR intitle:"Linux handheld" OR intitle:ROCKNIX OR intitle:Knulli OR intitle:muOS'
+  weight: 0.8
+- id: gn-emulation
+  name: Google News (emulation)
+  google_news:
+    keywords: 'intitle:emulator OR intitle:emulation OR intitle:Winlator OR intitle:RetroArch OR intitle:NetherSX2 OR intitle:Azahar OR intitle:GameNative OR intitle:"ES-DE"'
+  weight: 0.8
 - id: gn-pc-handhelds
   name: Google News (PC handhelds)
   google_news:
-    keywords: 'intitle:"Steam Deck" OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"MSI Claw" OR intitle:"SteamOS"'
-  weight: 0.8
-- id: gn-retro-handhelds
-  name: Google News (retro handhelds)
-  google_news:
-    keywords: 'intitle:Anbernic OR intitle:Retroid OR intitle:"AYN Thor" OR intitle:"AYN Odin" OR intitle:Miyoo OR intitle:"Analogue Pocket" OR intitle:Playdate'
-  weight: 0.8
+    keywords: 'intitle:"Steam Deck" OR intitle:SteamOS OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"MSI Claw" OR intitle:AYANEO OR intitle:GPD OR intitle:OneXPlayer'
+  weight: 0.6

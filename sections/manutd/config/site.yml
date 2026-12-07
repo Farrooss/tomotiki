@@ -23,3 +23,6 @@ accent:
   hot_light: "#b5121b"
   warm_light: "#9a6c00"
 base_url: https://manutd.tomotiki.app/
+# Owner, 2026-12-07: the team and the club only, no tabloid celebrity stories (players' cars,
+# dinners, partners, reality TV) and no betting. Applies to stored articles on the next run too.
+exclude: "i'?m a celeb|celebrity|\\bcelebs?\\b|love island|strictly come|reality (tv|star)|\\bcars?\\b|supercar|lamborghini|ferrari|rolls[- ]royce|bentley|range rover|mansion|girlfriend|boyfriend|\\bwife\\b|\\bwags?\\b|fianc[eé]e?|wedding|dinner|restaurant|nightclub|holiday|vacation|yacht|tattoo|fashion|outfit|instagram|tiktok|snapped|net worth|kai rooney|coleen|watch(es)? worth|bet builder|betting|odds (on|to|slashed|cut)|\\d+/\\d+ (to|favourites?)|horoscope|\\bquiz\\b"
