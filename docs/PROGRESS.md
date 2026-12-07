@@ -72,7 +72,7 @@ it is what the next Claude session starts from.
 
 ## Log
 ### 2026-12-04 (evening: editor overrides and archive)
-- Took the new tomopress engine from the template (main 81c5d18) by hand: engine paths
+- Took the new tomopress engine from the template (main 8fe46fc) by hand: engine paths
   (tomopress/, templates/, static/, tests/, examples/, pyproject.toml, uv.lock) copied as Update
   engine would, plus `.github/workflows/edit-story.yml` and `.github/ISSUE_TEMPLATE/edit-story.yml`
   (Update engine never copies `.github/`).
@@ -87,8 +87,8 @@ it is what the next Claude session starts from.
   ran on a copy of the live data: one run stored 30 stories (48 KB).
 ### 2026-12-04 (moved onto tomopress)
 - At the owner's request ("Rebase tomotiki on tomopress"), the `tomotiki/` package, `templates/`, `static/`,
-  `tests/` and `sources.yaml` were replaced by the tomopress template's engine (template `main` at 2579a0b
-  plus f9974d1 on its branch `ccr-938817f4-c9pwb1`: the density option and owner logo files).
+  `tests/` and `sources.yaml` were replaced by the tomopress template's engine (template `main` at 5906ac3
+  plus afc5ac1 on its branch `ccr-938817f4-c9pwb1`: the density option and owner logo files).
   tomotiki's own settings are in `config/`:
   - `site.yml`: name, tagline, fast pace, 2-hour updates, threshold 0.74, `credit: false`. The footer
     link would point at a private repo.
@@ -109,7 +109,7 @@ it is what the next Claude session starts from.
   run happens in CI.
 - Merged to `main` the same day at the owner's request ("Merge and test"); the template's branch was merged
   to its `main` too.
-- First CI run on tomopress (push of dfadc3f, 2026-12-04 09:16 UTC): tests, build (2 min 27 s, including the one-off
+- First CI run on tomopress (push of 745cb99, 2026-12-04 09:16 UTC): tests, build (2 min 27 s, including the one-off
   re-embed) and deploy passed. It committed data: 2,641 articles from 130 active sources → 200 stories.
 ### 2026-12-03 (density option)
 - Added a Compact / Comfortable / Big control (− / + next to the theme toggle), remembered per browser.
