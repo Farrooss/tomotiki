@@ -26,16 +26,16 @@
    "fans",
    "ownership"
   ],
-  "score": 5.249546,
+  "score": 5.219498,
   "first_seen": "2026-12-07T15:55:52Z",
   "last_updated": "2026-12-07T17:40:24Z",
   "pulse": [
    0,
    0,
-   0,
    1,
    0,
    1,
+   0,
    0,
    0
   ]
@@ -81,7 +81,7 @@
    "matches",
    "manager"
   ],
-  "score": 5.193975,
+  "score": 5.164245,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-07T16:50:00Z",
   "pulse": [
@@ -143,7 +143,7 @@
    "fans",
    "ownership"
   ],
-  "score": 4.380561,
+  "score": 4.355488,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-07T06:39:45Z",
   "pulse": [
@@ -185,7 +185,7 @@
   "topics": [
    "matches"
   ],
-  "score": 4.006627,
+  "score": 3.983693,
   "first_seen": "2026-12-07T03:34:21Z",
   "last_updated": "2026-12-07T15:18:17Z",
   "pulse": [
@@ -223,14 +223,14 @@
   "topics": [
    "matches"
   ],
-  "score": 3.482667,
+  "score": 3.462733,
   "first_seen": "2026-12-07T16:31:19Z",
   "last_updated": "2026-12-07T17:15:09Z",
   "pulse": [
-   1,
    0,
    0,
    2,
+   0,
    0,
    0,
    0,
@@ -272,7 +272,7 @@
    "manager",
    "matches"
   ],
-  "score": 3.085663,
+  "score": 3.068001,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-07T15:56:30Z",
   "pulse": [
@@ -316,14 +316,14 @@
   "topics": [
    "fans"
   ],
-  "score": 2.916501,
+  "score": 2.899807,
   "first_seen": "2026-12-05T12:06:00Z",
   "last_updated": "2026-12-07T17:14:42Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -354,7 +354,7 @@
    "matches",
    "injuries"
   ],
-  "score": 2.274487,
+  "score": 2.261468,
   "first_seen": "2026-12-07T11:27:52Z",
   "last_updated": "2026-12-07T14:29:17Z",
   "pulse": [
@@ -416,7 +416,7 @@
   "topics": [
    "fans"
   ],
-  "score": 2.160893,
+  "score": 2.148525,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-07T17:20:50Z",
   "pulse": [
@@ -452,7 +452,7 @@
   "topics": [
    "academy"
   ],
-  "score": 2.054954,
+  "score": 2.043192,
   "first_seen": "2026-12-07T09:01:36Z",
   "last_updated": "2026-12-07T14:26:37Z",
   "pulse": [
@@ -490,7 +490,7 @@
    "manager",
    "matches"
   ],
-  "score": 1.608841,
+  "score": 1.599632,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-07T16:19:29Z",
   "pulse": [
@@ -526,7 +526,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.519263,
+  "score": 1.510567,
   "first_seen": "2026-12-04T10:26:00Z",
   "last_updated": "2026-12-07T16:07:00Z",
   "pulse": [
@@ -564,7 +564,7 @@
   "topics": [
    "fans"
   ],
-  "score": 1.488985,
+  "score": 1.463563,
   "first_seen": "2026-12-05T12:06:00Z",
   "last_updated": "2026-12-07T05:00:00Z",
   "pulse": [
@@ -600,7 +600,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.443458,
+  "score": 1.435196,
   "first_seen": "2026-12-03T08:00:00Z",
   "last_updated": "2026-12-07T14:28:43Z",
   "pulse": [
@@ -634,13 +634,13 @@
   "topics": [
    "manager"
   ],
-  "score": 1.443412,
+  "score": 1.43515,
   "first_seen": "2026-12-07T17:01:33Z",
   "last_updated": "2026-12-07T17:01:33Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -671,7 +671,7 @@
   "topics": [
    "manager"
   ],
-  "score": 1.429992,
+  "score": 1.421806,
   "first_seen": "2026-12-03T23:51:57Z",
   "last_updated": "2026-12-07T16:03:11Z",
   "pulse": [
@@ -703,7 +703,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.401657,
+  "score": 1.393635,
   "first_seen": "2026-12-07T16:00:34Z",
   "last_updated": "2026-12-07T16:00:34Z",
   "pulse": [
@@ -735,7 +735,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.334694,
+  "score": 1.327054,
   "first_seen": "2026-12-07T14:18:52Z",
   "last_updated": "2026-12-07T14:18:52Z",
   "pulse": [
@@ -767,9 +767,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.233987,
+  "score": 1.226924,
   "first_seen": "2026-12-07T14:36:39Z",
   "last_updated": "2026-12-07T14:36:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9376682908203d87630943f4fad84d75ff3c5037",
+  "article_ids": [
+   "9376682908203d87630943f4fad84d75ff3c5037"
+  ],
+  "lead_article_id": "9376682908203d87630943f4fad84d75ff3c5037",
+  "url": "https://www.skysports.com/football/live-blog/11667/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "#AskKaveh: Your questions answered on Man City, Man Utd, Bezos and more!",
+  "headline": "#AskKaveh: Your questions answered on Man City, Man Utd, Bezos and more!",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Sky Sports"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.213036,
+  "first_seen": "2026-12-07T14:13:00Z",
+  "last_updated": "2026-12-07T14:13:00Z",
   "pulse": [
    0,
    0,
@@ -801,41 +833,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.231599,
+  "score": 1.210571,
   "first_seen": "2026-12-05T17:10:48Z",
   "last_updated": "2026-12-07T05:25:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9376682908203d87630943f4fad84d75ff3c5037",
-  "article_ids": [
-   "9376682908203d87630943f4fad84d75ff3c5037"
-  ],
-  "lead_article_id": "9376682908203d87630943f4fad84d75ff3c5037",
-  "url": "https://www.skysports.com/football/live-blog/11667/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "#AskKaveh: Your questions answered on Man City, Man Utd, Bezos and more!",
-  "headline": "#AskKaveh: Your questions answered on Man City, Man Utd, Bezos and more!",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Sky Sports"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.220019,
-  "first_seen": "2026-12-07T14:13:00Z",
-  "last_updated": "2026-12-07T14:13:00Z",
   "pulse": [
    0,
    0,
@@ -867,7 +867,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.212739,
+  "score": 1.205798,
   "first_seen": "2026-12-07T14:00:34Z",
   "last_updated": "2026-12-07T14:00:34Z",
   "pulse": [
@@ -901,7 +901,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.159059,
+  "score": 1.152424,
   "first_seen": "2026-12-07T15:44:31Z",
   "last_updated": "2026-12-07T15:44:31Z",
   "pulse": [
@@ -933,7 +933,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.144876,
+  "score": 1.138323,
   "first_seen": "2026-12-07T12:00:56Z",
   "last_updated": "2026-12-07T12:00:56Z",
   "pulse": [
@@ -968,7 +968,7 @@
    "matches",
    "fans"
   ],
-  "score": 1.112141,
+  "score": 1.105775,
   "first_seen": "2026-12-07T11:00:40Z",
   "last_updated": "2026-12-07T11:00:40Z",
   "pulse": [
@@ -1002,7 +1002,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 1.080486,
+  "score": 1.074301,
   "first_seen": "2026-12-07T13:18:41Z",
   "last_updated": "2026-12-07T13:18:41Z",
   "pulse": [
@@ -1036,11 +1036,11 @@
   "topics": [
    "manager"
   ],
-  "score": 1.064235,
+  "score": 1.058143,
   "first_seen": "2026-12-07T16:26:05Z",
   "last_updated": "2026-12-07T16:26:05Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -1075,7 +1075,7 @@
    "fans",
    "transfers"
   ],
-  "score": 1.016981,
+  "score": 1.01116,
   "first_seen": "2026-12-03T17:10:55Z",
   "last_updated": "2026-12-07T13:31:28Z",
   "pulse": [
@@ -1121,7 +1121,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.974859,
+  "score": 0.969279,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-07T10:37:00Z",
   "pulse": [
@@ -1155,7 +1155,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.942631,
+  "score": 0.926537,
   "first_seen": "2026-12-07T06:00:00Z",
   "last_updated": "2026-12-07T06:00:00Z",
   "pulse": [
@@ -1212,7 +1212,7 @@
    "manager",
    "fans"
   ],
-  "score": 0.928988,
+  "score": 0.913127,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-06T16:55:49Z",
   "pulse": [
@@ -1248,7 +1248,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.86397,
+  "score": 0.859024,
   "first_seen": "2026-12-07T09:12:59Z",
   "last_updated": "2026-12-07T15:11:49Z",
   "pulse": [
@@ -1280,7 +1280,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.863626,
+  "score": 0.858683,
   "first_seen": "2026-12-07T13:16:51Z",
   "last_updated": "2026-12-07T13:16:51Z",
   "pulse": [
@@ -1314,7 +1314,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.449956,
+  "score": 0.442274,
   "first_seen": "2026-12-06T21:00:00Z",
   "last_updated": "2026-12-06T21:27:53Z",
   "pulse": [
@@ -1352,7 +1352,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.393271,
+  "score": 0.386557,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-06T10:57:48Z",
   "pulse": [
@@ -1387,7 +1387,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.367317,
+  "score": 0.365215,
   "first_seen": "2026-12-05T20:39:12Z",
   "last_updated": "2026-12-07T10:00:34Z",
   "pulse": [
@@ -1421,7 +1421,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.299385,
+  "score": 0.294273,
   "first_seen": "2026-12-06T17:51:45Z",
   "last_updated": "2026-12-06T17:51:45Z",
   "pulse": [
@@ -1460,7 +1460,7 @@
    "fans",
    "ownership"
   ],
-  "score": 0.281587,
+  "score": 0.27678,
   "first_seen": "2026-12-05T12:30:00Z",
   "last_updated": "2026-12-06T15:34:20Z",
   "pulse": [
@@ -1492,7 +1492,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.265448,
+  "score": 0.260916,
   "first_seen": "2026-12-06T15:22:26Z",
   "last_updated": "2026-12-06T15:22:26Z",
   "pulse": [
@@ -1555,7 +1555,7 @@
    "matches",
    "fans"
   ],
-  "score": 0.244857,
+  "score": 0.240677,
   "first_seen": "2026-12-03T11:45:15Z",
   "last_updated": "2026-12-05T19:27:35Z",
   "pulse": [
@@ -1592,7 +1592,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.239149,
+  "score": 0.235066,
   "first_seen": "2026-12-04T15:02:00Z",
   "last_updated": "2026-12-06T11:54:51Z",
   "pulse": [
@@ -1631,7 +1631,7 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.236846,
+  "score": 0.232802,
   "first_seen": "2026-12-03T17:03:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
   "pulse": [
@@ -1665,7 +1665,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.232945,
+  "score": 0.228968,
   "first_seen": "2026-12-06T13:51:59Z",
   "last_updated": "2026-12-06T13:51:59Z",
   "pulse": [
@@ -1700,7 +1700,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.213426,
+  "score": 0.209782,
   "first_seen": "2026-12-06T15:08:02Z",
   "last_updated": "2026-12-06T15:11:30Z",
   "pulse": [
@@ -1734,7 +1734,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.209604,
+  "score": 0.206025,
   "first_seen": "2026-12-06T12:38:52Z",
   "last_updated": "2026-12-06T12:38:52Z",
   "pulse": [
@@ -1766,7 +1766,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.183568,
+  "score": 0.180433,
   "first_seen": "2026-12-06T11:07:01Z",
   "last_updated": "2026-12-06T11:07:01Z",
   "pulse": [
@@ -1805,7 +1805,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.163262,
+  "score": 0.160474,
   "first_seen": "2026-12-03T13:00:16Z",
   "last_updated": "2026-12-06T05:14:18Z",
   "pulse": [
@@ -1837,7 +1837,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.146723,
+  "score": 0.144218,
   "first_seen": "2026-12-06T07:31:37Z",
   "last_updated": "2026-12-06T07:31:37Z",
   "pulse": [
@@ -1869,7 +1869,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.123884,
+  "score": 0.121769,
   "first_seen": "2026-12-06T08:53:40Z",
   "last_updated": "2026-12-06T08:53:40Z",
   "pulse": [
@@ -1901,7 +1901,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.117829,
+  "score": 0.115817,
   "first_seen": "2026-12-06T06:00:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
   "pulse": [
@@ -1933,7 +1933,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.110551,
+  "score": 0.108664,
   "first_seen": "2026-12-06T05:15:51Z",
   "last_updated": "2026-12-06T05:15:51Z",
   "pulse": [
@@ -1969,7 +1969,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.098353,
+  "score": 0.096674,
   "first_seen": "2026-12-04T16:07:42Z",
   "last_updated": "2026-12-06T13:16:10Z",
   "pulse": [
@@ -2003,7 +2003,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.088404,
+  "score": 0.086895,
   "first_seen": "2026-12-06T05:00:00Z",
   "last_updated": "2026-12-06T05:00:00Z",
   "pulse": [
@@ -2035,7 +2035,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.068494,
+  "score": 0.067325,
   "first_seen": "2026-12-06T00:50:20Z",
   "last_updated": "2026-12-06T00:50:20Z",
   "pulse": [
@@ -2067,7 +2067,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.063122,
+  "score": 0.062044,
   "first_seen": "2026-12-05T22:47:46Z",
   "last_updated": "2026-12-05T22:47:46Z",
   "pulse": [
@@ -2099,7 +2099,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.06297,
+  "score": 0.061895,
   "first_seen": "2026-12-05T21:45:51Z",
   "last_updated": "2026-12-05T21:45:51Z",
   "pulse": [
@@ -2131,7 +2131,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.054089,
+  "score": 0.053165,
   "first_seen": "2026-12-05T20:00:34Z",
   "last_updated": "2026-12-05T20:00:34Z",
   "pulse": [
@@ -2165,7 +2165,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.048899,
+  "score": 0.048064,
   "first_seen": "2026-12-05T20:56:58Z",
   "last_updated": "2026-12-05T20:56:58Z",
   "pulse": [
@@ -2199,7 +2199,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.047383,
+  "score": 0.046574,
   "first_seen": "2026-12-05T21:48:07Z",
   "last_updated": "2026-12-05T21:48:07Z",
   "pulse": [
@@ -2231,7 +2231,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.046102,
+  "score": 0.045315,
   "first_seen": "2026-12-05T20:16:11Z",
   "last_updated": "2026-12-05T20:16:11Z",
   "pulse": [
@@ -2263,7 +2263,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.041659,
+  "score": 0.040948,
   "first_seen": "2026-12-05T18:00:00Z",
   "last_updated": "2026-12-05T18:00:00Z",
   "pulse": [
@@ -2302,7 +2302,7 @@
    "academy",
    "injuries"
   ],
-  "score": 0.040329,
+  "score": 0.039641,
   "first_seen": "2026-12-03T11:45:15Z",
   "last_updated": "2026-12-06T17:27:39Z",
   "pulse": [
@@ -2336,7 +2336,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.038643,
+  "score": 0.037983,
   "first_seen": "2026-12-05T21:24:00Z",
   "last_updated": "2026-12-05T21:24:00Z",
   "pulse": [
@@ -2370,7 +2370,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.037811,
+  "score": 0.037165,
   "first_seen": "2026-12-05T18:31:00Z",
   "last_updated": "2026-12-05T19:11:51Z",
   "pulse": [
@@ -2402,7 +2402,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034678,
+  "score": 0.034086,
   "first_seen": "2026-12-05T15:53:00Z",
   "last_updated": "2026-12-05T15:53:00Z",
   "pulse": [
@@ -2437,7 +2437,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.034001,
+  "score": 0.03342,
   "first_seen": "2026-12-05T17:58:18Z",
   "last_updated": "2026-12-05T17:58:18Z",
   "pulse": [
@@ -2471,7 +2471,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.030807,
+  "score": 0.030282,
   "first_seen": "2026-12-05T16:50:00Z",
   "last_updated": "2026-12-05T16:50:00Z",
   "pulse": [
@@ -2506,7 +2506,7 @@
    "matches",
    "women"
   ],
-  "score": 0.027456,
+  "score": 0.026987,
   "first_seen": "2026-12-05T17:27:20Z",
   "last_updated": "2026-12-05T17:27:20Z",
   "pulse": [
@@ -2540,7 +2540,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.023656,
+  "score": 0.023252,
   "first_seen": "2026-12-05T11:28:07Z",
   "last_updated": "2026-12-05T11:28:07Z",
   "pulse": [
@@ -2574,7 +2574,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.02038,
+  "score": 0.020032,
   "first_seen": "2026-12-04T09:08:00Z",
   "last_updated": "2026-12-05T12:03:51Z",
   "pulse": [
@@ -2611,7 +2611,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.019744,
+  "score": 0.019407,
   "first_seen": "2026-12-03T09:05:01Z",
   "last_updated": "2026-12-05T05:00:00Z",
   "pulse": [
@@ -2643,7 +2643,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017843,
+  "score": 0.017538,
   "first_seen": "2026-12-05T07:12:34Z",
   "last_updated": "2026-12-05T07:12:34Z",
   "pulse": [
@@ -2677,7 +2677,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.016735,
+  "score": 0.01645,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-05T06:28:12Z",
   "pulse": [
@@ -2711,7 +2711,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.014965,
+  "score": 0.01471,
   "first_seen": "2026-12-05T08:30:00Z",
   "last_updated": "2026-12-05T08:30:00Z",
   "pulse": [
@@ -2745,7 +2745,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.013806,
+  "score": 0.01357,
   "first_seen": "2026-12-05T05:15:11Z",
   "last_updated": "2026-12-05T05:15:11Z",
   "pulse": [
@@ -2779,7 +2779,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.01376,
+  "score": 0.013525,
   "first_seen": "2026-12-05T05:12:54Z",
   "last_updated": "2026-12-05T05:12:54Z",
   "pulse": [
@@ -2812,7 +2812,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012449,
+  "score": 0.012236,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-05T17:10:48Z",
   "pulse": [
@@ -2844,7 +2844,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012226,
+  "score": 0.012017,
   "first_seen": "2026-12-05T06:10:00Z",
   "last_updated": "2026-12-05T06:10:00Z",
   "pulse": [
@@ -2881,7 +2881,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.011397,
+  "score": 0.011202,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-04T20:00:05Z",
   "pulse": [
@@ -2916,7 +2916,7 @@
    "matches",
    "academy"
   ],
-  "score": 0.011219,
+  "score": 0.011028,
   "first_seen": "2026-12-05T05:10:30Z",
   "last_updated": "2026-12-05T05:10:30Z",
   "pulse": [
@@ -2954,7 +2954,7 @@
    "women",
    "matches"
   ],
-  "score": 0.009796,
+  "score": 0.009629,
   "first_seen": "2026-12-03T07:30:00Z",
   "last_updated": "2026-12-05T19:03:00Z",
   "pulse": [
@@ -2990,7 +2990,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.006842,
+  "score": 0.006725,
   "first_seen": "2026-12-03T23:51:57Z",
   "last_updated": "2026-12-04T15:56:00Z",
   "pulse": [
@@ -3024,7 +3024,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.006459,
+  "score": 0.006348,
   "first_seen": "2026-12-04T21:35:07Z",
   "last_updated": "2026-12-04T21:35:07Z",
   "pulse": [
@@ -3058,7 +3058,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.006332,
+  "score": 0.006224,
   "first_seen": "2026-12-04T21:21:28Z",
   "last_updated": "2026-12-04T21:21:28Z",
   "pulse": [
@@ -3090,7 +3090,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005283,
+  "score": 0.005193,
   "first_seen": "2026-12-04T19:16:02Z",
   "last_updated": "2026-12-04T19:16:02Z",
   "pulse": [
@@ -3125,7 +3125,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.004473,
+  "score": 0.004397,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-04T15:14:51Z",
   "pulse": [
@@ -3159,7 +3159,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.004384,
+  "score": 0.004309,
   "first_seen": "2026-12-04T16:00:45Z",
   "last_updated": "2026-12-04T16:00:45Z",
   "pulse": [
@@ -3194,7 +3194,7 @@
    "matches",
    "ownership"
   ],
-  "score": 0.003727,
+  "score": 0.003664,
   "first_seen": "2026-12-04T16:27:23Z",
   "last_updated": "2026-12-04T16:27:23Z",
   "pulse": [
@@ -3228,7 +3228,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.003454,
+  "score": 0.003395,
   "first_seen": "2026-12-04T14:21:44Z",
   "last_updated": "2026-12-04T14:21:44Z",
   "pulse": [
@@ -3262,7 +3262,7 @@
   "topics": [
    "academy"
   ],
-  "score": 0.003195,
+  "score": 0.00314,
   "first_seen": "2026-12-04T13:27:44Z",
   "last_updated": "2026-12-04T13:27:44Z",
   "pulse": [
@@ -3296,7 +3296,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.002377,
+  "score": 0.002336,
   "first_seen": "2026-12-04T11:15:54Z",
   "last_updated": "2026-12-04T11:15:54Z",
   "pulse": [
@@ -3330,7 +3330,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.002342,
+  "score": 0.002302,
   "first_seen": "2026-12-04T09:52:33Z",
   "last_updated": "2026-12-04T09:52:33Z",
   "pulse": [
@@ -3364,7 +3364,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.002126,
+  "score": 0.002089,
   "first_seen": "2026-12-04T09:58:32Z",
   "last_updated": "2026-12-04T09:58:32Z",
   "pulse": [
@@ -3396,7 +3396,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002004,
+  "score": 0.001969,
   "first_seen": "2026-12-04T10:39:06Z",
   "last_updated": "2026-12-04T10:39:06Z",
   "pulse": [
@@ -3430,7 +3430,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001795,
+  "score": 0.001764,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-04T08:01:14Z",
   "pulse": [
@@ -3464,7 +3464,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.001724,
+  "score": 0.001695,
   "first_seen": "2026-12-04T05:14:35Z",
   "last_updated": "2026-12-04T05:14:35Z",
   "pulse": [
@@ -3498,7 +3498,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001721,
+  "score": 0.001691,
   "first_seen": "2026-12-04T05:13:10Z",
   "last_updated": "2026-12-04T05:13:10Z",
   "pulse": [
@@ -3530,7 +3530,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001643,
+  "score": 0.001615,
   "first_seen": "2026-12-04T07:00:00Z",
   "last_updated": "2026-12-04T07:00:00Z",
   "pulse": [
@@ -3564,7 +3564,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.00159,
+  "score": 0.001563,
   "first_seen": "2026-12-03T15:21:08Z",
   "last_updated": "2026-12-04T08:34:32Z",
   "pulse": [
@@ -3599,7 +3599,7 @@
    "transfers",
    "women"
   ],
-  "score": 0.001513,
+  "score": 0.001487,
   "first_seen": "2026-12-04T08:00:00Z",
   "last_updated": "2026-12-04T08:00:00Z",
   "pulse": [
@@ -3633,7 +3633,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.00145,
+  "score": 0.001426,
   "first_seen": "2026-12-04T07:30:51Z",
   "last_updated": "2026-12-04T07:30:51Z",
   "pulse": [
@@ -3667,7 +3667,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001197,
+  "score": 0.001176,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
   "pulse": [
@@ -3699,7 +3699,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000613,
+  "score": 0.000602,
   "first_seen": "2026-12-03T19:37:08Z",
   "last_updated": "2026-12-03T19:37:08Z",
   "pulse": [
