@@ -62,18 +62,18 @@
    "space",
    "ev"
   ],
-  "score": 17.395383,
+  "score": 17.194658,
   "first_seen": "2026-12-06T06:09:39Z",
   "last_updated": "2026-12-07T18:08:42Z",
   "pulse": [
-   0,
    0,
    0,
    1,
    0,
    3,
    3,
-   1
+   1,
+   0
   ]
  },
  {
@@ -108,7 +108,7 @@
   "topics": [
    "business"
   ],
-  "score": 6.390246,
+  "score": 6.31651,
   "first_seen": "2026-12-07T13:38:39Z",
   "last_updated": "2026-12-07T17:41:00Z",
   "pulse": [
@@ -116,8 +116,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -158,14 +158,14 @@
    "microsoft",
    "cloud"
   ],
-  "score": 5.891232,
+  "score": 5.823254,
   "first_seen": "2026-12-07T06:16:21Z",
   "last_updated": "2026-12-07T17:10:00Z",
   "pulse": [
    0,
+   1,
+   1,
    0,
-   1,
-   1,
    0,
    0,
    0,
@@ -217,7 +217,7 @@
    "security",
    "ai"
   ],
-  "score": 5.610676,
+  "score": 5.545935,
   "first_seen": "2026-12-06T14:12:31Z",
   "last_updated": "2026-12-07T14:37:02Z",
   "pulse": [
@@ -263,16 +263,16 @@
    "policy",
    "social"
   ],
-  "score": 5.566312,
+  "score": 5.502082,
   "first_seen": "2026-12-07T11:31:22Z",
   "last_updated": "2026-12-07T17:45:02Z",
   "pulse": [
    0,
    0,
-   0,
    1,
    0,
    1,
+   0,
    0,
    0
   ]
@@ -307,17 +307,17 @@
   "topics": [
    "google"
   ],
-  "score": 5.367767,
+  "score": 5.305829,
   "first_seen": "2026-12-07T14:00:00Z",
   "last_updated": "2026-12-07T17:58:55Z",
   "pulse": [
-   0,
    2,
    1,
    0,
    0,
    0,
    1,
+   0,
    0
   ]
  },
@@ -349,7 +349,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 4.901833,
+  "score": 4.845271,
   "first_seen": "2026-12-07T18:00:00Z",
   "last_updated": "2026-12-07T18:02:31Z",
   "pulse": [
@@ -358,8 +358,8 @@
    0,
    0,
    0,
-   0,
    5,
+   0,
    0
   ]
  },
@@ -398,17 +398,63 @@
    "ai",
    "apple"
   ],
-  "score": 4.76045,
+  "score": 4.70552,
   "first_seen": "2026-12-06T15:00:01Z",
   "last_updated": "2026-12-07T16:47:08Z",
   "pulse": [
-   0,
    1,
    0,
    0,
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "69864e351445155073f4ec933c7cb8ed9b7359a5",
+  "article_ids": [
+   "69864e351445155073f4ec933c7cb8ed9b7359a5",
+   "c70988c61db2f064024bef9e623729f81aabee8a",
+   "f860aae0d3f76560f7ef21a4cd8013cbd2a7e5ad",
+   "7e7c43fd560a87217e6353d97b52ac7d056ec265",
+   "ed35b5957325f4441bea8143038242d9c5fcaad5",
+   "6fbe96b4e7b9d1c22bd7cc5e5d040912e13cfaab",
+   "bf1fe62193d591031e489f29afd26255a81707c2"
+  ],
+  "lead_article_id": "c70988c61db2f064024bef9e623729f81aabee8a",
+  "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "Slashdot",
+  "original_headline": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+  "headline": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+  "rewritten": false,
+  "description": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "CNBC",
+   "DigiTimes",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips",
+   "business",
+   "policy"
+  ],
+  "score": 4.471948,
+  "first_seen": "2026-12-05T07:25:30Z",
+  "last_updated": "2026-12-07T18:07:03Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
    0
   ]
  },
@@ -446,7 +492,7 @@
    "security",
    "ev"
   ],
-  "score": 4.5099,
+  "score": 4.457861,
   "first_seen": "2026-12-07T00:59:56Z",
   "last_updated": "2026-12-07T14:18:44Z",
   "pulse": [
@@ -488,13 +534,13 @@
    "business",
    "crypto"
   ],
-  "score": 4.395436,
+  "score": 4.344717,
   "first_seen": "2026-12-07T11:38:17Z",
   "last_updated": "2026-12-07T17:49:22Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    1,
    0,
    1,
@@ -531,15 +577,15 @@
    "space",
    "business"
   ],
-  "score": 4.334323,
+  "score": 4.284309,
   "first_seen": "2026-12-07T10:30:04Z",
   "last_updated": "2026-12-07T17:25:28Z",
   "pulse": [
-   0,
    1,
    0,
    0,
    1,
+   0,
    0,
    0,
    0
@@ -575,7 +621,7 @@
    "science",
    "security"
   ],
-  "score": 4.241067,
+  "score": 4.192129,
   "first_seen": "2026-12-07T10:25:36Z",
   "last_updated": "2026-12-07T17:46:04Z",
   "pulse": [
@@ -583,8 +629,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -627,7 +673,7 @@
    "chips",
    "policy"
   ],
-  "score": 4.181087,
+  "score": 4.132842,
   "first_seen": "2026-12-06T14:48:32Z",
   "last_updated": "2026-12-07T14:49:53Z",
   "pulse": [
@@ -639,6 +685,46 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "526541146bc64f783e9e2237d7de506652a1ad24",
+  "article_ids": [
+   "526541146bc64f783e9e2237d7de506652a1ad24",
+   "ae2d2665c0ae2399825e1b95ab00a22bc8ae8941",
+   "3bd9c05b5ddf8527f2534a49175a533b3d2a20f4",
+   "4e0dea22663cca88ec901f70d74fff2b2b346b0e"
+  ],
+  "lead_article_id": "526541146bc64f783e9e2237d7de506652a1ad24",
+  "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-file-explorer-folder-deletion-error-fix",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "File Explorer now tells you which app is blocking folder deletion in Windows 11",
+  "headline": "File Explorer now tells you which app is blocking folder deletion in Windows 11",
+  "rewritten": false,
+  "description": "Microsoft is finally fixing a nagging File Explorer issue that blocks files and folders from being deleted without telling you which app is using them.",
+  "outlets": [
+   "PC Gamer",
+   "TechSpot",
+   "Windows Central",
+   "XDA"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 3.653802,
+  "first_seen": "2026-12-07T13:59:12Z",
+  "last_updated": "2026-12-07T18:32:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -672,58 +758,58 @@
    "google",
    "mobile"
   ],
-  "score": 3.656971,
+  "score": 3.614774,
   "first_seen": "2026-12-07T04:42:08Z",
   "last_updated": "2026-12-07T17:36:51Z",
   "pulse": [
    0,
    0,
    0,
+   1,
+   1,
    0,
-   1,
-   1,
    0,
    0
   ]
  },
  {
-  "id": "c70988c61db2f064024bef9e623729f81aabee8a",
+  "id": "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
   "article_ids": [
-   "c70988c61db2f064024bef9e623729f81aabee8a",
-   "7e7c43fd560a87217e6353d97b52ac7d056ec265",
-   "ed35b5957325f4441bea8143038242d9c5fcaad5"
+   "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
+   "bd9ab3a17038c05dc33dcb9c5428dd4e158c286e",
+   "3f1b15fb070afa67a386cf04a756fe5066cfb2e9"
   ],
-  "lead_article_id": "c70988c61db2f064024bef9e623729f81aabee8a",
-  "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "The New York Times",
-  "original_headline": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-  "headline": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+  "lead_article_id": "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+  "headline": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
   "rewritten": false,
-  "description": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+  "description": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various artificial intelligence agents, potentially making the technology easier to adopt and…",
   "outlets": [
    "Bloomberg",
-   "The New York Times",
-   "DigiTimes"
+   "The Verge",
+   "The Next Web"
   ],
   "outlet_count": 3,
   "topics": [
+   "ai",
    "chips",
-   "business",
-   "policy"
+   "microsoft"
   ],
-  "score": 3.238278,
-  "first_seen": "2026-12-07T15:18:30Z",
-  "last_updated": "2026-12-07T17:33:00Z",
+  "score": 3.219317,
+  "first_seen": "2026-12-07T16:30:00Z",
+  "last_updated": "2026-12-07T18:26:12Z",
   "pulse": [
    0,
    0,
    1,
    0,
-   1,
    0,
    0,
-   0
+   0,
+   1
   ]
  },
  {
@@ -750,13 +836,13 @@
   "topics": [
    "social"
   ],
-  "score": 3.189298,
+  "score": 3.152497,
   "first_seen": "2026-12-07T17:00:00Z",
   "last_updated": "2026-12-07T17:00:00Z",
   "pulse": [
    0,
-   0,
    3,
+   0,
    0,
    0,
    0,
@@ -790,17 +876,17 @@
    "apple",
    "google"
   ],
-  "score": 2.967405,
+  "score": 2.933164,
   "first_seen": "2026-12-07T16:39:36Z",
   "last_updated": "2026-12-07T17:57:56Z",
   "pulse": [
-   0,
    1,
    0,
    1,
    0,
    0,
    1,
+   0,
    0
   ]
  },
@@ -830,7 +916,7 @@
    "business",
    "ai"
   ],
-  "score": 2.945293,
+  "score": 2.911307,
   "first_seen": "2026-12-07T13:16:05Z",
   "last_updated": "2026-12-07T17:55:49Z",
   "pulse": [
@@ -839,8 +925,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -871,7 +957,7 @@
    "ai",
    "mobile"
   ],
-  "score": 2.911515,
+  "score": 2.87792,
   "first_seen": "2026-12-07T15:51:01Z",
   "last_updated": "2026-12-07T18:11:41Z",
   "pulse": [
@@ -881,8 +967,8 @@
    0,
    0,
    0,
-   0,
-   2
+   2,
+   0
   ]
  },
  {
@@ -909,7 +995,7 @@
   "topics": [
    "security"
   ],
-  "score": 2.908862,
+  "score": 2.875297,
   "first_seen": "2026-12-07T14:33:53Z",
   "last_updated": "2026-12-07T17:42:00Z",
   "pulse": [
@@ -917,8 +1003,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -949,53 +1035,15 @@
   "topics": [
    "chips"
   ],
-  "score": 2.77597,
+  "score": 2.743938,
   "first_seen": "2026-12-06T18:00:22Z",
   "last_updated": "2026-12-07T17:16:56Z",
   "pulse": [
    0,
    0,
-   0,
    1,
    0,
    0,
-   0,
-   0
-  ]
- },
- {
-  "id": "526541146bc64f783e9e2237d7de506652a1ad24",
-  "article_ids": [
-   "526541146bc64f783e9e2237d7de506652a1ad24",
-   "ae2d2665c0ae2399825e1b95ab00a22bc8ae8941",
-   "3bd9c05b5ddf8527f2534a49175a533b3d2a20f4"
-  ],
-  "lead_article_id": "526541146bc64f783e9e2237d7de506652a1ad24",
-  "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-file-explorer-folder-deletion-error-fix",
-  "source_name": "Windows Central",
-  "first_reported_by": "Windows Central",
-  "original_headline": "File Explorer now tells you which app is blocking folder deletion in Windows 11",
-  "headline": "File Explorer now tells you which app is blocking folder deletion in Windows 11",
-  "rewritten": false,
-  "description": "Microsoft is finally fixing a nagging File Explorer issue that blocks files and folders from being deleted without telling you which app is using them.",
-  "outlets": [
-   "PC Gamer",
-   "Windows Central",
-   "XDA"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 2.68641,
-  "first_seen": "2026-12-07T13:59:12Z",
-  "last_updated": "2026-12-07T17:35:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   2,
    0,
    0,
    0
@@ -1029,7 +1077,7 @@
    "security",
    "policy"
   ],
-  "score": 2.666433,
+  "score": 2.635665,
   "first_seen": "2026-12-07T09:27:22Z",
   "last_updated": "2026-12-07T12:53:58Z",
   "pulse": [
@@ -1067,7 +1115,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.526378,
+  "score": 2.497226,
   "first_seen": "2026-12-07T08:05:24Z",
   "last_updated": "2026-12-07T18:13:49Z",
   "pulse": [
@@ -1076,8 +1124,47 @@
    0,
    0,
    0,
-   0,
    1,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "f7e9c24174d7ad4834c61929bfd6e4e6da18407b",
+  "article_ids": [
+   "f7e9c24174d7ad4834c61929bfd6e4e6da18407b",
+   "2c916a1bdabca74090711bb75784da64dcfc8454",
+   "d74ae2a04c5662822cbce9121b43e91b6db38686"
+  ],
+  "lead_article_id": "d74ae2a04c5662822cbce9121b43e91b6db38686",
+  "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+  "source_name": "The Verge",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "The PlayStation 5 is back in stock",
+  "headline": "The PlayStation 5 is back in stock",
+  "rewritten": false,
+  "description": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost.",
+  "outlets": [
+   "The Verge",
+   "Eurogamer",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "gaming",
+   "business"
+  ],
+  "score": 2.489249,
+  "first_seen": "2026-12-07T11:38:50Z",
+  "last_updated": "2026-12-07T18:30:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    1
   ]
  },
@@ -1111,58 +1198,18 @@
   "topics": [
    "apple"
   ],
-  "score": 2.489011,
+  "score": 2.46029,
   "first_seen": "2026-12-06T15:21:36Z",
   "last_updated": "2026-12-07T16:37:02Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "id": "69864e351445155073f4ec933c7cb8ed9b7359a5",
-  "article_ids": [
-   "69864e351445155073f4ec933c7cb8ed9b7359a5",
-   "f860aae0d3f76560f7ef21a4cd8013cbd2a7e5ad",
-   "bf1fe62193d591031e489f29afd26255a81707c2"
-  ],
-  "lead_article_id": "bf1fe62193d591031e489f29afd26255a81707c2",
-  "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "Slashdot",
-  "original_headline": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
-  "headline": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
-  "rewritten": false,
-  "description": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
-  "outlets": [
-   "The New York Times",
-   "DigiTimes",
-   "Slashdot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "cloud",
-   "security"
-  ],
-  "score": 2.395729,
-  "first_seen": "2026-12-05T07:25:30Z",
-  "last_updated": "2026-12-07T18:07:03Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
   ]
  },
  {
@@ -1189,7 +1236,7 @@
   "topics": [
    "security"
   ],
-  "score": 2.353965,
+  "score": 2.326802,
   "first_seen": "2026-12-07T12:21:42Z",
   "last_updated": "2026-12-07T15:48:02Z",
   "pulse": [
@@ -1230,7 +1277,7 @@
    "ai",
    "chips"
   ],
-  "score": 2.318435,
+  "score": 2.275387,
   "first_seen": "2026-12-06T21:04:00Z",
   "last_updated": "2026-12-07T12:29:58Z",
   "pulse": [
@@ -1270,7 +1317,7 @@
    "security",
    "microsoft"
   ],
-  "score": 2.276564,
+  "score": 2.250295,
   "first_seen": "2026-12-06T20:36:12Z",
   "last_updated": "2026-12-07T17:47:36Z",
   "pulse": [
@@ -1278,8 +1325,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -1308,7 +1355,7 @@
    "security",
    "ai"
   ],
-  "score": 2.21624,
+  "score": 2.190667,
   "first_seen": "2026-12-07T15:01:11Z",
   "last_updated": "2026-12-07T17:55:46Z",
   "pulse": [
@@ -1317,9 +1364,49 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
+  ]
+ },
+ {
+  "id": "ba45e105ede5f212ebc896254e343589ffd82d48",
+  "article_ids": [
+   "ba45e105ede5f212ebc896254e343589ffd82d48",
+   "251323ae8bee48419ea0a9fa3983d3f36a1e5571",
+   "f8379d7aed8f9bd890bbf834b1193aab4c01a761",
+   "f7d31710fddc225d603fee7fc9c873fd5f7bcdfb"
+  ],
+  "lead_article_id": "ba45e105ede5f212ebc896254e343589ffd82d48",
+  "url": "https://www.polygon.com/elder-scrolls-6-fan-plays-early",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+  "headline": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+  "rewritten": false,
+  "description": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
+  "outlets": [
+   "Eurogamer",
+   "Kotaku",
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming"
+  ],
+  "score": 2.186359,
+  "first_seen": "2026-12-06T14:37:29Z",
+  "last_updated": "2026-12-07T18:30:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -1346,7 +1433,7 @@
    "ai",
    "cloud"
   ],
-  "score": 2.156267,
+  "score": 2.131386,
   "first_seen": "2026-12-07T13:16:42Z",
   "last_updated": "2026-12-07T17:34:57Z",
   "pulse": [
@@ -1383,7 +1470,7 @@
    "mobile",
    "apple"
   ],
-  "score": 2.125076,
+  "score": 2.100555,
   "first_seen": "2026-12-07T16:00:00Z",
   "last_updated": "2026-12-07T17:55:41Z",
   "pulse": [
@@ -1392,8 +1479,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -1424,11 +1511,11 @@
   "topics": [
    "apple"
   ],
-  "score": 2.114431,
+  "score": 2.090033,
   "first_seen": "2026-12-06T10:24:34Z",
   "last_updated": "2026-12-07T16:50:00Z",
   "pulse": [
-   1,
+   0,
    1,
    0,
    0,
@@ -1462,52 +1549,14 @@
   "topics": [
    "ai"
   ],
-  "score": 2.107012,
+  "score": 2.0827,
   "first_seen": "2026-12-06T06:00:01Z",
   "last_updated": "2026-12-07T17:08:55Z",
   "pulse": [
    0,
    0,
-   0,
    1,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
-  "article_ids": [
-   "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
-   "bd9ab3a17038c05dc33dcb9c5428dd4e158c286e"
-  ],
-  "lead_article_id": "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-  "headline": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-  "rewritten": false,
-  "description": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various artificial intelligence agents, potentially making the technology easier to adopt and…",
-  "outlets": [
-   "Bloomberg",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "chips",
-   "microsoft"
-  ],
-  "score": 2.101813,
-  "first_seen": "2026-12-07T16:30:00Z",
-  "last_updated": "2026-12-07T17:10:59Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -1539,7 +1588,7 @@
    "ai",
    "gaming"
   ],
-  "score": 2.06755,
+  "score": 2.043692,
   "first_seen": "2026-12-05T12:39:45Z",
   "last_updated": "2026-12-07T17:52:54Z",
   "pulse": [
@@ -1548,8 +1597,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -1579,7 +1628,7 @@
    "microsoft",
    "science"
   ],
-  "score": 2.066142,
+  "score": 2.042301,
   "first_seen": "2026-12-06T16:24:58Z",
   "last_updated": "2026-12-07T16:21:24Z",
   "pulse": [
@@ -1615,7 +1664,7 @@
   "topics": [
    "ev"
   ],
-  "score": 2.06348,
+  "score": 2.03967,
   "first_seen": "2026-12-07T15:13:00Z",
   "last_updated": "2026-12-07T16:34:00Z",
   "pulse": [
@@ -1655,7 +1704,7 @@
    "apple",
    "chips"
   ],
-  "score": 2.042962,
+  "score": 2.019389,
   "first_seen": "2026-12-07T09:01:27Z",
   "last_updated": "2026-12-07T13:00:24Z",
   "pulse": [
@@ -1667,6 +1716,83 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "da2a59db87c3d9e909529f8339385621afa92837",
+  "article_ids": [
+   "da2a59db87c3d9e909529f8339385621afa92837",
+   "65a68fdd9bf22769fa3baa197fa0309c01888531"
+  ],
+  "lead_article_id": "da2a59db87c3d9e909529f8339385621afa92837",
+  "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+  "headline": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+  "rewritten": false,
+  "description": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+  "outlets": [
+   "The Register",
+   "BleepingComputer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "security"
+  ],
+  "score": 1.989304,
+  "first_seen": "2026-12-07T14:45:00Z",
+  "last_updated": "2026-12-07T18:25:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ec843b3a4570e64b1bc47a870cd9291419782d31",
+  "article_ids": [
+   "ec843b3a4570e64b1bc47a870cd9291419782d31",
+   "dfe74895718b7a4032d0f929aab6d3d8ed8dd3f1",
+   "5aa2ef7725cfc170b6cc93f8273c9fa9679e06ac",
+   "9cea2a53533fb7b7854fe6eba9008d5b1077d728",
+   "03d4c66810b06e0c77c100a4c8d2b17c9ec4f3a7",
+   "13535c26b878bebbbe36d3478f19d65862e903bb"
+  ],
+  "lead_article_id": "ec843b3a4570e64b1bc47a870cd9291419782d31",
+  "url": "https://www.macrumors.com/2026/12/07/apple-releases-watchos-27-3-rc",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Apple Releases watchOS 27.3, tvOS 27.3 and visionOS 27.3 RCs",
+  "headline": "Apple Releases watchOS 27.3, tvOS 27.3 and visionOS 27.3 RCs",
+  "rewritten": false,
+  "description": "Alongside release candidate versions of iOS 27.3 and iPadOS 27.3, Apple has released the watchOS 27.3, tvOS 27.3, and visionOS 27.3 release candidates. The software comes a week after the third software betas came out.",
+  "outlets": [
+   "9to5Mac",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.974274,
+  "first_seen": "2026-12-07T16:31:20Z",
+  "last_updated": "2026-12-07T18:31:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
   ]
  },
  {
@@ -1691,7 +1817,7 @@
   "topics": [
    "google"
   ],
-  "score": 1.9686,
+  "score": 1.945884,
   "first_seen": "2026-12-07T18:00:00Z",
   "last_updated": "2026-12-07T18:10:20Z",
   "pulse": [
@@ -1700,9 +1826,9 @@
    0,
    0,
    0,
-   0,
    1,
-   1
+   1,
+   0
   ]
  },
  {
@@ -1728,7 +1854,7 @@
    "ai",
    "google"
   ],
-  "score": 1.939651,
+  "score": 1.91727,
   "first_seen": "2026-12-07T15:31:00Z",
   "last_updated": "2026-12-07T17:43:22Z",
   "pulse": [
@@ -1736,8 +1862,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -1770,13 +1896,13 @@
    "chips",
    "business"
   ],
-  "score": 1.93665,
+  "score": 1.914303,
   "first_seen": "2026-12-07T03:59:18Z",
   "last_updated": "2026-12-07T16:58:04Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1806,57 +1932,18 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.922248,
+  "score": 1.900067,
   "first_seen": "2026-12-07T15:59:58Z",
   "last_updated": "2026-12-07T16:46:51Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
    0,
    0,
    0
-  ]
- },
- {
-  "id": "2036f27778c6100ebaece4a422ca5e4653c9fd99",
-  "article_ids": [
-   "2036f27778c6100ebaece4a422ca5e4653c9fd99",
-   "b794556fb4777daf020e30eb5a8c6933c0dd061d",
-   "dfe74895718b7a4032d0f929aab6d3d8ed8dd3f1",
-   "5aa2ef7725cfc170b6cc93f8273c9fa9679e06ac"
-  ],
-  "lead_article_id": "2036f27778c6100ebaece4a422ca5e4653c9fd99",
-  "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
-  "headline": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
-  "rewritten": false,
-  "description": "iOS 27.3 is expected to launch very soon , adding lots of iPhone features including one of my personal favorites: Adaptive Dark Mode. more…",
-  "outlets": [
-   "9to5Mac",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 1.898901,
-  "first_seen": "2026-12-07T16:31:20Z",
-  "last_updated": "2026-12-07T18:21:14Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   3
   ]
  },
  {
@@ -1881,7 +1968,7 @@
   "topics": [
    "space"
   ],
-  "score": 1.859251,
+  "score": 1.837797,
   "first_seen": "2026-12-07T16:10:08Z",
   "last_updated": "2026-12-07T17:58:40Z",
   "pulse": [
@@ -1890,8 +1977,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -1919,7 +2006,7 @@
    "security",
    "business"
   ],
-  "score": 1.849659,
+  "score": 1.828316,
   "first_seen": "2026-12-07T15:38:54Z",
   "last_updated": "2026-12-07T18:16:03Z",
   "pulse": [
@@ -1929,8 +2016,46 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "ede3f55c8c1d2d8fdf81d28ce9ba8da5c5ff8072",
+  "article_ids": [
+   "ede3f55c8c1d2d8fdf81d28ce9ba8da5c5ff8072",
+   "d045c31613bfc344741b06b3306a674b57ffe564"
+  ],
+  "lead_article_id": "ede3f55c8c1d2d8fdf81d28ce9ba8da5c5ff8072",
+  "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools",
+  "source_name": "CyberScoop",
+  "first_reported_by": "CyberScoop",
+  "original_headline": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+  "headline": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+  "rewritten": false,
+  "description": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback.",
+  "outlets": [
+   "CyberScoop",
+   "The Hacker News"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "ai",
+   "open-source"
+  ],
+  "score": 1.784901,
+  "first_seen": "2026-12-07T14:00:00Z",
+  "last_updated": "2026-12-07T17:50:04Z",
+  "pulse": [
    0,
-   1
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
   ]
  },
  {
@@ -1957,7 +2082,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.842936,
+  "score": 1.779873,
   "first_seen": "2026-12-07T05:49:05Z",
   "last_updated": "2026-12-07T12:11:55Z",
   "pulse": [
@@ -1993,12 +2118,12 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.785237,
+  "score": 1.764637,
   "first_seen": "2026-12-07T16:00:01Z",
   "last_updated": "2026-12-07T16:46:42Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2030,7 +2155,7 @@
    "ai",
    "gaming"
   ],
-  "score": 1.777454,
+  "score": 1.756944,
   "first_seen": "2026-12-07T14:30:09Z",
   "last_updated": "2026-12-07T17:57:40Z",
   "pulse": [
@@ -2039,8 +2164,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -2067,7 +2192,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.77235,
+  "score": 1.751899,
   "first_seen": "2026-12-07T14:28:41Z",
   "last_updated": "2026-12-07T17:53:26Z",
   "pulse": [
@@ -2076,8 +2201,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -2105,7 +2230,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.753239,
+  "score": 1.733008,
   "first_seen": "2026-12-06T21:01:30Z",
   "last_updated": "2026-12-07T16:36:24Z",
   "pulse": [
@@ -2141,7 +2266,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.7391,
+  "score": 1.719032,
   "first_seen": "2026-12-07T14:00:13Z",
   "last_updated": "2026-12-07T15:15:45Z",
   "pulse": [
@@ -2178,7 +2303,7 @@
    "business",
    "mobile"
   ],
-  "score": 1.724309,
+  "score": 1.704412,
   "first_seen": "2026-12-07T15:33:00Z",
   "last_updated": "2026-12-07T16:01:54Z",
   "pulse": [
@@ -2215,7 +2340,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.71061,
+  "score": 1.690871,
   "first_seen": "2026-12-07T15:35:30Z",
   "last_updated": "2026-12-07T15:43:01Z",
   "pulse": [
@@ -2252,11 +2377,11 @@
    "ai",
    "business"
   ],
-  "score": 1.699034,
+  "score": 1.679429,
   "first_seen": "2026-12-07T14:31:00Z",
   "last_updated": "2026-12-07T16:30:01Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -2289,48 +2414,9 @@
    "apple",
    "ai"
   ],
-  "score": 1.644584,
+  "score": 1.625607,
   "first_seen": "2026-12-07T13:56:07Z",
   "last_updated": "2026-12-07T15:57:07Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4ffa7c67e80d2b6ad5004b609955299dbc82708a",
-  "article_ids": [
-   "4ffa7c67e80d2b6ad5004b609955299dbc82708a",
-   "d96ef7eacb99c5a7ea9d653eec79970f7c56a34d",
-   "71489aabfebf696e26821b24ab888833de387257"
-  ],
-  "lead_article_id": "71489aabfebf696e26821b24ab888833de387257",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YXy1qcWZ2SXMwb2dQdnpUX0IzSThGbzhGekx5MWxHUlRRMkN6MGZWbWhLX3p5Z211eDVzZTc3QjYzMW1zaV9EMTQ0Z3NONTc3U3hnTC1nVnp3eDhleExfc2F4WWdhQWRnMExKLURjUTJHRWFhZHJ5b3ZTc2w5WGs",
-  "source_name": "Axios",
-  "first_reported_by": "Semiconductor Engineering",
-  "original_headline": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
-  "headline": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Axios",
-   "Semiconductor Engineering",
-   "TechRadar"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "chips"
-  ],
-  "score": 1.632458,
-  "first_seen": "2026-12-07T08:01:49Z",
-  "last_updated": "2026-12-07T10:57:14Z",
   "pulse": [
    0,
    0,
@@ -2364,7 +2450,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.622742,
+  "score": 1.604017,
   "first_seen": "2026-12-07T14:09:25Z",
   "last_updated": "2026-12-07T15:18:25Z",
   "pulse": [
@@ -2401,9 +2487,48 @@
    "chips",
    "business"
   ],
-  "score": 1.604912,
+  "score": 1.586393,
   "first_seen": "2026-12-07T12:03:08Z",
   "last_updated": "2026-12-07T15:42:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4ffa7c67e80d2b6ad5004b609955299dbc82708a",
+  "article_ids": [
+   "4ffa7c67e80d2b6ad5004b609955299dbc82708a",
+   "d96ef7eacb99c5a7ea9d653eec79970f7c56a34d",
+   "71489aabfebf696e26821b24ab888833de387257"
+  ],
+  "lead_article_id": "71489aabfebf696e26821b24ab888833de387257",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YXy1qcWZ2SXMwb2dQdnpUX0IzSThGbzhGekx5MWxHUlRRMkN6MGZWbWhLX3p5Z211eDVzZTc3QjYzMW1zaV9EMTQ0Z3NONTc3U3hnTC1nVnp3eDhleExfc2F4WWdhQWRnMExKLURjUTJHRWFhZHJ5b3ZTc2w5WGs",
+  "source_name": "Axios",
+  "first_reported_by": "Semiconductor Engineering",
+  "original_headline": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
+  "headline": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Axios",
+   "Semiconductor Engineering",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "chips"
+  ],
+  "score": 1.576597,
+  "first_seen": "2026-12-07T08:01:49Z",
+  "last_updated": "2026-12-07T10:57:14Z",
   "pulse": [
    0,
    0,
@@ -2441,7 +2566,7 @@
    "policy",
    "business"
   ],
-  "score": 1.580405,
+  "score": 1.562168,
   "first_seen": "2026-12-05T10:00:00Z",
   "last_updated": "2026-12-07T13:00:20Z",
   "pulse": [
@@ -2477,7 +2602,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.574921,
+  "score": 1.556748,
   "first_seen": "2026-12-07T12:18:49Z",
   "last_updated": "2026-12-07T13:41:55Z",
   "pulse": [
@@ -2516,7 +2641,7 @@
    "business",
    "chips"
   ],
-  "score": 1.532626,
+  "score": 1.514941,
   "first_seen": "2026-12-06T14:19:33Z",
   "last_updated": "2026-12-07T16:00:00Z",
   "pulse": [
@@ -2552,11 +2677,11 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.532048,
+  "score": 1.51437,
   "first_seen": "2026-12-07T10:27:36Z",
   "last_updated": "2026-12-07T16:30:23Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -2588,7 +2713,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.501183,
+  "score": 1.483861,
   "first_seen": "2026-12-07T12:38:00Z",
   "last_updated": "2026-12-07T14:07:18Z",
   "pulse": [
@@ -2625,12 +2750,12 @@
    "google",
    "mobile"
   ],
-  "score": 1.489463,
+  "score": 1.472276,
   "first_seen": "2026-12-07T10:12:35Z",
   "last_updated": "2026-12-07T16:45:42Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2662,7 +2787,7 @@
    "ai",
    "security"
   ],
-  "score": 1.463917,
+  "score": 1.447024,
   "first_seen": "2026-12-07T13:00:41Z",
   "last_updated": "2026-12-07T14:15:17Z",
   "pulse": [
@@ -2701,7 +2826,7 @@
    "crypto",
    "security"
   ],
-  "score": 1.461998,
+  "score": 1.445128,
   "first_seen": "2026-12-06T15:18:20Z",
   "last_updated": "2026-12-07T16:15:00Z",
   "pulse": [
@@ -2737,7 +2862,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.45168,
+  "score": 1.434929,
   "first_seen": "2026-12-07T11:52:22Z",
   "last_updated": "2026-12-07T13:42:17Z",
   "pulse": [
@@ -2773,7 +2898,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.444304,
+  "score": 1.427638,
   "first_seen": "2026-12-07T08:29:14Z",
   "last_updated": "2026-12-07T16:07:35Z",
   "pulse": [
@@ -2809,7 +2934,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.441404,
+  "score": 1.424771,
   "first_seen": "2026-12-07T11:18:27Z",
   "last_updated": "2026-12-07T12:49:10Z",
   "pulse": [
@@ -2845,7 +2970,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.371883,
+  "score": 1.356053,
   "first_seen": "2026-12-07T11:00:00Z",
   "last_updated": "2026-12-07T12:37:48Z",
   "pulse": [
@@ -2882,13 +3007,129 @@
    "google",
    "mobile"
   ],
-  "score": 1.334315,
+  "score": 1.318918,
   "first_seen": "2026-12-07T00:30:00Z",
   "last_updated": "2026-12-07T17:00:00Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "197ebade4848c16792ac5aec9d2a04698353dcb0",
+  "article_ids": [
+   "197ebade4848c16792ac5aec9d2a04698353dcb0",
+   "936733e5e21484b9876545d50dc5d1ec14941a4d",
+   "486ff6b4adfdbaf5f9827709f9ce4d4500394760",
+   "62911a3410f9748db2da8cf7b2255ef75c495df2",
+   "408072e28ad2e3e1ca12bda106579012ece68d5b"
+  ],
+  "lead_article_id": "197ebade4848c16792ac5aec9d2a04698353dcb0",
+  "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+  "source_name": "The Block",
+  "first_reported_by": "The Block",
+  "original_headline": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+  "headline": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+  "rewritten": false,
+  "description": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credit facility.",
+  "outlets": [
+   "Decrypt",
+   "The Block"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "crypto",
+   "business"
+  ],
+  "score": 1.312626,
+  "first_seen": "2026-12-07T11:03:45Z",
+  "last_updated": "2026-12-07T16:30:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3928b15cb352296c0225dada8c707bcc537a9bd1",
+  "article_ids": [
+   "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+   "932fbdbda88acb49d0b799c0e7c83a636ee2edd7",
+   "527c0c2bbdd081bae072db5b0b8c84315bfa2dfc",
+   "3928b15cb352296c0225dada8c707bcc537a9bd1",
+   "9bf51eb1b0884ef7d4ff5bf6d71a3ff6fcf03be8"
+  ],
+  "lead_article_id": "a14eb00927c8463bfad2bcb1ac8378e68cc10f85",
+  "url": "https://appleinsider.com/articles/26/12/06/apple-watch-series-12-hits-299-save-100-on-gps-cellular-styles",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+  "headline": "Apple Watch Series 12 hits $299, save $100 on GPS & Cellular styles",
+  "rewritten": false,
+  "description": "Amazon's Apple Watch Series 12 sale delivers prices as low as $299 today, with a $100 discount extending to multiple styles.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "Mashable"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.309668,
+  "first_seen": "2026-12-06T08:59:24Z",
+  "last_updated": "2026-12-07T18:02:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a2628d45765c986a30c1320723719a0264882c13",
+  "article_ids": [
+   "a2628d45765c986a30c1320723719a0264882c13",
+   "8caed901a0fef829aa19da8e927bcb1206c6e093"
+  ],
+  "lead_article_id": "a2628d45765c986a30c1320723719a0264882c13",
+  "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+  "headline": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+  "rewritten": false,
+  "description": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
+  "outlets": [
+   "The Register",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.291469,
+  "first_seen": "2026-12-07T00:32:33Z",
+  "last_updated": "2026-12-07T16:27:09Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -2924,87 +3165,11 @@
    "ai",
    "policy"
   ],
-  "score": 1.3303,
+  "score": 1.284778,
   "first_seen": "2026-12-05T13:08:14Z",
   "last_updated": "2026-12-07T11:00:00Z",
   "pulse": [
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "197ebade4848c16792ac5aec9d2a04698353dcb0",
-  "article_ids": [
-   "197ebade4848c16792ac5aec9d2a04698353dcb0",
-   "936733e5e21484b9876545d50dc5d1ec14941a4d",
-   "486ff6b4adfdbaf5f9827709f9ce4d4500394760",
-   "62911a3410f9748db2da8cf7b2255ef75c495df2",
-   "408072e28ad2e3e1ca12bda106579012ece68d5b"
-  ],
-  "lead_article_id": "197ebade4848c16792ac5aec9d2a04698353dcb0",
-  "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
-  "source_name": "The Block",
-  "first_reported_by": "The Block",
-  "original_headline": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
-  "headline": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
-  "rewritten": false,
-  "description": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credit facility.",
-  "outlets": [
-   "Decrypt",
-   "The Block"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "crypto",
-   "business"
-  ],
-  "score": 1.327949,
-  "first_seen": "2026-12-07T11:03:45Z",
-  "last_updated": "2026-12-07T16:30:15Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a2628d45765c986a30c1320723719a0264882c13",
-  "article_ids": [
-   "a2628d45765c986a30c1320723719a0264882c13",
-   "8caed901a0fef829aa19da8e927bcb1206c6e093"
-  ],
-  "lead_article_id": "a2628d45765c986a30c1320723719a0264882c13",
-  "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
-  "headline": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
-  "rewritten": false,
-  "description": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
-  "outlets": [
-   "The Register",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.306545,
-  "first_seen": "2026-12-07T00:32:33Z",
-  "last_updated": "2026-12-07T16:27:09Z",
-  "pulse": [
-   1,
    0,
    0,
    0,
@@ -3034,7 +3199,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.287978,
+  "score": 1.273116,
   "first_seen": "2026-12-07T18:11:58Z",
   "last_updated": "2026-12-07T18:11:58Z",
   "pulse": [
@@ -3044,8 +3209,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -3071,86 +3236,46 @@
    "policy",
    "social"
   ],
-  "score": 1.279171,
+  "score": 1.264411,
   "first_seen": "2026-12-07T01:05:21Z",
   "last_updated": "2026-12-07T17:00:00Z",
   "pulse": [
-   0,
    0,
    1,
    0,
    0,
    0,
    0,
+   0,
    0
   ]
  },
  {
-  "id": "f7e9c24174d7ad4834c61929bfd6e4e6da18407b",
+  "id": "d11cb2c4b5f4bcee808a666017b268376d910029",
   "article_ids": [
-   "f7e9c24174d7ad4834c61929bfd6e4e6da18407b",
-   "2c916a1bdabca74090711bb75784da64dcfc8454"
+   "d11cb2c4b5f4bcee808a666017b268376d910029",
+   "7647d4c90fbdbc1fa54da7b28d3a9242b6d71e10"
   ],
-  "lead_article_id": "f7e9c24174d7ad4834c61929bfd6e4e6da18407b",
-  "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
-  "source_name": "Eurogamer",
-  "first_reported_by": "Eurogamer",
-  "original_headline": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
-  "headline": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+  "lead_article_id": "d11cb2c4b5f4bcee808a666017b268376d910029",
+  "url": "https://www.engadget.com/2333701/android-phone-how-much-its-worth-where-to-sell",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "What your old Android phone is actually worth (and where to sell it)",
+  "headline": "What your old Android phone is actually worth (and where to sell it)",
   "rewritten": false,
-  "description": "In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is.",
+  "description": "Wondering what that old Android in your drawer could fetch? See what popular Samsung and Pixel phones sell for and where to sell or trade in yours.",
   "outlets": [
-   "Eurogamer",
-   "TechRadar"
+   "Engadget",
+   "9to5Google"
   ],
   "outlet_count": 2,
   "topics": [
-   "gaming",
-   "business"
-  ],
-  "score": 1.253346,
-  "first_seen": "2026-12-07T11:38:50Z",
-  "last_updated": "2026-12-07T11:40:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "826a0b0d5f4c972195d284fd10ee38c1190404e6",
-  "article_ids": [
-   "826a0b0d5f4c972195d284fd10ee38c1190404e6",
-   "ebd5e54ece4bfa0b6ce9ca387f822585a9c6866b",
-   "b09cc02d4408ac5c28e2ce5f4c0259c4c48409e4"
-  ],
-  "lead_article_id": "ebd5e54ece4bfa0b6ce9ca387f822585a9c6866b",
-  "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try",
-  "source_name": "Engadget",
-  "first_reported_by": "Thurrott",
-  "original_headline": "5 cool apps you should try out on your iPhone Duo",
-  "headline": "5 cool apps you should try out on your iPhone Duo",
-  "rewritten": false,
-  "description": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
-  "outlets": [
-   "Engadget",
-   "AppleInsider",
-   "Thurrott"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple",
    "mobile",
-   "microsoft"
+   "google"
   ],
-  "score": 1.231639,
-  "first_seen": "2026-12-05T15:18:36Z",
-  "last_updated": "2026-12-07T12:08:30Z",
+  "score": 1.233754,
+  "first_seen": "2026-12-06T16:15:00Z",
+  "last_updated": "2026-12-07T18:15:00Z",
   "pulse": [
    0,
    0,
@@ -3158,7 +3283,7 @@
    0,
    0,
    0,
-   0,
+   1,
    0
   ]
  },
@@ -3182,15 +3307,15 @@
   "topics": [
    "security"
   ],
-  "score": 1.228533,
+  "score": 1.214357,
   "first_seen": "2026-12-07T17:22:53Z",
   "last_updated": "2026-12-07T17:22:53Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -3216,7 +3341,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.225422,
+  "score": 1.211282,
   "first_seen": "2026-12-07T17:20:15Z",
   "last_updated": "2026-12-07T17:20:15Z",
   "pulse": [
@@ -3254,15 +3379,15 @@
    "cloud",
    "chips"
   ],
-  "score": 1.22178,
+  "score": 1.207682,
   "first_seen": "2026-12-06T20:07:00Z",
   "last_updated": "2026-12-07T17:22:57Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -3292,7 +3417,7 @@
    "mobile",
    "open-source"
   ],
-  "score": 1.216468,
+  "score": 1.202432,
   "first_seen": "2026-12-05T12:32:34Z",
   "last_updated": "2026-12-07T17:51:40Z",
   "pulse": [
@@ -3301,8 +3426,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -3326,49 +3451,13 @@
   "topics": [
    "chips"
   ],
-  "score": 1.208959,
+  "score": 1.195009,
   "first_seen": "2026-12-07T17:06:12Z",
   "last_updated": "2026-12-07T17:06:12Z",
   "pulse": [
    0,
    0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c7e1f24e6c9dc6871c35d0888a064b329b665295",
-  "article_ids": [
-   "c7e1f24e6c9dc6871c35d0888a064b329b665295",
-   "1d8e5c22eab8699261d1de3e1f8599fe5e7fbe4d"
-  ],
-  "lead_article_id": "c7e1f24e6c9dc6871c35d0888a064b329b665295",
-  "url": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
-  "headline": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk",
-   "Decrypt"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "policy"
-  ],
-  "score": 1.204025,
-  "first_seen": "2026-12-07T10:09:20Z",
-  "last_updated": "2026-12-07T11:40:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -3398,7 +3487,7 @@
   "topics": [
    "ev"
   ],
-  "score": 1.203714,
+  "score": 1.189824,
   "first_seen": "2026-12-06T18:15:27Z",
   "last_updated": "2026-12-07T17:34:00Z",
   "pulse": [
@@ -3413,31 +3502,34 @@
   ]
  },
  {
-  "id": "bcedf653993c14bc01ccdee414d1ecaa2eec6857",
+  "id": "826a0b0d5f4c972195d284fd10ee38c1190404e6",
   "article_ids": [
-   "bcedf653993c14bc01ccdee414d1ecaa2eec6857",
-   "8bca6242f3643d3e7173040928c9a43fb24c9733"
+   "826a0b0d5f4c972195d284fd10ee38c1190404e6",
+   "ebd5e54ece4bfa0b6ce9ca387f822585a9c6866b",
+   "b09cc02d4408ac5c28e2ce5f4c0259c4c48409e4"
   ],
-  "lead_article_id": "bcedf653993c14bc01ccdee414d1ecaa2eec6857",
-  "url": "https://www.digitaltrends.com/wearables/ugreen-finder-pro-airtag-rival-e-ink-display",
-  "source_name": "Digital Trends",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "UGREEN takes on Apple’s AirTag with a customizable screen and two-year battery life",
-  "headline": "UGREEN takes on Apple’s AirTag with a customizable screen and two-year battery life",
+  "lead_article_id": "ebd5e54ece4bfa0b6ce9ca387f822585a9c6866b",
+  "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try",
+  "source_name": "Engadget",
+  "first_reported_by": "Thurrott",
+  "original_headline": "5 cool apps you should try out on your iPhone Duo",
+  "headline": "5 cool apps you should try out on your iPhone Duo",
   "rewritten": false,
-  "description": "UGREEN's $28 Finder Pro challenges Apple's AirTag with a customizable color E-Ink display, USB-C charging, and up to two years of battery life while doubling as a digital luggage tag.",
+  "description": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
   "outlets": [
-   "Digital Trends",
-   "TechRadar"
+   "Engadget",
+   "AppleInsider",
+   "Thurrott"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
    "apple",
-   "ev"
+   "mobile",
+   "microsoft"
   ],
-  "score": 1.187147,
-  "first_seen": "2026-12-07T09:01:50Z",
-  "last_updated": "2026-12-07T11:47:32Z",
+  "score": 1.189494,
+  "first_seen": "2026-12-05T15:18:36Z",
+  "last_updated": "2026-12-07T12:08:30Z",
   "pulse": [
    0,
    0,
@@ -3469,12 +3561,12 @@
   "topics": [
    "business"
   ],
-  "score": 1.177486,
+  "score": 1.163899,
   "first_seen": "2026-12-07T16:38:48Z",
   "last_updated": "2026-12-07T16:38:48Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3484,35 +3576,30 @@
   ]
  },
  {
-  "id": "ceec3b30571b40a407f070f524b3bae7b819c6b5",
+  "id": "c7e1f24e6c9dc6871c35d0888a064b329b665295",
   "article_ids": [
-   "ceec3b30571b40a407f070f524b3bae7b819c6b5",
-   "bcf33e039e8cbd6317ba4d5c19a77b7f271f3a4d",
-   "2c5cb47cb600531f3bbff97cdada7390bc315f82",
-   "cf633a9f98c8c15c4061e7a601730ed81bc75739"
+   "c7e1f24e6c9dc6871c35d0888a064b329b665295",
+   "1d8e5c22eab8699261d1de3e1f8599fe5e7fbe4d"
   ],
-  "lead_article_id": "ceec3b30571b40a407f070f524b3bae7b819c6b5",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWxEeWVnVXUxN21HbngxVWFBUHNOdWNINmROck1MbTdweEJDcThvYV9HSG9HME5COWVYUG1wZl84aG1aSVo4c2RtWnpHdXc0NTR1NGpITWlIenZMdnBHWlJZT0VCOEVXZGJKV05TRy1FR1NKNm5OV2lpMnNwOFVNeUtVVzZDdHc",
-  "source_name": "Semafor",
-  "first_reported_by": "Semafor",
-  "original_headline": "Meta looks to deepen AI hardware push",
-  "headline": "Meta looks to deepen AI hardware push",
+  "lead_article_id": "c7e1f24e6c9dc6871c35d0888a064b329b665295",
+  "url": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+  "source_name": "CoinDesk",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+  "headline": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
   "rewritten": false,
   "description": "",
   "outlets": [
-   "Semafor",
-   "CIO Dive",
-   "Semiconductor Engineering"
+   "CoinDesk",
+   "Decrypt"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
-   "ai",
-   "social",
-   "chips"
+   "policy"
   ],
-  "score": 1.169617,
-  "first_seen": "2026-12-06T22:41:00Z",
-  "last_updated": "2026-12-07T10:00:00Z",
+  "score": 1.162825,
+  "first_seen": "2026-12-07T10:09:20Z",
+  "last_updated": "2026-12-07T11:40:49Z",
   "pulse": [
    0,
    0,
@@ -3545,11 +3632,11 @@
    "business",
    "cloud"
   ],
-  "score": 1.16398,
+  "score": 1.150549,
   "first_seen": "2026-12-07T16:26:49Z",
   "last_updated": "2026-12-07T16:26:49Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -3581,9 +3668,153 @@
   "topics": [
    "ev"
   ],
-  "score": 1.162952,
+  "score": 1.149533,
   "first_seen": "2026-12-07T00:45:24Z",
   "last_updated": "2026-12-07T14:31:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bcedf653993c14bc01ccdee414d1ecaa2eec6857",
+  "article_ids": [
+   "bcedf653993c14bc01ccdee414d1ecaa2eec6857",
+   "8bca6242f3643d3e7173040928c9a43fb24c9733"
+  ],
+  "lead_article_id": "bcedf653993c14bc01ccdee414d1ecaa2eec6857",
+  "url": "https://www.digitaltrends.com/wearables/ugreen-finder-pro-airtag-rival-e-ink-display",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "UGREEN takes on Apple’s AirTag with a customizable screen and two-year battery life",
+  "headline": "UGREEN takes on Apple’s AirTag with a customizable screen and two-year battery life",
+  "rewritten": false,
+  "description": "UGREEN's $28 Finder Pro challenges Apple's AirTag with a customizable color E-Ink display, USB-C charging, and up to two years of battery life while doubling as a digital luggage tag.",
+  "outlets": [
+   "Digital Trends",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "ev"
+  ],
+  "score": 1.146524,
+  "first_seen": "2026-12-07T09:01:50Z",
+  "last_updated": "2026-12-07T11:47:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1368263ec0ffe96f5a540a1302fcfc5100fce290",
+  "article_ids": [
+   "1368263ec0ffe96f5a540a1302fcfc5100fce290"
+  ],
+  "lead_article_id": "1368263ec0ffe96f5a540a1302fcfc5100fce290",
+  "url": "https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Microsoft adds aging Windows connectivity drivers to the retirement queue",
+  "headline": "Microsoft adds aging Windows connectivity drivers to the retirement queue",
+  "rewritten": false,
+  "description": "FireWire joins legacy USB controller software on deprecated list, without disabling existing devices",
+  "outlets": [
+   "The Register"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 1.144838,
+  "first_seen": "2026-12-07T18:29:00Z",
+  "last_updated": "2026-12-07T18:29:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "2ac538ac6958de72887db693efb3867d93ce50b1",
+  "article_ids": [
+   "2ac538ac6958de72887db693efb3867d93ce50b1"
+  ],
+  "lead_article_id": "2ac538ac6958de72887db693efb3867d93ce50b1",
+  "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+  "headline": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+  "rewritten": false,
+  "description": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV.",
+  "outlets": [
+   "The Verge"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.143204,
+  "first_seen": "2026-12-07T18:27:31Z",
+  "last_updated": "2026-12-07T18:27:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ceec3b30571b40a407f070f524b3bae7b819c6b5",
+  "article_ids": [
+   "ceec3b30571b40a407f070f524b3bae7b819c6b5",
+   "bcf33e039e8cbd6317ba4d5c19a77b7f271f3a4d",
+   "2c5cb47cb600531f3bbff97cdada7390bc315f82",
+   "cf633a9f98c8c15c4061e7a601730ed81bc75739"
+  ],
+  "lead_article_id": "ceec3b30571b40a407f070f524b3bae7b819c6b5",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWxEeWVnVXUxN21HbngxVWFBUHNOdWNINmROck1MbTdweEJDcThvYV9HSG9HME5COWVYUG1wZl84aG1aSVo4c2RtWnpHdXc0NTR1NGpITWlIenZMdnBHWlJZT0VCOEVXZGJKV05TRy1FR1NKNm5OV2lpMnNwOFVNeUtVVzZDdHc",
+  "source_name": "Semafor",
+  "first_reported_by": "Semafor",
+  "original_headline": "Meta looks to deepen AI hardware push",
+  "headline": "Meta looks to deepen AI hardware push",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Semafor",
+   "CIO Dive",
+   "Semiconductor Engineering"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "social",
+   "chips"
+  ],
+  "score": 1.129594,
+  "first_seen": "2026-12-06T22:41:00Z",
+  "last_updated": "2026-12-07T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -3615,7 +3846,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.142697,
+  "score": 1.129512,
   "first_seen": "2026-12-07T18:15:00Z",
   "last_updated": "2026-12-07T18:15:00Z",
   "pulse": [
@@ -3625,8 +3856,43 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "6d5fdb6eb5a1fbb83cfff50c357f23ea4a921364",
+  "article_ids": [
+   "6d5fdb6eb5a1fbb83cfff50c357f23ea4a921364"
+  ],
+  "lead_article_id": "6d5fdb6eb5a1fbb83cfff50c357f23ea4a921364",
+  "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+  "headline": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+  "rewritten": false,
+  "description": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+  "outlets": [
+   "CNBC"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 1.123799,
+  "first_seen": "2026-12-07T18:09:44Z",
+  "last_updated": "2026-12-07T18:09:44Z",
+  "pulse": [
    0,
-   1
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
   ]
  },
  {
@@ -3655,12 +3921,12 @@
   "topics": [
    "crypto"
   ],
-  "score": 1.136916,
+  "score": 1.123797,
   "first_seen": "2026-12-06T16:31:23Z",
   "last_updated": "2026-12-07T16:46:02Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3690,7 +3956,7 @@
    "ai",
    "security"
   ],
-  "score": 1.134569,
+  "score": 1.121478,
   "first_seen": "2026-12-07T16:00:14Z",
   "last_updated": "2026-12-07T16:00:14Z",
   "pulse": [
@@ -3724,7 +3990,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.131243,
+  "score": 1.11819,
   "first_seen": "2026-12-07T15:57:11Z",
   "last_updated": "2026-12-07T15:57:11Z",
   "pulse": [
@@ -3759,7 +4025,7 @@
    "ai",
    "security"
   ],
-  "score": 1.122796,
+  "score": 1.10984,
   "first_seen": "2026-12-07T17:56:45Z",
   "last_updated": "2026-12-07T17:56:45Z",
   "pulse": [
@@ -3768,45 +4034,7 @@
    0,
    0,
    0,
-   0,
    1,
-   0
-  ]
- },
- {
-  "id": "228aa6490b0c279bd76b5f7e35a2c41447e26b31",
-  "article_ids": [
-   "228aa6490b0c279bd76b5f7e35a2c41447e26b31",
-   "2bbe318f7c372a1d99cf4c25c2fa32bf7d06e56d"
-  ],
-  "lead_article_id": "228aa6490b0c279bd76b5f7e35a2c41447e26b31",
-  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
-  "headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
-  "rewritten": false,
-  "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…",
-  "outlets": [
-   "BleepingComputer",
-   "SecurityWeek"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "security",
-   "microsoft",
-   "cloud"
-  ],
-  "score": 1.121247,
-  "first_seen": "2026-12-07T09:34:17Z",
-  "last_updated": "2026-12-07T11:03:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0
   ]
@@ -3833,7 +4061,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.113067,
+  "score": 1.100223,
   "first_seen": "2026-12-06T09:47:05Z",
   "last_updated": "2026-12-07T17:40:00Z",
   "pulse": [
@@ -3841,8 +4069,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -3868,7 +4096,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.110167,
+  "score": 1.097357,
   "first_seen": "2026-12-07T17:45:00Z",
   "last_updated": "2026-12-07T17:45:00Z",
   "pulse": [
@@ -3876,8 +4104,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -3905,13 +4133,116 @@
    "gaming",
    "chips"
   ],
-  "score": 1.097727,
+  "score": 1.08506,
   "first_seen": "2026-12-06T19:39:10Z",
   "last_updated": "2026-12-07T15:06:00Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "228aa6490b0c279bd76b5f7e35a2c41447e26b31",
+  "article_ids": [
+   "228aa6490b0c279bd76b5f7e35a2c41447e26b31",
+   "4c2cfaa1a46de55004efcdb7adec28cdd6bcc2f9",
+   "2bbe318f7c372a1d99cf4c25c2fa32bf7d06e56d"
+  ],
+  "lead_article_id": "228aa6490b0c279bd76b5f7e35a2c41447e26b31",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
+  "headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
+  "rewritten": false,
+  "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…",
+  "outlets": [
+   "BleepingComputer",
+   "SecurityWeek"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "microsoft",
+   "cloud"
+  ],
+  "score": 1.082879,
+  "first_seen": "2026-12-07T09:34:17Z",
+  "last_updated": "2026-12-07T11:03:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6c515bb4c3bd00125fdf212a97e336e0ce7a5256",
+  "article_ids": [
+   "6c515bb4c3bd00125fdf212a97e336e0ce7a5256"
+  ],
+  "lead_article_id": "6c515bb4c3bd00125fdf212a97e336e0ce7a5256",
+  "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+  "headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+  "rewritten": false,
+  "description": "The 2026 season delivered some good racing despite flawed technical regulations.",
+  "outlets": [
+   "Ars Technica"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.068909,
+  "first_seen": "2026-12-07T17:17:43Z",
+  "last_updated": "2026-12-07T17:17:43Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b263e9df5cb2e8c73870f7a5d67c74ea8558fb42",
+  "article_ids": [
+   "b263e9df5cb2e8c73870f7a5d67c74ea8558fb42"
+  ],
+  "lead_article_id": "b263e9df5cb2e8c73870f7a5d67c74ea8558fb42",
+  "url": "https://www.engadget.com/2335284/fire-tv-stick-wifi-disconnecting-5ghz-fixes",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Why your Fire TV Stick keeps losing its Wi-Fi connection",
+  "headline": "Why your Fire TV Stick keeps losing its Wi-Fi connection",
+  "rewritten": false,
+  "description": "When your Fire TV Stick won't stay connected to Wi-Fi, the cause can be hard to spot. These troubleshooting tips can help you get streaming again.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.066117,
+  "first_seen": "2026-12-07T17:15:00Z",
+  "last_updated": "2026-12-07T17:15:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -3943,7 +4274,7 @@
    "ai",
    "security"
   ],
-  "score": 1.092353,
+  "score": 1.054973,
   "first_seen": "2026-12-07T10:00:00Z",
   "last_updated": "2026-12-07T11:08:42Z",
   "pulse": [
@@ -3951,108 +4282,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6c515bb4c3bd00125fdf212a97e336e0ce7a5256",
-  "article_ids": [
-   "6c515bb4c3bd00125fdf212a97e336e0ce7a5256"
-  ],
-  "lead_article_id": "6c515bb4c3bd00125fdf212a97e336e0ce7a5256",
-  "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-  "headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-  "rewritten": false,
-  "description": "The 2026 season delivered some good racing despite flawed technical regulations.",
-  "outlets": [
-   "Ars Technica"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.081387,
-  "first_seen": "2026-12-07T17:17:43Z",
-  "last_updated": "2026-12-07T17:17:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ba45e105ede5f212ebc896254e343589ffd82d48",
-  "article_ids": [
-   "ba45e105ede5f212ebc896254e343589ffd82d48",
-   "251323ae8bee48419ea0a9fa3983d3f36a1e5571",
-   "f8379d7aed8f9bd890bbf834b1193aab4c01a761"
-  ],
-  "lead_article_id": "ba45e105ede5f212ebc896254e343589ffd82d48",
-  "url": "https://www.polygon.com/elder-scrolls-6-fan-plays-early",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
-  "headline": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
-  "rewritten": false,
-  "description": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
-  "outlets": [
-   "Eurogamer",
-   "PC Gamer",
-   "Polygon"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "gaming"
-  ],
-  "score": 1.078758,
-  "first_seen": "2026-12-06T14:37:29Z",
-  "last_updated": "2026-12-07T11:24:50Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b263e9df5cb2e8c73870f7a5d67c74ea8558fb42",
-  "article_ids": [
-   "b263e9df5cb2e8c73870f7a5d67c74ea8558fb42"
-  ],
-  "lead_article_id": "b263e9df5cb2e8c73870f7a5d67c74ea8558fb42",
-  "url": "https://www.engadget.com/2335284/fire-tv-stick-wifi-disconnecting-5ghz-fixes",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Why your Fire TV Stick keeps losing its Wi-Fi connection",
-  "headline": "Why your Fire TV Stick keeps losing its Wi-Fi connection",
-  "rewritten": false,
-  "description": "When your Fire TV Stick won't stay connected to Wi-Fi, the cause can be hard to spot. These troubleshooting tips can help you get streaming again.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.078563,
-  "first_seen": "2026-12-07T17:15:00Z",
-  "last_updated": "2026-12-07T17:15:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -4082,7 +4311,7 @@
    "gaming",
    "mobile"
   ],
-  "score": 1.06616,
+  "score": 1.053858,
   "first_seen": "2026-12-06T16:00:00Z",
   "last_updated": "2026-12-07T15:30:23Z",
   "pulse": [
@@ -4116,13 +4345,13 @@
   "topics": [
    "ai"
   ],
-  "score": 1.064123,
+  "score": 1.051844,
   "first_seen": "2026-12-07T17:01:00Z",
   "last_updated": "2026-12-07T17:01:00Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -4151,13 +4380,13 @@
    "crypto",
    "policy"
   ],
-  "score": 1.063151,
+  "score": 1.050883,
   "first_seen": "2026-12-07T17:00:03Z",
   "last_updated": "2026-12-07T17:00:03Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -4188,7 +4417,7 @@
    "space",
    "ev"
   ],
-  "score": 1.04041,
+  "score": 1.028404,
   "first_seen": "2026-12-06T17:06:30Z",
   "last_updated": "2026-12-07T13:24:51Z",
   "pulse": [
@@ -4220,11 +4449,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.032835,
+  "score": 1.020917,
   "first_seen": "2026-12-07T16:30:00Z",
   "last_updated": "2026-12-07T16:30:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -4254,7 +4483,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 1.028894,
+  "score": 1.017022,
   "first_seen": "2026-12-07T17:36:05Z",
   "last_updated": "2026-12-07T17:36:05Z",
   "pulse": [
@@ -4286,7 +4515,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.020775,
+  "score": 1.008997,
   "first_seen": "2026-12-07T16:17:48Z",
   "last_updated": "2026-12-07T16:17:48Z",
   "pulse": [
@@ -4321,7 +4550,7 @@
    "apple",
    "mobile"
   ],
-  "score": 1.018027,
+  "score": 1.00628,
   "first_seen": "2026-12-07T16:15:00Z",
   "last_updated": "2026-12-07T16:15:00Z",
   "pulse": [
@@ -4355,15 +4584,15 @@
   "topics": [
    "ai"
   ],
-  "score": 1.01675,
+  "score": 1.005018,
   "first_seen": "2026-12-07T17:23:45Z",
   "last_updated": "2026-12-07T17:23:45Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -4387,7 +4616,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.012775,
+  "score": 1.001088,
   "first_seen": "2026-12-07T15:04:00Z",
   "last_updated": "2026-12-07T15:04:00Z",
   "pulse": [
@@ -4422,7 +4651,7 @@
    "ai",
    "social"
   ],
-  "score": 1.011709,
+  "score": 1.000035,
   "first_seen": "2026-12-07T16:08:32Z",
   "last_updated": "2026-12-07T16:08:32Z",
   "pulse": [
@@ -4456,7 +4685,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.010689,
+  "score": 0.999027,
   "first_seen": "2026-12-07T14:00:08Z",
   "last_updated": "2026-12-07T14:00:08Z",
   "pulse": [
@@ -4468,6 +4697,40 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "0a0e3476e77fb795dfb543c481313e0846e75720",
+  "article_ids": [
+   "0a0e3476e77fb795dfb543c481313e0846e75720"
+  ],
+  "lead_article_id": "0a0e3476e77fb795dfb543c481313e0846e75720",
+  "url": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Wizard of the Coast Officially Have the Wrong Idea About Baldur's Gate 3, and Here's Why",
+  "headline": "Wizard of the Coast Officially Have the Wrong Idea About Baldur's Gate 3, and Here's Why",
+  "rewritten": false,
+  "description": "'Baldur's Gate 3' is a fantastic game, but the perfect Dungeons & Dragons experience it is not.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.996758,
+  "first_seen": "2026-12-07T18:30:18Z",
+  "last_updated": "2026-12-07T18:30:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -4490,7 +4753,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.00406,
+  "score": 0.992474,
   "first_seen": "2026-12-07T16:00:39Z",
   "last_updated": "2026-12-07T16:00:39Z",
   "pulse": [
@@ -4524,7 +4787,7 @@
   "topics": [
    "policy"
   ],
-  "score": 1.003722,
+  "score": 0.99214,
   "first_seen": "2026-12-07T16:00:18Z",
   "last_updated": "2026-12-07T16:00:18Z",
   "pulse": [
@@ -4536,6 +4799,109 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "5cf88cc317944b1d3e1bcce48d3332a3083d63ca",
+  "article_ids": [
+   "5cf88cc317944b1d3e1bcce48d3332a3083d63ca"
+  ],
+  "lead_article_id": "5cf88cc317944b1d3e1bcce48d3332a3083d63ca",
+  "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+  "source_name": "CoinDesk",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+  "headline": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "CoinDesk"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "crypto"
+  ],
+  "score": 0.989952,
+  "first_seen": "2026-12-07T18:23:11Z",
+  "last_updated": "2026-12-07T18:23:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "87a516538dfd17e6a86927b760d73b00c3bee683",
+  "article_ids": [
+   "87a516538dfd17e6a86927b760d73b00c3bee683"
+  ],
+  "lead_article_id": "87a516538dfd17e6a86927b760d73b00c3bee683",
+  "url": "https://www.polygon.com/gta-6-all-meditation-spot-location",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "All meditation spot locations in GTA 6",
+  "headline": "All meditation spot locations in GTA 6",
+  "rewritten": false,
+  "description": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.989,
+  "first_seen": "2026-12-07T18:22:11Z",
+  "last_updated": "2026-12-07T18:22:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "4f98346f6327b48595f1a33d02a1ccfac7c7a843",
+  "article_ids": [
+   "4f98346f6327b48595f1a33d02a1ccfac7c7a843"
+  ],
+  "lead_article_id": "4f98346f6327b48595f1a33d02a1ccfac7c7a843",
+  "url": "https://www.xda-developers.com/snes-maker-visual-super-nintendo-game-creator-i-always-wanted-as-kid",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "SNES Maker is the visual Super Nintendo game creator I always wanted as a kid",
+  "headline": "SNES Maker is the visual Super Nintendo game creator I always wanted as a kid",
+  "rewritten": false,
+  "description": "You can even dump your self-made ROMs onto a cartridge to play on the actual SNES.",
+  "outlets": [
+   "XDA"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming",
+   "social"
+  ],
+  "score": 0.988397,
+  "first_seen": "2026-12-07T18:21:33Z",
+  "last_updated": "2026-12-07T18:21:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -4558,7 +4924,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.99782,
+  "score": 0.986306,
   "first_seen": "2026-12-07T18:19:21Z",
   "last_updated": "2026-12-07T18:19:21Z",
   "pulse": [
@@ -4594,7 +4960,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.996309,
+  "score": 0.984812,
   "first_seen": "2026-12-06T05:00:06Z",
   "last_updated": "2026-12-07T13:02:49Z",
   "pulse": [
@@ -4629,7 +4995,7 @@
    "ai",
    "policy"
   ],
-  "score": 0.991477,
+  "score": 0.980037,
   "first_seen": "2026-12-07T15:47:33Z",
   "last_updated": "2026-12-07T15:47:33Z",
   "pulse": [
@@ -4663,7 +5029,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.991054,
+  "score": 0.979619,
   "first_seen": "2026-12-07T18:12:17Z",
   "last_updated": "2026-12-07T18:12:17Z",
   "pulse": [
@@ -4673,8 +5039,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -4697,7 +5063,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.989046,
+  "score": 0.977634,
   "first_seen": "2026-12-07T15:45:00Z",
   "last_updated": "2026-12-07T15:45:00Z",
   "pulse": [
@@ -4731,7 +5097,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.98413,
+  "score": 0.972774,
   "first_seen": "2026-12-07T18:05:00Z",
   "last_updated": "2026-12-07T18:05:00Z",
   "pulse": [
@@ -4767,7 +5133,7 @@
    "policy",
    "google"
   ],
-  "score": 0.983546,
+  "score": 0.972197,
   "first_seen": "2026-12-07T18:04:23Z",
   "last_updated": "2026-12-07T18:04:23Z",
   "pulse": [
@@ -4801,7 +5167,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.979765,
+  "score": 0.96846,
   "first_seen": "2026-12-07T18:00:23Z",
   "last_updated": "2026-12-07T18:00:23Z",
   "pulse": [
@@ -4810,8 +5176,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4836,7 +5202,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.979404,
+  "score": 0.968103,
   "first_seen": "2026-12-07T18:00:00Z",
   "last_updated": "2026-12-07T18:00:00Z",
   "pulse": [
@@ -4845,8 +5211,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4870,7 +5236,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.979404,
+  "score": 0.968103,
   "first_seen": "2026-12-07T18:00:00Z",
   "last_updated": "2026-12-07T18:00:00Z",
   "pulse": [
@@ -4879,8 +5245,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4904,7 +5270,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.979404,
+  "score": 0.968103,
   "first_seen": "2026-12-07T18:00:00Z",
   "last_updated": "2026-12-07T18:00:00Z",
   "pulse": [
@@ -4913,8 +5279,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4938,7 +5304,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.978995,
+  "score": 0.967699,
   "first_seen": "2026-12-07T17:59:34Z",
   "last_updated": "2026-12-07T17:59:34Z",
   "pulse": [
@@ -4947,8 +5313,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -4970,7 +5336,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.974107,
+  "score": 0.962867,
   "first_seen": "2026-12-07T17:54:22Z",
   "last_updated": "2026-12-07T17:54:22Z",
   "pulse": [
@@ -4979,8 +5345,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -5005,7 +5371,7 @@
    "policy",
    "science"
   ],
-  "score": 0.97226,
+  "score": 0.961041,
   "first_seen": "2026-12-07T13:19:52Z",
   "last_updated": "2026-12-07T13:19:52Z",
   "pulse": [
@@ -5039,7 +5405,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.972202,
+  "score": 0.960984,
   "first_seen": "2026-12-07T17:52:20Z",
   "last_updated": "2026-12-07T17:52:20Z",
   "pulse": [
@@ -5048,8 +5414,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -5073,7 +5439,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.971968,
+  "score": 0.960752,
   "first_seen": "2026-12-07T17:52:05Z",
   "last_updated": "2026-12-07T17:52:05Z",
   "pulse": [
@@ -5082,8 +5448,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -5107,43 +5473,9 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.971812,
+  "score": 0.960598,
   "first_seen": "2026-12-07T17:51:55Z",
   "last_updated": "2026-12-07T17:51:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "3928b15cb352296c0225dada8c707bcc537a9bd1",
-  "article_ids": [
-   "3928b15cb352296c0225dada8c707bcc537a9bd1"
-  ],
-  "lead_article_id": "3928b15cb352296c0225dada8c707bcc537a9bd1",
-  "url": "https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple Watch keeps getting smarter with six popular app launches",
-  "headline": "Apple Watch keeps getting smarter with six popular app launches",
-  "rewritten": false,
-  "description": "Since summer, Apple Watch ( currently on sale from $199) has picked up new ways to talk to AI assistants, capture meeting notes, and keep up with connections.",
-  "outlets": [
-   "9to5Mac"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.970487,
-  "first_seen": "2026-12-07T17:50:30Z",
-  "last_updated": "2026-12-07T17:50:30Z",
   "pulse": [
    0,
    0,
@@ -5176,7 +5508,7 @@
    "ev",
    "science"
   ],
-  "score": 0.967891,
+  "score": 0.956722,
   "first_seen": "2026-12-07T17:47:43Z",
   "last_updated": "2026-12-07T17:47:43Z",
   "pulse": [
@@ -5184,8 +5516,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -5210,11 +5542,11 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.965476,
+  "score": 0.954336,
   "first_seen": "2026-12-07T16:30:00Z",
   "last_updated": "2026-12-07T16:30:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -5244,7 +5576,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.964944,
+  "score": 0.95381,
   "first_seen": "2026-12-07T17:44:33Z",
   "last_updated": "2026-12-07T17:44:33Z",
   "pulse": [
@@ -5252,8 +5584,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -5278,11 +5610,11 @@
   "topics": [
    "security"
   ],
-  "score": 0.958069,
+  "score": 0.947014,
   "first_seen": "2026-12-07T16:22:00Z",
   "last_updated": "2026-12-07T16:22:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -5312,15 +5644,15 @@
   "topics": [
    "apple"
   ],
-  "score": 0.95276,
+  "score": 0.941766,
   "first_seen": "2026-12-07T17:31:21Z",
   "last_updated": "2026-12-07T17:31:21Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -5346,15 +5678,15 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.952041,
+  "score": 0.941056,
   "first_seen": "2026-12-07T17:30:34Z",
   "last_updated": "2026-12-07T17:30:34Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -5380,15 +5712,15 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.950866,
+  "score": 0.939894,
   "first_seen": "2026-12-07T17:29:17Z",
   "last_updated": "2026-12-07T17:29:17Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -5414,15 +5746,15 @@
   "topics": [
    "policy"
   ],
-  "score": 0.950363,
+  "score": 0.939396,
   "first_seen": "2026-12-07T17:28:44Z",
   "last_updated": "2026-12-07T17:28:44Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -5448,50 +5780,14 @@
   "topics": [
    "ai"
   ],
-  "score": 0.94893,
+  "score": 0.937981,
   "first_seen": "2026-12-07T17:27:10Z",
   "last_updated": "2026-12-07T17:27:10Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c3766d1e7c88cd84f4e561853685d884f6394d9a",
-  "article_ids": [
-   "c3766d1e7c88cd84f4e561853685d884f6394d9a",
-   "08c162571369ba821307a1852c6d620f8d6f6046"
-  ],
-  "lead_article_id": "c3766d1e7c88cd84f4e561853685d884f6394d9a",
-  "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Xiaomi 18 to debut on December 10, new color option revealed",
-  "headline": "Xiaomi 18 to debut on December 10, new color option revealed",
-  "rewritten": false,
-  "description": "After revealing the design and key camera specifications of the standard Xiaomi 18 last week, the company has now confirmed its launch date in China. Xiaomi has also showcased a new color option for the upcoming phone.",
-  "outlets": [
-   "GSMArena",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.947454,
-  "first_seen": "2026-12-07T04:45:02Z",
-  "last_updated": "2026-12-07T10:59:47Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -5518,92 +5814,14 @@
   "topics": [
    "ai"
   ],
-  "score": 0.945526,
+  "score": 0.934616,
   "first_seen": "2026-12-07T17:23:26Z",
   "last_updated": "2026-12-07T17:23:26Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ebc121bb5dbe030d9664dae3dc392b0bb58ccbff",
-  "article_ids": [
-   "ebc121bb5dbe030d9664dae3dc392b0bb58ccbff",
-   "916be6a379e0daee62a3185865a6c71c43d3084f"
-  ],
-  "lead_article_id": "ebc121bb5dbe030d9664dae3dc392b0bb58ccbff",
-  "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
-  "headline": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
-  "rewritten": false,
-  "description": "This reported figure doesn't apply to outdoor scenarios, but it suggests a welcome improvement.",
-  "outlets": [
-   "Android Authority",
-   "Digital Trends"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.945403,
-  "first_seen": "2026-12-07T06:03:53Z",
-  "last_updated": "2026-12-07T10:46:01Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "90899eb27b8da9c1638124393d1a2a6dff216f9a",
-  "article_ids": [
-   "0cdc8e44ac112a5122da6bd3bba83cd0adb24180",
-   "90899eb27b8da9c1638124393d1a2a6dff216f9a",
-   "400d20e94308a07c3df7dc66da6a968f7b532134",
-   "a846c33799175da74f594793565ca5a9a2d570a1"
-  ],
-  "lead_article_id": "a846c33799175da74f594793565ca5a9a2d570a1",
-  "url": "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
-  "source_name": "The Register",
-  "first_reported_by": "The Next Web",
-  "original_headline": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
-  "headline": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
-  "rewritten": false,
-  "description": "It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex",
-  "outlets": [
-   "The Register",
-   "Decrypt",
-   "The Block",
-   "The Next Web"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "science",
-   "crypto",
-   "business"
-  ],
-  "score": 0.944561,
-  "first_seen": "2026-12-05T10:50:03Z",
-  "last_updated": "2026-12-07T09:33:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -5630,15 +5848,15 @@
   "topics": [
    "business"
   ],
-  "score": 0.944146,
+  "score": 0.933252,
   "first_seen": "2026-12-07T17:21:55Z",
   "last_updated": "2026-12-07T17:21:55Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -5665,7 +5883,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.943162,
+  "score": 0.932279,
   "first_seen": "2026-12-07T17:20:50Z",
   "last_updated": "2026-12-07T17:20:50Z",
   "pulse": [
@@ -5697,7 +5915,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.942194,
+  "score": 0.931322,
   "first_seen": "2026-12-07T17:19:46Z",
   "last_updated": "2026-12-07T17:19:46Z",
   "pulse": [
@@ -5731,7 +5949,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.941967,
+  "score": 0.931098,
   "first_seen": "2026-12-07T17:19:31Z",
   "last_updated": "2026-12-07T17:19:31Z",
   "pulse": [
@@ -5765,7 +5983,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.937991,
+  "score": 0.927168,
   "first_seen": "2026-12-07T16:00:00Z",
   "last_updated": "2026-12-07T16:00:00Z",
   "pulse": [
@@ -5800,7 +6018,7 @@
    "chips",
    "business"
   ],
-  "score": 0.937073,
+  "score": 0.92626,
   "first_seen": "2026-12-07T15:58:59Z",
   "last_updated": "2026-12-07T15:58:59Z",
   "pulse": [
@@ -5836,14 +6054,14 @@
    "chips",
    "microsoft"
   ],
-  "score": 0.936076,
+  "score": 0.925275,
   "first_seen": "2026-12-07T17:13:00Z",
   "last_updated": "2026-12-07T17:13:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -5871,41 +6089,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.933535,
-  "first_seen": "2026-12-07T14:45:00Z",
-  "last_updated": "2026-12-07T14:45:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "da2a59db87c3d9e909529f8339385621afa92837",
-  "article_ids": [
-   "da2a59db87c3d9e909529f8339385621afa92837"
-  ],
-  "lead_article_id": "da2a59db87c3d9e909529f8339385621afa92837",
-  "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-  "headline": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-  "rewritten": false,
-  "description": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "open-source"
-  ],
-  "score": 0.933535,
+  "score": 0.922763,
   "first_seen": "2026-12-07T14:45:00Z",
   "last_updated": "2026-12-07T14:45:00Z",
   "pulse": [
@@ -5939,14 +6123,14 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.93185,
+  "score": 0.921098,
   "first_seen": "2026-12-07T17:08:18Z",
   "last_updated": "2026-12-07T17:08:18Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -5973,7 +6157,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.928766,
+  "score": 0.918049,
   "first_seen": "2026-12-07T15:49:44Z",
   "last_updated": "2026-12-07T15:49:44Z",
   "pulse": [
@@ -6012,7 +6196,7 @@
    "science",
    "business"
   ],
-  "score": 0.928164,
+  "score": 0.917454,
   "first_seen": "2026-12-05T06:57:02Z",
   "last_updated": "2026-12-07T13:10:00Z",
   "pulse": [
@@ -6044,7 +6228,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.926834,
+  "score": 0.916139,
   "first_seen": "2026-12-07T14:37:31Z",
   "last_updated": "2026-12-07T14:37:31Z",
   "pulse": [
@@ -6078,13 +6262,49 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.926662,
+  "score": 0.915969,
   "first_seen": "2026-12-07T17:02:30Z",
   "last_updated": "2026-12-07T17:02:30Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c3766d1e7c88cd84f4e561853685d884f6394d9a",
+  "article_ids": [
+   "c3766d1e7c88cd84f4e561853685d884f6394d9a",
+   "08c162571369ba821307a1852c6d620f8d6f6046"
+  ],
+  "lead_article_id": "c3766d1e7c88cd84f4e561853685d884f6394d9a",
+  "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Xiaomi 18 to debut on December 10, new color option revealed",
+  "headline": "Xiaomi 18 to debut on December 10, new color option revealed",
+  "rewritten": false,
+  "description": "After revealing the design and key camera specifications of the standard Xiaomi 18 last week, the company has now confirmed its launch date in China. Xiaomi has also showcased a new color option for the upcoming phone.",
+  "outlets": [
+   "GSMArena",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.915033,
+  "first_seen": "2026-12-07T04:45:02Z",
+  "last_updated": "2026-12-07T10:59:47Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -6112,13 +6332,13 @@
   "topics": [
    "business"
   ],
-  "score": 0.925636,
+  "score": 0.914956,
   "first_seen": "2026-12-07T17:01:21Z",
   "last_updated": "2026-12-07T17:01:21Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6148,13 +6368,13 @@
    "cloud",
    "ai"
   ],
-  "score": 0.925354,
+  "score": 0.914677,
   "first_seen": "2026-12-07T17:01:02Z",
   "last_updated": "2026-12-07T17:19:55Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    1,
    0,
    0,
@@ -6182,13 +6402,13 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.925176,
+  "score": 0.914501,
   "first_seen": "2026-12-07T17:00:50Z",
   "last_updated": "2026-12-07T17:00:50Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6216,13 +6436,49 @@
   "topics": [
    "ai"
   ],
-  "score": 0.924761,
+  "score": 0.91409,
   "first_seen": "2026-12-07T17:00:22Z",
   "last_updated": "2026-12-07T17:00:22Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ebc121bb5dbe030d9664dae3dc392b0bb58ccbff",
+  "article_ids": [
+   "ebc121bb5dbe030d9664dae3dc392b0bb58ccbff",
+   "916be6a379e0daee62a3185865a6c71c43d3084f"
+  ],
+  "lead_article_id": "ebc121bb5dbe030d9664dae3dc392b0bb58ccbff",
+  "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
+  "headline": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
+  "rewritten": false,
+  "description": "This reported figure doesn't apply to outdoor scenarios, but it suggests a welcome improvement.",
+  "outlets": [
+   "Android Authority",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.913052,
+  "first_seen": "2026-12-07T06:03:53Z",
+  "last_updated": "2026-12-07T10:46:01Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -6248,13 +6504,55 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.923426,
+  "score": 0.912771,
   "first_seen": "2026-12-07T16:58:52Z",
   "last_updated": "2026-12-07T16:58:52Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "90899eb27b8da9c1638124393d1a2a6dff216f9a",
+  "article_ids": [
+   "0cdc8e44ac112a5122da6bd3bba83cd0adb24180",
+   "90899eb27b8da9c1638124393d1a2a6dff216f9a",
+   "400d20e94308a07c3df7dc66da6a968f7b532134",
+   "a846c33799175da74f594793565ca5a9a2d570a1"
+  ],
+  "lead_article_id": "a846c33799175da74f594793565ca5a9a2d570a1",
+  "url": "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
+  "source_name": "The Register",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
+  "headline": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
+  "rewritten": false,
+  "description": "It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex",
+  "outlets": [
+   "The Register",
+   "Decrypt",
+   "The Block",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "science",
+   "crypto",
+   "business"
+  ],
+  "score": 0.912239,
+  "first_seen": "2026-12-05T10:50:03Z",
+  "last_updated": "2026-12-07T09:33:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -6282,7 +6580,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.922084,
+  "score": 0.911444,
   "first_seen": "2026-12-07T15:42:14Z",
   "last_updated": "2026-12-07T15:42:14Z",
   "pulse": [
@@ -6314,7 +6612,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.920284,
+  "score": 0.909665,
   "first_seen": "2026-12-07T14:30:09Z",
   "last_updated": "2026-12-07T14:30:09Z",
   "pulse": [
@@ -6348,7 +6646,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.918146,
+  "score": 0.907551,
   "first_seen": "2026-12-07T14:27:44Z",
   "last_updated": "2026-12-07T14:27:44Z",
   "pulse": [
@@ -6382,13 +6680,13 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.918137,
+  "score": 0.907543,
   "first_seen": "2026-12-07T16:52:54Z",
   "last_updated": "2026-12-07T16:52:54Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6416,13 +6714,13 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.91799,
+  "score": 0.907397,
   "first_seen": "2026-12-07T16:52:44Z",
   "last_updated": "2026-12-07T16:52:44Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6450,7 +6748,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.916665,
+  "score": 0.906088,
   "first_seen": "2026-12-07T16:51:14Z",
   "last_updated": "2026-12-07T16:51:14Z",
   "pulse": [
@@ -6484,7 +6782,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.916224,
+  "score": 0.905652,
   "first_seen": "2026-12-07T16:50:44Z",
   "last_updated": "2026-12-07T16:50:44Z",
   "pulse": [
@@ -6519,7 +6817,7 @@
    "science",
    "ev"
   ],
-  "score": 0.915886,
+  "score": 0.905318,
   "first_seen": "2026-12-07T16:50:21Z",
   "last_updated": "2026-12-07T16:50:21Z",
   "pulse": [
@@ -6553,7 +6851,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.915122,
+  "score": 0.904563,
   "first_seen": "2026-12-07T16:49:29Z",
   "last_updated": "2026-12-07T16:49:29Z",
   "pulse": [
@@ -6587,45 +6885,11 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.913332,
+  "score": 0.902794,
   "first_seen": "2026-12-07T16:47:27Z",
   "last_updated": "2026-12-07T16:47:27Z",
   "pulse": [
-   0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d1433c9dfbfc7799e71490a81b030893dfc4b347",
-  "article_ids": [
-   "d1433c9dfbfc7799e71490a81b030893dfc4b347"
-  ],
-  "lead_article_id": "d1433c9dfbfc7799e71490a81b030893dfc4b347",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVh0Mm9WcG95TDFfZm54OGpfWEpHVko3YWwwMDZSa0ltTm1sc01NbnMtOW5DaGhTN19YXzQybUFxdHNmTkllU1JRekY1aTU0b1JZTmpqalMybEl0VGZmV2tMRnpvbWZvSS16bE4ydTVybmFDXzR3TGFHUmdHZU5fbkZ0QzVRYlJwbHRhUU5xSG9kTDBxdHFOcXYzbnlHZV9qX0xRMndsQQ",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
-  "headline": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.912316,
-  "first_seen": "2026-12-07T12:19:00Z",
-  "last_updated": "2026-12-07T12:19:00Z",
-  "pulse": [
-   0,
    0,
    0,
    0,
@@ -6656,12 +6920,12 @@
    "ai",
    "cloud"
   ],
-  "score": 0.911356,
+  "score": 0.90084,
   "first_seen": "2026-12-07T16:45:12Z",
   "last_updated": "2026-12-07T16:45:12Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6691,12 +6955,12 @@
    "google",
    "mobile"
   ],
-  "score": 0.910962,
+  "score": 0.90045,
   "first_seen": "2026-12-07T16:44:45Z",
   "last_updated": "2026-12-07T16:44:45Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6725,12 +6989,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.908874,
+  "score": 0.898386,
   "first_seen": "2026-12-07T16:42:22Z",
   "last_updated": "2026-12-07T16:42:22Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6759,7 +7023,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.906959,
+  "score": 0.896494,
   "first_seen": "2026-12-07T14:15:00Z",
   "last_updated": "2026-12-07T14:15:00Z",
   "pulse": [
@@ -6793,12 +7057,12 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.904538,
+  "score": 0.894101,
   "first_seen": "2026-12-07T16:37:24Z",
   "last_updated": "2026-12-07T16:37:24Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -6827,7 +7091,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.901554,
+  "score": 0.891151,
   "first_seen": "2026-12-07T16:33:58Z",
   "last_updated": "2026-12-07T16:33:58Z",
   "pulse": [
@@ -6862,11 +7126,11 @@
    "business",
    "crypto"
   ],
-  "score": 0.900585,
+  "score": 0.890193,
   "first_seen": "2026-12-07T16:32:51Z",
   "last_updated": "2026-12-07T16:32:51Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -6874,6 +7138,42 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "2036f27778c6100ebaece4a422ca5e4653c9fd99",
+  "article_ids": [
+   "2036f27778c6100ebaece4a422ca5e4653c9fd99",
+   "b794556fb4777daf020e30eb5a8c6933c0dd061d"
+  ],
+  "lead_article_id": "2036f27778c6100ebaece4a422ca5e4653c9fd99",
+  "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
+  "headline": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
+  "rewritten": false,
+  "description": "iOS 27.3 is expected to launch very soon , adding lots of iPhone features including one of my personal favorites: Adaptive Dark Mode. more…",
+  "outlets": [
+   "9to5Mac"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 0.888894,
+  "first_seen": "2026-12-07T16:31:20Z",
+  "last_updated": "2026-12-07T18:20:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -6896,11 +7196,11 @@
   "topics": [
    "policy"
   ],
-  "score": 0.898795,
+  "score": 0.888424,
   "first_seen": "2026-12-07T16:30:47Z",
   "last_updated": "2026-12-07T16:30:47Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -6930,11 +7230,11 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.898478,
+  "score": 0.88811,
   "first_seen": "2026-12-07T16:30:25Z",
   "last_updated": "2026-12-07T16:30:25Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -6964,11 +7264,11 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.898247,
+  "score": 0.887882,
   "first_seen": "2026-12-07T16:30:09Z",
   "last_updated": "2026-12-07T16:30:09Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -6998,11 +7298,11 @@
   "topics": [
    "social"
   ],
-  "score": 0.898146,
+  "score": 0.887783,
   "first_seen": "2026-12-07T16:30:02Z",
   "last_updated": "2026-12-07T16:30:02Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -7033,14 +7333,14 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.897037,
+  "score": 0.886686,
   "first_seen": "2026-12-07T16:28:45Z",
   "last_updated": "2026-12-07T17:12:41Z",
   "pulse": [
-   1,
    0,
    0,
    1,
+   0,
    0,
    0,
    0,
@@ -7065,307 +7365,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.896591,
+  "score": 0.886245,
   "first_seen": "2026-12-07T16:28:14Z",
   "last_updated": "2026-12-07T16:28:14Z",
   "pulse": [
-   1,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6f0ea57b1348764a93475b3bda47a757f2df99a5",
-  "article_ids": [
-   "6f0ea57b1348764a93475b3bda47a757f2df99a5",
-   "cd6006bc01095450e34f217a173b5adc46602a47"
-  ],
-  "lead_article_id": "6f0ea57b1348764a93475b3bda47a757f2df99a5",
-  "url": "https://www.geekwire.com/2026/etzioni-on-ai-rands-top-ai-cyber-expert-loses-sleep-over-bioweapons-and-wants-you-to-check-your-router",
-  "source_name": "GeekWire",
-  "first_reported_by": "GeekWire",
-  "original_headline": "Etzioni on AI: RAND’s top AI cyber expert loses sleep over bioweapons, and wants you to check your router",
-  "headline": "Etzioni on AI: RAND’s top AI cyber expert loses sleep over bioweapons, and wants you to check your router",
-  "rewritten": false,
-  "description": "Sella Nevo, founding director of RAND’s Center on AI, Security, and Technology, tells Oren Etzioni that AI gives attackers a near-term edge and the U.S. leads China by only a few months.",
-  "outlets": [
-   "GeekWire",
-   "The Decoder"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security",
-   "business"
-  ],
-  "score": 0.896547,
-  "first_seen": "2026-12-06T15:41:59Z",
-  "last_updated": "2026-12-07T12:04:44Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4335ab180fa3d3404dd99cdb16034511ad2582fc",
-  "article_ids": [
-   "4335ab180fa3d3404dd99cdb16034511ad2582fc"
-  ],
-  "lead_article_id": "4335ab180fa3d3404dd99cdb16034511ad2582fc",
-  "url": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
-  "headline": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
-  "rewritten": false,
-  "description": "For the first time in years, one of Linus Torvalds' laptops has long-term reliability for its WiFi after he uncovered a one-line change to the Ath10k wireless driver.",
-  "outlets": [
-   "Phoronix"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "open-source"
-  ],
-  "score": 0.895887,
-  "first_seen": "2026-12-07T16:27:25Z",
-  "last_updated": "2026-12-07T16:27:25Z",
-  "pulse": [
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "71d397bce098ccc70c0b45f098e2860ed5923a3e",
-  "article_ids": [
-   "71d397bce098ccc70c0b45f098e2860ed5923a3e"
-  ],
-  "lead_article_id": "71d397bce098ccc70c0b45f098e2860ed5923a3e",
-  "url": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals",
-  "headline": "White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals",
-  "rewritten": false,
-  "description": "For the past eight months, as the Trump administration grappled with the implications of advancing AI models, then–Chief of Staff Susie Wiles was the White House’s undisputed AI wrangler.",
-  "outlets": [
-   "The Information"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "policy",
-   "security"
-  ],
-  "score": 0.894961,
-  "first_seen": "2026-12-07T14:01:10Z",
-  "last_updated": "2026-12-07T14:01:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bfa2566a3ba18a0091418195311bd9d669230558",
-  "article_ids": [
-   "bfa2566a3ba18a0091418195311bd9d669230558",
-   "154ff855da805e8b9046d05efeee34fc928724dd",
-   "972534bd791a18040e2767c028e739bfb20c5e58",
-   "a125bb9d5942c5d405ad1a9f9ac86d589736ded4"
-  ],
-  "lead_article_id": "972534bd791a18040e2767c028e739bfb20c5e58",
-  "url": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
-  "source_name": "The Information",
-  "first_reported_by": "9to5Google",
-  "original_headline": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
-  "headline": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
-  "rewritten": false,
-  "description": "Businesses are starting to embrace Google ’s new crop of Gemini models, propelling the company’s resurgence as a competitor to Anthropic and OpenAI on the AI frontier.",
-  "outlets": [
-   "The Information",
-   "9to5Google",
-   "Android Police"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "google",
-   "security"
-  ],
-  "score": 0.894955,
-  "first_seen": "2026-12-05T16:07:52Z",
-  "last_updated": "2026-12-07T11:00:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ac26cac6fb5859abf66eb7cc60c47d130d956142",
-  "article_ids": [
-   "ac26cac6fb5859abf66eb7cc60c47d130d956142",
-   "e818accb06e23e28d1e5486193aabd7ccc072f36",
-   "45ac320caee3328c95579f91cbe75a4e8a83104b"
-  ],
-  "lead_article_id": "ac26cac6fb5859abf66eb7cc60c47d130d956142",
-  "url": "https://www.techspot.com/news/114840-intel-may-launch-nova-lake-s-raptor-lake.html",
-  "source_name": "TechSpot",
-  "first_reported_by": "TechSpot",
-  "original_headline": "Intel may launch Nova Lake-S and Raptor Lake Next in February, skipping CES 2027",
-  "headline": "Intel may launch Nova Lake-S and Raptor Lake Next in February, skipping CES 2027",
-  "rewritten": false,
-  "description": "According to prolific tipster Jaykihn, the entire single-compute-tile Nova Lake-S lineup, from entry-level 6-core chips to the high-end 28-core Core Ultra 9 4970K BFC and Core Ultra 9 4950K, will be announced on the…",
-  "outlets": [
-   "Digital Trends",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips"
-  ],
-  "score": 0.894948,
-  "first_seen": "2026-12-06T18:20:00Z",
-  "last_updated": "2026-12-07T13:18:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9711f7c91d04b69c69f377088446e6afcdb3f184",
-  "article_ids": [
-   "9711f7c91d04b69c69f377088446e6afcdb3f184",
-   "dbe026d9a2bccebaed7160844d2a32f57b3c0b9c"
-  ],
-  "lead_article_id": "9711f7c91d04b69c69f377088446e6afcdb3f184",
-  "url": "https://www.fastcompany.com/91653446/microsofts-surface-laptop-ultra-is-a-luxurious-pc-with-a-clumsy-ai-story",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "Microsoft’s Surface Laptop Ultra is a luxurious PC with a clumsy AI story",
-  "headline": "Microsoft’s Surface Laptop Ultra is a luxurious PC with a clumsy AI story",
-  "rewritten": false,
-  "description": "Microsoft’s Surface Laptop Ultra is a $2,600-and-up computer with a misguided sense of purpose. As you’d expect, it checks all the boxes for super premium laptop, with a bright and responsive display, a smooth and…",
-  "outlets": [
-   "Fast Company",
-   "PCWorld"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "microsoft",
-   "ai",
-   "gaming"
-  ],
-  "score": 0.894656,
-  "first_seen": "2026-12-06T11:00:00Z",
-  "last_updated": "2026-12-07T12:38:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0ddf52fc88889032ed93c834de7e7dfe735bcf4b",
-  "article_ids": [
-   "0ddf52fc88889032ed93c834de7e7dfe735bcf4b",
-   "c6e07b3d46fa44e033eec0d5071dd7346d388a4b",
-   "d7591afb55561d8b97c57e8d9af8a8a9e10707eb"
-  ],
-  "lead_article_id": "c6e07b3d46fa44e033eec0d5071dd7346d388a4b",
-  "url": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "The Next Web",
-  "original_headline": "AI’s cybersecurity concerns just keep on growing",
-  "headline": "AI’s cybersecurity concerns just keep on growing",
-  "rewritten": false,
-  "description": "DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global…",
-  "outlets": [
-   "South China Morning Post",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 0.894631,
-  "first_seen": "2026-12-06T15:59:26Z",
-  "last_updated": "2026-12-07T12:58:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "84605ced288ba8e793a98d075d5df1320514494d",
-  "article_ids": [
-   "84605ced288ba8e793a98d075d5df1320514494d"
-  ],
-  "lead_article_id": "84605ced288ba8e793a98d075d5df1320514494d",
-  "url": "https://www.androidauthority.com/microsoft-sms-organizer-app-shutdown-date-3743548",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Microsoft SMS Organizer will shut down on January 17",
-  "headline": "Microsoft SMS Organizer will shut down on January 17",
-  "rewritten": false,
-  "description": "It was a good run.",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.894192,
-  "first_seen": "2026-12-07T16:25:27Z",
-  "last_updated": "2026-12-07T16:25:27Z",
-  "pulse": [
-   1,
    0,
    0,
    0,
