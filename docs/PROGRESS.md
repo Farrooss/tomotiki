@@ -50,8 +50,11 @@ it is what the next Claude session starts from.
    - On the Cloudflare move: enable Cloudflare's server-side analytics too (counts RSS readers and script blockers;
      GitHub Pages has no logs). Multi-section: one GoatCounter site per subdomain, or one combined site.
    - Later: optional small ranking boost from clicks (keep minor), weekly summary of top pages/clicks/referrers.
-9. Later: multi-section refactor (tech becomes one section; niche sections) — see
-   ARCHITECTURE "Future: multiple sections".
+9. **Sections (2026-12-07, merged to `main` the same day):** manutd.tomotiki.app and
+   handhelds.tomotiki.app live in `sections/<name>/` (see sections/README.md), built by
+   `.github/workflows/sections.yml`. They go live on Cloudflare Workers once the owner adds the
+   `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` secrets and merges. Moving tech itself to Cloudflare:
+   docs/HOSTING-PLAN.md. Then: tune handhelds' threshold and sources on a few days of data; a hub at tomotiki.app.
 10. **tomopress (2026-12-04):** tomotiki now runs on the tomopress template's engine (owner asked to rebase it).
    Engine fixes go to https://github.com/Farrooss/tomopress-template, then come here with Actions → Update engine
    (needs the template public with a release; until then copy the engine paths by hand). See the log entry below.
@@ -71,6 +74,38 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-07 (evening: review fixes, merged)
+- `sections.yml`: only `main` collects and commits section data. Other branches build from the data
+  they already have and upload a preview; before this, branch runs committed data that would have
+  conflicted with main's hourly data commits on every merge (and spent API credits on test branches).
+- manutd topics: "carrington" removed from Academy (it tagged every protest story as Academy); new
+  **Fans** topic (protests, supporters' groups, the 1958, boycotts, banners, ticket prices).
+- manutd `exclude` narrowed so club news is not dropped: no plain "car", "instagram", "tiktok",
+  "holiday", "dinner", "snapped" or "7/10 to" (player statements, holiday fixtures, "snapped up").
+### 2026-12-07 (morning: owner's direction for both sections)
+- **handhelds:** "no Nintendo, less mainstream": Android and Linux handhelds (AYN, Retroid, Anbernic,
+  Miyoo, TrimUI...), emulation on them, mods and niche devices. Nintendo/Switch/PlayStation sources removed;
+  site-wide `exclude` drops Nintendo/console stories unless they are about emulation or an enthusiast
+  device. Added CNX Software, Hackaday, Android Police, Android Central and Google News searches for
+  Android handhelds, Linux handhelds, emulation (gaming only) and the niche PC makers. New topics.
+  After the change: 26 sources (25 ok), 46 stories, led by Anbernic, MANGMI, AYANEO, emulation and Proton news.
+- **manutd:** "the team, not tabloid celebrity stories": The Sun and Express paused; site-wide `exclude`
+  drops celebrity, cars, partners, reality TV and betting stories; club site weight 2.5. 88 stories.
+### 2026-12-07 (sections and the Cloudflare plan)
+- docs/HOSTING-PLAN.md: how to move hosting from GitHub Pages to Cloudflare Workers, step by step.
+  Code is still merged to `main` here (engine: tomopress-template first); Cloudflare only serves.
+- New sections, each the tomopress engine with `TOMOPRESS_ROOT=sections/<name>` (no engine change):
+  - **manutd** (Man United): sources and topics from the tomopress football example; red accent;
+    threshold 0.78, pace normal. First CI run: 352 articles from 18 sources -> 117 stories.
+  - **handhelds** (handheld gaming): 35 sources found by a research pass (23 cited feeds, 12 usual
+    CMS paths; 12 big-outlet feeds use `require:` filters, 4 Google News searches) and 8 topics;
+    teal accent; threshold 0.78 to start.
+  - Logo: the tomotiki wordmark plus the section name; favicon in the section's colours.
+- `sections.yml`: hourly, `tomopress due` per section, own Actions cache per section, commits
+  `sections/<name>/data/*.json`, deploys with wrangler when the Cloudflare secrets exist (else a notice).
+  Branches `ccr-*` / `claude/*` only build from their committed data (no collecting, no data commits);
+  with secrets they upload a preview version.
+- tomopress SUGGESTIONS gained items 11 (blogs page) and 12 (podcasts with an audio player), owner request.
 ### 2026-12-04 (evening: editor overrides and archive)
 - Took the new tomopress engine from the template (main 8fe46fc) by hand: engine paths
   (tomopress/, templates/, static/, tests/, examples/, pyproject.toml, uv.lock) copied as Update

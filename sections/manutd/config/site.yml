@@ -1,0 +1,30 @@
+# tomotiki's Man United section: https://manutd.tomotiki.app/ (planned 2026-12-07).
+# Same engine and options as the tech site (config/site.yml); every option is in docs/CONFIG.md.
+# Built with TOMOPRESS_ROOT=sections/manutd, so this section's data/ and site/ live next to
+# this config/ folder. Independent fan site: no club crest or club branding.
+name: tomotiki manutd
+tagline: |
+  Manchester United news with a pulse.
+  Ranked by how many outlets cover it: transfers, injuries, results and the noise in between.
+subject: Manchester United football club (men's and women's teams, transfers, matches, manager, academy, ownership)
+language: en
+# normal = 4-day window: club news moves slower than tech
+pace: normal
+update_every_hours: 2
+entities: players, managers, clubs, fees and scores
+# From the football example: 0.74 merged opinion pieces into blobs, 0.80 split match reports.
+threshold: 0.78
+rewrite: true
+credit: false
+# United red; the logo's "t" and the hottest stories take this colour.
+accent:
+  hot: "#e0262f"
+  warm: "#f2b705"
+  hot_light: "#b5121b"
+  warm_light: "#9a6c00"
+base_url: https://manutd.tomotiki.app/
+# Owner, 2026-12-07: the team and the club only, no tabloid celebrity stories (players' cars,
+# dinners, partners, reality TV) and no betting. Applies to stored articles on the next run too.
+# Narrowed 2026-12-07 so club news is not dropped: no plain "car" (car crash), "instagram"/"tiktok"
+# (player statements), "holiday" (holiday fixtures), "dinner", "snapped" ("snapped up") or "7/10 to".
+exclude: "i'?m a celeb|celebrity|\\bcelebs?\\b|love island|strictly come|reality (tv|star)|supercars?|car collection|luxury cars?|lamborghini|ferrari|rolls[- ]royce|bentley|range rover|mansion|girlfriend|boyfriend|\\bwife\\b|\\bwags?\\b|fianc[eé]e?|wedding|restaurant|nightclub|holiday (snaps|photos|pictures)|on holiday|vacation|yacht|tattoo|fashion|outfit|net worth|kai rooney|coleen|watch(es)? worth|bet builder|betting|odds (on|to|slashed|cut)|\\d+/\\d+ favourites?|horoscope|\\bquiz\\b"

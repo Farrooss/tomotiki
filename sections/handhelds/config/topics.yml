@@ -1,0 +1,121 @@
+# Topics for the handhelds section (rewritten 2026-12-07 at the owner's request: Android and Linux
+# handhelds, emulation and tinkering first; no Nintendo or PlayStation topics).
+# Each topic: slug (used in the URL), label (shown on the page),
+# words (case-insensitive patterns) and optional case_words (case-sensitive, for acronyms).
+# A title match gives 2 points, a summary match 1; an article gets a topic at 2 points.
+# Patterns are regular expressions.
+- slug: android
+  label: Android handhelds
+  words:
+  - 'retroid( pocket)?'
+  - '\bayn\b'
+  - 'odin ?[0-9]'
+  - 'ayn thor'
+  - 'ayaneo pocket'
+  - 'android (gaming )?handhelds?'
+  - 'snapdragon g\d'
+  - 'gamehub'
+  - 'winlator'
+  - 'mangmi'
+- slug: linux
+  label: Linux & retro handhelds
+  words:
+  - 'anbernic'
+  - 'miyoo'
+  - 'trimui'
+  - 'powkiddy'
+  - 'magicx'
+  - 'linux handhelds?'
+  - 'rocknix'
+  - 'knulli'
+  - 'muos'
+  - 'batocera'
+  - 'arkos'
+  - 'onion ?os'
+  - 'rk3566|rk3588|h700'
+  - 'analogue (pocket|3d)'
+  - 'playdate'
+  - 'fpga'
+- slug: emulation
+  label: Emulation
+  words:
+  - 'emulat\w*'
+  - 'retroarch'
+  - 'dolphin'
+  - 'netherSX2|aetherSX2'
+  - 'azahar'
+  - 'duckstation'
+  - 'ppsspp'
+  - 'es-de'
+  - 'daijisho'
+  - 'gamenative'
+  - '\beden\b'
+  - 'citron'
+  - 'rpcs3'
+  - 'shaders?'
+  - 'bios'
+  - 'roms?'
+- slug: tinkering
+  label: Mods & tinkering
+  words:
+  - 'mods?'
+  - 'modd(ed|ing)'
+  - 'custom firmware'
+  - '\bcfw\b'
+  - 'firmware'
+  - 'teardown'
+  - 'diy'
+  - '3d[- ]print\w*'
+  - 'raspberry pi'
+  - 'shell swap|new shell|custom shell'
+  - 'screen (swap|upgrade|mod)'
+  - 'battery (swap|upgrade|mod)'
+  - 'root(ed|ing)?'
+  - 'bootloader'
+  - 'open source'
+  - 'homebrew'
+- slug: steam-deck
+  label: Steam Deck
+  words:
+  - 'steam ?deck'
+  - 'steamos'
+  - 'steam machine'
+  - 'proton'
+  - 'deck verified'
+- slug: pc-handhelds
+  label: PC handhelds
+  words:
+  - 'rog (xbox )?ally'
+  - 'xbox ally'
+  - 'legion go'
+  - 'msi claw'
+  - 'ayaneo'
+  - 'onexplayer'
+  - 'onexfly'
+  - 'gpd win'
+  - 'zotac zone'
+  - 'handheld (gaming )?pcs?'
+  case_words:
+  - GPD
+- slug: chips
+  label: Chips & hardware
+  words:
+  - 'z2 extreme'
+  - 'z1 extreme'
+  - 'ryzen z\d'
+  - 'lunar lake'
+  - 'panther lake'
+  - 'snapdragon g\d'
+  - 'snapdragon 8'
+  - 'dimensity'
+  - 'unisoc'
+  - 'oled screen'
+  - 'battery'
+- slug: reviews
+  label: Reviews
+  words:
+  - 'reviews?'
+  - 'hands-on'
+  - 'tested'
+  - 'benchmarks?'
+  - 'vs\.?'

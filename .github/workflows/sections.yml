@@ -1,0 +1,158 @@
+name: sections
+
+# Collects, ranks and publishes tomotiki's niche sections, one subdomain each:
+#   sections/manutd/    -> https://manutd.tomotiki.app/
+#   sections/handhelds/ -> https://handhelds.tomotiki.app/
+# The tech site (config/, data/) is still built by update.yml and served by GitHub Pages.
+# Each section is the same tomopress engine pointed at its own folder with TOMOPRESS_ROOT,
+# so its config/, data/, site/ and .cache/ sit side by side in sections/<name>/.
+#
+# Hosting: GitHub Pages serves one domain per repo, so sections are deployed to Cloudflare
+# Workers (static assets, sections/<name>/wrangler.jsonc). That needs two repo secrets,
+# CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (docs/HOSTING-PLAN.md, step 1). Until they
+# exist the job still collects and commits data, and says that it skipped the deploy.
+#
+# Branches other than main only build the site from the data already in the branch (no
+# collecting, no Claude API calls, no data commits: a branch that collected its own data would
+# conflict with main's hourly data commits when merged). With the Cloudflare secrets a preview
+# version is uploaded instead of a deploy: https://<branch>-tomotiki-<section>.<account>.workers.dev
+#
+# To add a section: create sections/<name>/ (config/, data/.gitkeep, wrangler.jsonc) and add
+# <name> to the matrix below.
+
+on:
+  schedule:
+    # Hourly; `tomopress due` skips a section until its update_every_hours has passed.
+    # Minute 37 keeps it away from update.yml (minute 7).
+    - cron: "37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, "ccr-*", "claude/*"]
+    paths:
+      - "sections/*/config/**"
+      - "sections/*/wrangler.jsonc"
+      - "tomopress/**"
+      - "templates/**"
+      - "static/**"
+      - ".github/workflows/sections.yml"
+
+permissions:
+  contents: write
+
+env:
+  HF_HUB_DISABLE_XET: "1"
+
+jobs:
+  section:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        section: [manutd, handhelds]
+    concurrency:
+      group: section-${{ matrix.section }}-${{ github.ref_name }}
+      cancel-in-progress: false
+    env:
+      TOMOPRESS_ROOT: ${{ github.workspace }}/sections/${{ matrix.section }}
+      SECTION: ${{ matrix.section }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: uv sync --frozen
+
+      - name: Check config
+        run: uv run tomopress check
+
+      # run:   collect, rank, build and commit data (main only)
+      # build: build from the committed data (other branches: preview only)
+      - name: Is an update due?
+        id: due
+        env:
+          EVENT: ${{ github.event_name }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ "$BRANCH" != "main" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "build=true" >> "$GITHUB_OUTPUT"
+            echo "Branch $BRANCH: building from committed data only (data is collected on main)."
+          elif [ "$EVENT" != "schedule" ] || uv run tomopress due; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "build=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "build=false" >> "$GITHUB_OUTPUT"
+            echo "Not due yet (update_every_hours in sections/$SECTION/config/site.yml)."
+          fi
+
+      - name: Restore embedding model and caches
+        if: ${{ steps.due.outputs.run == 'true' }}
+        uses: actions/cache@v6
+        with:
+          path: sections/${{ matrix.section }}/.cache
+          key: tomopress-${{ matrix.section }}-${{ github.run_id }}
+          restore-keys: tomopress-${{ matrix.section }}-
+
+      - name: Run pipeline
+        if: ${{ steps.due.outputs.run == 'true' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOMOPRESS_MODEL: ${{ vars.TOMOPRESS_MODEL || vars.TOMOTIKI_MODEL }}
+        run: uv run tomopress run
+
+      - name: Build from committed data
+        if: ${{ steps.due.outputs.run != 'true' && steps.due.outputs.build == 'true' }}
+        run: uv run tomopress build
+
+      - name: Report sources
+        if: ${{ steps.due.outputs.run == 'true' }}
+        continue-on-error: true
+        run: |
+          out=$(uv run tomopress check-sources 2>&1 | tail -n 150)
+          { echo "## $SECTION: sources"; echo '```'; echo "$out"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # Also as one annotation, which the API and the run page show without opening logs.
+          body=$(echo "$out" | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          echo "::notice title=$SECTION sources::$body"
+
+      - name: Commit data
+        if: ${{ steps.due.outputs.run == 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f "sections/$SECTION/data/"*.json
+          if git diff --cached --quiet; then
+            echo "No data changes"
+            exit 0
+          fi
+          git commit -m "data($SECTION): update [skip ci]"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            sleep $((i * 5))
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          done
+          echo "::error::Could not push the data commit"
+          exit 1
+
+      - name: Deploy to Cloudflare
+        if: ${{ steps.due.outputs.build == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            msg="No CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets yet: site built, deploy skipped (docs/HOSTING-PLAN.md)."
+            echo "::notice title=$SECTION not deployed::$msg"
+            echo "$msg" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cd "sections/$SECTION"
+          if [ "$BRANCH" = "main" ]; then
+            npx --yes wrangler@4 deploy
+          else
+            # Preview aliases: lowercase letters, digits and dashes, starting with a letter.
+            alias=$(echo "$BRANCH" | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9-]/-/g; s/^[^a-z]*//' | cut -c1-40 | sed 's/-*$//')
+            npx --yes wrangler@4 versions upload --preview-alias "$alias"
+          fi
