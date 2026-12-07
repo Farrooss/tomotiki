@@ -53,7 +53,7 @@
 - id: notebookcheck  # verified
   name: Notebookcheck
   feed: https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html
-  weight: 2.0
+  weight: 1.5   # all-articles feed with a filter; lowered after the first run (one-outlet stories led)
   site: https://www.notebookcheck.net/
   require: '(?i)steam ?deck|steamos|handheld|rog (xbox )?ally|xbox ally|legion go|msi claw|ayaneo|\bgpd\b|onexplayer|onexfly|switch 2|playstation portal|anbernic|retroid|ayn (odin|thor)|odin [23]|miyoo|analogue pocket|playdate|emulat'
 - id: droix  # unverified

@@ -7,5 +7,5 @@
 .logo .pulse:before{border:.025em solid var(--hot);box-sizing:border-box;opacity:0;animation:logo-ring-i 3.6s cubic-bezier(.2,.6,.3,1) infinite}
 @keyframes logo-ring-i{0%{transform:translateX(-50%) scale(1);opacity:.7}70%{opacity:0}100%{transform:translateX(-50%) scale(2.6);opacity:0}}
 @media (prefers-reduced-motion:reduce){.logo .pulse:before{animation:none}}
-/* Section name after the wordmark (sections/*/config/logo.html). */
+/* Section name after the wordmark (see this folder's logo.html). */
 .logo .sec{margin-left:.28em;font-size:.48em;font-weight:600;letter-spacing:.02em;color:var(--hot);vertical-align:.12em}
