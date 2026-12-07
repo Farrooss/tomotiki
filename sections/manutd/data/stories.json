@@ -26,17 +26,17 @@
    "fans",
    "ownership"
   ],
-  "score": 5.310144,
+  "score": 5.249546,
   "first_seen": "2026-12-07T15:55:52Z",
   "last_updated": "2026-12-07T17:40:24Z",
   "pulse": [
+   0,
+   0,
+   0,
    1,
    0,
-   0,
-   0,
-   0,
    1,
-   1,
+   0,
    0
   ]
  },
@@ -81,14 +81,14 @@
    "matches",
    "manager"
   ],
-  "score": 5.253932,
+  "score": 5.193975,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-07T16:50:00Z",
   "pulse": [
    0,
-   0,
-   0,
    1,
+   0,
+   0,
    0,
    0,
    0,
@@ -143,7 +143,7 @@
    "fans",
    "ownership"
   ],
-  "score": 4.431129,
+  "score": 4.380561,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-07T06:39:45Z",
   "pulse": [
@@ -185,7 +185,7 @@
   "topics": [
    "matches"
   ],
-  "score": 4.052878,
+  "score": 4.006627,
   "first_seen": "2026-12-07T03:34:21Z",
   "last_updated": "2026-12-07T15:18:17Z",
   "pulse": [
@@ -223,16 +223,16 @@
   "topics": [
    "matches"
   ],
-  "score": 3.522869,
+  "score": 3.482667,
   "first_seen": "2026-12-07T16:31:19Z",
   "last_updated": "2026-12-07T17:15:09Z",
   "pulse": [
-   0,
-   0,
    1,
    0,
    0,
    2,
+   0,
+   0,
    0,
    0
   ]
@@ -272,7 +272,7 @@
    "manager",
    "matches"
   ],
-  "score": 3.121283,
+  "score": 3.085663,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-07T15:56:30Z",
   "pulse": [
@@ -316,16 +316,16 @@
   "topics": [
    "fans"
   ],
-  "score": 2.950168,
+  "score": 2.916501,
   "first_seen": "2026-12-05T12:06:00Z",
   "last_updated": "2026-12-07T17:14:42Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
    1,
+   0,
+   0,
    0,
    0
   ]
@@ -354,7 +354,7 @@
    "matches",
    "injuries"
   ],
-  "score": 2.300743,
+  "score": 2.274487,
   "first_seen": "2026-12-07T11:27:52Z",
   "last_updated": "2026-12-07T14:29:17Z",
   "pulse": [
@@ -416,16 +416,16 @@
   "topics": [
    "fans"
   ],
-  "score": 2.185838,
+  "score": 2.160893,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-07T17:20:50Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
    1,
+   0,
+   0,
    0,
    0
   ]
@@ -452,7 +452,7 @@
   "topics": [
    "academy"
   ],
-  "score": 2.078676,
+  "score": 2.054954,
   "first_seen": "2026-12-07T09:01:36Z",
   "last_updated": "2026-12-07T14:26:37Z",
   "pulse": [
@@ -490,47 +490,9 @@
    "manager",
    "matches"
   ],
-  "score": 1.627412,
+  "score": 1.608841,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-07T16:19:29Z",
-  "pulse": [
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "55a7715029453eb7d35be7841bfe73ddeec9d61b",
-  "article_ids": [
-   "55a7715029453eb7d35be7841bfe73ddeec9d61b",
-   "e2f09a0193a5829ea51a419368e5b18b7ce89400",
-   "493c286cea11783ca08a3709adb13657184a10dc"
-  ],
-  "lead_article_id": "e2f09a0193a5829ea51a419368e5b18b7ce89400",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "Goal",
-  "original_headline": "Chaos, confusion and a game that nearly didn't happen",
-  "headline": "Chaos, confusion and a game that nearly didn't happen",
-  "rewritten": false,
-  "description": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-  "outlets": [
-   "BBC Sport",
-   "MEN United",
-   "Goal"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "fans"
-  ],
-  "score": 1.541147,
-  "first_seen": "2026-12-05T12:06:00Z",
-  "last_updated": "2026-12-07T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -564,11 +526,49 @@
   "topics": [
    "matches"
   ],
-  "score": 1.536801,
+  "score": 1.519263,
   "first_seen": "2026-12-04T10:26:00Z",
   "last_updated": "2026-12-07T16:07:00Z",
   "pulse": [
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "55a7715029453eb7d35be7841bfe73ddeec9d61b",
+  "article_ids": [
+   "55a7715029453eb7d35be7841bfe73ddeec9d61b",
+   "e2f09a0193a5829ea51a419368e5b18b7ce89400",
+   "493c286cea11783ca08a3709adb13657184a10dc"
+  ],
+  "lead_article_id": "e2f09a0193a5829ea51a419368e5b18b7ce89400",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "Goal",
+  "original_headline": "Chaos, confusion and a game that nearly didn't happen",
+  "headline": "Chaos, confusion and a game that nearly didn't happen",
+  "rewritten": false,
+  "description": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+  "outlets": [
+   "BBC Sport",
+   "MEN United",
+   "Goal"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "fans"
+  ],
+  "score": 1.488985,
+  "first_seen": "2026-12-05T12:06:00Z",
+  "last_updated": "2026-12-07T05:00:00Z",
+  "pulse": [
+   0,
    0,
    0,
    0,
@@ -600,7 +600,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.46012,
+  "score": 1.443458,
   "first_seen": "2026-12-03T08:00:00Z",
   "last_updated": "2026-12-07T14:28:43Z",
   "pulse": [
@@ -634,15 +634,15 @@
   "topics": [
    "manager"
   ],
-  "score": 1.460074,
+  "score": 1.443412,
   "first_seen": "2026-12-07T17:01:33Z",
   "last_updated": "2026-12-07T17:01:33Z",
   "pulse": [
    0,
    0,
-   0,
-   0,
    1,
+   0,
+   0,
    0,
    0,
    0
@@ -671,11 +671,11 @@
   "topics": [
    "manager"
   ],
-  "score": 1.446499,
+  "score": 1.429992,
   "first_seen": "2026-12-03T23:51:57Z",
   "last_updated": "2026-12-07T16:03:11Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -703,11 +703,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.417838,
+  "score": 1.401657,
   "first_seen": "2026-12-07T16:00:34Z",
   "last_updated": "2026-12-07T16:00:34Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -735,9 +735,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.350101,
+  "score": 1.334694,
   "first_seen": "2026-12-07T14:18:52Z",
   "last_updated": "2026-12-07T14:18:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2532314b75ac8120eb2533de2e04a3300a6991c7",
+  "article_ids": [
+   "2532314b75ac8120eb2533de2e04a3300a6991c7"
+  ],
+  "lead_article_id": "2532314b75ac8120eb2533de2e04a3300a6991c7",
+  "url": "https://www.nytimes.com/athletic/7844967/2026/12/07/graham-scott-referee-var-questions",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Graham Scott Q&A: Ask ex-referee about any of the weekend's officiating decisions",
+  "headline": "Graham Scott Q&A: Ask ex-referee about any of the weekend's officiating decisions",
+  "rewritten": false,
+  "description": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+  "outlets": [
+   "The Athletic"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.233987,
+  "first_seen": "2026-12-07T14:36:39Z",
+  "last_updated": "2026-12-07T14:36:39Z",
   "pulse": [
    0,
    0,
@@ -769,41 +801,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.274744,
+  "score": 1.231599,
   "first_seen": "2026-12-05T17:10:48Z",
   "last_updated": "2026-12-07T05:25:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2532314b75ac8120eb2533de2e04a3300a6991c7",
-  "article_ids": [
-   "2532314b75ac8120eb2533de2e04a3300a6991c7"
-  ],
-  "lead_article_id": "2532314b75ac8120eb2533de2e04a3300a6991c7",
-  "url": "https://www.nytimes.com/athletic/7844967/2026/12/07/graham-scott-referee-var-questions",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "Graham Scott Q&A: Ask ex-referee about any of the weekend's officiating decisions",
-  "headline": "Graham Scott Q&A: Ask ex-referee about any of the weekend's officiating decisions",
-  "rewritten": false,
-  "description": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
-  "outlets": [
-   "The Athletic"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.248232,
-  "first_seen": "2026-12-07T14:36:39Z",
-  "last_updated": "2026-12-07T14:36:39Z",
   "pulse": [
    0,
    0,
@@ -833,7 +833,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.234103,
+  "score": 1.220019,
   "first_seen": "2026-12-07T14:13:00Z",
   "last_updated": "2026-12-07T14:13:00Z",
   "pulse": [
@@ -867,7 +867,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.226739,
+  "score": 1.212739,
   "first_seen": "2026-12-07T14:00:34Z",
   "last_updated": "2026-12-07T14:00:34Z",
   "pulse": [
@@ -901,7 +901,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.172438,
+  "score": 1.159059,
   "first_seen": "2026-12-07T15:44:31Z",
   "last_updated": "2026-12-07T15:44:31Z",
   "pulse": [
@@ -933,7 +933,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.158092,
+  "score": 1.144876,
   "first_seen": "2026-12-07T12:00:56Z",
   "last_updated": "2026-12-07T12:00:56Z",
   "pulse": [
@@ -968,7 +968,7 @@
    "matches",
    "fans"
   ],
-  "score": 1.124979,
+  "score": 1.112141,
   "first_seen": "2026-12-07T11:00:40Z",
   "last_updated": "2026-12-07T11:00:40Z",
   "pulse": [
@@ -1002,11 +1002,45 @@
   "topics": [
    "injuries"
   ],
-  "score": 1.092959,
+  "score": 1.080486,
   "first_seen": "2026-12-07T13:18:41Z",
   "last_updated": "2026-12-07T13:18:41Z",
   "pulse": [
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b86bb20a33b1af3e381d739cb4f756263d7cd0f5",
+  "article_ids": [
+   "b86bb20a33b1af3e381d739cb4f756263d7cd0f5"
+  ],
+  "lead_article_id": "b86bb20a33b1af3e381d739cb4f756263d7cd0f5",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmU5LXdITUpiM1ZXTGtpMExrNDdlRUVSZzFGU3JHb2RTQXcwdlplZDU1dnl6S0dhRXp3NDIwYzdWWldmU2w4UHU1Z2xrN0t4M2N3UUQ0Q3laMGNHaGpqZkJzcHF6MmZBTjhITWp2NnZRNHZBVUYyaS0xdzVtcGJVdXpzbmdVWHRrWlNwZ3BibG56NHd6bDZ4bjFZcnNOV2JpaEdlaFh4UzJWU2VlQ1h3Z1FJZlZ1Nk9FLV9n",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Marcus Rashford is back! Mauricio Pochettino reveals tactical plan for Man Utd star ahead of Champions League clash with RB Leipzig",
+  "headline": "Marcus Rashford is back! Mauricio Pochettino reveals tactical plan for Man Utd star ahead of Champions League clash with RB Leipzig",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "manager"
+  ],
+  "score": 1.064235,
+  "first_seen": "2026-12-07T16:26:05Z",
+  "last_updated": "2026-12-07T16:26:05Z",
+  "pulse": [
+   1,
    0,
    0,
    0,
@@ -1041,7 +1075,7 @@
    "fans",
    "transfers"
   ],
-  "score": 1.028721,
+  "score": 1.016981,
   "first_seen": "2026-12-03T17:10:55Z",
   "last_updated": "2026-12-07T13:31:28Z",
   "pulse": [
@@ -1087,7 +1121,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.986112,
+  "score": 0.974859,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-07T10:37:00Z",
   "pulse": [
@@ -1121,7 +1155,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.973398,
+  "score": 0.942631,
   "first_seen": "2026-12-07T06:00:00Z",
   "last_updated": "2026-12-07T06:00:00Z",
   "pulse": [
@@ -1178,7 +1212,7 @@
    "manager",
    "fans"
   ],
-  "score": 0.961532,
+  "score": 0.928988,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-06T16:55:49Z",
   "pulse": [
@@ -1196,6 +1230,7 @@
   "id": "ec2413a8c2a73247592c3f9bd08d2d0c2fd5fe6a",
   "article_ids": [
    "ec2413a8c2a73247592c3f9bd08d2d0c2fd5fe6a",
+   "a36d54b1bbfc4596c50bfa79fbe47bdb6f779889",
    "5ce7528821d86506e3d14dcf27d27040fd5dee96"
   ],
   "lead_article_id": "ec2413a8c2a73247592c3f9bd08d2d0c2fd5fe6a",
@@ -1213,7 +1248,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.873943,
+  "score": 0.86397,
   "first_seen": "2026-12-07T09:12:59Z",
   "last_updated": "2026-12-07T15:11:49Z",
   "pulse": [
@@ -1245,7 +1280,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.873596,
+  "score": 0.863626,
   "first_seen": "2026-12-07T13:16:51Z",
   "last_updated": "2026-12-07T13:16:51Z",
   "pulse": [
@@ -1279,7 +1314,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.465719,
+  "score": 0.449956,
   "first_seen": "2026-12-06T21:00:00Z",
   "last_updated": "2026-12-06T21:27:53Z",
   "pulse": [
@@ -1317,7 +1352,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.407048,
+  "score": 0.393271,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-06T10:57:48Z",
   "pulse": [
@@ -1352,7 +1387,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.371557,
+  "score": 0.367317,
   "first_seen": "2026-12-05T20:39:12Z",
   "last_updated": "2026-12-07T10:00:34Z",
   "pulse": [
@@ -1386,7 +1421,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.309873,
+  "score": 0.299385,
   "first_seen": "2026-12-06T17:51:45Z",
   "last_updated": "2026-12-06T17:51:45Z",
   "pulse": [
@@ -1425,7 +1460,7 @@
    "fans",
    "ownership"
   ],
-  "score": 0.291452,
+  "score": 0.281587,
   "first_seen": "2026-12-05T12:30:00Z",
   "last_updated": "2026-12-06T15:34:20Z",
   "pulse": [
@@ -1457,7 +1492,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.274747,
+  "score": 0.265448,
   "first_seen": "2026-12-06T15:22:26Z",
   "last_updated": "2026-12-06T15:22:26Z",
   "pulse": [
@@ -1520,7 +1555,7 @@
    "matches",
    "fans"
   ],
-  "score": 0.253435,
+  "score": 0.244857,
   "first_seen": "2026-12-03T11:45:15Z",
   "last_updated": "2026-12-05T19:27:35Z",
   "pulse": [
@@ -1557,7 +1592,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.247527,
+  "score": 0.239149,
   "first_seen": "2026-12-04T15:02:00Z",
   "last_updated": "2026-12-06T11:54:51Z",
   "pulse": [
@@ -1596,7 +1631,7 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.245143,
+  "score": 0.236846,
   "first_seen": "2026-12-03T17:03:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
   "pulse": [
@@ -1630,7 +1665,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.241106,
+  "score": 0.232945,
   "first_seen": "2026-12-06T13:51:59Z",
   "last_updated": "2026-12-06T13:51:59Z",
   "pulse": [
@@ -1665,7 +1700,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.220903,
+  "score": 0.213426,
   "first_seen": "2026-12-06T15:08:02Z",
   "last_updated": "2026-12-06T15:11:30Z",
   "pulse": [
@@ -1699,7 +1734,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.216947,
+  "score": 0.209604,
   "first_seen": "2026-12-06T12:38:52Z",
   "last_updated": "2026-12-06T12:38:52Z",
   "pulse": [
@@ -1731,7 +1766,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.189998,
+  "score": 0.183568,
   "first_seen": "2026-12-06T11:07:01Z",
   "last_updated": "2026-12-06T11:07:01Z",
   "pulse": [
@@ -1770,7 +1805,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.168981,
+  "score": 0.163262,
   "first_seen": "2026-12-03T13:00:16Z",
   "last_updated": "2026-12-06T05:14:18Z",
   "pulse": [
@@ -1802,7 +1837,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.151863,
+  "score": 0.146723,
   "first_seen": "2026-12-06T07:31:37Z",
   "last_updated": "2026-12-06T07:31:37Z",
   "pulse": [
@@ -1834,7 +1869,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.128224,
+  "score": 0.123884,
   "first_seen": "2026-12-06T08:53:40Z",
   "last_updated": "2026-12-06T08:53:40Z",
   "pulse": [
@@ -1866,7 +1901,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.121957,
+  "score": 0.117829,
   "first_seen": "2026-12-06T06:00:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
   "pulse": [
@@ -1898,7 +1933,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.114424,
+  "score": 0.110551,
   "first_seen": "2026-12-06T05:15:51Z",
   "last_updated": "2026-12-06T05:15:51Z",
   "pulse": [
@@ -1934,7 +1969,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.101798,
+  "score": 0.098353,
   "first_seen": "2026-12-04T16:07:42Z",
   "last_updated": "2026-12-06T13:16:10Z",
   "pulse": [
@@ -1968,7 +2003,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.091501,
+  "score": 0.088404,
   "first_seen": "2026-12-06T05:00:00Z",
   "last_updated": "2026-12-06T05:00:00Z",
   "pulse": [
@@ -2000,7 +2035,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.070894,
+  "score": 0.068494,
   "first_seen": "2026-12-06T00:50:20Z",
   "last_updated": "2026-12-06T00:50:20Z",
   "pulse": [
@@ -2032,7 +2067,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.065333,
+  "score": 0.063122,
   "first_seen": "2026-12-05T22:47:46Z",
   "last_updated": "2026-12-05T22:47:46Z",
   "pulse": [
@@ -2064,7 +2099,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.065176,
+  "score": 0.06297,
   "first_seen": "2026-12-05T21:45:51Z",
   "last_updated": "2026-12-05T21:45:51Z",
   "pulse": [
@@ -2096,7 +2131,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.055984,
+  "score": 0.054089,
   "first_seen": "2026-12-05T20:00:34Z",
   "last_updated": "2026-12-05T20:00:34Z",
   "pulse": [
@@ -2130,7 +2165,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.050612,
+  "score": 0.048899,
   "first_seen": "2026-12-05T20:56:58Z",
   "last_updated": "2026-12-05T20:56:58Z",
   "pulse": [
@@ -2164,7 +2199,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.049043,
+  "score": 0.047383,
   "first_seen": "2026-12-05T21:48:07Z",
   "last_updated": "2026-12-05T21:48:07Z",
   "pulse": [
@@ -2196,7 +2231,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.047717,
+  "score": 0.046102,
   "first_seen": "2026-12-05T20:16:11Z",
   "last_updated": "2026-12-05T20:16:11Z",
   "pulse": [
@@ -2228,7 +2263,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043118,
+  "score": 0.041659,
   "first_seen": "2026-12-05T18:00:00Z",
   "last_updated": "2026-12-05T18:00:00Z",
   "pulse": [
@@ -2267,7 +2302,7 @@
    "academy",
    "injuries"
   ],
-  "score": 0.041742,
+  "score": 0.040329,
   "first_seen": "2026-12-03T11:45:15Z",
   "last_updated": "2026-12-06T17:27:39Z",
   "pulse": [
@@ -2301,7 +2336,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.039996,
+  "score": 0.038643,
   "first_seen": "2026-12-05T21:24:00Z",
   "last_updated": "2026-12-05T21:24:00Z",
   "pulse": [
@@ -2335,7 +2370,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.039135,
+  "score": 0.037811,
   "first_seen": "2026-12-05T18:31:00Z",
   "last_updated": "2026-12-05T19:11:51Z",
   "pulse": [
@@ -2367,7 +2402,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.035893,
+  "score": 0.034678,
   "first_seen": "2026-12-05T15:53:00Z",
   "last_updated": "2026-12-05T15:53:00Z",
   "pulse": [
@@ -2402,7 +2437,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.035192,
+  "score": 0.034001,
   "first_seen": "2026-12-05T17:58:18Z",
   "last_updated": "2026-12-05T17:58:18Z",
   "pulse": [
@@ -2436,7 +2471,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.031887,
+  "score": 0.030807,
   "first_seen": "2026-12-05T16:50:00Z",
   "last_updated": "2026-12-05T16:50:00Z",
   "pulse": [
@@ -2471,7 +2506,7 @@
    "matches",
    "women"
   ],
-  "score": 0.028418,
+  "score": 0.027456,
   "first_seen": "2026-12-05T17:27:20Z",
   "last_updated": "2026-12-05T17:27:20Z",
   "pulse": [
@@ -2505,7 +2540,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.024485,
+  "score": 0.023656,
   "first_seen": "2026-12-05T11:28:07Z",
   "last_updated": "2026-12-05T11:28:07Z",
   "pulse": [
@@ -2539,7 +2574,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.021094,
+  "score": 0.02038,
   "first_seen": "2026-12-04T09:08:00Z",
   "last_updated": "2026-12-05T12:03:51Z",
   "pulse": [
@@ -2576,7 +2611,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.020436,
+  "score": 0.019744,
   "first_seen": "2026-12-03T09:05:01Z",
   "last_updated": "2026-12-05T05:00:00Z",
   "pulse": [
@@ -2608,7 +2643,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018468,
+  "score": 0.017843,
   "first_seen": "2026-12-05T07:12:34Z",
   "last_updated": "2026-12-05T07:12:34Z",
   "pulse": [
@@ -2642,7 +2677,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.017322,
+  "score": 0.016735,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-05T06:28:12Z",
   "pulse": [
@@ -2676,7 +2711,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.015489,
+  "score": 0.014965,
   "first_seen": "2026-12-05T08:30:00Z",
   "last_updated": "2026-12-05T08:30:00Z",
   "pulse": [
@@ -2710,7 +2745,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.014289,
+  "score": 0.013806,
   "first_seen": "2026-12-05T05:15:11Z",
   "last_updated": "2026-12-05T05:15:11Z",
   "pulse": [
@@ -2744,7 +2779,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.014242,
+  "score": 0.01376,
   "first_seen": "2026-12-05T05:12:54Z",
   "last_updated": "2026-12-05T05:12:54Z",
   "pulse": [
@@ -2777,7 +2812,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012885,
+  "score": 0.012449,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-05T17:10:48Z",
   "pulse": [
@@ -2809,7 +2844,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012654,
+  "score": 0.012226,
   "first_seen": "2026-12-05T06:10:00Z",
   "last_updated": "2026-12-05T06:10:00Z",
   "pulse": [
@@ -2846,7 +2881,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.011796,
+  "score": 0.011397,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-04T20:00:05Z",
   "pulse": [
@@ -2881,7 +2916,7 @@
    "matches",
    "academy"
   ],
-  "score": 0.011612,
+  "score": 0.011219,
   "first_seen": "2026-12-05T05:10:30Z",
   "last_updated": "2026-12-05T05:10:30Z",
   "pulse": [
@@ -2919,7 +2954,7 @@
    "women",
    "matches"
   ],
-  "score": 0.01014,
+  "score": 0.009796,
   "first_seen": "2026-12-03T07:30:00Z",
   "last_updated": "2026-12-05T19:03:00Z",
   "pulse": [
@@ -2955,7 +2990,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.007082,
+  "score": 0.006842,
   "first_seen": "2026-12-03T23:51:57Z",
   "last_updated": "2026-12-04T15:56:00Z",
   "pulse": [
@@ -2989,7 +3024,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.006685,
+  "score": 0.006459,
   "first_seen": "2026-12-04T21:35:07Z",
   "last_updated": "2026-12-04T21:35:07Z",
   "pulse": [
@@ -3023,7 +3058,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.006554,
+  "score": 0.006332,
   "first_seen": "2026-12-04T21:21:28Z",
   "last_updated": "2026-12-04T21:21:28Z",
   "pulse": [
@@ -3055,7 +3090,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005468,
+  "score": 0.005283,
   "first_seen": "2026-12-04T19:16:02Z",
   "last_updated": "2026-12-04T19:16:02Z",
   "pulse": [
@@ -3090,7 +3125,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.00463,
+  "score": 0.004473,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-04T15:14:51Z",
   "pulse": [
@@ -3124,7 +3159,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.004537,
+  "score": 0.004384,
   "first_seen": "2026-12-04T16:00:45Z",
   "last_updated": "2026-12-04T16:00:45Z",
   "pulse": [
@@ -3159,7 +3194,7 @@
    "matches",
    "ownership"
   ],
-  "score": 0.003858,
+  "score": 0.003727,
   "first_seen": "2026-12-04T16:27:23Z",
   "last_updated": "2026-12-04T16:27:23Z",
   "pulse": [
@@ -3193,7 +3228,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.003575,
+  "score": 0.003454,
   "first_seen": "2026-12-04T14:21:44Z",
   "last_updated": "2026-12-04T14:21:44Z",
   "pulse": [
@@ -3227,7 +3262,7 @@
   "topics": [
    "academy"
   ],
-  "score": 0.003307,
+  "score": 0.003195,
   "first_seen": "2026-12-04T13:27:44Z",
   "last_updated": "2026-12-04T13:27:44Z",
   "pulse": [
@@ -3261,7 +3296,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.00246,
+  "score": 0.002377,
   "first_seen": "2026-12-04T11:15:54Z",
   "last_updated": "2026-12-04T11:15:54Z",
   "pulse": [
@@ -3295,7 +3330,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.002424,
+  "score": 0.002342,
   "first_seen": "2026-12-04T09:52:33Z",
   "last_updated": "2026-12-04T09:52:33Z",
   "pulse": [
@@ -3329,7 +3364,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.0022,
+  "score": 0.002126,
   "first_seen": "2026-12-04T09:58:32Z",
   "last_updated": "2026-12-04T09:58:32Z",
   "pulse": [
@@ -3361,7 +3396,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002074,
+  "score": 0.002004,
   "first_seen": "2026-12-04T10:39:06Z",
   "last_updated": "2026-12-04T10:39:06Z",
   "pulse": [
@@ -3395,7 +3430,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001857,
+  "score": 0.001795,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-04T08:01:14Z",
   "pulse": [
@@ -3429,7 +3464,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.001785,
+  "score": 0.001724,
   "first_seen": "2026-12-04T05:14:35Z",
   "last_updated": "2026-12-04T05:14:35Z",
   "pulse": [
@@ -3463,7 +3498,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001781,
+  "score": 0.001721,
   "first_seen": "2026-12-04T05:13:10Z",
   "last_updated": "2026-12-04T05:13:10Z",
   "pulse": [
@@ -3495,7 +3530,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0017,
+  "score": 0.001643,
   "first_seen": "2026-12-04T07:00:00Z",
   "last_updated": "2026-12-04T07:00:00Z",
   "pulse": [
@@ -3529,7 +3564,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.001646,
+  "score": 0.00159,
   "first_seen": "2026-12-03T15:21:08Z",
   "last_updated": "2026-12-04T08:34:32Z",
   "pulse": [
@@ -3564,7 +3599,7 @@
    "transfers",
    "women"
   ],
-  "score": 0.001566,
+  "score": 0.001513,
   "first_seen": "2026-12-04T08:00:00Z",
   "last_updated": "2026-12-04T08:00:00Z",
   "pulse": [
@@ -3598,7 +3633,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.001501,
+  "score": 0.00145,
   "first_seen": "2026-12-04T07:30:51Z",
   "last_updated": "2026-12-04T07:30:51Z",
   "pulse": [
@@ -3632,7 +3667,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001239,
+  "score": 0.001197,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
   "pulse": [
@@ -3664,41 +3699,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000634,
+  "score": 0.000613,
   "first_seen": "2026-12-03T19:37:08Z",
   "last_updated": "2026-12-03T19:37:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "29d52d1ff4382052fffdf46c5e483b019e3fd293",
-  "article_ids": [
-   "29d52d1ff4382052fffdf46c5e483b019e3fd293"
-  ],
-  "lead_article_id": "29d52d1ff4382052fffdf46c5e483b019e3fd293",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmtpU21DZktwNHVlYl9nSlNJZzJraExWQm04TmhvTUN0RE01cXF5elJ5c21ELVh4RzE1eXNmZXNnejVYSklvX29PbVdmd004OC1sUFdFVWd3N2lFNERTT0dfYmZ1U2l5VXByLUV3aTlsSjQwa0hOVjQyNXBlVUtZTWRzc09zVFhtSHBKME82RjIycW1XTGp6WW5YdW84V1RNZFI1OWJuMktSMnVyQ0dVRTJPWXZhb0s1YnA3aEhDUkozd0k",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Referee's report spares Manchester United star punishment despite heated row",
-  "headline": "Referee's report spares Manchester United star punishment despite heated row",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000558,
-  "first_seen": "2026-12-03T18:08:23Z",
-  "last_updated": "2026-12-03T18:08:23Z",
   "pulse": [
    0,
    0,
