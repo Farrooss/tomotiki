@@ -163,7 +163,7 @@
 - id: gn-android-handhelds
   name: Google News (Android handhelds)
   google_news:
-    keywords: 'intitle:Retroid OR intitle:"AYN Thor" OR intitle:"AYN Odin" OR intitle:"Odin 3" OR intitle:"AYANEO Pocket" OR intitle:"Android handheld" OR intitle:"Snapdragon G3"'
+    keywords: 'intitle:Retroid OR intitle:AYN OR intitle:"AYANEO Pocket" OR intitle:"Android handheld"'
   weight: 0.8
 - id: gn-linux-handhelds
   name: Google News (Linux handhelds)
@@ -175,8 +175,13 @@
   google_news:
     keywords: 'intitle:emulator OR intitle:emulation OR intitle:Winlator OR intitle:RetroArch OR intitle:NetherSX2 OR intitle:Azahar OR intitle:GameNative OR intitle:"ES-DE"'
   weight: 0.8
+  # "emulator" alone also finds terminal and Android Studio emulators: keep only gaming ones
+  require: '(?i)\bgames?\b|gaming|console|handheld|retro|ps[1-3p]\b|psp|vita|gamecube|\bwii\b|3ds|\bds\b|n64|snes|dreamcast|saturn|xbox|switch|arcade|\broms?\b|winlator|retroarch|nethersx2|azahar|gamenative|es-de'
 - id: gn-pc-handhelds
-  name: Google News (PC handhelds)
+  name: Google News (niche PC handhelds)
+  # The small PC handheld makers only; Steam Deck, ROG Ally and Legion Go come from the sites above
+  # (owner, 2026-12-07: less mainstream). "GPD" alone also matched a poker tournament.
   google_news:
-    keywords: 'intitle:"Steam Deck" OR intitle:SteamOS OR intitle:"ROG Ally" OR intitle:"Xbox Ally" OR intitle:"Legion Go" OR intitle:"MSI Claw" OR intitle:AYANEO OR intitle:GPD OR intitle:OneXPlayer'
+    keywords: 'intitle:AYANEO OR intitle:"GPD Win" OR intitle:"GPD Pocket" OR intitle:OneXPlayer OR intitle:OneXFly OR intitle:"Zotac Zone"'
   weight: 0.6
+  require: '(?i)ayaneo|gpd (win|pocket|micropc|duo)|onexplayer|onexfly|zotac zone'
