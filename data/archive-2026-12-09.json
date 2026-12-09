@@ -13,7 +13,6 @@
    "babec62046a1ec5f591da217de991acff076d684",
    "cf0f43770c62817452db880942d3160181440db3",
    "ea422428531ba82ad3ff38f635badc25e4fd8301",
-   "ec45af51734cda0c20c4991edeaa350f572e5e1a",
    "eebe831171d23afe12526ddae36a34299ec02471",
    "eec66e38da6db982dd7d1bfa6e5ca5aff61215b3",
    "f05dfe88f55ba8f4e686b32cba041fe131f2efb4",
@@ -24,16 +23,17 @@
    "dab519ca380fba54fe2c336512d4d5d947fc84bc",
    "317c0026004493ae57a2137c31ed8a56d120017a",
    "e98b4bdd0d7a91d9cfa660cfbeb3371de4c57858",
-   "d43345337a173f53c0eb4aeb1fa145589a8155a7",
    "3a7af17ff15d7e4e5ba8e9e18bd2e2f89914fe1e",
    "1d0c20639899da78596c460185be8ef7df02eddd",
    "011cc98616e87e207fc268345c30f6bd1546110c",
    "430f978a1e28dd6840c8f8311d4a3e8d927c7c55",
    "de063bcf92965ba5bb078de7fac460dcdb98696e",
    "d63a6093e53cc00874ad8c73f379b3c95f4e73ea",
-   "f841e8efa228b00ba7457ead5cfd03e191470344",
    "470d3a614a5b695a58283c68d6266ca62211253c",
-   "1bbccb30fa50cc29e809e92f3b894a492450587c"
+   "37f329f1af617bde9cb45ad2bd4968afdbc2d2b4",
+   "2a555679ea8748b76571eb5609ed3a6b4b8b9051",
+   "5acd4d94f4813ad55736f931f7fdd84628993f97",
+   "15ccbbd60173af0a24bbaf748409d95df6b063e9"
   ],
   "lead_article_id": "681e416e3d0b2e26d3359a3f7fe17c50383b5d32",
   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
@@ -57,17 +57,17 @@
    "Decrypt",
    "Digital Trends"
   ],
-  "outlet_count": 23,
+  "outlet_count": 25,
   "topics": [
    "google",
    "ai"
   ],
-  "score": 11.430561,
+  "score": 6.365098,
   "first_seen": "2026-12-08T14:20:38Z",
-  "last_updated": "2026-12-09T05:25:39Z",
+  "last_updated": "2026-12-09T18:48:06Z",
   "peak_score": 11.430561,
   "best_rank": 1,
-  "last_seen": "2026-12-09T07:38:54.961193Z"
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
   "id": "57a5bfd7797209edae8d412c6723f675f87ce4d0",
@@ -82,13 +82,15 @@
    "ff006e1523a957cc61b1295a47365865fa28f506",
    "506e635a824ca17ee67db68b707af45807813b7c",
    "771e42693022c5cb35cfe793e595f7d367298825",
-   "31e35f207ae44b6f852b41e36bc83df7a313ce49",
    "fd2d105645406bb239a2dd73c2c6fea883aa25fa",
    "ca06c023be81b4c4f425cc20552d2fdd47150d9c",
    "e8c0c9f21f6d312bfec614c4f6ff2b81861eaef7",
    "65c937baf045ee3641ca15fbe502b13689934471",
    "26fdba86d1804e731fe256d01fe623a652222929",
-   "9ae65f9f4f0abcd0c8a5b867694ba94397a49102"
+   "9ae65f9f4f0abcd0c8a5b867694ba94397a49102",
+   "e04087f0b764aec94ae4b26a3c2acfd382aec0bb",
+   "899309732d76e07452a11acb8a1748c38d476bbc",
+   "632d89193a91786316dcd93e8087937bbb6e1cb3"
   ],
   "lead_article_id": "4ed1b291277e760519c5e0ce2cfd799a155d96d4",
   "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
@@ -105,79 +107,131 @@
    "The New York Times",
    "Associated Press",
    "The Guardian",
+   "The Washington Post",
+   "Ars Technica",
    "Axios",
    "CNBC",
    "Engadget",
-   "Fortune",
-   "The Information",
-   "The Register"
+   "Fortune"
   ],
-  "outlet_count": 16,
+  "outlet_count": 18,
   "topics": [
    "chips",
-   "policy",
-   "security"
+   "security",
+   "policy"
   ],
-  "score": 10.530864,
+  "score": 6.116203,
   "first_seen": "2026-12-08T15:39:33Z",
-  "last_updated": "2026-12-09T04:12:45Z",
+  "last_updated": "2026-12-09T21:15:28Z",
   "peak_score": 10.530864,
   "best_rank": 2,
-  "last_seen": "2026-12-09T07:38:54.961193Z"
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
-  "id": "9dce719f5a138ed9f403031683c4915ea3dfb864",
+  "id": "f2c7a4dcead5a087f7c9e852eb522ba31e8c1fd4",
   "article_ids": [
-   "9dce719f5a138ed9f403031683c4915ea3dfb864",
-   "e41e78b5aab75a5fcb40aa414cb90d5145f60649",
    "6c5bc784ddf9a852fea28419bd6d2a8cb9b8c9f6",
    "a05fdcb076a8a77fd33904b383c754aadb08fd37",
+   "754c6dfe620cbc6c2324f0d7def730b3e1230daa",
    "f9bb8772cfd0db85a02e772c84e8ab5c389f46e1",
+   "f2c7a4dcead5a087f7c9e852eb522ba31e8c1fd4",
    "85cf07db3615298b3997a992277b385e1c795af9",
    "e94cbfe696748877c9087663c4672caf298f6d86",
    "9cb092e2580ee9d69979a8e62987ff485ac4ba3f",
    "b9dbf73b50567a051a128971e8c6e423998e556f",
    "033734f31ef52b1ddfc8daf71d4d78d75326d219",
+   "dd3a1b886cd8518b0a5a3e220179b389e5f66ecb",
    "7df57610e5a79bdd616f0a7cf84764b1c1e30b1e",
    "402639158197abdddb6df6ecf1c04114a12dc7db",
    "790a81ff77bfcfdf4959902a7706a1b5cdb811df",
+   "28ee4b5dde3968895d7e259e1f22772bde966da6",
    "2e324e0132d8fdfa66c3d57ad805bea6e2453b39",
-   "a94db0f568f6ac4b3ed6e20044f031f55402a0f7"
+   "a94db0f568f6ac4b3ed6e20044f031f55402a0f7",
+   "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+   "d3b0874772c936cee375ef09e22c2b8ae8c71057",
+   "9250ac2fc6a06de622a0ca75f3073ffd85328230",
+   "96ba5e366c7c2a1476429eeb5aebd43fdad8f750",
+   "47fc7aab10293ab0652830603a13d35a9cf166d2"
   ],
   "lead_article_id": "402639158197abdddb6df6ecf1c04114a12dc7db",
   "url": "https://www.bloomberg.com/news/videos/2026-12-09/anthropic-bans-claude-use-for-cryptography-video",
   "source_name": "Bloomberg",
-  "first_reported_by": "The Next Web",
+  "first_reported_by": "Simon Willison",
   "original_headline": "Anthropic Bans Claude Use For Cryptography",
   "headline": "Anthropic Bans Claude Use For Cryptography",
   "rewritten": false,
   "description": "Anthropic is banning its AI models from working on attempts to break cryptography, while Microsoft is calling for tougher government regulation of artificial intelligence. Bloomberg tech reporter Brody Ford has more.",
   "outlets": [
    "Bloomberg",
+   "The New York Times",
+   "Associated Press",
+   "BBC News",
    "The Guardian",
+   "The Washington Post",
+   "CNBC",
    "Engadget",
    "TechCrunch",
    "The Verge",
    "BleepingComputer",
-   "Computerworld",
-   "DigiTimes",
-   "Simon Willison",
-   "The Block",
-   "The Decoder",
-   "The Hacker News"
+   "CoinDesk"
   ],
-  "outlet_count": 14,
+  "outlet_count": 22,
   "topics": [
    "ai",
    "security",
    "policy"
   ],
-  "score": 8.738963,
-  "first_seen": "2026-12-07T21:24:02Z",
-  "last_updated": "2026-12-09T05:25:00Z",
+  "score": 8.113238,
+  "first_seen": "2026-12-05T10:50:03Z",
+  "last_updated": "2026-12-09T20:08:15Z",
   "peak_score": 8.738963,
-  "best_rank": 3,
-  "last_seen": "2026-12-09T07:38:54.961193Z"
+  "best_rank": 2,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "a1a3b4d4bdfbf94d8d89fbd121d1182dcf04847c",
+  "article_ids": [
+   "a1a3b4d4bdfbf94d8d89fbd121d1182dcf04847c",
+   "2fc6b6ef407868d9693b62be086fcc4f56c2ae5e",
+   "8368c57bf5aa175f152421a55e40715f4441b6d3",
+   "7c18efcaa2167bed1c9017cc36a970665df5fe24",
+   "0f48a06de4b5bdf0cdb3b7cf9f84ec924ba8b0fa",
+   "2378569047caf85fa89eb3e889acbacfa64fc508",
+   "9526deb78539d9dec6308af0220c5f2c6e320a03",
+   "0633e160f5ae71502cc6a47f14e7334ec04c56af",
+   "e83b6d2a574659a140fd92532d03563fb712418c",
+   "e35a23af226530d662a741ebaddac2e669f48912"
+  ],
+  "lead_article_id": "2fc6b6ef407868d9693b62be086fcc4f56c2ae5e",
+  "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Nvidia Lays Out Internal Failures in Communications and Controls",
+  "headline": "Nvidia Lays Out Internal Failures in Communications and Controls",
+  "rewritten": false,
+  "description": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "The Wall Street Journal",
+   "CNBC",
+   "TechCrunch",
+   "The Information",
+   "Wired",
+   "Tom's Hardware"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 8.355336,
+  "first_seen": "2026-12-08T15:47:40Z",
+  "last_updated": "2026-12-09T23:08:58Z",
+  "peak_score": 8.355336,
+  "best_rank": 1,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
   "id": "1afc5e7cd48a999b81682e36977e379bd41fb9e5",
@@ -236,6 +290,57 @@
   "last_seen": "2026-12-09T07:38:54.961193Z"
  },
  {
+  "id": "5915a6d3829a63f84fc31e015715a19cd8265bc6",
+  "article_ids": [
+   "5915a6d3829a63f84fc31e015715a19cd8265bc6",
+   "9e4257e63cf1939e488d2e813232bd7806ff9b6d",
+   "4799bf3a271c460978ba6fee147fe74414f4fee7",
+   "86b527b5621bba8ff5b073fe3f7363b858bf0aa4",
+   "8f15e3915103dea7cafd9ff974c2b531de2dcf68",
+   "eeb3b67cfb8c3f75216cc5cadedbd9b7174aaef1",
+   "c741a9edbf3f147f9e57605a3bf844388203341c",
+   "ccf1f21bf3f674dc9914fcfedd4c0fe39526a44e",
+   "fddc9ffb0d84de465f27ca69805f304a8815bc92",
+   "64b7957f506d8fa50bea3ecded15c738650843c4",
+   "5c362c3d49b56d6da467482cfbf49cf878c3a1cc",
+   "7cc4dbe59d7505c619cc0500f5660f57bf96db69",
+   "14fd495f21ac0df8714ee4838681dc5a3671c02e",
+   "ea4b789e2e8c94ee9d328dc2a6a956a350970c72"
+  ],
+  "lead_article_id": "5915a6d3829a63f84fc31e015715a19cd8265bc6",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
+  "headline": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
+  "rewritten": false,
+  "description": "Amazon.com Inc. shoppers using artificial intelligence tools are about twice as likely to use OpenAI’s ChatGPT and Google’s Gemini to find products as they are to choose the online retail giant’s home-built Alexa for…",
+  "outlets": [
+   "Bloomberg",
+   "Axios",
+   "CNBC",
+   "TechCrunch",
+   "VentureBeat",
+   "9to5Google",
+   "Google",
+   "Social Media Today",
+   "The Decoder",
+   "Thurrott",
+   "Google Cloud"
+  ],
+  "outlet_count": 11,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 6.785209,
+  "first_seen": "2026-12-08T17:50:53Z",
+  "last_updated": "2026-12-09T22:56:19Z",
+  "peak_score": 6.785209,
+  "best_rank": 3,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
   "id": "e0221ba1f56eb357aa25dad659b0f710d71e94c8",
   "article_ids": [
    "e0221ba1f56eb357aa25dad659b0f710d71e94c8",
@@ -244,7 +349,9 @@
    "4162d381037d853486bf934e45812cd7e9d34a13",
    "aa2bcb19df054066a14e94bd188fe5c145ef52c5",
    "bd221d8ed72ed1a7c76f0f36001fc64ff3754301",
-   "6347aa65efe4f31ef642a4ee565308c86f19a231"
+   "6347aa65efe4f31ef642a4ee565308c86f19a231",
+   "566fec4fd798c7cae0f0dc61741f320ef865c3eb",
+   "9b7995ed4deeee6c272fc242dacb9c8e43b9e327"
   ],
   "lead_article_id": "e0221ba1f56eb357aa25dad659b0f710d71e94c8",
   "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
@@ -259,22 +366,23 @@
    "Financial Times",
    "CNBC",
    "The Register",
+   "Fast Company",
    "DigiTimes",
    "SiliconANGLE",
-   "Samsung Newsroom"
+   "Samsung Newsroom",
+   "Slashdot"
   ],
-  "outlet_count": 7,
+  "outlet_count": 9,
   "topics": [
    "business",
-   "cloud",
-   "ai"
+   "cloud"
   ],
-  "score": 6.103881,
+  "score": 3.929968,
   "first_seen": "2026-12-08T23:15:41Z",
-  "last_updated": "2026-12-09T07:38:24.598830Z",
+  "last_updated": "2026-12-09T19:00:00Z",
   "peak_score": 6.103881,
   "best_rank": 5,
-  "last_seen": "2026-12-09T07:38:54.961193Z"
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
   "id": "126b983edfb355d27eef0056f26eeee024935101",
@@ -373,15 +481,96 @@
   "last_seen": "2026-12-09T07:38:54.961193Z"
  },
  {
+  "id": "8c07e2c3acb7bc594718f713586c63ee00c37f23",
+  "article_ids": [
+   "8c07e2c3acb7bc594718f713586c63ee00c37f23",
+   "f4bcdbf37d8a3bda6492b2afe1221d31c2d9d69c",
+   "dfabe622bb0ad894b327cf9fd0f047f982645a1a",
+   "f4d0bb4938f25005f01da82093b5daf35fb150c8",
+   "0f3d7e7232c4b4e4cf0b87daef4a6d22c6d7d3ff",
+   "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa"
+  ],
+  "lead_article_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa",
+  "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+  "source_name": "BBC News",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+  "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+  "rewritten": false,
+  "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
+  "outlets": [
+   "BBC News",
+   "CNBC",
+   "TechCrunch",
+   "The Information",
+   "The Verge"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 4.502905,
+  "first_seen": "2026-12-08T20:08:46Z",
+  "last_updated": "2026-12-09T23:14:14Z",
+  "peak_score": 4.502905,
+  "best_rank": 6,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "d8e2f82ca4b53ab26f54d7f5fffde7554d730f05",
+  "article_ids": [
+   "d8e2f82ca4b53ab26f54d7f5fffde7554d730f05",
+   "e51726328ade668f0f0d80303abd3cffb0aef2fe",
+   "f7cb143736377b9727002ff2c6a3694b3720cef7",
+   "53d289e23e261b84c0bb82bff46fe1b24d605365",
+   "c30e2b3163e88d822aab3e255e2e30c597de255e",
+   "fa93595154803bcbdf466709fe84fa7395f9700d",
+   "849827a7407de3669f17f92cc5c5066e22a67399",
+   "898759982770564d61aba004c71ec9c748e681ed"
+  ],
+  "lead_article_id": "e51726328ade668f0f0d80303abd3cffb0aef2fe",
+  "url": "https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news",
+  "source_name": "Engadget",
+  "first_reported_by": "InsideEVs",
+  "original_headline": "Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point",
+  "headline": "Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point",
+  "rewritten": false,
+  "description": "Expect updates on the company's Point to Point system.",
+  "outlets": [
+   "Engadget",
+   "CNET",
+   "Electrek",
+   "InsideEVs",
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ev",
+   "ai"
+  ],
+  "score": 4.462441,
+  "first_seen": "2026-12-09T14:00:00Z",
+  "last_updated": "2026-12-09T21:12:28Z",
+  "peak_score": 4.462441,
+  "best_rank": 7,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
   "id": "2ec74236ecde6b61efd027b4ebb68f373020e77c",
   "article_ids": [
    "2ec74236ecde6b61efd027b4ebb68f373020e77c",
+   "4288633b40821c388054f9341a5f4de6218425f0",
    "d40ca6dcf69cd72c385e2536c6562267f2c3dc6b",
    "5824d38c886b2443a57645d311ee1815ff41e97f",
    "a0dec8ae2ca5da608ee7058d828467799ad19cce",
    "e686b76762616d4a4623ef18384ab9195d8044f8",
    "7007220c7cf3d94bb923f6da5839c9501492410a",
-   "694b664bacc6069a80c87554c36b3dd83e4dec6a"
+   "694b664bacc6069a80c87554c36b3dd83e4dec6a",
+   "ed3203af71cb598ae871ea72d83d93e9984ce90c",
+   "c23be30a1e8d6ba7439abcb65ea12f49a7160531",
+   "3dceeec04228bb2759f9e68dbe0a696342d586df"
   ],
   "lead_article_id": "a0dec8ae2ca5da608ee7058d828467799ad19cce",
   "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
@@ -398,19 +587,138 @@
    "Krebs on Security",
    "Dark Reading",
    "SecurityWeek",
-   "The Hacker News"
+   "The Hacker News",
+   "The Next Web",
+   "Windows Central"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "microsoft",
+   "security"
+  ],
+  "score": 3.332428,
+  "first_seen": "2026-12-08T15:02:56Z",
+  "last_updated": "2026-12-09T19:21:58Z",
+  "peak_score": 4.370968,
+  "best_rank": 8,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9",
+  "article_ids": [
+   "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9",
+   "6348a63569da729d07854ad2e6583d781a136add",
+   "f0f9d3211204962ecc4dc3f653cd5276bf635aee",
+   "8fcd4e9e082365d4aca07eb6fb242ecc23febd05",
+   "738d16ee7a8154d2f172b1f049df104109c141ad",
+   "f5cd8f1ed7a10d67e1af8cda96985305b0defe06",
+   "d4527940416e1eb65647bc9515d8f23e55554e5d",
+   "7ca30960013351e161b8899faa10460f4d0df30a",
+   "71c51444667fa7679482ae97fc9ed53a0e19611e",
+   "050ac2fef7a304d10bba6d49ec6cb1c2c8164019"
+  ],
+  "lead_article_id": "8fcd4e9e082365d4aca07eb6fb242ecc23febd05",
+  "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+  "headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+  "rewritten": false,
+  "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate…",
+  "outlets": [
+   "BleepingComputer",
+   "The Record",
+   "Dark Reading",
+   "Neowin",
+   "SecurityWeek",
+   "The Hacker News",
+   "Help Net Security"
   ],
   "outlet_count": 7,
   "topics": [
    "microsoft",
    "security"
   ],
-  "score": 4.370968,
-  "first_seen": "2026-12-08T15:02:56Z",
-  "last_updated": "2026-12-09T06:22:36Z",
-  "peak_score": 4.370968,
+  "score": 4.099748,
+  "first_seen": "2026-12-09T06:42:54Z",
+  "last_updated": "2026-12-09T22:52:05Z",
+  "peak_score": 4.099748,
   "best_rank": 8,
-  "last_seen": "2026-12-09T07:38:54.961193Z"
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "97e1f3dbe98d00797ad0217a2c728c3638738a63",
+  "article_ids": [
+   "97e1f3dbe98d00797ad0217a2c728c3638738a63",
+   "e320f84203fc7e8be54be35857432605c901211b",
+   "b3569292e70be05bf5a1aa22905e8a360f1003cc",
+   "5bdf80a1651513ec1e557c9e83fbb75038743b85",
+   "2f437727a343ce663e229056cdf969e0abcd65a5"
+  ],
+  "lead_article_id": "97e1f3dbe98d00797ad0217a2c728c3638738a63",
+  "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Kodak brings microfilm back into the picture",
+  "headline": "Kodak brings microfilm back into the picture",
+  "rewritten": false,
+  "description": "New range goes on sale in 2027, promising centuries of preservation without software updates",
+  "outlets": [
+   "Ars Technica",
+   "The Register",
+   "The Verge",
+   "Tom's Hardware",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 4.035385,
+  "first_seen": "2026-12-09T16:10:32Z",
+  "last_updated": "2026-12-09T21:00:00Z",
+  "peak_score": 4.035385,
+  "best_rank": 9,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "6683375bdca82b034d5ffa9f15fcaae82f74b50e",
+  "article_ids": [
+   "6683375bdca82b034d5ffa9f15fcaae82f74b50e",
+   "0cf7068a14bf71e777a52de27025100d1f637635",
+   "80c67ed3e7ec18f0f5769f7572149f41634f6d2d",
+   "3cd9568a73e0444a152ecb04821913aa573e1ebd",
+   "f5d0cccad40c042361f5d428f251b585bed27821",
+   "4d4173faaef2f563a8015a87f2ec0668961a9385"
+  ],
+  "lead_article_id": "6683375bdca82b034d5ffa9f15fcaae82f74b50e",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWNEMnZPN202eEV1M0VnOHllNk53dTlaMk5aZkFxN2ItelRkWWJvUGRaNG55cVpOSVhfWWw5ekFFMllWNjBmX2psaFRXU0hKcEJ3dWVFM2xnQ3FucU9nMXhOM29UMjR4NFllRThHSWFLR3NiRUltYzdMdW00anhnb1NiU3NXZw",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Apple Challenges EU’s $2 Billion Antitrust Fine",
+  "headline": "Apple Challenges EU’s $2 Billion Antitrust Fine",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "Engadget",
+   "9to5Mac",
+   "AppleInsider",
+   "Computerworld",
+   "MacRumors"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "apple",
+   "policy",
+   "business"
+  ],
+  "score": 4.031344,
+  "first_seen": "2026-12-09T10:15:00Z",
+  "last_updated": "2026-12-09T22:30:07Z",
+  "peak_score": 4.031344,
+  "best_rank": 10,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
   "id": "5c8b8860a9e4a40f8ee8db09f9ff0f73cba28032",
@@ -454,6 +762,39 @@
   "last_seen": "2026-12-09T07:38:54.961193Z"
  },
  {
+  "id": "3ddcfdb963e630d0c3e4465a42b897c866fbcd61",
+  "article_ids": [
+   "3ddcfdb963e630d0c3e4465a42b897c866fbcd61",
+   "4d84c35cc4ae2174791b2b07169029a5de437627",
+   "a725e3e8c7cca2bfcbdfc6496f04677bb0bcbae4",
+   "4ba47e440428d44e60ab26a9cda232e89c23de78"
+  ],
+  "lead_article_id": "4d84c35cc4ae2174791b2b07169029a5de437627",
+  "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+  "source_name": "The Verge",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Dune: Part Three ends the trilogy in breathtaking form",
+  "headline": "Dune: Part Three ends the trilogy in breathtaking form",
+  "rewritten": false,
+  "description": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural.",
+  "outlets": [
+   "The Verge",
+   "Wired",
+   "Digital Trends",
+   "Polygon"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming"
+  ],
+  "score": 3.968088,
+  "first_seen": "2026-12-09T22:00:00Z",
+  "last_updated": "2026-12-09T22:00:18Z",
+  "peak_score": 3.968088,
+  "best_rank": 11,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
   "id": "cb2805b3c93e4c1d7bace0367c44c031d3d88562",
   "article_ids": [
    "cb2805b3c93e4c1d7bace0367c44c031d3d88562",
@@ -462,7 +803,9 @@
    "8118e7a8d312f60a31628109b60f3b7ff4dbad4f",
    "a3aae51cee3a67ce0cb5be87ff8e9a60a3d9d9c8",
    "145196656c9487b39a3ec08bc885855d0fd44e39",
-   "1f34357850c2d6c9921af91254c92559af6382a8"
+   "1f34357850c2d6c9921af91254c92559af6382a8",
+   "7760945d9f99fb6f717c1ac83a1906a3a8782445",
+   "33fdf0536c1d35fab3fe02797570bb2cc4a93fa4"
   ],
   "lead_article_id": "cb2805b3c93e4c1d7bace0367c44c031d3d88562",
   "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
@@ -476,22 +819,312 @@
    "The Verge",
    "CNET",
    "Digital Trends",
+   "Eurogamer",
+   "GSMArena",
    "Kotaku",
    "Neowin",
    "Thurrott",
    "Windows Central"
   ],
-  "outlet_count": 7,
+  "outlet_count": 9,
   "topics": [
    "gaming",
    "microsoft"
   ],
-  "score": 3.914815,
+  "score": 2.808114,
   "first_seen": "2026-12-08T18:14:38Z",
-  "last_updated": "2026-12-09T01:38:02Z",
+  "last_updated": "2026-12-09T17:49:02Z",
   "peak_score": 3.914815,
   "best_rank": 10,
-  "last_seen": "2026-12-09T07:38:54.961193Z"
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "0feaf2cfa3fd9db6e11edf89f66801bdf7507535",
+  "article_ids": [
+   "0feaf2cfa3fd9db6e11edf89f66801bdf7507535",
+   "cebd609d3051b507440e7f02616b08cc6cf1e196",
+   "bb65001bf964198e07a7d44364c10c2e12551f46",
+   "c0272ef5f59bf45d3b103c31406d3278207b4780"
+  ],
+  "lead_article_id": "cebd609d3051b507440e7f02616b08cc6cf1e196",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+  "source_name": "Bloomberg",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+  "headline": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+  "rewritten": false,
+  "description": "Nvidia Corp. warned that the company is facing potentially “material” fines tied to Taiwan deliveries of chips to one unidentified customer, saying it’s “reasonably possible” that the US government finds…",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "The Washington Post",
+   "DigiTimes"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 3.895026,
+  "first_seen": "2026-12-09T03:00:21Z",
+  "last_updated": "2026-12-09T22:51:18Z",
+  "peak_score": 3.895026,
+  "best_rank": 13,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "7a5f8e3f339605115cca81519e68068766aca7ec",
+  "article_ids": [
+   "7a5f8e3f339605115cca81519e68068766aca7ec",
+   "9ba4e36578b442f4cdab4b00d4486fc97cc6fbd2",
+   "3b704340b0bb01ba019c313f650f7cd19945e209",
+   "8deaa04203c0f89f710be8bf053c09f9c06dbc1b",
+   "57f4d197c5866aab1671506a80ba5cb39ffceca5",
+   "901fd5f1a9acde9ed502fc9b970fc5afa0e9b29c"
+  ],
+  "lead_article_id": "9ba4e36578b442f4cdab4b00d4486fc97cc6fbd2",
+  "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+  "source_name": "Google",
+  "first_reported_by": "Google Cloud",
+  "original_headline": "Bringing the Gemini agent to businesses everywhere",
+  "headline": "Bringing the Gemini agent to businesses everywhere",
+  "rewritten": false,
+  "description": "Video advertising the Gemini agent for businesses",
+  "outlets": [
+   "Android Authority",
+   "Android Central",
+   "Google",
+   "Neowin",
+   "SiliconANGLE",
+   "Google Cloud"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 3.857647,
+  "first_seen": "2026-12-09T14:30:00Z",
+  "last_updated": "2026-12-09T20:29:57Z",
+  "peak_score": 3.857647,
+  "best_rank": 14,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "3b0ca611aefcc9edf54601d2f134b2500eb2c370",
+  "article_ids": [
+   "3b0ca611aefcc9edf54601d2f134b2500eb2c370",
+   "6265ff066d169d16ba1126b58125e546302a191b",
+   "4b1864f487e59a44f5bd143621304aff8853d2a4",
+   "1040cc12b82488caa66c74d54fec439efcbb962b",
+   "c5b8c77ea964b33254ee55749da27c9485df18c2"
+  ],
+  "lead_article_id": "4b1864f487e59a44f5bd143621304aff8853d2a4",
+  "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+  "source_name": "TechCrunch",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+  "headline": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+  "rewritten": false,
+  "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+  "outlets": [
+   "TechCrunch",
+   "9to5Mac",
+   "Android Authority",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "apple",
+   "mobile",
+   "ai"
+  ],
+  "score": 3.828776,
+  "first_seen": "2026-12-09T16:22:23Z",
+  "last_updated": "2026-12-09T21:26:45Z",
+  "peak_score": 3.828776,
+  "best_rank": 15,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "1ded27ea9df4ff4fc62770bdf02c9cfb8729f7ec",
+  "article_ids": [
+   "1ded27ea9df4ff4fc62770bdf02c9cfb8729f7ec",
+   "8881d89841a37f5a54aae1ef656011b8ab8f4f57",
+   "97e778c94b63167393653e1bb8e30d39fb994e77",
+   "f4c7919f078ea33ff88abd4c0cd515fccefc5601",
+   "a0676608b8cbeebb0c86920004deaa7d015cccc6",
+   "c873baac8199bb03c3f0e69589310142e0e84ede"
+  ],
+  "lead_article_id": "1ded27ea9df4ff4fc62770bdf02c9cfb8729f7ec",
+  "url": "https://www.digitaltrends.com/home-theater/spotify-adds-unlimited-listening-for-over-10000-audiobooks-but-of-course-itll-cost-you",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Spotify adds unlimited listening for over 10,000 audiobooks, but of course, it’ll cost you",
+  "headline": "Spotify adds unlimited listening for over 10,000 audiobooks, but of course, it’ll cost you",
+  "rewritten": false,
+  "description": "Spotify is introducing a new Unlimited Listening Catalog for audiobooks, giving users access to over 10,000 titles that won’t consume their monthly listening allowance.",
+  "outlets": [
+   "9to5Mac",
+   "Android Authority",
+   "Android Central",
+   "Digital Trends",
+   "GSMArena",
+   "Thurrott"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "score": 3.792282,
+  "first_seen": "2026-12-09T04:39:24Z",
+  "last_updated": "2026-12-09T22:07:02Z",
+  "peak_score": 3.792282,
+  "best_rank": 16,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
+  "article_ids": [
+   "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
+   "15b7bdd534d89c6f0dc143109b03842cbb08b425",
+   "bb111da3eabb02183930250a3dcc542b0ac57a3c",
+   "ec8b3cc9d965d33f3e0815c0dad9351867d88c0a"
+  ],
+  "lead_article_id": "bb111da3eabb02183930250a3dcc542b0ac57a3c",
+  "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+  "source_name": "CNBC",
+  "first_reported_by": "OpenAI",
+  "original_headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+  "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+  "rewritten": false,
+  "description": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+  "outlets": [
+   "CNBC",
+   "The Verge",
+   "Mashable",
+   "OpenAI"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.748719,
+  "first_seen": "2026-12-09T18:00:00Z",
+  "last_updated": "2026-12-09T23:19:04Z",
+  "peak_score": 3.748719,
+  "best_rank": 17,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "288b1e2b3e39c73480aba8cf4d1ade14813158e9",
+  "article_ids": [
+   "288b1e2b3e39c73480aba8cf4d1ade14813158e9",
+   "70bec6f64242c444d83072b92b445936bf9cad84",
+   "f477f8502d44c834d745229362bcab1fcddde51d",
+   "b0bad0a84fb4004eb3767586bdd54f37d144a747",
+   "a49091690d287f738285e426b8afd25a5a04aa50",
+   "168c745a2c79452e678bc966b167b146354c8a89"
+  ],
+  "lead_article_id": "b0bad0a84fb4004eb3767586bdd54f37d144a747",
+  "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+  "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+  "rewritten": false,
+  "description": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
+  "outlets": [
+   "CNBC",
+   "CoinDesk",
+   "Decrypt",
+   "The Block",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "crypto",
+   "science",
+   "google"
+  ],
+  "score": 3.687151,
+  "first_seen": "2026-12-09T11:09:22Z",
+  "last_updated": "2026-12-09T22:00:00Z",
+  "peak_score": 3.687151,
+  "best_rank": 18,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "03dc1cbf5f394d78484319918f64c013490ef29a",
+  "article_ids": [
+   "03dc1cbf5f394d78484319918f64c013490ef29a",
+   "0b9ce3e1305c0dfbb9e331809806fb8eb22845d6",
+   "42538f26c44c8734f79f54f54c39325ecc3517c0",
+   "e761496d2471c8e6e7372793ee86ef6450eda88f"
+  ],
+  "lead_article_id": "0b9ce3e1305c0dfbb9e331809806fb8eb22845d6",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+  "source_name": "Bloomberg",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Broadcom Touts Gains Against Nvidia Chips in Upbeat AI Outlook",
+  "headline": "Broadcom Touts Gains Against Nvidia Chips in Upbeat AI Outlook",
+  "rewritten": false,
+  "description": "Broadcom Inc. predicted a surge in revenue from artificial intelligence computing, fueled by customer wins and market-share gains against the kinds of chips that Nvidia Corp. sells.",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "The Information",
+   "DigiTimes"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "ai",
+   "business"
+  ],
+  "score": 3.595846,
+  "first_seen": "2026-12-07T18:11:58Z",
+  "last_updated": "2026-12-09T23:12:12Z",
+  "peak_score": 3.595846,
+  "best_rank": 19,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "2eb017cbcad3bb6072db2dd4a02c09ef08cf3504",
+  "article_ids": [
+   "2eb017cbcad3bb6072db2dd4a02c09ef08cf3504",
+   "50db316e0876cadc24a10b6cea874073c94216dc",
+   "034783d62f329057a55f988c3e2a6bb2863f5841",
+   "fc8fa8d7b62c4dd8d21dd422c4ba8e8b8eea6292",
+   "8efb77c0669b3bcd072a19df0b1ee660a1259a11"
+  ],
+  "lead_article_id": "fc8fa8d7b62c4dd8d21dd422c4ba8e8b8eea6292",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmNtcVd6bEpNLUczNU1XaW5SVW4wWnJsQzVmM3lVN0o2MmZaWEZ1TFRUeml2RExLQ2pCMUlCSzhSSmxOODlSSjdEczZZNmZDTHFzOHFPOTgweEN4TlVSTEdES2hUUWQyUDBQUnJrSGpVRndvT3hrWUVkVmdmSTlXOUFqSmhaWjQxdE94N1B2VjdleGlGaEpCN1lXNzJoUXZXV1E",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "Silicon Republic",
+  "original_headline": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+  "headline": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "CNBC",
+   "Engadget",
+   "Mashable",
+   "Silicon Republic"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "business"
+  ],
+  "score": 3.544435,
+  "first_seen": "2026-12-09T09:55:07Z",
+  "last_updated": "2026-12-09T21:02:07Z",
+  "peak_score": 3.544435,
+  "best_rank": 20,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
   "id": "008183c8cc8b02b5d7b876a4b89de2b23aeeb3b1",
@@ -543,6 +1176,75 @@
   "last_seen": "2026-12-09T07:38:54.961193Z"
  },
  {
+  "id": "e3ab9784ebc2f0dda517102ca602222031845196",
+  "article_ids": [
+   "e3ab9784ebc2f0dda517102ca602222031845196",
+   "dd632d2a6291b543a185656268e906b723ea41e6",
+   "62ebb79ee002b19b0836661867b595e3afbc7a2b",
+   "62a916a8e3b4d3431c3cd52f4a3f02901a6a789b",
+   "a92b7a7e4d3b7850bd278ba992283c99da463865"
+  ],
+  "lead_article_id": "dd632d2a6291b543a185656268e906b723ea41e6",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMU9USTFwZU85dGVibHVhdGFKc1I3cW1ZRlRrM25XOHhjcGE1c0ZPOXdneHZ6aEh1OGZJYllLNng5NVlFQnhFdnZjc3lUVFVxenE3NGxTVHc5XzBPOElLUnpOQ2IxTHZHdnZoRHN2cmVVMXZ5ODc0QUpQdWw1ZHpOdGFaNzF2YW80LXhRLVVzQUFsUVQ5czJWZUlZaXdRcXZ3emZyMno2U09QVE9zdlB0ZA",
+  "source_name": "Reuters",
+  "first_reported_by": "Google",
+  "original_headline": "Google to install quantum computer at MIT in first on-premises deployment",
+  "headline": "Google to install quantum computer at MIT in first on-premises deployment",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "Ars Technica",
+   "DatacenterDynamics",
+   "Google",
+   "Neowin"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "science",
+   "google"
+  ],
+  "score": 3.432017,
+  "first_seen": "2026-12-09T11:30:00Z",
+  "last_updated": "2026-12-09T20:36:12Z",
+  "peak_score": 3.432017,
+  "best_rank": 21,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "0e8074df34c83910aa9e4496acdc5440ad448660",
+  "article_ids": [
+   "0e8074df34c83910aa9e4496acdc5440ad448660",
+   "6c96f4a4809d0c283a6d5d551540093f0d7fbedf",
+   "bf2e4ba6d8e1f816c6cd48a1469a6ac001e0bc97",
+   "feb4af9daebd2e915fdcce039fdfb664672546fb"
+  ],
+  "lead_article_id": "0e8074df34c83910aa9e4496acdc5440ad448660",
+  "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Claude’s new explore page will let you find artifacts created by your colleagues",
+  "headline": "Claude’s new explore page will let you find artifacts created by your colleagues",
+  "rewritten": false,
+  "description": "Anthropic is also releasing a curated page of public artifacts.",
+  "outlets": [
+   "TechCrunch",
+   "ZDNET",
+   "9to5Mac",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.301132,
+  "first_seen": "2026-12-09T19:00:00Z",
+  "last_updated": "2026-12-09T19:15:40Z",
+  "peak_score": 3.301132,
+  "best_rank": 23,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
   "id": "2835243cefc37b78fc3904cdb5698eef765e283f",
   "article_ids": [
    "2835243cefc37b78fc3904cdb5698eef765e283f",
@@ -588,6 +1290,142 @@
   "last_seen": "2026-12-09T07:38:54.961193Z"
  },
  {
+  "id": "ca63f6ca55f49b6cc08778d939cfffef7211fc6b",
+  "article_ids": [
+   "ca63f6ca55f49b6cc08778d939cfffef7211fc6b",
+   "9fccbee44923b5a0ea159ebeb8de005b4cd15d31",
+   "aa0fa401d98c74034dc7d2b2d479e10898bbc390",
+   "c80225f9f0c4ce1f2437d1e2a43add127d1fa33e"
+  ],
+  "lead_article_id": "c80225f9f0c4ce1f2437d1e2a43add127d1fa33e",
+  "url": "https://www.cnet.com/tech/gaming/playstation-plus-game-catalog-december-2026",
+  "source_name": "CNET",
+  "first_reported_by": "Video Games Chronicle",
+  "original_headline": "Explore the Galaxy in Astro Bot and Mass Effect on PlayStation Plus Soon",
+  "headline": "Explore the Galaxy in Astro Bot and Mass Effect on PlayStation Plus Soon",
+  "rewritten": false,
+  "description": "These games arrive just in time to play while on holiday break.",
+  "outlets": [
+   "CNET",
+   "Eurogamer",
+   "Kotaku",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming",
+   "mobile"
+  ],
+  "score": 3.153145,
+  "first_seen": "2026-12-09T16:31:51Z",
+  "last_updated": "2026-12-09T20:45:43Z",
+  "peak_score": 3.153145,
+  "best_rank": 24,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "4eeac1d3751f4b80310855697c327f3c9d428b27",
+  "article_ids": [
+   "4eeac1d3751f4b80310855697c327f3c9d428b27",
+   "77901815660f089bccc32c20a509183558ac4177",
+   "9496252be813e564056b68d298b8b0781cdf166e",
+   "4320f48f04ca08d8f3004c03a36fd689d32275a7"
+  ],
+  "lead_article_id": "9496252be813e564056b68d298b8b0781cdf166e",
+  "url": "https://www.engadget.com/2341047/the-new-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways",
+  "source_name": "Engadget",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways",
+  "headline": "The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways",
+  "rewritten": false,
+  "description": "The original novel pretty much wrote the blueprint for this type of neo-noir.",
+  "outlets": [
+   "Ars Technica",
+   "Engadget",
+   "9to5Mac",
+   "AppleInsider"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "apple",
+   "security"
+  ],
+  "score": 3.137033,
+  "first_seen": "2026-12-09T15:47:24Z",
+  "last_updated": "2026-12-09T21:29:30Z",
+  "peak_score": 3.137033,
+  "best_rank": 25,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "3351caf17dbecb9e88daee91f59285ae770a24df",
+  "article_ids": [
+   "3351caf17dbecb9e88daee91f59285ae770a24df",
+   "5fa5d82dffc10aa3203d512c98e5d2acb36abd3c",
+   "7744148631774192159736dd7f3ec185cf847f50",
+   "034dcadb12ef1af556323447bbf5498b9dab5c19"
+  ],
+  "lead_article_id": "3351caf17dbecb9e88daee91f59285ae770a24df",
+  "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles",
+  "source_name": "Video Games Chronicle",
+  "first_reported_by": "Video Games Chronicle",
+  "original_headline": "An official Twin Peaks video game is in development for PC and consoles",
+  "headline": "An official Twin Peaks video game is in development for PC and consoles",
+  "rewritten": false,
+  "description": "Twin Peaks the Game will be set between Season 2 and 3 of David Lynch's iconic TV show",
+  "outlets": [
+   "Eurogamer",
+   "Kotaku",
+   "PC Gamer",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming"
+  ],
+  "score": 2.994941,
+  "first_seen": "2026-12-09T17:18:01Z",
+  "last_updated": "2026-12-09T19:12:10Z",
+  "peak_score": 2.994941,
+  "best_rank": 26,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
+  "id": "73e090e83b0cf31f7be146f79397982b30efb1f0",
+  "article_ids": [
+   "73e090e83b0cf31f7be146f79397982b30efb1f0",
+   "45712838a327c36206ccd331d0bb8a9fbc3bd5c0",
+   "204c03e4b3280b418573a8482b831b51809cb50a",
+   "bf658284e0c57efb2c57d168c3661cd818eda7f4"
+  ],
+  "lead_article_id": "204c03e4b3280b418573a8482b831b51809cb50a",
+  "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Record",
+  "original_headline": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+  "headline": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+  "rewritten": false,
+  "description": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most…",
+  "outlets": [
+   "The Guardian",
+   "South China Morning Post",
+   "The Record",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "open-source",
+   "security"
+  ],
+  "score": 2.887818,
+  "first_seen": "2026-12-09T13:00:00Z",
+  "last_updated": "2026-12-09T19:21:27Z",
+  "peak_score": 2.887818,
+  "best_rank": 27,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
   "id": "bf1fe62193d591031e489f29afd26255a81707c2",
   "article_ids": [
    "bf1fe62193d591031e489f29afd26255a81707c2",
@@ -631,6 +1469,39 @@
   "last_seen": "2026-12-09T07:38:54.961193Z"
  },
  {
+  "id": "f2d62daa36bc764c7494fa03e04725b9339d1f08",
+  "article_ids": [
+   "f2d62daa36bc764c7494fa03e04725b9339d1f08",
+   "9ee149d4425a0e90238a7060df2708ebd9f2eb80",
+   "b2ddcbaa301753627ce2365d8f7efce4edaeb86f"
+  ],
+  "lead_article_id": "f2d62daa36bc764c7494fa03e04725b9339d1f08",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEJ0d1R6RzFyMDNfMnJ4NkNxMTBzVWRFSVBpNGNsTnhjdm0xSm9rVG9GRzNMZndZRFlpZTZ4bkZCc2tkaDJYMFNiWGo4VERvTXV0eG5JYzA1eUlVTElqSlRXR1RsczNrdDFlYmg1bjI0ZmJ5dEt5RU0xczlVTTY0elE1RnlJU25sbDRPZDEzSlo",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+  "headline": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "Engadget",
+   "Wired"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "policy",
+   "social"
+  ],
+  "score": 2.874973,
+  "first_seen": "2026-12-09T17:39:00Z",
+  "last_updated": "2026-12-09T21:08:46Z",
+  "peak_score": 2.874973,
+  "best_rank": 28,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
+ },
+ {
   "id": "dde32f4c696f7d721bc4f343889524e62f9f8dfb",
   "article_ids": [
    "dde32f4c696f7d721bc4f343889524e62f9f8dfb",
@@ -668,6 +1539,38 @@
   "peak_score": 2.834046,
   "best_rank": 14,
   "last_seen": "2026-12-09T07:38:54.961193Z"
+ },
+ {
+  "id": "10bfef493950e07c065751910f608091fac90b33",
+  "article_ids": [
+   "10bfef493950e07c065751910f608091fac90b33",
+   "5b0e1c859565fe33e8a4c42009194aed79ba8e2d",
+   "685cf097a87cd07b5888ff24bf3f97c1250cbbd4"
+  ],
+  "lead_article_id": "5b0e1c859565fe33e8a4c42009194aed79ba8e2d",
+  "url": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Register",
+  "original_headline": "Hargreaves Lansdown client data obtained in cyber attack",
+  "headline": "Hargreaves Lansdown client data obtained in cyber attack",
+  "rewritten": false,
+  "description": "Investment platform says customers’ money and investments have not been compromised",
+  "outlets": [
+   "Financial Times",
+   "BBC News",
+   "The Register"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "business"
+  ],
+  "score": 2.78995,
+  "first_seen": "2026-12-09T17:59:00Z",
+  "last_updated": "2026-12-09T19:19:54Z",
+  "peak_score": 2.78995,
+  "best_rank": 30,
+  "last_seen": "2026-12-09T23:24:04.712564Z"
  },
  {
   "id": "bf430d9d9955fd8879f76db0e7c0ae78c7908df4",
