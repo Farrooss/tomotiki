@@ -13,6 +13,9 @@ it is what the next Claude session starts from.
   (default model `claude-haiku-5-5`, est. ~$0.05–0.15/day).
 
 ## Next steps
+0. (2026-12-09, owner's to-do) tomotiki.app/robots.txt is now served by the 2600-ways site Worker (route on its
+   branch `ccr-baa1ecae-skagwx`, not merged). The owner edits the apex redirect rule "tomotiki.app to tech" to skip
+   `/robots.txt` (`... and http.request.uri.path ne "/robots.txt"`). See docs/HOSTING-PLAN.md step 4.
 1. ✅ Site is live: first CI run succeeded 2026-12-03 (build 1m35s, deploy 11s) →
    https://farrooss.github.io/tomotiki/. Check `gh run list` for failures each session.
 2. ✅ Noisy topics fixed 2026-12-03 (see log). Review `tomotiki/topics.py` rules as new false positives show up.
