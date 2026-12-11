@@ -3,7 +3,10 @@
   "id": "a66f2232050d44d5a203e8a1dddbff43c58e9211",
   "article_ids": [
    "a66f2232050d44d5a203e8a1dddbff43c58e9211",
-   "f86c0086c4d45ad880613f8ab4dfd1ed07c37cf5"
+   "f86c0086c4d45ad880613f8ab4dfd1ed07c37cf5",
+   "a9ef6a148130cd8ca22e886408ad2b26903f9579",
+   "6897470f3fb002625a42741f1b1135ce1f83be35",
+   "1be30c121a009dcfe24b3590e56fc1e6f067647f"
   ],
   "lead_article_id": "f86c0086c4d45ad880613f8ab4dfd1ed07c37cf5",
   "url": "https://www.notebookcheck.net/Ayaneo-s-Pocket-Ace-returns-with-a-B-Duck-special-edition.1474226.0.html",
@@ -15,22 +18,59 @@
   "description": "More than a year after its release, Ayaneo has unveiled a special edition of the Pocket Ace handheld. The unveiling of the new handheld is important, considering the handheld is currently not in stock.",
   "outlets": [
    "Notebookcheck",
+   "Google News (Android handhelds)",
    "Google News (niche PC handhelds)"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
    "pc-handhelds"
   ],
-  "score": 1.989266,
+  "score": 2.105733,
   "first_seen": "2026-12-11T01:22:00Z",
-  "last_updated": "2026-12-11T01:22:00Z",
+  "last_updated": "2026-12-11T18:32:58Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "b75a724642c3664b1bd90c7e300bc75339b6305a",
+  "article_ids": [
+   "b75a724642c3664b1bd90c7e300bc75339b6305a",
+   "ad4059b73aa03e81cfa51a4ba7c052a2323108bb"
+  ],
+  "lead_article_id": "b75a724642c3664b1bd90c7e300bc75339b6305a",
+  "url": "https://retrododo.com/retrofold-is-a-new-free-ps1-emulator-for-iphone-duo-that-doesnt-need-a-bios-file",
+  "source_name": "Retro Dodo",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "RetroFold Is A New Free PS1 Emulator For iPhone Duo That Doesn't Need A BIOS File",
+  "headline": "RetroFold Is A New Free PS1 Emulator For iPhone Duo That Doesn't Need A BIOS File",
+  "rewritten": false,
+  "description": "If you've got an iPhone Duo and want to get some more emulators that are compatible with Apple's new dual-screen tech, then listen up.",
+  "outlets": [
+   "Retro Dodo",
+   "Google News (emulation)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "emulation"
+  ],
+  "score": 1.931207,
+  "first_seen": "2026-12-11T14:07:20Z",
+  "last_updated": "2026-12-11T14:11:12Z",
   "pulse": [
    0,
    0,
    0,
    0,
    0,
-   2,
+   0,
    0,
    0
   ]
@@ -38,7 +78,8 @@
  {
   "id": "be1ca838bf146ba02288d3065c66be0595e7abcf",
   "article_ids": [
-   "be1ca838bf146ba02288d3065c66be0595e7abcf"
+   "be1ca838bf146ba02288d3065c66be0595e7abcf",
+   "3d2a3e3bdf7a39173bd277e331e41ef3faa7c3db"
   ],
   "lead_article_id": "be1ca838bf146ba02288d3065c66be0595e7abcf",
   "url": "https://retrohandhelds.gg/mangmi-teases-air-x-pro-ahead-of-tonights-official-launch",
@@ -49,15 +90,724 @@
   "rewritten": false,
   "description": "After weeks of teasers and showcase videos, the MANGMI Air X Pro officially launches tonight with a $178.99 Early Bird price.",
   "outlets": [
-   "Retro Handhelds"
+   "Retro Handhelds",
+   "Notebookcheck"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "android",
+   "emulation"
+  ],
+  "score": 1.599888,
+  "first_seen": "2026-12-10T16:34:44Z",
+  "last_updated": "2026-12-11T12:54:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5541f8c9b3e5733bc08351e0c269b24db743e9a2",
+  "article_ids": [
+   "5541f8c9b3e5733bc08351e0c269b24db743e9a2",
+   "6726319437b1b157fd0ba7f096e45c017147a8bc"
+  ],
+  "lead_article_id": "6726319437b1b157fd0ba7f096e45c017147a8bc",
+  "url": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "BioShock, BioShock 2 and BioShock Infinite get upgraded Legacy Editions and all Steam Deck Verified",
+  "headline": "BioShock, BioShock 2 and BioShock Infinite get upgraded Legacy Editions and all Steam Deck Verified",
+  "rewritten": false,
+  "description": "Along with announcing a BioShock 1 remake at The Game Awards 2026 and a new entry into the series, the older games also got nice free upgrades. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.493618,
+  "first_seen": "2026-12-10T18:30:20Z",
+  "last_updated": "2026-12-11T08:33:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "003345fc1070842627eb6343776e044116a25c28",
+  "article_ids": [
+   "003345fc1070842627eb6343776e044116a25c28"
+  ],
+  "lead_article_id": "003345fc1070842627eb6343776e044116a25c28",
+  "url": "https://retrododo.com/earthworm-jim-1-2-arrive-on-m64-n64-alongside-driving-strikers-64",
+  "source_name": "Retro Dodo",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "Earthworm Jim 1 & 2 Arrive On M64/N64 Alongside Driving Strikers 64",
+  "headline": "Earthworm Jim 1 & 2 Arrive On M64/N64 Alongside Driving Strikers 64",
+  "rewritten": false,
+  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK !",
+  "outlets": [
+   "Retro Dodo"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.147741,
+  "first_seen": "2026-12-11T15:42:25Z",
+  "last_updated": "2026-12-11T15:42:25Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a57079669426817b43319fd387e944f10dc4bc28",
+  "article_ids": [
+   "a57079669426817b43319fd387e944f10dc4bc28"
+  ],
+  "lead_article_id": "a57079669426817b43319fd387e944f10dc4bc28",
+  "url": "https://retrododo.com/dad-builds-retro-games-console-that-stops-the-i-need-to-find-a-save-point-problem",
+  "source_name": "Retro Dodo",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "Dad Builds Retro Games Console That Stops The 'I Need To Find A Save Point' Problem",
+  "headline": "Dad Builds Retro Games Console That Stops The 'I Need To Find A Save Point' Problem",
+  "rewritten": false,
+  "description": "🤝 Don't want to see ads? Become a premium member for $3 a month and support an independent publication today! We've all done it.",
+  "outlets": [
+   "Retro Dodo"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.107623,
+  "first_seen": "2026-12-11T14:28:30Z",
+  "last_updated": "2026-12-11T14:28:30Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e8b189df1f998df953f1721f6e250f30b7e136f4",
+  "article_ids": [
+   "e8b189df1f998df953f1721f6e250f30b7e136f4"
+  ],
+  "lead_article_id": "e8b189df1f998df953f1721f6e250f30b7e136f4",
+  "url": "https://www.notebookcheck.net/GPD-s-Strix-Halo-handheld-laptop-has-a-freezing-bug-and-the-fix-isn-t-automatic.1475079.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "GPD's Strix Halo handheld laptop has a freezing bug, and the fix isn't automatic",
+  "headline": "GPD's Strix Halo handheld laptop has a freezing bug, and the fix isn't automatic",
+  "rewritten": false,
+  "description": "GPD says the GPDTool software that ships with the WIN Max 3 can freeze its Strix Halo handheld and make the keyboard lag.",
+  "outlets": [
+   "Notebookcheck"
   ],
   "outlet_count": 1,
   "topics": [
-   "android"
+   "pc-handhelds"
   ],
-  "score": 1.047963,
-  "first_seen": "2026-12-10T16:34:44Z",
-  "last_updated": "2026-12-10T16:34:44Z",
+  "score": 1.069695,
+  "first_seen": "2026-12-11T16:55:00Z",
+  "last_updated": "2026-12-11T16:55:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6e70459cd7505ee1119e06e009dddc03e9d5c791",
+  "article_ids": [
+   "6e70459cd7505ee1119e06e009dddc03e9d5c791"
+  ],
+  "lead_article_id": "6e70459cd7505ee1119e06e009dddc03e9d5c791",
+  "url": "https://www.xda-developers.com/i-play-my-original-xbox-games-xemu-on-my-pcthey-look-better-than-ever-4k",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "I play my original Xbox games in Xemu on my PC, and they look better than ever at 4K",
+  "headline": "I play my original Xbox games in Xemu on my PC, and they look better than ever at 4K",
+  "rewritten": false,
+  "description": "This free open-source emulator breathes new life into Microsoft's first console without sacrificing its nostalgic charm.",
+  "outlets": [
+   "XDA"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.057095,
+  "first_seen": "2026-12-11T16:30:23Z",
+  "last_updated": "2026-12-11T16:30:23Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fc04e45eb6d49fe69876f0ce0221e94c1a834526",
+  "article_ids": [
+   "fc04e45eb6d49fe69876f0ce0221e94c1a834526"
+  ],
+  "lead_article_id": "fc04e45eb6d49fe69876f0ce0221e94c1a834526",
+  "url": "https://www.gamingonlinux.com/2026/12/wreckfest-2-gets-modding-support-and-big-performance-upgrade-now-steam-deck-playable",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "Wreckfest 2 gets modding support and big performance upgrade - now Steam Deck Playable",
+  "headline": "Wreckfest 2 gets modding support and big performance upgrade - now Steam Deck Playable",
+  "rewritten": false,
+  "description": "While they have work to do yet to get it bumped up to Verified, Wreckfest 2 at least should now be closer to acceptable performance. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "tinkering",
+   "steam-deck"
+  ],
+  "score": 1.032537,
+  "first_seen": "2026-12-11T12:02:40Z",
+  "last_updated": "2026-12-11T12:02:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "07032ea97dd1ea3d5288fc62ddbcbd2adaf278cb",
+  "article_ids": [
+   "07032ea97dd1ea3d5288fc62ddbcbd2adaf278cb"
+  ],
+  "lead_article_id": "07032ea97dd1ea3d5288fc62ddbcbd2adaf278cb",
+  "url": "https://www.notebookcheck.net/iOS-27-escapes-the-iPhone-and-makes-its-way-to-Android-smartphones.1474951.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "iOS 27 escapes the iPhone and makes its way to Android smartphones",
+  "headline": "iOS 27 escapes the iPhone and makes its way to Android smartphones",
+  "rewritten": false,
+  "description": "An open-source project called iDroid runs Apple's iOS 27.2.1 software inside an Android app without emulating the iPhone's processor.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.942044,
+  "first_seen": "2026-12-11T12:31:00Z",
+  "last_updated": "2026-12-11T12:31:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "910afc1608e05560d633734bfe1d5ac2995d0dd7",
+  "article_ids": [
+   "910afc1608e05560d633734bfe1d5ac2995d0dd7"
+  ],
+  "lead_article_id": "910afc1608e05560d633734bfe1d5ac2995d0dd7",
+  "url": "https://www.notebookcheck.net/Modular-BlackBerry-style-handheld-PC-launches-with-touchscreen-and-USB-C.1474958.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Modular BlackBerry-style handheld PC launches with touchscreen and USB-C",
+  "headline": "Modular BlackBerry-style handheld PC launches with touchscreen and USB-C",
+  "rewritten": false,
+  "description": "With TypixDeck Pro, a brand-new handheld PC that supports both Linux and Windows 11 is launching on a crowdfunding platform.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.920971,
+  "first_seen": "2026-12-11T11:44:00Z",
+  "last_updated": "2026-12-11T11:44:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f8108c99701469ce11de6198deff66ca3e8505b5",
+  "article_ids": [
+   "f8108c99701469ce11de6198deff66ca3e8505b5"
+  ],
+  "lead_article_id": "f8108c99701469ce11de6198deff66ca3e8505b5",
+  "url": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos",
+  "source_name": "Hackaday",
+  "first_reported_by": "Hackaday",
+  "original_headline": "Who Says a Raspberry Pi Can’t Run DOS!",
+  "headline": "Who Says a Raspberry Pi Can’t Run DOS!",
+  "rewritten": false,
+  "description": "Ever since the first Raspberry Pi appeared in 2012, people have been using them to run emulators. Even the original Pi could emulate a 1990s PC very slowly, we remember …",
+  "outlets": [
+   "Hackaday"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "tinkering"
+  ],
+  "score": 0.851138,
+  "first_seen": "2026-12-11T09:00:11Z",
+  "last_updated": "2026-12-11T09:00:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "184e723639fa9ab2da1849cea90e248ce4fdf653",
+  "article_ids": [
+   "184e723639fa9ab2da1849cea90e248ce4fdf653",
+   "872d4ffe89439e3e880c686f543b3a76b51373e0"
+  ],
+  "lead_article_id": "184e723639fa9ab2da1849cea90e248ce4fdf653",
+  "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQZXBaUC1WN2hXMDV3d2MwbVFtenBQUUFYMS1KcnhCMDAtZkJaeDl5T0k2NkQzSGpMaHpKUnFLc1VYNjZ5RmZEZHVwYzVnV0dQOUtvdF8yb2lxWWFzV2ZlbDhPTnZnRjk3RlMwNzhSbnRsZEdnRThBUUM1RlFYRGlzUm9EYjRxWXRjbWhTWlpzOGZkenpaZzJTWGxVVk56MWdkLXdDOUhuUmVjWGFQUjY5Tk1rajRtbkNIdzFyeW5lV1FfbEdVR3RsM2R2cmdocmpDcG9uYTRBSjNxQmtoZjM3bHB0aGpFakVvTHJTZXR6RVM0U3NhQmJsTE1qQXo3UmZVd05YTlpIVmlic0pvN2RiVy10U0xpNm0yTjd0YzRGQzVqTllxVTBmYl9IM2VKY3dKemVWWTlVWXM0cFBHcnR1SldHbXB5S05XX2VaaXNWREJCM2RFdXduYkRUZUMxeDBFOGRCRnNJUy1nWVdXSlRGSGkxdVR6SklmR012UnRJNkdIYXJvSVl6SkFmVDdrQTNsdk90alRmYWlCaHo0bWZpTjhBYnU2X3lB",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration — Geardox brings Libretro simplicity and real developer utility to classic PC gaming emulation on MS-DOS, Windows 3.1, and Windows 9",
+  "headline": "Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration — Geardox brings Libretro simplicity and real developer utility to classic PC gaming emulation on MS-DOS, Windows 3.1, and Windows 9",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.843016,
+  "first_seen": "2026-12-11T14:31:31Z",
+  "last_updated": "2026-12-11T15:18:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a4e962fd5306951c00de2d87f0015e53c3751c62",
+  "article_ids": [
+   "a4e962fd5306951c00de2d87f0015e53c3751c62"
+  ],
+  "lead_article_id": "a4e962fd5306951c00de2d87f0015e53c3751c62",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSEZxSVdzZXZNUjBqX1U1VzRoN2NhX3pnOE5UdV9KU3dIc3k5RHdvTVpPTjJhTFk5TTM2LUNBNUJ2aXZPQlB2cXNuclJiVjVRenlBMC1iSjlHZEt0SjR0a0J3Zk1EV1hxVnpsYmZ3cFpnbTBLcE1XN3E2bkZCeEdRbVVwT3FmMTVmd213YllQeVdJQ0RNMmM2cy1ZemJUaGUwUVdhc1hmVUdMaldrdjJNQ1d5ZzNIRXVTaVZIdi0tOHR2MGI4dnV3S1pwbmFWR19HdnNlM3ZjWVB3QkFhaE9mR2ZTNThXQdIB5gFBVV95cUxPSEZxSVdzZXZNUjBqX1U1VzRoN2NhX3pnOE5UdV9KU3dIc3k5RHdvTVpPTjJhTFk5TTM2LUNBNUJ2aXZPQlB2cXNuclJiVjVRenlBMC1iSjlHZEt0SjR0a0J3Zk1EV1hxVnpsYmZ3cFpnbTBLcE1XN3E2bkZCeEdRbVVwT3FmMTVmd213YllQeVdJQ0RNMmM2cy1ZemJUaGUwUVdhc1hmVUdMaldrdjJNQ1d5ZzNIRXVTaVZIdi0tOHR2MGI4dnV3S1pwbmFWR19HdnNlM3ZjWVB3QkFhaE9mR2ZTNThXQQ",
+  "source_name": "Google News (Linux handhelds)",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic showed the unboxing of the RG 47G1 handheld console and the device's full list of specifications",
+  "headline": "Anbernic showed the unboxing of the RG 47G1 handheld console and the device's full list of specifications",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.789781,
+  "first_seen": "2026-12-11T12:16:00Z",
+  "last_updated": "2026-12-11T12:16:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4842452e7ae12017b458ac7c0ff4e11210ebaabf",
+  "article_ids": [
+   "4842452e7ae12017b458ac7c0ff4e11210ebaabf"
+  ],
+  "lead_article_id": "4842452e7ae12017b458ac7c0ff4e11210ebaabf",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMUZodkE1TTV5UmwwR2pBRUJoZzQ3MTdPVTltSk1DUF9JM21WX0RBaEpGVTVMRkZYYUstZlZuZ19NVjJSTDJqRVlZSEI0dHpnTXVpVFZ5NXdDb0FsY0lxWXJCUVlmM2Y4ZXFpSzVTODJ1ZF9rMGRQbUFicW52cFZhMUdNSmV5dldFUktCSDdXV3phYzFoeTJmUmNvd3hGNks2b0ZmSktSNGN0QTFIQml1MDUzVXRhNzk4UE00dGJWTEViQmE3UkRpRkhtQ1BlVXVVM3RWdS1iSlp0cUJi",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "The Mangmi Air X Pro Emulation Handheld Is Available Now, with a Price Discount for the First 72 Hours",
+  "headline": "The Mangmi Air X Pro Emulation Handheld Is Available Now, with a Price Discount for the First 72 Hours",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android",
+   "emulation"
+  ],
+  "score": 0.783721,
+  "first_seen": "2026-12-11T12:00:00Z",
+  "last_updated": "2026-12-11T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a94971a8511e4a20d34f1eae336f7d1460c04727",
+  "article_ids": [
+   "a94971a8511e4a20d34f1eae336f7d1460c04727"
+  ],
+  "lead_article_id": "a94971a8511e4a20d34f1eae336f7d1460c04727",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WaXNmSDQzMHlwaE53YWxpZTlILW1lbER0LU1MWEEwQTNLZ3JZbmctdzllckdMM3BkWFBmNWVib3lLZG1NY1REaERyMGxWOW5SeTVub3NoTjFKNXR3VWZ0anRVeUo0QQ",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "ACEMAGIC Retro X5 Mini PC Handles PS3 Emulation in an NES Shell",
+  "headline": "ACEMAGIC Retro X5 Mini PC Handles PS3 Emulation in an NES Shell",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.704841,
+  "first_seen": "2026-12-11T08:19:37Z",
+  "last_updated": "2026-12-11T08:19:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7bc53894602c3ace1f9e60a40c8d5cc25e27012c",
+  "article_ids": [
+   "7bc53894602c3ace1f9e60a40c8d5cc25e27012c"
+  ],
+  "lead_article_id": "7bc53894602c3ace1f9e60a40c8d5cc25e27012c",
+  "url": "https://steamdeckhq.com/news/the-game-awards-2026-winners",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "All the Winners from The Game Awards 2026",
+  "headline": "All the Winners from The Game Awards 2026",
+  "rewritten": false,
+  "description": "The Game Awards 2026 just finished, here are all the winners of tonight's show.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.671728,
+  "first_seen": "2026-12-11T04:42:37Z",
+  "last_updated": "2026-12-11T04:42:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "094358c450bf7b65d0ba29d22975e29b1bb77a51",
+  "article_ids": [
+   "094358c450bf7b65d0ba29d22975e29b1bb77a51",
+   "f8d994e3155d30a67a6a60cd979d91c8cce50160"
+  ],
+  "lead_article_id": "094358c450bf7b65d0ba29d22975e29b1bb77a51",
+  "url": "https://retrododo.com/the-simpsons-hit-run-remake-is-reportedly-being-announced-today-after-cancellation-rumours",
+  "source_name": "Retro Dodo",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "The Simpsons Hit & Run Remake Is Reportedly Being Announced Today After Cancellation Rumours",
+  "headline": "The Simpsons Hit & Run Remake Is Reportedly Being Announced Today After Cancellation Rumours",
+  "rewritten": false,
+  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK ! What is going on with this game?",
+  "outlets": [
+   "Retro Dodo"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.509091,
+  "first_seen": "2026-12-10T11:33:35Z",
+  "last_updated": "2026-12-11T10:27:29Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "abb242d92c08e1619568589a2913265591b74686",
+  "article_ids": [
+   "abb242d92c08e1619568589a2913265591b74686",
+   "b863a0c34f7d850a302b73525841b931450dd469"
+  ],
+  "lead_article_id": "abb242d92c08e1619568589a2913265591b74686",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12cnU1N093V1RIcmVJeWMzZld0ZGRLZFRIMEstU1I0NERfdUg5TXVYZGpFMmQ4akpvaDQwWnlhd2l1LThQMTJuLThrOG9UczMtVS0zRVpiYjY0MThmQTR0amNNWkZZTnVfUF91dDZB",
+  "source_name": "Google News (Linux handhelds)",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic RG 47G1 First Impressions: An Anbernic Lovechild",
+  "headline": "Anbernic RG 47G1 First Impressions: An Anbernic Lovechild",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.445549,
+  "first_seen": "2026-12-10T17:56:04Z",
+  "last_updated": "2026-12-11T05:55:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "202e5e0517894743699537eb4de8407aae36d590",
+  "article_ids": [
+   "202e5e0517894743699537eb4de8407aae36d590"
+  ],
+  "lead_article_id": "202e5e0517894743699537eb4de8407aae36d590",
+  "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+  "headline": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+  "rewritten": false,
+  "description": "A developer created a social media app for the teeny console.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.316664,
+  "first_seen": "2026-12-10T21:23:25Z",
+  "last_updated": "2026-12-10T21:23:25Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ea28548806040ff4547db1ed1042d9de84030289",
+  "article_ids": [
+   "ea28548806040ff4547db1ed1042d9de84030289"
+  ],
+  "lead_article_id": "ea28548806040ff4547db1ed1042d9de84030289",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1QyNVlZNXJuVUhJTVlpcVF1Vl8waFVLY2oxelFsWXlMVnBudDRITktjaFdtZkdZYWNWdGF0RjMwZmRldTNSVXVVS2R3NmVnZy0wZGhudFhkVk5aM25GN0JwdFBuRG50VlNXNlllMzZrel9obk5PLUZYOEZrMGxRS2VfQ3FDQlVXZl9EcWlB",
+  "source_name": "Google News (Linux handhelds)",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic Is Preparing a Dual-Screen Console",
+  "headline": "Anbernic Is Preparing a Dual-Screen Console",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.29508,
+  "first_seen": "2026-12-10T21:10:03Z",
+  "last_updated": "2026-12-10T21:10:03Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "61905658f00ba354ac186308bdf44aeda26de6ac",
+  "article_ids": [
+   "61905658f00ba354ac186308bdf44aeda26de6ac"
+  ],
+  "lead_article_id": "61905658f00ba354ac186308bdf44aeda26de6ac",
+  "url": "https://steamdeckhq.com/news/ppsspp-2-0-releases-with-full-xmb-support",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "PPSSPP 2.0 Releases With Full XMB Support And Tons of New Playable Games",
+  "headline": "PPSSPP 2.0 Releases With Full XMB Support And Tons of New Playable Games",
+  "rewritten": false,
+  "description": "The PPSSPP emulator is finally at version 2.0 with new playable games, XMB support, and much more.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.268895,
+  "first_seen": "2026-12-10T18:08:37Z",
+  "last_updated": "2026-12-10T18:08:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "72c19dad9bd7fbf357072797c3959c7d396d58be",
+  "article_ids": [
+   "72c19dad9bd7fbf357072797c3959c7d396d58be"
+  ],
+  "lead_article_id": "72c19dad9bd7fbf357072797c3959c7d396d58be",
+  "url": "https://steamdeckhq.com/news/sonic-06-playable-on-steam-deck",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "The Sonic 06 Unofficial PC Port Works Well on the Steam Deck, but Game Issues Persist",
+  "headline": "The Sonic 06 Unofficial PC Port Works Well on the Steam Deck, but Game Issues Persist",
+  "rewritten": false,
+  "description": "The infamous Sonic The Hedgehog (2006) can now be played natively on the Steam Deck thanks to a recompilation of the Xbox 360 game.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.240772,
+  "first_seen": "2026-12-10T16:52:07Z",
+  "last_updated": "2026-12-10T16:52:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "048ead10568fdba2fb0d5b6987fabf8f9077f4dd",
+  "article_ids": [
+   "048ead10568fdba2fb0d5b6987fabf8f9077f4dd"
+  ],
+  "lead_article_id": "048ead10568fdba2fb0d5b6987fabf8f9077f4dd",
+  "url": "https://retrododo.com/quzucritters-handheld-lets-you-collect-battle-creatures-by-scanning-qr-codes",
+  "source_name": "Retro Dodo",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes",
+  "headline": "QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes",
+  "rewritten": false,
+  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK ! Remember Scannerz and the Barcode Battler?",
+  "outlets": [
+   "Retro Dodo"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.23988,
+  "first_seen": "2026-12-10T15:36:35Z",
+  "last_updated": "2026-12-10T15:36:35Z",
   "pulse": [
    0,
    0,
@@ -92,7 +842,7 @@
    "linux",
    "emulation"
   ],
-  "score": 1.002762,
+  "score": 0.236369,
   "first_seen": "2026-12-09T17:33:54Z",
   "last_updated": "2026-12-10T12:00:00Z",
   "pulse": [
@@ -128,177 +878,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.944124,
+  "score": 0.222547,
   "first_seen": "2026-12-10T04:14:26Z",
   "last_updated": "2026-12-10T07:53:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "048ead10568fdba2fb0d5b6987fabf8f9077f4dd",
-  "article_ids": [
-   "048ead10568fdba2fb0d5b6987fabf8f9077f4dd"
-  ],
-  "lead_article_id": "048ead10568fdba2fb0d5b6987fabf8f9077f4dd",
-  "url": "https://retrododo.com/quzucritters-handheld-lets-you-collect-battle-creatures-by-scanning-qr-codes",
-  "source_name": "Retro Dodo",
-  "first_reported_by": "Retro Dodo",
-  "original_headline": "QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes",
-  "headline": "QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes",
-  "rewritten": false,
-  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK ! Remember Scannerz and the Barcode Battler?",
-  "outlets": [
-   "Retro Dodo"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.926397,
-  "first_seen": "2026-12-10T15:36:35Z",
-  "last_updated": "2026-12-10T15:36:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5541f8c9b3e5733bc08351e0c269b24db743e9a2",
-  "article_ids": [
-   "5541f8c9b3e5733bc08351e0c269b24db743e9a2"
-  ],
-  "lead_article_id": "5541f8c9b3e5733bc08351e0c269b24db743e9a2",
-  "url": "https://steamdeckhq.com/news/bioshock-games-get-steam-deck-improvements",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "The BioShock Games Get Steam Deck Improvements With Legacy Update",
-  "headline": "The BioShock Games Get Steam Deck Improvements With Legacy Update",
-  "rewritten": false,
-  "description": "The BioShock games just got a new Legacy update that includes specific fixes for the Steam Deck, earning all of the games their own Verified badges.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.906488,
-  "first_seen": "2026-12-10T18:30:20Z",
-  "last_updated": "2026-12-10T18:30:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "61905658f00ba354ac186308bdf44aeda26de6ac",
-  "article_ids": [
-   "61905658f00ba354ac186308bdf44aeda26de6ac"
-  ],
-  "lead_article_id": "61905658f00ba354ac186308bdf44aeda26de6ac",
-  "url": "https://steamdeckhq.com/news/ppsspp-2-0-releases-with-full-xmb-support",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "PPSSPP 2.0 Releases With Full XMB Support And Tons of New Playable Games",
-  "headline": "PPSSPP 2.0 Releases With Full XMB Support And Tons of New Playable Games",
-  "rewritten": false,
-  "description": "The PPSSPP emulator is finally at version 2.0 with new playable games, XMB support, and much more.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.897061,
-  "first_seen": "2026-12-10T18:08:37Z",
-  "last_updated": "2026-12-10T18:08:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "202e5e0517894743699537eb4de8407aae36d590",
-  "article_ids": [
-   "202e5e0517894743699537eb4de8407aae36d590"
-  ],
-  "lead_article_id": "202e5e0517894743699537eb4de8407aae36d590",
-  "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-  "headline": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-  "rewritten": false,
-  "description": "A developer created a social media app for the teeny console.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.875774,
-  "first_seen": "2026-12-10T21:23:25Z",
-  "last_updated": "2026-12-10T21:23:25Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "72c19dad9bd7fbf357072797c3959c7d396d58be",
-  "article_ids": [
-   "72c19dad9bd7fbf357072797c3959c7d396d58be"
-  ],
-  "lead_article_id": "72c19dad9bd7fbf357072797c3959c7d396d58be",
-  "url": "https://steamdeckhq.com/news/sonic-06-playable-on-steam-deck",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "The Sonic 06 Unofficial PC Port Works Well on the Steam Deck, but Game Issues Persist",
-  "headline": "The Sonic 06 Unofficial PC Port Works Well on the Steam Deck, but Game Issues Persist",
-  "rewritten": false,
-  "description": "The infamous Sonic The Hedgehog (2006) can now be played natively on the Steam Deck thanks to a recompilation of the Xbox 360 game.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.864629,
-  "first_seen": "2026-12-10T16:52:07Z",
-  "last_updated": "2026-12-10T16:52:07Z",
   "pulse": [
    0,
    0,
@@ -328,7 +910,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.811622,
+  "score": 0.199149,
   "first_seen": "2026-12-10T14:40:41Z",
   "last_updated": "2026-12-10T14:40:41Z",
   "pulse": [
@@ -360,41 +942,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.757772,
+  "score": 0.17862,
   "first_seen": "2026-12-10T12:12:23Z",
   "last_updated": "2026-12-10T12:12:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "094358c450bf7b65d0ba29d22975e29b1bb77a51",
-  "article_ids": [
-   "094358c450bf7b65d0ba29d22975e29b1bb77a51"
-  ],
-  "lead_article_id": "094358c450bf7b65d0ba29d22975e29b1bb77a51",
-  "url": "https://retrododo.com/the-simpsons-hit-run-remake-is-reportedly-being-announced-today-after-cancellation-rumours",
-  "source_name": "Retro Dodo",
-  "first_reported_by": "Retro Dodo",
-  "original_headline": "The Simpsons Hit & Run Remake Is Reportedly Being Announced Today After Cancellation Rumours",
-  "headline": "The Simpsons Hit & Run Remake Is Reportedly Being Announced Today After Cancellation Rumours",
-  "rewritten": false,
-  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK ! What is going on with this game?",
-  "outlets": [
-   "Retro Dodo"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.716482,
-  "first_seen": "2026-12-10T11:33:35Z",
-  "last_updated": "2026-12-10T11:33:35Z",
   "pulse": [
    0,
    0,
@@ -428,9 +978,43 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.682708,
+  "score": 0.160926,
   "first_seen": "2026-12-10T03:50:24Z",
   "last_updated": "2026-12-10T03:50:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0318028756449279c2cb038f1733eb637cb812d2",
+  "article_ids": [
+   "0318028756449279c2cb038f1733eb637cb812d2"
+  ],
+  "lead_article_id": "0318028756449279c2cb038f1733eb637cb812d2",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XN1A2UndnMTU5OUQtOWhwbUNMLUtiRW9UdUFpd25wM2Mza2xRMXJxYVJOSDN0TnlMb253YkQ0SFVONDJORW5kQjZkTHFPZHdiNE82SktuRjBFVnNoMUpsR19XaElXRE9MQnJ1VEExeUZMRE9Qb2lJV3NB",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "Nintendo Switch emulator takedown removes 401 GitHub repos",
+  "headline": "Nintendo Switch emulator takedown removes 401 GitHub repos",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.143983,
+  "first_seen": "2026-12-10T12:53:09Z",
+  "last_updated": "2026-12-10T12:53:09Z",
   "pulse": [
    0,
    0,
@@ -462,7 +1046,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.556905,
+  "score": 0.131272,
   "first_seen": "2026-12-10T11:49:09Z",
   "last_updated": "2026-12-10T11:49:09Z",
   "pulse": [
@@ -494,7 +1078,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.484069,
+  "score": 0.114104,
   "first_seen": "2026-12-10T08:15:00Z",
   "last_updated": "2026-12-10T08:15:00Z",
   "pulse": [
@@ -529,7 +1113,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.434456,
+  "score": 0.102409,
   "first_seen": "2026-12-10T04:21:30Z",
   "last_updated": "2026-12-10T04:50:59Z",
   "pulse": [
@@ -563,7 +1147,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.400347,
+  "score": 0.094369,
   "first_seen": "2026-12-10T08:00:35Z",
   "last_updated": "2026-12-10T08:00:35Z",
   "pulse": [
@@ -597,7 +1181,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.393763,
+  "score": 0.092817,
   "first_seen": "2026-12-10T07:49:06Z",
   "last_updated": "2026-12-10T07:49:06Z",
   "pulse": [
@@ -630,7 +1214,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.380681,
+  "score": 0.089733,
   "first_seen": "2026-12-09T09:29:00Z",
   "last_updated": "2026-12-10T13:38:59Z",
   "pulse": [
@@ -664,7 +1248,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.2173,
+  "score": 0.051222,
   "first_seen": "2026-12-09T23:00:21Z",
   "last_updated": "2026-12-09T23:00:21Z",
   "pulse": [
@@ -696,7 +1280,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.19691,
+  "score": 0.046415,
   "first_seen": "2026-12-09T23:49:12Z",
   "last_updated": "2026-12-09T23:49:12Z",
   "pulse": [
@@ -728,7 +1312,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.179497,
+  "score": 0.042311,
   "first_seen": "2026-12-04T12:06:06Z",
   "last_updated": "2026-12-09T20:48:00Z",
   "pulse": [
@@ -760,7 +1344,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.14914,
+  "score": 0.035155,
   "first_seen": "2026-12-06T22:05:37Z",
   "last_updated": "2026-12-09T16:20:44Z",
   "pulse": [
@@ -794,7 +1378,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.138594,
+  "score": 0.032669,
   "first_seen": "2026-12-09T16:35:57Z",
   "last_updated": "2026-12-09T16:35:57Z",
   "pulse": [
@@ -836,7 +1420,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.134691,
+  "score": 0.03178,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-10T14:00:00Z",
   "pulse": [
@@ -868,7 +1452,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.121712,
+  "score": 0.02869,
   "first_seen": "2026-12-09T14:00:00Z",
   "last_updated": "2026-12-09T14:00:00Z",
   "pulse": [
@@ -902,7 +1486,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.09706,
+  "score": 0.022879,
   "first_seen": "2026-12-09T13:42:14Z",
   "last_updated": "2026-12-09T13:42:14Z",
   "pulse": [
@@ -936,7 +1520,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.092367,
+  "score": 0.021773,
   "first_seen": "2026-12-09T13:07:55Z",
   "last_updated": "2026-12-09T13:07:55Z",
   "pulse": [
@@ -968,7 +1552,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.081003,
+  "score": 0.019094,
   "first_seen": "2026-12-09T11:37:00Z",
   "last_updated": "2026-12-09T11:37:00Z",
   "pulse": [
@@ -1000,7 +1584,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.080188,
+  "score": 0.018902,
   "first_seen": "2026-12-09T11:30:00Z",
   "last_updated": "2026-12-09T11:30:00Z",
   "pulse": [
@@ -1034,7 +1618,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.064837,
+  "score": 0.015283,
   "first_seen": "2026-12-09T07:49:53Z",
   "last_updated": "2026-12-09T07:49:53Z",
   "pulse": [
@@ -1069,7 +1653,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.062871,
+  "score": 0.01482,
   "first_seen": "2026-12-05T19:01:21Z",
   "last_updated": "2026-12-09T11:16:03Z",
   "pulse": [
@@ -1105,9 +1689,43 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.031642,
+  "score": 0.007458,
   "first_seen": "2026-12-08T16:40:11Z",
   "last_updated": "2026-12-08T17:06:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ec3859a78f4721d8474d9d5503e6a3e67cbeab3c",
+  "article_ids": [
+   "ec3859a78f4721d8474d9d5503e6a3e67cbeab3c",
+   "b91727a02daac2bae335ad4e44ca79a25775a1a1"
+  ],
+  "lead_article_id": "ec3859a78f4721d8474d9d5503e6a3e67cbeab3c",
+  "url": "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "DXVK 3.2.1 brings improvements for Dawn of War 4, DayZ, Warhammer 40k: Darktide and more",
+  "headline": "DXVK 3.2.1 brings improvements for Dawn of War 4, DayZ, Warhammer 40k: Darktide and more",
+  "rewritten": false,
+  "description": "DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve's Proton uses, and the 3.2.1 release is out now. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.006261,
+  "first_seen": "2026-12-04T15:26:45Z",
+  "last_updated": "2026-12-08T14:07:27Z",
   "pulse": [
    0,
    0,
@@ -1137,78 +1755,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024932,
+  "score": 0.005877,
   "first_seen": "2026-12-08T22:01:00Z",
   "last_updated": "2026-12-08T22:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "18346ca964499eb0177b829512c0023011dbd1ef",
-  "article_ids": [
-   "18346ca964499eb0177b829512c0023011dbd1ef",
-   "5cec549f12077ca4e76cebc5c4f3dd1a90740d5a"
-  ],
-  "lead_article_id": "5cec549f12077ca4e76cebc5c4f3dd1a90740d5a",
-  "url": "https://retrohandhelds.gg/retroachievements-now-available-for-recomps-and-decomps",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "RetroAchievements Now Available for Recomps and Decomps",
-  "headline": "RetroAchievements Now Available for Recomps and Decomps",
-  "rewritten": false,
-  "description": "RetroAchievements announced that they would be supporting recomp and decomp projects, with developers using existing achievement sets for the games.",
-  "outlets": [
-   "Retro Handhelds",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.022786,
-  "first_seen": "2026-12-07T15:32:42Z",
-  "last_updated": "2026-12-08T14:36:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9dad1e39881fb4b2529c21b6d80abf14bf97389a",
-  "article_ids": [
-   "9dad1e39881fb4b2529c21b6d80abf14bf97389a",
-   "ec3859a78f4721d8474d9d5503e6a3e67cbeab3c",
-   "b91727a02daac2bae335ad4e44ca79a25775a1a1"
-  ],
-  "lead_article_id": "9dad1e39881fb4b2529c21b6d80abf14bf97389a",
-  "url": "https://www.gamingonlinux.com/2026/12/d7vk-v2-5-brings-more-improvements-for-classic-direct3d-games-on-linux",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "D7VK v2.5 brings more improvements for classic Direct3D games on Linux",
-  "headline": "D7VK v2.5 brings more improvements for classic Direct3D games on Linux",
-  "rewritten": false,
-  "description": "D7VK for Direct3D 7, 6, 5 and 3 on Linux with Wine / Proton continues getting even better to improve retro gaming. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.018488,
-  "first_seen": "2026-12-04T15:26:45Z",
-  "last_updated": "2026-12-08T14:07:27Z",
   "pulse": [
    0,
    0,
@@ -1240,7 +1789,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.018393,
+  "score": 0.004336,
   "first_seen": "2026-12-08T18:30:22Z",
   "last_updated": "2026-12-08T18:30:22Z",
   "pulse": [
@@ -1274,7 +1823,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.016583,
+  "score": 0.003909,
   "first_seen": "2026-12-08T17:18:38Z",
   "last_updated": "2026-12-08T17:18:38Z",
   "pulse": [
@@ -1289,33 +1838,62 @@
   ]
  },
  {
-  "id": "3cc868bb792f2786b4a3104c89a4508180297fd1",
+  "id": "5cec549f12077ca4e76cebc5c4f3dd1a90740d5a",
   "article_ids": [
-   "3cc868bb792f2786b4a3104c89a4508180297fd1",
-   "53e35171f5863260e879cdd2bb302a83403e7033",
-   "5f034b20acc60749537efab19eb0c61a44000d5f",
+   "5cec549f12077ca4e76cebc5c4f3dd1a90740d5a"
+  ],
+  "lead_article_id": "5cec549f12077ca4e76cebc5c4f3dd1a90740d5a",
+  "url": "https://retrohandhelds.gg/retroachievements-now-available-for-recomps-and-decomps",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "RetroAchievements Now Available for Recomps and Decomps",
+  "headline": "RetroAchievements Now Available for Recomps and Decomps",
+  "rewritten": false,
+  "description": "RetroAchievements announced that they would be supporting recomp and decomp projects, with developers using existing achievement sets for the games.",
+  "outlets": [
+   "Retro Handhelds"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.003782,
+  "first_seen": "2026-12-07T15:32:42Z",
+  "last_updated": "2026-12-08T14:36:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "05100b0c9a629416cb927d7e3014de8c28cf4572",
+  "article_ids": [
    "05100b0c9a629416cb927d7e3014de8c28cf4572",
    "11424f15394214810f6cc13bdf4355c1a236c398",
    "05fc77c1f7a4e7aeb51a3a3c1ca0bd286a8ad513"
   ],
-  "lead_article_id": "53e35171f5863260e879cdd2bb302a83403e7033",
-  "url": "https://www.windowscentral.com/gaming/xbox/xbox-360-games-running-on-android-handhelds-emulation",
-  "source_name": "Windows Central",
+  "lead_article_id": "05100b0c9a629416cb927d7e3014de8c28cf4572",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDR2TFpDekl4eEMxOVp5dFJPT3dlWnA4dDFLZ0tpYWRSMGtQY3h0WUh5cDMwVE5oZ1E5S3ptVHdDRVNheFhBVnZfX2tQeGo2VmhCMXRiQ1VlaXM1RUlEU1pVd3ZQVGpwaXNoTmxBVVBsNHVWTWhvRUxzZ3JoaUZROEhNUzVtQUtSNFZORnN4T0x0Q1ZPSlZyMHkxNGpjQU9aMll1VWVxdEdLMjg",
+  "source_name": "Google News (emulation)",
   "first_reported_by": "Google News (emulation)",
-  "original_headline": "Xbox 360 emulation on Android now runs GTA V, Forza Horizon, and more",
-  "headline": "Xbox 360 emulation on Android now runs GTA V, Forza Horizon, and more",
+  "original_headline": "Xendroid+ 0.4.0 Improves Android Xbox 360 Emulation on Android Phones and Handhelds",
+  "headline": "Xendroid+ 0.4.0 Improves Android Xbox 360 Emulation on Android Phones and Handhelds",
   "rewritten": false,
-  "description": "Modern Android handhelds can now run a growing list of Xbox 360 games, including GTA V, Gears of War, and Forza Horizon.",
+  "description": "",
   "outlets": [
-   "Windows Central",
    "Google News (emulation)"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
    "emulation",
+   "chips",
    "android"
   ],
-  "score": 0.015077,
+  "score": 0.003695,
   "first_seen": "2026-12-07T07:43:57Z",
   "last_updated": "2026-12-08T20:42:07Z",
   "pulse": [
@@ -1349,7 +1927,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.014698,
+  "score": 0.003464,
   "first_seen": "2026-12-08T17:52:08Z",
   "last_updated": "2026-12-08T17:52:08Z",
   "pulse": [
@@ -1383,7 +1961,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.012084,
+  "score": 0.002848,
   "first_seen": "2026-12-08T12:26:29Z",
   "last_updated": "2026-12-08T12:26:29Z",
   "pulse": [
@@ -1417,7 +1995,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.011142,
+  "score": 0.002626,
   "first_seen": "2026-12-08T12:43:14Z",
   "last_updated": "2026-12-08T12:43:14Z",
   "pulse": [
@@ -1449,7 +2027,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009654,
+  "score": 0.002276,
   "first_seen": "2026-12-08T11:04:00Z",
   "last_updated": "2026-12-08T11:04:00Z",
   "pulse": [
@@ -1481,7 +2059,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008943,
+  "score": 0.002108,
   "first_seen": "2026-12-08T10:11:00Z",
   "last_updated": "2026-12-08T10:11:00Z",
   "pulse": [
@@ -1515,7 +2093,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008871,
+  "score": 0.002091,
   "first_seen": "2026-12-06T19:16:56Z",
   "last_updated": "2026-12-08T12:02:32Z",
   "pulse": [
@@ -1549,7 +2127,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.007542,
+  "score": 0.001778,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-08T08:13:00Z",
   "pulse": [
@@ -1585,7 +2163,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.006263,
+  "score": 0.001476,
   "first_seen": "2026-12-07T23:00:22Z",
   "last_updated": "2026-12-07T23:00:22Z",
   "pulse": [
@@ -1617,45 +2195,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004806,
+  "score": 0.001133,
   "first_seen": "2026-12-08T03:01:00Z",
   "last_updated": "2026-12-08T03:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "af1627a036cb84840b60423b27ec67fd4a54760b",
-  "article_ids": [
-   "af1627a036cb84840b60423b27ec67fd4a54760b",
-   "9cdb0244912cfa40701f4dedd82672b8310b2bc2"
-  ],
-  "lead_article_id": "af1627a036cb84840b60423b27ec67fd4a54760b",
-  "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-ea-are-exploring-bringing-javelin-anticheat-support-to-steamos",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "Electronic Arts (EA) are exploring bringing Javelin Anticheat support to SteamOS",
-  "headline": "Electronic Arts (EA) are exploring bringing Javelin Anticheat support to SteamOS",
-  "rewritten": false,
-  "description": "In a newer job listing, Electronic Arts (EA) are on the hunt for a Senior Manager for Anti-Cheat Engineering which includes work for SteamOS Linux. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.003748,
-  "first_seen": "2026-12-04T18:28:13Z",
-  "last_updated": "2026-12-07T16:52:44Z",
   "pulse": [
    0,
    0,
@@ -1685,654 +2227,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003654,
+  "score": 0.000861,
   "first_seen": "2026-12-07T23:51:17Z",
   "last_updated": "2026-12-07T23:51:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e319a6a90e14e83ab347c4ae9a1be5d41744f369",
-  "article_ids": [
-   "e319a6a90e14e83ab347c4ae9a1be5d41744f369"
-  ],
-  "lead_article_id": "e319a6a90e14e83ab347c4ae9a1be5d41744f369",
-  "url": "https://retrohandhelds.gg/wave-launcher-1-1-0-arrives-bringing-a-new-look-and-plenty-of-new-features",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "Wave Launcher 1.1.0 Arrives Bringing a New Look and Plenty of New Features",
-  "headline": "Wave Launcher 1.1.0 Arrives Bringing a New Look and Plenty of New Features",
-  "rewritten": false,
-  "description": "Wave launcher is a fairly new kid on the block when it comes to the frontend scene. But it’s been a really solid option since its initial release back in August.",
-  "outlets": [
-   "Retro Handhelds"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.002756,
-  "first_seen": "2026-12-07T18:17:02Z",
-  "last_updated": "2026-12-07T18:17:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "026254779c2c0e56a91f49fd5ebfe50e7d034d60",
-  "article_ids": [
-   "026254779c2c0e56a91f49fd5ebfe50e7d034d60",
-   "a60aa6d79cad395cebb9df6569742c9471a1f110"
-  ],
-  "lead_article_id": "a60aa6d79cad395cebb9df6569742c9471a1f110",
-  "url": "https://www.notebookcheck.net/Retroid-Pocket-Duo-gets-official-upgrade-kit-with-smaller-sticks.1470690.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Duo gets official upgrade kit with smaller sticks",
-  "headline": "Retroid Pocket Duo gets official upgrade kit with smaller sticks",
-  "rewritten": false,
-  "description": "With two 120 Hz AMOLED displays, the Retroid Pocket Duo is one of the most exciting dual-display handhelds of the year.",
-  "outlets": [
-   "Notebookcheck",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "android"
-  ],
-  "score": 0.002513,
-  "first_seen": "2026-12-04T13:48:22Z",
-  "last_updated": "2026-12-07T12:28:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ef25a213a60137dba05d52dd202077b50e8dae7b",
-  "article_ids": [
-   "ef25a213a60137dba05d52dd202077b50e8dae7b",
-   "5481f3dc1e8641d0e7f11863ddca06fc030cf993"
-  ],
-  "lead_article_id": "5481f3dc1e8641d0e7f11863ddca06fc030cf993",
-  "url": "https://www.androidauthority.com/armsx1-big-update-december-2026-3743457",
-  "source_name": "Android Authority",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "ARMSX1, a fast-improving PS1 emulator from ARMSX2 team, gets big overhaul",
-  "headline": "ARMSX1, a fast-improving PS1 emulator from ARMSX2 team, gets big overhaul",
-  "rewritten": false,
-  "description": "ARMSX1 is a feature-rich PS1 emulator on Android, and it just got a new engine, Big Picture mode, and more.",
-  "outlets": [
-   "Android Authority",
-   "Google News (emulation)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.002492,
-  "first_seen": "2026-12-07T12:22:00Z",
-  "last_updated": "2026-12-07T12:22:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7a0911d2bfbe4c62666d56a5dee6992489a54173",
-  "article_ids": [
-   "7a0911d2bfbe4c62666d56a5dee6992489a54173",
-   "f50cb3ae10252df8c73cd170da606074585e998c"
-  ],
-  "lead_article_id": "f50cb3ae10252df8c73cd170da606074585e998c",
-  "url": "https://www.notebookcheck.net/Anbernic-RG-DDS-can-even-run-Switch-games-in-tests-but-has-downsides.1470673.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG DDS can even run Switch games in tests, but has downsides",
-  "headline": "Anbernic RG DDS can even run Switch games in tests, but has downsides",
-  "rewritten": false,
-  "description": "With the Anbernic RG DDS, the AYN Thor and the Retroid Pocket Duo face a serious competitor. Early reviews reveal the strengths and weaknesses of the dual-display handheld, which is powerful enough to run even Nintendo…",
-  "outlets": [
-   "Notebookcheck",
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.002226,
-  "first_seen": "2026-12-03T12:05:00Z",
-  "last_updated": "2026-12-07T11:04:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "349f30474dbad4680c95100c96a8b32ceaa82f57",
-  "article_ids": [
-   "349f30474dbad4680c95100c96a8b32ceaa82f57"
-  ],
-  "lead_article_id": "349f30474dbad4680c95100c96a8b32ceaa82f57",
-  "url": "https://retrododo.com/snesmaker-is-a-new-program-that-lets-you-create-your-own-snes-projects-from-scratch",
-  "source_name": "Retro Dodo",
-  "first_reported_by": "Retro Dodo",
-  "original_headline": "SNESMaker Is A New Program That Lets You Create Your Own SNES Projects From Scratch",
-  "headline": "SNESMaker Is A New Program That Lets You Create Your Own SNES Projects From Scratch",
-  "rewritten": false,
-  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK ! I have no artistic knowledge, but I love using Mario Paint.",
-  "outlets": [
-   "Retro Dodo"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.002111,
-  "first_seen": "2026-12-07T16:18:09Z",
-  "last_updated": "2026-12-07T16:18:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f4a033d6ea7391c5e0ee305918ad4ee4124ca69f",
-  "article_ids": [
-   "f4a033d6ea7391c5e0ee305918ad4ee4124ca69f"
-  ],
-  "lead_article_id": "f4a033d6ea7391c5e0ee305918ad4ee4124ca69f",
-  "url": "https://retrohandhelds.gg/epomaker-galaxy75-review",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "Epomaker Galaxy75 Review: Out of This World",
-  "headline": "Epomaker Galaxy75 Review: Out of This World",
-  "rewritten": false,
-  "description": "Epomaker is back again, this time with a full aluminum keyboard that's out of this world. At $109, is the Epomaker Galaxy75 worth the trek? Or is there something better?",
-  "outlets": [
-   "Retro Handhelds"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "reviews"
-  ],
-  "score": 0.001902,
-  "first_seen": "2026-12-07T14:00:00Z",
-  "last_updated": "2026-12-07T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4cbdd181b0023d785c11e32ee620821c4f988588",
-  "article_ids": [
-   "4cbdd181b0023d785c11e32ee620821c4f988588",
-   "e7ee34ed776d8ef45ba8715a28c15098cd3d4a8a"
-  ],
-  "lead_article_id": "4cbdd181b0023d785c11e32ee620821c4f988588",
-  "url": "https://www.notebookcheck.net/Unofficial-GTA-6-PC-port-runs-on-Lenovo-s-Legion-Go-S-handheld.1470144.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Unofficial GTA 6 PC port runs on Lenovo’s Legion Go S handheld",
-  "headline": "Unofficial GTA 6 PC port runs on Lenovo’s Legion Go S handheld",
-  "rewritten": false,
-  "description": "An unofficial PC port of GTA 6 has run on a Lenovo Legion Go S fitted with an AMD Ryzen Z1 Extreme chip, 32GB of memory, and SteamOS. The handheld averaged about 17fps in busy outdoor areas and 22fps in quieter ones.",
-  "outlets": [
-   "Notebookcheck",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.001627,
-  "first_seen": "2026-12-07T05:55:00Z",
-  "last_updated": "2026-12-07T06:38:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "83530511e3536b26a6738153a45919123269a74b",
-  "article_ids": [
-   "83530511e3536b26a6738153a45919123269a74b"
-  ],
-  "lead_article_id": "83530511e3536b26a6738153a45919123269a74b",
-  "url": "https://www.xda-developers.com/heroic-put-my-free-epic-and-gog-games-on-my-steam-deck",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "Heroic put my free Epic and GOG games on my Steam Deck, and I'd forgotten I owned half of them",
-  "headline": "Heroic put my free Epic and GOG games on my Steam Deck, and I'd forgotten I owned half of them",
-  "rewritten": false,
-  "description": "Free is free but I'd been neglecting to play them",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.001557,
-  "first_seen": "2026-12-07T14:00:22Z",
-  "last_updated": "2026-12-07T14:00:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4cf8c44c4a1853622ca2288984c85d71ae3affda",
-  "article_ids": [
-   "4cf8c44c4a1853622ca2288984c85d71ae3affda"
-  ],
-  "lead_article_id": "4cf8c44c4a1853622ca2288984c85d71ae3affda",
-  "url": "https://steamdeckhq.com/news/steam-deck-verified-highlights-11-30-26-12-6-26",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "Steam Deck Verified/Playable Highlights 11/30/26 – 12/6/26",
-  "headline": "Steam Deck Verified/Playable Highlights 11/30/26 – 12/6/26",
-  "rewritten": false,
-  "description": "There are some great new Steam Deck Verified and Playable games this week, including Valor Mortis and Minecraft Dungeons 2.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.001509,
-  "first_seen": "2026-12-03T12:06:17Z",
-  "last_updated": "2026-12-07T13:38:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0e5f2cd64287631c0fcf7983fac8a228c4b72e3c",
-  "article_ids": [
-   "0e5f2cd64287631c0fcf7983fac8a228c4b72e3c"
-  ],
-  "lead_article_id": "0e5f2cd64287631c0fcf7983fac8a228c4b72e3c",
-  "url": "https://boilingsteam.com/ps5-emulation-just-got-real-the-inside-story-of-kyty-ps5/index.html",
-  "source_name": "Boiling Steam",
-  "first_reported_by": "Boiling Steam",
-  "original_headline": "PS5 Emulation Just Got Real with Kyty PS5",
-  "headline": "PS5 Emulation Just Got Real with Kyty PS5",
-  "rewritten": false,
-  "description": "A 6 months old FOSS project, KytyPS5, is booting real Playstation 5 games on PC far faster than anyone could predict.",
-  "outlets": [
-   "Boiling Steam"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.001368,
-  "first_seen": "2026-12-07T13:52:34Z",
-  "last_updated": "2026-12-07T13:52:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3108de63b1b8c3d8441ef859115d3be11ec4fdc8",
-  "article_ids": [
-   "3108de63b1b8c3d8441ef859115d3be11ec4fdc8"
-  ],
-  "lead_article_id": "3108de63b1b8c3d8441ef859115d3be11ec4fdc8",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGw4emZ5cmVMVkxJRy03LXRvLUFFRUh2THNYbnN1MzdSM0k4Q2pCM3g4NGhnNnd2VVQtc0FncndPTXlyZzNRM3BrN3V1ZUt6cy1VYkVVUDRZdUp2QU5TdUdJdGJtN1dlb3VRRFRGWTRNWmE1eWtkVUs3TEw4MzZZanVWUnl4OG9WQ1JPVzVVSUhKaW5XWVVCUk5KU2FXZklWQm1j",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "All Nintendo Switch Games on Android, Without a Traditional Emulator",
-  "headline": "All Nintendo Switch Games on Android, Without a Traditional Emulator",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.00118,
-  "first_seen": "2026-12-07T12:45:34Z",
-  "last_updated": "2026-12-07T12:45:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "81979721f503314046e057fb130c38dbeb306efb",
-  "article_ids": [
-   "81979721f503314046e057fb130c38dbeb306efb"
-  ],
-  "lead_article_id": "81979721f503314046e057fb130c38dbeb306efb",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XZzlzZjFUV0VxYlB6MlNLZFVWTnVCZENlM0p5TEc3dlNPckR0N0h0TVF1QTl6RkFVbWNycTBhQVlxdGYtb3hFWVotQVhfZ1o3LUFFNTNFamVZdUEwMUpuZ0laSUdncTdaVmZManIyWE9EUEhNc2JwZjdR",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "PS2 emulation now works on Apple TV 4K",
-  "headline": "PS2 emulation now works on Apple TV 4K",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.001074,
-  "first_seen": "2026-12-04T02:06:36Z",
-  "last_updated": "2026-12-07T11:40:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8c07e94655ce98e5c5b9f54a53575241cec3f74f",
-  "article_ids": [
-   "8c07e94655ce98e5c5b9f54a53575241cec3f74f"
-  ],
-  "lead_article_id": "8c07e94655ce98e5c5b9f54a53575241cec3f74f",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZZWxwSEkyU3JxaEh4VnBZeTgxcXRYNlZSYzVKRGxMdXNvTWpaNlhaVnotQlJvRjhUVTcxVGc4c1VtTU1yMzRnVVc4dlh5ZlNKTVJEekhWRDJKM1FQMExWNWpvUTlIS29QcVh1SEZWUEVqLUJPYTN4S3Jtam4",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG DDS Handheld Set to Ship December 8",
-  "headline": "Anbernic RG DDS Handheld Set to Ship December 8",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.001052,
-  "first_seen": "2026-12-07T11:26:00Z",
-  "last_updated": "2026-12-07T11:26:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "50bd7832ae4e6629309ada44eef6c343126520d8",
-  "article_ids": [
-   "50bd7832ae4e6629309ada44eef6c343126520d8"
-  ],
-  "lead_article_id": "50bd7832ae4e6629309ada44eef6c343126520d8",
-  "url": "https://www.gamingonlinux.com/2026/12/protonplus-v0-6-10-adds-easy-steam-launch-options-searching",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "ProtonPlus v0.6.10 adds easy Steam launch options searching",
-  "headline": "ProtonPlus v0.6.10 adds easy Steam launch options searching",
-  "rewritten": false,
-  "description": "ProtonPlus, the excellent tool to manage various different versions of Proton across multiple launchers has a really nice new upgrade. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001039,
-  "first_seen": "2026-12-07T08:07:15Z",
-  "last_updated": "2026-12-07T08:07:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0b4d4606d7fe6d76de0dab0b792cc30841b3f7da",
-  "article_ids": [
-   "0b4d4606d7fe6d76de0dab0b792cc30841b3f7da"
-  ],
-  "lead_article_id": "0b4d4606d7fe6d76de0dab0b792cc30841b3f7da",
-  "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-17-brings-plenty-more-wayland-fixes",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "GE-Proton 11-17 brings plenty more Wayland fixes",
-  "headline": "GE-Proton 11-17 brings plenty more Wayland fixes",
-  "rewritten": false,
-  "description": "GE-Proton 11-17 has released with the usual assorted improvements for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00103,
-  "first_seen": "2026-12-05T08:55:47Z",
-  "last_updated": "2026-12-07T08:01:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "da107e8743147c26b86b3d90d43c3345295bdfb5",
-  "article_ids": [
-   "da107e8743147c26b86b3d90d43c3345295bdfb5"
-  ],
-  "lead_article_id": "da107e8743147c26b86b3d90d43c3345295bdfb5",
-  "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
-  "source_name": "Hackaday",
-  "first_reported_by": "Hackaday",
-  "original_headline": "Tabletop Arcade Flips For Vertical Shooters",
-  "headline": "Tabletop Arcade Flips For Vertical Shooters",
-  "rewritten": false,
-  "description": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …",
-  "outlets": [
-   "Hackaday"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00101,
-  "first_seen": "2026-12-07T09:00:38Z",
-  "last_updated": "2026-12-07T09:00:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b0a6c69dff1a0eccc864f0867e13ae2de37872de",
-  "article_ids": [
-   "b0a6c69dff1a0eccc864f0867e13ae2de37872de"
-  ],
-  "lead_article_id": "b0a6c69dff1a0eccc864f0867e13ae2de37872de",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0tPLWpLbDFZaEJMZEdneG1Cckl2NU1GVUFHdWk0R25sOWdsdnJVMkotaU90eWh6S3RKZWctQ0hSZTJSQlZDWms0S3FkX195UUNQdDN3SngzSDMyU0Mtc0dpc01vaUZLN1NBSmlJVV9RSGlYYTU2aW12dXpiSGs3cXRVdGNULTY1OEJodFhmbGllV2RSenY3MmptaE5HYU41TV9ZVkJVU1RRWHQxQmdfbS05N3h5dkk",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG 47G1 gets its first real-world performance test in new video",
-  "headline": "Anbernic RG 47G1 gets its first real-world performance test in new video",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.000929,
-  "first_seen": "2026-12-05T18:44:29Z",
-  "last_updated": "2026-12-07T10:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "194dc190f6def3ee4e05b2eafcf9e559b2146036",
-  "article_ids": [
-   "194dc190f6def3ee4e05b2eafcf9e559b2146036"
-  ],
-  "lead_article_id": "194dc190f6def3ee4e05b2eafcf9e559b2146036",
-  "url": "https://boilingsteam.com/avermedia-gc515-steam-deck-accessory-review/index.html",
-  "source_name": "Boiling Steam",
-  "first_reported_by": "Boiling Steam",
-  "original_headline": "Recording Footage from the Steam Deck with the Avermedia GC515: Review",
-  "headline": "Recording Footage from the Steam Deck with the Avermedia GC515: Review",
-  "rewritten": false,
-  "description": "So we met with the Avermedia team at the Tokyo Games Show 2026 a few months back. They were demonstrating on their booth several video capture related devices (this is the meat of their business), and one of them caught…",
-  "outlets": [
-   "Boiling Steam"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck",
-   "reviews"
-  ],
-  "score": 0.000887,
-  "first_seen": "2026-12-07T08:52:26Z",
-  "last_updated": "2026-12-07T08:52:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4c744d27f4826c640e3d0b32cfaab4655e2e4d84",
-  "article_ids": [
-   "4c744d27f4826c640e3d0b32cfaab4655e2e4d84"
-  ],
-  "lead_article_id": "4c744d27f4826c640e3d0b32cfaab4655e2e4d84",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0FGU0VIS1lFSEdZWEpXeThZZ1pENnpfeFpub19DMmdPaVBoZVZvdmhxOVc3RUFQY2dRS0FvTVpuWGdGQmpqUnpzTG9neFV5ejRsSTNSWWpuclNQSG1pc2tmbmlBSUlMUURFS3RHcW9Bc3cyY1pOeEIwd0dqSXVBZ1A2Q0tic1ky",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "TypixNode Launches TypixDeck Pro Linux Handheld",
-  "headline": "TypixNode Launches TypixDeck Pro Linux Handheld",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.00072,
-  "first_seen": "2026-12-07T07:03:00Z",
-  "last_updated": "2026-12-07T07:03:00Z",
   "pulse": [
    0,
    0,
