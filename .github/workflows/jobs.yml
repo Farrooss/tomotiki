@@ -1,0 +1,165 @@
+name: jobs
+
+# tomotiki jobs (jobs/): reads every company's public job board, labels the jobs with plain rules,
+# builds a static site and deploys it to Cloudflare Workers at https://jobs.tomotiki.app/.
+# No AI, no editors. Settings: jobs/config/. How it works: jobs/README.md.
+#
+# Hourly cron; `tomojobs due` skips until update_every_hours (jobs/config/site.yml) has passed.
+# Mondays it also looks for new companies' job boards (`tomojobs discover`, config/candidates.yml).
+# Branches other than main collect and build too (the data isn't committed) and upload a preview.
+
+on:
+  schedule:
+    - cron: "22 * * * *"
+    - cron: "52 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      discover:
+        description: "Also look for new companies' job boards"
+        type: boolean
+        default: false
+  push:
+    branches: [main, "claude/*", "ccr-*"]
+    paths:
+      - "jobs/**"
+      - ".github/workflows/jobs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobs-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  jobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: jobs
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: uv sync --frozen
+
+      - name: Check config
+        run: uv run tomojobs check
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: What to do
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          DISCOVER_INPUT: ${{ inputs.discover }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          run=true
+          if [ "$EVENT" = "schedule" ] && [ "$SCHEDULE" != "52 3 * * 1" ] && ! uv run tomojobs due; then run=false; fi
+          discover=false
+          if [ "$SCHEDULE" = "52 3 * * 1" ] || [ "$DISCOVER_INPUT" = "true" ]; then discover=true; fi
+          # A change to the list of candidates looks for the new names right away.
+          if [ "$EVENT" = "push" ] && git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^jobs/config/candidates.yml$'; then discover=true; fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"; echo "discover=$discover" >> "$GITHUB_OUTPUT"
+          echo "run=$run discover=$discover branch=$BRANCH"
+
+      - name: Restore last collection
+        if: ${{ steps.plan.outputs.run == 'true' }}
+        uses: actions/cache@v6
+        with:
+          path: jobs/.cache
+          key: tomojobs-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            tomojobs-${{ github.ref_name }}-
+            tomojobs-main-
+
+      - name: Find new companies' job boards
+        if: ${{ steps.plan.outputs.run == 'true' && steps.plan.outputs.discover == 'true' }}
+        run: |
+          uv run tomojobs discover | tee "$RUNNER_TEMP/discover.txt"
+          { echo "## New job boards"; echo '```'; grep -E '^\s+\+|companies.yml now' "$RUNNER_TEMP/discover.txt" | tail -n 120; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Collect and build
+        if: ${{ steps.plan.outputs.run == 'true' }}
+        run: |
+          uv run tomojobs run | tee "$RUNNER_TEMP/collect.txt"
+          { echo "## Collect"; echo '```'; tail -n 150 "$RUNNER_TEMP/collect.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep a copy of the run for checking
+        if: ${{ steps.plan.outputs.run == 'true' }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: jobs-run
+          path: |
+            jobs/data/report.json
+            jobs/config/companies.yml
+            jobs/site/stats/index.html
+          retention-days: 7
+
+      - name: Commit data
+        if: ${{ steps.plan.outputs.run == 'true' && github.ref_name == 'main' }}
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f jobs/data/state.json jobs/data/report.json jobs/config/companies.yml
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "data(jobs): update [skip ci]"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            sleep $((i * 5))
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          done
+          echo "::error::Could not push the data commit"; exit 1
+
+      - name: Deploy to Cloudflare
+        if: ${{ steps.plan.outputs.run == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice title=jobs not deployed::No Cloudflare secrets: site built, deploy skipped."; exit 0
+          fi
+          if [ "$BRANCH" = "main" ]; then
+            npx --yes wrangler@4 deploy
+          else
+            alias=$(echo "$BRANCH" | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9-]/-/g; s/^[^a-z]*//' | cut -c1-40 | sed 's/-*$//')
+            npx --yes wrangler@4 versions upload --preview-alias "$alias" || echo "::warning::Preview upload failed (the worker may not exist yet before its first main deploy)."
+          fi
+
+      - name: Add jobs.tomotiki.com when that domain is ready
+        if: ${{ steps.plan.outputs.run == 'true' && github.ref_name == 'main' }}
+        continue-on-error: true
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          [ -z "$TOKEN" ] && exit 0
+          api=https://api.cloudflare.com/client/v4
+          zone=$(curl -s -H "Authorization: Bearer $TOKEN" "$api/zones?name=tomotiki.com")
+          id=$(echo "$zone" | jq -r '.result[0].id // empty'); status=$(echo "$zone" | jq -r '.result[0].status // empty')
+          if [ -z "$id" ]; then
+            msg="tomotiki.com isn't readable with this Cloudflare token (not in the account, or the token only covers tomotiki.app). jobs.tomotiki.app is live; .com waits."
+            echo "::notice title=jobs.tomotiki.com::$msg"; echo "$msg" >> "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          if [ "$status" != "active" ]; then
+            msg="tomotiki.com is in Cloudflare but its status is '$status' (nameservers not switched yet). jobs.tomotiki.com waits."
+            echo "::notice title=jobs.tomotiki.com::$msg"; echo "$msg" >> "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          have=$(curl -s -H "Authorization: Bearer $TOKEN" "$api/accounts/$ACCOUNT/workers/domains?hostname=jobs.tomotiki.com" | jq -r '.result | length')
+          if [ "$have" != "0" ] && [ -n "$have" ]; then echo "jobs.tomotiki.com already attached"; exit 0; fi
+          out=$(curl -s -X PUT -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            "$api/accounts/$ACCOUNT/workers/domains" \
+            --data "{\"hostname\":\"jobs.tomotiki.com\",\"service\":\"tomotiki-jobs\",\"zone_id\":\"$id\",\"environment\":\"production\"}")
+          echo "$out" | jq -c '{success, errors}'
+          echo "jobs.tomotiki.com: $(echo "$out" | jq -c '{success, errors}')" >> "$GITHUB_STEP_SUMMARY"

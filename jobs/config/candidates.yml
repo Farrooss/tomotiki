@@ -1,0 +1,256 @@
+# Companies to look for. `tomojobs discover` tries each name on every supported job board
+# (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio) under the board
+# names companies usually pick, checks that the board really belongs to that company, and adds
+# the ones it finds to companies.yml. Add a name here and the next weekly run looks for it.
+# `try:` lists extra board names to test; `tags:` are shown on the company page.
+- {name: Riot Games, tags: [AAA, Publisher]}
+- {name: Epic Games, tags: [AAA, Engine]}
+- {name: Bungie, tags: [AAA]}
+- {name: Roblox, tags: [Platform]}
+- {name: Unity, try: [unity3d, unitytechnologies], tags: [Engine]}
+- {name: Discord, tags: [Platform]}
+- {name: Niantic, tags: [Mobile, AR]}
+- {name: Niantic Spatial, tags: [AR]}
+- {name: Scopely, tags: [Mobile, Publisher]}
+- {name: Twitch, tags: [Platform]}
+- {name: Zynga, tags: [Mobile]}
+- {name: Kabam, tags: [Mobile]}
+- {name: Jam City, tags: [Mobile]}
+- {name: Pocket Gems, tags: [Mobile]}
+- {name: Skillz, tags: [Mobile, Platform]}
+- {name: Playtika, tags: [Mobile]}
+- {name: Playstudios, tags: [Mobile]}
+- {name: Tilting Point, tags: [Mobile, Publisher]}
+- {name: Voodoo, tags: [Mobile, Publisher]}
+- {name: Supercell, tags: [Mobile]}
+- {name: Rovio, tags: [Mobile]}
+- {name: King, try: [king, kingcom, King], tags: [Mobile]}
+- {name: Ubisoft, try: [Ubisoft2, ubisoft], tags: [AAA, Publisher]}
+- {name: CD PROJEKT RED, try: [CDPROJEKTRED, cdprojektred], tags: [AAA]}
+- {name: Paradox Interactive, tags: [Publisher]}
+- {name: Embark Studios, tags: [AAA]}
+- {name: Avalanche Studios, try: [avalanchestudiosgroup], tags: [AAA]}
+- {name: IO Interactive, try: [ioi], tags: [AAA]}
+- {name: Remedy Entertainment, try: [remedy], tags: [AAA]}
+- {name: Housemarque}
+- {name: Frontier Developments, try: [frontier]}
+- {name: Jagex}
+- {name: CCP Games, try: [ccp]}
+- {name: Splash Damage}
+- {name: Sumo Digital, try: [sumogroup, sumo]}
+- {name: Rebellion}
+- {name: Wargaming, try: [wargamingnet, Wargaming]}
+- {name: Gameloft, try: [Gameloft]}
+- {name: Keywords Studios, try: [KeywordsStudios, keywordsstudios], tags: [Services]}
+- {name: Behaviour Interactive, try: [BehaviourInteractive]}
+- {name: Larian Studios}
+- {name: Techland}
+- {name: Bohemia Interactive}
+- {name: People Can Fly}
+- {name: 11 bit studios, try: [11bitstudios]}
+- {name: Thunderful}
+- {name: Starbreeze}
+- {name: Funcom}
+- {name: Hello Games}
+- {name: ustwo games, try: [ustwogames]}
+- {name: Space Ape Games, try: [spaceape]}
+- {name: NaturalMotion}
+- {name: Miniclip}
+- {name: Hutch Games, try: [hutch]}
+- {name: Kwalee}
+- {name: Outplay Entertainment, try: [outplay]}
+- {name: Ninja Kiwi}
+- {name: Moon Active}
+- {name: Playrix}
+- {name: Nexters}
+- {name: Small Giant Games}
+- {name: Metacore}
+- {name: Unknown Worlds}
+- {name: Krafton}
+- {name: Nexon, try: [nexonamerica, nexon]}
+- {name: Netmarble}
+- {name: Pearl Abyss}
+- {name: NCSoft, try: [ncsoftwest, ncwest]}
+- {name: Square Enix, try: [squareenix, SquareEnix]}
+- {name: SEGA, try: [segaofamerica, segaeurope]}
+- {name: Bandai Namco, try: [bandainamcoentertainmentamerica, bandainamco]}
+- {name: Devolver Digital}
+- {name: Annapurna Interactive, try: [annapurna]}
+- {name: Humble Bundle, try: [humble, humblebundle]}
+- {name: Raw Fury}
+- {name: Team17}
+- {name: Focus Entertainment}
+- {name: Saber Interactive}
+- {name: Tripwire Interactive, try: [tripwire]}
+- {name: Gearbox Software, try: [gearbox]}
+- {name: ArenaNet}
+- {name: Hi-Rez Studios, try: [hirez, hirezstudios]}
+- {name: Digital Extremes}
+- {name: Grinding Gear Games}
+- {name: Wizards of the Coast}
+- {name: Mythical Games, tags: [Web3]}
+- {name: Immutable, tags: [Web3]}
+- {name: Sky Mavis, tags: [Web3]}
+- {name: Dapper Labs, tags: [Web3]}
+- {name: Rec Room, try: [recroom, againstgravity]}
+- {name: Owlchemy Labs, tags: [VR/XR]}
+- {name: Resolution Games, tags: [VR/XR]}
+- {name: Schell Games}
+- {name: Survios, tags: [VR/XR]}
+- {name: nDreams, tags: [VR/XR]}
+- {name: Fast Travel Games, tags: [VR/XR]}
+- {name: Overwolf, tags: [Platform]}
+- {name: mod.io, try: [modio], tags: [Platform]}
+- {name: Modulate, tags: [Tech]}
+- {name: Improbable, tags: [Tech]}
+- {name: Heroic Labs, tags: [Tech]}
+- {name: Photon Engine, try: [exitgames, photon], tags: [Tech]}
+- {name: Pragma, try: [pragma, pragmaplatform], tags: [Tech]}
+- {name: Hathora, tags: [Tech]}
+- {name: Edgegap, tags: [Tech]}
+- {name: Beamable, tags: [Tech]}
+- {name: AccelByte, tags: [Tech]}
+- {name: Inworld AI, try: [inworld, inworldai], tags: [Tech]}
+- {name: Frost Giant Studios, try: [frostgiant]}
+- {name: Theorycraft Games, try: [theorycraft]}
+- {name: Singularity 6, try: [singularity6]}
+- {name: Mainframe Industries, try: [mainframe]}
+- {name: Moonshot Games}
+- {name: Uncapped Games}
+- {name: Lightforge Games}
+- {name: Hidden Door}
+- {name: Probably Monsters}
+- {name: Fantastic Pixel Castle}
+- {name: Wildlight Entertainment, try: [wildlight]}
+- {name: Elodie Games}
+- {name: Ruckus Games}
+- {name: Bonfire Studios, try: [bonfire]}
+- {name: Notorious Studios}
+- {name: Dreamhaven}
+- {name: Moon Studios}
+- {name: thatgamecompany}
+- {name: Giant Squid}
+- {name: Phoenix Labs}
+- {name: Daybreak Games, try: [daybreak]}
+- {name: Kixeye}
+- {name: Big Fish Games}
+- {name: Huuuge Games, try: [huuuge]}
+- {name: Product Madness}
+- {name: DoubleDown Interactive}
+- {name: Plarium}
+- {name: Wooga}
+- {name: InnoGames}
+- {name: Goodgame Studios, try: [goodgamestudios]}
+- {name: Travian Games, try: [travian]}
+- {name: Gameforge}
+- {name: Kolibri Games}
+- {name: Lilith Games}
+- {name: FunPlus}
+- {name: Hypixel Studios}
+- {name: Owlcat Games}
+- {name: Iron Galaxy}
+- {name: Armature Studio}
+- {name: Turtle Rock Studios, try: [turtlerock]}
+- {name: Gunfire Games}
+- {name: Crystal Dynamics}
+- {name: Eidos Montreal, try: [eidosmontreal]}
+- {name: Sharkmob}
+- {name: Arrowhead Game Studios, try: [arrowhead]}
+- {name: Fatshark}
+- {name: Coffee Stain, try: [coffeestain, coffeestaingroup]}
+- {name: Tarsier Studios}
+- {name: Hazelight}
+- {name: Stunlock Studios}
+- {name: Neon Giant}
+- {name: Liquid Swords}
+- {name: Seriously}
+- {name: Redhill Games}
+- {name: Nitro Games}
+- {name: Lockwood Publishing}
+- {name: Bossa Studios, try: [bossa]}
+- {name: Steel City Interactive}
+- {name: Cloud Imperium Games, try: [cloudimperiumgames, cig]}
+- {name: Splash Damage}
+- {name: Sandbox VR, tags: [VR/XR]}
+- {name: Second Dinner}
+- {name: Valorous Games}
+- {name: Netflix Games, try: [netflix]}
+- {name: Kongregate}
+- {name: Playtonic}
+- {name: Supergiant Games}
+- {name: Klei Entertainment, try: [klei]}
+- {name: Re-Logic}
+- {name: Psyonix}
+- {name: Mediatonic}
+- {name: Splash Damage}
+- {name: Wushu Studios}
+- {name: d3t, try: [d3t, keywords]}
+- {name: Lost Boys Interactive}
+- {name: Cold Iron Studios}
+- {name: Galvanic Games}
+- {name: Torn Banner Studios}
+- {name: Ubisoft Halifax, try: [ubisofthalifax]}
+- {name: Kaiko}
+- {name: Flaregames}
+- {name: Bigpoint}
+- {name: Yager}
+- {name: Crytek}
+- {name: Deck13}
+- {name: Mimimi}
+- {name: Daedalic}
+- {name: Thq Nordic, try: [thqnordic]}
+- {name: Plaion}
+- {name: Koch Media}
+- {name: Embracer Group, try: [embracer]}
+- {name: Tencent Games, try: [tencent]}
+- {name: Level Infinite, try: [levelinfinite]}
+- {name: Lightspeed LA, try: [lightspeedla, lightspeed]}
+- {name: Timi Studio Group, try: [timi]}
+- {name: NetEase Games, try: [neteasegames, netease]}
+- {name: Jackalope Games}
+- {name: Splash Damage}
+- {name: Studio Gobo}
+- {name: Lively, try: [lively]}
+- {name: Avalanche Software}
+- {name: People Fun, try: [peoplefun]}
+- {name: Glu Mobile, try: [glu]}
+- {name: Big Run Studios}
+- {name: Pixel United}
+- {name: Aristocrat}
+- {name: SciPlay}
+- {name: Mojiworks}
+- {name: Netspeak Games}
+- {name: Trailmix}
+- {name: Fusebox Games}
+- {name: Tripledot Studios, try: [tripledot]}
+- {name: Rollic}
+- {name: Dream Games}
+- {name: Peak Games, try: [peak]}
+- {name: Spyke Games}
+- {name: Ace Games}
+- {name: Good Job Games}
+- {name: Loop Games}
+- {name: Homa Games, try: [homagames, homa]}
+- {name: Azur Games}
+- {name: SayGames}
+- {name: Lion Studios}
+- {name: AppLovin}
+- {name: ironSource}
+- {name: Unity Ads}
+- {name: Xsolla, tags: [Platform]}
+- {name: GameAnalytics, tags: [Tech]}
+- {name: Kinde}
+- {name: Fortis Games}
+- {name: Midsummer Studios}
+- {name: Lighthouse Games}
+- {name: Maverick Games}
+- {name: Build A Rocket Boy}
+- {name: Splash Damage}
+- {name: Studio Fizbin}
+- {name: Valve}
+- {name: Rockstar Games}
+- {name: Insomniac Games}
+- {name: 2K}
+- {name: Electronic Arts}
+- {name: Activision Blizzard}
+- {name: Nintendo}

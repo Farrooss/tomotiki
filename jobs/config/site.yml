@@ -1,0 +1,39 @@
+# tomotiki jobs: every job at game studios and game-tech companies, read straight from each
+# company's own public job board. No AI, no editors: collected, labelled by plain rules and
+# published automatically (.github/workflows/jobs.yml). Every option is in jobs/README.md.
+name: tomotiki jobs
+tagline: Jobs in video games, straight from the studios.
+description: >-
+  Open jobs at game studios, publishers and game-tech companies, collected every few hours from
+  each company's own careers page. Search by role, location, remote, seniority and salary.
+  Every listing links to the original posting.
+subject: video game jobs
+base_url: https://jobs.tomotiki.app/
+update_every_hours: 3
+# Jobs whose posting date is older than this are left out (some boards keep evergreen roles).
+max_age_days: 365
+# How many jobs the home page shows before "Show more" (all of them stay searchable).
+page_size: 50
+# "New" badge for jobs first seen within this many hours.
+new_hours: 48
+
+# Email alerts. Off by default: the site offers RSS feeds for every category, company and
+# location. To add email, point this at a form that turns an RSS feed into email (any
+# RSS-to-email service); the page shows a signup box that posts there.
+alerts:
+  email_form_action: ""
+  email_field: email
+  email_feed_field: ""
+
+# Paid listings. Off by default. When enabled, a "Post a job" page explains the price and links
+# to checkout_url; paid jobs go in config/featured.yml and are pinned to the top with a label.
+monetize:
+  paid_listings: false
+  price: "$99 for 30 days"
+  checkout_url: ""
+  contact_email: ""
+
+# Cloudflare Web Analytics (no cookies). Leave empty for none.
+analytics_token: ""
+
+# Sister sites (config/links.yml) are listed in the footer and on /links/.
