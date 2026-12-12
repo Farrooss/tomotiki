@@ -74,6 +74,9 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-12 Star Trek: only Star Trek stories from general outlets
+- Google News outlets (Variety, THR, Den of Geek and the rest) now `require: '(?i)star ?trek'`, which also cleared general TV stories saved before the headline-only search. Live top stories checked: all Star Trek.
+
 ### 2026-12-12 — "Sister sites", whole-feed refetch, Star Trek feeds checked
 - Owner asked to rename Links: every site.yml now sets `labels:` links / links_intro / links_all
   to "Sister sites" wording (engine default stays "Links").
