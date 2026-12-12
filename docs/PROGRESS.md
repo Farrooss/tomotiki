@@ -74,6 +74,14 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-12 — "Sister sites", whole-feed refetch, Star Trek feeds checked
+- Owner asked to rename Links: every site.yml now sets `labels:` links / links_intro / links_all
+  to "Sister sites" wording (engine default stays "Links").
+- Engine (template 6ce877d): after the window widens, collect fetches each feed whole once, so the
+  Star Trek switch to 10 days brings in TrekMovie's older posts instead of a 304.
+- Star Trek CI check: 4 Substacks (HTTP 403), Strange New Pod (429), Trek Central (43 days quiet)
+  and 6 blogs with no post in 60 days paused. 31 news sources and 11 blogs stay on.
+
 ### 2026-12-12 — More Star Trek sources and blogs
 - Owner asked for more than 14 sources and 2 blogs. Added 4 Trek feeds (Trek Central, MovieWeb,
   ComicBook.com, Giant Freakin Robot), 14 outlets through headline-only Google News searches

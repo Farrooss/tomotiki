@@ -291,8 +291,8 @@ def test_main_end_to_end(root, caplog):
 
     state = json.loads((root / "data" / "feed_state.json").read_text())
     assert state == {
-        "https://example.com/rss": {"etag": '"v1"'},
-        "https://example.org/atom": {"last_modified": "Thu, 03 Dec 2026 11:00:00 GMT"},
+        "https://example.com/rss": {"etag": '"v1"', "window_h": 48},
+        "https://example.org/atom": {"last_modified": "Thu, 03 Dec 2026 11:00:00 GMT", "window_h": 48},
     }
     assert "2 feeds ok, 0 not modified, 2 failed; 6 new articles" in caplog.text
 
@@ -306,6 +306,33 @@ def test_main_end_to_end(root, caplog):
     assert atom_request.headers["if-modified-since"] == "Thu, 03 Dec 2026 11:00:00 GMT"
     assert len(store.load_articles()) == 6
     assert "1 feeds ok, 1 not modified, 2 failed; 0 new articles" in caplog.text
+
+
+def test_wider_window_fetches_whole_feeds_once(root, monkeypatch):
+    collect.main(transport=make_transport([]))
+    # The owner switches from fast (2 days) to slow (10 days): saved validators were for the
+    # shorter window, so the next run must not send them, or older entries would never come in.
+    use_config(monkeypatch, root / "config", "name: Test\nsubject: tests\npace: slow\n", SOURCES_YAML)
+    requests: list[httpx.Request] = []
+    collect.main(transport=make_transport(requests))
+    rss_request = next(r for r in requests if r.url.host == "example.com")
+    assert "if-none-match" not in rss_request.headers
+    state = json.loads((root / "data" / "feed_state.json").read_text())
+    assert state["https://example.com/rss"]["window_h"] == 240
+    # From then on the validators are used again.
+    requests.clear()
+    collect.main(transport=make_transport(requests))
+    rss_request = next(r for r in requests if r.url.host == "example.com")
+    assert rss_request.headers["if-none-match"] == '"v1"'
+
+
+def test_old_state_without_window_fetches_whole_feed(root):
+    (root / "data").mkdir()
+    (root / "data" / "feed_state.json").write_text(json.dumps({"https://example.com/rss": {"etag": '"v1"'}}))
+    requests: list[httpx.Request] = []
+    collect.main(transport=make_transport(requests))
+    rss_request = next(r for r in requests if r.url.host == "example.com")
+    assert "if-none-match" not in rss_request.headers
 
 
 def test_main_survives_unreadable_state(root):

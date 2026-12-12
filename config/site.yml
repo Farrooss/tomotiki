@@ -24,3 +24,9 @@ base_url: https://tech.tomotiki.app/
 theme: terminal
 # /themes/ shows every theme with a preview link (added 2026-12-12; not indexed by search engines)
 theme_gallery: true
+
+# Owner (2026-12-12): call the Links box and page "Sister sites".
+labels:
+  links: Sister sites
+  links_intro: The other tomotiki news sites.
+  links_all: All sister sites

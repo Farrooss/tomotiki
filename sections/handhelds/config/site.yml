@@ -24,3 +24,9 @@ base_url: https://handhelds.tomotiki.app/
 # Switch and PlayStation, unless they are about emulation or one of the enthusiast devices
 # (then "GameCube on the Retroid Pocket 6" stays). Applies to stored articles on the next run too.
 exclude: '(?s)^(?!.*(?:emulat|retroid|anbernic|\bayn\b|\bodin\b|\bthor\b|miyoo|trimui|powkiddy|ayaneo|rocknix|knulli|muos|batocera|arkos|winlator)).*(?:nintendo|switch 2|switch lite|switch oled|joy-?con|eshop|zelda|super mario|pok[eé]mon|kirby|xenoblade|\bmetroid\b|playstation|\bps5\b|ps portal)'
+
+# Owner (2026-12-12): call the Links box and page "Sister sites".
+labels:
+  links: Sister sites
+  links_intro: The other tomotiki news sites.
+  links_all: All sister sites

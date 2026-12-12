@@ -341,12 +341,16 @@ def load_sources() -> list[Source]:
     return config.load().enabled_sources()
 
 
+def _window_h(kind: str) -> int:
+    return int(window(kind).total_seconds() // 3600)
+
+
 def _state_path():
     return store.DATA / "feed_state.json"
 
 
-def load_feed_state() -> dict[str, dict[str, str]]:
-    """Per-feed-URL cache validators ({"etag": ..., "last_modified": ...})."""
+def load_feed_state() -> dict[str, dict]:
+    """Per-feed-URL cache validators ({"etag": ..., "last_modified": ..., "window_h": ...})."""
     path = _state_path()
     if not path.exists():
         return {}
@@ -360,6 +364,10 @@ def load_feed_state() -> dict[str, dict[str, str]]:
 async def _fetch(client: httpx.AsyncClient, sem: asyncio.Semaphore, source: Source, cached: dict):
     """Fetch one feed. Returns (status, response-or-None); status is ok/not-modified/failed."""
     headers = {}
+    # Validators saved under a shorter window would hide older entries that the wider window
+    # now keeps (a pace change, or a news feed turned into a blog), so fetch the whole feed once.
+    if cached.get("window_h", 0) < _window_h(source.kind):
+        cached = {}
     if cached.get("etag"):
         headers["If-None-Match"] = cached["etag"]
     if cached.get("last_modified"):
@@ -422,7 +430,7 @@ def main(transport: httpx.AsyncBaseTransport | None = None) -> None:
                 }
                 validators = {k: v for k, v in validators.items() if v}
                 if validators:
-                    state[source.feed] = validators
+                    state[source.feed] = {**validators, "window_h": _window_h(source.kind)}
                 else:
                     state.pop(source.feed, None)
         counts[status] += 1

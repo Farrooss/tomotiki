@@ -109,6 +109,7 @@
   name: Trek Central
   feed: https://trekcentral.net/category/news/feed/
   weight: 1.5
+  enabled: false   # newest news post 43 days old, 2026-12-12
   site: https://trekcentral.net/
 - id: movieweb
   name: MovieWeb
@@ -300,12 +301,14 @@
   feed: https://www.strangenewpod.com/blog/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # site answers HTTP 429 (too many requests), 2026-12-12
   site: https://www.strangenewpod.com/
 - id: trek-talking
   name: Trek Talking
   feed: https://www.trektalking.com/blog/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # no post in 60 days, 2026-12-12
   site: https://www.trektalking.com/
 - id: blogtrek
   name: BlogTrek
@@ -318,18 +321,21 @@
   feed: https://them0vieblog.com/category/television/star-trek-television/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # no post in 60 days, 2026-12-12
   site: https://them0vieblog.com/
 - id: christopher-l-bennett
   name: Christopher L. Bennett
   feed: https://christopherlbennett.wordpress.com/category/star-trek/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # no post in 60 days, 2026-12-12
   site: https://christopherlbennett.wordpress.com/
 - id: david-mack
   name: David Mack
   feed: https://davidmack.pro/blog/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # no post in 60 days, 2026-12-12
   site: https://davidmack.pro/
 - id: fog-of-ward
   name: The Fog of Ward
@@ -348,34 +354,40 @@
   feed: http://www.startrekpropauthority.com/feeds/posts/default
   weight: 0.5
   kind: blog
+  enabled: false   # no post in 60 days, 2026-12-12
   site: http://www.startrekpropauthority.com/
 - id: late-star-trek
   name: Late Star Trek
   feed: https://akotsko.substack.com/feed
   weight: 0.5
   kind: blog
+  enabled: false   # Substack refuses the build server (HTTP 403), 2026-12-12
   site: https://akotsko.substack.com/
 - id: subspace-chatter
   name: Subspace Chatter
   feed: https://subspacechatter.substack.com/feed
   weight: 0.5
   kind: blog
+  enabled: false   # Substack refuses the build server (HTTP 403), 2026-12-12
   site: https://subspacechatter.substack.com/
 - id: where-many-have-gone
   name: Where Many Have Gone Before
   feed: https://wheremanyhavegone.substack.com/feed
   weight: 0.5
   kind: blog
+  enabled: false   # Substack refuses the build server (HTTP 403), 2026-12-12
   site: https://wheremanyhavegone.substack.com/
 - id: rest-of-both-worlds
   name: The Rest of Both Worlds
   feed: https://restofbothworlds.substack.com/feed
   weight: 0.5
   kind: blog
+  enabled: false   # Substack refuses the build server (HTTP 403), 2026-12-12
   site: https://restofbothworlds.substack.com/
 - id: lcarsgfx
   name: LCARSGFX
   feed: https://lcarsgfx.wordpress.com/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # no post in 60 days, 2026-12-12
   site: https://lcarsgfx.wordpress.com/

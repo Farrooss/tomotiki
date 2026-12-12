@@ -20,3 +20,9 @@ credit: false
 theme: bridge
 base_url: https://startrek.tomotiki.app/
 # Keep it about Star Trek: general sources are filtered with `require` in sources.yml.
+
+# Owner (2026-12-12): call the Links box and page "Sister sites".
+labels:
+  links: Sister sites
+  links_intro: The other tomotiki news sites.
+  links_all: All sister sites
