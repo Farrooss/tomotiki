@@ -55,7 +55,7 @@
   "topics": [
    "ai"
   ],
-  "score": 4.70144,
+  "score": 4.511972,
   "first_seen": "2026-12-11T19:00:00Z",
   "last_updated": "2026-12-12T04:10:01Z",
   "pulse": [
@@ -97,7 +97,7 @@
   "topics": [
    "security"
   ],
-  "score": 2.812892,
+  "score": 2.774586,
   "first_seen": "2026-12-11T11:54:55Z",
   "last_updated": "2026-12-12T10:32:11Z",
   "pulse": [
@@ -139,7 +139,7 @@
    "ai",
    "business"
   ],
-  "score": 2.451309,
+  "score": 2.417927,
   "first_seen": "2026-12-11T01:38:06Z",
   "last_updated": "2026-12-12T10:27:39Z",
   "pulse": [
@@ -178,7 +178,7 @@
    "ai",
    "business"
   ],
-  "score": 2.230442,
+  "score": 2.200068,
   "first_seen": "2026-12-11T23:53:57Z",
   "last_updated": "2026-12-12T11:01:38Z",
   "pulse": [
@@ -215,12 +215,12 @@
    "ai",
    "security"
   ],
-  "score": 1.956862,
+  "score": 1.930213,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T12:30:00Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -251,7 +251,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.932059,
+  "score": 1.905748,
   "first_seen": "2026-12-12T11:22:22Z",
   "last_updated": "2026-12-12T11:58:47Z",
   "pulse": [
@@ -266,30 +266,32 @@
   ]
  },
  {
-  "id": "ebf17ad7e5f8e872302ade67c2bf6c494b186613",
+  "id": "5d691fe2f0b3888e9c0897cb64d30d8a83561de9",
   "article_ids": [
-   "ebf17ad7e5f8e872302ade67c2bf6c494b186613",
+   "5d691fe2f0b3888e9c0897cb64d30d8a83561de9",
    "6d002bcde854efa60dd14140614a3af8aff5d5c1",
    "75a3309a9e45fe327aa876948622a9d489e8d7e6"
   ],
   "lead_article_id": "6d002bcde854efa60dd14140614a3af8aff5d5c1",
   "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
   "source_name": "Financial Times",
-  "first_reported_by": "Axios",
+  "first_reported_by": "The New Stack",
   "original_headline": "How to tell whether AI is safe",
   "headline": "How to tell whether AI is safe",
   "rewritten": false,
   "description": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
   "outlets": [
    "Financial Times",
-   "Axios",
+   "The New Stack",
    "The Next Web"
   ],
   "outlet_count": 3,
   "topics": [
-   "ai"
+   "ai",
+   "cloud",
+   "open-source"
   ],
-  "score": 1.872769,
+  "score": 1.886117,
   "first_seen": "2026-12-10T11:02:08Z",
   "last_updated": "2026-12-12T11:42:50Z",
   "pulse": [
@@ -325,7 +327,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.670623,
+  "score": 1.647873,
   "first_seen": "2026-12-12T07:09:50Z",
   "last_updated": "2026-12-12T10:12:56Z",
   "pulse": [
@@ -365,7 +367,7 @@
    "cloud",
    "business"
   ],
-  "score": 1.583447,
+  "score": 1.561884,
   "first_seen": "2026-12-11T00:40:44Z",
   "last_updated": "2026-12-12T10:32:30Z",
   "pulse": [
@@ -401,7 +403,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.580588,
+  "score": 1.559064,
   "first_seen": "2026-12-12T08:41:19Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -437,14 +439,14 @@
   "topics": [
    "apple"
   ],
-  "score": 1.56882,
+  "score": 1.547456,
   "first_seen": "2026-12-12T06:11:07Z",
   "last_updated": "2026-12-12T12:56:14Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -473,14 +475,14 @@
   "topics": [
    "chips"
   ],
-  "score": 1.549565,
+  "score": 1.528463,
   "first_seen": "2026-12-11T16:50:02Z",
   "last_updated": "2026-12-12T12:53:21Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -510,51 +512,9 @@
    "chips",
    "ev"
   ],
-  "score": 1.54198,
+  "score": 1.520982,
   "first_seen": "2026-12-12T06:19:29Z",
   "last_updated": "2026-12-12T11:05:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "100927cd5393ec3a2b982bf299be8975791d77ad",
-  "article_ids": [
-   "100927cd5393ec3a2b982bf299be8975791d77ad",
-   "f380a557f7922e30f16f142629657ceb1cb4005d",
-   "012ab71cf01bde062d7a55552bf0d3e26e7fd9c2",
-   "ffb2f3b17e40041c23479baf2df0a31b6e0eeb89"
-  ],
-  "lead_article_id": "f380a557f7922e30f16f142629657ceb1cb4005d",
-  "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Space.com",
-  "original_headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-  "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-  "rewritten": false,
-  "description": "Voyager 1 is now more than one light-day from Earth.",
-  "outlets": [
-   "Ars Technica",
-   "Six Colors",
-   "Space.com",
-   "Slashdot"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "space",
-   "mobile",
-   "apple"
-  ],
-  "score": 1.502747,
-  "first_seen": "2026-12-11T15:33:42Z",
-  "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -594,9 +554,51 @@
    "ai",
    "microsoft"
   ],
-  "score": 1.499546,
+  "score": 1.479125,
   "first_seen": "2026-12-10T22:16:03Z",
   "last_updated": "2026-12-12T10:10:06Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "100927cd5393ec3a2b982bf299be8975791d77ad",
+  "article_ids": [
+   "100927cd5393ec3a2b982bf299be8975791d77ad",
+   "f380a557f7922e30f16f142629657ceb1cb4005d",
+   "012ab71cf01bde062d7a55552bf0d3e26e7fd9c2",
+   "ffb2f3b17e40041c23479baf2df0a31b6e0eeb89"
+  ],
+  "lead_article_id": "f380a557f7922e30f16f142629657ceb1cb4005d",
+  "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Space.com",
+  "original_headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+  "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+  "rewritten": false,
+  "description": "Voyager 1 is now more than one light-day from Earth.",
+  "outlets": [
+   "Ars Technica",
+   "Six Colors",
+   "Space.com",
+   "Slashdot"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "space",
+   "mobile",
+   "apple"
+  ],
+  "score": 1.442186,
+  "first_seen": "2026-12-11T15:33:42Z",
+  "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -630,7 +632,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.395651,
+  "score": 1.376645,
   "first_seen": "2026-12-11T16:19:10Z",
   "last_updated": "2026-12-12T13:30:00Z",
   "pulse": [
@@ -638,8 +640,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -672,7 +674,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.354951,
+  "score": 1.300346,
   "first_seen": "2026-12-11T20:15:29Z",
   "last_updated": "2026-12-12T03:13:27Z",
   "pulse": [
@@ -708,7 +710,7 @@
   "topics": [
    "apple"
   ],
-  "score": 1.297386,
+  "score": 1.279718,
   "first_seen": "2026-12-11T17:23:30Z",
   "last_updated": "2026-12-12T14:00:13Z",
   "pulse": [
@@ -718,8 +720,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -746,12 +748,12 @@
    "google",
    "science"
   ],
-  "score": 1.28697,
+  "score": 1.269444,
   "first_seen": "2026-12-11T20:13:18Z",
   "last_updated": "2026-12-12T12:20:45Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -782,11 +784,11 @@
   "topics": [
    "ai"
   ],
-  "score": 1.269555,
+  "score": 1.252266,
   "first_seen": "2026-12-11T18:35:40Z",
   "last_updated": "2026-12-12T12:12:14Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -826,7 +828,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.254286,
+  "score": 1.237206,
   "first_seen": "2026-12-11T12:07:18Z",
   "last_updated": "2026-12-12T13:30:00Z",
   "pulse": [
@@ -834,8 +836,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -865,7 +867,7 @@
    "open-source",
    "business"
   ],
-  "score": 1.236436,
+  "score": 1.219598,
   "first_seen": "2026-12-10T23:00:00Z",
   "last_updated": "2026-12-12T10:06:50Z",
   "pulse": [
@@ -901,7 +903,7 @@
   "topics": [
    "social"
   ],
-  "score": 1.22535,
+  "score": 1.208663,
   "first_seen": "2026-12-11T16:42:42Z",
   "last_updated": "2026-12-12T10:30:00Z",
   "pulse": [
@@ -938,7 +940,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.215387,
+  "score": 1.198836,
   "first_seen": "2026-12-11T14:00:12Z",
   "last_updated": "2026-12-12T13:30:19Z",
   "pulse": [
@@ -946,8 +948,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -978,7 +980,7 @@
    "crypto",
    "security"
   ],
-  "score": 1.206802,
+  "score": 1.190367,
   "first_seen": "2026-12-11T03:06:42Z",
   "last_updated": "2026-12-12T11:48:35Z",
   "pulse": [
@@ -1015,7 +1017,7 @@
    "chips",
    "microsoft"
   ],
-  "score": 1.197919,
+  "score": 1.181606,
   "first_seen": "2026-12-11T12:03:30Z",
   "last_updated": "2026-12-12T13:22:00Z",
   "pulse": [
@@ -1023,8 +1025,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -1049,7 +1051,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.191935,
+  "score": 1.175703,
   "first_seen": "2026-12-12T12:35:23Z",
   "last_updated": "2026-12-12T12:35:23Z",
   "pulse": [
@@ -1085,17 +1087,83 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.17881,
+  "score": 1.162757,
   "first_seen": "2026-12-11T06:20:28Z",
   "last_updated": "2026-12-12T13:10:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c81ab4581f6643aac7f36e1ce19fc1e9c26a2318",
+  "article_ids": [
+   "c81ab4581f6643aac7f36e1ce19fc1e9c26a2318"
+  ],
+  "lead_article_id": "c81ab4581f6643aac7f36e1ce19fc1e9c26a2318",
+  "url": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "4 new Googlebook features coming in the December 2026 software update",
+  "headline": "4 new Googlebook features coming in the December 2026 software update",
+  "rewritten": false,
+  "description": "Google's new Googlebooks didn't get off to the best start, but the company is quickly addressing some big issues with a December 2026 update.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.144727,
+  "first_seen": "2026-12-12T14:15:00Z",
+  "last_updated": "2026-12-12T14:15:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "6a5eb22eb84ee76f71d7d57fdbbb1f28c7d0fd4b",
+  "article_ids": [
+   "6a5eb22eb84ee76f71d7d57fdbbb1f28c7d0fd4b"
+  ],
+  "lead_article_id": "6a5eb22eb84ee76f71d7d57fdbbb1f28c7d0fd4b",
+  "url": "https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich",
+  "source_name": "The Information",
+  "first_reported_by": "The Information",
+  "original_headline": "Guns, Cash and Air Filters: AI Doom Prep Widens Beyond Tech Super Rich",
+  "headline": "Guns, Cash and Air Filters: AI Doom Prep Widens Beyond Tech Super Rich",
+  "rewritten": false,
+  "description": "Prepping for the apocalypse has long been an interest kept primarily by two groups: the super rich who could afford to indulge in such extreme thinking and the tinfoil hat wearers who felt they had to consider doomsday…",
+  "outlets": [
+   "The Information"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.133413,
+  "first_seen": "2026-12-12T14:04:41Z",
+  "last_updated": "2026-12-12T14:04:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -1128,82 +1196,9 @@
    "google",
    "ai"
   ],
-  "score": 1.17659,
+  "score": 1.129173,
   "first_seen": "2026-12-11T16:44:56Z",
   "last_updated": "2026-12-12T04:20:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6a5eb22eb84ee76f71d7d57fdbbb1f28c7d0fd4b",
-  "article_ids": [
-   "6a5eb22eb84ee76f71d7d57fdbbb1f28c7d0fd4b"
-  ],
-  "lead_article_id": "6a5eb22eb84ee76f71d7d57fdbbb1f28c7d0fd4b",
-  "url": "https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "Guns, Cash and Air Filters: AI Doom Prep Widens Beyond Tech Super Rich",
-  "headline": "Guns, Cash and Air Filters: AI Doom Prep Widens Beyond Tech Super Rich",
-  "rewritten": false,
-  "description": "Prepping for the apocalypse has long been an interest kept primarily by two groups: the super rich who could afford to indulge in such extreme thinking and the tinfoil hat wearers who felt they had to consider doomsday…",
-  "outlets": [
-   "The Information"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.149061,
-  "first_seen": "2026-12-12T14:04:41Z",
-  "last_updated": "2026-12-12T14:04:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
-  ]
- },
- {
-  "id": "790ad90fc10355e16a505867bc3d5f45de4a3c4c",
-  "article_ids": [
-   "790ad90fc10355e16a505867bc3d5f45de4a3c4c",
-   "cfaa314bc328aaaa8c5ddbeecb2585cc92d67acf",
-   "f41c874083aadd94996d9b6a998ac58a6104574c"
-  ],
-  "lead_article_id": "cfaa314bc328aaaa8c5ddbeecb2585cc92d67acf",
-  "url": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps",
-  "source_name": "CNET",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
-  "headline": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
-  "rewritten": false,
-  "description": "It’s not mandatory — you can switch back to a password if you want.",
-  "outlets": [
-   "CNET",
-   "Android Authority",
-   "Digital Trends"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.147786,
-  "first_seen": "2026-12-11T09:46:40Z",
-  "last_updated": "2026-12-12T06:59:43Z",
   "pulse": [
    0,
    0,
@@ -1235,7 +1230,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.143892,
+  "score": 1.128315,
   "first_seen": "2026-12-12T14:00:00Z",
   "last_updated": "2026-12-12T14:00:00Z",
   "pulse": [
@@ -1245,8 +1240,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -1267,7 +1262,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.143892,
+  "score": 1.128315,
   "first_seen": "2026-12-12T14:00:00Z",
   "last_updated": "2026-12-12T14:00:00Z",
   "pulse": [
@@ -1277,44 +1272,7 @@
    0,
    0,
    0,
-   0,
-   1
-  ]
- },
- {
-  "id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
-  "article_ids": [
-   "08f08763efd5306aa57c3e816c9cf9083a26e3da",
-   "5c644d453f135e5a7a0828728f909a45d2d3e7ad"
-  ],
-  "lead_article_id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
-  "url": "https://www.neowin.net/news/windows-11-task-manager-cpu-speed-bug-confirmed-by-microsoft",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "Windows 11 Task Manager CPU speed bug confirmed by Microsoft",
-  "headline": "Windows 11 Task Manager CPU speed bug confirmed by Microsoft",
-  "rewritten": false,
-  "description": "Microsoft has confirmed the issue affects Windows 11 versions 24H2 through 26H2 and says a fix will come in a future update, with no timeline given.",
-  "outlets": [
-   "Neowin",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "microsoft",
-   "chips"
-  ],
-  "score": 1.139065,
-  "first_seen": "2026-12-12T04:36:01Z",
-  "last_updated": "2026-12-12T07:16:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   1,
    0
   ]
  },
@@ -1338,7 +1296,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 1.127493,
+  "score": 1.112138,
   "first_seen": "2026-12-12T13:45:00Z",
   "last_updated": "2026-12-12T13:45:00Z",
   "pulse": [
@@ -1347,45 +1305,7 @@
    0,
    0,
    0,
-   0,
    1,
-   0
-  ]
- },
- {
-  "id": "8ba55f1f061eda07a06a259bc59753eb52e2493f",
-  "article_ids": [
-   "8ba55f1f061eda07a06a259bc59753eb52e2493f",
-   "f187a04bf035f546a13e872488fa5dd6197b1338",
-   "caad5a76868e2dde3af4e9d43788601b8b4a5b21"
-  ],
-  "lead_article_id": "f187a04bf035f546a13e872488fa5dd6197b1338",
-  "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
-  "source_name": "TechCrunch",
-  "first_reported_by": "Social Media Today",
-  "original_headline": "Threads gets its own version of Instagram’s ‘Close Friends’",
-  "headline": "Threads gets its own version of Instagram’s ‘Close Friends’",
-  "rewritten": false,
-  "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-  "outlets": [
-   "TechCrunch",
-   "Digital Trends",
-   "Social Media Today"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "social"
-  ],
-  "score": 1.125144,
-  "first_seen": "2026-12-10T21:35:54Z",
-  "last_updated": "2026-12-12T07:53:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0
   ]
@@ -1414,7 +1334,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.120446,
+  "score": 1.105188,
   "first_seen": "2026-12-11T02:09:10Z",
   "last_updated": "2026-12-12T14:00:20Z",
   "pulse": [
@@ -1424,8 +1344,121 @@
    0,
    0,
    0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "790ad90fc10355e16a505867bc3d5f45de4a3c4c",
+  "article_ids": [
+   "790ad90fc10355e16a505867bc3d5f45de4a3c4c",
+   "cfaa314bc328aaaa8c5ddbeecb2585cc92d67acf",
+   "f41c874083aadd94996d9b6a998ac58a6104574c"
+  ],
+  "lead_article_id": "cfaa314bc328aaaa8c5ddbeecb2585cc92d67acf",
+  "url": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps",
+  "source_name": "CNET",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
+  "headline": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
+  "rewritten": false,
+  "description": "It’s not mandatory — you can switch back to a password if you want.",
+  "outlets": [
+   "CNET",
+   "Android Authority",
+   "Digital Trends"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.10153,
+  "first_seen": "2026-12-11T09:46:40Z",
+  "last_updated": "2026-12-12T06:59:43Z",
+  "pulse": [
    0,
-   1
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
+  "article_ids": [
+   "08f08763efd5306aa57c3e816c9cf9083a26e3da",
+   "5c644d453f135e5a7a0828728f909a45d2d3e7ad"
+  ],
+  "lead_article_id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
+  "url": "https://www.neowin.net/news/windows-11-task-manager-cpu-speed-bug-confirmed-by-microsoft",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "Windows 11 Task Manager CPU speed bug confirmed by Microsoft",
+  "headline": "Windows 11 Task Manager CPU speed bug confirmed by Microsoft",
+  "rewritten": false,
+  "description": "Microsoft has confirmed the issue affects Windows 11 versions 24H2 through 26H2 and says a fix will come in a future update, with no timeline given.",
+  "outlets": [
+   "Neowin",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "chips"
+  ],
+  "score": 1.093161,
+  "first_seen": "2026-12-12T04:36:01Z",
+  "last_updated": "2026-12-12T07:16:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8a9c923eddc04ac9ba378f862ff4712c689d0ba5",
+  "article_ids": [
+   "445ab76f9994f8a8783657c5bd253cc6a3535c04",
+   "8a9c923eddc04ac9ba378f862ff4712c689d0ba5"
+  ],
+  "lead_article_id": "445ab76f9994f8a8783657c5bd253cc6a3535c04",
+  "url": "https://lwn.net/Articles/1113163",
+  "source_name": "LWN.net",
+  "first_reported_by": "LWN.net",
+  "original_headline": "Security updates for Friday",
+  "headline": "Security updates for Friday",
+  "rewritten": false,
+  "description": "Security updates have been issued by AlmaLinux (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), Debian (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), Fedora (ansible, ansible-core…",
+  "outlets": [
+   "LWN.net",
+   "Phoronix"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "microsoft"
+  ],
+  "score": 1.084588,
+  "first_seen": "2026-12-11T14:06:15Z",
+  "last_updated": "2026-12-12T10:52:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -1446,15 +1479,15 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.095395,
+  "score": 1.080478,
   "first_seen": "2026-12-12T13:15:00Z",
   "last_updated": "2026-12-12T13:15:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -1481,15 +1514,53 @@
    "apple",
    "mobile"
   ],
-  "score": 1.095395,
+  "score": 1.080478,
   "first_seen": "2026-12-12T13:15:00Z",
   "last_updated": "2026-12-12T13:15:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8ba55f1f061eda07a06a259bc59753eb52e2493f",
+  "article_ids": [
+   "8ba55f1f061eda07a06a259bc59753eb52e2493f",
+   "f187a04bf035f546a13e872488fa5dd6197b1338",
+   "caad5a76868e2dde3af4e9d43788601b8b4a5b21"
+  ],
+  "lead_article_id": "f187a04bf035f546a13e872488fa5dd6197b1338",
+  "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Social Media Today",
+  "original_headline": "Threads gets its own version of Instagram’s ‘Close Friends’",
+  "headline": "Threads gets its own version of Instagram’s ‘Close Friends’",
+  "rewritten": false,
+  "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+  "outlets": [
+   "TechCrunch",
+   "Digital Trends",
+   "Social Media Today"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "social"
+  ],
+  "score": 1.079801,
+  "first_seen": "2026-12-10T21:35:54Z",
+  "last_updated": "2026-12-12T07:53:49Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -1515,7 +1586,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.087499,
+  "score": 1.07269,
   "first_seen": "2026-12-12T11:00:08Z",
   "last_updated": "2026-12-12T11:00:08Z",
   "pulse": [
@@ -1549,7 +1620,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.087499,
+  "score": 1.07269,
   "first_seen": "2026-12-12T11:00:08Z",
   "last_updated": "2026-12-12T11:00:08Z",
   "pulse": [
@@ -1561,6 +1632,72 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "6c3d3c13dca3964578d414ad6125877f3a5755dc",
+  "article_ids": [
+   "6c3d3c13dca3964578d414ad6125877f3a5755dc"
+  ],
+  "lead_article_id": "6c3d3c13dca3964578d414ad6125877f3a5755dc",
+  "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+  "headline": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+  "rewritten": false,
+  "description": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers.",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.071356,
+  "first_seen": "2026-12-12T12:00:34Z",
+  "last_updated": "2026-12-12T12:00:34Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ec8c31cc897f419810978436313ae0651273e1a2",
+  "article_ids": [
+   "ec8c31cc897f419810978436313ae0651273e1a2"
+  ],
+  "lead_article_id": "ec8c31cc897f419810978436313ae0651273e1a2",
+  "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "headline": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "rewritten": false,
+  "description": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud.",
+  "outlets": [
+   "BleepingComputer"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 1.065257,
+  "first_seen": "2026-12-12T14:10:19Z",
+  "last_updated": "2026-12-12T14:10:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -1583,14 +1720,14 @@
   "topics": [
    "business"
   ],
-  "score": 1.079708,
+  "score": 1.065004,
   "first_seen": "2026-12-12T13:00:01Z",
   "last_updated": "2026-12-12T13:00:01Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1615,14 +1752,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.079691,
+  "score": 1.064987,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1650,14 +1787,14 @@
    "security",
    "ai"
   ],
-  "score": 1.079691,
+  "score": 1.064987,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1684,7 +1821,7 @@
   "topics": [
    "chips"
   ],
-  "score": 1.07445,
+  "score": 1.059818,
   "first_seen": "2026-12-12T14:05:00Z",
   "last_updated": "2026-12-12T14:05:00Z",
   "pulse": [
@@ -1721,17 +1858,51 @@
    "cloud",
    "ai"
   ],
-  "score": 1.073592,
+  "score": 1.058972,
   "first_seen": "2026-12-11T07:00:00Z",
   "last_updated": "2026-12-12T12:39:00Z",
   "pulse": [
-   0,
    0,
    1,
    0,
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7f9c4575a32e33116efa3ab0e1b915785dbadc87",
+  "article_ids": [
+   "7f9c4575a32e33116efa3ab0e1b915785dbadc87"
+  ],
+  "lead_article_id": "7f9c4575a32e33116efa3ab0e1b915785dbadc87",
+  "url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706",
+  "source_name": "The Atlantic",
+  "first_reported_by": "The Atlantic",
+  "original_headline": "So I Hired an AI Wife",
+  "headline": "So I Hired an AI Wife",
+  "rewritten": false,
+  "description": "It was surprisingly effective—but having a bot as the middleman between my family and me was disturbing.",
+  "outlets": [
+   "The Atlantic"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.052548,
+  "first_seen": "2026-12-12T13:57:51Z",
+  "last_updated": "2026-12-12T13:57:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -1756,7 +1927,7 @@
    "chips",
    "business"
   ],
-  "score": 1.056506,
+  "score": 1.042119,
   "first_seen": "2026-12-12T10:30:06Z",
   "last_updated": "2026-12-12T10:30:06Z",
   "pulse": [
@@ -1793,7 +1964,7 @@
    "microsoft",
    "security"
   ],
-  "score": 1.051311,
+  "score": 1.036994,
   "first_seen": "2026-12-11T17:00:00Z",
   "last_updated": "2026-12-12T09:44:28Z",
   "pulse": [
@@ -1825,11 +1996,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.030173,
+  "score": 1.016144,
   "first_seen": "2026-12-12T12:11:14Z",
   "last_updated": "2026-12-12T12:11:14Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -1857,7 +2028,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.027385,
+  "score": 1.013394,
   "first_seen": "2026-12-12T10:01:04Z",
   "last_updated": "2026-12-12T10:01:04Z",
   "pulse": [
@@ -1891,7 +2062,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.026479,
+  "score": 1.0125,
   "first_seen": "2026-12-12T10:00:09Z",
   "last_updated": "2026-12-12T10:00:09Z",
   "pulse": [
@@ -1925,7 +2096,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.019109,
+  "score": 1.00523,
   "first_seen": "2026-12-12T12:00:01Z",
   "last_updated": "2026-12-12T12:00:01Z",
   "pulse": [
@@ -1959,7 +2130,7 @@
   "topics": [
    "science"
   ],
-  "score": 1.019092,
+  "score": 1.005214,
   "first_seen": "2026-12-12T12:00:00Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -1991,7 +2162,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.019092,
+  "score": 1.005214,
   "first_seen": "2026-12-12T12:00:00Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -2025,7 +2196,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.019092,
+  "score": 1.005214,
   "first_seen": "2026-12-12T12:00:00Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -2060,17 +2231,51 @@
    "mobile",
    "ai"
   ],
-  "score": 1.009276,
+  "score": 0.995532,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
-   0,
    0,
    0,
    1,
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a71ddfaea534feb473e7a721fbe5810974318198",
+  "article_ids": [
+   "a71ddfaea534feb473e7a721fbe5810974318198"
+  ],
+  "lead_article_id": "a71ddfaea534feb473e7a721fbe5810974318198",
+  "url": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Huawei MatePad Air Z hands-on",
+  "headline": "Huawei MatePad Air Z hands-on",
+  "rewritten": false,
+  "description": "Huawei held its \"Widen the Wow” product launch event yesterday, where we got to see several of its devices go global after previously launching in China.",
+  "outlets": [
+   "GSMArena"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.98212,
+  "first_seen": "2026-12-12T14:01:02Z",
+  "last_updated": "2026-12-12T14:01:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -2094,7 +2299,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.994689,
+  "score": 0.981143,
   "first_seen": "2026-12-12T14:00:00Z",
   "last_updated": "2026-12-12T14:00:00Z",
   "pulse": [
@@ -2104,53 +2309,7 @@
    0,
    0,
    0,
-   0,
-   1
-  ]
- },
- {
-  "id": "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
-  "article_ids": [
-   "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
-   "34161df6e0594e01bc22a971452a40b15e25c600",
-   "98b8304d8e8ce1fbda7b2de05fd9dfdce3573221",
-   "ce0aeb56b9a9862a014e3dd6da23daf6bfb13af1",
-   "a70eb8897a8c749ef110bea25aa15472198f7023",
-   "209dbd295b7dc64e792e46a785773bb8ab727793"
-  ],
-  "lead_article_id": "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
-  "headline": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
-  "rewritten": false,
-  "description": "President Donald Trump signed a memorandum on Friday to strengthen US cybersecurity aiming to increase the use of AI in cyber defenses and obliging companies to share more information about hacking incidents, according…",
-  "outlets": [
-   "Bloomberg",
-   "Associated Press",
-   "The Washington Post",
-   "Axios",
-   "CyberScoop",
-   "Nextgov/FCW"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "policy",
-   "security",
-   "ai"
-  ],
-  "score": 0.990534,
-  "first_seen": "2026-12-11T21:45:31Z",
-  "last_updated": "2026-12-11T23:03:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
+   1,
    0
   ]
  },
@@ -2172,7 +2331,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.990081,
+  "score": 0.976598,
   "first_seen": "2026-12-12T11:30:00Z",
   "last_updated": "2026-12-12T11:30:00Z",
   "pulse": [
@@ -2207,12 +2366,502 @@
    "ai",
    "security"
   ],
-  "score": 0.985275,
+  "score": 0.971858,
   "first_seen": "2026-12-12T12:35:00Z",
   "last_updated": "2026-12-12T12:35:00Z",
   "pulse": [
    0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "511a3756974c54f0646b80c903eddc2bb21f0878",
+  "article_ids": [
+   "511a3756974c54f0646b80c903eddc2bb21f0878"
+  ],
+  "lead_article_id": "511a3756974c54f0646b80c903eddc2bb21f0878",
+  "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year",
+  "source_name": "Electrek",
+  "first_reported_by": "Electrek",
+  "original_headline": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
+  "headline": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
+  "rewritten": false,
+  "description": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months.",
+  "outlets": [
+   "Electrek"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.969314,
+  "first_seen": "2026-12-12T13:47:24Z",
+  "last_updated": "2026-12-12T13:47:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a21831f319f56d90f4be274e86926ee9705d0b16",
+  "article_ids": [
+   "a21831f319f56d90f4be274e86926ee9705d0b16",
+   "5cbaf6714e6295023b3af417135a947c01a921fd"
+  ],
+  "lead_article_id": "a21831f319f56d90f4be274e86926ee9705d0b16",
+  "url": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "AI Agent Skills Submitted For Linux 7.5",
+  "headline": "AI Agent Skills Submitted For Linux 7.5",
+  "rewritten": false,
+  "description": "The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...",
+  "outlets": [
+   "InfoQ",
+   "Phoronix"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "open-source"
+  ],
+  "score": 0.967494,
+  "first_seen": "2026-12-11T11:23:15Z",
+  "last_updated": "2026-12-12T09:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4efafad89b5709673039560392c8b3eebb16b2fb",
+  "article_ids": [
+   "4efafad89b5709673039560392c8b3eebb16b2fb"
+  ],
+  "lead_article_id": "4efafad89b5709673039560392c8b3eebb16b2fb",
+  "url": "https://www.androidpolice.com/droppy-mac-android-utility-file-sharing",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "Droppy finally lets me control and transfer files between my Mac and Android in an instant",
+  "headline": "Droppy finally lets me control and transfer files between my Mac and Android in an instant",
+  "rewritten": false,
+  "description": "Finally an app that does everything",
+  "outlets": [
+   "Android Police"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple",
+   "google",
+   "mobile"
+  ],
+  "score": 0.967232,
+  "first_seen": "2026-12-12T13:45:10Z",
+  "last_updated": "2026-12-12T13:45:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7bff97e01c2f1203f9b3a7a5f2d31baf6ddfc8cc",
+  "article_ids": [
+   "7bff97e01c2f1203f9b3a7a5f2d31baf6ddfc8cc"
+  ],
+  "lead_article_id": "7bff97e01c2f1203f9b3a7a5f2d31baf6ddfc8cc",
+  "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+  "headline": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+  "rewritten": false,
+  "description": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
+  "outlets": [
+   "PC Gamer"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.965588,
+  "first_seen": "2026-12-12T13:43:24Z",
+  "last_updated": "2026-12-12T13:43:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a82e2b4801f40dfd82a0215b4556cfa63eeab24b",
+  "article_ids": [
+   "a82e2b4801f40dfd82a0215b4556cfa63eeab24b"
+  ],
+  "lead_article_id": "a82e2b4801f40dfd82a0215b4556cfa63eeab24b",
+  "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+  "source_name": "CoinDesk",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+  "headline": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "CoinDesk"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "crypto"
+  ],
+  "score": 0.960582,
+  "first_seen": "2026-12-12T13:38:00Z",
+  "last_updated": "2026-12-12T13:38:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5c0eb7c1d14d92257735a8a2dd7eb8341668b726",
+  "article_ids": [
+   "5c0eb7c1d14d92257735a8a2dd7eb8341668b726"
+  ],
+  "lead_article_id": "5c0eb7c1d14d92257735a8a2dd7eb8341668b726",
+  "url": "https://www.neowin.net/news/hotschedules-confirms-outage-struck-after-confirmed-microsoft-net-flaw-fix",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "After ExamSoft, HotSchedules confirms outage hit following Microsoft .NET flaw fix",
+  "headline": "After ExamSoft, HotSchedules confirms outage hit following Microsoft .NET flaw fix",
+  "rewritten": false,
+  "description": "Following ExamSoft, HotSchedules could also be experiencing hours-long downtime due to Microsoft .NET flaw mitigation.",
+  "outlets": [
+   "Neowin"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft",
+   "cloud"
+  ],
+  "score": 0.957596,
+  "first_seen": "2026-12-12T13:34:46Z",
+  "last_updated": "2026-12-12T13:34:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9a1063c2764c0dddb0a88cd1466d51734d88e3cc",
+  "article_ids": [
+   "9a1063c2764c0dddb0a88cd1466d51734d88e3cc"
+  ],
+  "lead_article_id": "9a1063c2764c0dddb0a88cd1466d51734d88e3cc",
+  "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+  "headline": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+  "rewritten": false,
+  "description": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastest-growing cities, it is…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.954454,
+  "first_seen": "2026-12-12T10:00:33Z",
+  "last_updated": "2026-12-12T10:00:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c0c42cf969670a08a1cbd5d2ba2f9191a22edcf0",
+  "article_ids": [
+   "c0c42cf969670a08a1cbd5d2ba2f9191a22edcf0"
+  ],
+  "lead_article_id": "c0c42cf969670a08a1cbd5d2ba2f9191a22edcf0",
+  "url": "https://www.polygon.com/denshattack-sequel-talks-future-plans",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
+  "headline": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
+  "rewritten": false,
+  "description": "Denshattack! director David Jaumandreu said the studio isn’t planning a sequel, but has more on the way for the base game.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.953472,
+  "first_seen": "2026-12-12T13:30:17Z",
+  "last_updated": "2026-12-12T13:30:17Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "75765b02507d3c87b6fc86f83e35cec60e8e781c",
+  "article_ids": [
+   "75765b02507d3c87b6fc86f83e35cec60e8e781c"
+  ],
+  "lead_article_id": "75765b02507d3c87b6fc86f83e35cec60e8e781c",
+  "url": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like",
+  "source_name": "InsideEVs",
+  "first_reported_by": "InsideEVs",
+  "original_headline": "Nobody Can Agree On What A Robotaxi Should Look Like",
+  "headline": "Nobody Can Agree On What A Robotaxi Should Look Like",
+  "rewritten": false,
+  "description": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like.",
+  "outlets": [
+   "InsideEVs"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.953212,
+  "first_seen": "2026-12-12T13:30:00Z",
+  "last_updated": "2026-12-12T13:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e3a3aaefe90b3a9d916edd57b9971a07f226752a",
+  "article_ids": [
+   "e3a3aaefe90b3a9d916edd57b9971a07f226752a"
+  ],
+  "lead_article_id": "e3a3aaefe90b3a9d916edd57b9971a07f226752a",
+  "url": "https://www.wired.com/story/gifts-for-book-lovers",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+  "headline": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+  "rewritten": false,
+  "description": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.952457,
+  "first_seen": "2026-12-12T11:04:00Z",
+  "last_updated": "2026-12-12T11:04:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
+  "article_ids": [
+   "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
+   "34161df6e0594e01bc22a971452a40b15e25c600",
+   "98b8304d8e8ce1fbda7b2de05fd9dfdce3573221",
+   "ce0aeb56b9a9862a014e3dd6da23daf6bfb13af1",
+   "a70eb8897a8c749ef110bea25aa15472198f7023",
+   "209dbd295b7dc64e792e46a785773bb8ab727793"
+  ],
+  "lead_article_id": "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+  "headline": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+  "rewritten": false,
+  "description": "President Donald Trump signed a memorandum on Friday to strengthen US cybersecurity aiming to increase the use of AI in cyber defenses and obliging companies to share more information about hacking incidents, according…",
+  "outlets": [
+   "Bloomberg",
+   "Associated Press",
+   "The Washington Post",
+   "Axios",
+   "CyberScoop",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "policy",
+   "security",
+   "ai"
+  ],
+  "score": 0.950616,
+  "first_seen": "2026-12-11T21:45:31Z",
+  "last_updated": "2026-12-11T23:03:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "870e9776e20b9bb1d3391ff490afc71c030fff10",
+  "article_ids": [
+   "870e9776e20b9bb1d3391ff490afc71c030fff10"
+  ],
+  "lead_article_id": "870e9776e20b9bb1d3391ff490afc71c030fff10",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2R0UxczczajNLT0tEZlFQNXRQMkNHNWZINEJLV3FtdjJYQVpYLVhRaDJldFZnQ083S1A0bmxhWVN5cXVnRnkxNmxlSXNIcDh2UjZMdXhtSk5abi1kS2JZMzFDLUNQUnZXUGlB",
+  "source_name": "Axios",
+  "first_reported_by": "Axios",
+  "original_headline": "AI-fueled chaos marches into everyday life",
+  "headline": "AI-fueled chaos marches into everyday life",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Axios"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.950136,
+  "first_seen": "2026-12-12T11:01:28Z",
+  "last_updated": "2026-12-12T11:01:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b92710f204e951536f9d7523b07c05c31474018e",
+  "article_ids": [
+   "b92710f204e951536f9d7523b07c05c31474018e"
+  ],
+  "lead_article_id": "b92710f204e951536f9d7523b07c05c31474018e",
+  "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "headline": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "rewritten": false,
+  "description": "95,000 pages: A transcription odyssey.",
+  "outlets": [
+   "Ars Technica"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "space"
+  ],
+  "score": 0.949664,
+  "first_seen": "2026-12-12T11:00:57Z",
+  "last_updated": "2026-12-12T11:00:57Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "aa0746f844ca158b8bd45535e473c7af63402179",
+  "article_ids": [
+   "aa0746f844ca158b8bd45535e473c7af63402179"
+  ],
+  "lead_article_id": "aa0746f844ca158b8bd45535e473c7af63402179",
+  "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+  "headline": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+  "rewritten": false,
+  "description": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.944191,
+  "first_seen": "2026-12-12T12:05:00Z",
+  "last_updated": "2026-12-12T12:05:00Z",
+  "pulse": [
+   0,
+   0,
    0,
    0,
    0,
@@ -2293,453 +2942,9 @@
    "business",
    "policy"
   ],
-  "score": 0.983705,
+  "score": 0.944061,
   "first_seen": "2026-12-08T09:38:35Z",
   "last_updated": "2026-12-11T22:29:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "511a3756974c54f0646b80c903eddc2bb21f0878",
-  "article_ids": [
-   "511a3756974c54f0646b80c903eddc2bb21f0878"
-  ],
-  "lead_article_id": "511a3756974c54f0646b80c903eddc2bb21f0878",
-  "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year",
-  "source_name": "Electrek",
-  "first_reported_by": "Electrek",
-  "original_headline": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
-  "headline": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
-  "rewritten": false,
-  "description": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months.",
-  "outlets": [
-   "Electrek"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.982696,
-  "first_seen": "2026-12-12T13:47:24Z",
-  "last_updated": "2026-12-12T13:47:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "a21831f319f56d90f4be274e86926ee9705d0b16",
-  "article_ids": [
-   "a21831f319f56d90f4be274e86926ee9705d0b16",
-   "5cbaf6714e6295023b3af417135a947c01a921fd"
-  ],
-  "lead_article_id": "a21831f319f56d90f4be274e86926ee9705d0b16",
-  "url": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "AI Agent Skills Submitted For Linux 7.5",
-  "headline": "AI Agent Skills Submitted For Linux 7.5",
-  "rewritten": false,
-  "description": "The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...",
-  "outlets": [
-   "InfoQ",
-   "Phoronix"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "score": 0.980851,
-  "first_seen": "2026-12-11T11:23:15Z",
-  "last_updated": "2026-12-12T09:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4efafad89b5709673039560392c8b3eebb16b2fb",
-  "article_ids": [
-   "4efafad89b5709673039560392c8b3eebb16b2fb"
-  ],
-  "lead_article_id": "4efafad89b5709673039560392c8b3eebb16b2fb",
-  "url": "https://www.androidpolice.com/droppy-mac-android-utility-file-sharing",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "Droppy finally lets me control and transfer files between my Mac and Android in an instant",
-  "headline": "Droppy finally lets me control and transfer files between my Mac and Android in an instant",
-  "rewritten": false,
-  "description": "Finally an app that does everything",
-  "outlets": [
-   "Android Police"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "google",
-   "mobile"
-  ],
-  "score": 0.980586,
-  "first_seen": "2026-12-12T13:45:10Z",
-  "last_updated": "2026-12-12T13:45:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "7bff97e01c2f1203f9b3a7a5f2d31baf6ddfc8cc",
-  "article_ids": [
-   "7bff97e01c2f1203f9b3a7a5f2d31baf6ddfc8cc"
-  ],
-  "lead_article_id": "7bff97e01c2f1203f9b3a7a5f2d31baf6ddfc8cc",
-  "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game",
-  "source_name": "PC Gamer",
-  "first_reported_by": "PC Gamer",
-  "original_headline": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-  "headline": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-  "rewritten": false,
-  "description": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
-  "outlets": [
-   "PC Gamer"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.978919,
-  "first_seen": "2026-12-12T13:43:24Z",
-  "last_updated": "2026-12-12T13:43:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "a82e2b4801f40dfd82a0215b4556cfa63eeab24b",
-  "article_ids": [
-   "a82e2b4801f40dfd82a0215b4556cfa63eeab24b"
-  ],
-  "lead_article_id": "a82e2b4801f40dfd82a0215b4556cfa63eeab24b",
-  "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-  "headline": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "crypto"
-  ],
-  "score": 0.973843,
-  "first_seen": "2026-12-12T13:38:00Z",
-  "last_updated": "2026-12-12T13:38:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "5c0eb7c1d14d92257735a8a2dd7eb8341668b726",
-  "article_ids": [
-   "5c0eb7c1d14d92257735a8a2dd7eb8341668b726"
-  ],
-  "lead_article_id": "5c0eb7c1d14d92257735a8a2dd7eb8341668b726",
-  "url": "https://www.neowin.net/news/hotschedules-confirms-outage-struck-after-confirmed-microsoft-net-flaw-fix",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "After ExamSoft, HotSchedules confirms outage hit following Microsoft .NET flaw fix",
-  "headline": "After ExamSoft, HotSchedules confirms outage hit following Microsoft .NET flaw fix",
-  "rewritten": false,
-  "description": "Following ExamSoft, HotSchedules could also be experiencing hours-long downtime due to Microsoft .NET flaw mitigation.",
-  "outlets": [
-   "Neowin"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft",
-   "cloud"
-  ],
-  "score": 0.970817,
-  "first_seen": "2026-12-12T13:34:46Z",
-  "last_updated": "2026-12-12T13:34:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "9a1063c2764c0dddb0a88cd1466d51734d88e3cc",
-  "article_ids": [
-   "9a1063c2764c0dddb0a88cd1466d51734d88e3cc"
-  ],
-  "lead_article_id": "9a1063c2764c0dddb0a88cd1466d51734d88e3cc",
-  "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
-  "headline": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
-  "rewritten": false,
-  "description": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastest-growing cities, it is…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.967632,
-  "first_seen": "2026-12-12T10:00:33Z",
-  "last_updated": "2026-12-12T10:00:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c0c42cf969670a08a1cbd5d2ba2f9191a22edcf0",
-  "article_ids": [
-   "c0c42cf969670a08a1cbd5d2ba2f9191a22edcf0"
-  ],
-  "lead_article_id": "c0c42cf969670a08a1cbd5d2ba2f9191a22edcf0",
-  "url": "https://www.polygon.com/denshattack-sequel-talks-future-plans",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
-  "headline": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
-  "rewritten": false,
-  "description": "Denshattack! director David Jaumandreu said the studio isn’t planning a sequel, but has more on the way for the base game.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.966636,
-  "first_seen": "2026-12-12T13:30:17Z",
-  "last_updated": "2026-12-12T13:30:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "75765b02507d3c87b6fc86f83e35cec60e8e781c",
-  "article_ids": [
-   "75765b02507d3c87b6fc86f83e35cec60e8e781c"
-  ],
-  "lead_article_id": "75765b02507d3c87b6fc86f83e35cec60e8e781c",
-  "url": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like",
-  "source_name": "InsideEVs",
-  "first_reported_by": "InsideEVs",
-  "original_headline": "Nobody Can Agree On What A Robotaxi Should Look Like",
-  "headline": "Nobody Can Agree On What A Robotaxi Should Look Like",
-  "rewritten": false,
-  "description": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like.",
-  "outlets": [
-   "InsideEVs"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.966372,
-  "first_seen": "2026-12-12T13:30:00Z",
-  "last_updated": "2026-12-12T13:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "e3a3aaefe90b3a9d916edd57b9971a07f226752a",
-  "article_ids": [
-   "e3a3aaefe90b3a9d916edd57b9971a07f226752a"
-  ],
-  "lead_article_id": "e3a3aaefe90b3a9d916edd57b9971a07f226752a",
-  "url": "https://www.wired.com/story/gifts-for-book-lovers",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-  "headline": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-  "rewritten": false,
-  "description": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-  "outlets": [
-   "Wired"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.965606,
-  "first_seen": "2026-12-12T11:04:00Z",
-  "last_updated": "2026-12-12T11:04:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "870e9776e20b9bb1d3391ff490afc71c030fff10",
-  "article_ids": [
-   "870e9776e20b9bb1d3391ff490afc71c030fff10"
-  ],
-  "lead_article_id": "870e9776e20b9bb1d3391ff490afc71c030fff10",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2R0UxczczajNLT0tEZlFQNXRQMkNHNWZINEJLV3FtdjJYQVpYLVhRaDJldFZnQ083S1A0bmxhWVN5cXVnRnkxNmxlSXNIcDh2UjZMdXhtSk5abi1kS2JZMzFDLUNQUnZXUGlB",
-  "source_name": "Axios",
-  "first_reported_by": "Axios",
-  "original_headline": "AI-fueled chaos marches into everyday life",
-  "headline": "AI-fueled chaos marches into everyday life",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Axios"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.963254,
-  "first_seen": "2026-12-12T11:01:28Z",
-  "last_updated": "2026-12-12T11:01:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b92710f204e951536f9d7523b07c05c31474018e",
-  "article_ids": [
-   "b92710f204e951536f9d7523b07c05c31474018e"
-  ],
-  "lead_article_id": "b92710f204e951536f9d7523b07c05c31474018e",
-  "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-  "headline": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-  "rewritten": false,
-  "description": "95,000 pages: A transcription odyssey.",
-  "outlets": [
-   "Ars Technica"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "space"
-  ],
-  "score": 0.962775,
-  "first_seen": "2026-12-12T11:00:57Z",
-  "last_updated": "2026-12-12T11:00:57Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "aa0746f844ca158b8bd45535e473c7af63402179",
-  "article_ids": [
-   "aa0746f844ca158b8bd45535e473c7af63402179"
-  ],
-  "lead_article_id": "aa0746f844ca158b8bd45535e473c7af63402179",
-  "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
-  "headline": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
-  "rewritten": false,
-  "description": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine.",
-  "outlets": [
-   "Tom's Hardware"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 0.957226,
-  "first_seen": "2026-12-12T12:05:00Z",
-  "last_updated": "2026-12-12T12:05:00Z",
   "pulse": [
    0,
    0,
@@ -2772,15 +2977,15 @@
    "mobile",
    "google"
   ],
-  "score": 0.949953,
+  "score": 0.937017,
   "first_seen": "2026-12-12T13:12:12Z",
   "last_updated": "2026-12-12T13:12:12Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -2806,7 +3011,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.946281,
+  "score": 0.933394,
   "first_seen": "2026-12-12T10:43:00Z",
   "last_updated": "2026-12-12T10:43:00Z",
   "pulse": [
@@ -2838,14 +3043,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.939283,
+  "score": 0.926492,
   "first_seen": "2026-12-12T13:00:28Z",
   "last_updated": "2026-12-12T13:00:28Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2872,14 +3077,14 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.939163,
+  "score": 0.926373,
   "first_seen": "2026-12-12T13:00:20Z",
   "last_updated": "2026-12-12T13:00:20Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2906,14 +3111,14 @@
   "topics": [
    "google"
   ],
-  "score": 0.939117,
+  "score": 0.926329,
   "first_seen": "2026-12-12T13:00:17Z",
   "last_updated": "2026-12-12T13:00:17Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2941,14 +3146,14 @@
    "mobile",
    "google"
   ],
-  "score": 0.939012,
+  "score": 0.926225,
   "first_seen": "2026-12-12T13:00:10Z",
   "last_updated": "2026-12-12T13:00:10Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -2975,14 +3180,14 @@
   "topics": [
    "google"
   ],
-  "score": 0.938891,
+  "score": 0.926106,
   "first_seen": "2026-12-12T13:00:02Z",
   "last_updated": "2026-12-12T13:00:02Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3009,14 +3214,14 @@
   "topics": [
    "space"
   ],
-  "score": 0.938861,
+  "score": 0.926076,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3041,14 +3246,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.938861,
+  "score": 0.926076,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3075,14 +3280,14 @@
   "topics": [
    "ev"
   ],
-  "score": 0.938861,
+  "score": 0.926076,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3107,14 +3312,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.938861,
+  "score": 0.926076,
   "first_seen": "2026-12-12T13:00:00Z",
   "last_updated": "2026-12-12T13:00:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3141,7 +3346,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.929976,
+  "score": 0.917311,
   "first_seen": "2026-12-12T11:35:00Z",
   "last_updated": "2026-12-12T11:35:00Z",
   "pulse": [
@@ -3175,13 +3380,13 @@
   "topics": [
    "ev"
   ],
-  "score": 0.929135,
+  "score": 0.916483,
   "first_seen": "2026-12-12T12:49:11Z",
   "last_updated": "2026-12-12T12:49:11Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3209,13 +3414,13 @@
   "topics": [
    "open-source"
   ],
-  "score": 0.922066,
+  "score": 0.90951,
   "first_seen": "2026-12-12T12:41:15Z",
   "last_updated": "2026-12-12T12:41:15Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3243,13 +3448,13 @@
   "topics": [
    "social"
   ],
-  "score": 0.917271,
+  "score": 0.904779,
   "first_seen": "2026-12-12T12:35:50Z",
   "last_updated": "2026-12-12T12:35:50Z",
   "pulse": [
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3277,12 +3482,12 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.913305,
+  "score": 0.900868,
   "first_seen": "2026-12-12T12:31:20Z",
   "last_updated": "2026-12-12T12:31:20Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3309,12 +3514,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.908774,
+  "score": 0.896398,
   "first_seen": "2026-12-12T12:26:10Z",
   "last_updated": "2026-12-12T12:26:10Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -3343,7 +3548,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.886466,
+  "score": 0.874394,
   "first_seen": "2026-12-12T12:00:21Z",
   "last_updated": "2026-12-12T12:00:21Z",
   "pulse": [
@@ -3377,7 +3582,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.886409,
+  "score": 0.874338,
   "first_seen": "2026-12-12T12:00:17Z",
   "last_updated": "2026-12-12T12:00:17Z",
   "pulse": [
@@ -3412,7 +3617,7 @@
    "mobile",
    "google"
   ],
-  "score": 0.886309,
+  "score": 0.87424,
   "first_seen": "2026-12-12T12:00:10Z",
   "last_updated": "2026-12-12T12:00:10Z",
   "pulse": [
@@ -3444,7 +3649,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.886167,
+  "score": 0.874099,
   "first_seen": "2026-12-12T12:00:00Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -3479,7 +3684,7 @@
    "ai",
    "business"
   ],
-  "score": 0.885215,
+  "score": 0.87316,
   "first_seen": "2026-12-12T11:58:53Z",
   "last_updated": "2026-12-12T11:58:53Z",
   "pulse": [
@@ -3513,7 +3718,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.875617,
+  "score": 0.863693,
   "first_seen": "2026-12-12T09:22:23Z",
   "last_updated": "2026-12-12T09:22:23Z",
   "pulse": [
@@ -3547,7 +3752,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.875146,
+  "score": 0.863228,
   "first_seen": "2026-12-12T11:47:00Z",
   "last_updated": "2026-12-12T11:47:00Z",
   "pulse": [
@@ -3582,7 +3787,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.873182,
+  "score": 0.861291,
   "first_seen": "2026-12-12T11:44:40Z",
   "last_updated": "2026-12-12T11:44:40Z",
   "pulse": [
@@ -3617,7 +3822,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.867902,
+  "score": 0.856083,
   "first_seen": "2026-12-12T11:38:22Z",
   "last_updated": "2026-12-12T11:38:22Z",
   "pulse": [
@@ -3651,7 +3856,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.861078,
+  "score": 0.849352,
   "first_seen": "2026-12-12T11:30:10Z",
   "last_updated": "2026-12-12T11:30:10Z",
   "pulse": [
@@ -3685,7 +3890,7 @@
   "topics": [
    "crypto"
   ],
-  "score": 0.859835,
+  "score": 0.848126,
   "first_seen": "2026-12-12T11:28:40Z",
   "last_updated": "2026-12-12T11:28:40Z",
   "pulse": [
@@ -3719,7 +3924,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 0.842437,
+  "score": 0.830965,
   "first_seen": "2026-12-12T11:07:26Z",
   "last_updated": "2026-12-12T11:07:26Z",
   "pulse": [
@@ -3753,7 +3958,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.841505,
+  "score": 0.830046,
   "first_seen": "2026-12-12T11:06:17Z",
   "last_updated": "2026-12-12T11:06:17Z",
   "pulse": [
@@ -3787,7 +3992,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.839792,
+  "score": 0.828356,
   "first_seen": "2026-12-12T11:04:10Z",
   "last_updated": "2026-12-12T11:04:10Z",
   "pulse": [
@@ -3823,7 +4028,7 @@
    "mobile",
    "ev"
   ],
-  "score": 0.836739,
+  "score": 0.825344,
   "first_seen": "2026-12-12T11:00:23Z",
   "last_updated": "2026-12-12T11:00:23Z",
   "pulse": [
@@ -3857,7 +4062,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.836699,
+  "score": 0.825305,
   "first_seen": "2026-12-12T11:00:20Z",
   "last_updated": "2026-12-12T11:00:20Z",
   "pulse": [
@@ -3891,7 +4096,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.836659,
+  "score": 0.825265,
   "first_seen": "2026-12-12T11:00:17Z",
   "last_updated": "2026-12-12T11:00:17Z",
   "pulse": [
@@ -3925,7 +4130,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.836659,
+  "score": 0.825265,
   "first_seen": "2026-12-12T11:00:17Z",
   "last_updated": "2026-12-12T11:00:17Z",
   "pulse": [
@@ -3961,7 +4166,7 @@
    "mobile",
    "gaming"
   ],
-  "score": 0.836565,
+  "score": 0.825172,
   "first_seen": "2026-12-12T11:00:10Z",
   "last_updated": "2026-12-12T11:00:10Z",
   "pulse": [
@@ -3995,9 +4200,78 @@
   "topics": [
    "open-source"
   ],
-  "score": 0.834963,
+  "score": 0.823593,
   "first_seen": "2026-12-12T08:33:00Z",
   "last_updated": "2026-12-12T08:33:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9fa4544099130afd168710ed3c2be51dcabfa2a2",
+  "article_ids": [
+   "9fa4544099130afd168710ed3c2be51dcabfa2a2"
+  ],
+  "lead_article_id": "9fa4544099130afd168710ed3c2be51dcabfa2a2",
+  "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "source_name": "The Hacker News",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+  "headline": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+  "rewritten": false,
+  "description": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.",
+  "outlets": [
+   "The Hacker News"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 0.819854,
+  "first_seen": "2026-12-12T10:53:27Z",
+  "last_updated": "2026-12-12T10:53:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e913f42b6af37cbb8b19f135160da36195d39023",
+  "article_ids": [
+   "e913f42b6af37cbb8b19f135160da36195d39023"
+  ],
+  "lead_article_id": "e913f42b6af37cbb8b19f135160da36195d39023",
+  "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+  "headline": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+  "rewritten": false,
+  "description": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
+  "outlets": [
+   "Phoronix"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "open-source"
+  ],
+  "score": 0.809527,
+  "first_seen": "2026-12-12T10:40:17Z",
+  "last_updated": "2026-12-12T10:40:17Z",
   "pulse": [
    0,
    0,
@@ -4047,112 +4321,9 @@
   "topics": [
    "security"
   ],
-  "score": 0.832844,
+  "score": 0.799281,
   "first_seen": "2026-12-10T08:00:00Z",
   "last_updated": "2026-12-11T20:59:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9fa4544099130afd168710ed3c2be51dcabfa2a2",
-  "article_ids": [
-   "9fa4544099130afd168710ed3c2be51dcabfa2a2"
-  ],
-  "lead_article_id": "9fa4544099130afd168710ed3c2be51dcabfa2a2",
-  "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-  "source_name": "The Hacker News",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-  "headline": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-  "rewritten": false,
-  "description": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.",
-  "outlets": [
-   "The Hacker News"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.831173,
-  "first_seen": "2026-12-12T10:53:27Z",
-  "last_updated": "2026-12-12T10:53:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8a9c923eddc04ac9ba378f862ff4712c689d0ba5",
-  "article_ids": [
-   "8a9c923eddc04ac9ba378f862ff4712c689d0ba5"
-  ],
-  "lead_article_id": "8a9c923eddc04ac9ba378f862ff4712c689d0ba5",
-  "url": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
-  "headline": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
-  "rewritten": false,
-  "description": "Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux...",
-  "outlets": [
-   "Phoronix"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.830626,
-  "first_seen": "2026-12-12T10:52:46Z",
-  "last_updated": "2026-12-12T10:52:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e913f42b6af37cbb8b19f135160da36195d39023",
-  "article_ids": [
-   "e913f42b6af37cbb8b19f135160da36195d39023"
-  ],
-  "lead_article_id": "e913f42b6af37cbb8b19f135160da36195d39023",
-  "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
-  "headline": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
-  "rewritten": false,
-  "description": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
-  "outlets": [
-   "Phoronix"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security",
-   "open-source"
-  ],
-  "score": 0.820704,
-  "first_seen": "2026-12-12T10:40:17Z",
-  "last_updated": "2026-12-12T10:40:17Z",
   "pulse": [
    0,
    0,
@@ -4184,7 +4355,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.790043,
+  "score": 0.779284,
   "first_seen": "2026-12-12T10:00:44Z",
   "last_updated": "2026-12-12T10:00:44Z",
   "pulse": [
@@ -4216,7 +4387,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.789485,
+  "score": 0.778734,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -4251,7 +4422,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.789485,
+  "score": 0.778734,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -4286,7 +4457,7 @@
    "chips",
    "policy"
   ],
-  "score": 0.783302,
+  "score": 0.772635,
   "first_seen": "2026-12-12T09:51:50Z",
   "last_updated": "2026-12-12T09:51:50Z",
   "pulse": [
@@ -4320,7 +4491,7 @@
   "topics": [
    "science"
   ],
-  "score": 0.773698,
+  "score": 0.763162,
   "first_seen": "2026-12-12T11:00:00Z",
   "last_updated": "2026-12-12T11:00:00Z",
   "pulse": [
@@ -4354,7 +4525,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.767035,
+  "score": 0.756589,
   "first_seen": "2026-12-12T09:30:02Z",
   "last_updated": "2026-12-12T09:30:02Z",
   "pulse": [
@@ -4388,7 +4559,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.748254,
+  "score": 0.738064,
   "first_seen": "2026-12-12T09:04:17Z",
   "last_updated": "2026-12-12T09:04:17Z",
   "pulse": [
@@ -4422,7 +4593,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.745378,
+  "score": 0.735228,
   "first_seen": "2026-12-12T09:00:17Z",
   "last_updated": "2026-12-12T09:00:17Z",
   "pulse": [
@@ -4454,7 +4625,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.745175,
+  "score": 0.735027,
   "first_seen": "2026-12-12T09:00:00Z",
   "last_updated": "2026-12-12T09:00:00Z",
   "pulse": [
@@ -4486,7 +4657,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.745175,
+  "score": 0.735027,
   "first_seen": "2026-12-12T09:00:00Z",
   "last_updated": "2026-12-12T09:00:00Z",
   "pulse": [
@@ -4520,7 +4691,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 0.73032,
+  "score": 0.720374,
   "first_seen": "2026-12-12T08:39:05Z",
   "last_updated": "2026-12-12T08:39:05Z",
   "pulse": [
@@ -4554,7 +4725,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.730284,
+  "score": 0.720339,
   "first_seen": "2026-12-12T08:39:02Z",
   "last_updated": "2026-12-12T08:39:02Z",
   "pulse": [
@@ -4590,9 +4761,41 @@
   "topics": [
    "ai"
   ],
-  "score": 0.722867,
+  "score": 0.693735,
   "first_seen": "2026-12-11T11:30:09Z",
   "last_updated": "2026-12-12T06:19:44Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "124f6e7b215da0c8eb38bc795eb1eea661fa2ac9",
+  "article_ids": [
+   "124f6e7b215da0c8eb38bc795eb1eea661fa2ac9"
+  ],
+  "lead_article_id": "124f6e7b215da0c8eb38bc795eb1eea661fa2ac9",
+  "url": "https://www.techradar.com/pro/notion-review",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Notion review",
+  "headline": "Notion review",
+  "rewritten": false,
+  "description": "An in-depth review of project management platform Notion, covering crucial factors like its features, customer service, and ease of use.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.687425,
+  "first_seen": "2026-12-12T08:10:00Z",
+  "last_updated": "2026-12-12T08:10:00Z",
   "pulse": [
    0,
    0,
@@ -4639,41 +4842,9 @@
    "google",
    "mobile"
   ],
-  "score": 0.712138,
+  "score": 0.683439,
   "first_seen": "2026-12-10T19:55:00Z",
   "last_updated": "2026-12-12T01:01:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "124f6e7b215da0c8eb38bc795eb1eea661fa2ac9",
-  "article_ids": [
-   "124f6e7b215da0c8eb38bc795eb1eea661fa2ac9"
-  ],
-  "lead_article_id": "124f6e7b215da0c8eb38bc795eb1eea661fa2ac9",
-  "url": "https://www.techradar.com/pro/notion-review",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Notion review",
-  "headline": "Notion review",
-  "rewritten": false,
-  "description": "An in-depth review of project management platform Notion, covering crucial factors like its features, customer service, and ease of use.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.710155,
-  "first_seen": "2026-12-12T08:10:00Z",
-  "last_updated": "2026-12-12T08:10:00Z",
   "pulse": [
    0,
    0,
@@ -4707,7 +4878,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.707774,
+  "score": 0.679251,
   "first_seen": "2026-12-11T06:00:01Z",
   "last_updated": "2026-12-12T06:00:13Z",
   "pulse": [
@@ -4741,7 +4912,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.700403,
+  "score": 0.672177,
   "first_seen": "2026-12-12T08:02:14Z",
   "last_updated": "2026-12-12T08:02:14Z",
   "pulse": [
@@ -4773,7 +4944,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.698686,
+  "score": 0.670529,
   "first_seen": "2026-12-12T08:01:23Z",
   "last_updated": "2026-12-12T08:01:23Z",
   "pulse": [
@@ -4807,7 +4978,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.6959,
+  "score": 0.667855,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -4839,7 +5010,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.6959,
+  "score": 0.667855,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -4873,7 +5044,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.6959,
+  "score": 0.667855,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -4905,7 +5076,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.6959,
+  "score": 0.667855,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -4939,7 +5110,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.683945,
+  "score": 0.656382,
   "first_seen": "2026-12-12T07:54:00Z",
   "last_updated": "2026-12-12T07:54:00Z",
   "pulse": [
@@ -4985,7 +5156,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.657494,
+  "score": 0.630997,
   "first_seen": "2026-12-09T19:00:00Z",
   "last_updated": "2026-12-11T23:39:37Z",
   "pulse": [
@@ -5019,7 +5190,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.58518,
+  "score": 0.561597,
   "first_seen": "2026-12-12T07:00:00Z",
   "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
@@ -5056,7 +5227,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.572224,
+  "score": 0.549164,
   "first_seen": "2026-12-10T20:01:00Z",
   "last_updated": "2026-12-12T06:07:02Z",
   "pulse": [
@@ -5090,7 +5261,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.565914,
+  "score": 0.543108,
   "first_seen": "2026-12-12T06:00:01Z",
   "last_updated": "2026-12-12T06:00:01Z",
   "pulse": [
@@ -5122,7 +5293,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.565887,
+  "score": 0.543082,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -5154,7 +5325,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.565887,
+  "score": 0.543082,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -5186,7 +5357,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.565887,
+  "score": 0.543082,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -5218,7 +5389,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.565887,
+  "score": 0.543082,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -5250,7 +5421,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.565887,
+  "score": 0.543082,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -5282,7 +5453,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.565887,
+  "score": 0.543082,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -5318,7 +5489,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.550512,
+  "score": 0.528326,
   "first_seen": "2026-12-11T21:00:16Z",
   "last_updated": "2026-12-12T03:38:58Z",
   "pulse": [
@@ -5352,7 +5523,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.538879,
+  "score": 0.517162,
   "first_seen": "2026-12-12T05:00:37Z",
   "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
@@ -5387,7 +5558,7 @@
    "ev",
    "google"
   ],
-  "score": 0.538879,
+  "score": 0.517162,
   "first_seen": "2026-12-12T05:00:37Z",
   "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
@@ -5422,7 +5593,7 @@
    "ai",
    "business"
   ],
-  "score": 0.53862,
+  "score": 0.516913,
   "first_seen": "2026-12-12T05:00:27Z",
   "last_updated": "2026-12-12T05:00:27Z",
   "pulse": [
@@ -5477,7 +5648,7 @@
    "microsoft",
    "security"
   ],
-  "score": 0.526987,
+  "score": 0.505749,
   "first_seen": "2026-12-09T19:05:07Z",
   "last_updated": "2026-12-11T21:40:18Z",
   "pulse": [
@@ -5512,7 +5683,7 @@
    "chips",
    "business"
   ],
-  "score": 0.522819,
+  "score": 0.501749,
   "first_seen": "2026-12-12T06:20:59Z",
   "last_updated": "2026-12-12T06:20:59Z",
   "pulse": [
@@ -5546,11 +5717,48 @@
   "topics": [
    "chips"
   ],
-  "score": 0.521411,
+  "score": 0.500398,
   "first_seen": "2026-12-12T06:20:03Z",
   "last_updated": "2026-12-12T06:20:03Z",
   "pulse": [
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0145fdec8a53aa07add2c5bff2ac39df62ba8c06",
+  "article_ids": [
+   "0145fdec8a53aa07add2c5bff2ac39df62ba8c06",
+   "d94ce7dda32696ecdc814fc921bef3a3822cae1a",
+   "9653eeb713a394dc85ddbf140fcde443ec4b3375"
+  ],
+  "lead_article_id": "0145fdec8a53aa07add2c5bff2ac39df62ba8c06",
+  "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+  "source_name": "Eurogamer",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+  "headline": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+  "rewritten": false,
+  "description": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me.",
+  "outlets": [
+   "Eurogamer",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.499843,
+  "first_seen": "2026-12-11T09:00:00Z",
+  "last_updated": "2026-12-12T12:22:48Z",
+  "pulse": [
+   1,
    0,
    0,
    0,
@@ -5586,7 +5794,7 @@
    "security",
    "policy"
   ],
-  "score": 0.520226,
+  "score": 0.499261,
   "first_seen": "2026-12-11T19:31:55Z",
   "last_updated": "2026-12-11T23:12:33Z",
   "pulse": [
@@ -5621,7 +5829,7 @@
    "chips",
    "business"
   ],
-  "score": 0.520033,
+  "score": 0.499075,
   "first_seen": "2026-12-12T06:19:08Z",
   "last_updated": "2026-12-12T06:19:08Z",
   "pulse": [
@@ -5656,7 +5864,7 @@
    "ai",
    "chips"
   ],
-  "score": 0.519032,
+  "score": 0.498115,
   "first_seen": "2026-12-12T06:18:28Z",
   "last_updated": "2026-12-12T06:18:28Z",
   "pulse": [
@@ -5690,7 +5898,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.518558,
+  "score": 0.49766,
   "first_seen": "2026-12-12T06:18:09Z",
   "last_updated": "2026-12-12T06:18:09Z",
   "pulse": [
@@ -5732,7 +5940,7 @@
   "topics": [
    "social"
   ],
-  "score": 0.518318,
+  "score": 0.49743,
   "first_seen": "2026-12-10T21:44:52Z",
   "last_updated": "2026-12-11T23:00:00Z",
   "pulse": [
@@ -5768,7 +5976,7 @@
    "ai",
    "business"
   ],
-  "score": 0.517702,
+  "score": 0.496838,
   "first_seen": "2026-12-12T06:17:08Z",
   "last_updated": "2026-12-12T06:17:48Z",
   "pulse": [
@@ -5802,7 +6010,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.517635,
+  "score": 0.496774,
   "first_seen": "2026-12-12T06:17:32Z",
   "last_updated": "2026-12-12T06:17:32Z",
   "pulse": [
@@ -5837,49 +6045,12 @@
    "chips",
    "business"
   ],
-  "score": 0.516391,
+  "score": 0.49558,
   "first_seen": "2026-12-12T06:16:42Z",
   "last_updated": "2026-12-12T06:16:42Z",
   "pulse": [
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0145fdec8a53aa07add2c5bff2ac39df62ba8c06",
-  "article_ids": [
-   "0145fdec8a53aa07add2c5bff2ac39df62ba8c06",
-   "d94ce7dda32696ecdc814fc921bef3a3822cae1a",
-   "9653eeb713a394dc85ddbf140fcde443ec4b3375"
-  ],
-  "lead_article_id": "0145fdec8a53aa07add2c5bff2ac39df62ba8c06",
-  "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-  "source_name": "Eurogamer",
-  "first_reported_by": "Eurogamer",
-  "original_headline": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-  "headline": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-  "rewritten": false,
-  "description": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me.",
-  "outlets": [
-   "Eurogamer",
-   "PC Gamer"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.506744,
-  "first_seen": "2026-12-11T09:00:00Z",
-  "last_updated": "2026-12-12T12:22:48Z",
-  "pulse": [
-   0,
-   1,
    0,
    0,
    0,
@@ -5908,7 +6079,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.506265,
+  "score": 0.485862,
   "first_seen": "2026-12-12T04:39:00Z",
   "last_updated": "2026-12-12T04:39:00Z",
   "pulse": [
@@ -5952,7 +6123,7 @@
    "security",
    "microsoft"
   ],
-  "score": 0.495965,
+  "score": 0.475978,
   "first_seen": "2026-12-10T20:29:00Z",
   "last_updated": "2026-12-11T23:05:00Z",
   "pulse": [
@@ -5986,7 +6157,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.488614,
+  "score": 0.468923,
   "first_seen": "2026-12-11T16:25:10Z",
   "last_updated": "2026-12-12T03:30:00Z",
   "pulse": [
@@ -6037,7 +6208,7 @@
    "security",
    "microsoft"
   ],
-  "score": 0.485945,
+  "score": 0.466361,
   "first_seen": "2026-12-10T07:35:31Z",
   "last_updated": "2026-12-11T20:18:00Z",
   "pulse": [
@@ -6086,7 +6257,7 @@
    "ai",
    "business"
   ],
-  "score": 0.484594,
+  "score": 0.465065,
   "first_seen": "2026-12-10T21:03:56Z",
   "last_updated": "2026-12-11T21:00:06Z",
   "pulse": [
@@ -6134,7 +6305,7 @@
    "social",
    "ai"
   ],
-  "score": 0.418902,
+  "score": 0.402021,
   "first_seen": "2026-12-09T17:39:00Z",
   "last_updated": "2026-12-11T22:27:30Z",
   "pulse": [
@@ -6166,7 +6337,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.413785,
+  "score": 0.397109,
   "first_seen": "2026-12-12T05:00:00Z",
   "last_updated": "2026-12-12T05:00:00Z",
   "pulse": [
@@ -6214,7 +6385,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.395832,
+  "score": 0.37988,
   "first_seen": "2026-12-10T05:43:40Z",
   "last_updated": "2026-12-11T22:36:49Z",
   "pulse": [
@@ -6260,7 +6431,7 @@
    "mobile",
    "ev"
   ],
-  "score": 0.389584,
+  "score": 0.373884,
   "first_seen": "2026-12-10T15:10:00Z",
   "last_updated": "2026-12-11T22:59:02Z",
   "pulse": [
@@ -6331,7 +6502,7 @@
    "chips",
    "ai"
   ],
-  "score": 0.381948,
+  "score": 0.366555,
   "first_seen": "2026-12-08T09:38:35Z",
   "last_updated": "2026-12-11T17:49:54Z",
   "pulse": [
@@ -6371,7 +6542,7 @@
    "mobile",
    "gaming"
   ],
-  "score": 0.373858,
+  "score": 0.358791,
   "first_seen": "2026-12-10T23:15:22Z",
   "last_updated": "2026-12-12T00:17:48Z",
   "pulse": [
@@ -6386,28 +6557,41 @@
   ]
  },
  {
-  "id": "f9ae1b6ffd29bc3d83d45ea9d9c827433589d590",
+  "id": "406fe2d7c1e867d7936456496b15a6102eb100bd",
   "article_ids": [
-   "f9ae1b6ffd29bc3d83d45ea9d9c827433589d590"
+   "a1bc5eb84a693a0cbb4687fccc9a274b3ec856a2",
+   "2be73cb9cc616ff745ef229e2dc6bf3721491ec2",
+   "406fe2d7c1e867d7936456496b15a6102eb100bd",
+   "da715f658e694594c65459f2ef7720f195533431",
+   "3eca20b223a9870a6eb5563e12f2ca12c2d502f9",
+   "c6aeeed83e5cf017597621af43b7c3fd82b905b3",
+   "cc911b581f27512f6d0b374bf98e903876ca3b24"
   ],
-  "lead_article_id": "f9ae1b6ffd29bc3d83d45ea9d9c827433589d590",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
+  "lead_article_id": "406fe2d7c1e867d7936456496b15a6102eb100bd",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
   "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
-  "headline": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
+  "first_reported_by": "New Scientist",
+  "original_headline": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
+  "headline": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
   "rewritten": false,
-  "description": "Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Australia less than two weeks before Christmas, after cyberattacks over the last week disrupted operations.",
+  "description": "MiniMax Group Inc. says its latest foundation model shows unexpected capabilities in frontier research, including cryptography, which it’s now opening only to select organizations and developers.",
   "outlets": [
-   "Bloomberg"
+   "Bloomberg",
+   "Financial Times",
+   "Business Insider",
+   "The Register",
+   "CoinDesk",
+   "New Scientist"
   ],
-  "outlet_count": 1,
+  "outlet_count": 6,
   "topics": [
-   "security"
+   "ai",
+   "security",
+   "crypto"
   ],
-  "score": 0.363855,
-  "first_seen": "2026-12-12T02:44:38Z",
-  "last_updated": "2026-12-12T02:44:38Z",
+  "score": 0.354355,
+  "first_seen": "2026-12-10T16:37:57Z",
+  "last_updated": "2026-12-11T21:14:28Z",
   "pulse": [
    0,
    0,
@@ -6453,7 +6637,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.362903,
+  "score": 0.348278,
   "first_seen": "2026-12-10T01:59:37Z",
   "last_updated": "2026-12-11T19:44:47Z",
   "pulse": [
@@ -6493,7 +6677,7 @@
    "microsoft",
    "ai"
   ],
-  "score": 0.359353,
+  "score": 0.344871,
   "first_seen": "2026-12-10T22:26:15Z",
   "last_updated": "2026-12-12T00:45:29Z",
   "pulse": [
@@ -6527,7 +6711,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.327474,
+  "score": 0.314277,
   "first_seen": "2026-12-12T03:39:00Z",
   "last_updated": "2026-12-12T03:39:00Z",
   "pulse": [
@@ -6566,9 +6750,45 @@
    "mobile",
    "ev"
   ],
-  "score": 0.326573,
+  "score": 0.313413,
   "first_seen": "2026-12-10T16:25:00Z",
   "last_updated": "2026-12-12T02:53:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "00600b69d0fba11e05fcf448ba16ce224800d314",
+  "article_ids": [
+   "070f12e11bbdac0124a95349f1207658698e0a98",
+   "8beffb7ed023c900ad013eb7f6155e8b123429ed",
+   "00600b69d0fba11e05fcf448ba16ce224800d314"
+  ],
+  "lead_article_id": "070f12e11bbdac0124a95349f1207658698e0a98",
+  "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
+  "source_name": "Space.com",
+  "first_reported_by": "Space.com",
+  "original_headline": "Watch the Geminid meteor shower peak online with these free livestreams",
+  "headline": "Watch the Geminid meteor shower peak online with these free livestreams",
+  "rewritten": false,
+  "description": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
+  "outlets": [
+   "Space.com"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "space"
+  ],
+  "score": 0.309041,
+  "first_seen": "2026-12-11T18:00:00Z",
+  "last_updated": "2026-12-12T11:00:00Z",
   "pulse": [
    0,
    0,
@@ -6608,7 +6828,7 @@
    "business",
    "google"
   ],
-  "score": 0.321324,
+  "score": 0.308375,
   "first_seen": "2026-12-10T21:36:45Z",
   "last_updated": "2026-12-11T21:13:27Z",
   "pulse": [
@@ -6642,7 +6862,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.320025,
+  "score": 0.307128,
   "first_seen": "2026-12-12T03:31:02Z",
   "last_updated": "2026-12-12T03:31:02Z",
   "pulse": [
@@ -6683,45 +6903,9 @@
    "google",
    "ai"
   ],
-  "score": 0.31726,
+  "score": 0.304474,
   "first_seen": "2026-12-10T17:00:00Z",
   "last_updated": "2026-12-11T23:13:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "00600b69d0fba11e05fcf448ba16ce224800d314",
-  "article_ids": [
-   "070f12e11bbdac0124a95349f1207658698e0a98",
-   "8beffb7ed023c900ad013eb7f6155e8b123429ed",
-   "00600b69d0fba11e05fcf448ba16ce224800d314"
-  ],
-  "lead_article_id": "070f12e11bbdac0124a95349f1207658698e0a98",
-  "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-  "source_name": "Space.com",
-  "first_reported_by": "Space.com",
-  "original_headline": "Watch the Geminid meteor shower peak online with these free livestreams",
-  "headline": "Watch the Geminid meteor shower peak online with these free livestreams",
-  "rewritten": false,
-  "description": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
-  "outlets": [
-   "Space.com"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "space"
-  ],
-  "score": 0.313307,
-  "first_seen": "2026-12-11T18:00:00Z",
-  "last_updated": "2026-12-12T11:00:00Z",
   "pulse": [
    0,
    0,
@@ -6766,7 +6950,7 @@
    "security",
    "open-source"
   ],
-  "score": 0.302147,
+  "score": 0.289971,
   "first_seen": "2026-12-10T01:36:41Z",
   "last_updated": "2026-12-11T18:24:17Z",
   "pulse": [
@@ -6812,7 +6996,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.297207,
+  "score": 0.28523,
   "first_seen": "2026-12-10T18:11:38Z",
   "last_updated": "2026-12-11T21:59:23Z",
   "pulse": [
@@ -6824,6 +7008,43 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "750fd1a696b4d043e9a5abeffcfaab025f3fc4ed",
+  "article_ids": [
+   "750fd1a696b4d043e9a5abeffcfaab025f3fc4ed",
+   "959264c4cb4a1bcbc281c9c2943e0d92f4ac63e5"
+  ],
+  "lead_article_id": "750fd1a696b4d043e9a5abeffcfaab025f3fc4ed",
+  "url": "https://9to5mac.com/2026/12/11/security-bite-podcast-secure-exclaves-are-the-future-of-device-privacy-and-security",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Security Bite Podcast: Secure Exclaves are the future of device privacy and security",
+  "headline": "Security Bite Podcast: Secure Exclaves are the future of device privacy and security",
+  "rewritten": false,
+  "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do.",
+  "outlets": [
+   "9to5Mac"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "apple",
+   "ai"
+  ],
+  "score": 0.274407,
+  "first_seen": "2026-12-11T15:56:32Z",
+  "last_updated": "2026-12-12T14:19:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -6852,7 +7073,7 @@
    "ai",
    "space"
   ],
-  "score": 0.280987,
+  "score": 0.269663,
   "first_seen": "2026-12-11T10:30:00Z",
   "last_updated": "2026-12-11T20:57:05Z",
   "pulse": [
@@ -6904,7 +7125,7 @@
    "google",
    "ai"
   ],
-  "score": 0.279443,
+  "score": 0.268181,
   "first_seen": "2026-12-10T18:00:00Z",
   "last_updated": "2026-12-11T20:39:02Z",
   "pulse": [
@@ -6942,7 +7163,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.27749,
+  "score": 0.266307,
   "first_seen": "2026-12-11T18:10:38Z",
   "last_updated": "2026-12-11T20:32:01Z",
   "pulse": [
@@ -6976,7 +7197,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.268526,
+  "score": 0.257704,
   "first_seen": "2026-12-12T02:30:17Z",
   "last_updated": "2026-12-12T02:30:17Z",
   "pulse": [
@@ -7029,7 +7250,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.26477,
+  "score": 0.2541,
   "first_seen": "2026-12-09T13:54:36Z",
   "last_updated": "2026-12-11T18:13:00Z",
   "pulse": [
@@ -7072,7 +7293,7 @@
    "security",
    "ev"
   ],
-  "score": 0.261049,
+  "score": 0.250529,
   "first_seen": "2026-12-10T17:34:48Z",
   "last_updated": "2026-12-11T19:10:41Z",
   "pulse": [
@@ -7106,7 +7327,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.256461,
+  "score": 0.246126,
   "first_seen": "2026-12-12T02:14:22Z",
   "last_updated": "2026-12-12T02:14:22Z",
   "pulse": [
@@ -7138,237 +7359,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.253443,
+  "score": 0.243229,
   "first_seen": "2026-12-12T01:00:00Z",
   "last_updated": "2026-12-12T01:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1d14f1173f63cb378a96f1cc527530dd310a06f8",
-  "article_ids": [
-   "1d14f1173f63cb378a96f1cc527530dd310a06f8",
-   "1b49c588f8c91b7dddc16f0811991938c605aa2e",
-   "1444256cac4e2b0aa93e4e831cb15f24779a8a87",
-   "634a005a14c93426cec5a1421c4e8167ad1d9336"
-  ],
-  "lead_article_id": "1d14f1173f63cb378a96f1cc527530dd310a06f8",
-  "url": "https://www.gsmarena.com/whatsapp_introduces_sound_stickers-news-75857.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "WhatsApp introduces Sound Stickers",
-  "headline": "WhatsApp introduces Sound Stickers",
-  "rewritten": false,
-  "description": "After the Sound Stickers rolled out to WhatsApp beta users some time ago, the company is officially introducing them to everyone. Sound Stickers are exactly what they sound like - stickers with sounds.",
-  "outlets": [
-   "9to5Mac",
-   "GSMArena",
-   "Thurrott"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "social",
-   "google",
-   "mobile"
-  ],
-  "score": 0.252848,
-  "first_seen": "2026-12-11T08:33:02Z",
-  "last_updated": "2026-12-11T21:19:57Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "542477a3497a5b6c53133171428a65288867f2f8",
-  "article_ids": [
-   "542477a3497a5b6c53133171428a65288867f2f8"
-  ],
-  "lead_article_id": "542477a3497a5b6c53133171428a65288867f2f8",
-  "url": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Pokémon Go December Community Weekend 2026 event guide",
-  "headline": "Pokémon Go December Community Weekend 2026 event guide",
-  "rewritten": false,
-  "description": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.246227,
-  "first_seen": "2026-12-12T02:00:16Z",
-  "last_updated": "2026-12-12T02:00:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
-  "article_ids": [
-   "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
-   "c4be1165f9b942d554d5fe35a8e0aab277224c56"
-  ],
-  "lead_article_id": "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
-  "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-  "source_name": "The Block",
-  "first_reported_by": "The Block",
-  "original_headline": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-  "headline": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-  "rewritten": false,
-  "description": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
-  "outlets": [
-   "The Block"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "crypto",
-   "business",
-   "security"
-  ],
-  "score": 0.245884,
-  "first_seen": "2026-12-11T18:39:21Z",
-  "last_updated": "2026-12-12T05:40:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "406fe2d7c1e867d7936456496b15a6102eb100bd",
-  "article_ids": [
-   "406fe2d7c1e867d7936456496b15a6102eb100bd",
-   "da715f658e694594c65459f2ef7720f195533431",
-   "cc911b581f27512f6d0b374bf98e903876ca3b24"
-  ],
-  "lead_article_id": "406fe2d7c1e867d7936456496b15a6102eb100bd",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
-  "headline": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
-  "rewritten": false,
-  "description": "MiniMax Group Inc. says its latest foundation model shows unexpected capabilities in frontier research, including cryptography, which it’s now opening only to select organizations and developers.",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "The Register"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "security",
-   "science"
-  ],
-  "score": 0.244758,
-  "first_seen": "2026-12-11T04:53:25Z",
-  "last_updated": "2026-12-11T21:14:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "db03232a07bd351aa384a9fae229e18885b1a377",
-  "article_ids": [
-   "db03232a07bd351aa384a9fae229e18885b1a377",
-   "83601179532b2520530f74cbd08aa90c0f2fa94d",
-   "63c8ac7cb73609573cbb0216c64491e8f55bf5fd",
-   "eb879e90dbd7ac79a60837f26c599d778fde179e",
-   "d904a07b8ee5cce264e3129695de3e4fc756ff8c"
-  ],
-  "lead_article_id": "db03232a07bd351aa384a9fae229e18885b1a377",
-  "url": "https://www.gsmarena.com/huawei_launches_the_thin_and_light_watch_air_internationally-news-75832.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Huawei launches the thin and light Watch Air internationally",
-  "headline": "Huawei launches the thin and light Watch Air internationally",
-  "rewritten": false,
-  "description": "Huawei unveiled the Watch Air in China in late November, and now it has made it official for international markets alongside the Pura X Max smartphone.",
-  "outlets": [
-   "9to5Mac",
-   "Android Central",
-   "Digital Trends",
-   "GSMArena"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "mobile",
-   "apple"
-  ],
-  "score": 0.239745,
-  "first_seen": "2026-12-10T12:30:00Z",
-  "last_updated": "2026-12-11T21:41:50Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2df6e0fdd6d4d7f547aea12bc9d0aec4da498ee7",
-  "article_ids": [
-   "2df6e0fdd6d4d7f547aea12bc9d0aec4da498ee7",
-   "1d0afcf2733ee1b2ac1bdbfd7ed341024c452f3c"
-  ],
-  "lead_article_id": "2df6e0fdd6d4d7f547aea12bc9d0aec4da498ee7",
-  "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-  "source_name": "The Verge",
-  "first_reported_by": "The Verge",
-  "original_headline": "Matic is making a robot with arms",
-  "headline": "Matic is making a robot with arms",
-  "rewritten": false,
-  "description": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the…",
-  "outlets": [
-   "The Verge",
-   "CNET"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.239393,
-  "first_seen": "2026-12-11T20:46:00Z",
-  "last_updated": "2026-12-11T21:19:18Z",
   "pulse": [
    0,
    0,
