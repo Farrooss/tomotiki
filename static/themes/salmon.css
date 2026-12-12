@@ -11,8 +11,8 @@ nav a.on{background:var(--hot);color:#fff}
 .lead:before{display:none}
 .lead h1{font-weight:700;letter-spacing:-.005em;line-height:1.1}
 .row h2{font-weight:600}
-.num{font:700 36px/1 var(--serif);-webkit-text-stroke:0;color:var(--warm);font-variant-numeric:lining-nums tabular-nums}
-.kicker{color:var(--warm);text-transform:uppercase;letter-spacing:.08em}
+.num{font:700 36px/1 var(--serif);-webkit-text-stroke:0;color:var(--hot2);font-variant-numeric:lining-nums tabular-nums}
+.kicker{color:var(--hot2);text-transform:uppercase;letter-spacing:.08em}
 .heat .n,.big,.stats b{font-variant-numeric:lining-nums tabular-nums}
 .label{color:var(--hot);font-weight:600}
 .label:after{background:var(--hot);opacity:.4}

@@ -13,7 +13,7 @@ body{background-image:none;font-size:14px}
 .stats b{font:400 30px/1 var(--mono);color:var(--green)}
 .stats{font-size:13px}
 nav a{font:400 20px/1 var(--serif);text-transform:uppercase;padding:6px 10px}
-nav a.on{background:var(--warm);color:#000}
+nav a.on{background:var(--hot2);color:#000}
 nav a:not(.on):hover{border-color:var(--cool)}
 .lead{background:var(--ink);border:2px solid var(--x-band);border-radius:0}
 .lead:before{display:none}
@@ -21,7 +21,7 @@ nav a:not(.on):hover{border-color:var(--cool)}
 .lead h1 a:hover{text-decoration-color:var(--hot)}
 .lead p{font-size:15px}
 .row h2{font:400 30px/1.02 var(--serif);letter-spacing:0;color:var(--paper)}
-.row h2 a:hover{color:var(--warm);text-decoration-color:var(--warm)}
+.row h2 a:hover{color:var(--hot2);text-decoration-color:var(--hot2)}
 .num{font:400 30px/1 var(--mono);-webkit-text-stroke:0;color:var(--num-fill)}
 .num:before{content:"P1"}
 .kicker,.meta{font-family:var(--sans)}

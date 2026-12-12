@@ -252,3 +252,13 @@ def test_preview_steps_through_themes_with_their_modes(monkeypatch, tmp_path):
     assert '"teletext":"dark"' in html.replace(" ", "") or '"teletext": "dark"' in html
     assert "e.key === ']'" in html and "history.replaceState" in html
     assert 'get("mode")' in html
+
+
+def test_theme_css_only_uses_variables_that_exist():
+    base = (Path(__file__).parent.parent / "static" / "style.css").read_text()
+    defined = set(re.findall(r"(--[\w-]+)\s*:", base))
+    for name, theme in themes.THEMES.items():
+        css = themes.render_css(theme) or ""
+        have = defined | set(re.findall(r"(--[\w-]+)\s*:", css))
+        used = set(re.findall(r"var\((--[\w-]+)\s*\)", css))  # var(--x, fallback) is fine
+        assert used <= have, f"{name}: {sorted(used - have)}"
