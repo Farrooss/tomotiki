@@ -1,8 +1,9 @@
 /* grid: a glowing floor grid, light-cycle edges on the lead, sharp tech type. */
 body{background-image:linear-gradient(var(--x-line) 1px,transparent 1px),linear-gradient(90deg,var(--x-line) 1px,transparent 1px);background-size:48px 48px}
-.word.logo{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--hot);text-shadow:0 0 16px var(--x-glow);font-size:.8em}
+.word.logo{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--hot);text-shadow:0 0 16px var(--x-glow);font-size:40px}
+.word.logo.w-m,.word.logo.w-l{font-size:32px}
 .logo .dot{background:var(--hot2);box-shadow:0 0 10px var(--hot2)}
-nav a{font:600 13px/1 var(--serif);text-transform:uppercase;letter-spacing:.1em}
+nav a{font:600 12px/1 var(--serif);text-transform:uppercase;letter-spacing:.05em;padding:9px 11px}
 nav a.on{background:transparent;color:var(--hot);box-shadow:inset 0 -2px 0 var(--hot),0 6px 14px -8px var(--x-glow)}
 .label{font-family:var(--brand);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--hot)}
 .lead{background:var(--ink2);border:1px solid var(--hot);box-shadow:0 0 0 1px var(--x-glow),0 0 40px -12px var(--x-glow)}
@@ -15,3 +16,4 @@ nav a.on{background:transparent;color:var(--hot);box-shadow:inset 0 -2px 0 var(-
   :root:not([data-theme="dark"]) .word.logo{text-shadow:none}}
 :root[data-theme="light"] body{background-image:none}
 :root[data-theme="light"] .word.logo{text-shadow:none}
+@media (max-width:760px){.word.logo,.word.logo.w-m,.word.logo.w-l{font-size:28px}}
