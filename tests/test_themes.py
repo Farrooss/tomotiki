@@ -32,6 +32,7 @@ def test_the_catalogue():
     assert ALL[0] == themes.DEFAULT_THEME == "pulse"
     kinds = [t.kind for t in themes.THEMES.values()]
     assert kinds.count("news") >= 5 and kinds.count("moonshot") == 2 and kinds.count("original") >= 3
+    assert kinds.count("scifi") >= 4
     # every YAML file is a theme, every CSS file belongs to one
     assert {p.stem for p in (STATIC / "themes").glob("*.yml")} == set(ALL)
     assert {p.stem for p in (STATIC / "themes").glob("*.css")} <= set(ALL)
@@ -50,7 +51,7 @@ def test_theme_is_complete(name):
     for colour in (t.favicon_bg, t.favicon_ink):
         assert re.fullmatch(r"#[0-9a-f]{6}", colour)
     assert t.fonts_url.startswith("https://fonts.googleapis.com/css2?family=") and t.fonts_url.endswith("display=swap")
-    if t.kind == "news":   # news looks nod to a kind of outlet, never name one
+    if t.kind in ("news", "scifi"):   # these nod to a kind of outlet or story, never name one
         assert t.inspired_by
 
 
@@ -113,9 +114,9 @@ def test_preview_css_imports_its_fonts():
 
 
 def test_bad_theme_file_is_a_clear_error(tmp_path):
-    bad = tmp_path / "neon.yml"
+    bad = tmp_path / "nosuchtheme.yml"
     bad.write_text("label: Neon\ndark: {ink: '#000000'}\nlight: {}\n")
-    with pytest.raises(themes.ThemeError, match="neon.yml: dark is missing"):
+    with pytest.raises(themes.ThemeError, match="nosuchtheme.yml: dark is missing"):
         themes._load(bad)
     good = (STATIC / "themes" / "slate.yml").read_text().replace('hot: "#', 'hot: "red #', 1)
     bad.write_text(good)
@@ -126,7 +127,7 @@ def test_bad_theme_file_is_a_clear_error(tmp_path):
 # ---------------------------------------------------------------- site.yml
 
 def test_unknown_theme_is_a_clear_error(monkeypatch, tmp_path):
-    use_config(monkeypatch, tmp_path / "c", SITE + "theme: neon\n")
+    use_config(monkeypatch, tmp_path / "c", SITE + "theme: nosuchtheme\n")
     with pytest.raises(config.ConfigError, match="pulse, "):
         config.load()
 
@@ -157,7 +158,7 @@ def test_palette_and_fonts(monkeypatch, tmp_path):
     ('palette:\n  dark: {ink: "url(x)"}\n', "not a colour"),
     ('fonts:\n  title: Inter\n', "fonts takes headline"),
     ('fonts:\n  body: "Inter; }"\n', "Google Fonts family"),
-    ("theme_picker: [paper, neon]\n", "unknown theme"),
+    ("theme_picker: [paper, nosuchtheme]\n", "unknown theme"),
 ])
 def test_bad_theme_options(monkeypatch, tmp_path, yml, match):
     use_config(monkeypatch, tmp_path / "c", SITE + yml)
@@ -278,3 +279,26 @@ def test_badges_use_their_own_dark_letter_colour():
     for name, t in themes.THEMES.items():
         if "hot" in t.dark and "warm" in t.dark:
             assert "--badge-ink:" in themes.mode_css(t.dark, t.light), name
+
+
+def test_setup_offers_every_theme():
+    """The Set up my site form lists every built-in theme, pulse first."""
+    import yaml
+    form = STATIC.parent / ".github" / "workflows" / "setup.yml"
+    if not form.exists():   # sites made from the template drop the setup form after first use
+        pytest.skip("no setup form in this repository")
+    wf = yaml.safe_load(form.read_text())
+    on = wf.get("on", wf.get(True))
+    options = on["workflow_dispatch"]["inputs"]["theme"]["options"]
+    assert options[0] == "pulse" and sorted(options) == sorted(ALL)
+
+
+def test_scifi_themes_name_no_franchise():
+    """Sci-fi looks borrow a mood, not a name: no film or series titles in what visitors see."""
+    banned = ("star trek", "star wars", "terminator", "blade runner", "tron", "2001", "hal ", "lcars",
+              "jedi", "sith", "skynet", "arrakis", "dune")
+    for t in themes.THEMES.values():
+        if t.kind != "scifi":
+            continue
+        text = " ".join((t.label, t.description, t.inspired_by)).lower()
+        assert not any(b in text for b in banned), (t.name, text)

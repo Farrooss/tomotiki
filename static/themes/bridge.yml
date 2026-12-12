@@ -1,0 +1,79 @@
+# tomopress theme: bridge. Format: docs/THEMES.md
+# Evokes the colours and mood of a kind of science fiction; no logos, names, insignia, artwork or franchise fonts.
+label: Bridge
+kind: scifi
+inspired_by: the bridges of classic TV starships
+description: "A starship bridge console: black glass, rounded pill controls in peach, lavender and sky blue, tall condensed type."
+color_mode: dark
+fonts:
+- Antonio:wght@500;600;700
+- Barlow:wght@400;500;600
+- Share Tech Mono
+stacks:
+  headline: "\"Antonio\",\"Arial Narrow\",sans-serif"
+  body: "\"Barlow\",system-ui,sans-serif"
+  mono: "\"Share Tech Mono\",ui-monospace,monospace"
+  brand: "\"Antonio\",\"Arial Narrow\",sans-serif"
+shape:
+  card: "22px"
+  chip: "999px"
+  pill: "999px"
+favicon:
+  bg: "#000000"
+  ink: "#ff9c3a"
+dark:
+  ink: "#000000"
+  ink2: "#0d0b14"
+  ink3: "#17131f"
+  rule: "#2c2538"
+  paper: "#f4ecff"
+  soft: "#cdbde6"
+  mute: "#9d92b6"
+  hot: "#ff9c3a"
+  warm: "#cc99ff"
+  cool: "#99ccff"
+  violet: "#ff99cc"
+  green: "#a8e6a1"
+  on_accent: "#000000"
+  strong: "#ffffff"
+  orig: "#9d92b6"
+  num_stroke: "#766e88"
+  num_fill: "#766e88"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.35)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+  x_peach: "#ff9c3a"
+  x_lav: "#cc99ff"
+  x_sky: "#99ccff"
+  x_rose: "#ff99cc"
+light:
+  ink: "#f7f2ff"
+  ink2: "#ffffff"
+  ink3: "#efe6fb"
+  rule: "#dccfee"
+  paper: "#1b1530"
+  soft: "#3d3357"
+  mute: "#5f5577"
+  hot: "#b35400"
+  warm: "#6a3fb0"
+  cool: "#1f5fa8"
+  violet: "#a12d6a"
+  green: "#2f6f3a"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#5f5577"
+  num_stroke: "#8a819d"
+  num_fill: "#5f5577"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_peach: "#b35400"
+  x_lav: "#6a3fb0"
+  x_sky: "#1f5fa8"
+  x_rose: "#a12d6a"

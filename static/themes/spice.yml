@@ -1,0 +1,76 @@
+# tomopress theme: spice. Format: docs/THEMES.md
+# Evokes the colours and mood of a kind of science fiction; no logos, names, insignia, artwork or franchise fonts.
+label: Spice
+kind: scifi
+inspired_by: desert-planet epics
+description: "A desert world at dusk: deep umber, spice orange and the vivid blue of desert eyes, wide-set headline type."
+color_mode: dark
+fonts:
+- Syncopate:wght@400;700
+- Montserrat:wght@500;600;700
+- Inter:wght@400;500;600
+- IBM Plex Mono:wght@400;600
+stacks:
+  headline: "\"Montserrat\",system-ui,sans-serif"
+  body: "\"Inter\",system-ui,sans-serif"
+  mono: "\"IBM Plex Mono\",ui-monospace,monospace"
+  brand: "\"Syncopate\",\"Arial Black\",sans-serif"
+shape:
+  card: "4px"
+  chip: "2px"
+  pill: "999px"
+favicon:
+  bg: "#140c07"
+  ink: "#e8833a"
+dark:
+  ink: "#140c07"
+  ink2: "#1d130c"
+  ink3: "#2a1b11"
+  rule: "#3d2b1f"
+  paper: "#f3e6d3"
+  soft: "#cdb79c"
+  mute: "#a08b74"
+  hot: "#e8833a"
+  warm: "#5b9bff"
+  cool: "#d9b26f"
+  violet: "#c09ae0"
+  green: "#a6c47f"
+  on_accent: "#140c07"
+  strong: "#fff6e8"
+  orig: "#a08b74"
+  num_stroke: "#7d6b59"
+  num_fill: "#7d6b59"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.35)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+  x_dust: rgba(232,131,58,.10)
+  x_eye: "#5b9bff"
+light:
+  ink: "#f1e4cf"
+  ink2: "#f8eedd"
+  ink3: "#ead9bd"
+  rule: "#d9c3a0"
+  paper: "#2a1a0e"
+  soft: "#4e3a28"
+  mute: "#6a5440"
+  hot: "#a9480b"
+  warm: "#1d55c4"
+  cool: "#7a5a14"
+  violet: "#6d3f8f"
+  green: "#4d6a26"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#6a5440"
+  num_stroke: "#8d7965"
+  num_fill: "#6a5440"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_dust: rgba(169,72,11,.07)
+  x_eye: "#1d55c4"

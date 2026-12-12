@@ -1,0 +1,73 @@
+# tomopress theme: hyperspace. Format: docs/THEMES.md
+# Evokes the colours and mood of a kind of science fiction; no logos, names, insignia, artwork or franchise fonts.
+label: Hyperspace
+kind: scifi
+inspired_by: space-opera film sagas
+description: "Deep space and a starfield, headlines in bold crawl yellow, blade blue and green for rising stories."
+color_mode: dark
+fonts:
+- Barlow Condensed:wght@500;600;700;800
+- Barlow:wght@400;500;600
+- JetBrains Mono:wght@400;600
+stacks:
+  headline: "\"Barlow Condensed\",\"Arial Narrow\",sans-serif"
+  body: "\"Barlow\",system-ui,sans-serif"
+  mono: "\"JetBrains Mono\",ui-monospace,monospace"
+  brand: "\"Barlow Condensed\",\"Arial Narrow\",sans-serif"
+shape:
+  card: "6px"
+  chip: "4px"
+  pill: "999px"
+favicon:
+  bg: "#05060a"
+  ink: "#ffe81f"
+dark:
+  ink: "#05060a"
+  ink2: "#0c0e16"
+  ink3: "#141725"
+  rule: "#262a3a"
+  paper: "#f3f1e8"
+  soft: "#c4c2b8"
+  mute: "#8f8d86"
+  hot: "#ffe81f"
+  warm: "#4fa3ff"
+  cool: "#6fd3ff"
+  violet: "#b39bff"
+  green: "#6cff8a"
+  on_accent: "#05060a"
+  strong: "#ffffff"
+  orig: "#8f8d86"
+  num_stroke: "#6c6b67"
+  num_fill: "#6c6b67"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.35)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+  x_star: rgba(255,255,255,.55)
+light:
+  ink: "#f7f5ee"
+  ink2: "#ffffff"
+  ink3: "#efece0"
+  rule: "#dedacb"
+  paper: "#15161c"
+  soft: "#3a3b44"
+  mute: "#5c5d66"
+  hot: "#806800"
+  warm: "#1f5fbf"
+  cool: "#0d6f8f"
+  violet: "#5b45c4"
+  green: "#1f7a35"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#5c5d66"
+  num_stroke: "#848589"
+  num_fill: "#5c5d66"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_star: rgba(0,0,0,0)

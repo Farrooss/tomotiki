@@ -1,0 +1,14 @@
+/* monolith: white space-station calm, one red eye, geometric type. */
+body{background-image:none}
+.word.logo{font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.logo .dot{background:radial-gradient(circle at 50% 50%,#ffd2d6 0 12%,var(--x-eye) 30%,#5a0008 75%);box-shadow:0 0 14px rgba(255,26,46,.6)}
+.mast{border-bottom:1px solid var(--rule)}
+nav a{font:500 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+nav a.on{background:var(--paper);color:var(--ink)}
+.label{font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.lead{background:var(--ink2);border:1px solid var(--rule)}
+.lead:before{display:none}
+.lead h1{font-weight:500;letter-spacing:-.005em}
+.row h2{font-weight:500}
+.num{font:400 40px/1 var(--serif);-webkit-text-stroke:0;color:var(--num-fill)}
+.row:hover .num{color:var(--hot)}

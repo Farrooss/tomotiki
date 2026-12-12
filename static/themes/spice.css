@@ -1,0 +1,14 @@
+/* spice: dusk over dunes. A warm haze, wide spaced brand type, a blue glint for what is rising. */
+body{background-image:radial-gradient(1400px 520px at 50% -12%,var(--x-dust),transparent 65%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.12))}
+.word.logo{font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.82em}
+.logo .dot{background:var(--x-eye);box-shadow:0 0 12px var(--x-eye)}
+nav a{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.16em}
+nav a.on{background:var(--hot);color:var(--on-accent)}
+.label{font-family:var(--brand);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--hot)}
+.lead{background:linear-gradient(160deg,var(--ink3),var(--ink2));border-color:var(--rule)}
+.lead:before{height:2px;background:linear-gradient(90deg,transparent,var(--hot),transparent)}
+.lead h1{font-weight:600;letter-spacing:.01em}
+.row h2{font-weight:600}
+.num{font:400 34px/1 var(--brand);letter-spacing:.06em;-webkit-text-stroke:0;color:var(--num-fill)}
+.row:hover .num{color:var(--hot2)}
+.heat .n{color:var(--hot)}

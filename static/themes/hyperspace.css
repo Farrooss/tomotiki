@@ -1,0 +1,18 @@
+/* hyperspace: a starfield behind everything, bold yellow headline type. */
+body{background-image:radial-gradient(1px 1px at 20px 30px,var(--x-star),transparent 2px),
+  radial-gradient(1px 1px at 120px 80px,var(--x-star),transparent 2px),radial-gradient(1.5px 1.5px at 200px 160px,var(--x-star),transparent 2px),
+  radial-gradient(1px 1px at 300px 40px,var(--x-star),transparent 2px),radial-gradient(1px 1px at 380px 220px,var(--x-star),transparent 2px);
+  background-size:420px 260px}
+.word.logo{text-transform:uppercase;letter-spacing:.04em;font-weight:800;color:var(--hot)}
+nav a{font:600 14px/1 var(--brand);text-transform:uppercase;letter-spacing:.06em}
+nav a.on{background:var(--hot);color:var(--on-accent)}
+.lead{background:var(--ink2);border-color:var(--rule)}
+.lead:before{height:2px;background:linear-gradient(90deg,var(--hot2),var(--green))}
+.lead h1{color:var(--hot);font-weight:800;letter-spacing:.005em;text-transform:uppercase;line-height:1.02}
+.lead h1 a:hover{color:var(--strong)}
+.row h2{font-weight:700;letter-spacing:.005em}
+.label{font-family:var(--brand);text-transform:uppercase;letter-spacing:.14em;color:var(--hot)}
+.num{font:800 44px/0.9 var(--brand);-webkit-text-stroke:0;color:var(--num-fill)}
+.row:hover .num{color:var(--hot2)}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) body{background-image:none}}
+:root[data-theme="light"] body{background-image:none}

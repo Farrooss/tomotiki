@@ -1,0 +1,20 @@
+/* redeye: a targeting screen. Scan lines, monospace readouts, square edges, nothing soft. */
+body{background-image:repeating-linear-gradient(0deg,var(--x-scan) 0 1px,transparent 1px 3px)}
+.word.logo{text-transform:uppercase;letter-spacing:.12em;font-weight:400}
+.logo .dot{border-radius:0;background:var(--hot);box-shadow:0 0 10px var(--hot)}
+.logo .dot:before{border-radius:0}
+nav a{font:400 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+nav a.on{background:var(--hot);color:var(--on-accent)}
+.label{font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--hot)}
+.label:before{content:"> "}
+.lead{background:var(--ink2);border:1px solid var(--hot)}
+.lead:before{display:none}
+.lead h1{font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.02}
+.row h2{font-weight:600;letter-spacing:.01em}
+.num{font:400 32px/1 var(--mono);-webkit-text-stroke:0;color:var(--num-fill)}
+.row:hover .num{color:var(--hot)}
+.stats b,.big{font-family:var(--mono);color:var(--hot)}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) body{background-image:none}}
+:root[data-theme="light"] body{background-image:none}
+@media (prefers-reduced-motion: no-preference){.logo .dot{animation:tp-blink 2.4s steps(1) infinite}}
+@keyframes tp-blink{50%{opacity:.35}}

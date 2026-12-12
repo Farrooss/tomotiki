@@ -1,0 +1,77 @@
+# tomopress theme: neon. Format: docs/THEMES.md
+# Evokes the colours and mood of a kind of science fiction; no logos, names, insignia, artwork or franchise fonts.
+label: Neon Rain
+kind: scifi
+inspired_by: rain-soaked neo-noir cityscapes
+description: "A city at night in the rain: blue-black streets, hot pink and cyan neon, amber street light."
+color_mode: dark
+fonts:
+- Chakra Petch:wght@500;600;700
+- Inter:wght@400;500;600
+- JetBrains Mono:wght@400;600
+stacks:
+  headline: "\"Chakra Petch\",system-ui,sans-serif"
+  body: "\"Inter\",system-ui,sans-serif"
+  mono: "\"JetBrains Mono\",ui-monospace,monospace"
+  brand: "\"Chakra Petch\",system-ui,sans-serif"
+shape:
+  card: "8px"
+  chip: "4px"
+  pill: "999px"
+favicon:
+  bg: "#070912"
+  ink: "#ff3fa4"
+dark:
+  ink: "#070912"
+  ink2: "#0e1120"
+  ink3: "#161b30"
+  rule: "#262c47"
+  paper: "#eaf2ff"
+  soft: "#b6c3dd"
+  mute: "#8592b0"
+  hot: "#ff3fa4"
+  warm: "#22d3ee"
+  cool: "#ffb347"
+  violet: "#a78bfa"
+  green: "#5eead4"
+  on_accent: "#070912"
+  strong: "#ffffff"
+  orig: "#8592b0"
+  num_stroke: "#667088"
+  num_fill: "#667088"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.35)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+  x_rain: rgba(140,170,255,.05)
+  x_pink: "#ff3fa4"
+  x_cyan: "#22d3ee"
+light:
+  ink: "#eef1f6"
+  ink2: "#f8f9fc"
+  ink3: "#e3e8f0"
+  rule: "#cdd4e1"
+  paper: "#0d1220"
+  soft: "#323a52"
+  mute: "#525b75"
+  hot: "#c2185b"
+  warm: "#007a8f"
+  cool: "#9a5800"
+  violet: "#5b3fc4"
+  green: "#0f766e"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#525b75"
+  num_stroke: "#7b8297"
+  num_fill: "#525b75"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_rain: rgba(0,0,0,0)
+  x_pink: "#c2185b"
+  x_cyan: "#007a8f"

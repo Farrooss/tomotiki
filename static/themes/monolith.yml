@@ -1,0 +1,72 @@
+# tomopress theme: monolith. Format: docs/THEMES.md
+# Evokes the colours and mood of a kind of science fiction; no logos, names, insignia, artwork or franchise fonts.
+label: Monolith
+kind: scifi
+inspired_by: 1960s space-age film design
+description: "A spotless space-station white, one glowing red eye, geometric type and a lot of calm space."
+fonts:
+- Jost:wght@400;500;600
+- Inter:wght@400;500;600
+- IBM Plex Mono:wght@400;500
+stacks:
+  headline: "\"Jost\",\"Futura\",system-ui,sans-serif"
+  body: "\"Inter\",system-ui,sans-serif"
+  mono: "\"IBM Plex Mono\",ui-monospace,monospace"
+  brand: "\"Jost\",\"Futura\",system-ui,sans-serif"
+shape:
+  card: "0"
+  chip: "999px"
+  pill: "999px"
+favicon:
+  bg: "#ffffff"
+  ink: "#e0001b"
+dark:
+  ink: "#000000"
+  ink2: "#0b0b0c"
+  ink3: "#141416"
+  rule: "#262628"
+  paper: "#f5f5f5"
+  soft: "#c2c2c4"
+  mute: "#909093"
+  hot: "#ff3346"
+  warm: "#6aa9ff"
+  cool: "#d0d0d0"
+  violet: "#b8a2ff"
+  green: "#8fd99a"
+  on_accent: "#000000"
+  strong: "#ffffff"
+  orig: "#909093"
+  num_stroke: "#6c6c6e"
+  num_fill: "#6c6c6e"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.35)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+  x_eye: "#ff1a2e"
+light:
+  ink: "#ffffff"
+  ink2: "#fafafa"
+  ink3: "#f2f2f2"
+  rule: "#e3e3e3"
+  paper: "#111111"
+  soft: "#3d3d3d"
+  mute: "#5e5e5e"
+  hot: "#d4001a"
+  warm: "#0057b8"
+  cool: "#5f5f5f"
+  violet: "#5b3fa8"
+  green: "#2e7d32"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#5e5e5e"
+  num_stroke: "#888888"
+  num_fill: "#5e5e5e"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_eye: "#ff1a2e"

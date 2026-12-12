@@ -30,6 +30,7 @@ KINDS = {
     "classic": "The original tomopress looks",
     "news": "Inspired by the colours and type of big news sites",
     "original": "Original looks",
+    "scifi": "Inspired by science fiction: the colours and mood of famous screen worlds",
     "moonshot": "Moonshots: unusual ideas, still calm and readable",
 }
 
@@ -118,7 +119,7 @@ class Theme:
     shape: dict[str, str] = field(default_factory=dict)
     favicon_bg: str = "#16171b"
     favicon_ink: str = "#efe9dd"
-    inspired_by: str = ""                   # news themes: the kind of outlet it nods to (docs only)
+    inspired_by: str = ""                   # news and scifi themes: what it nods to, never a name (docs only)
     color_mode: str = "auto"                # suggested default mode; site.yml color_mode wins
     extra_css: str = ""                     # static/themes/<name>.css
 

@@ -74,6 +74,8 @@ it is what the next Claude session starts from.
 
 ## Log
 ### 2026-12-12 (themes)
+- Follow-up (27fd271): seven sci-fi inspired themes, all 27 in the gallery: bridge, hyperspace,
+  spice, redeye, neon, monolith and grid. Previews with `?theme=<name>`; the sites stay on pulse.
 - Follow-up (accb09b): light-mode rank numbers now reach 3:1 and source badges keep dark letters
   in every theme, Pulse light included.
 - Engine updated from tomopress-template: themes are data now (`static/themes/<name>.yml`), 20 of

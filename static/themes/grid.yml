@@ -1,0 +1,76 @@
+# tomopress theme: grid. Format: docs/THEMES.md
+# Evokes the colours and mood of a kind of science fiction; no logos, names, insignia, artwork or franchise fonts.
+label: Grid
+kind: scifi
+inspired_by: glowing digital-frontier films
+description: "Inside the machine: a glowing cyan grid on black, orange light-trails for rising stories, sharp tech type."
+color_mode: dark
+fonts:
+- Orbitron:wght@500;700
+- Exo 2:wght@500;600;700
+- Inter:wght@400;500;600
+- JetBrains Mono:wght@400;600
+stacks:
+  headline: "\"Exo 2\",system-ui,sans-serif"
+  body: "\"Inter\",system-ui,sans-serif"
+  mono: "\"JetBrains Mono\",ui-monospace,monospace"
+  brand: "\"Orbitron\",system-ui,sans-serif"
+shape:
+  card: "4px"
+  chip: "2px"
+  pill: "2px"
+favicon:
+  bg: "#02060c"
+  ink: "#4df3ff"
+dark:
+  ink: "#02060c"
+  ink2: "#071019"
+  ink3: "#0b1826"
+  rule: "#14344c"
+  paper: "#e6fbff"
+  soft: "#a9d9e6"
+  mute: "#78abba"
+  hot: "#4df3ff"
+  warm: "#ff9a1f"
+  cool: "#7aa7ff"
+  violet: "#c08bff"
+  green: "#7dffb2"
+  on_accent: "#02060c"
+  strong: "#ffffff"
+  orig: "#78abba"
+  num_stroke: "#5a828e"
+  num_fill: "#5a828e"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.35)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+  x_line: rgba(77,243,255,.06)
+  x_glow: rgba(77,243,255,.35)
+light:
+  ink: "#f2fbfd"
+  ink2: "#ffffff"
+  ink3: "#e6f5f9"
+  rule: "#c6e3ec"
+  paper: "#04161f"
+  soft: "#24434f"
+  mute: "#456673"
+  hot: "#00707f"
+  warm: "#a14f00"
+  cool: "#2b55b8"
+  violet: "#6a33b0"
+  green: "#167a46"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#456673"
+  num_stroke: "#728d97"
+  num_fill: "#456673"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_line: rgba(0,112,127,.07)
+  x_glow: rgba(0,112,127,.18)
