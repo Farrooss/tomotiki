@@ -1,5 +1,34 @@
 [
  {
+  "id": "e913f42b6af37cbb8b19f135160da36195d39023",
+  "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+  "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+  "summary": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
+  "source_id": "phoronix",
+  "source_name": "Phoronix",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "published": "2026-12-12T10:40:17Z",
+  "fetched": "2026-12-12T10:48:01.802090Z"
+ },
+ {
+  "id": "946e4aaac262438b5155d10099ee1d9990a47f00",
+  "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+  "title": "OpenAI missed its enterprise sales target by 42%, WSJ reports",
+  "summary": "OpenAI has fallen short of its fourth-quarter revenue goals for many parts of its business, the Wall Street Journal reported. Its enterprise product missed its sales target by 42%, according to the Journal. Bloomberg reported the findings on Friday. Sales to key customers also fell sharply in November, the Journal said. At the same time, […] This story continues at The Next Web",
+  "source_id": "tnw",
+  "source_name": "The Next Web",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-12T10:39:26Z",
+  "fetched": "2026-12-12T10:48:01.802090Z"
+ },
+ {
   "id": "e87a4e97c8991042bb3bc76fa27d9db8498c8c72",
   "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
   "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
@@ -11,6 +40,21 @@
   "topics": [],
   "published": "2026-12-12T10:32:30Z",
   "fetched": "2026-12-12T10:38:55.659634Z"
+ },
+ {
+  "id": "ce808fe9fe6037b4e7558a7267a412fb604328ef",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
+  "title": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+  "summary": "Jet2 Plc said a data breach at a third-party payment service provider affected about 75,000 of its customers, a day after Ryanair Holdings Plc confirmed a similar incident involving the same platform.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-12T10:32:11Z",
+  "fetched": "2026-12-12T10:48:01.802090Z"
  },
  {
   "id": "9caa8b5fa149ac69563163fc9420fcb35730bcee",
@@ -30992,64 +31036,6 @@
    "apple"
   ],
   "published": "2026-12-10T10:48:22Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "a5b7fa14d0073fff41be1b540ae287d47191a949",
-  "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
-  "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-  "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.",
-  "source_id": "securityweek",
-  "source_name": "SecurityWeek",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "security"
-  ],
-  "published": "2026-12-10T10:47:11Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "e13faef88cd17e24d445f56b092af1512bf6c6f3",
-  "url": "https://www.polygon.com/video/of-course-critical-role-is-making-a-video-game",
-  "title": "Of course Critical Role is making a video game",
-  "summary": "Travis Willingham and Micah McFarland, narrative designer for ROCKBEASTS, stopped by Polygon's The Game Awards interview suite to talk about why a Critical Role game was such a natural move.#TGA #CriticalRole #VideoGameNews",
-  "source_id": "polygon",
-  "source_name": "Polygon",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-10T10:46:12Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "9c30a7e47502a9e3258b66341bcaf29ada2324d3",
-  "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-  "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-  "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-  "source_id": "thehackernews",
-  "source_name": "The Hacker News",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "security"
-  ],
-  "published": "2026-12-10T10:45:54Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "52a4c13a8da5d833dbf2974d1cd88bbcdee137a3",
-  "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-manhood-online-for-free-stream-sxsw-2026-hit-doc-from-anywhere",
-  "title": "How to watch Manhood online for FREE — stream SXSW 2026 hit doc from anywhere",
-  "summary": "Here's how to watch Manhood (2026) online from anywhere.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-10T10:45:08Z",
   "fetched": "2026-12-10T14:19:26.125500Z"
  }
 ]

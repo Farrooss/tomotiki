@@ -55,7 +55,7 @@
   "topics": [
    "ai"
   ],
-  "score": 8.40503,
+  "score": 8.310985,
   "first_seen": "2026-12-11T19:00:00Z",
   "last_updated": "2026-12-12T04:10:01Z",
   "pulse": [
@@ -97,9 +97,51 @@
    "business",
    "chips"
   ],
-  "score": 3.601724,
+  "score": 3.58824,
   "first_seen": "2026-12-12T04:21:39Z",
   "last_updated": "2026-12-12T10:27:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "bb1fbb9ecbf16c4a915f9734a8fd9150c70c2b01",
+  "article_ids": [
+   "bb1fbb9ecbf16c4a915f9734a8fd9150c70c2b01",
+   "d2a535e8b52f052ceb0034bcb5e9c337b1eee3a8",
+   "6bdb78f45f409b63c0d0a2c9622f9dc76a5a896a",
+   "2e6251af3f5ab1df7aaef88e54666c620a065b5f",
+   "ce808fe9fe6037b4e7558a7267a412fb604328ef"
+  ],
+  "lead_article_id": "2e6251af3f5ab1df7aaef88e54666c620a065b5f",
+  "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565",
+  "source_name": "Financial Times",
+  "first_reported_by": "SecurityWeek",
+  "original_headline": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+  "headline": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+  "rewritten": false,
+  "description": "At least 575,000 customers affected by incidents at three European airlines",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "BBC News",
+   "BleepingComputer",
+   "SecurityWeek"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security"
+  ],
+  "score": 3.401159,
+  "first_seen": "2026-12-11T11:54:55Z",
+  "last_updated": "2026-12-12T10:32:11Z",
   "pulse": [
    0,
    0,
@@ -140,7 +182,7 @@
    "google",
    "ai"
   ],
-  "score": 2.103456,
+  "score": 2.07992,
   "first_seen": "2026-12-11T16:44:56Z",
   "last_updated": "2026-12-12T04:20:27Z",
   "pulse": [
@@ -182,7 +224,7 @@
    "mobile",
    "apple"
   ],
-  "score": 2.06912,
+  "score": 2.061374,
   "first_seen": "2026-12-11T15:33:42Z",
   "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
@@ -218,7 +260,7 @@
   "topics": [
    "business"
   ],
-  "score": 2.027595,
+  "score": 2.020005,
   "first_seen": "2026-12-12T07:09:50Z",
   "last_updated": "2026-12-12T10:12:56Z",
   "pulse": [
@@ -258,7 +300,7 @@
    "cloud",
    "business"
   ],
-  "score": 1.921792,
+  "score": 1.914598,
   "first_seen": "2026-12-11T00:40:44Z",
   "last_updated": "2026-12-12T10:32:30Z",
   "pulse": [
@@ -268,8 +310,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -294,7 +336,7 @@
   "topics": [
    "business"
   ],
-  "score": 1.918322,
+  "score": 1.91114,
   "first_seen": "2026-12-12T08:41:19Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -302,8 +344,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -336,7 +378,7 @@
    "ai",
    "microsoft"
   ],
-  "score": 1.819963,
+  "score": 1.813149,
   "first_seen": "2026-12-10T22:16:03Z",
   "last_updated": "2026-12-12T10:10:06Z",
   "pulse": [
@@ -382,7 +424,7 @@
    "security",
    "ai"
   ],
-  "score": 1.770834,
+  "score": 1.75102,
   "first_seen": "2026-12-11T21:45:31Z",
   "last_updated": "2026-12-11T23:03:00Z",
   "pulse": [
@@ -394,6 +436,43 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "5f2ad9681ad5c4c8edbe855a920e9e04b217922d",
+  "article_ids": [
+   "5f2ad9681ad5c4c8edbe855a920e9e04b217922d",
+   "946e4aaac262438b5155d10099ee1d9990a47f00"
+  ],
+  "lead_article_id": "5f2ad9681ad5c4c8edbe855a920e9e04b217922d",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+  "headline": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+  "rewritten": false,
+  "description": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
+  "outlets": [
+   "Bloomberg",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.683954,
+  "first_seen": "2026-12-11T23:53:57Z",
+  "last_updated": "2026-12-12T10:39:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -436,7 +515,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.644169,
+  "score": 1.625772,
   "first_seen": "2026-12-10T08:00:00Z",
   "last_updated": "2026-12-11T20:59:56Z",
   "pulse": [
@@ -475,7 +554,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.58124,
+  "score": 1.57532,
   "first_seen": "2026-12-11T09:46:40Z",
   "last_updated": "2026-12-12T06:59:43Z",
   "pulse": [
@@ -512,7 +591,7 @@
    "microsoft",
    "chips"
   ],
-  "score": 1.519912,
+  "score": 1.514222,
   "first_seen": "2026-12-12T04:36:01Z",
   "last_updated": "2026-12-12T07:16:18Z",
   "pulse": [
@@ -551,7 +630,7 @@
    "open-source",
    "business"
   ],
-  "score": 1.500633,
+  "score": 1.495015,
   "first_seen": "2026-12-10T23:00:00Z",
   "last_updated": "2026-12-12T10:06:50Z",
   "pulse": [
@@ -587,7 +666,7 @@
   "topics": [
    "social"
   ],
-  "score": 1.487178,
+  "score": 1.48161,
   "first_seen": "2026-12-11T16:42:42Z",
   "last_updated": "2026-12-12T10:30:00Z",
   "pulse": [
@@ -597,8 +676,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -625,49 +704,9 @@
   "topics": [
    "social"
   ],
-  "score": 1.396712,
+  "score": 1.391483,
   "first_seen": "2026-12-10T21:35:54Z",
   "last_updated": "2026-12-12T07:53:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bb1fbb9ecbf16c4a915f9734a8fd9150c70c2b01",
-  "article_ids": [
-   "bb1fbb9ecbf16c4a915f9734a8fd9150c70c2b01",
-   "d2a535e8b52f052ceb0034bcb5e9c337b1eee3a8",
-   "6bdb78f45f409b63c0d0a2c9622f9dc76a5a896a",
-   "2e6251af3f5ab1df7aaef88e54666c620a065b5f"
-  ],
-  "lead_article_id": "2e6251af3f5ab1df7aaef88e54666c620a065b5f",
-  "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565",
-  "source_name": "Financial Times",
-  "first_reported_by": "SecurityWeek",
-  "original_headline": "Ryanair, Jet2 and Wizz Air hit by data breaches",
-  "headline": "Ryanair, Jet2 and Wizz Air hit by data breaches",
-  "rewritten": false,
-  "description": "At least 575,000 customers affected by incidents at three European airlines",
-  "outlets": [
-   "Financial Times",
-   "BBC News",
-   "BleepingComputer",
-   "SecurityWeek"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "security"
-  ],
-  "score": 1.300501,
-  "first_seen": "2026-12-11T11:54:55Z",
-  "last_updated": "2026-12-12T00:28:21Z",
   "pulse": [
    0,
    0,
@@ -702,15 +741,15 @@
    "microsoft",
    "security"
   ],
-  "score": 1.27595,
+  "score": 1.271174,
   "first_seen": "2026-12-11T17:00:00Z",
   "last_updated": "2026-12-12T09:44:28Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -751,7 +790,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.273129,
+  "score": 1.258884,
   "first_seen": "2026-12-10T19:55:00Z",
   "last_updated": "2026-12-12T01:01:02Z",
   "pulse": [
@@ -789,7 +828,7 @@
    "open-source",
    "ai"
   ],
-  "score": 1.262848,
+  "score": 1.25812,
   "first_seen": "2026-12-11T15:30:00Z",
   "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
@@ -821,7 +860,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.246913,
+  "score": 1.242245,
   "first_seen": "2026-12-12T10:01:04Z",
   "last_updated": "2026-12-12T10:01:04Z",
   "pulse": [
@@ -829,8 +868,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -855,7 +894,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.245813,
+  "score": 1.241149,
   "first_seen": "2026-12-12T10:00:09Z",
   "last_updated": "2026-12-12T10:00:09Z",
   "pulse": [
@@ -863,8 +902,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -895,7 +934,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.210053,
+  "score": 1.196514,
   "first_seen": "2026-12-11T20:15:29Z",
   "last_updated": "2026-12-12T00:00:00Z",
   "pulse": [
@@ -932,14 +971,14 @@
    "ai",
    "open-source"
   ],
-  "score": 1.190435,
+  "score": 1.185979,
   "first_seen": "2026-12-11T11:23:15Z",
   "last_updated": "2026-12-12T09:30:00Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -978,7 +1017,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.17544,
+  "score": 1.162288,
   "first_seen": "2026-12-09T19:00:00Z",
   "last_updated": "2026-12-11T23:39:37Z",
   "pulse": [
@@ -1053,7 +1092,7 @@
    "policy",
    "business"
   ],
-  "score": 1.139108,
+  "score": 1.126363,
   "first_seen": "2026-12-08T09:38:35Z",
   "last_updated": "2026-12-11T22:29:18Z",
   "pulse": [
@@ -1089,7 +1128,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.093415,
+  "score": 1.089322,
   "first_seen": "2026-12-11T06:00:01Z",
   "last_updated": "2026-12-12T06:00:13Z",
   "pulse": [
@@ -1125,7 +1164,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.075546,
+  "score": 1.071519,
   "first_seen": "2026-12-11T11:30:09Z",
   "last_updated": "2026-12-12T06:19:44Z",
   "pulse": [
@@ -1159,7 +1198,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.062716,
+  "score": 1.058737,
   "first_seen": "2026-12-12T09:22:23Z",
   "last_updated": "2026-12-12T09:22:23Z",
   "pulse": [
@@ -1193,7 +1232,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 1.013375,
+  "score": 1.009581,
   "first_seen": "2026-12-12T08:33:00Z",
   "last_updated": "2026-12-12T08:33:00Z",
   "pulse": [
@@ -1205,6 +1244,41 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "e913f42b6af37cbb8b19f135160da36195d39023",
+  "article_ids": [
+   "e913f42b6af37cbb8b19f135160da36195d39023"
+  ],
+  "lead_article_id": "e913f42b6af37cbb8b19f135160da36195d39023",
+  "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+  "headline": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+  "rewritten": false,
+  "description": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
+  "outlets": [
+   "Phoronix"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "open-source"
+  ],
+  "score": 0.992339,
+  "first_seen": "2026-12-12T10:40:17Z",
+  "last_updated": "2026-12-12T10:40:17Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -1229,7 +1303,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.984181,
+  "score": 0.973169,
   "first_seen": "2026-12-11T21:00:16Z",
   "last_updated": "2026-12-12T03:38:58Z",
   "pulse": [
@@ -1263,7 +1337,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.958856,
+  "score": 0.955266,
   "first_seen": "2026-12-12T10:00:44Z",
   "last_updated": "2026-12-12T10:00:44Z",
   "pulse": [
@@ -1271,8 +1345,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -1295,7 +1369,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.958179,
+  "score": 0.954592,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -1303,8 +1377,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -1330,7 +1404,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.958179,
+  "score": 0.954592,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -1338,8 +1412,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0
   ]
@@ -1365,7 +1439,7 @@
    "chips",
    "policy"
   ],
-  "score": 0.950675,
+  "score": 0.947116,
   "first_seen": "2026-12-12T09:51:50Z",
   "last_updated": "2026-12-12T09:51:50Z",
   "pulse": [
@@ -1420,7 +1494,7 @@
    "microsoft",
    "security"
   ],
-  "score": 0.942124,
+  "score": 0.931582,
   "first_seen": "2026-12-09T19:05:07Z",
   "last_updated": "2026-12-11T21:40:18Z",
   "pulse": [
@@ -1454,7 +1528,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.933725,
+  "score": 0.930229,
   "first_seen": "2026-12-12T05:00:37Z",
   "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
@@ -1489,7 +1563,7 @@
    "ev",
    "google"
   ],
-  "score": 0.933725,
+  "score": 0.930229,
   "first_seen": "2026-12-12T05:00:37Z",
   "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
@@ -1524,7 +1598,7 @@
    "ai",
    "business"
   ],
-  "score": 0.933575,
+  "score": 0.93008,
   "first_seen": "2026-12-12T05:00:27Z",
   "last_updated": "2026-12-12T05:00:27Z",
   "pulse": [
@@ -1558,14 +1632,14 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.930932,
+  "score": 0.927446,
   "first_seen": "2026-12-12T09:30:02Z",
   "last_updated": "2026-12-12T09:30:02Z",
   "pulse": [
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1598,7 +1672,7 @@
    "security",
    "policy"
   ],
-  "score": 0.930038,
+  "score": 0.919632,
   "first_seen": "2026-12-11T19:31:55Z",
   "last_updated": "2026-12-11T23:12:33Z",
   "pulse": [
@@ -1640,7 +1714,7 @@
   "topics": [
    "social"
   ],
-  "score": 0.926627,
+  "score": 0.916259,
   "first_seen": "2026-12-10T21:44:52Z",
   "last_updated": "2026-12-11T23:00:00Z",
   "pulse": [
@@ -1674,46 +1748,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.908138,
+  "score": 0.904738,
   "first_seen": "2026-12-12T09:04:17Z",
   "last_updated": "2026-12-12T09:04:17Z",
   "pulse": [
    0,
    1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ac133084051862a1c1149069ad286385b0c63ffc",
-  "article_ids": [
-   "ac133084051862a1c1149069ad286385b0c63ffc"
-  ],
-  "lead_article_id": "ac133084051862a1c1149069ad286385b0c63ffc",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-  "headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.905078,
-  "first_seen": "2026-12-12T04:39:00Z",
-  "last_updated": "2026-12-12T04:39:00Z",
-  "pulse": [
-   0,
-   0,
    0,
    0,
    0,
@@ -1742,12 +1782,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.904647,
+  "score": 0.901261,
   "first_seen": "2026-12-12T09:00:17Z",
   "last_updated": "2026-12-12T09:00:17Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1774,12 +1814,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.904401,
+  "score": 0.901015,
   "first_seen": "2026-12-12T09:00:00Z",
   "last_updated": "2026-12-12T09:00:00Z",
   "pulse": [
-   0,
    1,
+   0,
    0,
    0,
    0,
@@ -1806,12 +1846,114 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.904401,
+  "score": 0.901015,
   "first_seen": "2026-12-12T09:00:00Z",
   "last_updated": "2026-12-12T09:00:00Z",
   "pulse": [
-   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ac133084051862a1c1149069ad286385b0c63ffc",
+  "article_ids": [
+   "ac133084051862a1c1149069ad286385b0c63ffc"
+  ],
+  "lead_article_id": "ac133084051862a1c1149069ad286385b0c63ffc",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+  "headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.894951,
+  "first_seen": "2026-12-12T04:39:00Z",
+  "last_updated": "2026-12-12T04:39:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "508f1a3de0b8e8f4d5b726276e04c6c1b4f68780",
+  "article_ids": [
+   "508f1a3de0b8e8f4d5b726276e04c6c1b4f68780"
+  ],
+  "lead_article_id": "508f1a3de0b8e8f4d5b726276e04c6c1b4f68780",
+  "url": "https://www.xda-developers.com/openmouse-desktop-linux",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "OpenMouse's standalone desktop app lands on Linux, letting Logitech and Razer owners ditch the browser",
+  "headline": "OpenMouse's standalone desktop app lands on Linux, letting Logitech and Razer owners ditch the browser",
+  "rewritten": false,
+  "description": "Tweak your mouse offline without the hassle.",
+  "outlets": [
+   "XDA"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "open-source"
+  ],
+  "score": 0.883053,
+  "first_seen": "2026-12-12T08:39:05Z",
+  "last_updated": "2026-12-12T08:39:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "718adc424ab361002bfc50104bf9733cbf7ca547",
+  "article_ids": [
+   "718adc424ab361002bfc50104bf9733cbf7ca547"
+  ],
+  "lead_article_id": "718adc424ab361002bfc50104bf9733cbf7ca547",
+  "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
+  "headline": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
+  "rewritten": false,
+  "description": "Rising memory prices have already been pushing up the cost of building smartphones, and now mobile chipset prices are climbing as well.",
+  "outlets": [
+   "GSMArena"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.883011,
+  "first_seen": "2026-12-12T08:39:02Z",
+  "last_updated": "2026-12-12T08:39:02Z",
+  "pulse": [
+   0,
+   0,
    0,
    0,
    0,
@@ -1850,77 +1992,9 @@
    "security",
    "microsoft"
   ],
-  "score": 0.886665,
+  "score": 0.876744,
   "first_seen": "2026-12-10T20:29:00Z",
   "last_updated": "2026-12-11T23:05:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "508f1a3de0b8e8f4d5b726276e04c6c1b4f68780",
-  "article_ids": [
-   "508f1a3de0b8e8f4d5b726276e04c6c1b4f68780"
-  ],
-  "lead_article_id": "508f1a3de0b8e8f4d5b726276e04c6c1b4f68780",
-  "url": "https://www.xda-developers.com/openmouse-desktop-linux",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "OpenMouse's standalone desktop app lands on Linux, letting Logitech and Razer owners ditch the browser",
-  "headline": "OpenMouse's standalone desktop app lands on Linux, letting Logitech and Razer owners ditch the browser",
-  "rewritten": false,
-  "description": "Tweak your mouse offline without the hassle.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "open-source"
-  ],
-  "score": 0.886371,
-  "first_seen": "2026-12-12T08:39:05Z",
-  "last_updated": "2026-12-12T08:39:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "718adc424ab361002bfc50104bf9733cbf7ca547",
-  "article_ids": [
-   "718adc424ab361002bfc50104bf9733cbf7ca547"
-  ],
-  "lead_article_id": "718adc424ab361002bfc50104bf9733cbf7ca547",
-  "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
-  "headline": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
-  "rewritten": false,
-  "description": "Rising memory prices have already been pushing up the cost of building smartphones, and now mobile chipset prices are climbing as well.",
-  "outlets": [
-   "GSMArena"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 0.886329,
-  "first_seen": "2026-12-12T08:39:02Z",
-  "last_updated": "2026-12-12T08:39:02Z",
   "pulse": [
    0,
    0,
@@ -1952,7 +2026,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.874597,
+  "score": 0.871323,
   "first_seen": "2026-12-12T06:00:01Z",
   "last_updated": "2026-12-12T06:00:01Z",
   "pulse": [
@@ -1984,7 +2058,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.874583,
+  "score": 0.871309,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2016,7 +2090,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.874583,
+  "score": 0.871309,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2048,7 +2122,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.874583,
+  "score": 0.871309,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2080,7 +2154,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.874583,
+  "score": 0.871309,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2112,7 +2186,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.874583,
+  "score": 0.871309,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2144,43 +2218,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.874583,
+  "score": 0.871309,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
-  "article_ids": [
-   "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
-   "be1c40058a89be5c6ceb6c5d614bbe02025d15fb"
-  ],
-  "lead_article_id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
-  "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-  "headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-  "rewritten": false,
-  "description": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-  "outlets": [
-   "Ars Technica",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.873524,
-  "first_seen": "2026-12-11T16:25:10Z",
-  "last_updated": "2026-12-12T03:30:00Z",
   "pulse": [
    0,
    0,
@@ -2215,9 +2255,43 @@
    "google",
    "mobile"
   ],
-  "score": 0.872482,
+  "score": 0.869216,
   "first_seen": "2026-12-10T20:01:00Z",
   "last_updated": "2026-12-12T06:07:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
+  "article_ids": [
+   "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
+   "be1c40058a89be5c6ceb6c5d614bbe02025d15fb"
+  ],
+  "lead_article_id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
+  "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+  "headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+  "rewritten": false,
+  "description": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+  "outlets": [
+   "Ars Technica",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.86375,
+  "first_seen": "2026-12-11T16:25:10Z",
+  "last_updated": "2026-12-12T03:30:00Z",
   "pulse": [
    0,
    0,
@@ -2247,7 +2321,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.861898,
+  "score": 0.858672,
   "first_seen": "2026-12-12T08:10:00Z",
   "last_updated": "2026-12-12T08:10:00Z",
   "pulse": [
@@ -2281,7 +2355,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.855478,
+  "score": 0.852275,
   "first_seen": "2026-12-12T08:02:14Z",
   "last_updated": "2026-12-12T08:02:14Z",
   "pulse": [
@@ -2313,7 +2387,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.854778,
+  "score": 0.851578,
   "first_seen": "2026-12-12T08:01:23Z",
   "last_updated": "2026-12-12T08:01:23Z",
   "pulse": [
@@ -2347,7 +2421,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.853641,
+  "score": 0.850445,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2379,7 +2453,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.853641,
+  "score": 0.850445,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2413,7 +2487,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.853641,
+  "score": 0.850445,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2445,7 +2519,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.853641,
+  "score": 0.850445,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2479,7 +2553,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.848724,
+  "score": 0.845547,
   "first_seen": "2026-12-12T07:54:00Z",
   "last_updated": "2026-12-12T07:54:00Z",
   "pulse": [
@@ -2558,9 +2632,43 @@
   "topics": [
    "chips"
   ],
-  "score": 0.826806,
+  "score": 0.817555,
   "first_seen": "2026-12-08T09:38:35Z",
   "last_updated": "2026-12-11T17:49:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "832b83917248927369362955b5b46bc252a6d4cf",
+  "article_ids": [
+   "832b83917248927369362955b5b46bc252a6d4cf"
+  ],
+  "lead_article_id": "832b83917248927369362955b5b46bc252a6d4cf",
+  "url": "https://www.techradar.com/pro/colorful-launches-lightest-chinese-laptop-ever-with-12gb-ram-core-5-315-cpu-and-yes-it-weighs-only-888g-for-good-luck-of-course",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Colorful launches lightest Chinese laptop ever with 12GB RAM, Core 5 315 CPU and yes, it weighs only 888g for good luck of course",
+  "headline": "Colorful launches lightest Chinese laptop ever with 12GB RAM, Core 5 315 CPU and yes, it weighs only 888g for good luck of course",
+  "rewritten": false,
+  "description": "A new AI-equipped laptop from Chinese manufacturer Colorful weighing just 888 grams and costing under $800 is launching for pre-orders, offering an attractively priced alternative to devices from Dell, HP, and Lenovo",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.802713,
+  "first_seen": "2026-12-12T07:00:00Z",
+  "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -2612,43 +2720,9 @@
    "security",
    "microsoft"
   ],
-  "score": 0.809865,
+  "score": 0.800804,
   "first_seen": "2026-12-10T07:35:31Z",
   "last_updated": "2026-12-11T20:18:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "832b83917248927369362955b5b46bc252a6d4cf",
-  "article_ids": [
-   "832b83917248927369362955b5b46bc252a6d4cf"
-  ],
-  "lead_article_id": "832b83917248927369362955b5b46bc252a6d4cf",
-  "url": "https://www.techradar.com/pro/colorful-launches-lightest-chinese-laptop-ever-with-12gb-ram-core-5-315-cpu-and-yes-it-weighs-only-888g-for-good-luck-of-course",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Colorful launches lightest Chinese laptop ever with 12GB RAM, Core 5 315 CPU and yes, it weighs only 888g for good luck of course",
-  "headline": "Colorful launches lightest Chinese laptop ever with 12GB RAM, Core 5 315 CPU and yes, it weighs only 888g for good luck of course",
-  "rewritten": false,
-  "description": "A new AI-equipped laptop from Chinese manufacturer Colorful weighing just 888 grams and costing under $800 is launching for pre-orders, offering an attractively priced alternative to devices from Dell, HP, and Lenovo",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 0.805729,
-  "first_seen": "2026-12-12T07:00:00Z",
-  "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -2681,7 +2755,7 @@
    "chips",
    "business"
   ],
-  "score": 0.776026,
+  "score": 0.773121,
   "first_seen": "2026-12-12T06:20:59Z",
   "last_updated": "2026-12-12T06:20:59Z",
   "pulse": [
@@ -2715,7 +2789,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.775329,
+  "score": 0.772427,
   "first_seen": "2026-12-12T06:20:03Z",
   "last_updated": "2026-12-12T06:20:03Z",
   "pulse": [
@@ -2750,7 +2824,7 @@
    "chips",
    "ev"
   ],
-  "score": 0.774907,
+  "score": 0.772006,
   "first_seen": "2026-12-12T06:19:29Z",
   "last_updated": "2026-12-12T06:19:29Z",
   "pulse": [
@@ -2785,7 +2859,7 @@
    "ai",
    "chips"
   ],
-  "score": 0.774148,
+  "score": 0.77125,
   "first_seen": "2026-12-12T06:18:28Z",
   "last_updated": "2026-12-12T06:18:28Z",
   "pulse": [
@@ -2819,7 +2893,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.773913,
+  "score": 0.771015,
   "first_seen": "2026-12-12T06:18:09Z",
   "last_updated": "2026-12-12T06:18:09Z",
   "pulse": [
@@ -2853,7 +2927,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.773453,
+  "score": 0.770558,
   "first_seen": "2026-12-12T06:17:32Z",
   "last_updated": "2026-12-12T06:17:32Z",
   "pulse": [
@@ -2889,7 +2963,7 @@
    "ai",
    "business"
   ],
-  "score": 0.773155,
+  "score": 0.770261,
   "first_seen": "2026-12-12T06:17:08Z",
   "last_updated": "2026-12-12T06:17:48Z",
   "pulse": [
@@ -2924,7 +2998,7 @@
    "chips",
    "business"
   ],
-  "score": 0.772833,
+  "score": 0.76994,
   "first_seen": "2026-12-12T06:16:42Z",
   "last_updated": "2026-12-12T06:16:42Z",
   "pulse": [
@@ -2958,7 +3032,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.76869,
+  "score": 0.765812,
   "first_seen": "2026-12-12T06:11:07Z",
   "last_updated": "2026-12-12T06:11:07Z",
   "pulse": [
@@ -3001,7 +3075,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.745687,
+  "score": 0.737344,
   "first_seen": "2026-12-11T12:07:18Z",
   "last_updated": "2026-12-11T22:33:43Z",
   "pulse": [
@@ -3033,7 +3107,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.717823,
+  "score": 0.715136,
   "first_seen": "2026-12-12T05:00:00Z",
   "last_updated": "2026-12-12T05:00:00Z",
   "pulse": [
@@ -3079,7 +3153,7 @@
    "mobile",
    "ev"
   ],
-  "score": 0.696481,
+  "score": 0.688688,
   "first_seen": "2026-12-10T15:10:00Z",
   "last_updated": "2026-12-11T22:59:02Z",
   "pulse": [
@@ -3113,7 +3187,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.650484,
+  "score": 0.643206,
   "first_seen": "2026-12-12T02:44:38Z",
   "last_updated": "2026-12-12T02:44:38Z",
   "pulse": [
@@ -3153,7 +3227,7 @@
    "microsoft",
    "ai"
   ],
-  "score": 0.642436,
+  "score": 0.635248,
   "first_seen": "2026-12-10T22:26:15Z",
   "last_updated": "2026-12-12T00:45:29Z",
   "pulse": [
@@ -3193,7 +3267,7 @@
    "mobile",
    "gaming"
   ],
-  "score": 0.592633,
+  "score": 0.586002,
   "first_seen": "2026-12-10T23:15:22Z",
   "last_updated": "2026-12-12T00:17:48Z",
   "pulse": [
@@ -3227,7 +3301,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.585444,
+  "score": 0.578893,
   "first_seen": "2026-12-12T03:39:00Z",
   "last_updated": "2026-12-12T03:39:00Z",
   "pulse": [
@@ -3266,7 +3340,7 @@
    "mobile",
    "ev"
   ],
-  "score": 0.583834,
+  "score": 0.577301,
   "first_seen": "2026-12-10T16:25:00Z",
   "last_updated": "2026-12-12T02:53:45Z",
   "pulse": [
@@ -3308,7 +3382,7 @@
    "business",
    "google"
   ],
-  "score": 0.57445,
+  "score": 0.568022,
   "first_seen": "2026-12-10T21:36:45Z",
   "last_updated": "2026-12-11T21:13:27Z",
   "pulse": [
@@ -3342,7 +3416,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.572127,
+  "score": 0.565726,
   "first_seen": "2026-12-12T03:31:02Z",
   "last_updated": "2026-12-12T03:31:02Z",
   "pulse": [
@@ -3383,7 +3457,7 @@
    "google",
    "ai"
   ],
-  "score": 0.567183,
+  "score": 0.560837,
   "first_seen": "2026-12-10T17:00:00Z",
   "last_updated": "2026-12-11T23:13:05Z",
   "pulse": [
@@ -3430,7 +3504,7 @@
    "security",
    "open-source"
   ],
-  "score": 0.540166,
+  "score": 0.534122,
   "first_seen": "2026-12-10T01:36:41Z",
   "last_updated": "2026-12-11T18:24:17Z",
   "pulse": [
@@ -3476,7 +3550,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.531334,
+  "score": 0.525389,
   "first_seen": "2026-12-10T18:11:38Z",
   "last_updated": "2026-12-11T21:59:23Z",
   "pulse": [
@@ -3516,7 +3590,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.503329,
+  "score": 0.497697,
   "first_seen": "2026-12-10T13:30:00Z",
   "last_updated": "2026-12-11T21:13:30Z",
   "pulse": [
@@ -3556,7 +3630,7 @@
    "ai",
    "space"
   ],
-  "score": 0.502335,
+  "score": 0.496715,
   "first_seen": "2026-12-11T10:30:00Z",
   "last_updated": "2026-12-11T20:57:05Z",
   "pulse": [
@@ -3608,7 +3682,7 @@
    "google",
    "ai"
   ],
-  "score": 0.499576,
+  "score": 0.493986,
   "first_seen": "2026-12-10T18:00:00Z",
   "last_updated": "2026-12-11T20:39:02Z",
   "pulse": [
@@ -3646,7 +3720,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.496085,
+  "score": 0.490534,
   "first_seen": "2026-12-11T18:10:38Z",
   "last_updated": "2026-12-11T20:32:01Z",
   "pulse": [
@@ -3696,7 +3770,7 @@
    "security",
    "ai"
   ],
-  "score": 0.489118,
+  "score": 0.483645,
   "first_seen": "2026-12-10T01:59:37Z",
   "last_updated": "2026-12-11T19:44:47Z",
   "pulse": [
@@ -3730,7 +3804,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.480059,
+  "score": 0.474687,
   "first_seen": "2026-12-12T02:30:17Z",
   "last_updated": "2026-12-12T02:30:17Z",
   "pulse": [
@@ -3783,7 +3857,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.473345,
+  "score": 0.468048,
   "first_seen": "2026-12-09T13:54:36Z",
   "last_updated": "2026-12-11T18:13:00Z",
   "pulse": [
@@ -3826,7 +3900,7 @@
    "security",
    "ev"
   ],
-  "score": 0.466692,
+  "score": 0.46147,
   "first_seen": "2026-12-10T17:34:48Z",
   "last_updated": "2026-12-11T19:10:41Z",
   "pulse": [
@@ -3877,7 +3951,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.465314,
+  "score": 0.460107,
   "first_seen": "2026-12-10T05:43:40Z",
   "last_updated": "2026-12-11T22:36:49Z",
   "pulse": [
@@ -3921,7 +3995,7 @@
    "mobile",
    "apple"
   ],
-  "score": 0.459277,
+  "score": 0.454138,
   "first_seen": "2026-12-10T12:30:00Z",
   "last_updated": "2026-12-11T21:41:50Z",
   "pulse": [
@@ -3955,7 +4029,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.45849,
+  "score": 0.45336,
   "first_seen": "2026-12-12T02:14:22Z",
   "last_updated": "2026-12-12T02:14:22Z",
   "pulse": [
@@ -3987,7 +4061,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.453095,
+  "score": 0.448025,
   "first_seen": "2026-12-12T01:00:00Z",
   "last_updated": "2026-12-12T01:00:00Z",
   "pulse": [
@@ -4028,7 +4102,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.452031,
+  "score": 0.446973,
   "first_seen": "2026-12-11T08:33:02Z",
   "last_updated": "2026-12-11T21:19:57Z",
   "pulse": [
@@ -4062,7 +4136,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.440195,
+  "score": 0.435269,
   "first_seen": "2026-12-12T02:00:16Z",
   "last_updated": "2026-12-12T02:00:16Z",
   "pulse": [
@@ -4102,7 +4176,7 @@
    "security",
    "science"
   ],
-  "score": 0.437568,
+  "score": 0.432672,
   "first_seen": "2026-12-11T04:53:25Z",
   "last_updated": "2026-12-11T21:14:28Z",
   "pulse": [
@@ -4141,7 +4215,7 @@
    "security",
    "policy"
   ],
-  "score": 0.43651,
+  "score": 0.431626,
   "first_seen": "2026-12-10T01:59:37Z",
   "last_updated": "2026-12-11T22:08:28Z",
   "pulse": [
@@ -4175,7 +4249,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.427977,
+  "score": 0.423188,
   "first_seen": "2026-12-11T20:46:00Z",
   "last_updated": "2026-12-11T21:19:18Z",
   "pulse": [
@@ -4213,7 +4287,7 @@
    "apple",
    "gaming"
   ],
-  "score": 0.427624,
+  "score": 0.422839,
   "first_seen": "2026-12-11T21:00:18Z",
   "last_updated": "2026-12-11T22:00:03Z",
   "pulse": [
@@ -4270,7 +4344,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.425945,
+  "score": 0.421179,
   "first_seen": "2026-12-10T15:00:00Z",
   "last_updated": "2026-12-11T15:09:20Z",
   "pulse": [
@@ -4304,7 +4378,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.421417,
+  "score": 0.416702,
   "first_seen": "2026-12-11T19:25:36Z",
   "last_updated": "2026-12-11T22:00:00Z",
   "pulse": [
@@ -4341,7 +4415,7 @@
    "security",
    "policy"
   ],
-  "score": 0.415554,
+  "score": 0.410904,
   "first_seen": "2026-12-11T20:41:17Z",
   "last_updated": "2026-12-11T21:22:00Z",
   "pulse": [
@@ -4379,7 +4453,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.406716,
+  "score": 0.402165,
   "first_seen": "2026-12-10T23:13:04Z",
   "last_updated": "2026-12-11T21:02:00Z",
   "pulse": [
@@ -4413,7 +4487,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.40368,
+  "score": 0.399163,
   "first_seen": "2026-12-12T01:30:17Z",
   "last_updated": "2026-12-12T01:30:17Z",
   "pulse": [
@@ -4449,7 +4523,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.399958,
+  "score": 0.395483,
   "first_seen": "2026-12-11T12:19:27Z",
   "last_updated": "2026-12-11T22:57:19Z",
   "pulse": [
@@ -4495,9 +4569,46 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.398242,
+  "score": 0.393786,
   "first_seen": "2026-12-11T03:42:56Z",
   "last_updated": "2026-12-11T17:07:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
+  "article_ids": [
+   "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
+   "c4be1165f9b942d554d5fe35a8e0aab277224c56"
+  ],
+  "lead_article_id": "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+  "source_name": "The Block",
+  "first_reported_by": "The Block",
+  "original_headline": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+  "headline": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+  "rewritten": false,
+  "description": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
+  "outlets": [
+   "The Block"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "crypto",
+   "business",
+   "security"
+  ],
+  "score": 0.393456,
+  "first_seen": "2026-12-11T18:39:21Z",
+  "last_updated": "2026-12-12T05:40:00Z",
   "pulse": [
    0,
    0,
@@ -4531,44 +4642,9 @@
   "topics": [
    "policy"
   ],
-  "score": 0.397691,
+  "score": 0.393241,
   "first_seen": "2026-12-11T18:21:00Z",
   "last_updated": "2026-12-11T21:59:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5f2ad9681ad5c4c8edbe855a920e9e04b217922d",
-  "article_ids": [
-   "5f2ad9681ad5c4c8edbe855a920e9e04b217922d"
-  ],
-  "lead_article_id": "5f2ad9681ad5c4c8edbe855a920e9e04b217922d",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
-  "headline": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
-  "rewritten": false,
-  "description": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "score": 0.397329,
-  "first_seen": "2026-12-11T23:53:57Z",
-  "last_updated": "2026-12-11T23:53:57Z",
   "pulse": [
    0,
    0,
@@ -4605,46 +4681,9 @@
    "social",
    "ai"
   ],
-  "score": 0.395061,
+  "score": 0.390641,
   "first_seen": "2026-12-09T17:39:00Z",
   "last_updated": "2026-12-11T22:27:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
-  "article_ids": [
-   "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
-   "c4be1165f9b942d554d5fe35a8e0aab277224c56"
-  ],
-  "lead_article_id": "85fbf6f65ad1a4de8b5af4a45303154e5cf760cd",
-  "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-  "source_name": "The Block",
-  "first_reported_by": "The Block",
-  "original_headline": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-  "headline": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-  "rewritten": false,
-  "description": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
-  "outlets": [
-   "The Block"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "crypto",
-   "business",
-   "security"
-  ],
-  "score": 0.394935,
-  "first_seen": "2026-12-11T18:39:21Z",
-  "last_updated": "2026-12-12T05:40:00Z",
   "pulse": [
    0,
    0,
@@ -4682,9 +4721,49 @@
    "policy",
    "business"
   ],
-  "score": 0.385235,
+  "score": 0.380925,
   "first_seen": "2026-12-10T21:58:08Z",
   "last_updated": "2026-12-11T20:10:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1108d4cb65c7c0972b4aa6b2dcc9440a6352d92e",
+  "article_ids": [
+   "1108d4cb65c7c0972b4aa6b2dcc9440a6352d92e",
+   "830337f0d65a51f6db98274fdf25bda0908b94b3",
+   "4ca55d31d3453f76497c22fa5de2521351c3fb3f"
+  ],
+  "lead_article_id": "830337f0d65a51f6db98274fdf25bda0908b94b3",
+  "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+  "headline": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+  "rewritten": false,
+  "description": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.",
+  "outlets": [
+   "BleepingComputer",
+   "VentureBeat",
+   "The Hacker News"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "ai",
+   "cloud"
+  ],
+  "score": 0.380493,
+  "first_seen": "2026-12-11T09:19:37Z",
+  "last_updated": "2026-12-11T20:48:19Z",
   "pulse": [
    0,
    0,
@@ -4718,7 +4797,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.377725,
+  "score": 0.373498,
   "first_seen": "2026-12-11T19:10:26Z",
   "last_updated": "2026-12-11T21:01:33Z",
   "pulse": [
@@ -4752,7 +4831,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.370774,
+  "score": 0.366626,
   "first_seen": "2026-12-11T23:30:00Z",
   "last_updated": "2026-12-11T23:30:00Z",
   "pulse": [
@@ -4787,7 +4866,7 @@
    "business",
    "microsoft"
   ],
-  "score": 0.370255,
+  "score": 0.366112,
   "first_seen": "2026-12-12T00:35:19Z",
   "last_updated": "2026-12-12T00:35:19Z",
   "pulse": [
@@ -4821,7 +4900,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.369598,
+  "score": 0.365462,
   "first_seen": "2026-12-12T00:11:21Z",
   "last_updated": "2026-12-12T00:11:21Z",
   "pulse": [
@@ -4855,82 +4934,9 @@
   "topics": [
    "business"
   ],
-  "score": 0.361192,
+  "score": 0.35715,
   "first_seen": "2026-12-11T23:20:56Z",
   "last_updated": "2026-12-11T23:20:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c114494f380267fa08687398aabdf23a51dfb0b1",
-  "article_ids": [
-   "c114494f380267fa08687398aabdf23a51dfb0b1",
-   "4494c60987a0dd554311a25d849259cdda9e47d8",
-   "7f8183682d40debc3a59cb2db8c1f68b2e138a4b"
-  ],
-  "lead_article_id": "c114494f380267fa08687398aabdf23a51dfb0b1",
-  "url": "https://spacenews.com/a-new-test-for-space-force-acquisition",
-  "source_name": "SpaceNews",
-  "first_reported_by": "SpaceNews",
-  "original_headline": "A new test for Space Force acquisition",
-  "headline": "A new test for Space Force acquisition",
-  "rewritten": false,
-  "description": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […]",
-  "outlets": [
-   "Electrek",
-   "SpaceNews"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "ev",
-   "space"
-  ],
-  "score": 0.347386,
-  "first_seen": "2026-12-10T15:03:03Z",
-  "last_updated": "2026-12-12T01:10:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0bef08f9628d3e8d951541ff9cb611938d15c0e9",
-  "article_ids": [
-   "0bef08f9628d3e8d951541ff9cb611938d15c0e9"
-  ],
-  "lead_article_id": "0bef08f9628d3e8d951541ff9cb611938d15c0e9",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "AI Stocks Rebound as Oil Prices Retreat",
-  "headline": "AI Stocks Rebound as Oil Prices Retreat",
-  "rewritten": false,
-  "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.346511,
-  "first_seen": "2026-12-11T23:06:34Z",
-  "last_updated": "2026-12-11T23:06:34Z",
   "pulse": [
    0,
    0,
@@ -4968,9 +4974,82 @@
    "gaming",
    "google"
   ],
-  "score": 0.346037,
+  "score": 0.344741,
   "first_seen": "2026-12-11T03:42:40Z",
   "last_updated": "2026-12-12T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c114494f380267fa08687398aabdf23a51dfb0b1",
+  "article_ids": [
+   "c114494f380267fa08687398aabdf23a51dfb0b1",
+   "4494c60987a0dd554311a25d849259cdda9e47d8",
+   "7f8183682d40debc3a59cb2db8c1f68b2e138a4b"
+  ],
+  "lead_article_id": "c114494f380267fa08687398aabdf23a51dfb0b1",
+  "url": "https://spacenews.com/a-new-test-for-space-force-acquisition",
+  "source_name": "SpaceNews",
+  "first_reported_by": "SpaceNews",
+  "original_headline": "A new test for Space Force acquisition",
+  "headline": "A new test for Space Force acquisition",
+  "rewritten": false,
+  "description": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […]",
+  "outlets": [
+   "Electrek",
+   "SpaceNews"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "ev",
+   "space"
+  ],
+  "score": 0.343499,
+  "first_seen": "2026-12-10T15:03:03Z",
+  "last_updated": "2026-12-12T01:10:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0bef08f9628d3e8d951541ff9cb611938d15c0e9",
+  "article_ids": [
+   "0bef08f9628d3e8d951541ff9cb611938d15c0e9"
+  ],
+  "lead_article_id": "0bef08f9628d3e8d951541ff9cb611938d15c0e9",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "AI Stocks Rebound as Oil Prices Retreat",
+  "headline": "AI Stocks Rebound as Oil Prices Retreat",
+  "rewritten": false,
+  "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.342634,
+  "first_seen": "2026-12-11T23:06:34Z",
+  "last_updated": "2026-12-11T23:06:34Z",
   "pulse": [
    0,
    0,
@@ -5003,7 +5082,7 @@
    "ai",
    "microsoft"
   ],
-  "score": 0.341863,
+  "score": 0.338038,
   "first_seen": "2026-12-12T00:32:44Z",
   "last_updated": "2026-12-12T00:32:44Z",
   "pulse": [
@@ -5037,7 +5116,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.338936,
+  "score": 0.335144,
   "first_seen": "2026-12-12T00:56:45Z",
   "last_updated": "2026-12-12T00:56:45Z",
   "pulse": [
@@ -5072,7 +5151,7 @@
    "chips",
    "gaming"
   ],
-  "score": 0.336573,
+  "score": 0.332807,
   "first_seen": "2026-12-12T00:27:20Z",
   "last_updated": "2026-12-12T00:27:20Z",
   "pulse": [
@@ -5110,7 +5189,7 @@
    "business",
    "ev"
   ],
-  "score": 0.324436,
+  "score": 0.320806,
   "first_seen": "2026-12-11T00:55:00Z",
   "last_updated": "2026-12-11T22:48:30Z",
   "pulse": [
@@ -5144,7 +5223,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.324288,
+  "score": 0.32066,
   "first_seen": "2026-12-11T17:23:37Z",
   "last_updated": "2026-12-11T19:49:32Z",
   "pulse": [
@@ -5188,7 +5267,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.322775,
+  "score": 0.319164,
   "first_seen": "2026-12-10T19:50:01Z",
   "last_updated": "2026-12-11T18:30:31Z",
   "pulse": [
@@ -5225,7 +5304,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.322329,
+  "score": 0.318722,
   "first_seen": "2026-12-11T15:49:12Z",
   "last_updated": "2026-12-11T21:00:21Z",
   "pulse": [
@@ -5267,7 +5346,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.317194,
+  "score": 0.313645,
   "first_seen": "2026-12-11T02:25:30Z",
   "last_updated": "2026-12-11T17:47:55Z",
   "pulse": [
@@ -5309,7 +5388,7 @@
    "cloud",
    "ai"
   ],
-  "score": 0.315622,
+  "score": 0.31209,
   "first_seen": "2026-12-10T15:41:05Z",
   "last_updated": "2026-12-11T18:38:22Z",
   "pulse": [
@@ -5345,7 +5424,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.311799,
+  "score": 0.30831,
   "first_seen": "2026-12-11T14:00:54Z",
   "last_updated": "2026-12-11T21:04:17Z",
   "pulse": [
@@ -5379,7 +5458,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.31131,
+  "score": 0.307826,
   "first_seen": "2026-12-12T00:00:19Z",
   "last_updated": "2026-12-12T00:00:19Z",
   "pulse": [
@@ -5413,9 +5492,49 @@
   "topics": [
    "google"
   ],
-  "score": 0.311175,
+  "score": 0.307693,
   "first_seen": "2026-12-12T00:00:10Z",
   "last_updated": "2026-12-12T00:00:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "364e8e967a0b57cdffbffc2143f9ae1b5467615f",
+  "article_ids": [
+   "364e8e967a0b57cdffbffc2143f9ae1b5467615f",
+   "442ba28202c5f6bed4be8edf0fd46fae5bb838ca",
+   "4d33a5e447c1a47c80752b1e0d88449840cc7b24"
+  ],
+  "lead_article_id": "364e8e967a0b57cdffbffc2143f9ae1b5467615f",
+  "url": "https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html",
+  "source_name": "Computerworld",
+  "first_reported_by": "Computerworld",
+  "original_headline": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+  "headline": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+  "rewritten": false,
+  "description": "Predictable per-seat software license is giving way to a more complicated scenario: Paying for AI agents according to how much work they actually do.",
+  "outlets": [
+   "CIO Dive",
+   "Computerworld",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "microsoft",
+   "cloud"
+  ],
+  "score": 0.307325,
+  "first_seen": "2026-12-10T14:55:50Z",
+  "last_updated": "2026-12-11T22:04:00Z",
   "pulse": [
    0,
    0,
@@ -5448,7 +5567,7 @@
    "chips",
    "open-source"
   ],
-  "score": 0.308668,
+  "score": 0.305215,
   "first_seen": "2026-12-11T23:57:22Z",
   "last_updated": "2026-12-11T23:57:22Z",
   "pulse": [
@@ -5491,7 +5610,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.308258,
+  "score": 0.304809,
   "first_seen": "2026-12-11T02:54:30Z",
   "last_updated": "2026-12-11T18:00:00Z",
   "pulse": [
@@ -5525,7 +5644,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.305602,
+  "score": 0.302182,
   "first_seen": "2026-12-11T22:23:04Z",
   "last_updated": "2026-12-11T22:23:04Z",
   "pulse": [
@@ -5561,7 +5680,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.303929,
+  "score": 0.300528,
   "first_seen": "2026-12-11T18:09:24Z",
   "last_updated": "2026-12-11T19:28:28Z",
   "pulse": [
@@ -5607,7 +5726,7 @@
    "security",
    "crypto"
   ],
-  "score": 0.300081,
+  "score": 0.296723,
   "first_seen": "2026-12-10T11:02:08Z",
   "last_updated": "2026-12-11T19:29:53Z",
   "pulse": [
@@ -5645,7 +5764,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.299373,
+  "score": 0.296024,
   "first_seen": "2026-12-11T07:29:51Z",
   "last_updated": "2026-12-11T19:00:18Z",
   "pulse": [
@@ -5691,7 +5810,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.296717,
+  "score": 0.293397,
   "first_seen": "2026-12-09T19:00:00Z",
   "last_updated": "2026-12-11T17:24:29Z",
   "pulse": [
@@ -5728,7 +5847,7 @@
    "ai",
    "policy"
   ],
-  "score": 0.296246,
+  "score": 0.292931,
   "first_seen": "2026-12-10T17:51:12Z",
   "last_updated": "2026-12-11T21:48:11Z",
   "pulse": [
@@ -5771,7 +5890,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.295829,
+  "score": 0.292519,
   "first_seen": "2026-12-11T03:52:20Z",
   "last_updated": "2026-12-11T19:30:23Z",
   "pulse": [
@@ -5805,7 +5924,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.295661,
+  "score": 0.292353,
   "first_seen": "2026-12-11T22:11:37Z",
   "last_updated": "2026-12-11T22:11:37Z",
   "pulse": [
@@ -5854,7 +5973,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.295628,
+  "score": 0.29232,
   "first_seen": "2026-12-11T01:27:46Z",
   "last_updated": "2026-12-11T14:19:00Z",
   "pulse": [
@@ -5888,7 +6007,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.295092,
+  "score": 0.291791,
   "first_seen": "2026-12-11T22:10:57Z",
   "last_updated": "2026-12-11T22:10:57Z",
   "pulse": [
@@ -5924,7 +6043,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.293738,
+  "score": 0.290451,
   "first_seen": "2026-12-11T05:31:17Z",
   "last_updated": "2026-12-11T21:45:51Z",
   "pulse": [
@@ -5960,7 +6079,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.293089,
+  "score": 0.289809,
   "first_seen": "2026-12-10T20:46:49Z",
   "last_updated": "2026-12-11T21:00:13Z",
   "pulse": [
@@ -5996,7 +6115,7 @@
    "business",
    "crypto"
   ],
-  "score": 0.291892,
+  "score": 0.288626,
   "first_seen": "2026-12-11T23:38:01Z",
   "last_updated": "2026-12-11T23:38:01Z",
   "pulse": [
@@ -6034,7 +6153,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.291766,
+  "score": 0.288502,
   "first_seen": "2026-12-11T02:47:10Z",
   "last_updated": "2026-12-12T04:00:00Z",
   "pulse": [
@@ -6068,7 +6187,7 @@
   "topics": [
    "science"
   ],
-  "score": 0.287451,
+  "score": 0.284235,
   "first_seen": "2026-12-11T22:44:19Z",
   "last_updated": "2026-12-11T22:44:19Z",
   "pulse": [
@@ -6106,47 +6225,9 @@
    "chips",
    "mobile"
   ],
-  "score": 0.285075,
+  "score": 0.281885,
   "first_seen": "2026-12-11T09:36:02Z",
   "last_updated": "2026-12-11T21:06:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1108d4cb65c7c0972b4aa6b2dcc9440a6352d92e",
-  "article_ids": [
-   "1108d4cb65c7c0972b4aa6b2dcc9440a6352d92e",
-   "4ca55d31d3453f76497c22fa5de2521351c3fb3f"
-  ],
-  "lead_article_id": "4ca55d31d3453f76497c22fa5de2521351c3fb3f",
-  "url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix",
-  "source_name": "VentureBeat",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
-  "headline": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
-  "rewritten": false,
-  "description": "Zscaler ThreatLabz reported Wednesday that a Chinese-speaking attacker with existing administrative credentials found a zero-day in a Power BI report server and an AI agent exploited it, in a campaign that targeted more…",
-  "outlets": [
-   "VentureBeat",
-   "The Hacker News"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "security",
-   "ai",
-   "cloud"
-  ],
-  "score": 0.284345,
-  "first_seen": "2026-12-11T09:19:37Z",
-  "last_updated": "2026-12-11T20:48:19Z",
   "pulse": [
    0,
    0,
@@ -6188,7 +6269,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.28431,
+  "score": 0.281129,
   "first_seen": "2026-12-11T01:21:20Z",
   "last_updated": "2026-12-11T16:00:47Z",
   "pulse": [
@@ -6223,7 +6304,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.281447,
+  "score": 0.278298,
   "first_seen": "2026-12-11T23:25:24Z",
   "last_updated": "2026-12-11T23:25:24Z",
   "pulse": [
@@ -6261,7 +6342,7 @@
    "ai",
    "security"
   ],
-  "score": 0.27837,
+  "score": 0.275256,
   "first_seen": "2026-12-10T13:00:21Z",
   "last_updated": "2026-12-11T21:00:06Z",
   "pulse": [
@@ -6295,7 +6376,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.277206,
+  "score": 0.274104,
   "first_seen": "2026-12-11T21:49:18Z",
   "last_updated": "2026-12-11T21:49:18Z",
   "pulse": [
@@ -6331,7 +6412,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.276291,
+  "score": 0.273199,
   "first_seen": "2026-12-10T13:26:08Z",
   "last_updated": "2026-12-11T21:02:00Z",
   "pulse": [
@@ -6365,7 +6446,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.276226,
+  "score": 0.273135,
   "first_seen": "2026-12-11T18:42:21Z",
   "last_updated": "2026-12-11T18:56:22Z",
   "pulse": [
@@ -6399,7 +6480,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.274701,
+  "score": 0.271628,
   "first_seen": "2026-12-11T23:17:00Z",
   "last_updated": "2026-12-11T23:17:00Z",
   "pulse": [
@@ -6440,7 +6521,7 @@
    "security",
    "cloud"
   ],
-  "score": 0.273763,
+  "score": 0.2707,
   "first_seen": "2026-12-10T17:43:18Z",
   "last_updated": "2026-12-11T17:48:35Z",
   "pulse": [
@@ -6481,7 +6562,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.271109,
+  "score": 0.268076,
   "first_seen": "2026-12-10T14:00:05Z",
   "last_updated": "2026-12-11T21:34:40Z",
   "pulse": [
@@ -6519,7 +6600,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.271092,
+  "score": 0.268058,
   "first_seen": "2026-12-09T04:45:00Z",
   "last_updated": "2026-12-11T21:00:00Z",
   "pulse": [
@@ -6556,7 +6637,7 @@
    "gaming",
    "chips"
   ],
-  "score": 0.269734,
+  "score": 0.266716,
   "first_seen": "2026-12-11T02:08:30Z",
   "last_updated": "2026-12-11T21:33:00Z",
   "pulse": [
@@ -6598,7 +6679,7 @@
    "cloud",
    "ai"
   ],
-  "score": 0.267165,
+  "score": 0.264176,
   "first_seen": "2026-12-10T23:11:03Z",
   "last_updated": "2026-12-11T16:37:24Z",
   "pulse": [
@@ -6640,7 +6721,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.266991,
+  "score": 0.264003,
   "first_seen": "2026-12-10T23:21:56Z",
   "last_updated": "2026-12-12T04:31:22Z",
   "pulse": [
@@ -6678,7 +6759,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.265295,
+  "score": 0.262327,
   "first_seen": "2026-12-11T03:52:49Z",
   "last_updated": "2026-12-11T17:46:00Z",
   "pulse": [
@@ -6727,7 +6808,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.264102,
+  "score": 0.261147,
   "first_seen": "2026-12-10T11:00:00Z",
   "last_updated": "2026-12-11T20:03:26Z",
   "pulse": [
@@ -6762,7 +6843,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.261855,
+  "score": 0.258925,
   "first_seen": "2026-12-11T21:16:05Z",
   "last_updated": "2026-12-11T23:52:35Z",
   "pulse": [
@@ -6796,7 +6877,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.261792,
+  "score": 0.258862,
   "first_seen": "2026-12-11T23:00:20Z",
   "last_updated": "2026-12-11T23:00:20Z",
   "pulse": [
@@ -6831,7 +6912,7 @@
    "social",
    "open-source"
   ],
-  "score": 0.261671,
+  "score": 0.258743,
   "first_seen": "2026-12-11T22:35:08Z",
   "last_updated": "2026-12-11T22:35:08Z",
   "pulse": [
@@ -6865,7 +6946,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.26154,
+  "score": 0.258613,
   "first_seen": "2026-12-11T23:00:00Z",
   "last_updated": "2026-12-11T23:00:00Z",
   "pulse": [
@@ -6907,7 +6988,7 @@
    "gaming",
    "business"
   ],
-  "score": 0.25941,
+  "score": 0.256507,
   "first_seen": "2026-12-10T23:56:51Z",
   "last_updated": "2026-12-11T16:02:35Z",
   "pulse": [
@@ -6943,7 +7024,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.258428,
+  "score": 0.255537,
   "first_seen": "2026-12-10T17:00:00Z",
   "last_updated": "2026-12-11T20:34:42Z",
   "pulse": [
@@ -6977,7 +7058,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.256614,
+  "score": 0.253743,
   "first_seen": "2026-12-11T22:53:25Z",
   "last_updated": "2026-12-11T22:53:25Z",
   "pulse": [
@@ -7013,7 +7094,7 @@
    "chips",
    "ai"
   ],
-  "score": 0.25621,
+  "score": 0.253343,
   "first_seen": "2026-12-11T19:20:17Z",
   "last_updated": "2026-12-11T22:22:54Z",
   "pulse": [
@@ -7050,7 +7131,7 @@
    "policy",
    "mobile"
   ],
-  "score": 0.253418,
+  "score": 0.250582,
   "first_seen": "2026-12-10T12:40:00Z",
   "last_updated": "2026-12-11T22:02:02Z",
   "pulse": [
@@ -7084,7 +7165,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.253264,
+  "score": 0.25043,
   "first_seen": "2026-12-11T22:48:52Z",
   "last_updated": "2026-12-11T22:48:52Z",
   "pulse": [
@@ -7119,7 +7200,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.252971,
+  "score": 0.250141,
   "first_seen": "2026-12-11T22:48:28Z",
   "last_updated": "2026-12-11T22:48:28Z",
   "pulse": [
@@ -7162,7 +7243,7 @@
    "business",
    "ai"
   ],
-  "score": 0.249687,
+  "score": 0.246893,
   "first_seen": "2026-12-10T21:03:56Z",
   "last_updated": "2026-12-11T15:00:42Z",
   "pulse": [
@@ -7196,7 +7277,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.247415,
+  "score": 0.244646,
   "first_seen": "2026-12-11T21:09:56Z",
   "last_updated": "2026-12-11T21:09:56Z",
   "pulse": [
@@ -7230,7 +7311,7 @@
   "topics": [
    "social"
   ],
-  "score": 0.245894,
+  "score": 0.243143,
   "first_seen": "2026-12-11T21:50:15Z",
   "last_updated": "2026-12-11T21:50:15Z",
   "pulse": [
@@ -7270,7 +7351,7 @@
    "security",
    "ai"
   ],
-  "score": 0.243553,
+  "score": 0.240827,
   "first_seen": "2026-12-11T14:00:00Z",
   "last_updated": "2026-12-11T16:43:12Z",
   "pulse": [
@@ -7304,7 +7385,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.24181,
+  "score": 0.239104,
   "first_seen": "2026-12-11T21:44:27Z",
   "last_updated": "2026-12-11T21:44:27Z",
   "pulse": [
@@ -7339,7 +7420,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.240145,
+  "score": 0.237458,
   "first_seen": "2026-12-11T22:30:27Z",
   "last_updated": "2026-12-11T22:30:27Z",
   "pulse": [
@@ -7373,7 +7454,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.240064,
+  "score": 0.237378,
   "first_seen": "2026-12-11T22:30:20Z",
   "last_updated": "2026-12-11T22:30:20Z",
   "pulse": [
@@ -7410,7 +7491,7 @@
    "chips",
    "microsoft"
   ],
-  "score": 0.239762,
+  "score": 0.237079,
   "first_seen": "2026-12-11T11:11:00Z",
   "last_updated": "2026-12-11T19:45:05Z",
   "pulse": [
@@ -7444,7 +7525,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.237764,
+  "score": 0.235104,
   "first_seen": "2026-12-11T22:27:00Z",
   "last_updated": "2026-12-11T22:27:00Z",
   "pulse": [
@@ -7481,7 +7562,7 @@
    "ai",
    "science"
   ],
-  "score": 0.234682,
+  "score": 0.232057,
   "first_seen": "2026-12-11T11:11:43Z",
   "last_updated": "2026-12-11T19:14:09Z",
   "pulse": [
@@ -7519,7 +7600,7 @@
    "google",
    "apple"
   ],
-  "score": 0.229303,
+  "score": 0.226738,
   "first_seen": "2026-12-11T06:56:18Z",
   "last_updated": "2026-12-11T20:01:07Z",
   "pulse": [
@@ -7551,79 +7632,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.226378,
+  "score": 0.223845,
   "first_seen": "2026-12-11T21:21:37Z",
   "last_updated": "2026-12-11T21:21:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cc100d3f9255d06d14037351db8a3c679cb744a9",
-  "article_ids": [
-   "cc100d3f9255d06d14037351db8a3c679cb744a9",
-   "748fdb5aa752c24b082a6f54a8eb1b63f96253f4"
-  ],
-  "lead_article_id": "cc100d3f9255d06d14037351db8a3c679cb744a9",
-  "url": "https://www.techdirt.com/2026/12/11/after-months-of-negative-press-flock-is-converting-mass-surveillance-into-mass-layoffs",
-  "source_name": "Techdirt",
-  "first_reported_by": "Techdirt",
-  "original_headline": "After Months Of Negative Press, Flock Is Converting Mass Surveillance Into Mass Layoffs",
-  "headline": "After Months Of Negative Press, Flock Is Converting Mass Surveillance Into Mass Layoffs",
-  "rewritten": false,
-  "description": "There’s a human cost to being one the most reviled companies in the United States. Flock employees are feeling it now.",
-  "outlets": [
-   "Techdirt"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business",
-   "security"
-  ],
-  "score": 0.226314,
-  "first_seen": "2026-12-11T19:36:52Z",
-  "last_updated": "2026-12-11T23:26:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "04627befd7b6732899615def6a109cbe2e006242",
-  "article_ids": [
-   "04627befd7b6732899615def6a109cbe2e006242"
-  ],
-  "lead_article_id": "04627befd7b6732899615def6a109cbe2e006242",
-  "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-  "source_name": "Schneier on Security",
-  "first_reported_by": "Schneier on Security",
-  "original_headline": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-  "headline": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-  "rewritten": false,
-  "description": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
-  "outlets": [
-   "Schneier on Security"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 0.224128,
-  "first_seen": "2026-12-11T22:06:33Z",
-  "last_updated": "2026-12-11T22:06:33Z",
   "pulse": [
    0,
    0,
