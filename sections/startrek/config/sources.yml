@@ -46,7 +46,7 @@
   name: Den of Geek
   google_news:
     site: denofgeek.com
-    keywords: '"Star Trek"'
+    keywords: 'intitle:"Star Trek"'
   weight: 1.5
   site: https://www.denofgeek.com/
 - id: collider
@@ -60,28 +60,28 @@
   name: Deadline
   google_news:
     site: deadline.com
-    keywords: '"Star Trek"'
+    keywords: 'intitle:"Star Trek"'
   weight: 2.0
   site: https://deadline.com/
 - id: variety
   name: Variety
   google_news:
     site: variety.com
-    keywords: '"Star Trek"'
+    keywords: 'intitle:"Star Trek"'
   weight: 2.0
   site: https://variety.com/
 - id: hollywood-reporter
   name: The Hollywood Reporter
   google_news:
     site: hollywoodreporter.com
-    keywords: '"Star Trek"'
+    keywords: 'intitle:"Star Trek"'
   weight: 2.0
   site: https://www.hollywoodreporter.com/
 - id: io9
   name: Gizmodo
   google_news:
     site: gizmodo.com
-    keywords: '"Star Trek"'
+    keywords: 'intitle:"Star Trek"'
   weight: 1.5
   site: https://gizmodo.com/
 - id: polygon
@@ -136,6 +136,7 @@
 - id: medium-star-trek
   name: Medium writers on Star Trek
   feed: https://medium.com/feed/tag/star-trek
+  require: '(?i)star ?trek|starfleet|enterprise|spock|kirk|picard|vulcan|klingon|borg'
   weight: 0.5
   kind: blog
   site: https://medium.com/tag/star-trek

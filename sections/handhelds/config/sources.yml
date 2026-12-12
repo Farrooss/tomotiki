@@ -219,12 +219,14 @@
 - id: medium-emulation
   name: Medium writers on emulation
   feed: https://medium.com/feed/tag/emulation
+  require: '(?i)emulat|handheld|retro|console|rom\b|retroarch|steam deck'
   weight: 0.5
   kind: blog
   site: https://medium.com/tag/emulation
 - id: medium-retro-gaming
   name: Medium writers on retro gaming
   feed: https://medium.com/feed/tag/retro-gaming
+  require: '(?i)handheld|emulat|retro|console|game ?boy|anbernic|miyoo|retroid'
   weight: 0.5
   kind: blog
   site: https://medium.com/tag/retro-gaming
