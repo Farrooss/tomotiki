@@ -137,7 +137,9 @@ made for people who find small or low-contrast text hard to read.
 These come with every theme, so a new theme gets them for free:
 
 - WCAG 2.2 AA contrast in both modes: 4.5:1 for text, 3:1 for accents, against the page and the
-  cards. The tests fail if a theme falls below it.
+  cards. In light mode the rank numbers (`num_stroke`, `num_fill`) need 3:1 too, and the source
+  letter badges always use dark letters (the dark mode's `on_accent`) at 4.5:1 on every badge
+  colour. The tests fail if a theme falls below it.
 - No flash of the wrong colours: the saved mode and look are applied in the page head, before
   anything is drawn. The browser bar (`theme-color`) follows the mode in use.
 - A visible keyboard focus ring on every link and control (`--focus`).

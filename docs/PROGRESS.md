@@ -213,3 +213,5 @@ it is what the next Claude session starts from.
 ### 2026-12-03
 - Repo created. Mock-ups and logo work moved to `design/`. Scaffold: `pyproject.toml`,
   `tomotiki/models.py`, `tomotiki/store.py`, `tomotiki/__main__.py`, `CLAUDE.md`, docs.
+
+- 2026-12-12: engine update from tomopress-template (accb09b): light-mode rank numbers reach 3:1 and source badges keep dark letters in every theme, Pulse light included.

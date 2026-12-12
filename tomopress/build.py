@@ -77,7 +77,8 @@ TOPIC_STYLES: list[tuple[str, str]] = [
 ]
 # Source letter badges. The two accent slots follow the site's accent (set by brand.accent_css);
 # the others are fixed, readable with dark text in both themes.
-BADGE_COLOURS = ["var(--badge-hot)", "#b9a8ff", "#6fd3c1", "var(--badge-warm)", "#efe9dd", "#9edc8c"]
+BADGE_COLOURS = ["var(--badge-hot)", themes.BADGE_FIXED[0], themes.BADGE_FIXED[1], "var(--badge-warm)",
+                 themes.BADGE_FIXED[2], themes.BADGE_FIXED[3]]
 # Right-to-left scripts: the page gets dir="rtl" and the layout mirrors.
 RTL_LANGS = {"ar", "he", "iw", "fa", "ur", "ps", "sd", "ug", "yi", "dv", "ckb"}
 RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "sitemap", "robots",

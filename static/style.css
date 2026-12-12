@@ -8,7 +8,7 @@
   --paper:#efe9dd; --soft:#b8b2a6; --mute:#8a867e;
   --hot:#ff6a3d; --hot2:#ffb347; --cool:#6fd3c1; --violet:#b9a8ff; --green:#9edc8c;
   --on-accent:#0d0e11; --scan:color-mix(in srgb,var(--hot) 20%,#fff);
-  --badge-hot:#ff6a3d; --badge-warm:#ffb347; /* source badges use the dark-theme accents in both themes */
+  --badge-hot:#ff6a3d; --badge-warm:#ffb347; --badge-ink:#0d0e11; /* source badges keep the dark-theme accents and dark letters in both themes */
   --strong:#fff; --orig:#8f8b83; --num-stroke:#4a4d55; --num-fill:#5d6068;
   --tint:rgba(255,255,255,.04); --tint2:rgba(255,255,255,.06); --strip:rgba(0,0,0,.25);
   --glow1:color-mix(in srgb,var(--badge-hot) 10%,transparent); --glow2:rgba(111,211,193,.06);
@@ -24,7 +24,7 @@
     --ink:#f6f2ea; --ink2:#fffdf8; --ink3:#f1ebe0; --rule:#e2dacb;
     --paper:#1a1b1f; --soft:#45423b; --mute:#6b665c;
     --hot:#d4451a; --hot2:#b86e05; --cool:#0f7f71; --violet:#6a52d4; --green:#3d8a2e;
-    --strong:#000; --scan:color-mix(in srgb,var(--hot) 62%,#fff); --orig:#6f6a61; --num-stroke:#b9b1a2; --num-fill:#a39b8c;
+    --strong:#000; --scan:color-mix(in srgb,var(--hot) 62%,#fff); --orig:#6f6a61; --num-stroke:#8c8579; --num-fill:#8d8679;
     --tint:rgba(0,0,0,.03); --tint2:rgba(0,0,0,.05); --strip:rgba(255,255,255,.6);
     --glow1:color-mix(in srgb,var(--badge-hot) 10%,transparent); --glow2:rgba(15,127,113,.06);
     color-scheme:light;
@@ -34,7 +34,7 @@
   --ink:#f6f2ea; --ink2:#fffdf8; --ink3:#f1ebe0; --rule:#e2dacb;
   --paper:#1a1b1f; --soft:#45423b; --mute:#6b665c;
   --hot:#d4451a; --hot2:#b86e05; --cool:#0f7f71; --violet:#6a52d4; --green:#3d8a2e;
-  --strong:#000; --scan:color-mix(in srgb,var(--hot) 62%,#fff); --orig:#6f6a61; --num-stroke:#b9b1a2; --num-fill:#a39b8c;
+  --strong:#000; --scan:color-mix(in srgb,var(--hot) 62%,#fff); --orig:#6f6a61; --num-stroke:#8c8579; --num-fill:#8d8679;
   --tint:rgba(0,0,0,.03); --tint2:rgba(0,0,0,.05); --strip:rgba(255,255,255,.6);
   --glow1:color-mix(in srgb,var(--badge-hot) 10%,transparent); --glow2:rgba(15,127,113,.06);
   color-scheme:light;
@@ -108,7 +108,7 @@ main{display:grid;grid-template-columns:1fr 340px;gap:56px;padding:34px 0 70px}
 .lead p{font-size:16.5px;color:var(--soft);max-width:620px}
 .src{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:13px;color:var(--mute)}
 .src b{color:var(--paper);font-weight:600}
-.mono{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;font:700 11px/1 var(--sans);color:var(--on-accent)}
+.mono{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;font:700 11px/1 var(--sans);color:var(--badge-ink)}
 .pulsebox{border-inline-start:1px solid var(--rule);padding-inline-start:28px;display:flex;flex-direction:column}
 .big{font:800 64px/0.9 var(--serif);color:var(--paper)}
 .big small{font:500 13px/1 var(--mono);text-transform:uppercase;color:var(--mute);display:block;margin-top:8px;letter-spacing:.04em}

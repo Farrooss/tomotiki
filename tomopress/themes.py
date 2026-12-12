@@ -62,6 +62,12 @@ TOKENS: dict[str, str] = {
 }
 TEXT_TOKENS = ("paper", "soft", "mute")
 ACCENT_TOKENS = ("hot", "warm", "cool", "violet", "green")
+# Rank numbers (outlined on wide screens, filled on phones): large bold figures, so 3:1 in light mode.
+# Dark mode keeps them deliberately quiet, as in tomotiki's original design.
+NUMBER_TOKENS = ("num_stroke", "num_fill")
+# Source letter badges: dark letters on the dark-mode accents plus these fixed colours, in both modes.
+BADGE_INK = "#0d0e11"
+BADGE_FIXED = ("#b9a8ff", "#6fd3c1", "#efe9dd", "#9edc8c")
 REQUIRED = ("ink", "ink2", "ink3", "rule", "paper", "soft", "mute", "hot", "warm")
 FONT_ROLES = {"headline": "--serif", "body": "--sans", "mono": "--mono", "brand": "--brand"}  # role -> CSS variable
 SHAPES = {"card": "--r-card", "chip": "--r-chip", "pill": "--r-pill"}
@@ -249,8 +255,9 @@ def merged(theme: Theme, palette: dict | None = None, accent: dict[str, str] | N
 def mode_css(dark: dict[str, str], light: dict[str, str], scope: str = ":root") -> str:
     """Tokens for both colour modes: dark is the base; light follows the system setting unless
     the visitor picked a mode with the toggle (data-theme on <html>). Source badges keep the
-    dark-mode accents in both modes (they carry dark letters)."""
-    badges = f"--badge-hot:{dark['hot']};--badge-warm:{dark['warm']}" if "hot" in dark and "warm" in dark else ""
+    dark-mode accents and the dark-mode on_accent letter colour in both modes."""
+    badges = (f"--badge-hot:{dark['hot']};--badge-warm:{dark['warm']};--badge-ink:{dark.get('on_accent', BADGE_INK)}"
+              if "hot" in dark and "warm" in dark else "")
     d = ";".join(x for x in (_decl(dark), badges) if x)
     lt = _decl(light)
     out = f"{scope}{{{d};color-scheme:dark}}\n" if d else ""
@@ -338,6 +345,17 @@ def contrast_report(dark: dict[str, str], light: dict[str, str]) -> list[Check]:
                 if HEX_RE.fullmatch(t.get(fg, "")):
                     need = TEXT_MIN if fg in TEXT_TOKENS else ACCENT_MIN
                     out.append(Check(mode, fg, bg, contrast(t[fg], t[bg]), need))
+            if mode == "light":
+                for fg in NUMBER_TOKENS:
+                    if HEX_RE.fullmatch(t.get(fg, "")):
+                        out.append(Check(mode, fg, bg, contrast(t[fg], t[bg]), ACCENT_MIN))
+    ink = dark.get("on_accent", BADGE_INK)
+    if HEX_RE.fullmatch(ink):
+        for key in ("hot", "warm"):
+            if HEX_RE.fullmatch(dark.get(key, "")):
+                out.append(Check("badge", "on_accent", key, contrast(ink, dark[key]), TEXT_MIN))
+        for colour in BADGE_FIXED:
+            out.append(Check("badge", "on_accent", colour, contrast(ink, colour), TEXT_MIN))
     return out
 
 

@@ -82,8 +82,9 @@ def owner_css(site: SiteConfig) -> str:
     css = ""
     if d or lt:
         dark = themes._decl(d)
-        if "hot" in d or "warm" in d:   # source badges keep the dark accents in both modes
-            dark = ";".join(x for x in (dark, f"--badge-hot:{full_dark['hot']};--badge-warm:{full_dark['warm']}") if x)
+        if "hot" in d or "warm" in d or "on_accent" in d:   # source badges keep the dark accents in both modes
+            badges = f"--badge-hot:{full_dark['hot']};--badge-warm:{full_dark['warm']};--badge-ink:{full_dark.get('on_accent', themes.BADGE_INK)}"
+            dark = ";".join(x for x in (dark, badges) if x)
         if dark:
             css += f":root{{{dark}}}"
         if lt:

@@ -262,3 +262,19 @@ def test_theme_css_only_uses_variables_that_exist():
         have = defined | set(re.findall(r"(--[\w-]+)\s*:", css))
         used = set(re.findall(r"var\((--[\w-]+)\s*\)", css))  # var(--x, fallback) is fine
         assert used <= have, f"{name}: {sorted(used - have)}"
+
+
+def test_light_rank_numbers_and_badge_letters_are_checked():
+    """Faint outlined rank numbers in light mode, and white letters on pale badges, fail the check."""
+    ok = {"ink": "#ffffff", "ink2": "#ffffff", "paper": "#111111", "num_stroke": "#e0e0e0"}
+    assert "light mode: num_stroke on ink is 1.32:1 (needs 3:1)" in themes.problems({}, ok)
+    assert any(p.startswith("badge mode: on_accent on hot")
+               for p in themes.problems({"hot": "#ff8a65", "warm": "#ffd54f", "on_accent": "#ffffff"}, {}))
+
+
+def test_badges_use_their_own_dark_letter_colour():
+    css = (STATIC / "style.css").read_text(encoding="utf-8")
+    assert "color:var(--badge-ink)" in css.split(".mono{", 1)[1].split("}", 1)[0]
+    for name, t in themes.THEMES.items():
+        if "hot" in t.dark and "warm" in t.dark:
+            assert "--badge-ink:" in themes.mode_css(t.dark, t.light), name

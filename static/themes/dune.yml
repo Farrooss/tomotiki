@@ -58,7 +58,7 @@ light:
   glow1: color-mix(in srgb,var(--hot2) 8%,transparent)
   strong: '#000000'
   orig: '#6e5a46'
-  num_stroke: '#e0ceb0'
+  num_stroke: '#927f68'
   num_fill: '#6e5a46'
   on_accent: '#ffffff'
   tint: rgba(0,0,0,.03)
