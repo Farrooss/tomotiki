@@ -55,7 +55,7 @@
   "topics": [
    "ai"
   ],
-  "score": 8.533295,
+  "score": 8.40503,
   "first_seen": "2026-12-11T19:00:00Z",
   "last_updated": "2026-12-12T04:10:01Z",
   "pulse": [
@@ -97,7 +97,7 @@
    "business",
    "chips"
   ],
-  "score": 3.619953,
+  "score": 3.601724,
   "first_seen": "2026-12-12T04:21:39Z",
   "last_updated": "2026-12-12T10:27:39Z",
   "pulse": [
@@ -107,8 +107,8 @@
    0,
    0,
    0,
-   0,
-   1
+   1,
+   0
   ]
  },
  {
@@ -140,7 +140,7 @@
    "google",
    "ai"
   ],
-  "score": 2.135556,
+  "score": 2.103456,
   "first_seen": "2026-12-11T16:44:56Z",
   "last_updated": "2026-12-12T04:20:27Z",
   "pulse": [
@@ -182,7 +182,7 @@
    "mobile",
    "apple"
   ],
-  "score": 2.079592,
+  "score": 2.06912,
   "first_seen": "2026-12-11T15:33:42Z",
   "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
@@ -218,7 +218,7 @@
   "topics": [
    "business"
   ],
-  "score": 2.037857,
+  "score": 2.027595,
   "first_seen": "2026-12-12T07:09:50Z",
   "last_updated": "2026-12-12T10:12:56Z",
   "pulse": [
@@ -227,8 +227,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -258,7 +258,7 @@
    "cloud",
    "business"
   ],
-  "score": 1.931519,
+  "score": 1.921792,
   "first_seen": "2026-12-11T00:40:44Z",
   "last_updated": "2026-12-12T10:32:30Z",
   "pulse": [
@@ -294,97 +294,16 @@
   "topics": [
    "business"
   ],
-  "score": 1.928031,
+  "score": 1.918322,
   "first_seen": "2026-12-12T08:41:19Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    1,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "b41346c4e77e14b3a2282701881a1b6c62d119c9",
-  "article_ids": [
-   "19ce68cc52db7355ca3af608ed4744002a895e34",
-   "9535a7031b89abc7480cabe84fd7d6d4ee7fd210",
-   "6a8fa87436c2417de7e8ba820d942f783d6ef5b0",
-   "4bd7450bd4a5f06415a41b6e43e9b0e87a949c1e",
-   "c64bdd6044aadc1070d9d4cc3acc4c84e741b43c",
-   "eb855dac8f08dc9c30ff0a184ce37353766c3327",
-   "81558f0d65648e36e3fa2f3882a6ddb7d10b5196",
-   "50fa9b3bd7db02b1b3e5706ce4979e21f3cf73ba",
-   "45aa65e1e68d30f8eb20dff89dd5cf155c4f19c1",
-   "b41346c4e77e14b3a2282701881a1b6c62d119c9",
-   "110680ae268a93b76a6f754db4806698b2716e0c",
-   "ff855c92f140bb5fb2a8d04786f94f1df2305c72",
-   "4c573e0a2e0257d4eb95727da07526a004be215b",
-   "865741ecf1d0f2981843206baade71e92ff99126",
-   "7eddf0537a1c8387189489c6755ca4f9ffb987f1",
-   "23d7bd57be2ebf8f79e31c9d20414edb962519e1",
-   "7f9807aeae430365e1cebd264d50b1f405ba1850",
-   "0687be9d1c54f2ab0c9074bdacf4c614d396af45",
-   "8349132f21989969995056ff4b7f0ed80902fc3d",
-   "6ed573c85ce69fcdfa701bedeb35257be02c136d",
-   "9d148cb0de1b9715b2512a35b92b9d01afa25f80",
-   "f530306f6d63492d2a26686145dc9e651a172e30",
-   "571a30e1c859e5e55eb41c456d2973c3d5187f6f",
-   "23aa0b34d0f9e62cd3c654d620a10902ba219377",
-   "12dc3acea084f60f1014892b199b56c8c612365d",
-   "e55af5d7507d6fef39cf7a28519df73181018c46"
-  ],
-  "lead_article_id": "45aa65e1e68d30f8eb20dff89dd5cf155c4f19c1",
-  "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "Associated Press",
-  "original_headline": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-  "headline": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-  "rewritten": false,
-  "description": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "The New York Times",
-   "Associated Press",
-   "BBC News",
-   "The Guardian",
-   "The Washington Post",
-   "Axios",
-   "CNBC",
-   "Engadget",
-   "Politico",
-   "South China Morning Post",
-   "TechCrunch",
-   "The Information",
-   "Wired",
-   "Tom's Hardware",
-   "Decrypt",
-   "DigiTimes",
-   "SiliconANGLE",
-   "The Next Web",
-   "Slashdot"
-  ],
-  "outlet_count": 21,
-  "topics": [
-   "chips",
-   "policy",
-   "business"
-  ],
-  "score": 1.917193,
-  "first_seen": "2026-12-08T09:38:35Z",
-  "last_updated": "2026-12-11T22:29:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
    0,
    0
   ]
@@ -417,7 +336,7 @@
    "ai",
    "microsoft"
   ],
-  "score": 1.829174,
+  "score": 1.819963,
   "first_seen": "2026-12-10T22:16:03Z",
   "last_updated": "2026-12-12T10:10:06Z",
   "pulse": [
@@ -426,8 +345,8 @@
    0,
    0,
    0,
-   0,
    1,
+   0,
    0
   ]
  },
@@ -463,7 +382,7 @@
    "security",
    "ai"
   ],
-  "score": 1.797858,
+  "score": 1.770834,
   "first_seen": "2026-12-11T21:45:31Z",
   "last_updated": "2026-12-11T23:03:00Z",
   "pulse": [
@@ -517,7 +436,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.66926,
+  "score": 1.644169,
   "first_seen": "2026-12-10T08:00:00Z",
   "last_updated": "2026-12-11T20:59:56Z",
   "pulse": [
@@ -556,7 +475,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.589243,
+  "score": 1.58124,
   "first_seen": "2026-12-11T09:46:40Z",
   "last_updated": "2026-12-12T06:59:43Z",
   "pulse": [
@@ -593,7 +512,7 @@
    "microsoft",
    "chips"
   ],
-  "score": 1.527605,
+  "score": 1.519912,
   "first_seen": "2026-12-12T04:36:01Z",
   "last_updated": "2026-12-12T07:16:18Z",
   "pulse": [
@@ -632,7 +551,7 @@
    "open-source",
    "business"
   ],
-  "score": 1.508228,
+  "score": 1.500633,
   "first_seen": "2026-12-10T23:00:00Z",
   "last_updated": "2026-12-12T10:06:50Z",
   "pulse": [
@@ -668,7 +587,7 @@
   "topics": [
    "social"
   ],
-  "score": 1.494705,
+  "score": 1.487178,
   "first_seen": "2026-12-11T16:42:42Z",
   "last_updated": "2026-12-12T10:30:00Z",
   "pulse": [
@@ -706,7 +625,7 @@
   "topics": [
    "social"
   ],
-  "score": 1.403781,
+  "score": 1.396712,
   "first_seen": "2026-12-10T21:35:54Z",
   "last_updated": "2026-12-12T07:53:49Z",
   "pulse": [
@@ -746,7 +665,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.320348,
+  "score": 1.300501,
   "first_seen": "2026-12-11T11:54:55Z",
   "last_updated": "2026-12-12T00:28:21Z",
   "pulse": [
@@ -755,6 +674,43 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f314e34aa65bac8398f8aace79a88dd017ce5aae",
+  "article_ids": [
+   "f314e34aa65bac8398f8aace79a88dd017ce5aae",
+   "d304b035c868e58df4680c615280a594ef42a51f"
+  ],
+  "lead_article_id": "d304b035c868e58df4680c615280a594ef42a51f",
+  "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "source_name": "The Hacker News",
+  "first_reported_by": "Microsoft Security",
+  "original_headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+  "headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+  "rewritten": false,
+  "description": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…",
+  "outlets": [
+   "The Hacker News",
+   "Microsoft Security"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "security"
+  ],
+  "score": 1.27595,
+  "first_seen": "2026-12-11T17:00:00Z",
+  "last_updated": "2026-12-12T09:44:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -795,7 +751,7 @@
    "google",
    "mobile"
   ],
-  "score": 1.292558,
+  "score": 1.273129,
   "first_seen": "2026-12-10T19:55:00Z",
   "last_updated": "2026-12-12T01:01:02Z",
   "pulse": [
@@ -804,43 +760,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f314e34aa65bac8398f8aace79a88dd017ce5aae",
-  "article_ids": [
-   "f314e34aa65bac8398f8aace79a88dd017ce5aae",
-   "d304b035c868e58df4680c615280a594ef42a51f"
-  ],
-  "lead_article_id": "d304b035c868e58df4680c615280a594ef42a51f",
-  "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-  "source_name": "The Hacker News",
-  "first_reported_by": "Microsoft Security",
-  "original_headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-  "headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-  "rewritten": false,
-  "description": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…",
-  "outlets": [
-   "The Hacker News",
-   "Microsoft Security"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "microsoft",
-   "security"
-  ],
-  "score": 1.282408,
-  "first_seen": "2026-12-11T17:00:00Z",
-  "last_updated": "2026-12-12T09:44:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -870,7 +789,7 @@
    "open-source",
    "ai"
   ],
-  "score": 1.269239,
+  "score": 1.262848,
   "first_seen": "2026-12-11T15:30:00Z",
   "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
@@ -902,7 +821,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.253224,
+  "score": 1.246913,
   "first_seen": "2026-12-12T10:01:04Z",
   "last_updated": "2026-12-12T10:01:04Z",
   "pulse": [
@@ -936,7 +855,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.252118,
+  "score": 1.245813,
   "first_seen": "2026-12-12T10:00:09Z",
   "last_updated": "2026-12-12T10:00:09Z",
   "pulse": [
@@ -976,7 +895,7 @@
   "topics": [
    "security"
   ],
-  "score": 1.228519,
+  "score": 1.210053,
   "first_seen": "2026-12-11T20:15:29Z",
   "last_updated": "2026-12-12T00:00:00Z",
   "pulse": [
@@ -1013,7 +932,7 @@
    "ai",
    "open-source"
   ],
-  "score": 1.19646,
+  "score": 1.190435,
   "first_seen": "2026-12-11T11:23:15Z",
   "last_updated": "2026-12-12T09:30:00Z",
   "pulse": [
@@ -1059,9 +978,84 @@
   "topics": [
    "ai"
   ],
-  "score": 1.193378,
+  "score": 1.17544,
   "first_seen": "2026-12-09T19:00:00Z",
   "last_updated": "2026-12-11T23:39:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b41346c4e77e14b3a2282701881a1b6c62d119c9",
+  "article_ids": [
+   "f54c404d65b1ef0b25e82db191dbc91ade737955",
+   "5ec27ae607e95296e96e4b79f4a668a47163bc74",
+   "c5d52433bd18af36141432fdc15561d1ffa68f53",
+   "746366fda007e01f90365d243b00ab980a753b40",
+   "c116a397e92a6a229ea54c38ed93eec33d7300ee",
+   "19ce68cc52db7355ca3af608ed4744002a895e34",
+   "9535a7031b89abc7480cabe84fd7d6d4ee7fd210",
+   "6a8fa87436c2417de7e8ba820d942f783d6ef5b0",
+   "c64bdd6044aadc1070d9d4cc3acc4c84e741b43c",
+   "eb855dac8f08dc9c30ff0a184ce37353766c3327",
+   "81558f0d65648e36e3fa2f3882a6ddb7d10b5196",
+   "b41346c4e77e14b3a2282701881a1b6c62d119c9",
+   "ff855c92f140bb5fb2a8d04786f94f1df2305c72",
+   "865741ecf1d0f2981843206baade71e92ff99126",
+   "7eddf0537a1c8387189489c6755ca4f9ffb987f1",
+   "23d7bd57be2ebf8f79e31c9d20414edb962519e1",
+   "0687be9d1c54f2ab0c9074bdacf4c614d396af45",
+   "8349132f21989969995056ff4b7f0ed80902fc3d",
+   "6ed573c85ce69fcdfa701bedeb35257be02c136d",
+   "9d148cb0de1b9715b2512a35b92b9d01afa25f80",
+   "f530306f6d63492d2a26686145dc9e651a172e30",
+   "571a30e1c859e5e55eb41c456d2973c3d5187f6f",
+   "23aa0b34d0f9e62cd3c654d620a10902ba219377",
+   "12dc3acea084f60f1014892b199b56c8c612365d",
+   "e55af5d7507d6fef39cf7a28519df73181018c46"
+  ],
+  "lead_article_id": "f54c404d65b1ef0b25e82db191dbc91ade737955",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nvidia’s Huang to Be Pressed by Congress on Chinese Spying Risks",
+  "headline": "Nvidia’s Huang to Be Pressed by Congress on Chinese Spying Risks",
+  "rewritten": false,
+  "description": "Nvidia Corp. Chief Executive Officer Jensen Huang will endure another round of tough questioning from US lawmakers, with the House Intelligence committee set to drill deeper into questions around Chinese espionage and…",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Reuters",
+   "Associated Press",
+   "BBC News",
+   "The Guardian",
+   "The Washington Post",
+   "CNBC",
+   "Politico",
+   "South China Morning Post",
+   "TechCrunch",
+   "The Information",
+   "Wired",
+   "Tom's Hardware",
+   "Decrypt",
+   "DigiTimes"
+  ],
+  "outlet_count": 16,
+  "topics": [
+   "chips",
+   "policy",
+   "business"
+  ],
+  "score": 1.139108,
+  "first_seen": "2026-12-08T09:38:35Z",
+  "last_updated": "2026-12-11T22:29:18Z",
   "pulse": [
    0,
    0,
@@ -1095,7 +1089,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.098949,
+  "score": 1.093415,
   "first_seen": "2026-12-11T06:00:01Z",
   "last_updated": "2026-12-12T06:00:13Z",
   "pulse": [
@@ -1131,7 +1125,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.080989,
+  "score": 1.075546,
   "first_seen": "2026-12-11T11:30:09Z",
   "last_updated": "2026-12-12T06:19:44Z",
   "pulse": [
@@ -1165,7 +1159,7 @@
   "topics": [
    "ai"
   ],
-  "score": 1.068094,
+  "score": 1.062716,
   "first_seen": "2026-12-12T09:22:23Z",
   "last_updated": "2026-12-12T09:22:23Z",
   "pulse": [
@@ -1199,7 +1193,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 1.018504,
+  "score": 1.013375,
   "first_seen": "2026-12-12T08:33:00Z",
   "last_updated": "2026-12-12T08:33:00Z",
   "pulse": [
@@ -1235,7 +1229,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.9992,
+  "score": 0.984181,
   "first_seen": "2026-12-11T21:00:16Z",
   "last_updated": "2026-12-12T03:38:58Z",
   "pulse": [
@@ -1269,7 +1263,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.963709,
+  "score": 0.958856,
   "first_seen": "2026-12-12T10:00:44Z",
   "last_updated": "2026-12-12T10:00:44Z",
   "pulse": [
@@ -1301,7 +1295,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.963029,
+  "score": 0.958179,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -1336,7 +1330,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.963029,
+  "score": 0.958179,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "pulse": [
@@ -1346,6 +1340,41 @@
    0,
    0,
    1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cf21e4bcd17987057084c88fcc10b8b574cda638",
+  "article_ids": [
+   "cf21e4bcd17987057084c88fcc10b8b574cda638"
+  ],
+  "lead_article_id": "cf21e4bcd17987057084c88fcc10b8b574cda638",
+  "url": "https://thenextweb.com/news/lutnick-reportedly-lobbies-senators-to-share-nvidia-blame-with-bessent",
+  "source_name": "The Next Web",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Lutnick reportedly lobbies senators to share Nvidia blame with Bessent",
+  "headline": "Lutnick reportedly lobbies senators to share Nvidia blame with Bessent",
+  "rewritten": false,
+  "description": "US Commerce Secretary Howard Lutnick has been calling senators to argue that Treasury Secretary Scott Bessent shares the blame for the Nvidia chip row, Eleanor Mueller reported for Semafor.",
+  "outlets": [
+   "The Next Web"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 0.950675,
+  "first_seen": "2026-12-12T09:51:50Z",
+  "last_updated": "2026-12-12T09:51:50Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
    0,
    0
   ]
@@ -1391,7 +1420,7 @@
    "microsoft",
    "security"
   ],
-  "score": 0.956501,
+  "score": 0.942124,
   "first_seen": "2026-12-09T19:05:07Z",
   "last_updated": "2026-12-11T21:40:18Z",
   "pulse": [
@@ -1406,35 +1435,138 @@
   ]
  },
  {
-  "id": "cf21e4bcd17987057084c88fcc10b8b574cda638",
+  "id": "5ab06888a696e5c76e7f90666adce7b4715f3c7f",
   "article_ids": [
-   "cf21e4bcd17987057084c88fcc10b8b574cda638"
+   "5ab06888a696e5c76e7f90666adce7b4715f3c7f"
   ],
-  "lead_article_id": "cf21e4bcd17987057084c88fcc10b8b574cda638",
-  "url": "https://thenextweb.com/news/lutnick-reportedly-lobbies-senators-to-share-nvidia-blame-with-bessent",
-  "source_name": "The Next Web",
-  "first_reported_by": "The Next Web",
-  "original_headline": "Lutnick reportedly lobbies senators to share Nvidia blame with Bessent",
-  "headline": "Lutnick reportedly lobbies senators to share Nvidia blame with Bessent",
+  "lead_article_id": "5ab06888a696e5c76e7f90666adce7b4715f3c7f",
+  "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Birkenstock’s anti-fashion pitch comes undone",
+  "headline": "Birkenstock’s anti-fashion pitch comes undone",
   "rewritten": false,
-  "description": "US Commerce Secretary Howard Lutnick has been calling senators to argue that Treasury Secretary Scott Bessent shares the blame for the Nvidia chip row, Eleanor Mueller reported for Semafor.",
+  "description": "German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in",
   "outlets": [
-   "The Next Web"
+   "Financial Times"
   ],
   "outlet_count": 1,
   "topics": [
-   "chips",
-   "policy"
+   "business"
   ],
-  "score": 0.955487,
-  "first_seen": "2026-12-12T09:51:50Z",
-  "last_updated": "2026-12-12T09:51:50Z",
+  "score": 0.933725,
+  "first_seen": "2026-12-12T05:00:37Z",
+  "last_updated": "2026-12-12T05:00:37Z",
   "pulse": [
    0,
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d87af1fa1b92e2bc02a696e8fa0ad7abb5e1b431",
+  "article_ids": [
+   "d87af1fa1b92e2bc02a696e8fa0ad7abb5e1b431"
+  ],
+  "lead_article_id": "d87af1fa1b92e2bc02a696e8fa0ad7abb5e1b431",
+  "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Stop the Waymo — I want to get off",
+  "headline": "Stop the Waymo — I want to get off",
+  "rewritten": false,
+  "description": "Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev",
+   "google"
+  ],
+  "score": 0.933725,
+  "first_seen": "2026-12-12T05:00:37Z",
+  "last_updated": "2026-12-12T05:00:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "db736ce08a544c845ed674e8c020507781d78df6",
+  "article_ids": [
+   "db736ce08a544c845ed674e8c020507781d78df6"
+  ],
+  "lead_article_id": "db736ce08a544c845ed674e8c020507781d78df6",
+  "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+  "headline": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+  "rewritten": false,
+  "description": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 0.933575,
+  "first_seen": "2026-12-12T05:00:27Z",
+  "last_updated": "2026-12-12T05:00:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5cff45f32e0d9767143252e5f5e40ff0fec11481",
+  "article_ids": [
+   "5cff45f32e0d9767143252e5f5e40ff0fec11481"
+  ],
+  "lead_article_id": "5cff45f32e0d9767143252e5f5e40ff0fec11481",
+  "url": "https://www.neowin.net/news/weekend-pc-game-deals-bioshock-armored-core-witchfire-and-more",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "Weekend PC Game Deals: BioShock, Armored Core, Witchfire, and more",
+  "headline": "Weekend PC Game Deals: BioShock, Armored Core, Witchfire, and more",
+  "rewritten": false,
+  "description": "This weekend's PC game deals include encore bundles from Humble, the beginning of mystery giveaways from Epic, and much more.",
+  "outlets": [
+   "Neowin"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 0.930932,
+  "first_seen": "2026-12-12T09:30:02Z",
+  "last_updated": "2026-12-12T09:30:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
    1,
+   0,
    0,
    0,
    0
@@ -1466,7 +1598,7 @@
    "security",
    "policy"
   ],
-  "score": 0.944231,
+  "score": 0.930038,
   "first_seen": "2026-12-11T19:31:55Z",
   "last_updated": "2026-12-11T23:12:33Z",
   "pulse": [
@@ -1508,181 +1640,9 @@
   "topics": [
    "social"
   ],
-  "score": 0.940768,
+  "score": 0.926627,
   "first_seen": "2026-12-10T21:44:52Z",
   "last_updated": "2026-12-11T23:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5ab06888a696e5c76e7f90666adce7b4715f3c7f",
-  "article_ids": [
-   "5ab06888a696e5c76e7f90666adce7b4715f3c7f"
-  ],
-  "lead_article_id": "5ab06888a696e5c76e7f90666adce7b4715f3c7f",
-  "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Birkenstock’s anti-fashion pitch comes undone",
-  "headline": "Birkenstock’s anti-fashion pitch comes undone",
-  "rewritten": false,
-  "description": "German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.93845,
-  "first_seen": "2026-12-12T05:00:37Z",
-  "last_updated": "2026-12-12T05:00:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d87af1fa1b92e2bc02a696e8fa0ad7abb5e1b431",
-  "article_ids": [
-   "d87af1fa1b92e2bc02a696e8fa0ad7abb5e1b431"
-  ],
-  "lead_article_id": "d87af1fa1b92e2bc02a696e8fa0ad7abb5e1b431",
-  "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Stop the Waymo — I want to get off",
-  "headline": "Stop the Waymo — I want to get off",
-  "rewritten": false,
-  "description": "Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev",
-   "google"
-  ],
-  "score": 0.93845,
-  "first_seen": "2026-12-12T05:00:37Z",
-  "last_updated": "2026-12-12T05:00:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "db736ce08a544c845ed674e8c020507781d78df6",
-  "article_ids": [
-   "db736ce08a544c845ed674e8c020507781d78df6"
-  ],
-  "lead_article_id": "db736ce08a544c845ed674e8c020507781d78df6",
-  "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
-  "headline": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
-  "rewritten": false,
-  "description": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "score": 0.9383,
-  "first_seen": "2026-12-12T05:00:27Z",
-  "last_updated": "2026-12-12T05:00:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5cff45f32e0d9767143252e5f5e40ff0fec11481",
-  "article_ids": [
-   "5cff45f32e0d9767143252e5f5e40ff0fec11481"
-  ],
-  "lead_article_id": "5cff45f32e0d9767143252e5f5e40ff0fec11481",
-  "url": "https://www.neowin.net/news/weekend-pc-game-deals-bioshock-armored-core-witchfire-and-more",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "Weekend PC Game Deals: BioShock, Armored Core, Witchfire, and more",
-  "headline": "Weekend PC Game Deals: BioShock, Armored Core, Witchfire, and more",
-  "rewritten": false,
-  "description": "This weekend's PC game deals include encore bundles from Humble, the beginning of mystery giveaways from Epic, and much more.",
-  "outlets": [
-   "Neowin"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.935643,
-  "first_seen": "2026-12-12T09:30:02Z",
-  "last_updated": "2026-12-12T09:30:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ac133084051862a1c1149069ad286385b0c63ffc",
-  "article_ids": [
-   "ac133084051862a1c1149069ad286385b0c63ffc"
-  ],
-  "lead_article_id": "ac133084051862a1c1149069ad286385b0c63ffc",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-  "headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.91889,
-  "first_seen": "2026-12-12T04:39:00Z",
-  "last_updated": "2026-12-12T04:39:00Z",
   "pulse": [
    0,
    0,
@@ -1714,12 +1674,46 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.912734,
+  "score": 0.908138,
   "first_seen": "2026-12-12T09:04:17Z",
   "last_updated": "2026-12-12T09:04:17Z",
   "pulse": [
    0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ac133084051862a1c1149069ad286385b0c63ffc",
+  "article_ids": [
+   "ac133084051862a1c1149069ad286385b0c63ffc"
+  ],
+  "lead_article_id": "ac133084051862a1c1149069ad286385b0c63ffc",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+  "headline": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 0.905078,
+  "first_seen": "2026-12-12T04:39:00Z",
+  "last_updated": "2026-12-12T04:39:00Z",
+  "pulse": [
+   0,
+   0,
    0,
    0,
    0,
@@ -1748,7 +1742,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.909226,
+  "score": 0.904647,
   "first_seen": "2026-12-12T09:00:17Z",
   "last_updated": "2026-12-12T09:00:17Z",
   "pulse": [
@@ -1780,7 +1774,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.908978,
+  "score": 0.904401,
   "first_seen": "2026-12-12T09:00:00Z",
   "last_updated": "2026-12-12T09:00:00Z",
   "pulse": [
@@ -1812,7 +1806,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.908978,
+  "score": 0.904401,
   "first_seen": "2026-12-12T09:00:00Z",
   "last_updated": "2026-12-12T09:00:00Z",
   "pulse": [
@@ -1856,7 +1850,7 @@
    "security",
    "microsoft"
   ],
-  "score": 0.900196,
+  "score": 0.886665,
   "first_seen": "2026-12-10T20:29:00Z",
   "last_updated": "2026-12-11T23:05:00Z",
   "pulse": [
@@ -1890,7 +1884,7 @@
   "topics": [
    "open-source"
   ],
-  "score": 0.890857,
+  "score": 0.886371,
   "first_seen": "2026-12-12T08:39:05Z",
   "last_updated": "2026-12-12T08:39:05Z",
   "pulse": [
@@ -1924,43 +1918,9 @@
   "topics": [
    "chips"
   ],
-  "score": 0.890815,
+  "score": 0.886329,
   "first_seen": "2026-12-12T08:39:02Z",
   "last_updated": "2026-12-12T08:39:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
-  "article_ids": [
-   "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
-   "be1c40058a89be5c6ceb6c5d614bbe02025d15fb"
-  ],
-  "lead_article_id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
-  "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-  "headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-  "rewritten": false,
-  "description": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-  "outlets": [
-   "Ars Technica",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.886854,
-  "first_seen": "2026-12-11T16:25:10Z",
-  "last_updated": "2026-12-12T03:30:00Z",
   "pulse": [
    0,
    0,
@@ -1992,7 +1952,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.879024,
+  "score": 0.874597,
   "first_seen": "2026-12-12T06:00:01Z",
   "last_updated": "2026-12-12T06:00:01Z",
   "pulse": [
@@ -2024,7 +1984,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87901,
+  "score": 0.874583,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2056,7 +2016,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87901,
+  "score": 0.874583,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2088,7 +2048,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87901,
+  "score": 0.874583,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2120,7 +2080,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87901,
+  "score": 0.874583,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2152,7 +2112,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87901,
+  "score": 0.874583,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -2184,9 +2144,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87901,
+  "score": 0.874583,
   "first_seen": "2026-12-12T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
+  "article_ids": [
+   "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
+   "be1c40058a89be5c6ceb6c5d614bbe02025d15fb"
+  ],
+  "lead_article_id": "3f18d390895aea741d91b94f3ac46cb1e2f648ef",
+  "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+  "headline": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+  "rewritten": false,
+  "description": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+  "outlets": [
+   "Ars Technica",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.873524,
+  "first_seen": "2026-12-11T16:25:10Z",
+  "last_updated": "2026-12-12T03:30:00Z",
   "pulse": [
    0,
    0,
@@ -2221,7 +2215,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.876898,
+  "score": 0.872482,
   "first_seen": "2026-12-10T20:01:00Z",
   "last_updated": "2026-12-12T06:07:02Z",
   "pulse": [
@@ -2253,7 +2247,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.866261,
+  "score": 0.861898,
   "first_seen": "2026-12-12T08:10:00Z",
   "last_updated": "2026-12-12T08:10:00Z",
   "pulse": [
@@ -2287,7 +2281,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.859808,
+  "score": 0.855478,
   "first_seen": "2026-12-12T08:02:14Z",
   "last_updated": "2026-12-12T08:02:14Z",
   "pulse": [
@@ -2319,7 +2313,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.859104,
+  "score": 0.854778,
   "first_seen": "2026-12-12T08:01:23Z",
   "last_updated": "2026-12-12T08:01:23Z",
   "pulse": [
@@ -2353,7 +2347,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.857961,
+  "score": 0.853641,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2385,7 +2379,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.857961,
+  "score": 0.853641,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2419,7 +2413,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.857961,
+  "score": 0.853641,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2451,7 +2445,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.857961,
+  "score": 0.853641,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -2485,9 +2479,88 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.85302,
+  "score": 0.848724,
   "first_seen": "2026-12-12T07:54:00Z",
   "last_updated": "2026-12-12T07:54:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d3d469a9f83f137d00ec205ebdf8987028adf1b1",
+  "article_ids": [
+   "e35a23af226530d662a741ebaddac2e669f48912",
+   "e48067c466f252acbb232d8d786d0f80dfb5f99a",
+   "c34ad2fa91aa687a84e3a6a3d7cff303ea9f783d",
+   "2991e9241e79ce18a10b3cb054aff086bada8476",
+   "278503370a00182525db2fbbadd62cab296fe632",
+   "fedf994e3048988350a7aeb6ff312184bf6e34a2",
+   "4bd7450bd4a5f06415a41b6e43e9b0e87a949c1e",
+   "c7a111d75e0d5bfb8ec9cfea854cac94ed09ab1e",
+   "1e284e5bbb3b0446a8f6d616abe72235e704d0d5",
+   "75ff0d3aeeb2ac1db7b2b4c365516ef3487c2b66",
+   "2428f0133924e16a969319049ae8b94b128b4460",
+   "50fa9b3bd7db02b1b3e5706ce4979e21f3cf73ba",
+   "45aa65e1e68d30f8eb20dff89dd5cf155c4f19c1",
+   "faa69f6baeb862c9c93297fccbc533d8550ccab2",
+   "d3d469a9f83f137d00ec205ebdf8987028adf1b1",
+   "110680ae268a93b76a6f754db4806698b2716e0c",
+   "4c573e0a2e0257d4eb95727da07526a004be215b",
+   "3286ce37a3b4b64366d3d27a322a31fed4018543",
+   "e8957aa0db619ecae8b765a6389839be4cc034ff",
+   "e0b416c82b3e8e0fdf2420ca296f138ad01684a2",
+   "c0272ef5f59bf45d3b103c31406d3278207b4780",
+   "7f9807aeae430365e1cebd264d50b1f405ba1850",
+   "9963b3e26e8bbc7fb5040923c69037683db6013c",
+   "e4f9e2ef39cc05bcacf4ae1c45e161c8d368d9a5",
+   "6e03ae31ccd94de21f8cef0192b097f2caca4463",
+   "a66701a091443b8fa16e08d751a0900d40383253",
+   "5ac9edfd77066c7a1feae4c3a070bd8d4367b802"
+  ],
+  "lead_article_id": "2991e9241e79ce18a10b3cb054aff086bada8476",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+  "source_name": "Bloomberg",
+  "first_reported_by": "CNBC",
+  "original_headline": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
+  "headline": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
+  "rewritten": false,
+  "description": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence computing.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "The Wall Street Journal",
+   "Axios",
+   "CNBC",
+   "Engadget",
+   "Politico",
+   "South China Morning Post",
+   "The Information",
+   "The Register",
+   "The Verge",
+   "Wired",
+   "Tom's Hardware",
+   "DatacenterDynamics",
+   "DigiTimes",
+   "SiliconANGLE",
+   "TechSpot",
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 20,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.826806,
+  "first_seen": "2026-12-08T09:38:35Z",
+  "last_updated": "2026-12-11T17:49:54Z",
   "pulse": [
    0,
    0,
@@ -2539,7 +2612,7 @@
    "security",
    "microsoft"
   ],
-  "score": 0.822224,
+  "score": 0.809865,
   "first_seen": "2026-12-10T07:35:31Z",
   "last_updated": "2026-12-11T20:18:00Z",
   "pulse": [
@@ -2573,7 +2646,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.809807,
+  "score": 0.805729,
   "first_seen": "2026-12-12T07:00:00Z",
   "last_updated": "2026-12-12T07:00:00Z",
   "pulse": [
@@ -2608,7 +2681,7 @@
    "chips",
    "business"
   ],
-  "score": 0.779954,
+  "score": 0.776026,
   "first_seen": "2026-12-12T06:20:59Z",
   "last_updated": "2026-12-12T06:20:59Z",
   "pulse": [
@@ -2642,7 +2715,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.779254,
+  "score": 0.775329,
   "first_seen": "2026-12-12T06:20:03Z",
   "last_updated": "2026-12-12T06:20:03Z",
   "pulse": [
@@ -2677,7 +2750,7 @@
    "chips",
    "ev"
   ],
-  "score": 0.778829,
+  "score": 0.774907,
   "first_seen": "2026-12-12T06:19:29Z",
   "last_updated": "2026-12-12T06:19:29Z",
   "pulse": [
@@ -2712,7 +2785,7 @@
    "ai",
    "chips"
   ],
-  "score": 0.778067,
+  "score": 0.774148,
   "first_seen": "2026-12-12T06:18:28Z",
   "last_updated": "2026-12-12T06:18:28Z",
   "pulse": [
@@ -2746,7 +2819,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.777829,
+  "score": 0.773913,
   "first_seen": "2026-12-12T06:18:09Z",
   "last_updated": "2026-12-12T06:18:09Z",
   "pulse": [
@@ -2780,7 +2853,7 @@
   "topics": [
    "space"
   ],
-  "score": 0.777368,
+  "score": 0.773453,
   "first_seen": "2026-12-12T06:17:32Z",
   "last_updated": "2026-12-12T06:17:32Z",
   "pulse": [
@@ -2816,7 +2889,7 @@
    "ai",
    "business"
   ],
-  "score": 0.777069,
+  "score": 0.773155,
   "first_seen": "2026-12-12T06:17:08Z",
   "last_updated": "2026-12-12T06:17:48Z",
   "pulse": [
@@ -2851,7 +2924,7 @@
    "chips",
    "business"
   ],
-  "score": 0.776744,
+  "score": 0.772833,
   "first_seen": "2026-12-12T06:16:42Z",
   "last_updated": "2026-12-12T06:16:42Z",
   "pulse": [
@@ -2885,7 +2958,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.772581,
+  "score": 0.76869,
   "first_seen": "2026-12-12T06:11:07Z",
   "last_updated": "2026-12-12T06:11:07Z",
   "pulse": [
@@ -2928,7 +3001,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.757067,
+  "score": 0.745687,
   "first_seen": "2026-12-11T12:07:18Z",
   "last_updated": "2026-12-11T22:33:43Z",
   "pulse": [
@@ -2960,7 +3033,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.721456,
+  "score": 0.717823,
   "first_seen": "2026-12-12T05:00:00Z",
   "last_updated": "2026-12-12T05:00:00Z",
   "pulse": [
@@ -3006,64 +3079,9 @@
    "mobile",
    "ev"
   ],
-  "score": 0.70711,
+  "score": 0.696481,
   "first_seen": "2026-12-10T15:10:00Z",
   "last_updated": "2026-12-11T22:59:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d3d469a9f83f137d00ec205ebdf8987028adf1b1",
-  "article_ids": [
-   "b675302088bbf498c7b2081bbfb86ad55708d87d",
-   "1e284e5bbb3b0446a8f6d616abe72235e704d0d5",
-   "d3d469a9f83f137d00ec205ebdf8987028adf1b1",
-   "3286ce37a3b4b64366d3d27a322a31fed4018543",
-   "e8957aa0db619ecae8b765a6389839be4cc034ff",
-   "9963b3e26e8bbc7fb5040923c69037683db6013c",
-   "e4f9e2ef39cc05bcacf4ae1c45e161c8d368d9a5",
-   "6e03ae31ccd94de21f8cef0192b097f2caca4463",
-   "a66701a091443b8fa16e08d751a0900d40383253",
-   "050ec1ef2593dd33c3e92718e8ffa93d7f74d088",
-   "5ac9edfd77066c7a1feae4c3a070bd8d4367b802"
-  ],
-  "lead_article_id": "b675302088bbf498c7b2081bbfb86ad55708d87d",
-  "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "The New York Times",
-  "original_headline": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-  "headline": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-  "rewritten": false,
-  "description": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-  "outlets": [
-   "The New York Times",
-   "Axios",
-   "South China Morning Post",
-   "The Information",
-   "The Register",
-   "Wired",
-   "Tom's Hardware",
-   "DatacenterDynamics",
-   "DigiTimes",
-   "TechSpot"
-  ],
-  "outlet_count": 10,
-  "topics": [
-   "chips",
-   "ai",
-   "cloud"
-  ],
-  "score": 0.685612,
-  "first_seen": "2026-12-08T09:38:35Z",
-  "last_updated": "2026-12-11T17:49:54Z",
   "pulse": [
    0,
    0,
@@ -3095,7 +3113,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.660411,
+  "score": 0.650484,
   "first_seen": "2026-12-12T02:44:38Z",
   "last_updated": "2026-12-12T02:44:38Z",
   "pulse": [
@@ -3135,7 +3153,7 @@
    "microsoft",
    "ai"
   ],
-  "score": 0.65224,
+  "score": 0.642436,
   "first_seen": "2026-12-10T22:26:15Z",
   "last_updated": "2026-12-12T00:45:29Z",
   "pulse": [
@@ -3175,7 +3193,7 @@
    "mobile",
    "gaming"
   ],
-  "score": 0.601677,
+  "score": 0.592633,
   "first_seen": "2026-12-10T23:15:22Z",
   "last_updated": "2026-12-12T00:17:48Z",
   "pulse": [
@@ -3209,7 +3227,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.594378,
+  "score": 0.585444,
   "first_seen": "2026-12-12T03:39:00Z",
   "last_updated": "2026-12-12T03:39:00Z",
   "pulse": [
@@ -3248,7 +3266,7 @@
    "mobile",
    "ev"
   ],
-  "score": 0.592744,
+  "score": 0.583834,
   "first_seen": "2026-12-10T16:25:00Z",
   "last_updated": "2026-12-12T02:53:45Z",
   "pulse": [
@@ -3290,7 +3308,7 @@
    "business",
    "google"
   ],
-  "score": 0.583216,
+  "score": 0.57445,
   "first_seen": "2026-12-10T21:36:45Z",
   "last_updated": "2026-12-11T21:13:27Z",
   "pulse": [
@@ -3324,7 +3342,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.580858,
+  "score": 0.572127,
   "first_seen": "2026-12-12T03:31:02Z",
   "last_updated": "2026-12-12T03:31:02Z",
   "pulse": [
@@ -3365,7 +3383,7 @@
    "google",
    "ai"
   ],
-  "score": 0.575839,
+  "score": 0.567183,
   "first_seen": "2026-12-10T17:00:00Z",
   "last_updated": "2026-12-11T23:13:05Z",
   "pulse": [
@@ -3412,7 +3430,7 @@
    "security",
    "open-source"
   ],
-  "score": 0.548409,
+  "score": 0.540166,
   "first_seen": "2026-12-10T01:36:41Z",
   "last_updated": "2026-12-11T18:24:17Z",
   "pulse": [
@@ -3458,7 +3476,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.539443,
+  "score": 0.531334,
   "first_seen": "2026-12-10T18:11:38Z",
   "last_updated": "2026-12-11T21:59:23Z",
   "pulse": [
@@ -3498,7 +3516,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.51101,
+  "score": 0.503329,
   "first_seen": "2026-12-10T13:30:00Z",
   "last_updated": "2026-12-11T21:13:30Z",
   "pulse": [
@@ -3538,7 +3556,7 @@
    "ai",
    "space"
   ],
-  "score": 0.510001,
+  "score": 0.502335,
   "first_seen": "2026-12-11T10:30:00Z",
   "last_updated": "2026-12-11T20:57:05Z",
   "pulse": [
@@ -3590,7 +3608,7 @@
    "google",
    "ai"
   ],
-  "score": 0.507199,
+  "score": 0.499576,
   "first_seen": "2026-12-10T18:00:00Z",
   "last_updated": "2026-12-11T20:39:02Z",
   "pulse": [
@@ -3628,7 +3646,7 @@
   "topics": [
    "microsoft"
   ],
-  "score": 0.503655,
+  "score": 0.496085,
   "first_seen": "2026-12-11T18:10:38Z",
   "last_updated": "2026-12-11T20:32:01Z",
   "pulse": [
@@ -3678,7 +3696,7 @@
    "security",
    "ai"
   ],
-  "score": 0.496582,
+  "score": 0.489118,
   "first_seen": "2026-12-10T01:59:37Z",
   "last_updated": "2026-12-11T19:44:47Z",
   "pulse": [
@@ -3712,7 +3730,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.487385,
+  "score": 0.480059,
   "first_seen": "2026-12-12T02:30:17Z",
   "last_updated": "2026-12-12T02:30:17Z",
   "pulse": [
@@ -3765,7 +3783,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.480568,
+  "score": 0.473345,
   "first_seen": "2026-12-09T13:54:36Z",
   "last_updated": "2026-12-11T18:13:00Z",
   "pulse": [
@@ -3808,7 +3826,7 @@
    "security",
    "ev"
   ],
-  "score": 0.473814,
+  "score": 0.466692,
   "first_seen": "2026-12-10T17:34:48Z",
   "last_updated": "2026-12-11T19:10:41Z",
   "pulse": [
@@ -3859,7 +3877,7 @@
    "apple",
    "mobile"
   ],
-  "score": 0.472415,
+  "score": 0.465314,
   "first_seen": "2026-12-10T05:43:40Z",
   "last_updated": "2026-12-11T22:36:49Z",
   "pulse": [
@@ -3903,7 +3921,7 @@
    "mobile",
    "apple"
   ],
-  "score": 0.466285,
+  "score": 0.459277,
   "first_seen": "2026-12-10T12:30:00Z",
   "last_updated": "2026-12-11T21:41:50Z",
   "pulse": [
@@ -3937,7 +3955,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.465487,
+  "score": 0.45849,
   "first_seen": "2026-12-12T02:14:22Z",
   "last_updated": "2026-12-12T02:14:22Z",
   "pulse": [
@@ -3969,7 +3987,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.460009,
+  "score": 0.453095,
   "first_seen": "2026-12-12T01:00:00Z",
   "last_updated": "2026-12-12T01:00:00Z",
   "pulse": [
@@ -4010,7 +4028,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.458929,
+  "score": 0.452031,
   "first_seen": "2026-12-11T08:33:02Z",
   "last_updated": "2026-12-11T21:19:57Z",
   "pulse": [
@@ -4044,7 +4062,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.446912,
+  "score": 0.440195,
   "first_seen": "2026-12-12T02:00:16Z",
   "last_updated": "2026-12-12T02:00:16Z",
   "pulse": [
@@ -4084,7 +4102,7 @@
    "security",
    "science"
   ],
-  "score": 0.444245,
+  "score": 0.437568,
   "first_seen": "2026-12-11T04:53:25Z",
   "last_updated": "2026-12-11T21:14:28Z",
   "pulse": [
@@ -4123,7 +4141,7 @@
    "security",
    "policy"
   ],
-  "score": 0.443172,
+  "score": 0.43651,
   "first_seen": "2026-12-10T01:59:37Z",
   "last_updated": "2026-12-11T22:08:28Z",
   "pulse": [
@@ -4157,7 +4175,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.434508,
+  "score": 0.427977,
   "first_seen": "2026-12-11T20:46:00Z",
   "last_updated": "2026-12-11T21:19:18Z",
   "pulse": [
@@ -4195,7 +4213,7 @@
    "apple",
    "gaming"
   ],
-  "score": 0.43415,
+  "score": 0.427624,
   "first_seen": "2026-12-11T21:00:18Z",
   "last_updated": "2026-12-11T22:00:03Z",
   "pulse": [
@@ -4252,7 +4270,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.432445,
+  "score": 0.425945,
   "first_seen": "2026-12-10T15:00:00Z",
   "last_updated": "2026-12-11T15:09:20Z",
   "pulse": [
@@ -4286,7 +4304,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.427848,
+  "score": 0.421417,
   "first_seen": "2026-12-11T19:25:36Z",
   "last_updated": "2026-12-11T22:00:00Z",
   "pulse": [
@@ -4323,7 +4341,7 @@
    "security",
    "policy"
   ],
-  "score": 0.421895,
+  "score": 0.415554,
   "first_seen": "2026-12-11T20:41:17Z",
   "last_updated": "2026-12-11T21:22:00Z",
   "pulse": [
@@ -4361,7 +4379,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.412923,
+  "score": 0.406716,
   "first_seen": "2026-12-10T23:13:04Z",
   "last_updated": "2026-12-11T21:02:00Z",
   "pulse": [
@@ -4395,7 +4413,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.40984,
+  "score": 0.40368,
   "first_seen": "2026-12-12T01:30:17Z",
   "last_updated": "2026-12-12T01:30:17Z",
   "pulse": [
@@ -4431,7 +4449,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.406061,
+  "score": 0.399958,
   "first_seen": "2026-12-11T12:19:27Z",
   "last_updated": "2026-12-11T22:57:19Z",
   "pulse": [
@@ -4477,7 +4495,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.40432,
+  "score": 0.398242,
   "first_seen": "2026-12-11T03:42:56Z",
   "last_updated": "2026-12-11T17:07:00Z",
   "pulse": [
@@ -4513,7 +4531,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.40376,
+  "score": 0.397691,
   "first_seen": "2026-12-11T18:21:00Z",
   "last_updated": "2026-12-11T21:59:38Z",
   "pulse": [
@@ -4548,7 +4566,7 @@
    "ai",
    "business"
   ],
-  "score": 0.403392,
+  "score": 0.397329,
   "first_seen": "2026-12-11T23:53:57Z",
   "last_updated": "2026-12-11T23:53:57Z",
   "pulse": [
@@ -4587,7 +4605,7 @@
    "social",
    "ai"
   ],
-  "score": 0.40109,
+  "score": 0.395061,
   "first_seen": "2026-12-09T17:39:00Z",
   "last_updated": "2026-12-11T22:27:30Z",
   "pulse": [
@@ -4624,7 +4642,7 @@
    "business",
    "security"
   ],
-  "score": 0.396934,
+  "score": 0.394935,
   "first_seen": "2026-12-11T18:39:21Z",
   "last_updated": "2026-12-12T05:40:00Z",
   "pulse": [
@@ -4664,7 +4682,7 @@
    "policy",
    "business"
   ],
-  "score": 0.391114,
+  "score": 0.385235,
   "first_seen": "2026-12-10T21:58:08Z",
   "last_updated": "2026-12-11T20:10:05Z",
   "pulse": [
@@ -4700,7 +4718,7 @@
   "topics": [
    "apple"
   ],
-  "score": 0.383489,
+  "score": 0.377725,
   "first_seen": "2026-12-11T19:10:26Z",
   "last_updated": "2026-12-11T21:01:33Z",
   "pulse": [
@@ -4734,7 +4752,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.376433,
+  "score": 0.370774,
   "first_seen": "2026-12-11T23:30:00Z",
   "last_updated": "2026-12-11T23:30:00Z",
   "pulse": [
@@ -4769,7 +4787,7 @@
    "business",
    "microsoft"
   ],
-  "score": 0.375905,
+  "score": 0.370255,
   "first_seen": "2026-12-12T00:35:19Z",
   "last_updated": "2026-12-12T00:35:19Z",
   "pulse": [
@@ -4803,7 +4821,7 @@
   "topics": [
    "ev"
   ],
-  "score": 0.375238,
+  "score": 0.369598,
   "first_seen": "2026-12-12T00:11:21Z",
   "last_updated": "2026-12-12T00:11:21Z",
   "pulse": [
@@ -4837,7 +4855,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.366704,
+  "score": 0.361192,
   "first_seen": "2026-12-11T23:20:56Z",
   "last_updated": "2026-12-11T23:20:56Z",
   "pulse": [
@@ -4876,7 +4894,7 @@
    "ev",
    "space"
   ],
-  "score": 0.352687,
+  "score": 0.347386,
   "first_seen": "2026-12-10T15:03:03Z",
   "last_updated": "2026-12-12T01:10:18Z",
   "pulse": [
@@ -4910,7 +4928,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.351799,
+  "score": 0.346511,
   "first_seen": "2026-12-11T23:06:34Z",
   "last_updated": "2026-12-11T23:06:34Z",
   "pulse": [
@@ -4950,7 +4968,7 @@
    "gaming",
    "google"
   ],
-  "score": 0.347788,
+  "score": 0.346037,
   "first_seen": "2026-12-11T03:42:40Z",
   "last_updated": "2026-12-12T05:00:00Z",
   "pulse": [
@@ -4985,7 +5003,7 @@
    "ai",
    "microsoft"
   ],
-  "score": 0.34708,
+  "score": 0.341863,
   "first_seen": "2026-12-12T00:32:44Z",
   "last_updated": "2026-12-12T00:32:44Z",
   "pulse": [
@@ -5019,7 +5037,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.344109,
+  "score": 0.338936,
   "first_seen": "2026-12-12T00:56:45Z",
   "last_updated": "2026-12-12T00:56:45Z",
   "pulse": [
@@ -5054,7 +5072,7 @@
    "chips",
    "gaming"
   ],
-  "score": 0.341709,
+  "score": 0.336573,
   "first_seen": "2026-12-12T00:27:20Z",
   "last_updated": "2026-12-12T00:27:20Z",
   "pulse": [
@@ -5092,7 +5110,7 @@
    "business",
    "ev"
   ],
-  "score": 0.329387,
+  "score": 0.324436,
   "first_seen": "2026-12-11T00:55:00Z",
   "last_updated": "2026-12-11T22:48:30Z",
   "pulse": [
@@ -5126,7 +5144,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.329237,
+  "score": 0.324288,
   "first_seen": "2026-12-11T17:23:37Z",
   "last_updated": "2026-12-11T19:49:32Z",
   "pulse": [
@@ -5170,7 +5188,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.327701,
+  "score": 0.322775,
   "first_seen": "2026-12-10T19:50:01Z",
   "last_updated": "2026-12-11T18:30:31Z",
   "pulse": [
@@ -5207,7 +5225,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.327248,
+  "score": 0.322329,
   "first_seen": "2026-12-11T15:49:12Z",
   "last_updated": "2026-12-11T21:00:21Z",
   "pulse": [
@@ -5249,7 +5267,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.322034,
+  "score": 0.317194,
   "first_seen": "2026-12-11T02:25:30Z",
   "last_updated": "2026-12-11T17:47:55Z",
   "pulse": [
@@ -5291,7 +5309,7 @@
    "cloud",
    "ai"
   ],
-  "score": 0.320438,
+  "score": 0.315622,
   "first_seen": "2026-12-10T15:41:05Z",
   "last_updated": "2026-12-11T18:38:22Z",
   "pulse": [
@@ -5327,7 +5345,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.316557,
+  "score": 0.311799,
   "first_seen": "2026-12-11T14:00:54Z",
   "last_updated": "2026-12-11T21:04:17Z",
   "pulse": [
@@ -5361,7 +5379,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.31606,
+  "score": 0.31131,
   "first_seen": "2026-12-12T00:00:19Z",
   "last_updated": "2026-12-12T00:00:19Z",
   "pulse": [
@@ -5395,7 +5413,7 @@
   "topics": [
    "google"
   ],
-  "score": 0.315923,
+  "score": 0.311175,
   "first_seen": "2026-12-12T00:00:10Z",
   "last_updated": "2026-12-12T00:00:10Z",
   "pulse": [
@@ -5430,7 +5448,7 @@
    "chips",
    "open-source"
   ],
-  "score": 0.313379,
+  "score": 0.308668,
   "first_seen": "2026-12-11T23:57:22Z",
   "last_updated": "2026-12-11T23:57:22Z",
   "pulse": [
@@ -5473,7 +5491,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.312963,
+  "score": 0.308258,
   "first_seen": "2026-12-11T02:54:30Z",
   "last_updated": "2026-12-11T18:00:00Z",
   "pulse": [
@@ -5507,7 +5525,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.310265,
+  "score": 0.305602,
   "first_seen": "2026-12-11T22:23:04Z",
   "last_updated": "2026-12-11T22:23:04Z",
   "pulse": [
@@ -5543,50 +5561,9 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.308567,
+  "score": 0.303929,
   "first_seen": "2026-12-11T18:09:24Z",
   "last_updated": "2026-12-11T19:28:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4f176104469fea75c970924ac887da56df85bf5f",
-  "article_ids": [
-   "4f176104469fea75c970924ac887da56df85bf5f",
-   "b450a271c0a724191450ab59a9e556d22b6cdea1",
-   "e9d7fb0aded2221bd4644b0ee8b3d6fd1304c52e",
-   "a89cdd845e40cbb464854ae7be051d28901685b3"
-  ],
-  "lead_article_id": "4f176104469fea75c970924ac887da56df85bf5f",
-  "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "South China Morning Post",
-  "original_headline": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
-  "headline": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
-  "rewritten": false,
-  "description": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next…",
-  "outlets": [
-   "South China Morning Post",
-   "DigiTimes",
-   "Silicon Republic",
-   "Slashdot"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 0.305006,
-  "first_seen": "2026-12-09T04:45:00Z",
-  "last_updated": "2026-12-11T21:00:00Z",
   "pulse": [
    0,
    0,
@@ -5630,7 +5607,7 @@
    "security",
    "crypto"
   ],
-  "score": 0.30466,
+  "score": 0.300081,
   "first_seen": "2026-12-10T11:02:08Z",
   "last_updated": "2026-12-11T19:29:53Z",
   "pulse": [
@@ -5668,7 +5645,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.303942,
+  "score": 0.299373,
   "first_seen": "2026-12-11T07:29:51Z",
   "last_updated": "2026-12-11T19:00:18Z",
   "pulse": [
@@ -5714,7 +5691,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.301245,
+  "score": 0.296717,
   "first_seen": "2026-12-09T19:00:00Z",
   "last_updated": "2026-12-11T17:24:29Z",
   "pulse": [
@@ -5751,7 +5728,7 @@
    "ai",
    "policy"
   ],
-  "score": 0.300767,
+  "score": 0.296246,
   "first_seen": "2026-12-10T17:51:12Z",
   "last_updated": "2026-12-11T21:48:11Z",
   "pulse": [
@@ -5794,7 +5771,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.300344,
+  "score": 0.295829,
   "first_seen": "2026-12-11T03:52:20Z",
   "last_updated": "2026-12-11T19:30:23Z",
   "pulse": [
@@ -5828,7 +5805,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.300173,
+  "score": 0.295661,
   "first_seen": "2026-12-11T22:11:37Z",
   "last_updated": "2026-12-11T22:11:37Z",
   "pulse": [
@@ -5877,7 +5854,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.300139,
+  "score": 0.295628,
   "first_seen": "2026-12-11T01:27:46Z",
   "last_updated": "2026-12-11T14:19:00Z",
   "pulse": [
@@ -5911,7 +5888,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.299596,
+  "score": 0.295092,
   "first_seen": "2026-12-11T22:10:57Z",
   "last_updated": "2026-12-11T22:10:57Z",
   "pulse": [
@@ -5947,7 +5924,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.298221,
+  "score": 0.293738,
   "first_seen": "2026-12-11T05:31:17Z",
   "last_updated": "2026-12-11T21:45:51Z",
   "pulse": [
@@ -5983,7 +5960,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.297561,
+  "score": 0.293089,
   "first_seen": "2026-12-10T20:46:49Z",
   "last_updated": "2026-12-11T21:00:13Z",
   "pulse": [
@@ -6019,7 +5996,7 @@
    "business",
    "crypto"
   ],
-  "score": 0.296346,
+  "score": 0.291892,
   "first_seen": "2026-12-11T23:38:01Z",
   "last_updated": "2026-12-11T23:38:01Z",
   "pulse": [
@@ -6057,7 +6034,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.296219,
+  "score": 0.291766,
   "first_seen": "2026-12-11T02:47:10Z",
   "last_updated": "2026-12-12T04:00:00Z",
   "pulse": [
@@ -6091,7 +6068,7 @@
   "topics": [
    "science"
   ],
-  "score": 0.291838,
+  "score": 0.287451,
   "first_seen": "2026-12-11T22:44:19Z",
   "last_updated": "2026-12-11T22:44:19Z",
   "pulse": [
@@ -6129,7 +6106,7 @@
    "chips",
    "mobile"
   ],
-  "score": 0.289425,
+  "score": 0.285075,
   "first_seen": "2026-12-11T09:36:02Z",
   "last_updated": "2026-12-11T21:06:05Z",
   "pulse": [
@@ -6167,7 +6144,7 @@
    "ai",
    "cloud"
   ],
-  "score": 0.288685,
+  "score": 0.284345,
   "first_seen": "2026-12-11T09:19:37Z",
   "last_updated": "2026-12-11T20:48:19Z",
   "pulse": [
@@ -6211,7 +6188,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.288649,
+  "score": 0.28431,
   "first_seen": "2026-12-11T01:21:20Z",
   "last_updated": "2026-12-11T16:00:47Z",
   "pulse": [
@@ -6246,7 +6223,7 @@
    "open-source",
    "chips"
   ],
-  "score": 0.285742,
+  "score": 0.281447,
   "first_seen": "2026-12-11T23:25:24Z",
   "last_updated": "2026-12-11T23:25:24Z",
   "pulse": [
@@ -6284,7 +6261,7 @@
    "ai",
    "security"
   ],
-  "score": 0.282618,
+  "score": 0.27837,
   "first_seen": "2026-12-10T13:00:21Z",
   "last_updated": "2026-12-11T21:00:06Z",
   "pulse": [
@@ -6318,7 +6295,7 @@
   "topics": [
    "cloud"
   ],
-  "score": 0.281436,
+  "score": 0.277206,
   "first_seen": "2026-12-11T21:49:18Z",
   "last_updated": "2026-12-11T21:49:18Z",
   "pulse": [
@@ -6354,7 +6331,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.280507,
+  "score": 0.276291,
   "first_seen": "2026-12-10T13:26:08Z",
   "last_updated": "2026-12-11T21:02:00Z",
   "pulse": [
@@ -6388,7 +6365,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.280441,
+  "score": 0.276226,
   "first_seen": "2026-12-11T18:42:21Z",
   "last_updated": "2026-12-11T18:56:22Z",
   "pulse": [
@@ -6422,7 +6399,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.278893,
+  "score": 0.274701,
   "first_seen": "2026-12-11T23:17:00Z",
   "last_updated": "2026-12-11T23:17:00Z",
   "pulse": [
@@ -6463,7 +6440,7 @@
    "security",
    "cloud"
   ],
-  "score": 0.277941,
+  "score": 0.273763,
   "first_seen": "2026-12-10T17:43:18Z",
   "last_updated": "2026-12-11T17:48:35Z",
   "pulse": [
@@ -6504,9 +6481,47 @@
    "google",
    "mobile"
   ],
-  "score": 0.275246,
+  "score": 0.271109,
   "first_seen": "2026-12-10T14:00:05Z",
   "last_updated": "2026-12-11T21:34:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b450a271c0a724191450ab59a9e556d22b6cdea1",
+  "article_ids": [
+   "b450a271c0a724191450ab59a9e556d22b6cdea1",
+   "e9d7fb0aded2221bd4644b0ee8b3d6fd1304c52e",
+   "a89cdd845e40cbb464854ae7be051d28901685b3"
+  ],
+  "lead_article_id": "b450a271c0a724191450ab59a9e556d22b6cdea1",
+  "url": "https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february",
+  "source_name": "Silicon Republic",
+  "first_reported_by": "Silicon Republic",
+  "original_headline": "Reuters: China’s DeepSeek eyes $250bn valuation in IPO",
+  "headline": "Reuters: China’s DeepSeek eyes $250bn valuation in IPO",
+  "rewritten": false,
+  "description": "The company reportedly raised $15bn in October in one of China's biggest private fundraising rounds.",
+  "outlets": [
+   "DigiTimes",
+   "Silicon Republic",
+   "Slashdot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "business"
+  ],
+  "score": 0.271092,
+  "first_seen": "2026-12-09T04:45:00Z",
+  "last_updated": "2026-12-11T21:00:00Z",
   "pulse": [
    0,
    0,
@@ -6541,7 +6556,7 @@
    "gaming",
    "chips"
   ],
-  "score": 0.27385,
+  "score": 0.269734,
   "first_seen": "2026-12-11T02:08:30Z",
   "last_updated": "2026-12-11T21:33:00Z",
   "pulse": [
@@ -6583,7 +6598,7 @@
    "cloud",
    "ai"
   ],
-  "score": 0.271242,
+  "score": 0.267165,
   "first_seen": "2026-12-10T23:11:03Z",
   "last_updated": "2026-12-11T16:37:24Z",
   "pulse": [
@@ -6625,7 +6640,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.271065,
+  "score": 0.266991,
   "first_seen": "2026-12-10T23:21:56Z",
   "last_updated": "2026-12-12T04:31:22Z",
   "pulse": [
@@ -6663,7 +6678,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.269344,
+  "score": 0.265295,
   "first_seen": "2026-12-11T03:52:49Z",
   "last_updated": "2026-12-11T17:46:00Z",
   "pulse": [
@@ -6712,7 +6727,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.268133,
+  "score": 0.264102,
   "first_seen": "2026-12-10T11:00:00Z",
   "last_updated": "2026-12-11T20:03:26Z",
   "pulse": [
@@ -6747,7 +6762,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.265851,
+  "score": 0.261855,
   "first_seen": "2026-12-11T21:16:05Z",
   "last_updated": "2026-12-11T23:52:35Z",
   "pulse": [
@@ -6781,7 +6796,7 @@
   "topics": [
    "mobile"
   ],
-  "score": 0.265787,
+  "score": 0.261792,
   "first_seen": "2026-12-11T23:00:20Z",
   "last_updated": "2026-12-11T23:00:20Z",
   "pulse": [
@@ -6816,7 +6831,7 @@
    "social",
    "open-source"
   ],
-  "score": 0.265665,
+  "score": 0.261671,
   "first_seen": "2026-12-11T22:35:08Z",
   "last_updated": "2026-12-11T22:35:08Z",
   "pulse": [
@@ -6850,7 +6865,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.265531,
+  "score": 0.26154,
   "first_seen": "2026-12-11T23:00:00Z",
   "last_updated": "2026-12-11T23:00:00Z",
   "pulse": [
@@ -6892,7 +6907,7 @@
    "gaming",
    "business"
   ],
-  "score": 0.263369,
+  "score": 0.25941,
   "first_seen": "2026-12-10T23:56:51Z",
   "last_updated": "2026-12-11T16:02:35Z",
   "pulse": [
@@ -6928,7 +6943,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.262372,
+  "score": 0.258428,
   "first_seen": "2026-12-10T17:00:00Z",
   "last_updated": "2026-12-11T20:34:42Z",
   "pulse": [
@@ -6962,7 +6977,7 @@
   "topics": [
    "policy"
   ],
-  "score": 0.26053,
+  "score": 0.256614,
   "first_seen": "2026-12-11T22:53:25Z",
   "last_updated": "2026-12-11T22:53:25Z",
   "pulse": [
@@ -6998,7 +7013,7 @@
    "chips",
    "ai"
   ],
-  "score": 0.260119,
+  "score": 0.25621,
   "first_seen": "2026-12-11T19:20:17Z",
   "last_updated": "2026-12-11T22:22:54Z",
   "pulse": [
@@ -7035,7 +7050,7 @@
    "policy",
    "mobile"
   ],
-  "score": 0.257285,
+  "score": 0.253418,
   "first_seen": "2026-12-10T12:40:00Z",
   "last_updated": "2026-12-11T22:02:02Z",
   "pulse": [
@@ -7069,7 +7084,7 @@
   "topics": [
    "gaming"
   ],
-  "score": 0.257129,
+  "score": 0.253264,
   "first_seen": "2026-12-11T22:48:52Z",
   "last_updated": "2026-12-11T22:48:52Z",
   "pulse": [
@@ -7104,7 +7119,7 @@
    "microsoft",
    "gaming"
   ],
-  "score": 0.256832,
+  "score": 0.252971,
   "first_seen": "2026-12-11T22:48:28Z",
   "last_updated": "2026-12-11T22:48:28Z",
   "pulse": [
@@ -7147,7 +7162,7 @@
    "business",
    "ai"
   ],
-  "score": 0.253497,
+  "score": 0.249687,
   "first_seen": "2026-12-10T21:03:56Z",
   "last_updated": "2026-12-11T15:00:42Z",
   "pulse": [
@@ -7181,7 +7196,7 @@
   "topics": [
    "business"
   ],
-  "score": 0.25119,
+  "score": 0.247415,
   "first_seen": "2026-12-11T21:09:56Z",
   "last_updated": "2026-12-11T21:09:56Z",
   "pulse": [
@@ -7215,7 +7230,7 @@
   "topics": [
    "social"
   ],
-  "score": 0.249647,
+  "score": 0.245894,
   "first_seen": "2026-12-11T21:50:15Z",
   "last_updated": "2026-12-11T21:50:15Z",
   "pulse": [
@@ -7255,7 +7270,7 @@
    "security",
    "ai"
   ],
-  "score": 0.247269,
+  "score": 0.243553,
   "first_seen": "2026-12-11T14:00:00Z",
   "last_updated": "2026-12-11T16:43:12Z",
   "pulse": [
@@ -7289,7 +7304,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.2455,
+  "score": 0.24181,
   "first_seen": "2026-12-11T21:44:27Z",
   "last_updated": "2026-12-11T21:44:27Z",
   "pulse": [
@@ -7324,7 +7339,7 @@
    "google",
    "mobile"
   ],
-  "score": 0.24381,
+  "score": 0.240145,
   "first_seen": "2026-12-11T22:30:27Z",
   "last_updated": "2026-12-11T22:30:27Z",
   "pulse": [
@@ -7358,7 +7373,7 @@
   "topics": [
    "ai"
   ],
-  "score": 0.243728,
+  "score": 0.240064,
   "first_seen": "2026-12-11T22:30:20Z",
   "last_updated": "2026-12-11T22:30:20Z",
   "pulse": [
@@ -7395,7 +7410,7 @@
    "chips",
    "microsoft"
   ],
-  "score": 0.243421,
+  "score": 0.239762,
   "first_seen": "2026-12-11T11:11:00Z",
   "last_updated": "2026-12-11T19:45:05Z",
   "pulse": [
@@ -7429,7 +7444,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.241392,
+  "score": 0.237764,
   "first_seen": "2026-12-11T22:27:00Z",
   "last_updated": "2026-12-11T22:27:00Z",
   "pulse": [
@@ -7466,7 +7481,7 @@
    "ai",
    "science"
   ],
-  "score": 0.238264,
+  "score": 0.234682,
   "first_seen": "2026-12-11T11:11:43Z",
   "last_updated": "2026-12-11T19:14:09Z",
   "pulse": [
@@ -7504,7 +7519,7 @@
    "google",
    "apple"
   ],
-  "score": 0.232803,
+  "score": 0.229303,
   "first_seen": "2026-12-11T06:56:18Z",
   "last_updated": "2026-12-11T20:01:07Z",
   "pulse": [
@@ -7536,7 +7551,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.229833,
+  "score": 0.226378,
   "first_seen": "2026-12-11T21:21:37Z",
   "last_updated": "2026-12-11T21:21:37Z",
   "pulse": [
@@ -7572,7 +7587,7 @@
    "business",
    "security"
   ],
-  "score": 0.229768,
+  "score": 0.226314,
   "first_seen": "2026-12-11T19:36:52Z",
   "last_updated": "2026-12-11T23:26:26Z",
   "pulse": [
@@ -7606,7 +7621,7 @@
   "topics": [
    "security"
   ],
-  "score": 0.227548,
+  "score": 0.224128,
   "first_seen": "2026-12-11T22:06:33Z",
   "last_updated": "2026-12-11T22:06:33Z",
   "pulse": [
