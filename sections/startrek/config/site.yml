@@ -8,8 +8,8 @@ tagline: |
   New series, films, casting, books and fan culture, ranked by how many outlets cover them.
 subject: the Star Trek franchise (TV series such as Strange New Worlds, Starfleet Academy and Lower Decks, films, casting, books, comics, games, conventions and fan culture)
 language: en
-# normal = 4-day window: a fan subject with a handful of stories a day
-pace: normal
+# slow = 10-day window (owner asked for more, 2026-12-12): Trek outlets post a few stories a day at most
+pace: slow
 update_every_hours: 2
 entities: series, films, actors, characters, ships and studios
 # Niche subject, like the football and handhelds sections: start at 0.78 and tune after a few days.

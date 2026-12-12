@@ -19,9 +19,9 @@
   site: https://trekmovie.com/
 - id: trekcore
   name: TrekCore
-  feed: https://trekcore.com/blog/feed/
+  feed: https://blog.trekcore.com/feed/   # moved from trekcore.com/blog in 2026
   weight: 2.5
-  site: https://trekcore.com/
+  site: https://blog.trekcore.com/
 - id: treknews
   name: TrekNews.net
   feed: https://treknews.net/feed/
@@ -105,6 +105,125 @@
   weight: 1.0
   site: https://bleedingcool.com/
 
+- id: trek-central
+  name: Trek Central
+  feed: https://trekcentral.net/category/news/feed/
+  weight: 1.5
+  site: https://trekcentral.net/
+- id: movieweb
+  name: MovieWeb
+  feed: https://movieweb.com/feed/star-trek/
+  weight: 1.0
+  site: https://movieweb.com/
+- id: comicbook
+  name: ComicBook.com
+  feed: https://comicbook.com/category/startrek/feed/
+  weight: 1.0
+  site: https://comicbook.com/
+- id: giant-freakin-robot
+  name: Giant Freakin Robot
+  feed: https://www.giantfreakinrobot.com/topic/star-trek/feed
+  weight: 0.8
+  site: https://www.giantfreakinrobot.com/
+- id: ign
+  name: IGN
+  google_news:
+    site: ign.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.5
+  site: https://www.ign.com/
+- id: slashfilm
+  name: /Film
+  google_news:
+    site: slashfilm.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.5
+  site: https://www.slashfilm.com/
+- id: tvline
+  name: TVLine
+  google_news:
+    site: tvline.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.5
+  site: https://tvline.com/
+- id: thewrap
+  name: TheWrap
+  google_news:
+    site: thewrap.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.5
+  site: https://www.thewrap.com/
+- id: ew
+  name: Entertainment Weekly
+  google_news:
+    site: ew.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.5
+  site: https://ew.com/
+- id: inverse
+  name: Inverse
+  google_news:
+    site: inverse.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://inverse.com/
+- id: space-com
+  name: Space.com
+  google_news:
+    site: space.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://www.space.com/
+- id: the-mary-sue
+  name: The Mary Sue
+  google_news:
+    site: themarysue.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://www.themarysue.com/
+- id: forbes
+  name: Forbes
+  google_news:
+    site: forbes.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://www.forbes.com/
+- id: newsweek
+  name: Newsweek
+  google_news:
+    site: newsweek.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://www.newsweek.com/
+- id: gamerant
+  name: Game Rant
+  google_news:
+    site: gamerant.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 0.8
+  site: https://gamerant.com/
+- id: syfy
+  name: SYFY
+  google_news:
+    site: syfy.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://www.syfy.com/
+- id: nerdist
+  name: Nerdist
+  google_news:
+    site: nerdist.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://nerdist.com/
+- id: paste
+  name: Paste
+  google_news:
+    site: pastemagazine.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 0.8
+  site: https://www.pastemagazine.com/
+
 # --- Fan blogs (Blogs page, not ranked) -----------------------------------------
 - id: redshirts-always-die
   name: Redshirts Always Die
@@ -140,3 +259,123 @@
   weight: 0.5
   kind: blog
   site: https://medium.com/tag/star-trek
+- id: ex-astris-scientia
+  name: Ex Astris Scientia
+  feed: https://www.ex-astris-scientia.org/eas.rss
+  weight: 0.5
+  kind: blog
+  site: https://www.ex-astris-scientia.org/
+- id: trek-lit-reviews
+  name: Trek Lit Reviews
+  feed: https://www.treklit.com/feeds/posts/default
+  weight: 0.5
+  kind: blog
+  site: https://www.treklit.com/
+- id: fact-trek
+  name: Fact Trek
+  feed: http://feeds.feedburner.com/FactTrekBlog
+  weight: 0.5
+  kind: blog
+  site: https://www.facttrek.com/
+- id: fan-film-factor
+  name: Fan Film Factor
+  feed: https://fanfilmfactor.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://fanfilmfactor.com/
+- id: continuing-mission
+  name: Continuing Mission
+  feed: https://continuingmissionsta.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://continuingmissionsta.com/
+- id: deep-space-spines
+  name: Deep Space Spines
+  feed: https://deepspacespines.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://deepspacespines.com/
+- id: strange-new-pod
+  name: Strange New Pod
+  feed: https://www.strangenewpod.com/blog/feed/
+  weight: 0.5
+  kind: blog
+  site: https://www.strangenewpod.com/
+- id: trek-talking
+  name: Trek Talking
+  feed: https://www.trektalking.com/blog/feed/
+  weight: 0.5
+  kind: blog
+  site: https://www.trektalking.com/
+- id: blogtrek
+  name: BlogTrek
+  feed: https://blogtrek.net/feed/
+  weight: 0.5
+  kind: blog
+  site: https://blogtrek.net/
+- id: m0vie-blog
+  name: The m0vie blog
+  feed: https://them0vieblog.com/category/television/star-trek-television/feed/
+  weight: 0.5
+  kind: blog
+  site: https://them0vieblog.com/
+- id: christopher-l-bennett
+  name: Christopher L. Bennett
+  feed: https://christopherlbennett.wordpress.com/category/star-trek/feed/
+  weight: 0.5
+  kind: blog
+  site: https://christopherlbennett.wordpress.com/
+- id: david-mack
+  name: David Mack
+  feed: https://davidmack.pro/blog/feed/
+  weight: 0.5
+  kind: blog
+  site: https://davidmack.pro/
+- id: fog-of-ward
+  name: The Fog of Ward
+  feed: https://daytonward.wordpress.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://daytonward.wordpress.com/
+- id: star-trek-book-club
+  name: Star Trek Book Club
+  feed: https://www.startrekbookclub.com/category/blog/feed/
+  weight: 0.5
+  kind: blog
+  site: https://www.startrekbookclub.com/
+- id: prop-authority
+  name: Star Trek Prop Authority
+  feed: http://www.startrekpropauthority.com/feeds/posts/default
+  weight: 0.5
+  kind: blog
+  site: http://www.startrekpropauthority.com/
+- id: late-star-trek
+  name: Late Star Trek
+  feed: https://akotsko.substack.com/feed
+  weight: 0.5
+  kind: blog
+  site: https://akotsko.substack.com/
+- id: subspace-chatter
+  name: Subspace Chatter
+  feed: https://subspacechatter.substack.com/feed
+  weight: 0.5
+  kind: blog
+  site: https://subspacechatter.substack.com/
+- id: where-many-have-gone
+  name: Where Many Have Gone Before
+  feed: https://wheremanyhavegone.substack.com/feed
+  weight: 0.5
+  kind: blog
+  site: https://wheremanyhavegone.substack.com/
+- id: rest-of-both-worlds
+  name: The Rest of Both Worlds
+  feed: https://restofbothworlds.substack.com/feed
+  weight: 0.5
+  kind: blog
+  site: https://restofbothworlds.substack.com/
+- id: lcarsgfx
+  name: LCARSGFX
+  feed: https://lcarsgfx.wordpress.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://lcarsgfx.wordpress.com/

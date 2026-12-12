@@ -74,6 +74,15 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-12 — More Star Trek sources and blogs
+- Owner asked for more than 14 sources and 2 blogs. Added 4 Trek feeds (Trek Central, MovieWeb,
+  ComicBook.com, Giant Freakin Robot), 14 outlets through headline-only Google News searches
+  (IGN, /Film, TVLine, TheWrap, EW, Inverse, Space.com, The Mary Sue, Forbes, Newsweek, Game Rant,
+  SYFY, Nerdist, Paste) and 20 fan blogs (Ex Astris Scientia, Trek Lit Reviews, Fact Trek, Substacks and more).
+- TrekCore's feed moved to blog.trekcore.com/feed/; the old URL had not changed since Dec 3.
+- Pace normal -> slow (10-day window): TrekMovie posts about one story a day, so a 4-day window
+  showed only 3 of its stories. Feeds that fail CI's source report get paused next.
+
 ### 2026-12-12 — Star Trek section, new themes, blogs, links and other outlets on rows
 - New section `sections/startrek/` → https://startrek.tomotiki.app/ (Bridge theme, 14 news sources,
   4 fan blogs, 6 topics). Added to the `sections.yml` matrix; the custom-domain route in its
