@@ -48,12 +48,12 @@
   "topics": [
    "ai"
   ],
-  "score": 4.481911,
+  "score": 2.926339,
   "first_seen": "2026-12-11T19:00:00Z",
   "last_updated": "2026-12-12T04:10:01Z",
   "peak_score": 13.178957,
   "best_rank": 1,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "cb5e5d6556b1dda914628f5599fcf4ad5404494e",
@@ -279,12 +279,12 @@
   "topics": [
    "security"
   ],
-  "score": 2.76841,
+  "score": 2.322075,
   "first_seen": "2026-12-11T11:54:55Z",
   "last_updated": "2026-12-12T10:32:11Z",
   "peak_score": 3.640008,
   "best_rank": 2,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "4acef7c481429a39bcedce0d87ad231c63dac3ef",
@@ -314,12 +314,12 @@
    "ai",
    "business"
   ],
-  "score": 2.412545,
+  "score": 2.005998,
   "first_seen": "2026-12-11T01:38:06Z",
   "last_updated": "2026-12-12T10:27:39Z",
   "peak_score": 3.619953,
   "best_rank": 2,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "1e4d5e6e8a334c971e583a4a7a32a78c2192f009",
@@ -467,35 +467,33 @@
   "article_ids": [
    "a8fbce434f6b95d8608c5fe1932530f18ee94a51",
    "874f58fa7dc26e30c98a9c81e59b85596c17023a",
-   "12dc3acea084f60f1014892b199b56c8c612365d",
-   "e55af5d7507d6fef39cf7a28519df73181018c46"
+   "b4c4c7d861e4a146b07eb46b6def9dffe564796c"
   ],
-  "lead_article_id": "12dc3acea084f60f1014892b199b56c8c612365d",
-  "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-  "source_name": "BBC News",
+  "lead_article_id": "b4c4c7d861e4a146b07eb46b6def9dffe564796c",
+  "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+  "source_name": "The Guardian",
   "first_reported_by": "TechSpot",
-  "original_headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-  "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+  "original_headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+  "headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
   "rewritten": false,
-  "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+  "description": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain evasive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage…",
   "outlets": [
-   "BBC News",
-   "CNBC",
+   "The Guardian",
    "TechSpot",
    "The Next Web"
   ],
-  "outlet_count": 4,
+  "outlet_count": 3,
   "topics": [
    "chips",
    "policy",
    "business"
   ],
-  "score": 3.067705,
+  "score": 1.382407,
   "first_seen": "2026-12-11T14:46:00Z",
-  "last_updated": "2026-12-11T22:29:18Z",
+  "last_updated": "2026-12-12T12:00:35Z",
   "peak_score": 3.067705,
   "best_rank": 11,
-  "last_seen": "2026-12-12T01:27:37.758541Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "6f8c90884a19a945acffddbaeb8ad510f80b7c1f",
@@ -689,6 +687,37 @@
   "last_seen": "2026-12-12T10:48:19.432033Z"
  },
  {
+  "id": "c83db6fbb37796cdce895d6d0d8639f318c2e855",
+  "article_ids": [
+   "c83db6fbb37796cdce895d6d0d8639f318c2e855",
+   "737c181f8671a2ccb0bcd6dc3625c331a854187b",
+   "0108cb90a6732a7069718128c2afd534616d9e70"
+  ],
+  "lead_article_id": "0108cb90a6732a7069718128c2afd534616d9e70",
+  "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Virgin Atlantic latest airline snared in data breach",
+  "headline": "Virgin Atlantic latest airline snared in data breach",
+  "rewritten": false,
+  "description": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+  "outlets": [
+   "Financial Times",
+   "The Guardian",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security"
+  ],
+  "score": 2.752416,
+  "first_seen": "2026-12-12T11:22:22Z",
+  "last_updated": "2026-12-12T13:58:48Z",
+  "peak_score": 2.752416,
+  "best_rank": 2,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
   "id": "ac19d52cf745d923e7f31a2c39133dabd44b8827",
   "article_ids": [
    "ac19d52cf745d923e7f31a2c39133dabd44b8827",
@@ -697,7 +726,8 @@
    "b4a17848cb0e1a77480ae95c4aeb07282ec37ab9",
    "b57fc93b401211c9ef8ce9280722022e1b96e8b8",
    "566e0cda4658c06c93c02e5c52cf1d266ebced65",
-   "438bafbb78806d0799cee4c1aee0664648f2cf21"
+   "438bafbb78806d0799cee4c1aee0664648f2cf21",
+   "7d8e42cab8b668141e7397eddbd769a1f8cf3ccd"
   ],
   "lead_article_id": "ac19d52cf745d923e7f31a2c39133dabd44b8827",
   "url": "https://www.androidauthority.com/google-rolling-out-redesigned-android-auto-ui-beta-3745600",
@@ -711,19 +741,20 @@
    "9to5Google",
    "Android Authority",
    "Android Central",
-   "Android Police"
+   "Android Police",
+   "TechRadar"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "google",
    "mobile"
   ],
-  "score": 1.234452,
+  "score": 1.945098,
   "first_seen": "2026-12-11T12:07:18Z",
-  "last_updated": "2026-12-12T13:30:00Z",
+  "last_updated": "2026-12-12T14:30:00Z",
   "peak_score": 2.602579,
-  "best_rank": 17,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "best_rank": 6,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "9b3ffe3571f5cc851a0f6706d86e5b394779df23",
@@ -786,12 +817,12 @@
    "ai",
    "business"
   ],
-  "score": 2.195171,
+  "score": 1.904389,
   "first_seen": "2026-12-11T23:53:57Z",
   "last_updated": "2026-12-12T11:01:38Z",
   "peak_score": 2.423873,
   "best_rank": 4,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "2ca30699cda182a8a557b4093033e6590d2627c1",
@@ -1157,6 +1188,38 @@
   "last_seen": "2026-12-12T01:27:37.758541Z"
  },
  {
+  "id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
+  "article_ids": [
+   "08f08763efd5306aa57c3e816c9cf9083a26e3da",
+   "5c644d453f135e5a7a0828728f909a45d2d3e7ad",
+   "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84"
+  ],
+  "lead_article_id": "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84",
+  "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Neowin",
+  "original_headline": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+  "headline": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+  "rewritten": false,
+  "description": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
+  "outlets": [
+   "Tom's Hardware",
+   "Neowin",
+   "XDA"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "microsoft",
+   "chips"
+  ],
+  "score": 2.113958,
+  "first_seen": "2026-12-12T04:36:01Z",
+  "last_updated": "2026-12-12T16:20:00Z",
+  "peak_score": 2.113958,
+  "best_rank": 4,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
   "id": "f2200aba86a3866a5392097003feb21af15543ad",
   "article_ids": [
    "f2200aba86a3866a5392097003feb21af15543ad",
@@ -1188,35 +1251,6 @@
   "peak_score": 2.111764,
   "best_rank": 28,
   "last_seen": "2026-12-12T01:27:37.758541Z"
- },
- {
-  "id": "c83db6fbb37796cdce895d6d0d8639f318c2e855",
-  "article_ids": [
-   "c83db6fbb37796cdce895d6d0d8639f318c2e855",
-   "737c181f8671a2ccb0bcd6dc3625c331a854187b"
-  ],
-  "lead_article_id": "c83db6fbb37796cdce895d6d0d8639f318c2e855",
-  "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-  "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-  "rewritten": false,
-  "description": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest…",
-  "outlets": [
-   "The Guardian",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "security"
-  ],
-  "score": 1.901506,
-  "first_seen": "2026-12-12T11:22:22Z",
-  "last_updated": "2026-12-12T11:58:47Z",
-  "peak_score": 2.099613,
-  "best_rank": 5,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
  },
  {
   "id": "f6bf0aa00d33e3920373a902d4ec1dd83b923b32",
@@ -1273,45 +1307,43 @@
   "topics": [
    "business"
   ],
-  "score": 1.644205,
+  "score": 1.328939,
   "first_seen": "2026-12-12T07:09:50Z",
   "last_updated": "2026-12-12T10:12:56Z",
   "peak_score": 2.047377,
   "best_rank": 5,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
-  "id": "5d691fe2f0b3888e9c0897cb64d30d8a83561de9",
+  "id": "ebf17ad7e5f8e872302ade67c2bf6c494b186613",
   "article_ids": [
-   "5d691fe2f0b3888e9c0897cb64d30d8a83561de9",
+   "ebf17ad7e5f8e872302ade67c2bf6c494b186613",
    "6d002bcde854efa60dd14140614a3af8aff5d5c1",
    "75a3309a9e45fe327aa876948622a9d489e8d7e6"
   ],
   "lead_article_id": "6d002bcde854efa60dd14140614a3af8aff5d5c1",
   "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
   "source_name": "Financial Times",
-  "first_reported_by": "The New Stack",
+  "first_reported_by": "Axios",
   "original_headline": "How to tell whether AI is safe",
   "headline": "How to tell whether AI is safe",
   "rewritten": false,
   "description": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
   "outlets": [
    "Financial Times",
-   "The New Stack",
+   "Axios",
    "The Next Web"
   ],
   "outlet_count": 3,
   "topics": [
-   "ai",
-   "cloud",
-   "open-source"
+   "ai"
   ],
-  "score": 1.881919,
+  "score": 1.599001,
   "first_seen": "2026-12-10T11:02:08Z",
   "last_updated": "2026-12-12T11:42:50Z",
   "peak_score": 2.035181,
   "best_rank": 6,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "475aadd06aa791cb2c3f3461646f4d91224f6cdd",
@@ -1375,12 +1407,12 @@
    "ai",
    "security"
   ],
-  "score": 1.925917,
+  "score": 1.670801,
   "first_seen": "2026-12-12T10:00:00Z",
   "last_updated": "2026-12-12T12:30:00Z",
   "peak_score": 1.956862,
   "best_rank": 5,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "0d4724e71c1d3d53a1ff9ba353c8be1eea5e2eea",
@@ -1404,12 +1436,12 @@
   "topics": [
    "business"
   ],
-  "score": 1.555593,
+  "score": 1.226395,
   "first_seen": "2026-12-12T08:41:19Z",
   "last_updated": "2026-12-12T10:00:00Z",
   "peak_score": 1.937038,
   "best_rank": 7,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "3d5cd72dfdf20a951e838d077278eca9e0df88e2",
@@ -1437,12 +1469,41 @@
    "cloud",
    "business"
   ],
-  "score": 1.558408,
+  "score": 1.307951,
   "first_seen": "2026-12-11T00:40:44Z",
   "last_updated": "2026-12-12T10:32:30Z",
   "peak_score": 1.931519,
   "best_rank": 6,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
+  "id": "95b05a0442b935fda705f8ef0df1d18365c12bac",
+  "article_ids": [
+   "95b05a0442b935fda705f8ef0df1d18365c12bac",
+   "aea6bc8cbe3d152ecb1f74cc98578eb2d43abcfc"
+  ],
+  "lead_article_id": "95b05a0442b935fda705f8ef0df1d18365c12bac",
+  "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Why the SpaceX-Tesla merger fell apart",
+  "headline": "Why the SpaceX-Tesla merger fell apart",
+  "rewritten": false,
+  "description": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla.",
+  "outlets": [
+   "The Verge",
+   "Teslarati"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 1.908302,
+  "first_seen": "2026-12-12T15:00:00Z",
+  "last_updated": "2026-12-12T15:50:15Z",
+  "peak_score": 1.908302,
+  "best_rank": 7,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "0d2edccd214b82373a678dfad2b6bcd9ecb502df",
@@ -1472,12 +1533,76 @@
    "ai",
    "microsoft"
   ],
-  "score": 1.475833,
+  "score": 1.186361,
   "first_seen": "2026-12-10T22:16:03Z",
   "last_updated": "2026-12-12T10:10:06Z",
   "peak_score": 1.837719,
   "best_rank": 8,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
+  "id": "2df6e0fdd6d4d7f547aea12bc9d0aec4da498ee7",
+  "article_ids": [
+   "2df6e0fdd6d4d7f547aea12bc9d0aec4da498ee7",
+   "1d0afcf2733ee1b2ac1bdbfd7ed341024c452f3c",
+   "86fe41ef3c3b0285eb9191162f2b49bfb647deb2"
+  ],
+  "lead_article_id": "2df6e0fdd6d4d7f547aea12bc9d0aec4da498ee7",
+  "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Matic is making a robot with arms",
+  "headline": "Matic is making a robot with arms",
+  "rewritten": false,
+  "description": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the…",
+  "outlets": [
+   "The Verge",
+   "CNET",
+   "9to5Mac"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.694168,
+  "first_seen": "2026-12-11T20:46:00Z",
+  "last_updated": "2026-12-12T16:33:49Z",
+  "peak_score": 1.694168,
+  "best_rank": 9,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
+  "id": "992ab9890df0810067706b0bcbc9e1367b70f990",
+  "article_ids": [
+   "992ab9890df0810067706b0bcbc9e1367b70f990",
+   "ce6a5c436c7fc455f847df30fae0a8969f999f75",
+   "f140bbc2cf0f837215e74e1b36ad1339d68f3efa"
+  ],
+  "lead_article_id": "992ab9890df0810067706b0bcbc9e1367b70f990",
+  "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+  "headline": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+  "rewritten": false,
+  "description": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+  "outlets": [
+   "CNBC",
+   "South China Morning Post",
+   "TechSpot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.682084,
+  "first_seen": "2026-12-11T06:00:01Z",
+  "last_updated": "2026-12-12T15:15:00Z",
+  "peak_score": 1.682084,
+  "best_rank": 10,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "f769d3e438a0f3fadd093cf9d040e5438e319634",
@@ -1502,12 +1627,12 @@
    "chips",
    "ev"
   ],
-  "score": 1.517596,
+  "score": 1.316568,
   "first_seen": "2026-12-12T06:19:29Z",
   "last_updated": "2026-12-12T11:05:00Z",
   "peak_score": 1.675705,
   "best_rank": 12,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "6fce80a866c7636e1408fb8afdcaafcd16ee043b",
@@ -1539,6 +1664,72 @@
   "last_seen": "2026-12-12T14:22:09.152469Z"
  },
  {
+  "id": "a921497831339770e03bc36bf724c473f2034f81",
+  "article_ids": [
+   "a921497831339770e03bc36bf724c473f2034f81",
+   "f11b695ec2c74dde1c7b6eb8181e342e8e55ffa4"
+  ],
+  "lead_article_id": "a921497831339770e03bc36bf724c473f2034f81",
+  "url": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
+  "headline": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
+  "rewritten": false,
+  "description": "The iPhone 18 Pro Max has the biggest battery, but can it outlast the latest Pixel and Galaxy?",
+  "outlets": [
+   "9to5Google",
+   "Android Authority"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "ev",
+   "google"
+  ],
+  "score": 1.672308,
+  "first_seen": "2026-12-12T11:00:23Z",
+  "last_updated": "2026-12-12T16:05:00Z",
+  "peak_score": 1.672308,
+  "best_rank": 11,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
+  "id": "406fe2d7c1e867d7936456496b15a6102eb100bd",
+  "article_ids": [
+   "406fe2d7c1e867d7936456496b15a6102eb100bd",
+   "da715f658e694594c65459f2ef7720f195533431",
+   "cc911b581f27512f6d0b374bf98e903876ca3b24",
+   "60ee3adc4e962c63a47db32d90bc916fe8f7aadb"
+  ],
+  "lead_article_id": "406fe2d7c1e867d7936456496b15a6102eb100bd",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
+  "headline": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
+  "rewritten": false,
+  "description": "MiniMax Group Inc. says its latest foundation model shows unexpected capabilities in frontier research, including cryptography, which it’s now opening only to select organizations and developers.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The Register",
+   "Decrypt"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "security",
+   "science"
+  ],
+  "score": 1.632705,
+  "first_seen": "2026-12-10T16:37:57Z",
+  "last_updated": "2026-12-12T15:01:03Z",
+  "peak_score": 1.632705,
+  "best_rank": 13,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
+ },
+ {
   "id": "790ad90fc10355e16a505867bc3d5f45de4a3c4c",
   "article_ids": [
    "790ad90fc10355e16a505867bc3d5f45de4a3c4c",
@@ -1568,36 +1759,6 @@
   "last_updated": "2026-12-12T06:59:43Z",
   "peak_score": 1.596667,
   "best_rank": 11,
-  "last_seen": "2026-12-12T12:58:13.559178Z"
- },
- {
-  "id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
-  "article_ids": [
-   "08f08763efd5306aa57c3e816c9cf9083a26e3da",
-   "5c644d453f135e5a7a0828728f909a45d2d3e7ad"
-  ],
-  "lead_article_id": "08f08763efd5306aa57c3e816c9cf9083a26e3da",
-  "url": "https://www.neowin.net/news/windows-11-task-manager-cpu-speed-bug-confirmed-by-microsoft",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "Windows 11 Task Manager CPU speed bug confirmed by Microsoft",
-  "headline": "Windows 11 Task Manager CPU speed bug confirmed by Microsoft",
-  "rewritten": false,
-  "description": "Microsoft has confirmed the issue affects Windows 11 versions 24H2 through 26H2 and says a fix will come in a future update, with no timeline given.",
-  "outlets": [
-   "Neowin",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "microsoft",
-   "chips"
-  ],
-  "score": 1.336204,
-  "first_seen": "2026-12-12T04:36:01Z",
-  "last_updated": "2026-12-12T07:16:18Z",
-  "peak_score": 1.534741,
-  "best_rank": 12,
   "last_seen": "2026-12-12T12:58:13.559178Z"
  },
  {
@@ -1660,6 +1821,37 @@
   "peak_score": 1.501688,
   "best_rank": 14,
   "last_seen": "2026-12-12T14:22:09.152469Z"
+ },
+ {
+  "id": "bdbd50dbbf99f1ce064e0a1328f369629156666b",
+  "article_ids": [
+   "bdbd50dbbf99f1ce064e0a1328f369629156666b",
+   "9817f62a4742c6723e69e53c50389fc129eba63c"
+  ],
+  "lead_article_id": "9817f62a4742c6723e69e53c50389fc129eba63c",
+  "url": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Polygon",
+  "original_headline": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more",
+  "headline": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more",
+  "rewritten": false,
+  "description": "GitHub user spin311 built this tool to automatically claim free Epic Games and decided to share it with the world.",
+  "outlets": [
+   "Tom's Hardware",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "gaming",
+   "chips"
+  ],
+  "score": 1.418682,
+  "first_seen": "2026-12-11T22:48:28Z",
+  "last_updated": "2026-12-12T16:40:31Z",
+  "peak_score": 1.418682,
+  "best_rank": 15,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "8ba55f1f061eda07a06a259bc59753eb52e2493f",
@@ -1745,12 +1937,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.373581,
+  "score": 1.19163,
   "first_seen": "2026-12-11T16:19:10Z",
   "last_updated": "2026-12-12T13:30:00Z",
   "peak_score": 1.395651,
   "best_rank": 16,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "c3fab9120dbca9a245c27c0b0adc329b6099876c",
@@ -1780,6 +1972,39 @@
   "peak_score": 1.379655,
   "best_rank": 17,
   "last_seen": "2026-12-12T14:22:09.152469Z"
+ },
+ {
+  "id": "dd217bb13c9acc825fc1573c9d2af41c5d98e4e7",
+  "article_ids": [
+   "dd217bb13c9acc825fc1573c9d2af41c5d98e4e7",
+   "ffce5464180d1feea5e8e0dbf85cef7651df5d28",
+   "eb5992b33d75d6bec263a4439c2593bc3a831347"
+  ],
+  "lead_article_id": "eb5992b33d75d6bec263a4439c2593bc3a831347",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+  "headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+  "rewritten": false,
+  "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…",
+  "outlets": [
+   "BleepingComputer",
+   "CIO Dive",
+   "Help Net Security"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "ai",
+   "business"
+  ],
+  "score": 1.299715,
+  "first_seen": "2026-12-11T06:30:39Z",
+  "last_updated": "2026-12-12T15:16:54Z",
+  "peak_score": 1.299715,
+  "best_rank": 20,
+  "last_seen": "2026-12-12T16:49:46.452788Z"
  },
  {
   "id": "93ab68215d190df6c086fc241fcf1ca0a9a99e9c",
@@ -1891,209 +2116,5 @@
   "peak_score": 1.259078,
   "best_rank": 20,
   "last_seen": "2026-12-12T12:39:13.138648Z"
- },
- {
-  "id": "f1291f0845934a9af4afeb4810a018758f6255f5",
-  "article_ids": [
-   "f1291f0845934a9af4afeb4810a018758f6255f5"
-  ],
-  "lead_article_id": "f1291f0845934a9af4afeb4810a018758f6255f5",
-  "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "The New York Times",
-  "original_headline": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-  "headline": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-  "rewritten": false,
-  "description": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
-  "outlets": [
-   "The New York Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.115498,
-  "first_seen": "2026-12-12T10:00:09Z",
-  "last_updated": "2026-12-12T10:00:09Z",
-  "peak_score": 1.257968,
-  "best_rank": 21,
-  "last_seen": "2026-12-12T12:39:13.138648Z"
- },
- {
-  "id": "a0d8b36ebf7cd38f7f72adfbdfec0c93513a5aaf",
-  "article_ids": [
-   "a0d8b36ebf7cd38f7f72adfbdfec0c93513a5aaf",
-   "02feb6fed17df48bed8a7265aa16765a130fd189"
-  ],
-  "lead_article_id": "a0d8b36ebf7cd38f7f72adfbdfec0c93513a5aaf",
-  "url": "https://www.androidauthority.com/pixel-10a-features-eight-months-3744754",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "After 8 months with the Pixel 10a, I’m not sure I’ll ever buy a flagship again",
-  "headline": "After 8 months with the Pixel 10a, I’m not sure I’ll ever buy a flagship again",
-  "rewritten": false,
-  "description": "It's no flagship, but the gap is small enough that I'm not sure I care anymore.",
-  "outlets": [
-   "Android Authority",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.196167,
-  "first_seen": "2026-12-11T14:00:12Z",
-  "last_updated": "2026-12-12T13:30:19Z",
-  "peak_score": 1.215387,
-  "best_rank": 24,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
- },
- {
-  "id": "1afbad7373decfd804e1b955b6fc97ab8c292df0",
-  "article_ids": [
-   "1afbad7373decfd804e1b955b6fc97ab8c292df0",
-   "5bd9fe3f9af5e3b0791a39676e4bc6e119b6365f",
-   "c7476e92a5c815e5b0aa2b8cb74cdbd98ac2e638",
-   "eb9f99f2e292be02958b8208b61e98ab9269dab7"
-  ],
-  "lead_article_id": "1afbad7373decfd804e1b955b6fc97ab8c292df0",
-  "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-  "source_name": "The Block",
-  "first_reported_by": "The Block",
-  "original_headline": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-  "headline": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-  "rewritten": false,
-  "description": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
-  "outlets": [
-   "Decrypt",
-   "The Block",
-   "The Hacker News"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "crypto",
-   "security"
-  ],
-  "score": 1.187718,
-  "first_seen": "2026-12-11T03:06:42Z",
-  "last_updated": "2026-12-12T11:48:35Z",
-  "peak_score": 1.206802,
-  "best_rank": 25,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
- },
- {
-  "id": "a21831f319f56d90f4be274e86926ee9705d0b16",
-  "article_ids": [
-   "a21831f319f56d90f4be274e86926ee9705d0b16",
-   "5cbaf6714e6295023b3af417135a947c01a921fd"
-  ],
-  "lead_article_id": "a21831f319f56d90f4be274e86926ee9705d0b16",
-  "url": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "AI Agent Skills Submitted For Linux 7.5",
-  "headline": "AI Agent Skills Submitted For Linux 7.5",
-  "rewritten": false,
-  "description": "The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...",
-  "outlets": [
-   "InfoQ",
-   "Phoronix"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "score": 1.185979,
-  "first_seen": "2026-12-11T11:23:15Z",
-  "last_updated": "2026-12-12T09:30:00Z",
-  "peak_score": 1.20205,
-  "best_rank": 23,
-  "last_seen": "2026-12-12T10:48:19.432033Z"
- },
- {
-  "id": "bc773ad41f668093c2c34122202d845c150ce13f",
-  "article_ids": [
-   "bc773ad41f668093c2c34122202d845c150ce13f",
-   "7e05b6532e65c5d7d703f1bada5512c68ffe3a3a"
-  ],
-  "lead_article_id": "bc773ad41f668093c2c34122202d845c150ce13f",
-  "url": "https://www.tomshardware.com/software/vintage-pc-software-collection-kept-pristine-in-locked-kansas-vault-hits-ebay-for-just-usd999-dates-back-to-1979-and-visicalc-spreadsheet-software-massive-haul-of-20th-century-software-hits-including-ancient-ibm-windows-and-apple-offerings",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Vintage PC software collection kept pristine in locked Kansas vault hits eBay for just $999, dates back to 1979 and VisiCalc spreadsheet software",
-  "headline": "Vintage PC software collection kept pristine in locked Kansas vault hits eBay for just $999, dates back to 1979 and VisiCalc spreadsheet software",
-  "rewritten": false,
-  "description": "A pristine vault of software dating back to 1979 just went up for sale on eBay.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "microsoft"
-  ],
-  "score": 1.178976,
-  "first_seen": "2026-12-11T12:03:30Z",
-  "last_updated": "2026-12-12T13:22:00Z",
-  "peak_score": 1.197919,
-  "best_rank": 26,
-  "last_seen": "2026-12-12T14:22:09.152469Z"
- },
- {
-  "id": "9df83ab99439320d2345876aa1c90cc9b415ea16",
-  "article_ids": [
-   "9df83ab99439320d2345876aa1c90cc9b415ea16"
-  ],
-  "lead_article_id": "9df83ab99439320d2345876aa1c90cc9b415ea16",
-  "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
-  "headline": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
-  "rewritten": false,
-  "description": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.160341,
-  "first_seen": "2026-12-12T11:00:08Z",
-  "last_updated": "2026-12-12T11:00:08Z",
-  "peak_score": 1.18181,
-  "best_rank": 23,
-  "last_seen": "2026-12-12T12:58:13.559178Z"
- },
- {
-  "id": "ca8daccd954bbd822285f81d2460ec976be70191",
-  "article_ids": [
-   "ca8daccd954bbd822285f81d2460ec976be70191"
-  ],
-  "lead_article_id": "ca8daccd954bbd822285f81d2460ec976be70191",
-  "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-  "headline": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-  "rewritten": false,
-  "description": "Companies report panic-buying and travel cancellations following weeks of computer outages",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.160341,
-  "first_seen": "2026-12-12T11:00:08Z",
-  "last_updated": "2026-12-12T11:00:08Z",
-  "peak_score": 1.18181,
-  "best_rank": 24,
-  "last_seen": "2026-12-12T12:58:13.559178Z"
  }
 ]
