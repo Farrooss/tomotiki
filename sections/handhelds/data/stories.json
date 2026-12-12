@@ -1,5 +1,39 @@
 [
  {
+  "id": "ded13b66418d24b34e87a7f1ad492cca7239e96a",
+  "article_ids": [
+   "ded13b66418d24b34e87a7f1ad492cca7239e96a",
+   "bc379d51e0858d1647a8d99c9b0521a75b5abecf"
+  ],
+  "lead_article_id": "bc379d51e0858d1647a8d99c9b0521a75b5abecf",
+  "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback",
+  "headline": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback",
+  "rewritten": false,
+  "description": "GE-Proton 11-18 is out now as the latest community-maintained compatibility layer to run even more Windows games on SteamOS / Linux. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 2.26142,
+  "first_seen": "2026-12-12T10:55:39Z",
+  "last_updated": "2026-12-12T14:16:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
   "id": "a66f2232050d44d5a203e8a1dddbff43c58e9211",
   "article_ids": [
    "a66f2232050d44d5a203e8a1dddbff43c58e9211",
@@ -28,7 +62,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 1.967812,
+  "score": 1.964273,
   "first_seen": "2026-12-11T01:22:00Z",
   "last_updated": "2026-12-12T06:26:00Z",
   "pulse": [
@@ -62,7 +96,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.243556,
+  "score": 1.241319,
   "first_seen": "2026-12-12T14:11:09Z",
   "last_updated": "2026-12-12T14:11:09Z",
   "pulse": [
@@ -74,38 +108,6 @@
    0,
    0,
    1
-  ]
- },
- {
-  "id": "ded13b66418d24b34e87a7f1ad492cca7239e96a",
-  "article_ids": [
-   "ded13b66418d24b34e87a7f1ad492cca7239e96a"
-  ],
-  "lead_article_id": "ded13b66418d24b34e87a7f1ad492cca7239e96a",
-  "url": "https://steamdeckhq.com/news/ge-proton-11-18-releases-vermintide-2-fixes",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "GE-Proton 11-18 Releases With Vermintide 2 And Frosthaven Fixes",
-  "headline": "GE-Proton 11-18 Releases With Vermintide 2 And Frosthaven Fixes",
-  "rewritten": false,
-  "description": "GE-Proton 11-18 has been released with Warhammer: Vermintide 2 fixes, video fixes for Frosthaven, and more.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.018683,
-  "first_seen": "2026-12-12T10:55:39Z",
-  "last_updated": "2026-12-12T10:55:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
   ]
  },
  {
@@ -128,7 +130,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.880462,
+  "score": 0.878878,
   "first_seen": "2026-12-12T11:43:58Z",
   "last_updated": "2026-12-12T11:43:58Z",
   "pulse": [
@@ -162,7 +164,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.724658,
+  "score": 0.723354,
   "first_seen": "2026-12-12T04:59:23Z",
   "last_updated": "2026-12-12T04:59:23Z",
   "pulse": [
@@ -199,7 +201,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.611117,
+  "score": 0.607826,
   "first_seen": "2026-12-10T17:56:04Z",
   "last_updated": "2026-12-11T17:32:51Z",
   "pulse": [
@@ -234,7 +236,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.603732,
+  "score": 0.602646,
   "first_seen": "2026-12-11T22:40:06Z",
   "last_updated": "2026-12-12T11:59:13Z",
   "pulse": [
@@ -270,7 +272,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.541005,
+  "score": 0.538091,
   "first_seen": "2026-12-11T14:07:20Z",
   "last_updated": "2026-12-11T14:11:12Z",
   "pulse": [
@@ -302,7 +304,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.46212,
+  "score": 0.459631,
   "first_seen": "2026-12-11T20:05:46Z",
   "last_updated": "2026-12-11T20:05:46Z",
   "pulse": [
@@ -339,7 +341,7 @@
    "android",
    "emulation"
   ],
-  "score": 0.416087,
+  "score": 0.413846,
   "first_seen": "2026-12-10T16:34:44Z",
   "last_updated": "2026-12-11T12:54:00Z",
   "pulse": [
@@ -374,7 +376,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.410281,
+  "score": 0.408071,
   "first_seen": "2026-12-11T12:16:00Z",
   "last_updated": "2026-12-12T00:52:41Z",
   "pulse": [
@@ -406,7 +408,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.351038,
+  "score": 0.349147,
   "first_seen": "2026-12-11T15:42:25Z",
   "last_updated": "2026-12-11T15:42:25Z",
   "pulse": [
@@ -440,7 +442,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.350846,
+  "score": 0.348956,
   "first_seen": "2026-12-11T16:55:00Z",
   "last_updated": "2026-12-11T16:55:00Z",
   "pulse": [
@@ -472,7 +474,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.338593,
+  "score": 0.336769,
   "first_seen": "2026-12-11T16:30:23Z",
   "last_updated": "2026-12-11T16:30:23Z",
   "pulse": [
@@ -504,7 +506,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.315498,
+  "score": 0.313799,
   "first_seen": "2026-12-11T14:28:30Z",
   "last_updated": "2026-12-11T14:28:30Z",
   "pulse": [
@@ -540,7 +542,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.302297,
+  "score": 0.300669,
   "first_seen": "2026-12-10T18:30:20Z",
   "last_updated": "2026-12-11T08:33:32Z",
   "pulse": [
@@ -573,7 +575,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.279745,
+  "score": 0.278238,
   "first_seen": "2026-12-11T04:42:37Z",
   "last_updated": "2026-12-11T19:05:57Z",
   "pulse": [
@@ -608,7 +610,7 @@
    "tinkering",
    "steam-deck"
   ],
-  "score": 0.255587,
+  "score": 0.25421,
   "first_seen": "2026-12-11T12:02:40Z",
   "last_updated": "2026-12-11T12:02:40Z",
   "pulse": [
@@ -643,7 +645,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.251847,
+  "score": 0.250491,
   "first_seen": "2026-12-11T14:31:31Z",
   "last_updated": "2026-12-11T15:18:00Z",
   "pulse": [
@@ -675,7 +677,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.239635,
+  "score": 0.238344,
   "first_seen": "2026-12-11T12:31:00Z",
   "last_updated": "2026-12-11T12:31:00Z",
   "pulse": [
@@ -711,7 +713,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.233079,
+  "score": 0.231824,
   "first_seen": "2026-12-10T11:49:09Z",
   "last_updated": "2026-12-11T05:55:04Z",
   "pulse": [
@@ -745,7 +747,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.22391,
+  "score": 0.222704,
   "first_seen": "2026-12-11T11:44:00Z",
   "last_updated": "2026-12-11T11:44:00Z",
   "pulse": [
@@ -780,7 +782,7 @@
    "android",
    "emulation"
   ],
-  "score": 0.193499,
+  "score": 0.192457,
   "first_seen": "2026-12-11T12:00:00Z",
   "last_updated": "2026-12-11T12:00:00Z",
   "pulse": [
@@ -814,7 +816,7 @@
   "topics": [
    "tinkering"
   ],
-  "score": 0.176741,
+  "score": 0.175789,
   "first_seen": "2026-12-11T09:00:11Z",
   "last_updated": "2026-12-11T09:00:11Z",
   "pulse": [
@@ -847,7 +849,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.114983,
+  "score": 0.114363,
   "first_seen": "2026-12-10T11:33:35Z",
   "last_updated": "2026-12-11T10:27:29Z",
   "pulse": [
@@ -881,7 +883,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.057439,
+  "score": 0.05713,
   "first_seen": "2026-12-10T21:23:25Z",
   "last_updated": "2026-12-10T21:23:25Z",
   "pulse": [
@@ -915,7 +917,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.053524,
+  "score": 0.053236,
   "first_seen": "2026-12-10T21:10:03Z",
   "last_updated": "2026-12-10T21:10:03Z",
   "pulse": [
@@ -949,7 +951,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.048775,
+  "score": 0.048512,
   "first_seen": "2026-12-10T18:08:37Z",
   "last_updated": "2026-12-10T18:08:37Z",
   "pulse": [
@@ -983,7 +985,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.043674,
+  "score": 0.043438,
   "first_seen": "2026-12-10T16:52:07Z",
   "last_updated": "2026-12-10T16:52:07Z",
   "pulse": [
@@ -1015,7 +1017,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043512,
+  "score": 0.043277,
   "first_seen": "2026-12-10T15:36:35Z",
   "last_updated": "2026-12-10T15:36:35Z",
   "pulse": [
@@ -1052,7 +1054,7 @@
    "linux",
    "emulation"
   ],
-  "score": 0.042875,
+  "score": 0.042644,
   "first_seen": "2026-12-09T17:33:54Z",
   "last_updated": "2026-12-10T12:00:00Z",
   "pulse": [
@@ -1088,7 +1090,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.040368,
+  "score": 0.04015,
   "first_seen": "2026-12-10T04:14:26Z",
   "last_updated": "2026-12-10T07:53:51Z",
   "pulse": [
@@ -1120,7 +1122,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.036124,
+  "score": 0.035929,
   "first_seen": "2026-12-10T14:40:41Z",
   "last_updated": "2026-12-10T14:40:41Z",
   "pulse": [
@@ -1155,7 +1157,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.036051,
+  "score": 0.035857,
   "first_seen": "2026-12-09T09:09:55Z",
   "last_updated": "2026-12-11T08:19:37Z",
   "pulse": [
@@ -1187,7 +1189,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0324,
+  "score": 0.032225,
   "first_seen": "2026-12-10T12:12:23Z",
   "last_updated": "2026-12-10T12:12:23Z",
   "pulse": [
@@ -1223,7 +1225,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.02919,
+  "score": 0.029033,
   "first_seen": "2026-12-10T03:50:24Z",
   "last_updated": "2026-12-10T03:50:24Z",
   "pulse": [
@@ -1257,7 +1259,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.026117,
+  "score": 0.025976,
   "first_seen": "2026-12-10T12:53:09Z",
   "last_updated": "2026-12-10T12:53:09Z",
   "pulse": [
@@ -1289,7 +1291,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020697,
+  "score": 0.020586,
   "first_seen": "2026-12-10T08:15:00Z",
   "last_updated": "2026-12-10T08:15:00Z",
   "pulse": [
@@ -1324,7 +1326,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.018576,
+  "score": 0.018476,
   "first_seen": "2026-12-10T04:21:30Z",
   "last_updated": "2026-12-10T04:50:59Z",
   "pulse": [
@@ -1358,7 +1360,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.017118,
+  "score": 0.017025,
   "first_seen": "2026-12-10T08:00:35Z",
   "last_updated": "2026-12-10T08:00:35Z",
   "pulse": [
@@ -1392,7 +1394,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.016836,
+  "score": 0.016745,
   "first_seen": "2026-12-10T07:49:06Z",
   "last_updated": "2026-12-10T07:49:06Z",
   "pulse": [
@@ -1425,7 +1427,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016277,
+  "score": 0.016189,
   "first_seen": "2026-12-09T09:29:00Z",
   "last_updated": "2026-12-10T13:38:59Z",
   "pulse": [
@@ -1463,7 +1465,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.010173,
+  "score": 0.010118,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-10T14:00:00Z",
   "pulse": [
@@ -1497,7 +1499,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.009291,
+  "score": 0.009241,
   "first_seen": "2026-12-09T23:00:21Z",
   "last_updated": "2026-12-09T23:00:21Z",
   "pulse": [
@@ -1529,7 +1531,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008419,
+  "score": 0.008374,
   "first_seen": "2026-12-09T23:49:12Z",
   "last_updated": "2026-12-09T23:49:12Z",
   "pulse": [
@@ -1561,7 +1563,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007675,
+  "score": 0.007633,
   "first_seen": "2026-12-04T12:06:06Z",
   "last_updated": "2026-12-09T20:48:00Z",
   "pulse": [
@@ -1593,7 +1595,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006377,
+  "score": 0.006342,
   "first_seen": "2026-12-06T22:05:37Z",
   "last_updated": "2026-12-09T16:20:44Z",
   "pulse": [
@@ -1627,7 +1629,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.005926,
+  "score": 0.005894,
   "first_seen": "2026-12-09T16:35:57Z",
   "last_updated": "2026-12-09T16:35:57Z",
   "pulse": [
@@ -1659,7 +1661,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005204,
+  "score": 0.005176,
   "first_seen": "2026-12-09T14:00:00Z",
   "last_updated": "2026-12-09T14:00:00Z",
   "pulse": [
@@ -1693,7 +1695,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.00415,
+  "score": 0.004128,
   "first_seen": "2026-12-09T13:42:14Z",
   "last_updated": "2026-12-09T13:42:14Z",
   "pulse": [
@@ -1727,7 +1729,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.003949,
+  "score": 0.003928,
   "first_seen": "2026-12-09T13:07:55Z",
   "last_updated": "2026-12-09T13:07:55Z",
   "pulse": [
@@ -1759,7 +1761,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003463,
+  "score": 0.003445,
   "first_seen": "2026-12-09T11:37:00Z",
   "last_updated": "2026-12-09T11:37:00Z",
   "pulse": [
@@ -1791,7 +1793,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003429,
+  "score": 0.00341,
   "first_seen": "2026-12-09T11:30:00Z",
   "last_updated": "2026-12-09T11:30:00Z",
   "pulse": [
@@ -1825,7 +1827,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.002772,
+  "score": 0.002757,
   "first_seen": "2026-12-09T07:49:53Z",
   "last_updated": "2026-12-09T07:49:53Z",
   "pulse": [
@@ -1860,7 +1862,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.002688,
+  "score": 0.002674,
   "first_seen": "2026-12-05T19:01:21Z",
   "last_updated": "2026-12-09T11:16:03Z",
   "pulse": [
@@ -1896,7 +1898,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001353,
+  "score": 0.001346,
   "first_seen": "2026-12-08T16:40:11Z",
   "last_updated": "2026-12-08T17:06:36Z",
   "pulse": [
@@ -1928,7 +1930,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001066,
+  "score": 0.00106,
   "first_seen": "2026-12-08T22:01:00Z",
   "last_updated": "2026-12-08T22:01:00Z",
   "pulse": [
@@ -1962,7 +1964,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.000786,
+  "score": 0.000782,
   "first_seen": "2026-12-08T18:30:22Z",
   "last_updated": "2026-12-08T18:30:22Z",
   "pulse": [
@@ -1996,7 +1998,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.000709,
+  "score": 0.000705,
   "first_seen": "2026-12-08T17:18:38Z",
   "last_updated": "2026-12-08T17:18:38Z",
   "pulse": [
@@ -2028,7 +2030,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000686,
+  "score": 0.000682,
   "first_seen": "2026-12-07T15:32:42Z",
   "last_updated": "2026-12-08T14:36:46Z",
   "pulse": [
@@ -2066,7 +2068,7 @@
    "chips",
    "android"
   ],
-  "score": 0.00067,
+  "score": 0.000667,
   "first_seen": "2026-12-07T07:43:57Z",
   "last_updated": "2026-12-08T20:42:07Z",
   "pulse": [
@@ -2100,7 +2102,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.000628,
+  "score": 0.000625,
   "first_seen": "2026-12-08T17:52:08Z",
   "last_updated": "2026-12-08T17:52:08Z",
   "pulse": [
