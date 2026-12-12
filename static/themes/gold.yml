@@ -1,0 +1,70 @@
+# tomopress theme: gold. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Gold
+kind: news
+inspired_by: international satellite news networks
+description: Global-network gold on deep charcoal or warm white, sturdy sans that also reads well in Arabic.
+fonts:
+- Noto Sans:wght@400;500;600;700;800
+- Noto Kufi Arabic:wght@400;600;700
+- Noto Sans Mono:wght@400;600
+stacks:
+  headline: '"Noto Sans","Noto Kufi Arabic",system-ui,sans-serif'
+  body: '"Noto Sans","Noto Kufi Arabic",system-ui,sans-serif'
+  mono: '"Noto Sans Mono",ui-monospace,monospace'
+  brand: '"Noto Sans","Noto Kufi Arabic",system-ui,sans-serif'
+shape:
+  card: 6px
+  chip: 3px
+  pill: 999px
+favicon:
+  bg: '#fa9000'
+  ink: '#141414'
+dark:
+  ink: '#141414'
+  ink2: '#1c1c1c'
+  ink3: '#242424'
+  rule: '#333333'
+  paper: '#f4f1ea'
+  soft: '#c9c4b8'
+  mute: '#9a958b'
+  hot: '#ffa31a'
+  warm: '#ffd27a'
+  cool: '#56c2d6'
+  violet: '#c4a6ff'
+  green: '#8bd17c'
+  glow1: color-mix(in srgb,var(--badge-hot) 7%,transparent)
+  strong: '#ffffff'
+  orig: '#9a958b'
+  num_stroke: '#9a958b'
+  num_fill: '#9a958b'
+  on_accent: '#141414'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#fbfaf7'
+  ink2: '#ffffff'
+  ink3: '#f5f1e8'
+  rule: '#e3ddd0'
+  paper: '#141414'
+  soft: '#3d3a35'
+  mute: '#5e5a53'
+  hot: '#a85c00'
+  warm: '#7a4a00'
+  cool: '#00687a'
+  violet: '#5d45a8'
+  green: '#2e6f2a'
+  strong: '#000000'
+  orig: '#5e5a53'
+  num_stroke: '#e3ddd0'
+  num_fill: '#5e5a53'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

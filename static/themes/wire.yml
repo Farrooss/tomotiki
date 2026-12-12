@@ -1,0 +1,72 @@
+# tomopress theme: wire. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Wire
+kind: news
+inspired_by: the international news wires
+description: 'Wire-service clarity: orange on white, plain sans, timestamps first and nothing in the way.'
+color_mode: light
+fonts:
+- IBM Plex Sans:wght@400;500;600;700
+- IBM Plex Mono:wght@400;500;600
+stacks:
+  headline: '"IBM Plex Sans",Helvetica,Arial,sans-serif'
+  body: '"IBM Plex Sans",Helvetica,Arial,sans-serif'
+  mono: '"IBM Plex Mono",ui-monospace,monospace'
+  brand: '"IBM Plex Sans",Helvetica,Arial,sans-serif'
+shape:
+  card: '0'
+  chip: 2px
+  pill: 2px
+favicon:
+  bg: '#fa6400'
+  ink: '#ffffff'
+dark:
+  ink: '#111315'
+  ink2: '#181b1e'
+  ink3: '#1f2226'
+  rule: '#2d3136'
+  paper: '#eceef0'
+  soft: '#bfc4c9'
+  mute: '#91979e'
+  hot: '#ff8a3d'
+  warm: '#5cb8ff'
+  cool: '#4fd1c5'
+  violet: '#b8a6ff'
+  green: '#7fd18b'
+  x_flag: '#fa6400'
+  strong: '#ffffff'
+  orig: '#91979e'
+  num_stroke: '#91979e'
+  num_fill: '#91979e'
+  on_accent: '#111315'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#ffffff'
+  ink2: '#f7f7f7'
+  ink3: '#ffffff'
+  rule: '#e0e0e0'
+  paper: '#1a1a1a'
+  soft: '#404040'
+  mute: '#5f6368'
+  hot: '#d14b00'
+  warm: '#005fa3'
+  cool: '#00756b'
+  violet: '#5d47b0'
+  green: '#2f7a35'
+  x_flag: '#fa6400'
+  strong: '#000000'
+  orig: '#5f6368'
+  num_stroke: '#e0e0e0'
+  num_fill: '#5f6368'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

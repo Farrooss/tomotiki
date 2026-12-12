@@ -1,0 +1,75 @@
+# tomopress theme: thermal. Format: docs/THEMES.md
+label: Thermal
+kind: moonshot
+description: 'An infrared camera on the news: every story glows from cold blue to white-hot by how hard it is trending.'
+color_mode: dark
+fonts:
+- Sora:wght@400;600;700;800
+- Inter:wght@400;500;600
+- JetBrains Mono:wght@400;600
+stacks:
+  headline: '"Sora",system-ui,sans-serif'
+  body: '"Inter",system-ui,sans-serif'
+  mono: '"JetBrains Mono",ui-monospace,monospace'
+  brand: '"Sora",system-ui,sans-serif'
+shape:
+  card: 14px
+  chip: 999px
+  pill: 999px
+favicon:
+  bg: '#0a0b12'
+  ink: '#ff6a36'
+dark:
+  ink: '#08090f'
+  ink2: '#0f111a'
+  ink3: '#151826'
+  rule: '#232739'
+  paper: '#f1f2f8'
+  soft: '#b9bdd2'
+  mute: '#8b90a8'
+  hot: '#ff6a36'
+  warm: '#ffcf4d'
+  cool: '#4f9dff'
+  violet: '#b48cff'
+  green: '#5fe0b0'
+  glow1: rgba(255,106,54,.08)
+  glow2: rgba(79,157,255,.07)
+  x_cold: '#3d7dff'
+  x_hot: '#ff4d2e'
+  x_white: '#fff3c4'
+  strong: '#ffffff'
+  orig: '#8b90a8'
+  num_stroke: '#8b90a8'
+  num_fill: '#8b90a8'
+  on_accent: '#08090f'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#f6f7fb'
+  ink2: '#ffffff'
+  ink3: '#eef0f7'
+  rule: '#d9dceb'
+  paper: '#0d0f1a'
+  soft: '#383c52'
+  mute: '#585d75'
+  hot: '#c2410c'
+  warm: '#8a5a00'
+  cool: '#1d5fd1'
+  violet: '#6b3fd0'
+  green: '#0f766e'
+  glow1: rgba(194,65,12,.06)
+  glow2: rgba(29,95,209,.05)
+  x_cold: '#2457c5'
+  x_hot: '#d0300f'
+  x_white: '#b35a00'
+  strong: '#000000'
+  orig: '#585d75'
+  num_stroke: '#d9dceb'
+  num_fill: '#585d75'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

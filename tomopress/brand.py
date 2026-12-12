@@ -66,3 +66,32 @@ def accent_css(site: SiteConfig) -> str:
         f"@media (prefers-color-scheme: light){{:root:not([data-theme=\"dark\"]){{{light}}}}}"
         f":root[data-theme=\"light\"]{{{light}}}"
     )
+
+
+def owner_css(site: SiteConfig) -> str:
+    """Only what config/site.yml changes on top of the theme: `palette:`, `accent:` and `fonts:`.
+    Inlined in every page after theme.css (empty when site.yml changes nothing). The ?theme=
+    preview and the visitor picker switch it off, so a previewed theme shows its own colours."""
+    from . import themes
+
+    d = dict(site.palette.get("dark") or {})
+    lt = dict(site.palette.get("light") or {})
+    for k, v in site.owner_accent.items():
+        (lt if k.endswith("_light") else d)[k.removesuffix("_light")] = v
+    full_dark, _ = site.tokens
+    css = ""
+    if d or lt:
+        dark = themes._decl(d)
+        if "hot" in d or "warm" in d:   # source badges keep the dark accents in both modes
+            dark = ";".join(x for x in (dark, f"--badge-hot:{full_dark['hot']};--badge-warm:{full_dark['warm']}") if x)
+        if dark:
+            css += f":root{{{dark}}}"
+        if lt:
+            light = themes._decl(lt)
+            css += (f"@media (prefers-color-scheme: light){{:root:not([data-theme=\"dark\"]){{{light}}}}}"
+                    f":root[data-theme=\"light\"]{{{light}}}")
+    stacks = site.font_stacks
+    roles = [r for r in themes.FONT_ROLES if r in site.fonts]
+    if roles:
+        css += ":root{" + ";".join(f"{themes.FONT_ROLES[r]}:{stacks[r]}" for r in roles) + "}"
+    return css

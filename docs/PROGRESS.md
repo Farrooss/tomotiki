@@ -73,6 +73,14 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+### 2026-12-12 (themes)
+- Engine updated from tomopress-template: themes are data now (`static/themes/<name>.yml`), 20 of
+  them (classics, nine news-inspired, four originals, two moonshots: teletext and thermal). See
+  docs/THEMES.md (copied from the template).
+- All three sites set `theme: pulse` explicitly: tech, manutd and handhelds look the same as
+  before (sections keep their accents). Built locally from the committed data and checked.
+- tech has `theme_gallery: true`: https://tech.tomotiki.app/themes/ shows every theme, and
+  `?theme=<name>` previews one on the live site (only in that browser; links keep the preview).
 ### 2026-12-07 (late evening: sections live, header fix, cron problem)
 - **Sections live:** CLOUDFLARE_API_TOKEN (token "tomotiki-sections-deploy": Workers Scripts/Routes
   edit + DNS edit, no expiry) and CLOUDFLARE_ACCOUNT_ID added as repo secrets. First deploy 21:21 local:

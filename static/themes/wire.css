@@ -1,0 +1,21 @@
+/* wire: structural touches on top of the tokens in wire.yml */
+/* no ornament: hairline rules, flat cards, times before everything, an orange tick on the lead */
+body{background-image:none}
+.strip{background:var(--ink2)}
+.word.logo{font-weight:700;letter-spacing:-.02em}
+.logo .dot{border-radius:0;background:var(--x-flag)}
+.logo .dot:before{border-radius:0;border-color:var(--x-flag)}
+.mast{border-bottom:1px solid var(--rule);padding-bottom:18px}
+.tag{font-style:normal;font-family:var(--sans);font-size:15px}
+nav a{font-weight:500}
+nav a.on{background:none;color:var(--paper);box-shadow:inset 0 -3px 0 var(--x-flag)}
+.lead{background:none;border:0;border-bottom:1px solid var(--rule);padding:6px 0 26px;padding-inline-start:18px;border-radius:0}
+.lead:before{inset:6px auto 26px 0;width:4px;height:auto;background:var(--x-flag)}
+.lead h1{font-weight:700;letter-spacing:-.015em;line-height:1.12}
+.row h2{font-weight:600;letter-spacing:-.01em}
+.num{font:600 20px/1.3 var(--mono);-webkit-text-stroke:0;color:var(--mute)}
+.row:hover .num{color:var(--hot)}
+.meta,.kicker{font-weight:500}
+.label{color:var(--paper)}
+.card{background:none;border-width:1px 0 0;border-radius:0;padding:18px 0 0}
+@media (max-width:760px){ .lead{padding-inline-start:14px} }

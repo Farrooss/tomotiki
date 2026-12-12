@@ -1,0 +1,72 @@
+# tomopress theme: teletext. Format: docs/THEMES.md
+label: Teletext
+kind: moonshot
+description: 'A news page from 1985: black screen, seven bright colours, blocky type, coloured section bars and page numbers.'
+color_mode: dark
+fonts:
+- VT323
+- IBM Plex Mono:wght@400;600
+stacks:
+  headline: '"VT323","IBM Plex Mono",ui-monospace,monospace'
+  body: '"IBM Plex Mono",ui-monospace,monospace'
+  mono: '"VT323","IBM Plex Mono",ui-monospace,monospace'
+  brand: '"VT323",ui-monospace,monospace'
+shape:
+  card: '0'
+  chip: '0'
+  pill: '0'
+favicon:
+  bg: '#0000ff'
+  ink: '#ffff00'
+dark:
+  ink: '#000000'
+  ink2: '#000000'
+  ink3: '#000000'
+  rule: '#3a3aff'
+  paper: '#ffffff'
+  soft: '#00ffff'
+  mute: '#ffff00'
+  hot: '#ff3b3b'
+  warm: '#ffff00'
+  cool: '#00ffff'
+  violet: '#ff4dff'
+  green: '#00ff00'
+  strong: '#ffff00'
+  orig: '#00ff00'
+  num_stroke: '#00ff00'
+  num_fill: '#00ff00'
+  on_accent: '#000000'
+  strip: '#0000ff'
+  tint: rgba(0,0,255,.12)
+  tint2: rgba(0,0,255,.2)
+  scan: '#ffffff'
+  x_band: '#0000ff'
+  x_band_ink: '#ffff00'
+  glow1: transparent
+  glow2: transparent
+light:
+  ink: '#fbfbf2'
+  ink2: '#fbfbf2'
+  ink3: '#fbfbf2'
+  rule: '#2020c0'
+  paper: '#000000'
+  soft: '#00006e'
+  mute: '#5c0070'
+  hot: '#c00000'
+  warm: '#0000c0'
+  cool: '#006b6b'
+  violet: '#9a009a'
+  green: '#006b00'
+  strong: '#c00000'
+  orig: '#006b00'
+  num_stroke: '#006b00'
+  num_fill: '#006b00'
+  on_accent: '#ffffff'
+  strip: '#0000c0'
+  tint: rgba(0,0,192,.05)
+  tint2: rgba(0,0,192,.09)
+  scan: '#ffffff'
+  x_band: '#0000c0'
+  x_band_ink: '#ffff00'
+  glow1: transparent
+  glow2: transparent

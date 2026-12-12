@@ -1,0 +1,19 @@
+/* salmon: structural touches on top of the tokens in salmon.yml */
+/* thin claret rules, italic display serif, figures set in columns */
+body{background-image:none}
+.mast{border-bottom:2px solid var(--paper)}
+.word.logo{font-weight:800;letter-spacing:-.01em}
+.logo .dot{background:var(--hot)}
+.tag{font-style:italic}
+nav a{font-weight:500}
+nav a.on{background:var(--hot);color:#fff}
+.lead{background:var(--ink3);border:0;border-top:1px solid var(--paper)}
+.lead:before{display:none}
+.lead h1{font-weight:700;letter-spacing:-.005em;line-height:1.1}
+.row h2{font-weight:600}
+.num{font:700 36px/1 var(--serif);-webkit-text-stroke:0;color:var(--warm);font-variant-numeric:lining-nums tabular-nums}
+.kicker{color:var(--warm);text-transform:uppercase;letter-spacing:.08em}
+.heat .n,.big,.stats b{font-variant-numeric:lining-nums tabular-nums}
+.label{color:var(--hot);font-weight:600}
+.label:after{background:var(--hot);opacity:.4}
+.card{background:var(--ink2);border-color:var(--rule)}

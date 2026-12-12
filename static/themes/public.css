@@ -1,0 +1,22 @@
+/* public: structural touches on top of the tokens in public.yml */
+/* a black top bar with a red LIVE flag, white block masthead, tabs underlined in red */
+.strip{background:var(--x-bar);border-bottom:0;color:#d0d0d0}
+.strip .live{background:var(--x-flag);-webkit-text-fill-color:#fff;color:#fff;animation:none;padding:5px 7px}
+.strip .ticker b,.strip .ticker a:hover{color:#fff}
+.strip .ticker{color:#d0d0d0}
+.word.logo{font-weight:800;letter-spacing:-.02em}
+.logo .dot{border-radius:0;background:var(--hot)}
+.logo .dot:before{border-radius:0}
+.mast{border-bottom:1px solid var(--rule)}
+.tag{font-style:normal;font-family:var(--sans);font-size:15px}
+nav{gap:0;border-bottom:1px solid var(--rule)}
+nav a{font-weight:600;padding:12px 14px}
+nav a.on{background:none;color:var(--paper);box-shadow:inset 0 -4px 0 var(--hot)}
+nav a:not(.on):hover{border-color:transparent;box-shadow:inset 0 -4px 0 var(--rule)}
+.lead{background:var(--ink2);border:0}
+.lead:before{height:4px;background:var(--hot)}
+.lead h1{font-weight:800;letter-spacing:-.015em}
+.row h2{font-weight:700;letter-spacing:-.01em}
+.num{font-weight:800}
+.label{font-family:var(--sans);font-weight:800;font-size:13px;letter-spacing:0;text-transform:none;color:var(--paper)}
+.label:before{content:"";width:4px;height:16px;background:var(--hot);flex:none}

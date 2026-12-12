@@ -170,6 +170,13 @@ DEFAULT_LABELS: dict[str, str] = {
     "archive_more": "Earlier days",
     "date_long": "{day} {month} {year}",
     "months": "January, February, March, April, May, June, July, August, September, October, November, December",
+    "look": "Look",
+    "look_aria": "Look of this site",
+    "themes_title": "Themes",
+    "themes_intro": "Every look this site can wear, each with a dark and a light mode. Preview one on the front page with today’s stories; visitors keep seeing the site’s own theme.",
+    "themes_preview": "Preview",
+    "themes_current": "In use",
+    "themes_contrast": "Text contrast {ratio}:1",
     # theme-builder: add new labels above this line
 }
 
@@ -230,8 +237,13 @@ class SiteConfig(BaseModel):
     base_url: str = ""                         # e.g. https://example.com/ ; default from GITHUB_REPOSITORY
     pace: Literal["fast", "normal", "slow"] = "normal"
     update_every_hours: float | None = None    # default: the pace's interval
-    theme: str = themes.DEFAULT_THEME          # look of the site: see tomopress/themes.py
+    theme: str = themes.DEFAULT_THEME          # look of the site: docs/THEMES.md
     accent: Accent = Field(default_factory=Accent)   # overrides the theme's accent colours
+    palette: dict[str, dict[str, str]] = Field(default_factory=dict)  # any theme colour, per mode
+    fonts: dict[str, str] = Field(default_factory=dict)   # headline/body/mono/brand: Google Fonts family
+    color_mode: Literal["auto", "light", "dark", "theme"] = "theme"   # first visit; theme = the theme's own
+    theme_gallery: bool = False                # build /themes/: every theme, with a live preview link
+    theme_picker: bool | list[str] = False     # let visitors pick a look (true = all themes)
     entities: str = "people, organisations, places and numbers"   # what headlines should name
     embedding_model: str = "auto"              # auto = English model for en, multilingual otherwise
     threshold: float | Literal["auto"] = "auto"  # same-event similarity; auto = per model + subject narrowness
@@ -259,6 +271,39 @@ class SiteConfig(BaseModel):
         v = v.strip().lower()
         if v not in themes.THEMES:
             raise ValueError(f"unknown theme {v!r}; choose one of: {', '.join(themes.THEMES)}")
+        return v
+
+    @field_validator("palette")
+    @classmethod
+    def _palette(cls, v: dict) -> dict:
+        unknown = sorted(set(v) - {"dark", "light"})
+        if unknown:
+            raise ValueError(f"palette takes dark: and light:, not {unknown}")
+        try:
+            return themes.check_modes(v, "palette.", required=False)
+        except themes.ThemeError as e:
+            raise ValueError(str(e)) from None
+
+    @field_validator("fonts")
+    @classmethod
+    def _fonts(cls, v: dict) -> dict:
+        unknown = sorted(set(v) - set(themes.FONT_ROLES))
+        if unknown:
+            raise ValueError(f"fonts takes {', '.join(themes.FONT_ROLES)}, not {unknown}")
+        try:
+            return {k: themes.check_family(f) for k, f in v.items()}
+        except themes.ThemeError as e:
+            raise ValueError(str(e)) from None
+
+    @field_validator("theme_picker")
+    @classmethod
+    def _picker(cls, v):
+        if isinstance(v, list):
+            names = [str(n).strip().lower() for n in v]
+            unknown = [n for n in names if n not in themes.THEMES]
+            if unknown:
+                raise ValueError(f"unknown theme(s) {unknown}; choose from: {', '.join(themes.THEMES)}")
+            return names
         return v
 
     @field_validator("timezone")
@@ -352,6 +397,43 @@ class SiteConfig(BaseModel):
     @property
     def theme_info(self) -> themes.Theme:
         return themes.get(self.theme)
+
+    @property
+    def picker_themes(self) -> list[str]:
+        """Themes a visitor may pick (the site's own first); [] = no picker."""
+        if not self.theme_picker:
+            return []
+        names = list(themes.THEMES) if self.theme_picker is True else list(self.theme_picker)
+        return [self.theme] + [n for n in names if n != self.theme]
+
+    @property
+    def default_mode(self) -> str:
+        """auto, light or dark: what a first-time visitor sees."""
+        return self.theme_info.color_mode if self.color_mode == "theme" else self.color_mode
+
+    @property
+    def owner_accent(self) -> dict[str, str]:
+        """Only the accent colours written in site.yml."""
+        return {k: getattr(self.accent, k) for k in self.accent.model_fields_set}
+
+    @property
+    def font_stacks(self) -> dict[str, str]:
+        """Font stacks with site.yml `fonts:` on top of the theme's."""
+        out = dict(self.theme_info.stacks)
+        for role, fam in self.fonts.items():
+            name = fam.split(":")[0].strip()
+            out[role] = f'"{name}",' + out.get(role, "system-ui,sans-serif")
+        return out
+
+    @property
+    def font_families(self) -> tuple[str, ...]:
+        """Google Fonts to load: the theme's families, then any named in site.yml `fonts:`."""
+        return tuple(dict.fromkeys([*self.theme_info.fonts, *self.fonts.values()]))
+
+    @property
+    def tokens(self) -> tuple[dict[str, str], dict[str, str]]:
+        """Dark and light colour tokens in use (theme + palette + accent)."""
+        return themes.merged(self.theme_info, self.palette, self.owner_accent)
 
     @property
     def colours(self) -> Accent:

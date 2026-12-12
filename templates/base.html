@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.language }}" dir="{{ dir }}">
+<html lang="{{ site.language }}" dir="{{ dir }}"{% if default_mode != "auto" %} data-theme="{{ default_mode }}"{% endif %}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -13,11 +13,12 @@
 {% endif %}
 {% if noindex %}<meta name="robots" content="noindex">
 {% endif %}
-<meta name="theme-color" content="{{ theme.ink_dark }}" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="{{ theme.ink_light }}" media="(prefers-color-scheme: light)">
-<script>/* apply a saved theme before first paint (no flash); default = follow the system */
-try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;
- var d=localStorage.getItem("density");if(d==="compact"||d==="big")document.documentElement.dataset.density=d}catch(e){}</script>
+{% set inks = site.tokens %}
+<meta name="theme-color" content="{{ inks[0].ink }}" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="{{ inks[1].ink }}" media="(prefers-color-scheme: light)">
+<script>/* apply a saved colour mode and density before first paint (no flash) */
+try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light"||t==="dark")r.dataset.theme=t;else if(t==="auto")delete r.dataset.theme;
+ var d=localStorage.getItem("density");if(d==="compact"||d==="big")r.dataset.density=d}catch(e){}</script>
 <meta name="color-scheme" content="dark light">
 {% if not noindex %}<link rel="canonical" href="{{ base_url }}{{ page }}">
 {% endif %}
@@ -37,13 +38,24 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
 {% for block in jsonld | default([]) %}<script type="application/ld+json">{{ block | tojson }}</script>
 {% endfor %}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="{{ theme.fonts_url }}" rel="stylesheet">
+{% if fonts_url %}<link id="tp-fonts" href="{{ fonts_url }}" rel="stylesheet">
+{% endif %}
 <link rel="stylesheet" href="{{ root }}style.css?v={{ asset_v['style.css'] }}">
-{% if theme_css %}<link rel="stylesheet" href="{{ root }}theme.css?v={{ asset_v['theme.css'] }}">
+{% if theme_css %}<link id="tp-theme" rel="stylesheet" href="{{ root }}theme.css?v={{ asset_v['theme.css'] }}">
 {% endif %}
-{% if custom_css %}<link rel="stylesheet" href="{{ root }}custom.css?v={{ asset_v['custom.css'] }}">
+{% if owner_css %}<style id="tp-owner">{{ owner_css | safe }}</style>
 {% endif %}
-<style>{{ accent_css | safe }}</style>
+{% if custom_css %}<link id="tp-custom" rel="stylesheet" href="{{ root }}custom.css?v={{ asset_v['custom.css'] }}">
+{% endif %}
+<script>/* ?theme=<name> previews any built-in theme on this page (nothing is saved); with
+   theme_picker on, a visitor's saved choice is applied here, before first paint */
+(function(){try{var N={{ theme_names | tojson }},P={{ picker | map(attribute='name') | list | tojson }},cur={{ site.theme | tojson }};
+ var q=new URLSearchParams(location.search).get("theme"),s=P.length?localStorage.getItem("look"):null,n=null;
+ if(q&&N.indexOf(q)>-1)n=q;else if(s&&P.indexOf(s)>-1)n=s;
+ if(!n||n===cur)return;var h=document.head,l=document.getElementById("tp-theme"),o=document.getElementById("tp-owner");
+ if(!l){l=document.createElement("link");l.rel="stylesheet";l.id="tp-theme";h.insertBefore(l,document.getElementById("tp-custom"))}
+ l.href={{ root | tojson }}+"themes/"+n+".css?v={{ asset_v['themes'] }}";if(o)o.disabled=true;
+ var r=document.documentElement;r.dataset.look=n;if(q){r.dataset.preview=n;r.style.setProperty("--preview-label",JSON.stringify({{ L.themes_preview | tojson }}+": "+n))}}catch(e){}})();</script>
 </head>
 <body>
 <a class="skip" href="#content">{{ L.skip }}</a>
@@ -84,6 +96,7 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
     <a href="{{ root }}{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
     {% endfor %}
     <span class="sp"></span><a href="{{ root }}feed.xml">{{ L.rss }}</a>
+    {% if picker %}<label class="look"><span class="sr">{{ L.look_aria }}</span><select aria-label="{{ L.look_aria }}" hidden>{% for p in picker %}<option value="{{ p.name }}">{{ p.label }}</option>{% endfor %}</select></label>{% endif %}
     <div class="density" role="group" aria-label="{{ L.density_aria }}" hidden><button type="button" data-step="-1" aria-label="{{ L.density_smaller }}">&minus;</button><span class="dl" aria-live="polite">{{ L.density_comfortable }}</span><button type="button" data-step="1" aria-label="{{ L.density_bigger }}">+</button></div>
     <button class="theme" type="button" data-mode="auto" aria-label="{{ L.theme_aria.format(mode=L.theme_auto_long) }}" hidden><span class="ti" aria-hidden="true"></span><span class="tl">{{ L.theme_auto }}</span></button>
   </nav>
@@ -109,9 +122,39 @@ try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.docu
   b.addEventListener('click', function(){
     var m = order[(order.indexOf(current()) + 1) % order.length];
     if (m === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = m;
-    try { if (m === 'auto') localStorage.removeItem('theme'); else localStorage.setItem('theme', m); } catch (e) {}
-    show(m);
+    try { localStorage.setItem('theme', m); } catch (e) {}
+    show(m); paintBar();
   });
+  /* the browser bar follows the mode in use, also when it differs from the system setting */
+  var inks = {dark: {{ inks[0].ink | tojson }}, light: {{ inks[1].ink | tojson }}};
+  function paintBar(){ if (document.documentElement.dataset.look) return;
+    var m = current(); if (m === 'auto') return;
+    var metas = document.querySelectorAll('meta[name="theme-color"]');
+    for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', inks[m]); }
+  paintBar();
+})();
+</script>
+<script>
+(function(){ /* visitor picker (site.yml theme_picker): remembered per browser */
+  var sel = document.querySelector('.look select'); if (!sel) return;
+  var root = {{ root | tojson }}, cur = {{ site.theme | tojson }}, v = '?v={{ asset_v['themes'] }}';
+  sel.value = document.documentElement.dataset.look || cur; sel.hidden = false;
+  sel.addEventListener('change', function(){
+    var n = sel.value, l = document.getElementById('tp-theme'), o = document.getElementById('tp-owner');
+    if (!l) { l = document.createElement('link'); l.rel = 'stylesheet'; l.id = 'tp-theme';
+      document.head.insertBefore(l, document.getElementById('tp-custom')); }
+    if (n === cur) { {% if theme_css %}l.href = root + 'theme.css?v={{ asset_v['theme.css'] }}';{% else %}l.remove();{% endif %}
+      if (o) o.disabled = false; delete document.documentElement.dataset.look; }
+    else { l.href = root + 'themes/' + n + '.css' + v; if (o) o.disabled = true; document.documentElement.dataset.look = n; }
+    try { if (n === cur) localStorage.removeItem('look'); else localStorage.setItem('look', n); } catch (e) {}
+  });
+})();
+(function(){ /* while previewing a theme, links inside the site keep the preview */
+  var n = document.documentElement.dataset.preview; if (!n) return;
+  var links = document.querySelectorAll('a[href]');
+  for (var i = 0; i < links.length; i++) { var u = new URL(links[i].href, location.href);
+    if (u.origin !== location.origin || /\.(xml|svg|css)$/.test(u.pathname)) continue;
+    u.searchParams.set('theme', n); links[i].href = u.href; }
 })();
 </script>
 <script>

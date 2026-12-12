@@ -1,0 +1,68 @@
+# tomopress theme: dune. Format: docs/THEMES.md
+label: Dune
+kind: original
+description: 'Desert at golden hour: ochre and terracotta, a sculpted serif, sand-coloured light mode.'
+fonts:
+- Spectral:ital,wght@0,500;0,600;0,700;0,800;1,500
+- Outfit:wght@400;500;600
+- DM Mono:wght@400;500
+stacks:
+  headline: '"Spectral",Georgia,serif'
+  body: '"Outfit",system-ui,sans-serif'
+  mono: '"DM Mono",ui-monospace,monospace'
+  brand: '"Spectral",Georgia,serif'
+shape:
+  card: 14px
+  chip: 999px
+  pill: 999px
+favicon:
+  bg: '#2a1b12'
+  ink: '#f0b552'
+dark:
+  ink: '#1a120d'
+  ink2: '#231912'
+  ink3: '#2c2017'
+  rule: '#3f2f22'
+  paper: '#f5e9d6'
+  soft: '#d3c0a6'
+  mute: '#a38f78'
+  hot: '#ee7f46'
+  warm: '#f0b552'
+  cool: '#86c2b4'
+  violet: '#d0a8d8'
+  green: '#b8cf7a'
+  glow1: color-mix(in srgb,var(--badge-warm) 9%,transparent)
+  glow2: rgba(238,127,70,.05)
+  strong: '#ffffff'
+  orig: '#a38f78'
+  num_stroke: '#a38f78'
+  num_fill: '#a38f78'
+  on_accent: '#1a120d'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#f6ecdc'
+  ink2: '#fcf6ec'
+  ink3: '#efe0c8'
+  rule: '#e0ceb0'
+  paper: '#2b1d14'
+  soft: '#53412f'
+  mute: '#6e5a46'
+  hot: '#a5441b'
+  warm: '#875600'
+  cool: '#25655a'
+  violet: '#7a4680'
+  green: '#52641a'
+  glow1: color-mix(in srgb,var(--hot2) 8%,transparent)
+  strong: '#000000'
+  orig: '#6e5a46'
+  num_stroke: '#e0ceb0'
+  num_fill: '#6e5a46'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

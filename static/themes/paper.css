@@ -1,31 +1,4 @@
-/* tomopress theme "paper": a printed broadsheet. Cream paper, ink-black serif type, deep red.
-   Loaded after style.css; only overrides. Accent colours come from site.yml / tomopress/themes.py. */
-:root{
-  --ink:#1a1815; --ink2:#211e1a; --ink3:#27231e; --rule:#3a342b;
-  --paper:#ece5d6; --soft:#bdb4a2; --mute:#8f8776;
-  --cool:#7fb7a8; --violet:#b7a3d9; --green:#9cc38a;
-  --strong:#fff; --orig:#938b7b; --num-stroke:#4d473d; --num-fill:#615a4e;
-  --tint:rgba(255,255,255,.035); --tint2:rgba(255,255,255,.06); --strip:rgba(0,0,0,.2);
-  --glow1:transparent; --glow2:transparent;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif; --sans:"Source Sans 3",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --brand:"Newsreader",Georgia,serif;
-}
-@media (prefers-color-scheme: light){
-  :root:not([data-theme="dark"]){
-    --ink:#f4efe4; --ink2:#fbf8f1; --ink3:#f0e9da; --rule:#d8cfbd;
-    --paper:#1b1a17; --soft:#46413a; --mute:#6c655a;
-    --cool:#2f6f62; --violet:#5b4a8a; --green:#3f6f2e;
-    --strong:#000; --orig:#6f685d; --num-stroke:#bfb5a2; --num-fill:#a69c88;
-    --tint:rgba(0,0,0,.025); --tint2:rgba(0,0,0,.045); --strip:rgba(255,255,255,.5);
-  }
-}
-:root[data-theme="light"]{
-  --ink:#f4efe4; --ink2:#fbf8f1; --ink3:#f0e9da; --rule:#d8cfbd;
-  --paper:#1b1a17; --soft:#46413a; --mute:#6c655a;
-  --cool:#2f6f62; --violet:#5b4a8a; --green:#3f6f2e;
-  --strong:#000; --orig:#6f685d; --num-stroke:#bfb5a2; --num-fill:#a69c88;
-  --tint:rgba(0,0,0,.025); --tint2:rgba(0,0,0,.045); --strip:rgba(255,255,255,.5);
-}
+/* paper: structural touches on top of the tokens in paper.yml */
 body{font-size:16px}
 /* print look: flat cards, thin rules, small radii */
 .lead{background:var(--ink2);border-radius:4px;border-color:var(--rule)}

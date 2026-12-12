@@ -102,7 +102,7 @@ def test_lead_and_rows(site):
 
 def test_rewritten_tag_only_for_rewritten(site):
     html = (site / "latest" / "index.html").read_text()
-    rows = re.findall(r'<article class="row">(.*?)</article>', html, re.S)
+    rows = re.findall(r'<article class="row" style="--heat:[0-9.]+">(.*?)</article>', html, re.S)
     stories = {s.headline: s for s in load_fixture_stories()}
     assert len(rows) == len(stories)
     seen_rw = seen_plain = 0

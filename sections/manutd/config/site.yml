@@ -17,6 +17,8 @@ threshold: 0.78
 rewrite: true
 credit: false
 # United red; the logo's "t" and the hottest stories take this colour.
+# tomotiki's own look (pulse) with this section's colours; all themes: docs/THEMES.md
+theme: pulse
 accent:
   hot: "#e0262f"
   warm: "#f2b705"

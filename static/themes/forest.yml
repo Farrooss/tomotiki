@@ -1,0 +1,68 @@
+# tomopress theme: forest. Format: docs/THEMES.md
+label: Forest
+kind: original
+description: 'Evergreen, moss and rust: a woodland dark mode, slab headlines, field-notebook paper in light.'
+fonts:
+- Zilla Slab:ital,wght@0,500;0,600;0,700;1,500
+- Karla:wght@400;500;600;700
+- Space Mono:wght@400;700
+stacks:
+  headline: '"Zilla Slab",Rockwell,Georgia,serif'
+  body: '"Karla",system-ui,sans-serif'
+  mono: '"Space Mono",ui-monospace,monospace'
+  brand: '"Zilla Slab",Rockwell,Georgia,serif'
+shape:
+  card: 10px
+  chip: 4px
+  pill: 999px
+favicon:
+  bg: '#16261b'
+  ink: '#e8b65a'
+dark:
+  ink: '#0e1611'
+  ink2: '#142019'
+  ink3: '#1a2a20'
+  rule: '#2a3d2f'
+  paper: '#e8ede1'
+  soft: '#b9c4ae'
+  mute: '#8c9a82'
+  hot: '#e8834a'
+  warm: '#d9c25a'
+  cool: '#7cc9a8'
+  violet: '#c2a8e0'
+  green: '#a6d86f'
+  glow1: rgba(166,216,111,.05)
+  glow2: rgba(232,131,74,.04)
+  strong: '#ffffff'
+  orig: '#8c9a82'
+  num_stroke: '#8c9a82'
+  num_fill: '#8c9a82'
+  on_accent: '#0e1611'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#f2f0e4'
+  ink2: '#faf8ee'
+  ink3: '#e9e5d2'
+  rule: '#d6d0b8'
+  paper: '#1b2a1e'
+  soft: '#3f4b3d'
+  mute: '#5d6858'
+  hot: '#a3441a'
+  warm: '#6c6500'
+  cool: '#1f6b52'
+  violet: '#6a4a8c'
+  green: '#3d6b12'
+  strong: '#000000'
+  orig: '#5d6858'
+  num_stroke: '#d6d0b8'
+  num_fill: '#5d6858'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

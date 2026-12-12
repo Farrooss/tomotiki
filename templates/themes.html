@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{# /themes/: every built-in theme, with a dark and a light swatch and a live preview link.
+   Built only when site.yml has theme_gallery: true; never indexed (noindex). #}
+{% block main %}
+{% for href in gallery_fonts %}<link rel="stylesheet" href="{{ href }}">
+{% endfor %}
+<style>{% for c in cards %}{{ c.swatch_css }}{% endfor %}</style>
+<section class="tg" aria-labelledby="tg-title">
+  <h1 class="label" id="tg-title">{{ L.themes_title }}</h1>
+  <p class="arch-intro">{{ L.themes_intro }}</p>
+  {% for kind, blurb in kinds.items() %}
+  {% set group = cards | selectattr('t.kind', 'equalto', kind) | list %}
+  {% if group %}
+  <h2 class="label gap tg-kind">{{ blurb }}</h2>
+  <ul class="tg-grid">
+    {% for c in group %}
+    {% set t = c.t %}
+    <li class="tg-card{% if c.current %} on{% endif %}">
+      <div class="tg-pair" aria-hidden="true">
+        {% for lt in (false, true) %}
+        <div class="tg-sw sw-{{ t.name }}{% if lt %} lt{% endif %}">
+          <div class="tg-strip"><span>{{ L.live }}</span></div>
+          <div class="tg-mock">
+            <div class="tg-kick"><i class="tg-chip a"></i><i class="tg-chip b"></i><i class="tg-chip c"></i></div>
+            <b class="tg-h">{{ sample.headline if sample else site.name }}</b>
+            <span class="tg-p"></span><span class="tg-p s"></span>
+            <div class="tg-dots"><i class="f"></i><i class="f"></i><i class="w"></i><i></i></div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="tg-txt">
+        <h3>{{ t.label }}{% if c.current %} <span class="tg-on">{{ L.themes_current }}</span>{% endif %}</h3>
+        <p>{{ t.description }}</p>
+        <p class="tg-meta"><code>theme: {{ t.name }}</code> · {{ L.themes_contrast.format(ratio='%.1f' % c.weakest) }}</p>
+        <a class="tg-go" href="{{ root }}?theme={{ t.name }}">{{ L.themes_preview }}<span class="sr"> {{ t.label }}</span></a>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% endfor %}
+</section>
+{% endblock %}

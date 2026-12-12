@@ -1,0 +1,21 @@
+/* clarity: structural touches on top of the tokens in clarity.yml */
+/* bigger text, a wider line gap, no animation, no glows, links you can always find */
+body{font-size:16.5px;line-height:1.65;background-image:none}
+.live{animation:none;background:none;-webkit-text-fill-color:var(--hot)}
+.logo .dot:before{animation:none;display:none}
+.word.logo{font-weight:700;letter-spacing:-.01em}
+.tag{font-style:normal;font-family:var(--sans)}
+.lead h1{font-weight:700;letter-spacing:0;line-height:1.18}
+.row h2{font-weight:700;letter-spacing:0;line-height:1.28}
+.row p,.lead p{max-width:66ch}
+.lead p{font-size:18px}
+.num{font-weight:700;-webkit-text-stroke:0;color:var(--num-fill)}
+.chip,.meta,.kicker,.label,.ev .t,.axis,.big small,.heat .l,footer{letter-spacing:.02em}
+.label{font-size:13px;color:var(--paper)}
+.meta,.ev .t,.heat .l,footer{font-size:13px}
+.row h2 a,.lead h1 a{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--paper) 25%,transparent);text-underline-offset:5px;text-decoration-thickness:1px}
+.row h2 a:hover,.lead h1 a:hover,.row h2 a:focus-visible{text-decoration-color:var(--hot);text-decoration-thickness:3px}
+a:focus-visible,:where(button,select,input,summary,[tabindex]):focus-visible{outline-width:3px;outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+nav a{border:1px solid var(--rule)}
+nav a.on{background:var(--paper);color:var(--ink)}
+.ticker .track{animation-duration:calc(var(--dur,56s) * 1.6)}

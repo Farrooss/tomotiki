@@ -1,0 +1,71 @@
+# tomopress theme: salmon. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Salmon
+kind: news
+inspired_by: the pink financial papers
+description: Financial-paper salmon with claret and teal, elegant display serif, figures in tidy columns.
+color_mode: light
+fonts:
+- Playfair Display:ital,wght@0,600;0,700;0,800;1,600
+- Work Sans:wght@400;500;600
+- IBM Plex Mono:wght@400;600
+stacks:
+  headline: '"Playfair Display",Georgia,serif'
+  body: '"Work Sans",system-ui,sans-serif'
+  mono: '"IBM Plex Mono",ui-monospace,monospace'
+  brand: '"Playfair Display",Georgia,serif'
+shape:
+  card: 2px
+  chip: 2px
+  pill: 2px
+favicon:
+  bg: '#fff1e5'
+  ink: '#990f3d'
+dark:
+  ink: '#1f1a17'
+  ink2: '#29221e'
+  ink3: '#322a25'
+  rule: '#463b34'
+  paper: '#fff1e5'
+  soft: '#dbc7b6'
+  mute: '#a8958a'
+  hot: '#f2668f'
+  warm: '#4fc1c9'
+  cool: '#7fb3ff'
+  violet: '#c8a6e8'
+  green: '#9bd38a'
+  strong: '#ffffff'
+  orig: '#a8958a'
+  num_stroke: '#a8958a'
+  num_fill: '#a8958a'
+  on_accent: '#1f1a17'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#fff1e5'
+  ink2: '#fff8f1'
+  ink3: '#f9e5d4'
+  rule: '#e6cfbb'
+  paper: '#33302e'
+  soft: '#4d4845'
+  mute: '#66605c'
+  hot: '#990f3d'
+  warm: '#0d7680'
+  cool: '#0f5499'
+  violet: '#6b3e8c'
+  green: '#3a6e2b'
+  strong: '#000000'
+  orig: '#66605c'
+  num_stroke: '#e6cfbb'
+  num_fill: '#66605c'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

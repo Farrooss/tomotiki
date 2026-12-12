@@ -1,33 +1,4 @@
-/* tomopress theme "terminal": a calm green-on-black terminal. Monospace everywhere, square corners.
-   Loaded after style.css; only overrides. Accent colours come from site.yml / tomopress/themes.py. */
-:root{
-  --ink:#0a0f0b; --ink2:#0e1510; --ink3:#121b14; --rule:#1f3324;
-  --paper:#d6f5d6; --soft:#9fc79f; --mute:#6f936f;
-  --cool:#5eead4; --violet:#c4b5fd; --green:#a3e635;
-  --on-accent:#0a0f0b; --strong:#f0fff0; --orig:#789c78; --num-stroke:#2c4a32; --num-fill:#3f6346;
-  --tint:rgba(120,255,150,.035); --tint2:rgba(120,255,150,.06); --strip:rgba(0,0,0,.35);
-  --glow1:color-mix(in srgb,var(--badge-hot) 6%,transparent); --glow2:transparent;
-  --serif:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --sans:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --brand:"JetBrains Mono",ui-monospace,monospace;
-}
-@media (prefers-color-scheme: light){
-  :root:not([data-theme="dark"]){
-    --ink:#f3f6ef; --ink2:#fbfdf8; --ink3:#eef3e8; --rule:#cfdccb;
-    --paper:#102010; --soft:#2f4a2f; --mute:#557055;
-    --cool:#0f766e; --violet:#6d28d9; --green:#4d7c0f;
-    --strong:#000; --orig:#557055; --num-stroke:#b7c9b2; --num-fill:#93a98d;
-    --tint:rgba(0,40,0,.03); --tint2:rgba(0,40,0,.05); --strip:rgba(255,255,255,.6);
-  }
-}
-:root[data-theme="light"]{
-  --ink:#f3f6ef; --ink2:#fbfdf8; --ink3:#eef3e8; --rule:#cfdccb;
-  --paper:#102010; --soft:#2f4a2f; --mute:#557055;
-  --cool:#0f766e; --violet:#6d28d9; --green:#4d7c0f;
-  --strong:#000; --orig:#557055; --num-stroke:#b7c9b2; --num-fill:#93a98d;
-  --tint:rgba(0,40,0,.03); --tint2:rgba(0,40,0,.05); --strip:rgba(255,255,255,.6);
-}
+/* terminal: structural touches on top of the tokens in terminal.yml */
 body{font-size:14px;line-height:1.6}
 /* monospace is wide: smaller headlines, no italics, square corners */
 .lead h1{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.02em}

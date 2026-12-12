@@ -1,0 +1,10 @@
+/* dune: structural touches on top of the tokens in dune.yml */
+.word.logo{font-weight:800;letter-spacing:-.015em}
+.tag{font-family:var(--serif);font-style:italic}
+.lead{background:linear-gradient(165deg,var(--ink3),var(--ink2) 70%)}
+.lead:before{height:3px;background:linear-gradient(90deg,var(--hot2),var(--hot))}
+.lead h1{font-weight:700;letter-spacing:-.01em}
+.row h2{font-weight:600}
+.num{font-weight:800}
+.chip{padding:4px 9px}
+nav a.on{background:var(--hot2);color:var(--ink)}

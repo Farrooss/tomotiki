@@ -1,0 +1,27 @@
+/* record: structural touches on top of the tokens in record.yml */
+/* a centred masthead between double rules, flat columns, small caps section labels */
+body{background-image:none}
+.mast{grid-template-columns:1fr;justify-items:center;text-align:center;gap:12px;padding:26px 0 16px;border-bottom:1px solid var(--paper);
+  box-shadow:0 3px 0 var(--ink),0 4px 0 var(--paper)}
+.brand{justify-content:center}
+.word.logo{font-weight:900;letter-spacing:-.01em;font-size:56px}
+.tag{max-width:none;font-size:15px}
+.stats{justify-content:center;text-align:center}
+nav{justify-content:center;border-bottom:1px solid var(--rule);padding-bottom:10px}
+nav .sp{display:none}
+nav a{font-weight:600;border-radius:var(--r-pill)}
+nav a.on{background:none;color:var(--paper);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.strip{background:var(--ink)}
+.lead{background:none;border:0;border-bottom:1px solid var(--rule);padding:4px 0 28px;border-radius:0}
+.lead:before{display:none}
+.lead h1{font-weight:700;letter-spacing:-.01em;line-height:1.12}
+.lead h1 a:hover,.row h2 a:hover{text-decoration-color:var(--paper);text-decoration-thickness:1px}
+.row h2{font-weight:700;letter-spacing:0}
+.num{font:400 30px/1 var(--serif);color:var(--mute);-webkit-text-stroke:0}
+.row:hover .num{color:var(--paper)}
+.kicker{font-family:var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--paper)}
+.label{font:700 12px/1 var(--sans);letter-spacing:.14em;color:var(--paper)}
+.label:after{background:var(--paper);height:1px}
+.card{border-radius:0;border-width:1px 0 0;background:none;padding:18px 0 4px;border-color:var(--paper)}
+.big{font-weight:700}
+@media (max-width:760px){ .word.logo{font-size:40px} .mast{gap:8px} }

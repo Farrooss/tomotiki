@@ -1,0 +1,72 @@
+# tomopress theme: record. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Record
+kind: news
+inspired_by: the great newspapers of record
+description: 'Newspaper of record: black serif type on white, a centred masthead, quiet blue links.'
+color_mode: light
+fonts:
+- Libre Caslon Text:ital,wght@0,400;0,700;1,400
+- Libre Franklin:wght@400;500;600;700
+- IBM Plex Mono:wght@400;600
+- Playfair Display:wght@700;900
+stacks:
+  headline: '"Libre Caslon Text",Georgia,"Times New Roman",serif'
+  body: '"Libre Franklin",Helvetica,Arial,sans-serif'
+  mono: '"IBM Plex Mono",ui-monospace,monospace'
+  brand: '"Playfair Display",Georgia,serif'
+shape:
+  card: '0'
+  chip: 2px
+  pill: 2px
+favicon:
+  bg: '#ffffff'
+  ink: '#121212'
+dark:
+  ink: '#121212'
+  ink2: '#181818'
+  ink3: '#181818'
+  rule: '#333333'
+  paper: '#ececec'
+  soft: '#c2c2c2'
+  mute: '#999999'
+  hot: '#8ab8e6'
+  warm: '#e3b766'
+  cool: '#7cc7c0'
+  violet: '#bca9e8'
+  green: '#9ccf8c'
+  strong: '#ffffff'
+  orig: '#999999'
+  num_stroke: '#999999'
+  num_fill: '#999999'
+  on_accent: '#121212'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#ffffff'
+  ink2: '#ffffff'
+  ink3: '#ffffff'
+  rule: '#dfdfdf'
+  paper: '#121212'
+  soft: '#363636'
+  mute: '#5a5a5a'
+  hot: '#326891'
+  warm: '#8a5b00'
+  cool: '#1f6f68'
+  violet: '#5a4691'
+  green: '#33702a'
+  strong: '#000000'
+  orig: '#5a5a5a'
+  num_stroke: '#dfdfdf'
+  num_fill: '#5a5a5a'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

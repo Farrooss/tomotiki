@@ -16,7 +16,11 @@ at the root of a (sub)domain.
     config/favicon.svg, config/logo.html, config/custom.css
                    optional owner branding: replace the generated favicon and wordmark, and add a
                    stylesheet loaded after the theme (see docs/CONFIG.md "Your own logo")
-    theme.css      static/themes/<theme>.css when site.yml picks a theme other than pulse
+    theme.css      the site's theme, generated from static/themes/<theme>.yml (+ .css); none for
+                   pulse, whose tokens are style.css's own
+    themes/*.css   every built-in theme with its fonts, for the ?theme=<name> preview and the
+                   optional visitor picker (site.yml theme_picker)
+    themes/        a gallery of every theme with live preview links (site.yml theme_gallery: true)
     archive/index.html              every archived day, newest first          -> /archive/
     archive/YYYY-MM-DD/index.html   that day's top stories (tomopress/archive.py)
 
@@ -45,7 +49,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
 from . import archive as archive_mod
-from . import brand, config, store
+from . import brand, config, store, themes
 from . import edits as edits_mod
 from .models import Article, Story, utcnow
 from .topics import detect as detect_topics
@@ -77,7 +81,7 @@ BADGE_COLOURS = ["var(--badge-hot)", "#b9a8ff", "#6fd3c1", "var(--badge-warm)", 
 # Right-to-left scripts: the page gets dir="rtl" and the layout mirrors.
 RTL_LANGS = {"ar", "he", "iw", "fa", "ur", "ps", "sd", "ug", "yi", "dv", "ckb"}
 RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "sitemap", "robots",
-                  "404", "theme", "archive"}
+                  "404", "theme", "themes", "archive"}
 NEARBY_DAYS = 14        # days listed beside an archive day
 DESCRIPTION_MAX = 160   # search engines cut meta descriptions around here
 JSONLD_ITEMS = 10       # stories listed in each page's structured data
@@ -373,10 +377,33 @@ def owner_branding() -> dict[str, str]:
     return out
 
 
-def theme_css(site: config.SiteConfig) -> Path | None:
-    """static/themes/<theme>.css for themes other than the default, else None."""
-    path = STATIC / "themes" / f"{site.theme}.css"
-    return path if site.theme_info.extra_css and path.is_file() else None
+def theme_css(site: config.SiteConfig) -> str | None:
+    """The site theme's stylesheet (tokens for both modes + its structural CSS), or None for
+    pulse, which style.css already is."""
+    t = site.theme_info
+    return None if t.is_base and not t.extra_css.strip() else themes.render_css(t)
+
+
+def heat(story: Story, top: float) -> float:
+    """0..1: how hot a story is next to the hottest one, exposed to themes as --heat. Square
+    root, because the lead story usually scores far above the rest: plain ratios would leave
+    everything below it looking equally cold."""
+    if top <= 0:
+        return 0.0
+    return round(max(0.0, min(1.0, story.score / top)) ** 0.5, 2)
+
+
+def theme_cards(site: config.SiteConfig) -> list[dict]:
+    """Every theme for the gallery page, grouped by kind, with its contrast check."""
+    cards = []
+    for t in themes.THEMES.values():
+        cards.append({
+            "t": t, "current": t.name == site.theme,
+            "weakest": themes.weakest_text(t),
+            "ok": not themes.problems(t.dark, t.light),
+            "swatch_css": themes.swatch_css(t),
+        })
+    return cards
 
 
 def _feed(stories: list[Story], base_url: str, now: datetime, site: config.SiteConfig) -> bytes:
@@ -449,9 +476,13 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
     asset_v = {name: hashlib.sha1((STATIC / name).read_bytes()).hexdigest()[:8]
                for name in ("style.css",) if (STATIC / name).exists()}
     asset_v["favicon.svg"] = hashlib.sha1(favicon.encode()).hexdigest()[:8]
-    theme_file = theme_css(site)
-    if theme_file:
-        asset_v["theme.css"] = hashlib.sha1(theme_file.read_bytes()).hexdigest()[:8]
+    theme_text = theme_css(site)
+    if theme_text:
+        asset_v["theme.css"] = hashlib.sha1(theme_text.encode()).hexdigest()[:8]
+    preview_css = {name: themes.render_css(t, with_fonts_import=True) for name, t in themes.THEMES.items()}
+    asset_v["themes"] = hashlib.sha1("".join(preview_css.values()).encode()).hexdigest()[:8]
+    top_score = max((s.score for s in stories), default=0.0)
+    env.globals["heat"] = lambda s: heat(s, top_score)
     custom_css = brand_files.get("custom.css")
     if custom_css:
         asset_v["custom.css"] = hashlib.sha1(custom_css.encode()).hexdigest()[:8]
@@ -459,8 +490,13 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         "site": site,
         "L": L,
         "accent_css": brand.accent_css(site),
+        "owner_css": brand.owner_css(site),
         "theme": site.theme_info,
-        "theme_css": bool(theme_file),
+        "theme_css": bool(theme_text),
+        "fonts_url": themes.fonts_url(site.font_families),
+        "default_mode": site.default_mode,
+        "theme_names": list(themes.THEMES),
+        "picker": [{"name": n, "label": themes.THEMES[n].label} for n in site.picker_themes],
         "custom_css": bool(custom_css),
         "logo_html": Markup(brand_files["logo.html"]) if brand_files.get("logo.html") else None,
         "blogs": blog_posts(articles),
@@ -557,11 +593,33 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
     icon.write_text(favicon, encoding="utf-8")
     written.append(icon)
 
-    if theme_file:
-        shutil.copy2(theme_file, out / "theme.css")
+    if theme_text:
+        (out / "theme.css").write_text(theme_text, encoding="utf-8")
         written.append(out / "theme.css")
     else:
         (out / "theme.css").unlink(missing_ok=True)   # switched back to the default theme
+
+    # every theme as one file with its fonts: ?theme=<name> previews and the visitor picker
+    tdir = out / "themes"
+    tdir.mkdir(exist_ok=True)
+    for old in tdir.glob("*.css"):
+        if old.stem not in preview_css:
+            old.unlink()
+    for name, css in preview_css.items():
+        (tdir / f"{name}.css").write_text(css, encoding="utf-8")
+        written.append(tdir / f"{name}.css")
+    gallery = tdir / "index.html"
+    if site.theme_gallery:
+        families = [themes.fonts_url(t.fonts) for t in themes.THEMES.values() if t.fonts]
+        html = env.get_template("themes.html").render(
+            **common, page="themes/", root="../", current="", title=L["themes_title"],
+            description=site_desc, jsonld=[], noindex=True, cards=theme_cards(site),
+            kinds=themes.KINDS, gallery_fonts=list(dict.fromkeys(families)),
+            sample=by_score[0] if by_score else None)
+        gallery.write_text(html, encoding="utf-8")
+        written.append(gallery)
+    else:
+        gallery.unlink(missing_ok=True)
 
     if custom_css:
         (out / "custom.css").write_text(custom_css, encoding="utf-8")

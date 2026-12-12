@@ -1,0 +1,10 @@
+/* harbor: structural touches on top of the tokens in harbor.yml */
+.word.logo{font-weight:700;letter-spacing:-.02em}
+.tag{font-family:var(--serif)}
+.lead{border-color:color-mix(in srgb,var(--hot) 25%,var(--rule))}
+.lead:before{height:4px;background:linear-gradient(90deg,var(--hot),var(--hot2))}
+.lead h1{font-weight:700;letter-spacing:-.01em}
+.row h2{font-weight:600}
+.num{font-weight:700}
+.chip{font-family:var(--sans);font-weight:700;letter-spacing:.04em}
+nav a.on{background:var(--hot);color:var(--on-accent)}

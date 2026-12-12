@@ -18,6 +18,8 @@ threshold: 0.78
 rewrite: true
 credit: false
 # Teal, the colour of a screen glow; the logo's "t" and the hottest stories take it.
+# tomotiki's own look (pulse) with this section's colours; all themes: docs/THEMES.md
+theme: pulse
 accent:
   hot: "#2ec4b6"
   warm: "#a78bfa"

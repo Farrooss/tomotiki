@@ -1,0 +1,20 @@
+/* dispatch: structural touches on top of the tokens in dispatch.yml */
+/* the red flag: a red bar across the top, a red pip before each section, square red tabs */
+body{background-image:none;border-top:6px solid var(--hot)}
+.strip{background:var(--ink2)}
+.word.logo{font-weight:700;letter-spacing:-.01em}
+.logo .dot{border-radius:0;background:var(--hot)}
+.logo .dot:before{border-radius:0}
+.mast{border-bottom:1px solid var(--paper)}
+.tag{font-style:italic}
+nav a{font-weight:600}
+nav a.on{background:var(--hot);color:#fff}
+.lead{background:var(--ink2);border:0;border-top:1px solid var(--paper)}
+.lead:before{inset:0 auto auto 0;width:56px;height:6px;background:var(--hot)}
+.lead h1{font-weight:700;letter-spacing:-.01em}
+.row h2{font-weight:700;letter-spacing:-.005em}
+.num{font-weight:700}
+.kicker{color:var(--hot)}
+.label{font:700 12px/1 var(--sans);letter-spacing:.06em;color:var(--paper)}
+.label:before{content:"";width:22px;height:6px;background:var(--hot);flex:none}
+.label:after{background:var(--rule)}

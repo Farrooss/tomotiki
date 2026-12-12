@@ -181,7 +181,9 @@ def render_site_yml(a: Answers) -> str:
         "# base_url: https://news.example.com/",
     ]
     theme_help = [f"#   {t.name:9} {t.description}" for t in themes.THEMES.values()]
-    lines += ["", "# The look of the site (colours and fonts). Visitors can still switch light/dark.",
+    lines += ["", "# The look of the site (colours, fonts, shapes). Every look has a dark and a light mode;",
+              "# visitors can switch. Preview any of them on the live site by adding ?theme=<name> to the",
+              "# address. docs/THEMES.md shows them all and how to change colours (palette:) and fonts (fonts:).",
               *theme_help, f"theme: {a.theme}"]
     acc = accent_block(a.accent) if a.accent else None
     lines += ["", "# Accent colours, to replace the theme's: hot for the biggest stories, warm for rising ones",

@@ -1,0 +1,22 @@
+/* ticker: structural touches on top of the tokens in ticker.yml */
+/* a markets desk: tight caps, amber highlights, big tabular figures, hard edges */
+body{background-image:none}
+.strip{border-bottom:1px solid var(--rule)}
+.word.logo{font-weight:800;letter-spacing:-.04em}
+.logo .dot{border-radius:0}
+.logo .dot:before{border-radius:0}
+.mast{border-bottom:1px solid var(--rule)}
+.stats b{font-size:26px;color:var(--hot);font-variant-numeric:tabular-nums}
+.tag{font-style:normal;font-family:var(--sans);font-size:14px}
+nav a{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.06em}
+nav a.on{background:var(--hot);color:var(--on-accent)}
+.lead{background:var(--ink2);border-color:var(--rule)}
+.lead:before{height:2px;background:var(--hot)}
+.lead h1{font-weight:800;letter-spacing:-.025em;line-height:1.05}
+.row h2{font-weight:700;letter-spacing:-.02em}
+.num{font:600 30px/1 var(--mono);-webkit-text-stroke:0;color:var(--num-fill)}
+.row:hover .num{color:var(--hot)}
+.heat .n{color:var(--hot)}
+.big{font-family:var(--mono);font-weight:600}
+.kicker{text-transform:uppercase}
+.label{color:var(--hot)}

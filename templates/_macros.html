@@ -13,7 +13,7 @@
 {%- endmacro %}
 
 {% macro row(s, rank) %}
-<article class="row{% if solo %} solo{% endif %}">
+<article class="row{% if solo %} solo{% endif %}" style="--heat:{{ heat(s) }}">
   <div class="num" aria-hidden="true">{{ '%02d' % rank }}</div>
   <div>
     <div class="meta">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b>· {% if day_iso is defined and day_iso %}<time class="clock" datetime="{{ iso(s.first_seen) }}">{{ local_stamp(s.first_seen, day_iso) }}</time>{% else %}{{ ts(s.first_seen, 'ago') }}{% endif %}{% if s.topics %} <a class="chip {{ topic_class(s.topics[0]) }}" href="{{ root }}{{ topic_page(s.topics[0]) }}">{{ topic_label(s.topics[0]) }}</a>{% endif %}</div>
@@ -29,7 +29,7 @@
 
 {% macro lead_card(s) %}
 {% set single = s.outlet_count <= 1 %}
-<article class="lead{% if single %} single{% endif %}">
+<article class="lead{% if single %} single{% endif %}" style="--heat:{{ heat(s) }}">
   <div>
     <div class="kicker">{% for t in s.topics[:3] %}<a class="chip {{ topic_class(t) }}" href="{{ root }}{{ topic_page(t) }}">{{ topic_label(t) }}</a>{% endfor %}<i>{% if s.topics %}· {% endif %}{{ ts(s.first_seen, 'ago') }}</i></div>
     <h1><a href="{{ s.url }}">{{ s.headline }}</a></h1>

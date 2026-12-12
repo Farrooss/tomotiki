@@ -1,0 +1,68 @@
+# tomopress theme: harbor. Format: docs/THEMES.md
+label: Harbor
+kind: original
+description: 'Sea glass and sand: deep harbour teal, a warm buoy orange, softly rounded cards.'
+fonts:
+- Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,500
+- Nunito Sans:wght@400;600;700
+- DM Mono:wght@400;500
+stacks:
+  headline: '"Literata",Georgia,serif'
+  body: '"Nunito Sans",system-ui,sans-serif'
+  mono: '"DM Mono",ui-monospace,monospace'
+  brand: '"Literata",Georgia,serif'
+shape:
+  card: 20px
+  chip: 6px
+  pill: 999px
+favicon:
+  bg: '#0b2a30'
+  ink: '#7fe0d3'
+dark:
+  ink: '#0a1d22'
+  ink2: '#0f272d'
+  ink3: '#143139'
+  rule: '#21424a'
+  paper: '#e6f0ec'
+  soft: '#b2c9c3'
+  mute: '#82a19a'
+  hot: '#3fc9bc'
+  warm: '#f5a25d'
+  cool: '#8fd0ff'
+  violet: '#b9b0ff'
+  green: '#9fe08a'
+  glow1: color-mix(in srgb,var(--badge-hot) 9%,transparent)
+  glow2: rgba(245,162,93,.05)
+  strong: '#ffffff'
+  orig: '#82a19a'
+  num_stroke: '#82a19a'
+  num_fill: '#82a19a'
+  on_accent: '#0a1d22'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#f4f0e6'
+  ink2: '#fbf9f3'
+  ink3: '#eae4d5'
+  rule: '#d9d1bd'
+  paper: '#10302f'
+  soft: '#36504c'
+  mute: '#566d68'
+  hot: '#0b7570'
+  warm: '#b4500f'
+  cool: '#1d5f8f'
+  violet: '#5a4fa3'
+  green: '#3a6f24'
+  glow1: color-mix(in srgb,var(--hot) 7%,transparent)
+  strong: '#000000'
+  orig: '#566d68'
+  num_stroke: '#d9d1bd'
+  num_fill: '#566d68'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

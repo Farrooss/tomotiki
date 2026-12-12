@@ -1,0 +1,71 @@
+# tomopress theme: dispatch. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Dispatch
+kind: news
+inspired_by: weekly news magazines
+description: Weekly-magazine red flag over clean white, serif headlines with a red pip on every section.
+color_mode: light
+fonts:
+- Source Serif 4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,500
+- Libre Franklin:wght@400;500;600;700
+- IBM Plex Mono:wght@400;600
+stacks:
+  headline: '"Source Serif 4",Georgia,serif'
+  body: '"Libre Franklin",Helvetica,Arial,sans-serif'
+  mono: '"IBM Plex Mono",ui-monospace,monospace'
+  brand: '"Source Serif 4",Georgia,serif'
+shape:
+  card: '0'
+  chip: '0'
+  pill: '0'
+favicon:
+  bg: '#e3120b'
+  ink: '#ffffff'
+dark:
+  ink: '#121314'
+  ink2: '#1a1c1e'
+  ink3: '#202326'
+  rule: '#30343a'
+  paper: '#f1f1ee'
+  soft: '#c3c6c9'
+  mute: '#959a9f'
+  hot: '#ff5148'
+  warm: '#8fa3ff'
+  cool: '#5fb7e5'
+  violet: '#c0a6f0'
+  green: '#7fcf98'
+  strong: '#ffffff'
+  orig: '#959a9f'
+  num_stroke: '#959a9f'
+  num_fill: '#959a9f'
+  on_accent: '#121314'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#fbfbf9'
+  ink2: '#ffffff'
+  ink3: '#f3f3ef'
+  rule: '#d9d9d4'
+  paper: '#0d0d0d'
+  soft: '#383e42'
+  mute: '#5c6166'
+  hot: '#e3120b'
+  warm: '#1f2e7a'
+  cool: '#006ba6'
+  violet: '#5c4a9e'
+  green: '#2e7d4f'
+  strong: '#000000'
+  orig: '#5c6166'
+  num_stroke: '#d9d9d4'
+  num_fill: '#5c6166'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

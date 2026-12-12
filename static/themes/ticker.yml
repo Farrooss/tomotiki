@@ -1,0 +1,71 @@
+# tomopress theme: ticker. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Ticker
+kind: news
+inspired_by: financial terminals and markets news
+description: Markets-desk black with amber and electric blue, tight grotesque type and big tabular figures.
+color_mode: dark
+fonts:
+- Inter Tight:wght@500;600;700;800
+- Inter:wght@400;500;600
+- IBM Plex Mono:wght@400;500;600
+stacks:
+  headline: '"Inter Tight","Helvetica Neue",Arial,sans-serif'
+  body: '"Inter",system-ui,sans-serif'
+  mono: '"IBM Plex Mono",ui-monospace,monospace'
+  brand: '"Inter Tight","Helvetica Neue",Arial,sans-serif'
+shape:
+  card: '0'
+  chip: '0'
+  pill: '0'
+favicon:
+  bg: '#000000'
+  ink: '#ffa028'
+dark:
+  ink: '#000000'
+  ink2: '#0b0b0d'
+  ink3: '#121216'
+  rule: '#26262c'
+  paper: '#ffffff'
+  soft: '#c7c7cf'
+  mute: '#9696a0'
+  hot: '#ffa028'
+  warm: '#3d8bff'
+  cool: '#2ee6d6'
+  violet: '#c08cff'
+  green: '#4be37a'
+  on_accent: '#000000'
+  strip: '#0b0b0d'
+  strong: '#ffffff'
+  orig: '#9696a0'
+  num_stroke: '#9696a0'
+  num_fill: '#9696a0'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#ffffff'
+  ink2: '#f5f5f7'
+  ink3: '#ffffff'
+  rule: '#dcdce2'
+  paper: '#000000'
+  soft: '#36363d'
+  mute: '#5d5d66'
+  hot: '#a65300'
+  warm: '#0050c8'
+  cool: '#00706a'
+  violet: '#6a2fc7'
+  green: '#137a3a'
+  strong: '#000000'
+  orig: '#5d5d66'
+  num_stroke: '#dcdce2'
+  num_fill: '#5d5d66'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

@@ -1,33 +1,4 @@
-/* tomopress theme "slate": cool blue-grey, sans-serif headlines, blue and teal accents.
-   Loaded after style.css; only overrides. Accent colours come from site.yml / tomopress/themes.py. */
-:root{
-  --ink:#0e1117; --ink2:#141a22; --ink3:#1a212c; --rule:#27303d;
-  --paper:#e6edf3; --soft:#a9b4c2; --mute:#7d8796;
-  --cool:#7ee0a1; --violet:#b4a2ff; --green:#a3d977;
-  --strong:#fff; --orig:#8a94a3; --num-stroke:#3b4554; --num-fill:#566173;
-  --tint:rgba(255,255,255,.035); --tint2:rgba(255,255,255,.06); --strip:rgba(0,0,0,.25);
-  --glow2:rgba(57,197,187,.05);
-  --serif:"Inter Tight","Inter",system-ui,sans-serif; --sans:"Inter",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --brand:"Inter Tight","Inter",system-ui,sans-serif;
-}
-@media (prefers-color-scheme: light){
-  :root:not([data-theme="dark"]){
-    --ink:#f5f7fa; --ink2:#ffffff; --ink3:#eef2f7; --rule:#d9e0e8;
-    --paper:#0f1720; --soft:#3c4856; --mute:#5f6b7a;
-    --cool:#16794a; --violet:#5b45c9; --green:#3f7a1f;
-    --strong:#000; --orig:#5f6b7a; --num-stroke:#b9c3cf; --num-fill:#97a3b2;
-    --tint:rgba(0,0,0,.025); --tint2:rgba(0,0,0,.045); --strip:rgba(255,255,255,.7);
-    --glow2:rgba(11,122,113,.05);
-  }
-}
-:root[data-theme="light"]{
-  --ink:#f5f7fa; --ink2:#ffffff; --ink3:#eef2f7; --rule:#d9e0e8;
-  --paper:#0f1720; --soft:#3c4856; --mute:#5f6b7a;
-  --cool:#16794a; --violet:#5b45c9; --green:#3f7a1f;
-  --strong:#000; --orig:#5f6b7a; --num-stroke:#b9c3cf; --num-fill:#97a3b2;
-  --tint:rgba(0,0,0,.025); --tint2:rgba(0,0,0,.045); --strip:rgba(255,255,255,.7);
-  --glow2:rgba(11,122,113,.05);
-}
+/* slate: structural touches on top of the tokens in slate.yml */
 /* sans headlines: tighter and a touch smaller than the serif ones */
 .lead h1{font-weight:800;letter-spacing:-.025em;font-size:38px}
 .row h2{font-weight:700;letter-spacing:-.015em;font-size:22px}

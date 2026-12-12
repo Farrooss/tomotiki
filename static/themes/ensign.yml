@@ -1,0 +1,74 @@
+# tomopress theme: ensign. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Ensign
+kind: news
+inspired_by: progressive broadsheets
+description: Broadsheet navy and sunshine yellow, slab-serif headlines, a navy masthead strip.
+fonts:
+- Roboto Slab:wght@400;600;700;800
+- Open Sans:wght@400;500;600;700
+- IBM Plex Mono:wght@400;600
+stacks:
+  headline: '"Roboto Slab",Georgia,serif'
+  body: '"Open Sans",system-ui,sans-serif'
+  mono: '"IBM Plex Mono",ui-monospace,monospace'
+  brand: '"Roboto Slab",Georgia,serif'
+shape:
+  card: '0'
+  chip: 2px
+  pill: 999px
+favicon:
+  bg: '#052962'
+  ink: '#ffe500'
+dark:
+  ink: '#10131a'
+  ink2: '#171b24'
+  ink3: '#1e2330'
+  rule: '#2c3240'
+  paper: '#eef0f4'
+  soft: '#bcc3d0'
+  mute: '#8e96a6'
+  hot: '#ff6a52'
+  warm: '#ffe500'
+  cool: '#5bb8ff'
+  violet: '#e58ac9'
+  green: '#6fcf8f'
+  x_bar: '#052962'
+  x_flag: '#ffe500'
+  on_accent: '#052962'
+  strong: '#ffffff'
+  orig: '#8e96a6'
+  num_stroke: '#8e96a6'
+  num_fill: '#8e96a6'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#ffffff'
+  ink2: '#f5f6f8'
+  ink3: '#ffffff'
+  rule: '#dcdfe5'
+  paper: '#121212'
+  soft: '#3c3f45'
+  mute: '#5b5f66'
+  hot: '#c70000'
+  warm: '#052962'
+  cool: '#005689'
+  violet: '#7d0068'
+  green: '#1f7a45'
+  x_bar: '#052962'
+  x_flag: '#ffe500'
+  strong: '#000000'
+  orig: '#5b5f66'
+  num_stroke: '#dcdfe5'
+  num_fill: '#5b5f66'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

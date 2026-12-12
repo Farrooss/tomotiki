@@ -1,0 +1,10 @@
+/* forest: structural touches on top of the tokens in forest.yml */
+.word.logo{font-weight:700;letter-spacing:-.02em}
+.tag{font-family:var(--serif);font-style:italic}
+.mast{border-bottom:2px dashed var(--rule)}
+.lead:before{height:4px;background:repeating-linear-gradient(90deg,var(--hot) 0 18px,var(--hot2) 18px 36px)}
+.lead h1{font-weight:700;letter-spacing:-.01em}
+.row h2{font-weight:600}
+.num{font-weight:700}
+.label{font-family:var(--mono);letter-spacing:.12em}
+nav a.on{background:var(--green);color:var(--ink)}

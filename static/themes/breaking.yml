@@ -1,0 +1,73 @@
+# tomopress theme: breaking. Format: docs/THEMES.md
+# Evokes the palette and typographic feel of a kind of outlet; no logos, names or brand fonts.
+label: Breaking
+kind: news
+inspired_by: 24-hour cable news sites
+description: Breaking-news red on crisp white, heavy sans headlines and a red live bar.
+color_mode: light
+fonts:
+- Archivo:wght@400;600;800;900
+- Inter:wght@400;500;600
+- Roboto Mono:wght@400;600
+stacks:
+  headline: '"Archivo","Helvetica Neue",Arial,sans-serif'
+  body: '"Inter",system-ui,sans-serif'
+  mono: '"Roboto Mono",ui-monospace,monospace'
+  brand: '"Archivo","Helvetica Neue",Arial,sans-serif'
+shape:
+  card: 4px
+  chip: 2px
+  pill: 4px
+favicon:
+  bg: '#cc0000'
+  ink: '#ffffff'
+dark:
+  ink: '#0c0c0c'
+  ink2: '#161616'
+  ink3: '#1e1e1e'
+  rule: '#2e2e2e'
+  paper: '#f2f2f2'
+  soft: '#c4c4c4'
+  mute: '#949494'
+  hot: '#ff4040'
+  warm: '#ffb020'
+  cool: '#5ec8f2'
+  violet: '#b9a6ff'
+  green: '#7fd67f'
+  x_bar: '#b30000'
+  strong: '#ffffff'
+  orig: '#949494'
+  num_stroke: '#949494'
+  num_fill: '#949494'
+  on_accent: '#0c0c0c'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#ffffff'
+  ink2: '#f6f6f6'
+  ink3: '#ffffff'
+  rule: '#e1e1e1'
+  paper: '#0c0c0c'
+  soft: '#3d3d3d'
+  mute: '#5c5c5c'
+  hot: '#cc0000'
+  warm: '#a14f00'
+  cool: '#0a6c96'
+  violet: '#6b4fbb'
+  green: '#2c7a31'
+  x_bar: '#cc0000'
+  strong: '#000000'
+  orig: '#5c5c5c'
+  num_stroke: '#e1e1e1'
+  num_fill: '#5c5c5c'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

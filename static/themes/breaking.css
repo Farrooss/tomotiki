@@ -1,0 +1,19 @@
+/* breaking: structural touches on top of the tokens in breaking.yml */
+/* a solid red live bar with white type */
+.strip{background:var(--x-bar);border-bottom:0;color:#fff}
+.strip .live{background:none;-webkit-text-fill-color:#fff;color:#fff;animation:none;font-weight:800}
+.strip .ticker,.strip .ticker b,.strip .ticker a{color:#fff}
+.word.logo{font-weight:900;letter-spacing:-.03em}
+.logo .dot{border-radius:1px}
+.mast{border-bottom:3px solid var(--paper)}
+.tag{font-style:normal;font-family:var(--sans);font-weight:500;font-size:15px}
+.lead{background:var(--ink2);border:0}
+.lead:before{height:6px;background:var(--hot)}
+.lead h1{font-weight:900;letter-spacing:-.02em;line-height:1.04}
+.row h2{font-weight:800;letter-spacing:-.015em}
+.kicker{text-transform:uppercase;letter-spacing:.08em}
+.num{font-weight:900}
+nav a{font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+nav a.on{background:var(--hot);color:#fff}
+.label{color:var(--paper);font-weight:700}
+.label:after{height:2px;background:var(--hot)}

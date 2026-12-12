@@ -1,0 +1,42 @@
+/* teletext: structural touches on top of the tokens in teletext.yml */
+/* a 1980s TV text page: blocky type, coloured bands for sections, page numbers on every story */
+body{background-image:none;font-size:14px}
+.strip{background:var(--strip);border-bottom:0;color:#fff}
+.strip .live{background:none;-webkit-text-fill-color:var(--x-band-ink);color:var(--x-band-ink);animation:none}
+.strip .ticker,.strip .ticker a{color:#fff}
+.strip .ticker b{color:var(--x-band-ink)}
+.word.logo{font:400 64px/.9 var(--brand);letter-spacing:0;color:var(--mute);text-transform:uppercase}
+.logo .dot{border-radius:0;background:var(--hot);width:.14em;height:.3em;vertical-align:baseline}
+.logo .dot:before{display:none}
+.mast{border-bottom:0;box-shadow:0 4px 0 var(--x-band)}
+.tag{font:400 22px/1.1 var(--serif);color:var(--soft);font-style:normal}
+.stats b{font:400 30px/1 var(--mono);color:var(--green)}
+.stats{font-size:13px}
+nav a{font:400 20px/1 var(--serif);text-transform:uppercase;padding:6px 10px}
+nav a.on{background:var(--warm);color:#000}
+nav a:not(.on):hover{border-color:var(--cool)}
+.lead{background:var(--ink);border:2px solid var(--x-band);border-radius:0}
+.lead:before{display:none}
+.lead h1{font:400 50px/1 var(--serif);letter-spacing:0;color:var(--mute);text-transform:uppercase}
+.lead h1 a:hover{text-decoration-color:var(--hot)}
+.lead p{font-size:15px}
+.row h2{font:400 30px/1.02 var(--serif);letter-spacing:0;color:var(--paper)}
+.row h2 a:hover{color:var(--warm);text-decoration-color:var(--warm)}
+.num{font:400 30px/1 var(--mono);-webkit-text-stroke:0;color:var(--num-fill)}
+.num:before{content:"P1"}
+.kicker,.meta{font-family:var(--sans)}
+.big{font:400 70px/.9 var(--mono);color:var(--green)}
+.label{background:var(--x-band);color:var(--x-band-ink);font:400 22px/1 var(--serif);letter-spacing:.06em;padding:4px 10px}
+.label:after{display:none}
+.card{background:var(--ink);border:2px solid var(--x-band)}
+.chip{font-family:var(--sans);font-weight:600}
+.spark i{border-radius:0;background:var(--green)}
+.dots i{border-radius:0}
+.ev a{font-family:var(--sans)}
+footer{color:var(--cool)}
+@media (max-width:760px){
+  .word.logo{font-size:44px}
+  .lead h1{font-size:36px}
+  .row h2{font-size:24px}
+  .num{font-size:20px}
+}

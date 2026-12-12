@@ -1,0 +1,69 @@
+# tomopress theme: clarity. Format: docs/THEMES.md
+label: Clarity
+kind: original
+description: 'Built for easy reading: very high contrast, the Atkinson Hyperlegible typeface, bigger text, bold focus rings.'
+fonts:
+- Atkinson Hyperlegible:ital,wght@0,400;0,700;1,400
+- Atkinson Hyperlegible Mono:wght@400;700
+stacks:
+  headline: '"Atkinson Hyperlegible",Verdana,system-ui,sans-serif'
+  body: '"Atkinson Hyperlegible",Verdana,system-ui,sans-serif'
+  mono: '"Atkinson Hyperlegible Mono",ui-monospace,monospace'
+  brand: '"Atkinson Hyperlegible",Verdana,system-ui,sans-serif'
+shape:
+  card: 8px
+  chip: 4px
+  pill: 8px
+favicon:
+  bg: '#000000'
+  ink: '#ffd21f'
+dark:
+  ink: '#000000'
+  ink2: '#0d0d0d'
+  ink3: '#141414'
+  rule: '#5c5c5c'
+  paper: '#ffffff'
+  soft: '#e8e8e8'
+  mute: '#cccccc'
+  hot: '#ffd21f'
+  warm: '#5ee1ff'
+  cool: '#7fffd4'
+  violet: '#d9c2ff'
+  green: '#9cff7a'
+  focus: '#ffd21f'
+  num_stroke: '#bdbdbd'
+  num_fill: '#bdbdbd'
+  orig: '#cccccc'
+  on_accent: '#000000'
+  strong: '#ffffff'
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.25)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 20%,#fff)
+light:
+  ink: '#ffffff'
+  ink2: '#f7f7f7'
+  ink3: '#ffffff'
+  rule: '#767676'
+  paper: '#000000'
+  soft: '#1f1f1f'
+  mute: '#3a3a3a'
+  hot: '#b00020'
+  warm: '#0040a8'
+  cool: '#005f56'
+  violet: '#4b2a99'
+  green: '#1e5e14'
+  focus: '#0040a8'
+  num_stroke: '#4a4a4a'
+  num_fill: '#4a4a4a'
+  orig: '#3a3a3a'
+  strong: '#000000'
+  on_accent: '#ffffff'
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.6)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)

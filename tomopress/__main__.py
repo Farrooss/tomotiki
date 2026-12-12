@@ -12,7 +12,8 @@ Pipeline
 
 Site owner tools
   init             create config/ for a new site (interactive, or with flags; --help)
-  check            validate config/ and print a summary
+  check            validate config/ and print a summary (warns about hard-to-read colours)
+  themes           list the built-in looks with their contrast (docs/THEMES.md)
   resolve URL      find the RSS/Atom feed for a website and check it
   add-source URL   resolve a website or feed and add it to config/sources.yml
   remove-source ID remove a source from config/sources.yml
@@ -118,6 +119,29 @@ def check() -> int:
                  if live != e else ""))
     if not news:
         print("warning: no enabled news sources; the site will stay empty", file=sys.stderr)
+    from . import themes
+
+    if site.palette or site.owner_accent:   # the built-in themes are tested; owner colours are checked here
+        for p in themes.problems(*site.tokens):
+            print(f"warning: hard to read: {p} (WCAG AA; see docs/THEMES.md)", file=sys.stderr)
+    return 0
+
+
+def list_themes() -> int:
+    from . import themes
+
+    try:
+        current = config.load().site.theme
+    except config.ConfigError:
+        current = ""   # no site yet: just the list
+    for kind, blurb in themes.KINDS.items():
+        group = [t for t in themes.THEMES.values() if t.kind == kind]
+        if group:
+            print(f"\n{blurb}")
+        for t in group:
+            mark = "*" if t.name == current else " "
+            print(f" {mark} {t.name:10} {t.label:10} text {themes.weakest_text(t):4.1f}:1  {t.description}")
+    print("\n* = this site. Preview any look on the live site with ?theme=<name>.")
     return 0
 
 
@@ -146,6 +170,8 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if cmd == "check":
             return check()
+        if cmd == "themes":
+            return list_themes()
         if cmd == "due":
             due = is_due()
             print("due" if due else "not due")

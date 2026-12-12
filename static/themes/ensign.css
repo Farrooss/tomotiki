@@ -1,0 +1,20 @@
+/* ensign: structural touches on top of the tokens in ensign.yml */
+/* a navy masthead strip with a yellow LIVE, yellow tab for the current section */
+.strip{background:var(--x-bar);border-bottom:0;color:#c9d3e6}
+.strip .live{background:none;-webkit-text-fill-color:var(--x-flag);color:var(--x-flag);animation:none}
+.strip .ticker b,.strip .ticker a:hover{color:#fff}
+.strip .ticker{color:#c9d3e6}
+.word.logo{font-weight:800;letter-spacing:-.025em}
+.logo .dot{background:var(--x-flag);box-shadow:0 0 0 .02em var(--x-bar)}
+.logo .dot:before{border-color:var(--x-flag)}
+.tag{font-family:var(--serif);font-style:normal}
+nav a{font-weight:700}
+nav a.on{background:var(--x-bar);color:var(--x-flag)}
+.lead{background:var(--ink2);border-color:var(--rule)}
+.lead:before{height:5px;background:var(--x-flag)}
+.lead h1{font-weight:800;letter-spacing:-.01em}
+.row h2{font-weight:600}
+.kicker{color:var(--hot)}
+.num{font-weight:800}
+.label{font:800 14px/1 var(--serif);letter-spacing:0;text-transform:none;color:var(--paper)}
+.label:after{background:var(--paper);height:1px;opacity:.35}
