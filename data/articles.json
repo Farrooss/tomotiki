@@ -1,5 +1,50 @@
 [
  {
+  "id": "dcaf7c40e73308f4fc00562d37e9ad8a5efaa84c",
+  "url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements",
+  "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
+  "summary": "Rivian’s answer to Tesla FSD starts rolling out next week at about half the monthly price. We’ve already tried it.",
+  "source_id": "insideevs",
+  "source_name": "InsideEVs",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "ev"
+  ],
+  "published": "2026-12-12T12:49:11Z",
+  "fetched": "2026-12-12T12:54:28.556792Z"
+ },
+ {
+  "id": "23d460a4f02acbc1a9b2ee55892eaf8b6990de92",
+  "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+  "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+  "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder .",
+  "source_id": "thedecoder",
+  "source_name": "The Decoder",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-12T12:41:15Z",
+  "fetched": "2026-12-12T12:54:28.556792Z"
+ },
+ {
+  "id": "f2886143ed05715a20c1fef40dc40976ef55deca",
+  "url": "https://www.techspot.com/news/114939-putin-wants-put-ai-data-centers-abandoned-arctic.html",
+  "title": "Putin wants to put AI data centers in abandoned Arctic coal mines, seeking US tech help",
+  "summary": "Russian President Vladimir Putin supported plans to build underground data centers in the Arctic mining town of Vorkuta during his annual public Q&A broadcast on Thursday. Establishing data centers underground in the cold, remote region may circumvent many of the issues facing data center construction across the US and elsewhere.... Read Entire Article",
+  "source_id": "techspot",
+  "source_name": "TechSpot",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-12T12:39:00Z",
+  "fetched": "2026-12-12T12:54:28.556792Z"
+ },
+ {
   "id": "69fd37babca73937bdb665f144c12c05fc652649",
   "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
   "title": "Epic takes down Ali-A video claiming his creator code would unlock Fortnite's non-existent Infinite Token",
@@ -13,6 +58,36 @@
   ],
   "published": "2026-12-12T12:35:50Z",
   "fetched": "2026-12-12T12:38:54.383002Z"
+ },
+ {
+  "id": "bf005c5ed0ebf049449b232328935579f5cada85",
+  "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
+  "title": "UK Atomic Energy Authority hit by cyber incident",
+  "summary": "The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack",
+  "source_id": "ft",
+  "source_name": "Financial Times",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-12T12:35:23Z",
+  "fetched": "2026-12-12T12:54:28.556792Z"
+ },
+ {
+  "id": "5302518a697e064975918e759db45f024f2eddc0",
+  "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+  "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+  "summary": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+  "source_id": "tomshardware",
+  "source_name": "Tom's Hardware",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-12T12:35:00Z",
+  "fetched": "2026-12-12T12:54:28.556792Z"
  },
  {
   "id": "3934a30fe6feeb3c098f6ec60b14746c2c155d96",
@@ -7646,6 +7721,21 @@
   ],
   "published": "2026-12-11T16:49:03Z",
   "fetched": "2026-12-12T01:27:03.702496Z"
+ },
+ {
+  "id": "7f4e4b0be9612e5953431de7030e4cf732239cd0",
+  "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQSkFuRE5BRmw2Q2dZUXRxaURVVVhYRHdGTy1zbW5lLWI2aWlFUVc3MEVjWURmd08zNVlfLWJxbkk0MkZZa3AtYmJ6S3hQUVo2Z0RxTVJhdHlqNWZ0RUpSSkktaXctbDROYk5WMWdPdE9keU5iOWxYVk9vdGdBZUFta2dKZURHNlhBS0ptdVVhMUtHdW5wWkhHZVhsUmRGdGt1VHp0U05kaTJKd3p3amNJZWYySlVpSnNPNG11OXRVTU5EWWd4Q1p3dWtPMGE2YzNuVFE4c2tZOGYyc2h6bnlXX0dnRXBMVWdRY2Zlejh6UmZORDNDWHpZbTdaZnIwZUVDckNIaWltZENqU2loRjFMLTVGZzVUU3luX19xZmNMQ0pfZ2ZHNnJGQUU4clVUUFgxQUtxbGNFdDY",
+  "title": "Asia-Pacific AI in Asset Management Market 2026-2033 | Cloud, Generative AI and ESG Analytics Drive 24.9% CAGR Towards US$3.7 Billion",
+  "summary": "",
+  "source_id": "businessinsider",
+  "source_name": "Business Insider",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-11T16:48:00Z",
+  "fetched": "2026-12-12T12:54:28.556792Z"
  },
  {
   "id": "9b3ffe3571f5cc851a0f6706d86e5b394779df23",
@@ -29419,203 +29509,6 @@
    "gaming"
   ],
   "published": "2026-12-10T12:55:00Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "dd42aa4413216f236ae0afbf3c9e1a85dfed9bfa",
-  "url": "https://www.techspot.com/news/114913-nvidia-could-bring-back-rtx-3070-ti-gpu.html",
-  "title": "Nvidia could bring back the RTX 3070 Ti as the GPU shortage worsens",
-  "summary": "The AI-driven memory crisis has led to a broken graphics card market in which our best advice for buying a new GPU is to not buy one. Read Entire Article",
-  "source_id": "techspot",
-  "source_name": "TechSpot",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips"
-  ],
-  "published": "2026-12-10T12:54:00Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "9251d8d157b0da2f6738b57cb1383b12dead6e49",
-  "url": "https://www.techradar.com/vpn/vpn-privacy-security/dont-break-the-internet-proton-urges-eu-to-leave-vpns-out-of-piracy-watch-list",
-  "title": "'Don’t break the internet' — Proton urges EU to leave VPNs out of Piracy Watch List",
-  "summary": "Proton warns EU lawmakers that adding VPNs to its 2027 Counterfeit and Piracy Watch List risks turning football blocks into internet censorship, knocking legitimate websites offline on the way.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-10T12:52:29Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "9c9a6686f96cc0c0b92f2919d35dd19cc8c74b57",
-  "url": "https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2",
-  "title": "Universities must embrace AI, not reject it",
-  "summary": "Institutions are grappling with how to use the technology both in research and teaching",
-  "source_id": "ft",
-  "source_name": "Financial Times",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-10T12:51:26Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "3c26b58c532935490e4578892fdc3bcf42283ab0",
-  "url": "https://www.polygon.com/apple-neuromancer-trailer-secret-arg-game",
-  "title": "New Trailer for Apple’s Neuromancer Hides a Secret Alternate Reality Game",
-  "summary": "Fans have spotted a hidden alternate reality game in the latest Neuromancer trailer.",
-  "source_id": "polygon",
-  "source_name": "Polygon",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-10T12:48:27Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "9f60058f177a30e6229b52bfc9ca8d6890129c6f",
-  "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model",
-  "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-  "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary. The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model appeared first on The Decoder .",
-  "source_id": "thedecoder",
-  "source_name": "The Decoder",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-10T12:46:43Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "5da6fc57ad2b5cead00b557c49e7ee6532d369d0",
-  "url": "https://www.androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107",
-  "title": "Google Messages adds Instinct as another AI assistant you can text in the US",
-  "summary": "Powered by RCS for Business, the personal AI agent requires no separate app downloads, with a global rollout planned next.",
-  "source_id": "androidauthority",
-  "source_name": "Android Authority",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-10T12:46:40Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "cedbb8c4336557f1f761e417592b46b0c9ffd642",
-  "url": "https://appleinsider.com/articles/26/12/10/four-2027-iphone-pro-models-could-explain-bezel-free-design-confusion",
-  "title": "Four 2027 iPhone Pro models could explain bezel-free design confusion",
-  "summary": "2027 could see Apple release four new Pro-tier iPhones , in an approach similar to that of the iPhone 8 and iPhone X. The iPhone 20 Pro might launch alongside a more traditional model. Rumors over the last year or so have had Apple working on a big redesign to celebrate 20 years of the iPhone. That anniversary comes in 2027, 10 years after the iPhone X was released. The iPhone X brought with it a radical new design, ditching the Home button and adding Face ID . A similar revamp was rumored for the iPhone 20 series, including a curved display that virtually eliminates bezels.",
-  "source_id": "appleinsider",
-  "source_name": "AppleInsider",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-10T12:45:59Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "a5e0915f4e0e146454c15620a9f76a892c6d8af1",
-  "url": "https://www.androidauthority.com/oneplus-turbo-7-pro-cooling-fan-case-3745085",
-  "title": "OnePlus’ next phone has the coolest case you can buy, literally",
-  "summary": "It looks like a conventional case for the most part, and shouldn't bulk up your pocket.",
-  "source_id": "androidauthority",
-  "source_name": "Android Authority",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-10T12:44:39Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "45f05f7524e0f42a9d4119a360c0ac128a51f96f",
-  "url": "https://www.androidcentral.com/apps-software/spotify/spotify-is-testing-two-new-tools-that-could-change-how-you-curate-playlists-but-i-dont-know-if-its-going-to-be-clever-or-cluttered",
-  "title": "Spotify is testing two new tools that could change how you curate playlists — but I don't know if it's going to be clever or cluttered",
-  "summary": "Spotify could be releasing a new playlist stats tool that shows how many people are listening to your soundtracks.",
-  "source_id": "androidcentral",
-  "source_name": "Android Central",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-10T12:43:28Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "e119aadbb642f2fcad5366d022fda8f35eee4a65",
-  "url": "https://www.gsmarena.com/huawei_pura_x_max-review-3016.php",
-  "title": "Huawei Pura X Max review",
-  "summary": "",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-10T12:43:28Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "5541efe5db0de348fec30b974ccf6f221b8589fa",
-  "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks",
-  "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
-  "summary": "The process is said to allow for 9% better performance for the same power.",
-  "source_id": "pcgamer",
-  "source_name": "PC Gamer",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-10T12:40:05Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "b3740c7b84720910e8a456476eae5c3186a75027",
-  "url": "https://www.androidauthority.com/ultrahuman-victory-against-oura-patent-claim-3745096",
-  "title": "Oura’s patent dispute that got Ultrahuman’s Ring Air banned in the US just lost its teeth",
-  "summary": "While it does not unban the Ultrahuman Ring Air, things seem positive for the brand now.",
-  "source_id": "androidauthority",
-  "source_name": "Android Authority",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-10T12:40:00Z",
-  "fetched": "2026-12-10T14:19:26.125500Z"
- },
- {
-  "id": "02bd51621b79061157b634a22765103e576a3a1c",
-  "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-confirms-windows-11-version-26h2-is-now-being-automatically-installed-on-eligible-pcs-running-version-24h2-and-25h2",
-  "title": "Your PC will soon automatically install Windows 11 version 26H2, if it hasn't already",
-  "summary": "The latest version of Windows 11 is now gradually rolling out as an automatic install for PCs running older versions of the OS.",
-  "source_id": "windowscentral",
-  "source_name": "Windows Central",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "microsoft"
-  ],
-  "published": "2026-12-10T12:39:10Z",
   "fetched": "2026-12-10T14:19:26.125500Z"
  }
 ]
