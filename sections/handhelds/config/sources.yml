@@ -195,12 +195,14 @@
   feed: https://www.libretro.com/index.php/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # no posts for over a year (2026-12-12 check)
   site: https://www.libretro.com/
 - id: retrorgb
   name: RetroRGB
   feed: https://www.retrorgb.com/feed
   weight: 0.5
   kind: blog
+  enabled: false   # feed failed in the 2026-12-12 check
   site: https://www.retrorgb.com/
 - id: wololo
   name: Wololo
@@ -214,3 +216,15 @@
   weight: 0.5
   kind: blog
   site: https://dolphin-emu.org/
+- id: medium-emulation
+  name: Medium writers on emulation
+  feed: https://medium.com/feed/tag/emulation
+  weight: 0.5
+  kind: blog
+  site: https://medium.com/tag/emulation
+- id: medium-retro-gaming
+  name: Medium writers on retro gaming
+  feed: https://medium.com/feed/tag/retro-gaming
+  weight: 0.5
+  kind: blog
+  site: https://medium.com/tag/retro-gaming

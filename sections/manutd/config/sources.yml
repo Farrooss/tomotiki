@@ -137,6 +137,7 @@
   feed: https://www.thebusbybabe.com/rss/index.xml
   weight: 0.5
   kind: blog
+  enabled: false   # feed failed in the 2026-12-12 check
   site: https://www.thebusbybabe.com/
 - id: utd-district
   name: Utd District

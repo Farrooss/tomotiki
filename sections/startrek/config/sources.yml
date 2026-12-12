@@ -117,16 +117,25 @@
   feed: https://trekcollective.blogspot.com/feeds/posts/default
   weight: 0.5
   kind: blog
+  enabled: false   # feed failed in the 2026-12-12 check
   site: https://trekcollective.blogspot.com/
 - id: daily-star-trek-news
   name: Daily Star Trek News
   feed: https://dailystartreknews.com/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # feed failed in the 2026-12-12 check
   site: https://dailystartreknews.com/
 - id: trek-geeks
   name: TrekGeeks
   feed: https://trekgeeks.com/feed/
   weight: 0.5
   kind: blog
+  enabled: false   # feed failed in the 2026-12-12 check
   site: https://trekgeeks.com/
+- id: medium-star-trek
+  name: Medium writers on Star Trek
+  feed: https://medium.com/feed/tag/star-trek
+  weight: 0.5
+  kind: blog
+  site: https://medium.com/tag/star-trek
