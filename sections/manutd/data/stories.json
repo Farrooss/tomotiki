@@ -32,16 +32,16 @@
   "topics": [
    "manager"
   ],
-  "score": 3.867868,
+  "score": 3.744734,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-12T12:18:59Z",
   "pulse": [
-   0,
-   0,
-   0,
-   0,
-   2,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0
   ]
@@ -74,7 +74,7 @@
   "topics": [
    "matches"
   ],
-  "score": 2.784017,
+  "score": 2.695387,
   "first_seen": "2026-12-11T14:27:36Z",
   "last_updated": "2026-12-12T09:28:39Z",
   "pulse": [
@@ -116,7 +116,7 @@
   "topics": [
    "manager"
   ],
-  "score": 2.203054,
+  "score": 2.132919,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-12T08:01:33Z",
   "pulse": [
@@ -155,7 +155,7 @@
    "transfers",
    "manager"
   ],
-  "score": 2.05577,
+  "score": 1.990324,
   "first_seen": "2026-12-04T10:26:00Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -163,7 +163,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0,
    0,
    0
@@ -194,7 +194,7 @@
    "matches",
    "injuries"
   ],
-  "score": 1.690126,
+  "score": 1.636321,
   "first_seen": "2026-12-11T14:15:53Z",
   "last_updated": "2026-12-12T08:03:39Z",
   "pulse": [
@@ -235,7 +235,7 @@
    "manager",
    "injuries"
   ],
-  "score": 1.621226,
+  "score": 1.471268,
   "first_seen": "2026-12-11T14:00:00Z",
   "last_updated": "2026-12-11T16:19:00Z",
   "pulse": [
@@ -276,7 +276,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.22807,
+  "score": 1.114477,
   "first_seen": "2026-12-09T15:17:48Z",
   "last_updated": "2026-12-11T16:20:58Z",
   "pulse": [
@@ -310,7 +310,7 @@
   "topics": [
    "manager"
   ],
-  "score": 1.108267,
+  "score": 1.072985,
   "first_seen": "2026-12-12T05:30:00Z",
   "last_updated": "2026-12-12T05:30:00Z",
   "pulse": [
@@ -344,13 +344,13 @@
   "topics": [
    "manager"
   ],
-  "score": 1.077621,
+  "score": 1.043315,
   "first_seen": "2026-12-12T11:28:38Z",
   "last_updated": "2026-12-12T11:28:38Z",
   "pulse": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -378,7 +378,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 1.002846,
+  "score": 0.97092,
   "first_seen": "2026-12-12T08:59:14Z",
   "last_updated": "2026-12-12T08:59:14Z",
   "pulse": [
@@ -410,9 +410,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.934315,
+  "score": 0.904571,
   "first_seen": "2026-12-12T06:32:11Z",
   "last_updated": "2026-12-12T06:32:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9c9d12024df67f20dfd0f15a5527b4fa8919b212",
+  "article_ids": [
+   "9c9d12024df67f20dfd0f15a5527b4fa8919b212"
+  ],
+  "lead_article_id": "9c9d12024df67f20dfd0f15a5527b4fa8919b212",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzF5V0JhbzVlc0VwaXdyWjY3Q25QUmFmU1g3eHRhSExhU29iT0xfZE90UFAxZ0FXQUhpazlKX3ozeDIzckNicHZtQmdqcW51blNYcG9GVkFndVNVTHBXTnZGOExnVnpudXkzMjhwUTJlSllQQUZ1RENMc09yVTZsRlY1WC1HbVYtZ0NZTDVRR2RKbzJyRUZIa3FpbjlWM0JuamEwUw",
+  "source_name": "Google News (United Women)",
+  "first_reported_by": "Google News (United Women)",
+  "original_headline": "Simi Awujo: Man United Women star nominated for prestigious award after impressive 2026",
+  "headline": "Simi Awujo: Man United Women star nominated for prestigious award after impressive 2026",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (United Women)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "women"
+  ],
+  "score": 0.796841,
+  "first_seen": "2026-12-12T08:00:00Z",
+  "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
    0,
    0,
@@ -456,43 +490,9 @@
   ],
   "outlet_count": 8,
   "topics": [],
-  "score": 0.866911,
+  "score": 0.786725,
   "first_seen": "2026-12-09T12:31:18Z",
   "last_updated": "2026-12-11T11:59:48Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9c9d12024df67f20dfd0f15a5527b4fa8919b212",
-  "article_ids": [
-   "9c9d12024df67f20dfd0f15a5527b4fa8919b212"
-  ],
-  "lead_article_id": "9c9d12024df67f20dfd0f15a5527b4fa8919b212",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzF5V0JhbzVlc0VwaXdyWjY3Q25QUmFmU1g3eHRhSExhU29iT0xfZE90UFAxZ0FXQUhpazlKX3ozeDIzckNicHZtQmdqcW51blNYcG9GVkFndVNVTHBXTnZGOExnVnpudXkzMjhwUTJlSllQQUZ1RENMc09yVTZsRlY1WC1HbVYtZ0NZTDVRR2RKbzJyRUZIa3FpbjlWM0JuamEwUw",
-  "source_name": "Google News (United Women)",
-  "first_reported_by": "Google News (United Women)",
-  "original_headline": "Simi Awujo: Man United Women star nominated for prestigious award after impressive 2026",
-  "headline": "Simi Awujo: Man United Women star nominated for prestigious award after impressive 2026",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (United Women)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "women"
-  ],
-  "score": 0.823043,
-  "first_seen": "2026-12-12T08:00:00Z",
-  "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
    0,
    0,
@@ -530,7 +530,7 @@
    "transfers",
    "fans"
   ],
-  "score": 0.5578,
+  "score": 0.506205,
   "first_seen": "2026-12-10T19:49:26Z",
   "last_updated": "2026-12-11T09:32:00Z",
   "pulse": [
@@ -564,7 +564,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.542422,
+  "score": 0.492249,
   "first_seen": "2026-12-11T17:13:38Z",
   "last_updated": "2026-12-11T17:13:38Z",
   "pulse": [
@@ -598,7 +598,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.488807,
+  "score": 0.443594,
   "first_seen": "2026-12-11T17:01:49Z",
   "last_updated": "2026-12-11T17:01:49Z",
   "pulse": [
@@ -634,7 +634,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.487041,
+  "score": 0.441991,
   "first_seen": "2026-12-10T08:00:00Z",
   "last_updated": "2026-12-11T12:02:09Z",
   "pulse": [
@@ -670,7 +670,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.482455,
+  "score": 0.437829,
   "first_seen": "2026-12-10T18:45:25Z",
   "last_updated": "2026-12-11T06:53:05Z",
   "pulse": [
@@ -706,7 +706,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.445831,
+  "score": 0.404593,
   "first_seen": "2026-12-11T05:13:54Z",
   "last_updated": "2026-12-11T08:30:00Z",
   "pulse": [
@@ -740,7 +740,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.404967,
+  "score": 0.367509,
   "first_seen": "2026-12-11T15:57:31Z",
   "last_updated": "2026-12-11T15:57:31Z",
   "pulse": [
@@ -781,7 +781,7 @@
    "matches",
    "women"
   ],
-  "score": 0.397628,
+  "score": 0.360849,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-11T19:02:45Z",
   "pulse": [
@@ -816,7 +816,7 @@
    "injuries",
    "manager"
   ],
-  "score": 0.392077,
+  "score": 0.355811,
   "first_seen": "2026-12-11T15:35:07Z",
   "last_updated": "2026-12-11T15:35:07Z",
   "pulse": [
@@ -856,7 +856,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.364465,
+  "score": 0.330753,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-11T09:30:06Z",
   "pulse": [
@@ -895,75 +895,9 @@
    "ownership",
    "matches"
   ],
-  "score": 0.349108,
+  "score": 0.316816,
   "first_seen": "2026-12-09T05:30:00Z",
   "last_updated": "2026-12-11T14:49:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e1ac7cfefe060273f7d8c3d7a846268b0be17fb8",
-  "article_ids": [
-   "e1ac7cfefe060273f7d8c3d7a846268b0be17fb8"
-  ],
-  "lead_article_id": "e1ac7cfefe060273f7d8c3d7a846268b0be17fb8",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDJaYjFmX3ZwNWF2TWZyWHNXMVRtSVJ3anF0UWhobXRkSkQ3bEozUlZZN2JIX1N5Tmx2Z1RqYVc1b08yblh3Qnh6cVN2czdSZ0Q3Z3J4N0kwRDJrWW5hRm9NVElJN2VPX1lvWFVwbXpOVmhFZU5pMUZoaF9CVTlLdnJkMHVkMlF4X3pKcXFWWl8",
-  "source_name": "Club site",
-  "first_reported_by": "Club site",
-  "original_headline": "Portuguese trip for young Reds",
-  "headline": "Portuguese trip for young Reds",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Club site"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.299415,
-  "first_seen": "2026-12-11T11:22:24Z",
-  "last_updated": "2026-12-11T11:22:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8f170ba166f55e33c378e4189e0bf14f434e1f35",
-  "article_ids": [
-   "8f170ba166f55e33c378e4189e0bf14f434e1f35"
-  ],
-  "lead_article_id": "8f170ba166f55e33c378e4189e0bf14f434e1f35",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnFYZlM2M1VpR2hVTzdHYTBHdkpoWDFtYWRPMk1ySXVuRW5NWTlUXzFYU0R6ZkxMOTRUdWVCM2Q5MG5fcFNEYWNaLWVCTVFUR3E4cU9hMWdXdUdZOVpJblR6VjdpWGdDNjN2STA4cmFrSzVFdGVsY0xDY0pXQkdrNnE2ZDAxNS1SRzJYTXNUT09xS0ZXWVZUbDZ0TDVaOUFB",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Joshua Zirkzee to Italy? Man Utd set bargain asking price as Como open 'positive' talks for January transfer",
-  "headline": "Joshua Zirkzee to Italy? Man Utd set bargain asking price as Como open 'positive' talks for January transfer",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.297241,
-  "first_seen": "2026-12-11T13:36:19Z",
-  "last_updated": "2026-12-11T13:36:19Z",
   "pulse": [
    0,
    0,
@@ -997,7 +931,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.281097,
+  "score": 0.272148,
   "first_seen": "2026-12-10T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -1012,61 +946,26 @@
   ]
  },
  {
-  "id": "8b76c140c4877f2c65696f739de11997ce39a518",
+  "id": "e1ac7cfefe060273f7d8c3d7a846268b0be17fb8",
   "article_ids": [
-   "8b76c140c4877f2c65696f739de11997ce39a518"
+   "e1ac7cfefe060273f7d8c3d7a846268b0be17fb8"
   ],
-  "lead_article_id": "8b76c140c4877f2c65696f739de11997ce39a518",
-  "url": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxNYXJ4cmlmejNfNlE5ZjN2b1ZrRE1kVUlKVGZtUDZaRWM2WTIydmNQRlVDTjdCdnVBNU9HTEpuZFVOeHdwb01pZndUSmtsb3RvYnBOODc4czJidjhHWk5Dek9hcVBlRjhWNXdINmlRUjlGNWcxU3dyeVI1a0liYWE1MnBWUHZ1Nk1SRnNmSHJoREV1Sjk1d0EwLWhISXZrelhGT3JEQU9oRFFsamR5V0hoZ015WDJlMGh3ZF9tWlpDeGkwNENjNjBSODFkSjBzT3AteHFzLWtFeURrY3ZBWWtFaldJQV93WlFVdHJSLUFBbnROWTRNQzVMNjRJSk1TN3VZZE5IUXhYa093ckpIOGRVaGxiMldIem1iYm9JTVpYaUJ1Nmo5TlVHU3Z4SkJPWGlPRGpGalcybDg0SXk5Mm5rZDVXeU1sY0owcUd4cnFxSmpDQmRraGx2aUcxbllHcFJKOVRSd2FIRDVPWWh5Z2MxQy1rWlZHR1ZXWHF6S0pZRE9ETDJ0eXhWNXVoVWxEX2o3ckNuUFR4d01FeDJzR0gyQUlac1MzdWdfaF9sTjByMUdjLXpFenctOGlXbG1jMnFiVGJ0ZlNkUzJ1b3MyN2RCTk9aNjQtaWdlN002Tl9VUUtYQ3k0QjFLZWtZaWpKSlF0bXd0cUtoSjdFclplMjNUaXQxaWtTaVdBLUZia1NZalhfT3lfUEdpYjk2OHVpMVYydGkzXzJDOTBibEZaZkhuVEdPU1M2NkpfeTZmUmhudWxiT19SUDlzUG5vdTZJVDNqMUVINFdoOTUyaE5JWl9yLU5iQm82VjRJYlIybWN6TnFhUnZfbkRMZ0V4cEVCYVhZcmNrNUFjTlpiSkFGUzBpN2FIU01rS1lEelAydzVUWnJNTFhMcUNnSXFNcGFtekZNaHptVFJOVU5ZVlNEWlVvSXhuZG13Umx0dklYemxGUmtpZVRSOG10bGVkUUY0Mk1WRHF4UTQxR1ZIOXlVMndvZGxibFowVnc0S3Nfc3NLNUpkT0ZsU2dPbW56RFlwY0k1X01Tam4xTjY4TjVtRnZUUmpZU3ItUXYwajU4WGpJMGVnX1lWSXRwdkN1WFgzQk81Q3hLTF9TNVdJWnhRVjExcTVsWXdnZEhEYWpRR2pOczI",
-  "source_name": "Google News (United Women)",
-  "first_reported_by": "Google News (United Women)",
-  "original_headline": "Arsenal vs. Manchester United: Women's Super League Match Highlights (9/19) - Scoreline",
-  "headline": "Arsenal vs. Manchester United: Women's Super League Match Highlights (9/19) - Scoreline",
+  "lead_article_id": "e1ac7cfefe060273f7d8c3d7a846268b0be17fb8",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDJaYjFmX3ZwNWF2TWZyWHNXMVRtSVJ3anF0UWhobXRkSkQ3bEozUlZZN2JIX1N5Tmx2Z1RqYVc1b08yblh3Qnh6cVN2czdSZ0Q3Z3J4N0kwRDJrWW5hRm9NVElJN2VPX1lvWFVwbXpOVmhFZU5pMUZoaF9CVTlLdnJkMHVkMlF4X3pKcXFWWl8",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Portuguese trip for young Reds",
+  "headline": "Portuguese trip for young Reds",
   "rewritten": false,
   "description": "",
   "outlets": [
-   "Google News (United Women)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches",
-   "women"
-  ],
-  "score": 0.271877,
-  "first_seen": "2026-12-11T14:31:38Z",
-  "last_updated": "2026-12-11T14:31:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f92c68bbcc2cf9337e4041a0c6c9254715fc82e2",
-  "article_ids": [
-   "f92c68bbcc2cf9337e4041a0c6c9254715fc82e2"
-  ],
-  "lead_article_id": "f92c68bbcc2cf9337e4041a0c6c9254715fc82e2",
-  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-wilcox-carrick-santos-37968510",
-  "source_name": "Mirror Football",
-  "first_reported_by": "Mirror Football",
-  "original_headline": "Jason Wilcox secretly 'blamed' Michael Carrick for huge problem before both left Man Utd",
-  "headline": "Jason Wilcox secretly 'blamed' Michael Carrick for huge problem before both left Man Utd",
-  "rewritten": false,
-  "description": "Andrey Santos was one of three major summer signings made by Manchester United in the summer but Jason Wilcox felt that Michael Carrick wasn't getting the most out of him",
-  "outlets": [
-   "Mirror Football"
+   "Club site"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.268891,
-  "first_seen": "2026-12-11T13:48:28Z",
-  "last_updated": "2026-12-11T13:48:28Z",
+  "score": 0.27172,
+  "first_seen": "2026-12-11T11:22:24Z",
+  "last_updated": "2026-12-11T11:22:24Z",
   "pulse": [
    0,
    0,
@@ -1079,16 +978,16 @@
   ]
  },
  {
-  "id": "3732007db2b2e2ec6313de6a665cec1a37b055c6",
+  "id": "8f170ba166f55e33c378e4189e0bf14f434e1f35",
   "article_ids": [
-   "3732007db2b2e2ec6313de6a665cec1a37b055c6"
+   "8f170ba166f55e33c378e4189e0bf14f434e1f35"
   ],
-  "lead_article_id": "3732007db2b2e2ec6313de6a665cec1a37b055c6",
-  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLVlwcy1qNlpRZlYzRzhVSUhucjVwQjViTWxucm9adTdJbkxKSTNPcjBNR3hyV0VPQnNiZnFVZXNhVGVSZGZDWXJBbkF5Y2ZfelFFNTVtVkN3SW1GNWo5MVpwLWFnaDVCLTBfRWJkbGhuQ3VQU3JJV2dVMEpsRVpHa0kzZVQxdnRVb3pmTmh3ZmtkUWRSTTNhQTB6M2Q4d2twZXE0eW1NT0NCNzczNFF6enVvMUxJVnFjSHFlVzBib2lJLUwwOHZQSmRhWGE1SHg0Q3U5UWNRRGpZYldPS0FfeFJRRFVTYnVqSlNwU1hmcFZYR0VnVXd3X0Z5ZUUzNFBXWnlR",
+  "lead_article_id": "8f170ba166f55e33c378e4189e0bf14f434e1f35",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnFYZlM2M1VpR2hVTzdHYTBHdkpoWDFtYWRPMk1ySXVuRW5NWTlUXzFYU0R6ZkxMOTRUdWVCM2Q5MG5fcFNEYWNaLWVCTVFUR3E4cU9hMWdXdUdZOVpJblR6VjdpWGdDNjN2STA4cmFrSzVFdGVsY0xDY0pXQkdrNnE2ZDAxNS1SRzJYTXNUT09xS0ZXWVZUbDZ0TDVaOUFB",
   "source_name": "Goal",
   "first_reported_by": "Goal",
-  "original_headline": "Eddie Nketiah sends Manchester United warning as Crystal Palace striker vows to 'keep building' after Europa League rescue act",
-  "headline": "Eddie Nketiah sends Manchester United warning as Crystal Palace striker vows to 'keep building' after Europa League rescue act",
+  "original_headline": "Joshua Zirkzee to Italy? Man Utd set bargain asking price as Como open 'positive' talks for January transfer",
+  "headline": "Joshua Zirkzee to Italy? Man Utd set bargain asking price as Como open 'positive' talks for January transfer",
   "rewritten": false,
   "description": "",
   "outlets": [
@@ -1096,11 +995,11 @@
   ],
   "outlet_count": 1,
   "topics": [
-   "matches"
+   "transfers"
   ],
-  "score": 0.263204,
-  "first_seen": "2026-12-11T12:12:06Z",
-  "last_updated": "2026-12-11T12:12:06Z",
+  "score": 0.269747,
+  "first_seen": "2026-12-11T13:36:19Z",
+  "last_updated": "2026-12-11T13:36:19Z",
   "pulse": [
    0,
    0,
@@ -1139,9 +1038,110 @@
    "matches",
    "manager"
   ],
-  "score": 0.26011,
+  "score": 0.25183,
   "first_seen": "2026-12-09T08:02:43Z",
   "last_updated": "2026-12-12T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8b76c140c4877f2c65696f739de11997ce39a518",
+  "article_ids": [
+   "8b76c140c4877f2c65696f739de11997ce39a518"
+  ],
+  "lead_article_id": "8b76c140c4877f2c65696f739de11997ce39a518",
+  "url": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxNYXJ4cmlmejNfNlE5ZjN2b1ZrRE1kVUlKVGZtUDZaRWM2WTIydmNQRlVDTjdCdnVBNU9HTEpuZFVOeHdwb01pZndUSmtsb3RvYnBOODc4czJidjhHWk5Dek9hcVBlRjhWNXdINmlRUjlGNWcxU3dyeVI1a0liYWE1MnBWUHZ1Nk1SRnNmSHJoREV1Sjk1d0EwLWhISXZrelhGT3JEQU9oRFFsamR5V0hoZ015WDJlMGh3ZF9tWlpDeGkwNENjNjBSODFkSjBzT3AteHFzLWtFeURrY3ZBWWtFaldJQV93WlFVdHJSLUFBbnROWTRNQzVMNjRJSk1TN3VZZE5IUXhYa093ckpIOGRVaGxiMldIem1iYm9JTVpYaUJ1Nmo5TlVHU3Z4SkJPWGlPRGpGalcybDg0SXk5Mm5rZDVXeU1sY0owcUd4cnFxSmpDQmRraGx2aUcxbllHcFJKOVRSd2FIRDVPWWh5Z2MxQy1rWlZHR1ZXWHF6S0pZRE9ETDJ0eXhWNXVoVWxEX2o3ckNuUFR4d01FeDJzR0gyQUlac1MzdWdfaF9sTjByMUdjLXpFenctOGlXbG1jMnFiVGJ0ZlNkUzJ1b3MyN2RCTk9aNjQtaWdlN002Tl9VUUtYQ3k0QjFLZWtZaWpKSlF0bXd0cUtoSjdFclplMjNUaXQxaWtTaVdBLUZia1NZalhfT3lfUEdpYjk2OHVpMVYydGkzXzJDOTBibEZaZkhuVEdPU1M2NkpfeTZmUmhudWxiT19SUDlzUG5vdTZJVDNqMUVINFdoOTUyaE5JWl9yLU5iQm82VjRJYlIybWN6TnFhUnZfbkRMZ0V4cEVCYVhZcmNrNUFjTlpiSkFGUzBpN2FIU01rS1lEelAydzVUWnJNTFhMcUNnSXFNcGFtekZNaHptVFJOVU5ZVlNEWlVvSXhuZG13Umx0dklYemxGUmtpZVRSOG10bGVkUUY0Mk1WRHF4UTQxR1ZIOXlVMndvZGxibFowVnc0S3Nfc3NLNUpkT0ZsU2dPbW56RFlwY0k1X01Tam4xTjY4TjVtRnZUUmpZU3ItUXYwajU4WGpJMGVnX1lWSXRwdkN1WFgzQk81Q3hLTF9TNVdJWnhRVjExcTVsWXdnZEhEYWpRR2pOczI",
+  "source_name": "Google News (United Women)",
+  "first_reported_by": "Google News (United Women)",
+  "original_headline": "Arsenal vs. Manchester United: Women's Super League Match Highlights (9/19) - Scoreline",
+  "headline": "Arsenal vs. Manchester United: Women's Super League Match Highlights (9/19) - Scoreline",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (United Women)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches",
+   "women"
+  ],
+  "score": 0.246729,
+  "first_seen": "2026-12-11T14:31:38Z",
+  "last_updated": "2026-12-11T14:31:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f92c68bbcc2cf9337e4041a0c6c9254715fc82e2",
+  "article_ids": [
+   "f92c68bbcc2cf9337e4041a0c6c9254715fc82e2"
+  ],
+  "lead_article_id": "f92c68bbcc2cf9337e4041a0c6c9254715fc82e2",
+  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-wilcox-carrick-santos-37968510",
+  "source_name": "Mirror Football",
+  "first_reported_by": "Mirror Football",
+  "original_headline": "Jason Wilcox secretly 'blamed' Michael Carrick for huge problem before both left Man Utd",
+  "headline": "Jason Wilcox secretly 'blamed' Michael Carrick for huge problem before both left Man Utd",
+  "rewritten": false,
+  "description": "Andrey Santos was one of three major summer signings made by Manchester United in the summer but Jason Wilcox felt that Michael Carrick wasn't getting the most out of him",
+  "outlets": [
+   "Mirror Football"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.244019,
+  "first_seen": "2026-12-11T13:48:28Z",
+  "last_updated": "2026-12-11T13:48:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3732007db2b2e2ec6313de6a665cec1a37b055c6",
+  "article_ids": [
+   "3732007db2b2e2ec6313de6a665cec1a37b055c6"
+  ],
+  "lead_article_id": "3732007db2b2e2ec6313de6a665cec1a37b055c6",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLVlwcy1qNlpRZlYzRzhVSUhucjVwQjViTWxucm9adTdJbkxKSTNPcjBNR3hyV0VPQnNiZnFVZXNhVGVSZGZDWXJBbkF5Y2ZfelFFNTVtVkN3SW1GNWo5MVpwLWFnaDVCLTBfRWJkbGhuQ3VQU3JJV2dVMEpsRVpHa0kzZVQxdnRVb3pmTmh3ZmtkUWRSTTNhQTB6M2Q4d2twZXE0eW1NT0NCNzczNFF6enVvMUxJVnFjSHFlVzBib2lJLUwwOHZQSmRhWGE1SHg0Q3U5UWNRRGpZYldPS0FfeFJRRFVTYnVqSlNwU1hmcFZYR0VnVXd3X0Z5ZUUzNFBXWnlR",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Eddie Nketiah sends Manchester United warning as Crystal Palace striker vows to 'keep building' after Europa League rescue act",
+  "headline": "Eddie Nketiah sends Manchester United warning as Crystal Palace striker vows to 'keep building' after Europa League rescue act",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.238859,
+  "first_seen": "2026-12-11T12:12:06Z",
+  "last_updated": "2026-12-11T12:12:06Z",
   "pulse": [
    0,
    0,
@@ -1174,7 +1174,7 @@
    "manager",
    "ownership"
   ],
-  "score": 0.257979,
+  "score": 0.234116,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-11T09:39:15Z",
   "pulse": [
@@ -1209,7 +1209,7 @@
    "matches",
    "women"
   ],
-  "score": 0.254813,
+  "score": 0.231244,
   "first_seen": "2026-12-11T09:30:42Z",
   "last_updated": "2026-12-11T09:30:42Z",
   "pulse": [
@@ -1252,7 +1252,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.250107,
+  "score": 0.226973,
   "first_seen": "2026-12-08T05:12:23Z",
   "last_updated": "2026-12-11T09:21:39Z",
   "pulse": [
@@ -1291,7 +1291,7 @@
    "transfers",
    "matches"
   ],
-  "score": 0.214513,
+  "score": 0.194671,
   "first_seen": "2026-12-10T10:10:24Z",
   "last_updated": "2026-12-11T05:15:18Z",
   "pulse": [
@@ -1323,7 +1323,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.166961,
+  "score": 0.151517,
   "first_seen": "2026-12-11T04:37:56Z",
   "last_updated": "2026-12-11T04:37:56Z",
   "pulse": [
@@ -1357,7 +1357,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.147946,
+  "score": 0.134261,
   "first_seen": "2026-12-11T07:30:15Z",
   "last_updated": "2026-12-11T07:30:15Z",
   "pulse": [
@@ -1395,7 +1395,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.124682,
+  "score": 0.11315,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T20:54:41Z",
   "pulse": [
@@ -1429,7 +1429,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.122223,
+  "score": 0.110918,
   "first_seen": "2026-12-11T00:01:41Z",
   "last_updated": "2026-12-11T00:01:41Z",
   "pulse": [
@@ -1461,7 +1461,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.098145,
+  "score": 0.089067,
   "first_seen": "2026-12-10T22:30:00Z",
   "last_updated": "2026-12-10T22:30:00Z",
   "pulse": [
@@ -1497,7 +1497,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.079704,
+  "score": 0.072332,
   "first_seen": "2026-12-04T10:26:00Z",
   "last_updated": "2026-12-10T13:58:39Z",
   "pulse": [
@@ -1531,7 +1531,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.072674,
+  "score": 0.065952,
   "first_seen": "2026-12-10T20:07:56Z",
   "last_updated": "2026-12-10T20:07:56Z",
   "pulse": [
@@ -1566,7 +1566,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.062447,
+  "score": 0.056671,
   "first_seen": "2026-12-08T23:44:52Z",
   "last_updated": "2026-12-11T14:02:56Z",
   "pulse": [
@@ -1600,7 +1600,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.060982,
+  "score": 0.055341,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T17:00:28Z",
   "pulse": [
@@ -1633,7 +1633,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060826,
+  "score": 0.0552,
   "first_seen": "2026-12-10T14:08:50Z",
   "last_updated": "2026-12-10T16:53:15Z",
   "pulse": [
@@ -1665,7 +1665,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.05683,
+  "score": 0.051573,
   "first_seen": "2026-12-08T07:46:14Z",
   "last_updated": "2026-12-10T18:30:36Z",
   "pulse": [
@@ -1732,7 +1732,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.053868,
+  "score": 0.048885,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-09T21:59:33Z",
   "pulse": [
@@ -1766,7 +1766,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.047052,
+  "score": 0.0427,
   "first_seen": "2026-12-10T16:19:51Z",
   "last_updated": "2026-12-10T16:19:51Z",
   "pulse": [
@@ -1798,7 +1798,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.040741,
+  "score": 0.036972,
   "first_seen": "2026-12-10T12:21:09Z",
   "last_updated": "2026-12-10T12:21:09Z",
   "pulse": [
@@ -1832,7 +1832,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.040237,
+  "score": 0.036515,
   "first_seen": "2026-12-10T12:12:32Z",
   "last_updated": "2026-12-10T12:12:32Z",
   "pulse": [
@@ -1867,9 +1867,47 @@
    "matches",
    "women"
   ],
-  "score": 0.040184,
+  "score": 0.036467,
   "first_seen": "2026-12-10T12:11:37Z",
   "last_updated": "2026-12-10T12:11:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5185f8ff39f9037e67400eee1dc20fd0817f9213",
+  "article_ids": [
+   "fae8e89c09cd6e9152e47931bac3b7d2e4e585ed",
+   "48ea5a0016540016caae3e09529cfbd0f054ef78",
+   "571f3978b34849a27e91ddfa758ec56ab5ed210f",
+   "7592b74cb96d9d7c297e5950e1719382f3dcfe14",
+   "5185f8ff39f9037e67400eee1dc20fd0817f9213"
+  ],
+  "lead_article_id": "fae8e89c09cd6e9152e47931bac3b7d2e4e585ed",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ3BtWTJHXzVJZzJGRzRqZS1tbERMR3NGanc4V1BjcHFmT2V1SHk2TVlkdmFOYnVwNjBXLTRGdmk4UW5qTWlsNURRcU81NUJoYlBIRVNpSHY3R1dQZ054Sk5lZElyRHpRU2w3THBKbjdkcVZmcFg5NGJfWUNYXzdDUmdaVkZCN3hZUlpiNWl5bW44MDhSZzRIek9HeW53SWR1b1oxdEdSdTRoWUl1YmNRZ3Byaw",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "How to get Manchester United vs Nottingham Forest tickets: Premier League Boxing Day prices, fixture information, last-minute sales & more",
+  "headline": "How to get Manchester United vs Nottingham Forest tickets: Premier League Boxing Day prices, fixture information, last-minute sales & more",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.034782,
+  "first_seen": "2026-12-08T11:27:22Z",
+  "last_updated": "2026-12-11T12:17:30Z",
   "pulse": [
    0,
    0,
@@ -1899,7 +1937,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.036716,
+  "score": 0.03332,
   "first_seen": "2026-12-10T11:09:07Z",
   "last_updated": "2026-12-10T11:09:07Z",
   "pulse": [
@@ -1933,48 +1971,9 @@
   "topics": [
    "manager"
   ],
-  "score": 0.035134,
+  "score": 0.031884,
   "first_seen": "2026-12-10T10:38:37Z",
   "last_updated": "2026-12-10T10:38:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5185f8ff39f9037e67400eee1dc20fd0817f9213",
-  "article_ids": [
-   "505585bb05e11e2188b51945b4b541dd5e24ec1e",
-   "6e08636bca7994e2c9e12cf1d73db21897d51cb8",
-   "48ea5a0016540016caae3e09529cfbd0f054ef78",
-   "571f3978b34849a27e91ddfa758ec56ab5ed210f",
-   "7592b74cb96d9d7c297e5950e1719382f3dcfe14",
-   "5185f8ff39f9037e67400eee1dc20fd0817f9213"
-  ],
-  "lead_article_id": "505585bb05e11e2188b51945b4b541dd5e24ec1e",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlFxdVBVTXRwck1mXy04UGhQWWkyZ2hqMHVBZnFtc2o3VFRtdmk4RjBKZVVvZkdTem13SURMaXZweUxEb2E5enVmVXZ3T3hOMi1mR0MtdjRpTnJjYktuV0tHenJ6NHg5Ylc4Q25wM1hUYTN5T2FWcklrNE9SeDNBMkYtQ0gwZXJxZDN3VHE3N1VaTTFSc2NsZV9ESDJuWGgweVJqZW9yN05KNHg2QW5teTRWYw",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "How to get Manchester United vs Nottingham Forest tickets: Premier League Boxing Day prices, fixture information, last-minute sales & more",
-  "headline": "How to get Manchester United vs Nottingham Forest tickets: Premier League Boxing Day prices, fixture information, last-minute sales & more",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.03436,
-  "first_seen": "2026-12-08T11:27:22Z",
-  "last_updated": "2026-12-11T12:17:30Z",
   "pulse": [
    0,
    0,
@@ -2006,7 +2005,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.033283,
+  "score": 0.030205,
   "first_seen": "2026-12-03T09:05:01Z",
   "last_updated": "2026-12-10T10:01:09Z",
   "pulse": [
@@ -2038,7 +2037,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031437,
+  "score": 0.028529,
   "first_seen": "2026-12-10T09:21:37Z",
   "last_updated": "2026-12-10T09:21:37Z",
   "pulse": [
@@ -2078,9 +2077,43 @@
    "matches",
    "ownership"
   ],
-  "score": 0.025483,
+  "score": 0.023125,
   "first_seen": "2026-12-09T17:58:07Z",
   "last_updated": "2026-12-09T20:32:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d601feb865c50b37891b6e51456a44ed15751ce9",
+  "article_ids": [
+   "d601feb865c50b37891b6e51456a44ed15751ce9"
+  ],
+  "lead_article_id": "d601feb865c50b37891b6e51456a44ed15751ce9",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm9ESlU5QzNkY1ZDWlpDdnhtU1NFZmhzSTc0SDBBS2kzTk9nMHY3RU5BRTM2czJwNmNVbjBBbUs0ajlQVUkya2sxcU44WHQ3V1ZUUjBic1ZaN2d6ekVPLXE2VFNGZDkwdkdHNW9WNVlHMEx2R3ZmTTc3SlV1cEdXYUFYek0tMlRfczEtM3V5NmJCUTFPUHI0",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Villa clash makes Premier League history",
+  "headline": "Villa clash makes Premier League history",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.022937,
+  "first_seen": "2026-12-10T06:50:33Z",
+  "last_updated": "2026-12-10T06:50:33Z",
   "pulse": [
    0,
    0,
@@ -2119,7 +2152,7 @@
    "manager",
    "transfers"
   ],
-  "score": 0.024018,
+  "score": 0.021797,
   "first_seen": "2026-12-09T12:00:00Z",
   "last_updated": "2026-12-09T15:45:47Z",
   "pulse": [
@@ -2136,8 +2169,6 @@
  {
   "id": "7060809182e5537d50c7a324dd42a0b29ee2932a",
   "article_ids": [
-   "aba9e181437430a7577772f0ce29476691ed095b",
-   "62fd590279560f05ea38d112e96993502f6607c1",
    "6c5153751b0241e906886d14ad3cd8a10f60b3b9",
    "9266e7ecc06d224d5bb6666a9d818698b417f819",
    "651ccdad6da0cf9c55eddf019ae73672a06347f5",
@@ -2169,9 +2200,10 @@
   ],
   "outlet_count": 7,
   "topics": [
-   "fans"
+   "fans",
+   "matches"
   ],
-  "score": 0.022293,
+  "score": 0.020566,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-09T13:22:00Z",
   "pulse": [
@@ -2205,7 +2237,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.02173,
+  "score": 0.01972,
   "first_seen": "2026-12-07T14:00:34Z",
   "last_updated": "2026-12-10T05:05:54Z",
   "pulse": [
@@ -2247,7 +2279,7 @@
    "ownership",
    "matches"
   ],
-  "score": 0.021725,
+  "score": 0.019716,
   "first_seen": "2026-12-09T07:34:35Z",
   "last_updated": "2026-12-09T15:58:06Z",
   "pulse": [
@@ -2281,7 +2313,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.019779,
+  "score": 0.01795,
   "first_seen": "2026-12-09T21:17:25Z",
   "last_updated": "2026-12-09T21:46:19Z",
   "pulse": [
@@ -2322,7 +2354,7 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.018583,
+  "score": 0.016864,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-09T17:40:00Z",
   "pulse": [
@@ -2358,7 +2390,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.015318,
+  "score": 0.013901,
   "first_seen": "2026-12-09T12:07:22Z",
   "last_updated": "2026-12-09T19:45:31Z",
   "pulse": [
@@ -2394,7 +2426,7 @@
    "matches",
    "ownership"
   ],
-  "score": 0.013822,
+  "score": 0.012543,
   "first_seen": "2026-12-08T23:09:16Z",
   "last_updated": "2026-12-10T12:14:13Z",
   "pulse": [
@@ -2434,7 +2466,7 @@
    "manager",
    "transfers"
   ],
-  "score": 0.013535,
+  "score": 0.012283,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T05:00:00Z",
   "pulse": [
@@ -2471,7 +2503,7 @@
    "transfers",
    "matches"
   ],
-  "score": 0.010732,
+  "score": 0.009739,
   "first_seen": "2026-12-07T14:50:00Z",
   "last_updated": "2026-12-09T16:07:45Z",
   "pulse": [
@@ -2503,7 +2535,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009466,
+  "score": 0.00859,
   "first_seen": "2026-12-09T19:30:26Z",
   "last_updated": "2026-12-09T19:30:26Z",
   "pulse": [
@@ -2539,7 +2571,7 @@
    "fans",
    "ownership"
   ],
-  "score": 0.008677,
+  "score": 0.007874,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T05:13:30Z",
   "pulse": [
@@ -2576,7 +2608,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.008399,
+  "score": 0.007622,
   "first_seen": "2026-12-08T23:34:04Z",
   "last_updated": "2026-12-09T12:00:59Z",
   "pulse": [
@@ -2613,7 +2645,7 @@
    "matches",
    "injuries"
   ],
-  "score": 0.007404,
+  "score": 0.006719,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-09T12:00:47Z",
   "pulse": [
@@ -2649,7 +2681,7 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.007097,
+  "score": 0.006441,
   "first_seen": "2026-12-09T14:53:00Z",
   "last_updated": "2026-12-09T16:50:00Z",
   "pulse": [
@@ -2689,7 +2721,7 @@
    "matches",
    "manager"
   ],
-  "score": 0.006781,
+  "score": 0.006154,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-09T06:20:57Z",
   "pulse": [
@@ -2730,7 +2762,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.005782,
+  "score": 0.005248,
   "first_seen": "2026-12-08T19:40:48Z",
   "last_updated": "2026-12-08T23:16:00Z",
   "pulse": [
@@ -2762,7 +2794,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005375,
+  "score": 0.004878,
   "first_seen": "2026-12-09T12:58:32Z",
   "last_updated": "2026-12-09T12:58:32Z",
   "pulse": [
@@ -2794,7 +2826,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004965,
+  "score": 0.004505,
   "first_seen": "2026-12-09T11:03:16Z",
   "last_updated": "2026-12-09T11:03:16Z",
   "pulse": [
@@ -2828,7 +2860,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.004777,
+  "score": 0.004335,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-09T11:36:54Z",
   "pulse": [
@@ -2862,7 +2894,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.004771,
+  "score": 0.00433,
   "first_seen": "2026-12-09T11:36:00Z",
   "last_updated": "2026-12-09T11:36:00Z",
   "pulse": [
@@ -2896,7 +2928,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.004706,
+  "score": 0.004271,
   "first_seen": "2026-12-09T12:32:27Z",
   "last_updated": "2026-12-09T12:32:27Z",
   "pulse": [
@@ -2928,7 +2960,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004427,
+  "score": 0.004017,
   "first_seen": "2026-12-09T10:44:07Z",
   "last_updated": "2026-12-09T10:44:07Z",
   "pulse": [
@@ -2960,7 +2992,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003977,
+  "score": 0.00361,
   "first_seen": "2026-12-09T09:30:00Z",
   "last_updated": "2026-12-09T09:30:00Z",
   "pulse": [
@@ -2992,7 +3024,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003843,
+  "score": 0.003487,
   "first_seen": "2026-12-09T12:46:42Z",
   "last_updated": "2026-12-09T12:46:42Z",
   "pulse": [
@@ -3026,7 +3058,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.003203,
+  "score": 0.002907,
   "first_seen": "2026-12-09T07:00:00Z",
   "last_updated": "2026-12-09T07:00:00Z",
   "pulse": [
@@ -3063,7 +3095,7 @@
    "manager",
    "fans"
   ],
-  "score": 0.002326,
+  "score": 0.002111,
   "first_seen": "2026-12-08T19:53:34Z",
   "last_updated": "2026-12-09T07:07:21Z",
   "pulse": [
@@ -3095,7 +3127,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001629,
+  "score": 0.001479,
   "first_seen": "2026-12-08T23:11:59Z",
   "last_updated": "2026-12-08T23:11:59Z",
   "pulse": [
@@ -3127,7 +3159,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00149,
+  "score": 0.001352,
   "first_seen": "2026-12-08T22:10:00Z",
   "last_updated": "2026-12-08T22:10:00Z",
   "pulse": [
@@ -3161,7 +3193,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.001442,
+  "score": 0.001309,
   "first_seen": "2026-12-08T21:47:35Z",
   "last_updated": "2026-12-08T21:47:35Z",
   "pulse": [
@@ -3193,7 +3225,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001337,
+  "score": 0.001213,
   "first_seen": "2026-12-08T19:54:36Z",
   "last_updated": "2026-12-08T19:54:36Z",
   "pulse": [
@@ -3228,7 +3260,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.001292,
+  "score": 0.001172,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-08T23:12:24Z",
   "pulse": [
@@ -3260,7 +3292,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001236,
+  "score": 0.001122,
   "first_seen": "2026-12-08T19:00:18Z",
   "last_updated": "2026-12-08T19:00:18Z",
   "pulse": [
@@ -3292,7 +3324,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001235,
+  "score": 0.001121,
   "first_seen": "2026-12-08T20:00:00Z",
   "last_updated": "2026-12-08T20:00:00Z",
   "pulse": [
@@ -3326,7 +3358,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.001208,
+  "score": 0.001097,
   "first_seen": "2026-12-08T19:45:00Z",
   "last_updated": "2026-12-08T19:45:00Z",
   "pulse": [
@@ -3358,7 +3390,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00114,
+  "score": 0.001035,
   "first_seen": "2026-12-08T18:04:31Z",
   "last_updated": "2026-12-08T18:04:31Z",
   "pulse": [
@@ -3390,9 +3422,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000788,
+  "score": 0.000715,
   "first_seen": "2026-12-06T08:53:40Z",
   "last_updated": "2026-12-08T17:07:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "32db216bf771c90dbd5a32803b287c9939021b5a",
+  "article_ids": [
+   "32db216bf771c90dbd5a32803b287c9939021b5a"
+  ],
+  "lead_article_id": "32db216bf771c90dbd5a32803b287c9939021b5a",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYzFiQ2ozNkZyNU05MFFYU0M3VjFoT2w4d1VwYnNlbnNXOGV5cFQ3WUxFRTlrTTI4b2thbENvTkE1WFJtdWs3NVp5ZHpkZklJR0l2VFNXLUs1a2dURDJtX2UyMjdkN0dLMVNUN0FKb1F4SV9nUFc2SDlpY29hTW1UMXZYNktzZjhfdW10NUVYcU43aDlvejRnd1YySFZQMnNoc3BVZFRyRzg4WTEzRTFXT2I0SWxrSFZXR3BNMUt2ZHNIcXo0NXYySXUtMGRVSnNRUjVr",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Italy and Saudi Arabia on alert: two reasons pushing Manchester United to let Mazraoui go",
+  "headline": "Italy and Saudi Arabia on alert: two reasons pushing Manchester United to let Mazraoui go",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.000596,
+  "first_seen": "2026-12-03T17:03:00Z",
+  "last_updated": "2026-12-08T15:01:20Z",
   "pulse": [
    0,
    0,
@@ -3424,7 +3488,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.000636,
+  "score": 0.000578,
   "first_seen": "2026-12-08T12:00:00Z",
   "last_updated": "2026-12-08T14:40:00Z",
   "pulse": [
@@ -3439,52 +3503,16 @@
   ]
  },
  {
-  "id": "e0b138d78b660422d5f313cb922c4842481e174e",
+  "id": "f15dd19dce3352c6e61fa4e0366be480d103a90f",
   "article_ids": [
-   "e0b138d78b660422d5f313cb922c4842481e174e",
-   "32db216bf771c90dbd5a32803b287c9939021b5a"
-  ],
-  "lead_article_id": "e0b138d78b660422d5f313cb922c4842481e174e",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUdKT19mOTVrLUNITnBubl9iN1d5cEZQUEpBVWRBTUVUS3kySEV5NkUwSkowTnQxQ1IyTjlLWGt2T3djVUtmeDhKN0lpUUxiczh0VHBmWmdZc2k4WjVjU0pqV0NBMjZtUnlEZEdvQkt2N0tpZVhXcjFzb1ZHYVdjYWpqWGhnMzQ0aGx1RTFoejJRY2stTzNfdkNrb0szTU0yMGFzY2xmdDhHMG9FbW1QSGJaSWtoNmZ6cDk5LTRjcW5MZlNzSXFZckdR",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Saudi blow for Manchester United: Chelsea's former mastermind closes in on Al-Ahli",
-  "headline": "Saudi blow for Manchester United: Chelsea's former mastermind closes in on Al-Ahli",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "injuries"
-  ],
-  "score": 0.000629,
-  "first_seen": "2026-12-03T17:03:00Z",
-  "last_updated": "2026-12-08T15:01:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9b7e5f0abe891adbf7e81f2bb95399e6b69ffcf0",
-  "article_ids": [
-   "9b7e5f0abe891adbf7e81f2bb95399e6b69ffcf0",
    "f15dd19dce3352c6e61fa4e0366be480d103a90f"
   ],
-  "lead_article_id": "9b7e5f0abe891adbf7e81f2bb95399e6b69ffcf0",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS25LRDdvVWtqLWdMdTR3aEYtU1BxTnJESnVDT3U5UkxTYjVsbWtSNUl2REFKZmx3WkxYMzVKeEdNZUhZYm5UUWVyQUN5NFBvSFVwT1JPMFBfX1dfMWNHOXh5ZmpXWjBkSm5IeTdFOXljWFBaaTF3WTdCSHR2WjEwRFg4WktrTWZIUk5yekhYQWFTajJmZGc2dHpGcnI0TERp",
+  "lead_article_id": "f15dd19dce3352c6e61fa4e0366be480d103a90f",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMU9yOUsxdXNrcVlqLVA4LW9POVc5WWZEWjJzelJrV0ZXTHJRVDRUQy1OclItbVQtZGtWMFd1STU1T0NWeW1mOHJidTB1Z2l4cy1pSWl3UFlHa2FLdmszMUl4dkY1N0R6Z1M0azlJb2NfRWZVNEpZNjYwVHNkVy1zX2NXbGNfZHZsU2QySGIzQkxiMGMzb2tkRzVIU0RJSXVELV9GcWNwU0phSXJmY2FRX2Z3WllxZHJtVHV0VDZjY3dkTmdkVUs0cm16ZEl1d21QeWlVOW5zb2ptaC1XQzAxMHptSnoyM0dx",
   "source_name": "Goal",
   "first_reported_by": "Goal",
-  "original_headline": "No Manchester crossing for Rayan Ait-Nouri as Man Utd walk away from Man City defender deal",
-  "headline": "No Manchester crossing for Rayan Ait-Nouri as Man Utd walk away from Man City defender deal",
+  "original_headline": "Ait-Nouri deal sparks battle between Manchester United and Juventus as Manchester City take shock stance",
+  "headline": "Ait-Nouri deal sparks battle between Manchester United and Juventus as Manchester City take shock stance",
   "rewritten": false,
   "description": "",
   "outlets": [
@@ -3494,7 +3522,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.00062,
+  "score": 0.000572,
   "first_seen": "2026-12-08T13:58:25Z",
   "last_updated": "2026-12-08T14:33:33Z",
   "pulse": [
@@ -3528,76 +3556,9 @@
   "topics": [
    "matches"
   ],
-  "score": 0.000618,
+  "score": 0.000561,
   "first_seen": "2026-12-08T12:00:00Z",
   "last_updated": "2026-12-08T14:20:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7ebbe5c4c6680d73e474ef79385ac4f2b5b175b4",
-  "article_ids": [
-   "7ebbe5c4c6680d73e474ef79385ac4f2b5b175b4"
-  ],
-  "lead_article_id": "7ebbe5c4c6680d73e474ef79385ac4f2b5b175b4",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVV2SzJWNEhMa3RLWmRQUWh0RVdueVd6MWZmU0VpZE1xMTNCU0VmYTdiSnBDZzhpQXNYbEdTQnVPRWM1R1NCcWZKMFlRazhEU3lMNWVWTng3b2NaT2VLWmdleThraW50bVVvU19OVkdaT2UyZDgzRVVLS0hJNF93LXhVbXprQXREdzRmRGhXeHhLMFMweFQxUEVmX1VWMWJPdFZaUGx2WUJseHJtcG84",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Man Utd hold talks over shock January swoop for sidelined Tottenham star frozen out by Roberto De Zerbi",
-  "headline": "Man Utd hold talks over shock January swoop for sidelined Tottenham star frozen out by Roberto De Zerbi",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers",
-   "injuries"
-  ],
-  "score": 0.000601,
-  "first_seen": "2026-12-08T14:00:37Z",
-  "last_updated": "2026-12-08T14:00:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c6bc9cab5d61c89637d47eb8eb43b0df895405ba",
-  "article_ids": [
-   "c6bc9cab5d61c89637d47eb8eb43b0df895405ba"
-  ],
-  "lead_article_id": "c6bc9cab5d61c89637d47eb8eb43b0df895405ba",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT01nWEdHcEFTUnVEU2JtZHhNblZQb0xrZVRManpVV05rYVJrbF9JTGVRZkRzZElkV0tUcEF0UGlWOXo0Tlp2eEg3b1B3QVBQTzFORmU3aDRtU005RmN6clJyS1RnVlZFQTBnTm5WYjltbGtlN2h3bWFYS09XZklyZjl2QVlOZjJlNzdIa3BPblR4QnlRaFBSVzB0UEJWaEJUS0VrNXJfaEgwRDg",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "'He is a problem!' - Man Utd legend Paul Scholes delivers brutal verdict on Arsenal captain Martin Odegaard",
-  "headline": "'He is a problem!' - Man Utd legend Paul Scholes delivers brutal verdict on Arsenal captain Martin Odegaard",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000564,
-  "first_seen": "2026-12-08T13:15:45Z",
-  "last_updated": "2026-12-08T13:15:45Z",
   "pulse": [
    0,
    0,
