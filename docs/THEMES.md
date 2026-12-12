@@ -17,7 +17,9 @@ the page never flashes the wrong colours.
 - **One theme, today's stories:** add `?theme=<name>` to your site's address, for example
   `https://news.example.com/?theme=teletext`. Only your browser sees it, nothing is saved, and
   links inside the site keep the preview while you click around. A small "Preview" tag shows in
-  the corner.
+  the corner. A preview opens in the theme's own colour mode unless you've picked one; add
+  `&mode=light` or `&mode=dark` to force it. Press `]` and `[` to step to the next or previous
+  theme without reloading.
 - **All of them at once:** set `theme_gallery: true`. The next build adds `/themes/`, a page with a
   dark and a light swatch of every theme and a preview link for each. Search engines are asked
   not to index it, and it isn't in the sitemap.
