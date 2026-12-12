@@ -8,7 +8,7 @@ body{background-image:none}
 .mast{border-bottom:1px solid var(--rule)}
 .stats b{font-size:26px;color:var(--hot);font-variant-numeric:tabular-nums}
 .tag{font-style:normal;font-family:var(--sans);font-size:14px}
-nav a{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.06em}
+nav a{font:600 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.04em;padding:9px 12px}
 nav a.on{background:var(--hot);color:var(--on-accent)}
 .lead{background:var(--ink2);border-color:var(--rule)}
 .lead:before{height:2px;background:var(--hot)}

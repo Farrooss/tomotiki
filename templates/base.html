@@ -66,7 +66,7 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
    var saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
    var m=mode||(saved?null:(T.modes[n]||"auto"));
    if(m==="light"||m==="dark")r.dataset.theme=m;else if(m==="auto")delete r.dataset.theme;
-   T.use(n,true);r.dataset.preview=n;r.style.setProperty("--preview-label",JSON.stringify(T.label+": "+n))};
+   T.use(n,true);r.dataset.preview=n;try{document.dispatchEvent(new Event("tp:mode"))}catch(e){}r.style.setProperty("--preview-label",JSON.stringify(T.label+": "+n))};
  var u=new URLSearchParams(location.search),q=u.get("theme"),qm=u.get("mode"),s=null;
  if(q&&T.names.indexOf(q)>-1)T.preview(q,qm);
  else{if(T.picker.length){try{s=localStorage.getItem("look")}catch(e){}}if(s&&s!==T.site&&T.picker.indexOf(s)>-1)T.use(s)}
@@ -134,6 +134,7 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
   function show(m){ b.dataset.mode = m; b.querySelector('.tl').textContent = names[m];
     b.setAttribute('aria-label', aria.replace('{mode}', desc[m])); }
   b.hidden = false; show(current());
+  document.addEventListener('tp:mode', function(){ show(current()); });
   b.addEventListener('click', function(){
     var m = order[(order.indexOf(current()) + 1) % order.length];
     if (m === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = m;
