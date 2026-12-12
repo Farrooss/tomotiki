@@ -496,6 +496,7 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         "fonts_url": themes.fonts_url(site.font_families),
         "default_mode": site.default_mode,
         "theme_names": list(themes.THEMES),
+        "theme_modes": {n: t.color_mode for n, t in themes.THEMES.items() if t.color_mode != "auto"},
         "picker": [{"name": n, "label": themes.THEMES[n].label} for n in site.picker_themes],
         "custom_css": bool(custom_css),
         "logo_html": Markup(brand_files["logo.html"]) if brand_files.get("logo.html") else None,

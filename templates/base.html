@@ -47,15 +47,30 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
 {% endif %}
 {% if custom_css %}<link id="tp-custom" rel="stylesheet" href="{{ root }}custom.css?v={{ asset_v['custom.css'] }}">
 {% endif %}
-<script>/* ?theme=<name> previews any built-in theme on this page (nothing is saved); with
-   theme_picker on, a visitor's saved choice is applied here, before first paint */
-(function(){try{var N={{ theme_names | tojson }},P={{ picker | map(attribute='name') | list | tojson }},cur={{ site.theme | tojson }};
- var q=new URLSearchParams(location.search).get("theme"),s=P.length?localStorage.getItem("look"):null,n=null;
- if(q&&N.indexOf(q)>-1)n=q;else if(s&&P.indexOf(s)>-1)n=s;
- if(!n||n===cur)return;var h=document.head,l=document.getElementById("tp-theme"),o=document.getElementById("tp-owner");
- if(!l){l=document.createElement("link");l.rel="stylesheet";l.id="tp-theme";h.insertBefore(l,document.getElementById("tp-custom"))}
- l.href={{ root | tojson }}+"themes/"+n+".css?v={{ asset_v['themes'] }}";if(o)o.disabled=true;
- var r=document.documentElement;r.dataset.look=n;if(q){r.dataset.preview=n;r.style.setProperty("--preview-label",JSON.stringify({{ L.themes_preview | tojson }}+": "+n))}}catch(e){}})();</script>
+<script>/* Theme switching without a reload, before first paint (no flash):
+   ?theme=<name> previews any built-in theme in this browser only (nothing is saved), with the
+   theme's own colour mode unless the visitor picked one; ?mode=light|dark forces a mode.
+   With theme_picker on, a visitor's saved look is applied here too. */
+(function(){try{
+ var T=window.tomopressThemes={names:{{ theme_names | tojson }},modes:{{ theme_modes | tojson }},
+   picker:{{ picker | map(attribute='name') | list | tojson }},site:{{ site.theme | tojson }},
+   siteCss:{{ ((root ~ 'theme.css?v=' ~ asset_v['theme.css']) if theme_css else '') | tojson }},
+   base:{{ root | tojson }}+"themes/",v:"?v={{ asset_v['themes'] }}",label:{{ L.themes_preview | tojson }}};
+ var r=document.documentElement;
+ T.use=function(n,preview){ /* the site's own look (owner colours included) unless previewing */
+   var l=document.getElementById("tp-theme"),o=document.getElementById("tp-owner");
+   if(n===T.site&&!preview){if(T.siteCss&&l)l.href=T.siteCss;else if(l)l.remove();if(o)o.disabled=false;delete r.dataset.look;return}
+   if(!l){l=document.createElement("link");l.rel="stylesheet";l.id="tp-theme";document.head.insertBefore(l,document.getElementById("tp-custom"))}
+   l.href=T.base+n+".css"+T.v;if(o)o.disabled=true;r.dataset.look=n};
+ T.preview=function(n,mode){
+   var saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
+   var m=mode||(saved?null:(T.modes[n]||"auto"));
+   if(m==="light"||m==="dark")r.dataset.theme=m;else if(m==="auto")delete r.dataset.theme;
+   T.use(n,true);r.dataset.preview=n;r.style.setProperty("--preview-label",JSON.stringify(T.label+": "+n))};
+ var u=new URLSearchParams(location.search),q=u.get("theme"),qm=u.get("mode"),s=null;
+ if(q&&T.names.indexOf(q)>-1)T.preview(q,qm);
+ else{if(T.picker.length){try{s=localStorage.getItem("look")}catch(e){}}if(s&&s!==T.site&&T.picker.indexOf(s)>-1)T.use(s)}
+}catch(e){}})();</script>
 </head>
 <body>
 <a class="skip" href="#content">{{ L.skip }}</a>
@@ -136,25 +151,29 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
 </script>
 <script>
 (function(){ /* visitor picker (site.yml theme_picker): remembered per browser */
-  var sel = document.querySelector('.look select'); if (!sel) return;
-  var root = {{ root | tojson }}, cur = {{ site.theme | tojson }}, v = '?v={{ asset_v['themes'] }}';
-  sel.value = document.documentElement.dataset.look || cur; sel.hidden = false;
+  var sel = document.querySelector('.look select'), T = window.tomopressThemes; if (!sel || !T) return;
+  sel.value = document.documentElement.dataset.look || T.site; sel.hidden = false;
   sel.addEventListener('change', function(){
-    var n = sel.value, l = document.getElementById('tp-theme'), o = document.getElementById('tp-owner');
-    if (!l) { l = document.createElement('link'); l.rel = 'stylesheet'; l.id = 'tp-theme';
-      document.head.insertBefore(l, document.getElementById('tp-custom')); }
-    if (n === cur) { {% if theme_css %}l.href = root + 'theme.css?v={{ asset_v['theme.css'] }}';{% else %}l.remove();{% endif %}
-      if (o) o.disabled = false; delete document.documentElement.dataset.look; }
-    else { l.href = root + 'themes/' + n + '.css' + v; if (o) o.disabled = true; document.documentElement.dataset.look = n; }
-    try { if (n === cur) localStorage.removeItem('look'); else localStorage.setItem('look', n); } catch (e) {}
+    T.use(sel.value);
+    try { if (sel.value === T.site) localStorage.removeItem('look'); else localStorage.setItem('look', sel.value); } catch (e) {}
   });
 })();
-(function(){ /* while previewing a theme, links inside the site keep the preview */
-  var n = document.documentElement.dataset.preview; if (!n) return;
-  var links = document.querySelectorAll('a[href]');
-  for (var i = 0; i < links.length; i++) { var u = new URL(links[i].href, location.href);
-    if (u.origin !== location.origin || /\.(xml|svg|css)$/.test(u.pathname)) continue;
-    u.searchParams.set('theme', n); links[i].href = u.href; }
+(function(){ /* while previewing a theme: links inside the site keep the preview, and
+               [ and ] step through every theme without reloading */
+  var r = document.documentElement, T = window.tomopressThemes;
+  if (!r.dataset.preview || !T) return;
+  function keep(n){ var links = document.querySelectorAll('a[href]');
+    for (var i = 0; i < links.length; i++) { var u = new URL(links[i].href, location.href);
+      if (u.origin !== location.origin || /\.(xml|svg|css)$/.test(u.pathname)) continue;
+      u.searchParams.set('theme', n); links[i].href = u.href; } }
+  keep(r.dataset.preview);
+  document.addEventListener('keydown', function(e){
+    if (e.altKey || e.ctrlKey || e.metaKey || (e.target.closest && e.target.closest('input,textarea,select,[contenteditable]'))) return;
+    var d = e.key === ']' ? 1 : e.key === '[' ? -1 : 0; if (!d) return;
+    var N = T.names, n = N[(N.indexOf(r.dataset.preview) + d + N.length) % N.length];
+    var u = new URL(location.href); u.searchParams.set('theme', n);
+    T.preview(n, u.searchParams.get('mode')); keep(n); history.replaceState(null, '', u.href);
+  });
 })();
 </script>
 <script>

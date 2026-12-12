@@ -243,3 +243,12 @@ def test_heat_runs_from_cold_to_hot():
     values = [build.heat(s, top) for s in stories]
     assert max(values) == 1.0 and min(values) >= 0 and len(set(values)) > 3
     assert build.heat(stories[0], 0) == 0.0
+
+
+def test_preview_steps_through_themes_with_their_modes(monkeypatch, tmp_path):
+    out = _build(monkeypatch, tmp_path)
+    html = (out / "index.html").read_text()
+    assert "window.tomopressThemes" in html
+    assert '"teletext":"dark"' in html.replace(" ", "") or '"teletext": "dark"' in html
+    assert "e.key === ']'" in html and "history.replaceState" in html
+    assert 'get("mode")' in html
