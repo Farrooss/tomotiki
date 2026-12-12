@@ -1,0 +1,83 @@
+# Topics for the Star Trek section (2026-12-12).
+# Each topic: slug (used in the URL), label (shown on the page),
+# words (case-insensitive patterns) and optional case_words (case-sensitive, for acronyms).
+# A title match gives 2 points, a summary match 1; an article gets a topic at 2 points.
+# Patterns are regular expressions.
+- slug: series
+  label: TV series
+  words:
+  - 'strange new worlds'
+  - 'starfleet academy'
+  - 'lower decks'
+  - 'discovery'
+  - 'picard'
+  - '\bprodigy\b'
+  - 'section 31'
+  - '\bseason \d+\b'
+  - 'episode'
+  - 'paramount\+'
+  case_words:
+  - '\bSNW\b'
+- slug: films
+  label: Films
+  words:
+  - 'star trek (\d+|film|movie)s?'
+  - '\bmovies?\b'
+  - '\bfilms?\b'
+  - 'box office'
+  - 'director'
+- slug: cast
+  label: Cast & crew
+  words:
+  - 'cast(ing|s)?\b'
+  - 'showrunner'
+  - 'interview'
+  - 'actor'
+  - 'actress'
+  - 'shatner'
+  - 'nimoy'
+  - 'patrick stewart'
+  - 'anson mount'
+  - 'rebecca romijn'
+  - 'ethan peck'
+  - 'alex kurtzman'
+  - 'akiva goldsman'
+- slug: classic
+  label: Classic Trek
+  words:
+  - 'original series'
+  - 'next generation'
+  - 'deep space nine'
+  - '\bvoyager\b'
+  - '\benterprise\b'
+  - 'anniversary'
+  - 'remaster'
+  case_words:
+  - '\bTOS\b'
+  - '\bTNG\b'
+  - '\bDS9\b'
+  - '\bVOY\b'
+- slug: books-games
+  label: Books, comics & games
+  words:
+  - '\bnovels?\b'
+  - '\bbooks?\b'
+  - 'comics?'
+  - 'idw'
+  - 'games?\b'
+  - 'star trek online'
+  - 'fleet command'
+  - '\bvr\b'
+- slug: fans
+  label: Fans & events
+  words:
+  - 'convention'
+  - 'star trek las vegas'
+  - 'comic-?con'
+  - '\bfans?\b'
+  - 'fandom'
+  - 'cosplay'
+  - 'collectibles?'
+  - 'merch'
+  - 'auction'
+  - 'science of star trek'

@@ -145,6 +145,16 @@ main{display:grid;grid-template-columns:1fr 340px;gap:56px;padding:34px 0 70px}
 .dots{display:flex;gap:3px;justify-content:flex-end;margin-top:10px}
 .dots i{width:9px;height:9px;border-radius:2px;background:var(--rule)}
 .dots i.f{background:var(--hot)} .dots i.w{background:var(--hot2)}
+/* the other outlets on a row, each a link to its own article; three, then "+N" opens the rest */
+.also{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;align-items:flex-end;gap:5px;font:500 12px/1.25 var(--mono)}
+.also li{max-width:100%;min-width:0}
+.also a,.also span{display:block;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.also span{text-decoration:none;color:var(--mute)}
+.also a:hover,.also a:focus-visible{color:var(--strong);text-decoration-color:var(--hot)}
+.also details summary{cursor:pointer;list-style:none;color:var(--mute);padding:1px 7px;border:1px solid var(--rule);border-radius:var(--r-pill,999px)}
+.also details summary::-webkit-details-marker{display:none}
+.also details[open] summary{color:var(--paper);border-color:var(--hot)}
+.also details ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
 
 a.chip:hover{filter:brightness(1.25)}
 
@@ -229,6 +239,10 @@ h1,h2,.ev a{overflow-wrap:break-word}
   .heat{grid-column:2;text-align:start;padding:0;display:flex;align-items:center;gap:8px}
   .heat .n{font-size:14px}.heat .l{margin:0}
   .heat .dots{margin:0;margin-inline-start:4px}
+  .heat{flex-wrap:wrap;row-gap:6px}
+  .also,.also details ul{flex-direction:row;flex-wrap:wrap;align-items:center;margin:0;margin-inline-start:8px;gap:6px 12px}
+  .also details ul{margin-top:6px}
+  .also li{max-width:60vw}
   aside{grid-template-columns:1fr}
   footer{flex-direction:column;gap:6px}
   .empty{margin:40px auto}
@@ -317,6 +331,29 @@ h1,h2,.ev a{overflow-wrap:break-word}
 .bl .mono{width:18px;height:18px;border-radius:50%;font-size:9px}
 .bl a{display:block;font:italic 500 16px/1.35 var(--serif);color:var(--paper);overflow-wrap:break-word}
 .bl a:hover,.bl a:focus-visible{text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:3px}
+.card .more{display:inline-block;margin-top:16px;font:600 12px/1 var(--mono);letter-spacing:.04em;color:var(--hot)}
+.card .more:hover,.card .more:focus-visible{text-decoration:underline;text-underline-offset:3px}
+
+/* ---- zones: /blogs/ (every blog post), links (config/links.yml), support (site.yml patreon:) ---- */
+.zone{min-width:0}
+.bl-page li{padding:20px 0}
+.bl-page a{font-size:21px;line-height:1.3}
+.bl-page p{margin-top:8px;color:var(--soft);font:15px/1.5 var(--sans);max-width:68ch}
+.lk li{padding:11px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;gap:3px}
+.lk li:first-child{padding-top:0;border-top:0}
+.lk li:last-child{padding-bottom:0}
+.lk a{font:600 15px/1.35 var(--sans);color:var(--paper);overflow-wrap:anywhere}
+.lk a::after{content:" ↗";color:var(--mute);font-weight:400}
+.lk a:hover,.lk a:focus-visible{color:var(--hot)}
+.lk span{font:13px/1.4 var(--sans);color:var(--soft)}
+.lk small{font:11.5px/1 var(--mono);color:var(--mute)}
+.lk-page{margin-bottom:34px}
+.lk-page li{padding:16px 0}
+.lk-page li:first-child{padding-top:16px;border-top:1px solid var(--rule)}
+.lk-page a{font-size:19px}
+.support p{color:var(--soft);font:14px/1.5 var(--sans);margin-bottom:16px}
+.support .btn{display:inline-block;background:var(--hot);color:var(--on-accent);font:700 13px/1 var(--sans);padding:11px 16px;border-radius:var(--r-pill)}
+.support .btn:hover,.support .btn:focus-visible{filter:brightness(1.08);text-decoration:none}
 
 /* ---- scripts the Latin web fonts don't cover: sensible system fallbacks, no fake italics or tracking ---- */
 :lang(ar),:lang(fa),:lang(ur),:lang(ps),:lang(sd),:lang(ug),:lang(ckb){
@@ -472,7 +509,7 @@ h1,h2,.ev a{overflow-wrap:break-word}
 @media print{
   :root{--ink:#fff;--ink2:#fff;--ink3:#fff;--paper:#000;--soft:#222;--mute:#444;--rule:#bbb;--strong:#000;--glow1:transparent;--glow2:transparent;color-scheme:light}
   body{background:#fff;font-size:11pt}
-  .strip,nav,aside,.theme,.density,.look,.skip,.spark,.axis,.dots,.outlets,.read,footer .credit{display:none !important}
+  .strip,nav,aside,.theme,.density,.look,.skip,.spark,.axis,.dots,.outlets,.also,.read,footer .credit{display:none !important}
   .wrap{max-width:none;padding:0}
   .lead{display:block;border:0;padding:0 0 12pt;border-bottom:1pt solid #000;border-radius:0;background:none;box-shadow:none}
   .row{grid-template-columns:28pt 1fr;break-inside:avoid;padding:8pt 0}

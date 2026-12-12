@@ -19,8 +19,8 @@ rewrite: true
 credit: false
 # Custom domain (bought 2026-12-07 at Cloudflare; DNS: CNAME tech -> farrooss.github.io, DNS only)
 base_url: https://tech.tomotiki.app/
-# The look: pulse is tomotiki's own design (the default). All 20 themes: docs/THEMES.md.
+# The look: terminal (owner, 2026-12-12); pulse is tomotiki's own design. All 28 themes: docs/THEMES.md.
 # Preview any of them on the live site with ?theme=<name>, e.g. https://tech.tomotiki.app/?theme=record
-theme: pulse
+theme: terminal
 # /themes/ shows every theme with a preview link (added 2026-12-12; not indexed by search engines)
 theme_gallery: true

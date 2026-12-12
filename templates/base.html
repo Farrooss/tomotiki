@@ -122,7 +122,7 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
 
   <footer>
     <span>{{ L.footer_ranked.format(count=stats.sources | thousands, sources=(L.source if stats.sources == 1 else L.sources)) }}</span>
-    <span>{{ L.built }} <bdi><time datetime="{{ iso(now) }}">{{ now.strftime('%Y-%m-%d %H:%M') }} UTC</time></bdi> · <a href="{{ root }}feed.xml">{{ L.rss }}</a>{% if has_archive %} · <a href="{{ root }}archive/">{{ L.archive }}</a>{% endif %}{% if site.contact %} · <a href="{{ ('mailto:' ~ site.contact) if '@' in site.contact and '://' not in site.contact else site.contact }}">{{ L.contact }}</a>{% endif %}{% if site.credit %} · <a class="credit" href="https://github.com/Farrooss/tomopress-template">{{ L.credit }}</a>{% endif %}</span>
+    <span>{{ L.built }} <bdi><time datetime="{{ iso(now) }}">{{ now.strftime('%Y-%m-%d %H:%M') }} UTC</time></bdi> · <a href="{{ root }}feed.xml">{{ L.rss }}</a>{% if has_archive %} · <a href="{{ root }}archive/">{{ L.archive }}</a>{% endif %}{% if blogs_page %} · <a href="{{ root }}blogs/">{{ L.blogs_title }}</a>{% endif %}{% if links_page %} · <a href="{{ root }}links/">{{ L.links }}</a>{% endif %}{% if patreon %} · <a href="{{ patreon.url }}" rel="noopener">{{ patreon.button or L.patreon_button }}</a>{% endif %}{% if site.contact %} · <a href="{{ ('mailto:' ~ site.contact) if '@' in site.contact and '://' not in site.contact else site.contact }}">{{ L.contact }}</a>{% endif %}{% if site.credit %} · <a class="credit" href="https://github.com/Farrooss/tomopress-template">{{ L.credit }}</a>{% endif %}</span>
   </footer>
 </div>
 <script>

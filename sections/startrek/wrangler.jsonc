@@ -1,0 +1,17 @@
+// Cloudflare Workers static-assets config for tomotiki's startrek section.
+// The site is built into site/ (next to this file) by .github/workflows/sections.yml with
+// TOMOPRESS_ROOT=sections/startrek, then uploaded from this folder with `wrangler deploy`.
+// The custom-domain route makes Cloudflare create the DNS record and certificate for
+// startrek.tomotiki.app itself (tomotiki.app's DNS is on the same Cloudflare account).
+{
+  "name": "tomotiki-startrek",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [{ "pattern": "startrek.tomotiki.app", "custom_domain": true }],
+  "assets": {
+    "directory": "site",
+    "not_found_handling": "404-page"
+  }
+}

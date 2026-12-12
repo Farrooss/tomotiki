@@ -1,0 +1,23 @@
+/* retro: an 8-bit evening. Pixel headlines, square cards with hard offset shadows, a striped band. */
+body{background-image:none}
+.word.logo{font-size:40px;font-weight:700;letter-spacing:.01em}
+.word.logo.w-m{font-size:34px}.word.logo.w-l{font-size:30px}
+@media (max-width:760px){.word.logo,.word.logo.w-m,.word.logo.w-l{font-size:28px}}
+.logo .dot{background:var(--x-coin);border-radius:0}
+.mast{border-bottom:0;position:relative;padding-bottom:30px}
+.mast:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;
+  background:linear-gradient(to bottom,var(--x-pink) 0 25%,var(--x-coin) 25% 50%,var(--x-cyan) 50% 75%,var(--x-lime) 75% 100%)}
+nav a{font:500 14px/1 var(--brand);padding:9px 12px}
+nav a.on{background:var(--x-coin);color:var(--on-accent);box-shadow:3px 3px 0 var(--x-shadow)}
+.label{font-family:var(--brand);font-weight:600;font-size:13px;letter-spacing:.08em;color:var(--x-coin)}
+.card,.lead{border:2px solid var(--rule);box-shadow:6px 6px 0 var(--x-shadow)}
+.lead:before{height:6px;background:var(--x-pink)}
+.lead h1{font-weight:600;letter-spacing:0}
+.row h2{font-weight:500;letter-spacing:0}
+.num{font:700 40px/1 var(--brand);-webkit-text-stroke:0;color:var(--num-fill)}
+.row:hover .num{color:var(--x-pink)}
+.stats b{font-family:var(--brand);color:var(--x-cyan)}
+.chip,.mono{border-radius:0}
+.support .btn{box-shadow:3px 3px 0 var(--x-shadow)}
+:root[data-theme="light"] .label{color:var(--hot)}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .label{color:var(--hot)}}

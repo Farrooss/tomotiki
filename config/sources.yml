@@ -766,3 +766,53 @@
   feed: https://blog.python.org/feeds/posts/default
   weight: 0.5
   topics: [open-source]
+
+# --- Blogs (Blogs page and "From the bloggers"; listed, never ranked) — added 2026-12-12 ---
+- id: pluralistic
+  name: Pluralistic
+  feed: https://pluralistic.net/feed/
+  weight: 0.5
+  kind: blog
+  site: https://pluralistic.net/
+- id: benedict-evans
+  name: Benedict Evans
+  feed: https://www.ben-evans.com/benedictevans?format=rss
+  weight: 0.5
+  kind: blog
+  site: https://www.ben-evans.com/
+- id: one-useful-thing
+  name: One Useful Thing
+  feed: https://www.oneusefulthing.org/feed
+  weight: 0.5
+  kind: blog
+  site: https://www.oneusefulthing.org/
+- id: julia-evans
+  name: Julia Evans
+  feed: https://jvns.ca/atom.xml
+  weight: 0.5
+  kind: blog
+  site: https://jvns.ca/
+- id: troy-hunt
+  name: Troy Hunt
+  feed: https://www.troyhunt.com/rss/
+  weight: 0.5
+  kind: blog
+  site: https://www.troyhunt.com/
+- id: interconnected
+  name: Interconnected
+  feed: https://interconnected.org/home/feed
+  weight: 0.5
+  kind: blog
+  site: https://interconnected.org/
+- id: wheres-your-ed-at
+  name: Where's Your Ed At
+  feed: https://www.wheresyoured.at/rss/
+  weight: 0.5
+  kind: blog
+  site: https://www.wheresyoured.at/
+- id: dan-luu
+  name: Dan Luu
+  feed: https://danluu.com/atom.xml
+  weight: 0.5
+  kind: blog
+  site: https://danluu.com/

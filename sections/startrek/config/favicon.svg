@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#000000"/>
+  <!-- "t": stem with a curved foot, and a crossbar -->
+  <path d="M15 12h8v29c0 3 1.4 4.3 4.2 4.3H31v7.2h-5.2C18.8 52.5 15 49 15 42.2z" fill="#ff9c3a"/>
+  <rect x="9" y="21" width="21" height="7" rx="1" fill="#ff9c3a"/>
+  <circle cx="41" cy="47.5" r="5" fill="#ff9c3a"/>
+  <circle cx="53" cy="47.5" r="5" fill="#cc99ff"/>
+</svg>

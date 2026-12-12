@@ -188,3 +188,29 @@
     keywords: 'intitle:AYANEO OR intitle:"GPD Win" OR intitle:"GPD Pocket" OR intitle:OneXPlayer OR intitle:OneXFly OR intitle:"Zotac Zone"'
   weight: 0.6
   require: '(?i)ayaneo|gpd (win|pocket|micropc|duo)|onexplayer|onexfly|zotac zone'
+
+# --- Blogs (Blogs page; listed, never ranked) — added 2026-12-12 ---
+- id: libretro-blog
+  name: Libretro
+  feed: https://www.libretro.com/index.php/feed/
+  weight: 0.5
+  kind: blog
+  site: https://www.libretro.com/
+- id: retrorgb
+  name: RetroRGB
+  feed: https://www.retrorgb.com/feed
+  weight: 0.5
+  kind: blog
+  site: https://www.retrorgb.com/
+- id: wololo
+  name: Wololo
+  feed: https://wololo.net/feed/
+  weight: 0.5
+  kind: blog
+  site: https://wololo.net/
+- id: dolphin-blog
+  name: Dolphin Emulator
+  feed: https://dolphin-emu.org/blog/feeds/
+  weight: 0.5
+  kind: blog
+  site: https://dolphin-emu.org/

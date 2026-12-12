@@ -124,3 +124,23 @@
     country: GB
     days: 4
   weight: 0.8
+
+# --- More fan blogs (Blogs page; listed, never ranked) — added 2026-12-12 ---
+- id: republik-of-mancunia
+  name: The Republik of Mancunia
+  feed: https://www.therepublikofmancunia.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://www.therepublikofmancunia.com/
+- id: busby-babe
+  name: The Busby Babe
+  feed: https://www.thebusbybabe.com/rss/index.xml
+  weight: 0.5
+  kind: blog
+  site: https://www.thebusbybabe.com/
+- id: utd-district
+  name: Utd District
+  feed: https://www.utddistrict.co.uk/feed/
+  weight: 0.5
+  kind: blog
+  site: https://www.utddistrict.co.uk/

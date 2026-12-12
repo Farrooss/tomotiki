@@ -23,6 +23,11 @@ at the root of a (sub)domain.
     themes/        a gallery of every theme with live preview links (site.yml theme_gallery: true)
     archive/index.html              every archived day, newest first          -> /archive/
     archive/YYYY-MM-DD/index.html   that day's top stories (tomopress/archive.py)
+    blogs/index.html    every recent post of the kind: blog sources, newest first (site.yml
+                        blogs_page; only when the site has blog sources)        -> /blogs/
+    links/index.html    config/links.yml, grouped (only when the file has links) -> /links/
+The rail ends with the blogs box, a links box and, when site.yml `patreon:` is enabled, a
+support box; the footer links to /blogs/, /links/ and the Patreon page.
 
 Owner edits (config/edits.yml, tomopress/edits.py) apply to every page: hidden stories are
 dropped, fixed headlines replace the automatic ones, pinned stories lead the front page, their
@@ -63,6 +68,9 @@ STATIC = PKG_ROOT / "static"
 TOP_ROWS = 15        # index shows lead + 02..15
 JUST_IN = 12
 TICKER = 8
+BLOGS_RAIL = 8       # newest post per blog in the rail
+BLOGS_PAGE = 60      # posts on /blogs/
+LINKS_RAIL = 8       # links in the rail box (all of them on /links/)
 HEATING = 5
 FEED_ITEMS = 30
 OUTLET_CHIPS = 5
@@ -82,7 +90,7 @@ BADGE_COLOURS = ["var(--badge-hot)", themes.BADGE_FIXED[0], themes.BADGE_FIXED[1
 # Right-to-left scripts: the page gets dir="rtl" and the layout mirrors.
 RTL_LANGS = {"ar", "he", "iw", "fa", "ur", "ps", "sd", "ug", "yi", "dv", "ckb"}
 RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "sitemap", "robots",
-                  "404", "theme", "themes", "archive"}
+                  "404", "theme", "themes", "archive", "links"}
 NEARBY_DAYS = 14        # days listed beside an archive day
 DESCRIPTION_MAX = 160   # search engines cut meta descriptions around here
 JSONLD_ITEMS = 10       # stories listed in each page's structured data
@@ -339,7 +347,7 @@ def stats(articles: list[Article], now: datetime) -> dict:
 
 # ---------- rendering ----------
 
-def blog_posts(articles: list[Article], limit: int = 8) -> list[Article]:
+def blog_posts(articles: list[Article], limit: int = BLOGS_RAIL) -> list[Article]:
     """Newest post per blog (kind: blog sources), newest first."""
     seen: set[str] = set()
     out = []
@@ -350,12 +358,31 @@ def blog_posts(articles: list[Article], limit: int = 8) -> list[Article]:
     return out[:limit]
 
 
+def all_blog_posts(articles: list[Article], limit: int = BLOGS_PAGE) -> list[Article]:
+    """Every blog post, newest first (for /blogs/); one per address."""
+    seen: set[str] = set()
+    out = []
+    for a in sorted((a for a in articles if a.kind == "blog"), key=lambda a: _aware(a.published), reverse=True):
+        if a.url not in seen:
+            seen.add(a.url)
+            out.append(a)
+    return out[:limit]
+
+
+def link_host(url: str) -> str:
+    """example.com for https://www.example.com/path (shown beside a link)."""
+    from urllib.parse import urlsplit
+
+    host = urlsplit(url).hostname or url
+    return host[4:] if host.startswith("www.") else host
+
+
 def _env() -> Environment:
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "xml"]),
                       trim_blocks=True, lstrip_blocks=True)
     env.globals.update(iso=iso, fmt_age=fmt_age, topic_label=topic_label, topic_class=topic_class,
                        topic_page=topic_page, badge_colour=badge_colour, badge_letter=badge_letter,
-                       heat_dots=heat_dots, pulse_bars=pulse_bars, plural=plural)
+                       heat_dots=heat_dots, pulse_bars=pulse_bars, plural=plural, link_host=link_host)
     env.filters["thousands"] = lambda n: f"{n:,}"
     return env
 
@@ -484,6 +511,9 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
     asset_v["themes"] = hashlib.sha1("".join(preview_css.values()).encode()).hexdigest()[:8]
     top_score = max((s.score for s in stories), default=0.0)
     env.globals["heat"] = lambda s: heat(s, top_score)
+    cfg = config.load()
+    blogs_on = site.blogs_page and bool(cfg.enabled_sources(kind="blog"))
+    links_flat = cfg.all_links
     custom_css = brand_files.get("custom.css")
     if custom_css:
         asset_v["custom.css"] = hashlib.sha1(custom_css.encode()).hexdigest()[:8]
@@ -502,6 +532,11 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         "custom_css": bool(custom_css),
         "logo_html": Markup(brand_files["logo.html"]) if brand_files.get("logo.html") else None,
         "blogs": blog_posts(articles),
+        "blogs_page": blogs_on,
+        "rail_links": links_flat[:LINKS_RAIL],
+        "links_more": len(links_flat) > LINKS_RAIL or len(cfg.links) > 1,
+        "links_page": bool(links_flat),
+        "patreon": site.patreon if site.patreon.on else None,
         "asset_v": asset_v,
         "now": now,
         "base_url": base_url,
@@ -550,6 +585,15 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
                lead=members[0], rows=members[1:], first_rank=2,
                lead_label=L["biggest_in"].format(topic=topic_label(t)),
                rows_label=L["more_in"].format(topic=topic_label(t)))
+
+    if blogs_on:
+        render("blogs.html", "blogs/", None, current="blogs", title=L["blogs_title"],
+               posts=all_blog_posts(articles))
+    if links_flat:
+        render("links.html", "links/", None, current="links", title=L["links"], groups=cfg.links)
+    for folder, on in (("blogs", blogs_on), ("links", bool(links_flat))):
+        if not on:
+            shutil.rmtree(out / folder, ignore_errors=True)   # switched off since the last build
 
     lastmod: dict[str, datetime] = {}
     if archive:

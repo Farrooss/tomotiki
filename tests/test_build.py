@@ -226,6 +226,23 @@ def test_lead_outlet_chips_link_to_each_outlets_article(site):
         assert re.search(r"<details class=\"more\">.*<a href=", box, re.S)
 
 
+
+def test_row_lists_the_other_outlets_as_links(site):
+    html = (site / "index.html").read_text()
+    rows = re.findall(r'<article class="row".*?</article>', html, re.S)
+    multi = [r for r in rows if '<ul class="also"' in r]
+    assert multi, "rows covered by several outlets should list the others"
+    for r in multi:
+        lead = re.search(r"<b>([^<]+)</b>", r).group(1)
+        also = r.split('<ul class="also"', 1)[1]
+        names = re.findall(r'<a href="https?://[^"]+"[^>]*>([^<]+)</a>', also)
+        assert lead not in names                       # the lead outlet is already above the headline
+        assert len(set(names)) == len(names)
+        shown = also.split("<details", 1)[0]
+        assert len(re.findall(r"<li><(?:a|span)", shown)) <= 3   # three, then "+N" opens the rest
+    one = [r for r in rows if re.search(r'<div class="n">1</div>', r)]
+    assert all('class="also"' not in r for r in one)
+
 # ---------- theme for any niche, language and size ----------
 
 from tests.conftest import use_config  # noqa: E402

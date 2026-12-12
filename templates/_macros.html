@@ -12,6 +12,15 @@
 {% endif %}
 {%- endmacro %}
 
+{# the other outlets on a story row, each linked to its own article (the lead outlet is above the headline) #}
+{% macro also(s, shown=3) -%}
+{% set others = s.outlets | reject('equalto', s.source_name) | list %}
+{% if others %}{% set links = outlet_links(s) %}
+{% macro one(o) %}<li>{% if links[o] %}<a href="{{ links[o] }}" title="{{ L.outlet_story.format(outlet=o) }}">{{ o }}</a>{% else %}<span>{{ o }}</span>{% endif %}</li>{% endmacro %}
+<ul class="also" aria-label="{{ L.outlets }} {{ L.covering }}">{% for o in others[:shown] %}{{ one(o) }}{% endfor %}{% if others | length > shown %}<li><details class="more"><summary aria-label="{{ L.more_outlets.format(n=others | length - shown) }}">+{{ others | length - shown }}</summary><ul>{% for o in others[shown:] %}{{ one(o) }}{% endfor %}</ul></details></li>{% endif %}</ul>
+{% endif %}
+{%- endmacro %}
+
 {% macro row(s, rank) %}
 <article class="row{% if solo %} solo{% endif %}" style="--heat:{{ heat(s) }}">
   <div class="num" aria-hidden="true">{{ '%02d' % rank }}</div>
@@ -22,7 +31,7 @@
     {% if s.description %}<p>{{ s.description }}</p>{% endif %}
   </div>
   {% if not solo %}
-  <div class="heat"><div class="n">{{ s.outlet_count }}</div><div class="l">{{ L.outlet if s.outlet_count == 1 else L.outlets }}</div><div class="dots" aria-hidden="true">{% for d in heat_dots(s.outlet_count) %}<i{% if d %} class="{{ d }}"{% endif %}></i>{% endfor %}</div></div>
+  <div class="heat"><div class="n">{{ s.outlet_count }}</div><div class="l">{{ L.outlet if s.outlet_count == 1 else L.outlets }}</div><div class="dots" aria-hidden="true">{% for d in heat_dots(s.outlet_count) %}<i{% if d %} class="{{ d }}"{% endif %}></i>{% endfor %}</div>{{ also(s) }}</div>
   {% endif %}
 </article>
 {% endmacro %}

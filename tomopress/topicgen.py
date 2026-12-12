@@ -46,7 +46,7 @@ MAX_WORDS = 30          # per topic, after cleaning
 MIN_TOPICS, MAX_TOPICS = 6, 12
 WORD_MAX_SHARE = 0.25   # one pattern alone matching more headlines than this is too generic
 # Page names the site builder uses at the top level; a topic slug must not collide with them.
-RESERVED = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "top", "topics",
+RESERVED = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "links", "top", "topics",
             "rss", "about", "404", "assets", "site"}
 
 DEFAULT_HEADER = """\

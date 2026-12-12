@@ -17,14 +17,8 @@ entities: devices, companies, chips, prices and games
 threshold: 0.78
 rewrite: true
 credit: false
-# Teal, the colour of a screen glow; the logo's "t" and the hottest stories take it.
-# tomotiki's own look (pulse) with this section's colours; all themes: docs/THEMES.md
-theme: pulse
-accent:
-  hot: "#2ec4b6"
-  warm: "#a78bfa"
-  hot_light: "#0f8a80"
-  warm_light: "#6a52d4"
+# Retro (owner, 2026-12-12): pixel logo and arcade colours; the theme's own colours. All themes: docs/THEMES.md
+theme: retro
 base_url: https://handhelds.tomotiki.app/
 # Owner, 2026-12-07: no Nintendo or console news, less mainstream. Drop articles about Nintendo,
 # Switch and PlayStation, unless they are about emulation or one of the enthusiast devices

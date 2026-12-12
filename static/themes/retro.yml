@@ -1,0 +1,79 @@
+# tomopress theme: retro. Format: docs/THEMES.md
+label: Retro
+kind: original
+description: "An 8-bit evening: deep arcade purple, pixel headlines, coin yellow and hot pink, square cards with hard pixel shadows and a striped band of colour."
+color_mode: dark
+fonts:
+- Pixelify Sans:wght@400;500;600;700
+- IBM Plex Sans:wght@400;500;600
+- Space Mono:wght@400;700
+stacks:
+  headline: "\"Pixelify Sans\",\"Courier New\",monospace"
+  body: "\"IBM Plex Sans\",system-ui,sans-serif"
+  mono: "\"Space Mono\",ui-monospace,monospace"
+  brand: "\"Pixelify Sans\",\"Courier New\",monospace"
+shape:
+  card: "0px"
+  chip: "0px"
+  pill: "0px"
+favicon:
+  bg: "#16132a"
+  ink: "#ffd23f"
+dark:
+  ink: "#16132a"
+  ink2: "#1f1b38"
+  ink3: "#2a2548"
+  rule: "#3b3463"
+  paper: "#f6f2ff"
+  soft: "#cfc8ec"
+  mute: "#9f97c4"
+  hot: "#ff5ca8"
+  warm: "#ffd23f"
+  cool: "#45dcff"
+  violet: "#b89aff"
+  green: "#7df36b"
+  on_accent: "#16132a"
+  strong: "#ffffff"
+  orig: "#9f97c4"
+  num_stroke: "#5a5288"
+  num_fill: "#5a5288"
+  tint: rgba(255,255,255,.04)
+  tint2: rgba(255,255,255,.07)
+  strip: rgba(0,0,0,.3)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 22%,#fff)
+  x_shadow: "#07060f"
+  x_pink: "#ff5ca8"
+  x_coin: "#ffd23f"
+  x_cyan: "#45dcff"
+  x_lime: "#7df36b"
+light:
+  ink: "#efe8d6"
+  ink2: "#fbf7ea"
+  ink3: "#e5dcc5"
+  rule: "#cdc2a6"
+  paper: "#1d1830"
+  soft: "#3f3856"
+  mute: "#5c5570"
+  hot: "#b8175d"
+  warm: "#875f00"
+  cool: "#006a85"
+  violet: "#5b34b0"
+  green: "#2c6e22"
+  on_accent: "#ffffff"
+  strong: "#000000"
+  orig: "#5c5570"
+  num_stroke: "#857d97"
+  num_fill: "#6a6380"
+  tint: rgba(0,0,0,.03)
+  tint2: rgba(0,0,0,.05)
+  strip: rgba(255,255,255,.55)
+  glow1: transparent
+  glow2: transparent
+  scan: color-mix(in srgb,var(--hot) 55%,#fff)
+  x_shadow: "#1d1830"
+  x_pink: "#b8175d"
+  x_coin: "#875f00"
+  x_cyan: "#006a85"
+  x_lime: "#2c6e22"

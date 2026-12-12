@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ts, badge with context %}
+{% block main %}
+<section class="zone" aria-labelledby="blogs-title">
+  <h1 class="label" id="blogs-title">{{ L.blogs_title }}</h1>
+  <p class="arch-intro">{{ L.blogs_intro }}</p>
+  {% if not posts %}
+  <p class="arch-intro">{{ L.blogs_empty }}</p>
+  {% else %}
+  <ul class="bl bl-page">
+    {% for a in posts %}
+    <li><div class="by">{{ badge(a.source_name) }}<b>{{ a.source_name }}</b><span aria-hidden="true">·</span>{{ ts(a.published, 'ago') }}</div><a href="{{ a.url }}">{{ a.title }}</a>{% if a.summary %}<p>{{ a.summary | truncate(220) }}</p>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

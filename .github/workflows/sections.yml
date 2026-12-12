@@ -49,7 +49,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        section: [manutd, handhelds]
+        section: [manutd, handhelds, startrek]
     concurrency:
       group: section-${{ matrix.section }}-${{ github.ref_name }}
       cancel-in-progress: false

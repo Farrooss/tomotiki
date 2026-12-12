@@ -1,0 +1,132 @@
+# Sources for the Star Trek section (2026-12-12): dedicated Star Trek news sites first, then
+# entertainment outlets filtered to Star Trek, then fan blogs for the Blogs page.
+#
+#   id       short lowercase slug, unique
+#   name     display name shown on the page
+#   feed     RSS/Atom URL, or a google_news: block for a Google News search
+#   weight   0.5 small blog .. 3.0 biggest outlets. Dedicated Trek sites weigh most here.
+#   require  regex; only articles whose title/summary match it are kept (general feeds)
+#   kind     blog: listed on the Blogs page and in "From the bloggers", never ranked
+#   enabled  false pauses a source
+#
+# Checked by CI on every run (sections.yml "Report sources" annotation).
+
+# --- Dedicated Star Trek news sites -------------------------------------------
+- id: trekmovie
+  name: TrekMovie
+  feed: https://trekmovie.com/feed/
+  weight: 3.0
+  site: https://trekmovie.com/
+- id: trekcore
+  name: TrekCore
+  feed: https://trekcore.com/blog/feed/
+  weight: 2.5
+  site: https://trekcore.com/
+- id: treknews
+  name: TrekNews.net
+  feed: https://treknews.net/feed/
+  weight: 2.0
+  site: https://treknews.net/
+- id: startrek-com
+  name: StarTrek.com
+  google_news:
+    site: startrek.com
+  weight: 2.5
+  site: https://www.startrek.com/
+
+# --- Entertainment outlets, Star Trek stories only ------------------------------
+- id: screenrant
+  name: Screen Rant
+  google_news:
+    site: screenrant.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://screenrant.com/
+- id: denofgeek
+  name: Den of Geek
+  google_news:
+    site: denofgeek.com
+    keywords: '"Star Trek"'
+  weight: 1.5
+  site: https://www.denofgeek.com/
+- id: collider
+  name: Collider
+  google_news:
+    site: collider.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://collider.com/
+- id: deadline
+  name: Deadline
+  google_news:
+    site: deadline.com
+    keywords: '"Star Trek"'
+  weight: 2.0
+  site: https://deadline.com/
+- id: variety
+  name: Variety
+  google_news:
+    site: variety.com
+    keywords: '"Star Trek"'
+  weight: 2.0
+  site: https://variety.com/
+- id: hollywood-reporter
+  name: The Hollywood Reporter
+  google_news:
+    site: hollywoodreporter.com
+    keywords: '"Star Trek"'
+  weight: 2.0
+  site: https://www.hollywoodreporter.com/
+- id: io9
+  name: Gizmodo
+  google_news:
+    site: gizmodo.com
+    keywords: '"Star Trek"'
+  weight: 1.5
+  site: https://gizmodo.com/
+- id: polygon
+  name: Polygon
+  feed: https://www.polygon.com/rss/index.xml
+  require: '(?i)star ?trek|starfleet|strange new worlds|lower decks|picard'
+  weight: 1.5
+  site: https://www.polygon.com/
+- id: cbr
+  name: CBR
+  google_news:
+    site: cbr.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://www.cbr.com/
+- id: bleeding-cool
+  name: Bleeding Cool
+  google_news:
+    site: bleedingcool.com
+    keywords: 'intitle:"Star Trek"'
+  weight: 1.0
+  site: https://bleedingcool.com/
+
+# --- Fan blogs (Blogs page, not ranked) -----------------------------------------
+- id: redshirts-always-die
+  name: Redshirts Always Die
+  feed: https://redshirtsalwaysdie.com/feed/
+  weight: 0.7
+  kind: blog
+  site: https://redshirtsalwaysdie.com/
+- id: trek-collective
+  name: The Trek Collective
+  feed: https://trekcollective.blogspot.com/feeds/posts/default
+  weight: 0.5
+  kind: blog
+  site: https://trekcollective.blogspot.com/
+- id: daily-star-trek-news
+  name: Daily Star Trek News
+  feed: https://dailystartreknews.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://dailystartreknews.com/
+- id: trek-geeks
+  name: TrekGeeks
+  feed: https://trekgeeks.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://trekgeeks.com/

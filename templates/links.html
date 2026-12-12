@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="zone" aria-labelledby="links-title">
+  <h1 class="label" id="links-title">{{ L.links }}</h1>
+  <p class="arch-intro">{{ L.links_intro }}</p>
+  {% for g in groups %}
+  {% if g.title %}<h2 class="label gap">{{ g.title }}</h2>{% endif %}
+  <ul class="lk lk-page">
+    {% for l in g.links %}
+    <li><a href="{{ l.url }}">{{ l.name }}</a><small>{{ link_host(l.url) }}</small>{% if l.note %}<span>{{ l.note }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
+{% set rail_links = [] %}{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

@@ -179,6 +179,13 @@ def render_site_yml(a: Answers) -> str:
         "",
         "# Your own web address, if you use a custom domain. Leave it out for the GitHub Pages address.",
         "# base_url: https://news.example.com/",
+        "",
+        "# A small \"Support\" box and footer link for your Patreon page (off until you turn it on).",
+        "# patreon:",
+        "#   enabled: true",
+        "#   url: https://www.patreon.com/yourname",
+        "",
+        "# Links for the Links box and /links/ page go in config/links.yml (docs/CONFIG.md).",
     ]
     theme_help = [f"#   {t.name:9} {t.description}" for t in themes.THEMES.values()]
     lines += ["", "# The look of the site (colours, fonts, shapes). Every look has a dark and a light mode;",

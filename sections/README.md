@@ -7,6 +7,7 @@ repo's top-level `config/` and `data/` (https://tech.tomotiki.app/).
 |---|---|---|
 | Man United | https://manutd.tomotiki.app/ | `manutd/` |
 | Handheld gaming | https://handhelds.tomotiki.app/ | `handhelds/` |
+| Star Trek | https://startrek.tomotiki.app/ | `startrek/` |
 
 A section is the same tomopress engine pointed at its folder with `TOMOPRESS_ROOT`:
 

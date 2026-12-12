@@ -16,14 +16,8 @@ entities: players, managers, clubs, fees and scores
 threshold: 0.78
 rewrite: true
 credit: false
-# United red; the logo's "t" and the hottest stories take this colour.
-# tomotiki's own look (pulse) with this section's colours; all themes: docs/THEMES.md
-theme: pulse
-accent:
-  hot: "#e0262f"
-  warm: "#f2b705"
-  hot_light: "#b5121b"
-  warm_light: "#9a6c00"
+# Breaking: match-day red on white with a red live bar (picked 2026-12-12); the theme's own colours. All themes: docs/THEMES.md
+theme: breaking
 base_url: https://manutd.tomotiki.app/
 # Owner, 2026-12-07: the team and the club only, no tabloid celebrity stories (players' cars,
 # dinners, partners, reality TV) and no betting. Applies to stored articles on the next run too.

@@ -1,0 +1,15 @@
+# Links box and /links/ page (docs/CONFIG.md, "links.yml"). Every tomotiki site links to the others.
+- title: tomotiki sites
+  links:
+    - name: tomotiki tech
+      url: https://tech.tomotiki.app/
+      note: Tech news with a pulse
+    - name: tomotiki manutd
+      url: https://manutd.tomotiki.app/
+      note: Manchester United news
+    - name: tomotiki handhelds
+      url: https://handhelds.tomotiki.app/
+      note: Handheld gaming and emulation
+    - name: tomotiki startrek
+      url: https://startrek.tomotiki.app/
+      note: Star Trek fan news

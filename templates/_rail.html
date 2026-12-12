@@ -29,6 +29,25 @@
       <li><div class="by">{{ badge(a.source_name) }}<b>{{ a.source_name }}</b><span aria-hidden="true">·</span>{{ ts(a.published, 'long') }}</div><a href="{{ a.url }}">{{ a.title }}</a></li>
       {% endfor %}
     </ul>
+    {% if blogs_page %}<a class="more" href="{{ root }}blogs/">{{ L.blogs_all }}<span aria-hidden="true"> →</span></a>{% endif %}
+  </section>
+  {% endif %}
+  {% if rail_links %}
+  <section class="card links">
+    <h2 class="label">{{ L.links }}</h2>
+    <ul class="lk">
+      {% for l in rail_links %}
+      <li><a href="{{ l.url }}">{{ l.name }}</a>{% if l.note %}<span>{{ l.note }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+    {% if links_more %}<a class="more" href="{{ root }}links/">{{ L.links_all }}<span aria-hidden="true"> →</span></a>{% endif %}
+  </section>
+  {% endif %}
+  {% if patreon %}
+  <section class="card support">
+    <h2 class="label">{{ L.patreon_title.format(name=site.name) }}</h2>
+    <p>{{ patreon.text or L.patreon_text.format(name=site.name) }}</p>
+    <a class="btn" href="{{ patreon.url }}" rel="noopener">{{ patreon.button or L.patreon_button }}</a>
   </section>
   {% endif %}
 </aside>

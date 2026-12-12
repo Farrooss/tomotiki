@@ -73,6 +73,19 @@ it is what the next Claude session starts from.
 6. Watch CI timing: cron is best-effort; the `.cache` (fastembed model + embeddings) must restore or each run re-embeds (~35s).
 
 ## Log
+
+### 2026-12-12 — Star Trek section, new themes, blogs, links and other outlets on rows
+- New section `sections/startrek/` → https://startrek.tomotiki.app/ (Bridge theme, 14 news sources,
+  4 fan blogs, 6 topics). Added to the `sections.yml` matrix; the custom-domain route in its
+  `wrangler.jsonc` creates the DNS record on first deploy.
+- Themes (owner): tech → `terminal`, handhelds → `retro` (new in the template), manutd → `breaking`
+  (picked: match-day red with a live bar). Section accent overrides removed so each theme's own
+  colours show.
+- Engine from the template: `/blogs/` page, Links box and `/links/` page (`config/links.yml`), an
+  optional Patreon box (off), and story rows that list the other outlets as links beside the dots.
+- Every site has `links.yml` linking all four tomotiki sites, and new `kind: blog` feeds (8 tech,
+  3 more manutd, 4 handhelds, 4 startrek). Feeds were not checkable from the build machine: read the
+  "Report sources" annotation after the first run and disable any that fail.
 ### 2026-12-12 (themes)
 - Follow-up (27fd271): seven sci-fi inspired themes, all 27 in the gallery: bridge, hyperspace,
   spice, redeye, neon, monolith and grid. Previews with `?theme=<name>`; the sites stay on pulse.

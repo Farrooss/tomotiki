@@ -3,6 +3,7 @@
     config/site.yml      name, tagline, subject, language, colours, pace, labels ...
     config/sources.yml   the feeds to read
     config/topics.yml    topic rules (optional; no topics = just Top + Latest)
+    config/links.yml     links for the Links box and /links/ page (optional)
 
 The engine never hard-codes a subject. Every stage asks this module.
 
@@ -177,6 +178,16 @@ DEFAULT_LABELS: dict[str, str] = {
     "themes_preview": "Preview",
     "themes_current": "In use",
     "themes_contrast": "Text contrast {ratio}:1",
+    "blogs_title": "Blogs",
+    "blogs_intro": "The newest posts from the blogs this site follows, newest first. Blog posts are listed, not ranked.",
+    "blogs_all": "All blog posts",
+    "blogs_empty": "No blog posts yet. They appear after the next update.",
+    "links": "Links",
+    "links_intro": "Other places worth a visit.",
+    "links_all": "All links",
+    "patreon_title": "Support {name}",
+    "patreon_text": "{name} is free to read and has no ads. If it is useful to you, you can support it on Patreon.",
+    "patreon_button": "Support on Patreon",
     # theme-builder: add new labels above this line
 }
 
@@ -228,6 +239,36 @@ class Accent(BaseModel):
         return v.lower()
 
 
+PATREON_URL = re.compile(r"https://(www\.)?patreon\.com/[A-Za-z0-9_\-./?=&%]+")
+
+
+class Patreon(BaseModel):
+    """An optional "Support us on Patreon" box in the rail and a link in the footer. Off by default."""
+
+    enabled: bool = False
+    url: str = ""        # your Patreon page, e.g. https://www.patreon.com/yourname
+    text: str = ""       # one or two sentences; default: the patreon_text label
+    button: str = ""     # the button's words; default: the patreon_button label
+
+    @field_validator("url")
+    @classmethod
+    def _url(cls, v: str) -> str:
+        v = (v or "").strip()
+        if v and not PATREON_URL.fullmatch(v):
+            raise ValueError(f"url must be your Patreon page, like https://www.patreon.com/yourname (got {v!r})")
+        return v
+
+    @model_validator(mode="after")
+    def _needs_url(self) -> "Patreon":
+        if self.enabled and not self.url:
+            raise ValueError("enabled: true needs url: your Patreon page, like https://www.patreon.com/yourname")
+        return self
+
+    @property
+    def on(self) -> bool:
+        return self.enabled and bool(self.url)
+
+
 class SiteConfig(BaseModel):
     name: str                                  # shown as the wordmark, in titles and the feed
     tagline: str = ""                          # one or two short lines (use \n for a break)
@@ -257,6 +298,8 @@ class SiteConfig(BaseModel):
     bing_site_verification: str = ""           # Bing Webmaster Tools msvalidate.01 code
     timezone: str = "UTC"                      # IANA name, e.g. Europe/Berlin: when an archive day starts
     labels: dict[str, str] = Field(default_factory=dict)  # override any DEFAULT_LABELS entry
+    blogs_page: bool = True                    # /blogs/: every recent post of the kind: blog sources
+    patreon: Patreon = Field(default_factory=Patreon)   # optional support box (off by default)
 
     @field_validator("name", "subject")
     @classmethod
@@ -537,6 +580,36 @@ class SourceEntry(BaseModel):
                       require=self.require, exclude=self.exclude)
 
 
+class Link(BaseModel):
+    """One entry of config/links.yml."""
+
+    name: str
+    url: str
+    note: str = ""        # a few words shown under the name
+
+    @field_validator("name")
+    @classmethod
+    def _name(cls, v: str) -> str:
+        if not v.strip():
+            raise ValueError("must not be empty")
+        return v.strip()
+
+    @field_validator("url")
+    @classmethod
+    def _url(cls, v: str) -> str:
+        v = v.strip()
+        if not re.fullmatch(r"https?://[^\s<>\"']+", v):
+            raise ValueError(f"url must start with https:// (got {v!r})")
+        return v
+
+
+class LinkGroup(BaseModel):
+    """A titled group of links in config/links.yml."""
+
+    title: str = ""
+    links: list[Link] = Field(min_length=1)
+
+
 class TopicRule(BaseModel):
     slug: str
     label: str = ""
@@ -571,6 +644,11 @@ class Config:
     site: SiteConfig
     sources: list[SourceEntry]
     topics: list[TopicRule]
+    links: list[LinkGroup] = ()
+
+    @property
+    def all_links(self) -> list[Link]:
+        return [link for g in self.links for link in g.links]
 
     def enabled_sources(self, kind: str | None = None) -> list[Source]:
         return [e.to_source(self.site) for e in self.sources
@@ -657,6 +735,23 @@ def load_sources(path: Path) -> list[SourceEntry]:
     return entries
 
 
+def load_links(path: Path) -> list[LinkGroup]:
+    """config/links.yml (optional): groups with a title and links, or a plain list of links."""
+    raw = _read_yaml(path, [])
+    if isinstance(raw, dict):
+        raw = raw.get("links", raw.get("groups", []))
+    if not isinstance(raw, list):
+        raise ConfigError(f"{path.name} must be a list (each entry starting with '- ')")
+    if raw and all(isinstance(x, dict) and "url" in x for x in raw):
+        raw = [{"title": "", "links": raw}]   # a plain list of links: one group without a title
+    from pydantic import TypeAdapter
+
+    try:
+        return TypeAdapter(list[LinkGroup]).validate_python(raw)
+    except ValidationError as e:
+        raise _explain(path, e, raw) from None
+
+
 def load_topics(path: Path) -> list[TopicRule]:
     rules = _load_list(path, TopicRule, "topics")
     slugs = [r.slug for r in rules]
@@ -670,7 +765,8 @@ def load_topics(path: Path) -> list[TopicRule]:
 def _load_cached(root: str, cdir: str) -> Config:
     c = Path(cdir)
     return Config(root=Path(root), config_dir=c, site=load_site(c / "site.yml"),
-                  sources=load_sources(c / "sources.yml"), topics=load_topics(c / "topics.yml"))
+                  sources=load_sources(c / "sources.yml"), topics=load_topics(c / "topics.yml"),
+                  links=load_links(c / "links.yml"))
 
 
 def load() -> Config:
