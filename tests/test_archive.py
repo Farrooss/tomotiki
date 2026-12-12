@@ -52,6 +52,17 @@ def test_runs_merge_peak_and_best_rank(data):
     assert [s.id for s in archive.load_day(date(2026, 12, 2))] == ["a-new", "b"]
 
 
+def test_story_that_splits_in_two_keeps_one_history(data):
+    archive.run([story(id="a", article_ids=["x1", "x2"], score=5.0)], NOW, edits.Edits())
+    # later the cluster splits: two stories each keep one of its articles
+    p1 = story(id="p1", article_ids=["x1"], score=2.0)
+    p2 = story(id="p2", article_ids=["x2"], score=1.0)
+    archive.run([p1, p2], NOW + timedelta(hours=2), edits.Edits())
+    items = {s.id: s for s in archive.load_day(date(2026, 12, 2))}
+    assert set(items) == {"p1", "p2"}
+    assert items["p1"].peak_score == 5.0 and items["p2"].peak_score == 1.0
+
+
 def test_day_follows_site_timezone(data, tmp_path, monkeypatch):
     site = (EXAMPLE / "site.yml").read_text() + "\ntimezone: Asia/Tokyo\n"
     use_config(monkeypatch, tmp_path / "cfg", site, (EXAMPLE / "sources.yml").read_text())

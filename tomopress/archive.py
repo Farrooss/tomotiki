@@ -106,10 +106,13 @@ def update_day(existing: list[ArchivedStory], top: list[Story], now: datetime) -
     # a story whose id changed (clusters merged) is found by a shared article
     by_article = {aid: s.id for s in existing for aid in s.article_ids}
     for rank, s in enumerate(top, 1):
-        old_id = s.id if s.id in by_id else next((by_article[a] for a in s.article_ids if a in by_article), None)
+        # by_id lookups only: two of today's stories can share an article with one saved story
+        # (a cluster split), and the first of them has already taken its place.
+        old_id = s.id if s.id in by_id else next(
+            (by_article[a] for a in s.article_ids if by_article.get(a) in by_id), None)
         new = _slim(s, rank, now)
-        if old_id is not None:
-            old = by_id.pop(old_id)
+        old = by_id.pop(old_id, None) if old_id is not None else None
+        if old is not None:
             new.peak_score = max(old.peak_score, new.peak_score)
             new.best_rank = min(old.best_rank or rank, rank)
             new.first_seen = min(old.first_seen, new.first_seen)
