@@ -36,7 +36,7 @@
   "topics": [
    "manager"
   ],
-  "score": 3.897316,
+  "score": 3.867236,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-12T08:01:33Z",
   "pulse": [
@@ -78,15 +78,15 @@
   "topics": [
    "matches"
   ],
-  "score": 3.007026,
+  "score": 2.983817,
   "first_seen": "2026-12-11T14:27:36Z",
   "last_updated": "2026-12-12T09:28:39Z",
   "pulse": [
    0,
    0,
    0,
-   0,
    1,
+   0,
    0,
    0,
    0
@@ -119,7 +119,7 @@
    "manager",
    "injuries"
   ],
-  "score": 2.042864,
+  "score": 1.995926,
   "first_seen": "2026-12-11T14:00:00Z",
   "last_updated": "2026-12-11T16:19:00Z",
   "pulse": [
@@ -158,7 +158,7 @@
    "matches",
    "injuries"
   ],
-  "score": 1.825511,
+  "score": 1.811421,
   "first_seen": "2026-12-11T14:15:53Z",
   "last_updated": "2026-12-12T08:03:39Z",
   "pulse": [
@@ -199,7 +199,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.547459,
+  "score": 1.511904,
   "first_seen": "2026-12-09T15:17:48Z",
   "last_updated": "2026-12-11T16:20:58Z",
   "pulse": [
@@ -233,12 +233,46 @@
   "topics": [
    "manager"
   ],
-  "score": 1.197043,
+  "score": 1.187804,
   "first_seen": "2026-12-12T05:30:00Z",
   "last_updated": "2026-12-12T05:30:00Z",
   "pulse": [
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8b046a46156d8e4090b7c0bcc08abc945eba6a84",
+  "article_ids": [
+   "8b046a46156d8e4090b7c0bcc08abc945eba6a84"
+  ],
+  "lead_article_id": "8b046a46156d8e4090b7c0bcc08abc945eba6a84",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHBzWVgwUmFOTlJfT1FjV2NwdEFwQnF4bnBlWEx2QUZ5MEc4eFRBYmhEZk9WMUx6TWVzWEhXNnFJYXUzVkUtX0J2QzNqb0tIckozeWo0VEEwNG5vVDVvMW42S1RzY0NsRTkxeDEycEl4RnZUd1c5bFY4UXdrZ1FlZVJYT1Q1bkVqc1R6RW1zS1BlN050amxIemtOMU1Tck11eU9lME4zN3J4eEFTcVFkWFV5akpWR1FJaXRrc2pR",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Man Utd and Aston Villa on RED ALERT as Napoli open door to Scott McTominay exit",
+  "headline": "Man Utd and Aston Villa on RED ALERT as Napoli open door to Scott McTominay exit",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 1.074817,
+  "first_seen": "2026-12-12T08:59:14Z",
+  "last_updated": "2026-12-12T08:59:14Z",
+  "pulse": [
+   0,
+   1,
    0,
    0,
    0,
@@ -279,47 +313,13 @@
   ],
   "outlet_count": 8,
   "topics": [],
-  "score": 1.092372,
+  "score": 1.067273,
   "first_seen": "2026-12-09T12:31:18Z",
   "last_updated": "2026-12-11T11:59:48Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8b046a46156d8e4090b7c0bcc08abc945eba6a84",
-  "article_ids": [
-   "8b046a46156d8e4090b7c0bcc08abc945eba6a84"
-  ],
-  "lead_article_id": "8b046a46156d8e4090b7c0bcc08abc945eba6a84",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHBzWVgwUmFOTlJfT1FjV2NwdEFwQnF4bnBlWEx2QUZ5MEc4eFRBYmhEZk9WMUx6TWVzWEhXNnFJYXUzVkUtX0J2QzNqb0tIckozeWo0VEEwNG5vVDVvMW42S1RzY0NsRTkxeDEycEl4RnZUd1c5bFY4UXdrZ1FlZVJYT1Q1bkVqc1R6RW1zS1BlN050amxIemtOMU1Tck11eU9lME4zN3J4eEFTcVFkWFV5akpWR1FJaXRrc2pR",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Man Utd and Aston Villa on RED ALERT as Napoli open door to Scott McTominay exit",
-  "headline": "Man Utd and Aston Villa on RED ALERT as Napoli open door to Scott McTominay exit",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 1.083177,
-  "first_seen": "2026-12-12T08:59:14Z",
-  "last_updated": "2026-12-12T08:59:14Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -345,7 +345,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.009157,
+  "score": 1.001368,
   "first_seen": "2026-12-12T06:32:11Z",
   "last_updated": "2026-12-12T06:32:11Z",
   "pulse": [
@@ -379,7 +379,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.888972,
+  "score": 0.88211,
   "first_seen": "2026-12-12T08:00:00Z",
   "last_updated": "2026-12-12T08:00:00Z",
   "pulse": [
@@ -419,7 +419,7 @@
    "transfers",
    "fans"
   ],
-  "score": 0.702869,
+  "score": 0.68672,
   "first_seen": "2026-12-10T19:49:26Z",
   "last_updated": "2026-12-11T09:32:00Z",
   "pulse": [
@@ -453,7 +453,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.683491,
+  "score": 0.667787,
   "first_seen": "2026-12-11T17:13:38Z",
   "last_updated": "2026-12-11T17:13:38Z",
   "pulse": [
@@ -487,7 +487,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.615933,
+  "score": 0.601781,
   "first_seen": "2026-12-11T17:01:49Z",
   "last_updated": "2026-12-11T17:01:49Z",
   "pulse": [
@@ -523,7 +523,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.613707,
+  "score": 0.599606,
   "first_seen": "2026-12-10T08:00:00Z",
   "last_updated": "2026-12-11T12:02:09Z",
   "pulse": [
@@ -559,7 +559,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.607929,
+  "score": 0.593961,
   "first_seen": "2026-12-10T18:45:25Z",
   "last_updated": "2026-12-11T06:53:05Z",
   "pulse": [
@@ -595,7 +595,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.56178,
+  "score": 0.548872,
   "first_seen": "2026-12-11T05:13:54Z",
   "last_updated": "2026-12-11T08:30:00Z",
   "pulse": [
@@ -629,7 +629,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.510288,
+  "score": 0.498563,
   "first_seen": "2026-12-11T15:57:31Z",
   "last_updated": "2026-12-11T15:57:31Z",
   "pulse": [
@@ -670,7 +670,7 @@
    "matches",
    "women"
   ],
-  "score": 0.501041,
+  "score": 0.489529,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-11T19:02:45Z",
   "pulse": [
@@ -705,7 +705,7 @@
    "injuries",
    "manager"
   ],
-  "score": 0.494046,
+  "score": 0.482695,
   "first_seen": "2026-12-11T15:35:07Z",
   "last_updated": "2026-12-11T15:35:07Z",
   "pulse": [
@@ -745,7 +745,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.459252,
+  "score": 0.4487,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-11T09:30:06Z",
   "pulse": [
@@ -784,7 +784,7 @@
    "ownership",
    "matches"
   ],
-  "score": 0.439902,
+  "score": 0.429794,
   "first_seen": "2026-12-09T05:30:00Z",
   "last_updated": "2026-12-11T14:49:02Z",
   "pulse": [
@@ -816,7 +816,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.377285,
+  "score": 0.368617,
   "first_seen": "2026-12-11T11:22:24Z",
   "last_updated": "2026-12-11T11:22:24Z",
   "pulse": [
@@ -850,7 +850,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.374546,
+  "score": 0.36594,
   "first_seen": "2026-12-11T13:36:19Z",
   "last_updated": "2026-12-11T13:36:19Z",
   "pulse": [
@@ -885,7 +885,7 @@
    "matches",
    "women"
   ],
-  "score": 0.342584,
+  "score": 0.334713,
   "first_seen": "2026-12-11T14:31:38Z",
   "last_updated": "2026-12-11T14:31:38Z",
   "pulse": [
@@ -917,7 +917,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.338822,
+  "score": 0.331038,
   "first_seen": "2026-12-11T13:48:28Z",
   "last_updated": "2026-12-11T13:48:28Z",
   "pulse": [
@@ -951,7 +951,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.334253,
+  "score": 0.326573,
   "first_seen": "2026-12-11T12:17:30Z",
   "last_updated": "2026-12-11T12:17:30Z",
   "pulse": [
@@ -985,7 +985,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.331657,
+  "score": 0.324036,
   "first_seen": "2026-12-11T12:12:06Z",
   "last_updated": "2026-12-11T12:12:06Z",
   "pulse": [
@@ -1020,7 +1020,7 @@
    "manager",
    "ownership"
   ],
-  "score": 0.325072,
+  "score": 0.317603,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-11T09:39:15Z",
   "pulse": [
@@ -1055,7 +1055,7 @@
    "matches",
    "women"
   ],
-  "score": 0.321083,
+  "score": 0.313706,
   "first_seen": "2026-12-11T09:30:42Z",
   "last_updated": "2026-12-11T09:30:42Z",
   "pulse": [
@@ -1098,7 +1098,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.315153,
+  "score": 0.307912,
   "first_seen": "2026-12-08T05:12:23Z",
   "last_updated": "2026-12-11T09:21:39Z",
   "pulse": [
@@ -1134,7 +1134,7 @@
    "transfers",
    "manager"
   ],
-  "score": 0.303614,
+  "score": 0.30127,
   "first_seen": "2026-12-10T06:00:00Z",
   "last_updated": "2026-12-12T06:00:00Z",
   "pulse": [
@@ -1175,7 +1175,7 @@
    "matches",
    "manager"
   ],
-  "score": 0.280946,
+  "score": 0.278778,
   "first_seen": "2026-12-09T08:02:43Z",
   "last_updated": "2026-12-12T04:00:00Z",
   "pulse": [
@@ -1214,7 +1214,7 @@
    "transfers",
    "matches"
   ],
-  "score": 0.270302,
+  "score": 0.264092,
   "first_seen": "2026-12-10T10:10:24Z",
   "last_updated": "2026-12-11T05:15:18Z",
   "pulse": [
@@ -1246,7 +1246,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.210383,
+  "score": 0.205549,
   "first_seen": "2026-12-11T04:37:56Z",
   "last_updated": "2026-12-11T04:37:56Z",
   "pulse": [
@@ -1280,7 +1280,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.186423,
+  "score": 0.182139,
   "first_seen": "2026-12-11T07:30:15Z",
   "last_updated": "2026-12-11T07:30:15Z",
   "pulse": [
@@ -1314,9 +1314,57 @@
   "topics": [
    "matches"
   ],
-  "score": 0.15401,
+  "score": 0.150472,
   "first_seen": "2026-12-11T00:01:41Z",
   "last_updated": "2026-12-11T00:01:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5108438620256a58cfc9a8015c28fb44ff9de449",
+  "article_ids": [
+   "3187b3eedce73172e5a3e384195362a2f765f0b1",
+   "5108438620256a58cfc9a8015c28fb44ff9de449",
+   "a8620b29dcf68b50a6f980ecdd5e47203e40a44c",
+   "13bcffcfa98614f1981ef9d826a058286051a9c5",
+   "62fd590279560f05ea38d112e96993502f6607c1",
+   "6c5153751b0241e906886d14ad3cd8a10f60b3b9",
+   "9266e7ecc06d224d5bb6666a9d818698b417f819",
+   "3ff8b4b29ffa374b509f350b71ad72dcd55f23f4",
+   "c167148e8b3252be45b89e9d49811e7cf99be2cc",
+   "c2ba4213200c886b27c5512de65af357a99cc623"
+  ],
+  "lead_article_id": "3187b3eedce73172e5a3e384195362a2f765f0b1",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-manchester-united-protest-fans-35025125",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Carrington school forced to shut amid Manchester United protest fears as fans issue statement",
+  "headline": "Carrington school forced to shut amid Manchester United protest fears as fans issue statement",
+  "rewritten": false,
+  "description": "Manchester United are set to play RB Leipzig tonight",
+  "outlets": [
+   "MEN United",
+   "Sky Sports",
+   "The Telegraph",
+   "The Independent",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "fans"
+  ],
+  "score": 0.136641,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-10T20:54:41Z",
   "pulse": [
    0,
    0,
@@ -1346,7 +1394,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.123669,
+  "score": 0.120828,
   "first_seen": "2026-12-10T22:30:00Z",
   "last_updated": "2026-12-10T22:30:00Z",
   "pulse": [
@@ -1382,7 +1430,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.113428,
+  "score": 0.110822,
   "first_seen": "2026-12-04T10:26:00Z",
   "last_updated": "2026-12-10T13:00:11Z",
   "pulse": [
@@ -1418,7 +1466,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.100433,
+  "score": 0.098125,
   "first_seen": "2026-12-04T10:26:00Z",
   "last_updated": "2026-12-10T13:58:39Z",
   "pulse": [
@@ -1452,7 +1500,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.091574,
+  "score": 0.08947,
   "first_seen": "2026-12-10T20:07:56Z",
   "last_updated": "2026-12-10T20:07:56Z",
   "pulse": [
@@ -1487,7 +1535,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.078688,
+  "score": 0.07688,
   "first_seen": "2026-12-08T23:44:52Z",
   "last_updated": "2026-12-11T14:02:56Z",
   "pulse": [
@@ -1521,7 +1569,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.076842,
+  "score": 0.075076,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T17:00:28Z",
   "pulse": [
@@ -1554,50 +1602,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.076646,
+  "score": 0.074885,
   "first_seen": "2026-12-10T14:08:50Z",
   "last_updated": "2026-12-10T16:53:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5108438620256a58cfc9a8015c28fb44ff9de449",
-  "article_ids": [
-   "5108438620256a58cfc9a8015c28fb44ff9de449",
-   "a8620b29dcf68b50a6f980ecdd5e47203e40a44c",
-   "13bcffcfa98614f1981ef9d826a058286051a9c5",
-   "3ff8b4b29ffa374b509f350b71ad72dcd55f23f4",
-   "c2ba4213200c886b27c5512de65af357a99cc623"
-  ],
-  "lead_article_id": "a8620b29dcf68b50a6f980ecdd5e47203e40a44c",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-man-united-protest-carrington-35025789",
-  "source_name": "MEN United",
-  "first_reported_by": "Mirror Football",
-  "original_headline": "Man United protest group release statement after Carrington school forced to shut",
-  "headline": "Man United protest group release statement after Carrington school forced to shut",
-  "rewritten": false,
-  "description": "The Retro Reds 1878 group have made their intentions clear amid fears of a fresh protest",
-  "outlets": [
-   "MEN United",
-   "The Telegraph",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "fans"
-  ],
-  "score": 0.076158,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-10T20:54:41Z",
   "pulse": [
    0,
    0,
@@ -1627,7 +1634,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.07161,
+  "score": 0.069965,
   "first_seen": "2026-12-08T07:46:14Z",
   "last_updated": "2026-12-10T18:30:36Z",
   "pulse": [
@@ -1642,16 +1649,9 @@
   ]
  },
  {
-  "id": "7c9ecd168f5b4ad87b534b0ef536c78029f0bb52",
+  "id": "afde81275589de5c937b7a47da9b8f9ecb0e066c",
   "article_ids": [
    "afde81275589de5c937b7a47da9b8f9ecb0e066c",
-   "b55f31a2b39dd76656ea05a3148b49f8d889b3fb",
-   "2b54d9656eeb864715c5c200f17c5ca0a59b7107",
-   "7c9ecd168f5b4ad87b534b0ef536c78029f0bb52",
-   "c66966e650b11854b5262e89d0d13bb42e024cc2",
-   "d41322a24f22e80ed49e41e56a1b4e01a51cde05",
-   "936f2ef2e2cc334d54e77cef662449951c9ca9cb",
-   "9e65ec06490069e4a63001a8b8d2edb1e4396d61",
    "696deca2739e5eae27214203f48342cc42e36c62",
    "5294a27fb7e9954fd1f0b7ae7c77760dada3f479",
    "71de5d2369ced0156a5ed365d5fcea586297450c",
@@ -1664,7 +1664,6 @@
    "7c6523b958a940188d993e872700a05ef829d139",
    "fff9a17f75c01474312d33fabe7c746f7c1899a9",
    "bd7723c641d3cf90235083216c35497336265653",
-   "ef020ca8c54208b7ec86ac1116cce919a3bdddfc",
    "8a8757cbd13c2e2c9faf370bb0f75b112e8ffc8c",
    "33d547081ead920bcac817008013e1778c7d46cf",
    "c1619ebcb1d7fc4da8d1d593bfb74741afd3b822",
@@ -1692,9 +1691,10 @@
   ],
   "outlet_count": 9,
   "topics": [
-   "matches"
+   "matches",
+   "manager"
   ],
-  "score": 0.067878,
+  "score": 0.069361,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-09T21:59:33Z",
   "pulse": [
@@ -1728,7 +1728,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.059289,
+  "score": 0.057927,
   "first_seen": "2026-12-10T16:19:51Z",
   "last_updated": "2026-12-10T16:19:51Z",
   "pulse": [
@@ -1760,7 +1760,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.051336,
+  "score": 0.050157,
   "first_seen": "2026-12-10T12:21:09Z",
   "last_updated": "2026-12-10T12:21:09Z",
   "pulse": [
@@ -1794,7 +1794,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.050701,
+  "score": 0.049537,
   "first_seen": "2026-12-10T12:12:32Z",
   "last_updated": "2026-12-10T12:12:32Z",
   "pulse": [
@@ -1829,7 +1829,7 @@
    "matches",
    "women"
   ],
-  "score": 0.050634,
+  "score": 0.049471,
   "first_seen": "2026-12-10T12:11:37Z",
   "last_updated": "2026-12-10T12:11:37Z",
   "pulse": [
@@ -1861,7 +1861,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.046265,
+  "score": 0.045202,
   "first_seen": "2026-12-10T11:09:07Z",
   "last_updated": "2026-12-10T11:09:07Z",
   "pulse": [
@@ -1895,7 +1895,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.044271,
+  "score": 0.043254,
   "first_seen": "2026-12-10T10:38:37Z",
   "last_updated": "2026-12-10T10:38:37Z",
   "pulse": [
@@ -1929,7 +1929,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.04194,
+  "score": 0.040976,
   "first_seen": "2026-12-03T09:05:01Z",
   "last_updated": "2026-12-10T10:01:09Z",
   "pulse": [
@@ -1961,7 +1961,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.039612,
+  "score": 0.038702,
   "first_seen": "2026-12-10T09:21:37Z",
   "last_updated": "2026-12-10T09:21:37Z",
   "pulse": [
@@ -2001,7 +2001,7 @@
    "matches",
    "ownership"
   ],
-  "score": 0.03211,
+  "score": 0.031372,
   "first_seen": "2026-12-09T17:58:07Z",
   "last_updated": "2026-12-09T20:32:04Z",
   "pulse": [
@@ -2042,7 +2042,7 @@
    "manager",
    "transfers"
   ],
-  "score": 0.030265,
+  "score": 0.029569,
   "first_seen": "2026-12-09T12:00:00Z",
   "last_updated": "2026-12-09T15:45:47Z",
   "pulse": [
@@ -2076,7 +2076,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.027382,
+  "score": 0.026753,
   "first_seen": "2026-12-07T14:00:34Z",
   "last_updated": "2026-12-10T05:05:54Z",
   "pulse": [
@@ -2118,65 +2118,9 @@
    "ownership",
    "matches"
   ],
-  "score": 0.027375,
+  "score": 0.026746,
   "first_seen": "2026-12-09T07:34:35Z",
   "last_updated": "2026-12-09T15:58:06Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7060809182e5537d50c7a324dd42a0b29ee2932a",
-  "article_ids": [
-   "569ec8132e774d2b9303c81ea8ebb663c122c85a",
-   "70961e6dd141e215eab17fc54992445223579ed5",
-   "3187b3eedce73172e5a3e384195362a2f765f0b1",
-   "89b539b61e43cf8a177124823328a0fcc9676d80",
-   "62fd590279560f05ea38d112e96993502f6607c1",
-   "6c5153751b0241e906886d14ad3cd8a10f60b3b9",
-   "9266e7ecc06d224d5bb6666a9d818698b417f819",
-   "651ccdad6da0cf9c55eddf019ae73672a06347f5",
-   "7060809182e5537d50c7a324dd42a0b29ee2932a",
-   "57d88a40a073e159668468ccbb781ffc6d685436",
-   "4e0e07399d9ce1e201a2fea0998068b15e241c17",
-   "39260a698eb86ccc5c3e6e46247676d2c970719b",
-   "baf2cbbd70559bfe00c4a88f70462b0933f89f10",
-   "eae356d58eb9314323c41c5dcfafd8a773c43604",
-   "b7860a41c01bb482a5cd3f80e8a7e4e4d83e8411",
-   "59239dae5bf4ca626138dece6dadb70c88ebdd0a",
-   "c167148e8b3252be45b89e9d49811e7cf99be2cc"
-  ],
-  "lead_article_id": "651ccdad6da0cf9c55eddf019ae73672a06347f5",
-  "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
-  "source_name": "The Guardian",
-  "first_reported_by": "MEN United",
-  "original_headline": "Manchester United fan group rules out Carrington protest before Leipzig game",
-  "headline": "Manchester United fan group rules out Carrington protest before Leipzig game",
-  "rewritten": false,
-  "description": "Pochettino says preparations will not change United face RB Leipzig in the Champions League The organisers of the protest at Manchester United’s training ground insist there are no plans for a repeat on Tuesday evening.",
-  "outlets": [
-   "BBC Sport",
-   "The Guardian",
-   "MEN United",
-   "Sky Sports",
-   "The Independent",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "fans"
-  ],
-  "score": 0.027125,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-09T13:22:00Z",
   "pulse": [
    0,
    0,
@@ -2208,7 +2152,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.024923,
+  "score": 0.024351,
   "first_seen": "2026-12-09T21:17:25Z",
   "last_updated": "2026-12-09T21:46:19Z",
   "pulse": [
@@ -2249,7 +2193,7 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.023416,
+  "score": 0.022878,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-09T17:40:00Z",
   "pulse": [
@@ -2285,7 +2229,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.019302,
+  "score": 0.018858,
   "first_seen": "2026-12-09T12:07:22Z",
   "last_updated": "2026-12-09T19:45:31Z",
   "pulse": [
@@ -2321,7 +2265,7 @@
    "matches",
    "ownership"
   ],
-  "score": 0.017416,
+  "score": 0.017016,
   "first_seen": "2026-12-08T23:09:16Z",
   "last_updated": "2026-12-10T12:14:13Z",
   "pulse": [
@@ -2361,7 +2305,7 @@
    "manager",
    "transfers"
   ],
-  "score": 0.017056,
+  "score": 0.016664,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T05:00:00Z",
   "pulse": [
@@ -2398,7 +2342,7 @@
    "transfers",
    "matches"
   ],
-  "score": 0.013523,
+  "score": 0.013212,
   "first_seen": "2026-12-07T14:50:00Z",
   "last_updated": "2026-12-09T16:07:45Z",
   "pulse": [
@@ -2430,7 +2374,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011928,
+  "score": 0.011654,
   "first_seen": "2026-12-09T19:30:26Z",
   "last_updated": "2026-12-09T19:30:26Z",
   "pulse": [
@@ -2466,7 +2410,7 @@
    "fans",
    "ownership"
   ],
-  "score": 0.010933,
+  "score": 0.010682,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-10T05:13:30Z",
   "pulse": [
@@ -2503,7 +2447,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.010583,
+  "score": 0.01034,
   "first_seen": "2026-12-08T23:34:04Z",
   "last_updated": "2026-12-09T12:00:59Z",
   "pulse": [
@@ -2540,7 +2484,7 @@
    "matches",
    "injuries"
   ],
-  "score": 0.00933,
+  "score": 0.009116,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-09T12:00:47Z",
   "pulse": [
@@ -2576,9 +2520,55 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.008943,
+  "score": 0.008738,
   "first_seen": "2026-12-09T14:53:00Z",
   "last_updated": "2026-12-09T16:50:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7060809182e5537d50c7a324dd42a0b29ee2932a",
+  "article_ids": [
+   "7060809182e5537d50c7a324dd42a0b29ee2932a",
+   "57d88a40a073e159668468ccbb781ffc6d685436",
+   "4e0e07399d9ce1e201a2fea0998068b15e241c17",
+   "39260a698eb86ccc5c3e6e46247676d2c970719b",
+   "baf2cbbd70559bfe00c4a88f70462b0933f89f10",
+   "eae356d58eb9314323c41c5dcfafd8a773c43604",
+   "b7860a41c01bb482a5cd3f80e8a7e4e4d83e8411",
+   "59239dae5bf4ca626138dece6dadb70c88ebdd0a"
+  ],
+  "lead_article_id": "57d88a40a073e159668468ccbb781ffc6d685436",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro",
+  "source_name": "BBC Sport",
+  "first_reported_by": "Goal",
+  "original_headline": "Man Utd fan group rules out protest before Leipzig game",
+  "headline": "Man Utd fan group rules out protest before Leipzig game",
+  "rewritten": false,
+  "description": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful…",
+  "outlets": [
+   "BBC Sport",
+   "MEN United",
+   "The Independent",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "fans",
+   "matches"
+  ],
+  "score": 0.008049,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-08T23:51:39Z",
   "pulse": [
    0,
    0,
@@ -2613,7 +2603,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.007757,
+  "score": 0.007579,
   "first_seen": "2026-12-08T11:27:22Z",
   "last_updated": "2026-12-10T07:33:31Z",
   "pulse": [
@@ -2654,7 +2644,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.007286,
+  "score": 0.007119,
   "first_seen": "2026-12-08T19:40:48Z",
   "last_updated": "2026-12-08T23:16:00Z",
   "pulse": [
@@ -2686,7 +2676,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006773,
+  "score": 0.006617,
   "first_seen": "2026-12-09T12:58:32Z",
   "last_updated": "2026-12-09T12:58:32Z",
   "pulse": [
@@ -2718,7 +2708,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006256,
+  "score": 0.006112,
   "first_seen": "2026-12-09T11:03:16Z",
   "last_updated": "2026-12-09T11:03:16Z",
   "pulse": [
@@ -2752,7 +2742,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.00602,
+  "score": 0.005882,
   "first_seen": "2026-12-03T05:00:00Z",
   "last_updated": "2026-12-09T11:36:54Z",
   "pulse": [
@@ -2786,7 +2776,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.006012,
+  "score": 0.005874,
   "first_seen": "2026-12-09T11:36:00Z",
   "last_updated": "2026-12-09T11:36:00Z",
   "pulse": [
@@ -2824,7 +2814,7 @@
    "fans",
    "manager"
   ],
-  "score": 0.00599,
+  "score": 0.005853,
   "first_seen": "2026-12-08T17:51:34Z",
   "last_updated": "2026-12-09T06:20:57Z",
   "pulse": [
@@ -2858,7 +2848,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.00593,
+  "score": 0.005793,
   "first_seen": "2026-12-09T12:32:27Z",
   "last_updated": "2026-12-09T12:32:27Z",
   "pulse": [
@@ -2890,7 +2880,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005578,
+  "score": 0.00545,
   "first_seen": "2026-12-09T10:44:07Z",
   "last_updated": "2026-12-09T10:44:07Z",
   "pulse": [
@@ -2922,9 +2912,54 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005012,
+  "score": 0.004897,
   "first_seen": "2026-12-09T09:30:00Z",
   "last_updated": "2026-12-09T09:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7c9ecd168f5b4ad87b534b0ef536c78029f0bb52",
+  "article_ids": [
+   "89b539b61e43cf8a177124823328a0fcc9676d80",
+   "651ccdad6da0cf9c55eddf019ae73672a06347f5",
+   "b55f31a2b39dd76656ea05a3148b49f8d889b3fb",
+   "2b54d9656eeb864715c5c200f17c5ca0a59b7107",
+   "7c9ecd168f5b4ad87b534b0ef536c78029f0bb52",
+   "d41322a24f22e80ed49e41e56a1b4e01a51cde05",
+   "9e65ec06490069e4a63001a8b8d2edb1e4396d61"
+  ],
+  "lead_article_id": "651ccdad6da0cf9c55eddf019ae73672a06347f5",
+  "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+  "source_name": "The Guardian",
+  "first_reported_by": "Goal",
+  "original_headline": "Manchester United fan group rules out Carrington protest before Leipzig game",
+  "headline": "Manchester United fan group rules out Carrington protest before Leipzig game",
+  "rewritten": false,
+  "description": "Pochettino says preparations will not change United face RB Leipzig in the Champions League The organisers of the protest at Manchester United’s training ground insist there are no plans for a repeat on Tuesday evening.",
+  "outlets": [
+   "The Guardian",
+   "Club site",
+   "MEN United",
+   "Goal"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "matches",
+   "manager",
+   "fans"
+  ],
+  "score": 0.004844,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-08T18:51:42Z",
   "pulse": [
    0,
    0,
@@ -2954,7 +2989,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004842,
+  "score": 0.004731,
   "first_seen": "2026-12-09T12:46:42Z",
   "last_updated": "2026-12-09T12:46:42Z",
   "pulse": [
@@ -2988,9 +3023,48 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.004036,
+  "score": 0.003943,
   "first_seen": "2026-12-09T07:00:00Z",
   "last_updated": "2026-12-09T07:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8644e9398a02c025a01a5aa22d57454059ec503b",
+  "article_ids": [
+   "c66966e650b11854b5262e89d0d13bb42e024cc2",
+   "936f2ef2e2cc334d54e77cef662449951c9ca9cb",
+   "8644e9398a02c025a01a5aa22d57454059ec503b",
+   "43279832c4cbb6c27c13ba54ec5baeb40dae5c71",
+   "ef020ca8c54208b7ec86ac1116cce919a3bdddfc"
+  ],
+  "lead_article_id": "c66966e650b11854b5262e89d0d13bb42e024cc2",
+  "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Zirkzee and Heaven start for Man Utd vs RB Leipzig LIVE!",
+  "headline": "Zirkzee and Heaven start for Man Utd vs RB Leipzig LIVE!",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Sky Sports",
+   "Goal"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.003191,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-08T23:58:43Z",
   "pulse": [
    0,
    0,
@@ -3025,7 +3099,7 @@
    "manager",
    "fans"
   ],
-  "score": 0.002931,
+  "score": 0.002863,
   "first_seen": "2026-12-08T19:53:34Z",
   "last_updated": "2026-12-09T07:07:21Z",
   "pulse": [
@@ -3057,7 +3131,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002053,
+  "score": 0.002006,
   "first_seen": "2026-12-08T23:11:59Z",
   "last_updated": "2026-12-08T23:11:59Z",
   "pulse": [
@@ -3089,7 +3163,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001877,
+  "score": 0.001834,
   "first_seen": "2026-12-08T22:10:00Z",
   "last_updated": "2026-12-08T22:10:00Z",
   "pulse": [
@@ -3123,7 +3197,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.001818,
+  "score": 0.001776,
   "first_seen": "2026-12-08T21:47:35Z",
   "last_updated": "2026-12-08T21:47:35Z",
   "pulse": [
@@ -3155,44 +3229,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001684,
+  "score": 0.001646,
   "first_seen": "2026-12-08T19:54:36Z",
   "last_updated": "2026-12-08T19:54:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8644e9398a02c025a01a5aa22d57454059ec503b",
-  "article_ids": [
-   "8644e9398a02c025a01a5aa22d57454059ec503b",
-   "43279832c4cbb6c27c13ba54ec5baeb40dae5c71"
-  ],
-  "lead_article_id": "8644e9398a02c025a01a5aa22d57454059ec503b",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONHFrek9fRVd6SWwtNDU3NUc0WTR3ZzVyNVFSbEE2UW8zWmYtZWxtd196OFU1ZlhXcmhmQzJIcUtLYURGWEx3LW1ZbUdsUkI5SW5WekJjeE5aYlFJS3dZLV9RWGJJcE5VWU4za0pZOUdEemt6OU92UEwxUnZfall5YjlhMllBQ3Y2UTFtbktyU2RlT1M0SzdQZ3Ridmt3RXJDVF9xcldOcUV3S0VaU2ZmN3RWTXBvSy00NjM2Y0hGZVQyTHlmbEptblpieFgwODQ",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Video: the woodwork steals the show as Manchester United and Leipzig settle for a draw",
-  "headline": "Video: the woodwork steals the show as Manchester United and Leipzig settle for a draw",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.001628,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-08T23:12:24Z",
   "pulse": [
    0,
    0,
@@ -3222,7 +3261,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001557,
+  "score": 0.001521,
   "first_seen": "2026-12-08T19:00:18Z",
   "last_updated": "2026-12-08T19:00:18Z",
   "pulse": [
@@ -3254,7 +3293,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001556,
+  "score": 0.00152,
   "first_seen": "2026-12-08T20:00:00Z",
   "last_updated": "2026-12-08T20:00:00Z",
   "pulse": [
@@ -3288,7 +3327,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.001523,
+  "score": 0.001488,
   "first_seen": "2026-12-08T19:45:00Z",
   "last_updated": "2026-12-08T19:45:00Z",
   "pulse": [
@@ -3320,7 +3359,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001437,
+  "score": 0.001404,
   "first_seen": "2026-12-08T18:04:31Z",
   "last_updated": "2026-12-08T18:04:31Z",
   "pulse": [
@@ -3354,7 +3393,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.001278,
+  "score": 0.001248,
   "first_seen": "2026-12-08T16:43:21Z",
   "last_updated": "2026-12-08T16:43:21Z",
   "pulse": [
@@ -3386,7 +3425,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000992,
+  "score": 0.00097,
   "first_seen": "2026-12-06T08:53:40Z",
   "last_updated": "2026-12-08T17:07:35Z",
   "pulse": [
@@ -3420,7 +3459,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.000805,
+  "score": 0.000786,
   "first_seen": "2026-12-08T11:23:13Z",
   "last_updated": "2026-12-08T11:23:13Z",
   "pulse": [
@@ -3454,7 +3493,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.000802,
+  "score": 0.000784,
   "first_seen": "2026-12-08T12:00:00Z",
   "last_updated": "2026-12-08T14:40:00Z",
   "pulse": [
@@ -3489,7 +3528,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.000792,
+  "score": 0.000774,
   "first_seen": "2026-12-03T17:03:00Z",
   "last_updated": "2026-12-08T15:01:20Z",
   "pulse": [
@@ -3524,7 +3563,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.000781,
+  "score": 0.000763,
   "first_seen": "2026-12-08T13:58:25Z",
   "last_updated": "2026-12-08T14:33:33Z",
   "pulse": [
@@ -3558,7 +3597,7 @@
   "topics": [
    "academy"
   ],
-  "score": 0.000778,
+  "score": 0.00076,
   "first_seen": "2026-12-08T12:00:02Z",
   "last_updated": "2026-12-08T12:00:02Z",
   "pulse": [
@@ -3593,7 +3632,7 @@
    "transfers",
    "injuries"
   ],
-  "score": 0.000758,
+  "score": 0.00074,
   "first_seen": "2026-12-08T14:00:37Z",
   "last_updated": "2026-12-08T14:00:37Z",
   "pulse": [
@@ -3629,7 +3668,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.000728,
+  "score": 0.000712,
   "first_seen": "2026-12-08T12:00:00Z",
   "last_updated": "2026-12-08T14:20:00Z",
   "pulse": [
@@ -3661,7 +3700,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00071,
+  "score": 0.000694,
   "first_seen": "2026-12-08T13:15:45Z",
   "last_updated": "2026-12-08T13:15:45Z",
   "pulse": [
@@ -3695,7 +3734,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.000583,
+  "score": 0.00057,
   "first_seen": "2026-12-08T10:59:02Z",
   "last_updated": "2026-12-08T10:59:02Z",
   "pulse": [
