@@ -68,6 +68,8 @@ jobs:
           if [ "$SCHEDULE" = "52 3 * * 1" ] || [ "$DISCOVER_INPUT" = "true" ]; then discover=true; fi
           # A change to the list of candidates looks for the new names right away.
           if [ "$EVENT" = "push" ] && git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^jobs/config/candidates.yml$'; then discover=true; fi
+          # No companies yet (first run): look for all of them.
+          if ! grep -q '^- ' config/companies.yml; then discover=true; fi
           echo "run=$run" >> "$GITHUB_OUTPUT"; echo "discover=$discover" >> "$GITHUB_OUTPUT"
           echo "run=$run discover=$discover branch=$BRANCH"
 
