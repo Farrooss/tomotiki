@@ -74,6 +74,17 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-13 — tomotiki jobs (owner request 2026-12-12)
+- New automatic jobs board for the game industry in `jobs/` (own package `tomojobs`, see jobs/README.md),
+  workflow `.github/workflows/jobs.yml`, Cloudflare Worker `tomotiki-jobs` at jobs.tomotiki.app.
+- The owner does not own tomotiki.com (said so 2026-12-13): the board lives at jobs.tomotiki.app only.
+- Sources: public company job boards only (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee,
+  Personio, Teamtailor, Breezy, BambooHR), robots.txt honoured. Big publishers on Workday (EA, Activision,
+  Ubisoft, Sony) are not covered; a Workday reader is a possible next step if their terms allow it.
+- Added "tomotiki jobs" to every site's sister-sites links.
+- Next: watch the weekly discovery for false matches; email alerts and paid listings are off until the owner
+  picks a service (config only).
+
 ### 2026-12-12 Star Trek: only Star Trek stories from general outlets
 - Google News outlets (Variety, THR, Den of Geek and the rest) now `require: '(?i)star ?trek'`, which also cleared general TV stories saved before the headline-only search. Live top stories checked: all Star Trek.
 

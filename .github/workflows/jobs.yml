@@ -138,30 +138,3 @@ jobs:
             alias=$(echo "$BRANCH" | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9-]/-/g; s/^[^a-z]*//' | cut -c1-40 | sed 's/-*$//')
             npx --yes wrangler@4 versions upload --preview-alias "$alias" || echo "::warning::Preview upload failed (the worker may not exist yet before its first main deploy)."
           fi
-
-      - name: Add jobs.tomotiki.com when that domain is ready
-        if: ${{ steps.plan.outputs.run == 'true' && github.ref_name == 'main' }}
-        continue-on-error: true
-        env:
-          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          [ -z "$TOKEN" ] && exit 0
-          api=https://api.cloudflare.com/client/v4
-          zone=$(curl -s -H "Authorization: Bearer $TOKEN" "$api/zones?name=tomotiki.com")
-          id=$(echo "$zone" | jq -r '.result[0].id // empty'); status=$(echo "$zone" | jq -r '.result[0].status // empty')
-          if [ -z "$id" ]; then
-            msg="tomotiki.com isn't readable with this Cloudflare token (not in the account, or the token only covers tomotiki.app). jobs.tomotiki.app is live; .com waits."
-            echo "::notice title=jobs.tomotiki.com::$msg"; echo "$msg" >> "$GITHUB_STEP_SUMMARY"; exit 0
-          fi
-          if [ "$status" != "active" ]; then
-            msg="tomotiki.com is in Cloudflare but its status is '$status' (nameservers not switched yet). jobs.tomotiki.com waits."
-            echo "::notice title=jobs.tomotiki.com::$msg"; echo "$msg" >> "$GITHUB_STEP_SUMMARY"; exit 0
-          fi
-          have=$(curl -s -H "Authorization: Bearer $TOKEN" "$api/accounts/$ACCOUNT/workers/domains?hostname=jobs.tomotiki.com" | jq -r '.result | length')
-          if [ "$have" != "0" ] && [ -n "$have" ]; then echo "jobs.tomotiki.com already attached"; exit 0; fi
-          out=$(curl -s -X PUT -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
-            "$api/accounts/$ACCOUNT/workers/domains" \
-            --data "{\"hostname\":\"jobs.tomotiki.com\",\"service\":\"tomotiki-jobs\",\"zone_id\":\"$id\",\"environment\":\"production\"}")
-          echo "$out" | jq -c '{success, errors}'
-          echo "jobs.tomotiki.com: $(echo "$out" | jq -c '{success, errors}')" >> "$GITHUB_STEP_SUMMARY"

@@ -1,7 +1,6 @@
 // Cloudflare Workers static-assets config for tomotiki jobs. The site is built into site/ (next
 // to this file) by .github/workflows/jobs.yml, then uploaded from this folder with `wrangler deploy`.
 // The custom-domain route makes Cloudflare create the DNS record and certificate itself.
-// jobs.tomotiki.com is attached by the workflow through the API once that zone is active.
 {
   "name": "tomotiki-jobs",
   "compatibility_date": "2026-12-01",
