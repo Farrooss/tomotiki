@@ -16,7 +16,7 @@ entities: people, companies, products and numbers
 threshold: 0.74
 rewrite: true
 # The "Runs on tomopress" footer link points at the template repo, which is private until v0.1.
-credit: false
+credit: true    # "Runs on tomopress" footer link (owner asked, 2026-12-12)
 # Custom domain (bought 2026-12-07 at Cloudflare; DNS: CNAME tech -> farrooss.github.io, DNS only)
 base_url: https://tech.tomotiki.app/
 # The look: terminal (owner, 2026-12-12); pulse is tomotiki's own design. All 28 themes: docs/THEMES.md.

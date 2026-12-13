@@ -15,7 +15,7 @@ entities: players, managers, clubs, fees and scores
 # From the football example: 0.74 merged opinion pieces into blobs, 0.80 split match reports.
 threshold: 0.78
 rewrite: true
-credit: false
+credit: true    # "Runs on tomopress" footer link (owner asked, 2026-12-12)
 # Breaking: match-day red on white with a red live bar (picked 2026-12-12); the theme's own colours. All themes: docs/THEMES.md
 theme: breaking
 base_url: https://manutd.tomotiki.app/

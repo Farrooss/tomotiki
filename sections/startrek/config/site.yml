@@ -15,7 +15,7 @@ entities: series, films, actors, characters, ships and studios
 # Niche subject, like the football and handhelds sections: start at 0.78 and tune after a few days.
 threshold: 0.78
 rewrite: true
-credit: false
+credit: true    # "Runs on tomopress" footer link (owner asked, 2026-12-12)
 # Bridge (owner, 2026-12-12): starship-console colours in peach, lavender and sky blue. All themes: docs/THEMES.md
 theme: bridge
 base_url: https://startrek.tomotiki.app/

@@ -74,6 +74,9 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-13 "Runs on tomopress" footer link on all sites
+- All four site.yml files had `credit: false`; set to `true` (owner asked). The footer now links to the tomopress-template repo. That repo is private, so visitors who are not signed in to it get GitHub's not-found page until it is made public.
+
 ### 2026-12-12 Star Trek: only Star Trek stories from general outlets
 - Google News outlets (Variety, THR, Den of Geek and the rest) now `require: '(?i)star ?trek'`, which also cleared general TV stories saved before the headline-only search. Live top stories checked: all Star Trek.
 
