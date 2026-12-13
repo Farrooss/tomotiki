@@ -568,6 +568,10 @@ def _stale_firmware_change(c: dict) -> bool:
 def track_firmware(state: dict, cfg: TrackerConfig, client: httpx.Client, now: datetime) -> None:
     L = cfg.L
     state["changes"] = [c for c in state["changes"] if not _stale_firmware_change(c)]
+    for c in state["changes"]:   # lines written before the name was dropped from the version
+        for fw in cfg.firmware:
+            if c.get("kind") == "firmware" and c["text"].startswith(f"{fw.name} {fw.name} "):
+                c["text"] = c["text"][len(fw.name) + 1:]
     for fw in cfg.firmware:
         name = f"firmware:{fw.id}"
         try:
