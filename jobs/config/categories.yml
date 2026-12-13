@@ -29,14 +29,14 @@
   slug: data-analytics
   title: ['data scien', '\banalyst\b', 'analytics', 'business intelligence', '\bbi\b', 'insights', 'economist', 'user research', 'ux research', 'player research', 'games? research', 'statistic']
   department: ['data', 'analytics', 'insights', 'research']
+- name: Production & Product
+  slug: production-product
+  title: ['producer', 'production (manager|coordinator|assistant|director|lead)', 'product (manager|owner|lead|director|management|operations)', 'project (manager|coordinator|lead)', 'program(me)? manager', 'scrum', 'agile', 'release manager', 'delivery (manager|lead|director)', 'development director', 'studio director', 'game director', 'creative director', 'head of studio', 'general manager', 'outsourc']
+  department: ['production (manager|coordinator|assistant|director|lead)', 'product', 'project']
 - name: Engineering
   slug: engineering
   title: ['engineer', 'programmer', 'developer', 'software', 'devops', '\bsre\b', 'site reliability', 'architect\b', 'technical director', '\bcto\b', 'machine learning', '\bml\b', 'security', 'infrastructure', 'platform', 'backend', 'back-end', 'frontend', 'front-end', 'full[- ]?stack', 'gameplay', 'graphics', 'rendering', 'build (engineer|master)', 'tools', 'network', '\bcoder\b', 'technical lead', 'tech lead', 'database', 'cloud']
   department: ['engineering', 'technology', 'programming', 'development', '\btech\b', 'r&d', 'platform', 'online']
-- name: Production & Product
-  slug: production-product
-  title: ['producer', 'production', 'product (manager|owner|lead|director|management|operations)', 'project (manager|coordinator|lead)', 'program(me)? manager', 'scrum', 'agile', 'release manager', 'delivery', 'development director', 'studio director', 'game director', 'creative director', 'head of studio', 'general manager', 'outsourc']
-  department: ['production', 'product', 'project']
 - name: Marketing & Community
   slug: marketing-community
   title: ['marketing', 'community', 'social media', 'content (creator|manager|strategist|specialist)', '\bpr\b', 'public relations', 'communications', 'comms', '\bbrand', 'influencer', 'creator (partnerships|program)', 'user acquisition', '\bua\b', 'growth', 'seo', 'creative (producer|strategist|services)', 'video (editor|producer)', 'trailer', 'media buyer', 'campaign']

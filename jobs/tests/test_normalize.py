@@ -89,3 +89,11 @@ def test_dates_and_remote_override():
     assert parse_date("Fri, 11 Dec 2026 09:30:00 +0100").isoformat() == "2026-12-11T09:30:00+01:00"
     assert workplace("onsite", ["Remote, United States"], "") == "remote"
     assert workplace("onsite", ["Hamburg, Germany"], "") == "onsite"
+
+
+def test_workplace_text_negation():
+    from tomojobs.normalize import workplace
+    t = "This position is hybrid in Redmond, WA. This position is not open to fully remote status at this time."
+    assert workplace(None, ["Redmond, WA"], t) == "hybrid"
+    assert workplace(None, ["Austin, TX"], "We are not a fully remote company.") == "onsite"
+    assert workplace(None, ["Austin, TX"], "This role is fully remote within the US.") == "remote"

@@ -138,8 +138,8 @@ a.tag:hover{border-color:var(--soft)}
 .jd-head h1{margin:0 0 4px}
 .jd-co{color:var(--soft);font-size:16px}
 .jd-co a{color:var(--paper);font-weight:600}
-.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;margin:20px 0 14px}
-.facts>div{background:var(--ink2);padding:10px 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--rule);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;margin:20px 0 14px}
+.facts>div{background:var(--ink2);padding:10px 14px;outline:1px solid var(--rule)}
 .facts dt{font:600 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
 .facts dd{font-size:14.5px;margin-top:2px}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}

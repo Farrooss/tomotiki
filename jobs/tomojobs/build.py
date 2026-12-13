@@ -177,7 +177,10 @@ def run(cfg: Config) -> None:
 
     new_cut = (site.now - timedelta(hours=cfg.site.get("new_hours", 48))).isoformat()
     for j in jobs:
-        j["is_new"] = (j.get("first_seen") or "") >= new_cut
+        # New: we first saw it lately and the posting itself is recent (an old job on a board we
+        # just added isn't new).
+        posted = nz.parse_date(j.get("posted"))
+        j["is_new"] = (j.get("first_seen") or "") >= new_cut and bool(posted) and posted.astimezone(timezone.utc).isoformat() >= new_cut
         j["wp_label"] = WORKPLACE_LABEL[j["workplace"]]
         s = j.get("salary")
         j["pay_usd"] = round(sum(nz.yearly(s)) / 2 * TO_USD.get(s["currency"], 0)) if s else 0

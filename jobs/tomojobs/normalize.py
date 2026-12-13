@@ -320,8 +320,20 @@ def workplace(raw_wp: str | None, locations: list[str], text: str) -> str:
         return "hybrid" if geo.HYBRID_RE.search(loc) else "remote"
     if geo.HYBRID_RE.search(loc):
         return "hybrid"
-    if re.search(r"\b(this (role|position) is (fully )?remote|100% remote|fully remote)\b", text[:4000], re.I):
-        return "remote"
-    if re.search(r"\bhybrid\b", text[:3000], re.I):
+    return _workplace_from_text(text)
+
+
+_NEG = re.compile(r"\b(not|no|isn't|is not|non)\b[^.]{0,30}$", re.I)
+
+
+def _workplace_from_text(text: str) -> str:
+    """What the posting itself says, ignoring "not open to fully remote" and the like."""
+    t = text[-6000:] + " " + text[:6000] if len(text) > 12000 else text
+    if re.search(r"\b(this|the) (role|position|job) is (a )?hybrid\b|\bhybrid (role|position|schedule|work(ing)? model)\b", t, re.I):
+        return "hybrid"
+    for m in re.finditer(r"\b(this (role|position|job) is (fully |100% )?remote|100% remote|fully remote|remote[- ]first)\b", t, re.I):
+        if not _NEG.search(t[max(0, m.start() - 40):m.start()]):
+            return "remote"
+    if re.search(r"\bhybrid\b", t[:3000], re.I):
         return "hybrid"
     return "onsite"
