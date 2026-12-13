@@ -6,13 +6,13 @@
 - {name: Riot Games, tags: [AAA, Publisher]}
 - {name: Epic Games, tags: [AAA, Engine]}
 - {name: Bungie, tags: [AAA]}
-- {name: Roblox, tags: [Platform]}
+- {name: Roblox, tags: [Platform], games_check: false}
 - {name: Unity, try: [unity3d, unitytechnologies], tags: [Engine]}
-- {name: Discord, tags: [Platform]}
+- {name: Discord, tags: [Platform], games_check: false}
 - {name: Niantic, tags: [Mobile, AR]}
 - {name: Niantic Spatial, tags: [AR]}
 - {name: Scopely, tags: [Mobile, Publisher]}
-- {name: Twitch, tags: [Platform]}
+- {name: Twitch, tags: [Platform], games_check: false}
 - {name: Zynga, tags: [Mobile]}
 - {name: Kabam, tags: [Mobile]}
 - {name: Jam City, tags: [Mobile]}
@@ -234,10 +234,10 @@
 - {name: Azur Games}
 - {name: SayGames}
 - {name: Lion Studios}
-- {name: AppLovin}
+- {name: AppLovin, games_check: false}
 - {name: ironSource}
 - {name: Unity Ads}
-- {name: Xsolla, tags: [Platform]}
+- {name: Xsolla, tags: [Platform], games_check: false}
 - {name: GameAnalytics, tags: [Tech]}
 - {name: Kinde}
 - {name: Fortis Games}

@@ -56,7 +56,8 @@ def label(raw: dict, c: dict, cfg: Config) -> dict:
                 regions.append(x)
         city = city or p["city"]
     wp = nz.workplace(raw.get("workplace"), locs, text)
-    salary = nz.norm_salary(raw.get("salary")) or nz.parse_salary_text(text)
+    salary = (nz.norm_salary(raw.get("salary")) or nz.parse_salary_text(raw.get("salary_text") or "")
+              or nz.parse_salary_text(text))
     if salary and not raw.get("salary"):
         salary["from"] = "text"
     posted = nz.parse_date(raw.get("posted"))

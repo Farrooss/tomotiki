@@ -301,6 +301,118 @@ def personio(company: str, tld: str = "de") -> tuple[dict, list[dict]]:
     return {}, out
 
 
+# --- Teamtailor ---------------------------------------------------------------------------
+# The public RSS feed of a Teamtailor careers site (https://<company>.teamtailor.com/jobs.rss).
+
+def _local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def teamtailor(company: str) -> tuple[dict, list[dict]]:
+    body = net.get(f"https://{quote(company)}.teamtailor.com/jobs.rss")
+    root = ET.fromstring(body)
+    channel = root.find("channel")
+    name = _clean(channel.findtext("title")) if channel is not None else ""
+    out = []
+    for item in root.iter("item"):
+        f = {}
+        locs = []
+        for el in item.iter():
+            tag = _local(el.tag)
+            if tag == "location":
+                parts = {(_local(x.tag)): _clean(x.text) for x in el}
+                city, country = parts.get("city"), parts.get("country")
+                label = ", ".join(x for x in (city, country) if x) or parts.get("name") or _clean(el.text)
+                if label and label not in locs:
+                    locs.append(label)
+            elif tag not in f and el.text:
+                f[tag] = el.text
+        link = _clean(f.get("link"))
+        if not link:
+            continue
+        remote = (f.get("remotestatus") or "").lower()
+        out.append({
+            "ext_id": _clean(f.get("guid")) or link,
+            "title": _clean(f.get("title")),
+            "url": link,
+            "apply_url": link,
+            "locations": locs,
+            "workplace": {"fully": "remote", "remote": "remote", "hybrid": "hybrid", "none": "onsite"}.get(remote),
+            "department": _clean(f.get("department")),
+            "employment": _clean(f.get("employmenttype") or f.get("type")),
+            "posted": _clean(f.get("pubdate")) or None,
+            "description_html": f.get("description") or "",
+            "salary": None,
+        })
+    return {"name": re.sub(r"\s*[-|–]\s*(jobs|careers).*$", "", name, flags=re.I)}, out
+
+
+# --- Breezy HR ----------------------------------------------------------------------------
+# The JSON list every Breezy careers page publishes (https://<company>.breezy.hr/json).
+
+def breezy(company: str) -> tuple[dict, list[dict]]:
+    data = net.get_json(f"https://{quote(company)}.breezy.hr/json")
+    out, name = [], ""
+    for j in data if isinstance(data, list) else []:
+        loc = j.get("location") or {}
+        country = (loc.get("country") or {}).get("name") if isinstance(loc.get("country"), dict) else loc.get("country")
+        label = _clean(loc.get("name")) or ", ".join(x for x in (loc.get("city"), country) if x)
+        name = name or _clean((j.get("company") or {}).get("name"))
+        typ = j.get("type") or {}
+        out.append({
+            "ext_id": str(j.get("id") or j.get("friendly_id")),
+            "title": _clean(j.get("name")),
+            "url": j.get("url"),
+            "apply_url": j.get("url"),
+            "locations": [label] if label else [],
+            "workplace": "remote" if loc.get("is_remote") else None,
+            "department": _clean(j.get("department")),
+            "employment": _clean(typ.get("name") if isinstance(typ, dict) else typ),
+            "posted": j.get("published_date"),
+            "description_html": "",
+            "salary": None,
+            "salary_text": _clean(j.get("salary")),
+        })
+    return {"name": name}, out
+
+
+# --- BambooHR -----------------------------------------------------------------------------
+# The JSON a BambooHR careers page loads (https://<company>.bamboohr.com/careers/list), plus each
+# job's own detail for the description.
+
+def bamboohr(company: str, max_jobs: int = 150) -> tuple[dict, list[dict]]:
+    base = f"https://{quote(company)}.bamboohr.com/careers"
+    data = net.get_json(f"{base}/list")
+    out = []
+    for j in (data.get("result") or [])[:max_jobs]:
+        jid = str(j.get("id"))
+        loc = j.get("atsLocation") or j.get("location") or {}
+        label = ", ".join(x for x in (loc.get("city"), loc.get("state") or loc.get("province"), loc.get("country")) if x)
+        desc, posted, comp = "", None, None
+        try:
+            d = (net.get_json(f"{base}/{quote(jid)}/detail").get("result") or {}).get("jobOpening") or {}
+            desc, posted, comp = d.get("description") or "", d.get("datePosted"), d.get("compensation")
+        except Exception:
+            pass
+        url = f"{base}/{jid}"
+        lt = str(j.get("locationType") or "")
+        out.append({
+            "ext_id": jid,
+            "title": _clean(j.get("jobOpeningName")),
+            "url": url,
+            "apply_url": url,
+            "locations": [label] if label else [],
+            "workplace": "remote" if (j.get("isRemote") or lt == "1") else ("hybrid" if lt == "2" else None),
+            "department": _clean(j.get("departmentLabel")),
+            "employment": _clean(j.get("employmentStatusLabel")),
+            "posted": posted,
+            "description_html": desc,
+            "salary": None,
+            "salary_text": _clean(comp) if isinstance(comp, str) else "",
+        })
+    return {}, out
+
+
 FETCHERS = {
     "greenhouse": greenhouse,
     "lever": lever,
@@ -310,6 +422,9 @@ FETCHERS = {
     "smartrecruiters": smartrecruiters,
     "recruitee": recruitee,
     "personio": personio,
+    "teamtailor": teamtailor,
+    "breezy": breezy,
+    "bamboohr": bamboohr,
 }
 
 # Where the board itself lives, for "see all jobs at X" links.
@@ -322,6 +437,9 @@ BOARD_URL = {
     "smartrecruiters": "https://careers.smartrecruiters.com/{slug}",
     "recruitee": "https://{slug}.recruitee.com/",
     "personio": "https://{slug}.jobs.personio.de/",
+    "teamtailor": "https://{slug}.teamtailor.com/jobs",
+    "breezy": "https://{slug}.breezy.hr/",
+    "bamboohr": "https://{slug}.bamboohr.com/careers",
 }
 
 

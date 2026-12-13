@@ -34,7 +34,7 @@ concurrency:
 jobs:
   jobs:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     defaults:
       run:
         working-directory: jobs
@@ -107,7 +107,7 @@ jobs:
           retention-days: 7
 
       - name: Commit data
-        if: ${{ steps.plan.outputs.run == 'true' && github.ref_name == 'main' }}
+        if: ${{ steps.plan.outputs.run == 'true' }}
         working-directory: .
         run: |
           git config user.name "github-actions[bot]"

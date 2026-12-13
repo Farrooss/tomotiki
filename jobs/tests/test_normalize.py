@@ -69,3 +69,16 @@ def test_workplace():
     assert nz.workplace(None, ["Hybrid - London"], "") == "hybrid"
     assert nz.workplace("remote", ["London"], "") == "remote"
     assert nz.workplace(None, ["Paris"], "") == "onsite"
+
+
+def test_discover_ownership():
+    from tomojobs.discover import _belongs, _name_matches
+    assert _name_matches("Riot Games", "Riot Games")
+    assert _name_matches("Riot Games", "RiotGames")
+    assert _name_matches("Ace Games", "ACE Company BV")  # the name matches; the games check decides
+    assert not _name_matches("Peak Games", "Peak Physical Therapy - Upstream")
+    gamey = [{"title": "Gameplay Engineer", "description_html": "<p>Ship our next game.</p>"}] * 5
+    plain = [{"title": "Accountant", "description_html": "<p>Ledgers and audits.</p>"}] * 5
+    assert _belongs("Ace Games", {"name": "ACE Company BV"}, gamey, "ace")[0]
+    assert not _belongs("Ace Games", {"name": "ACE Company BV"}, plain, "ace")[0]
+    assert _belongs("Discord", {"name": "Discord"}, plain, "discord", games_check=False)[0]

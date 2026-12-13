@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_macros.html" import row %}
+{% block content %}
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}">Jobs</a> › {% if kind == "company" %}<a href="{{ root }}companies/">Companies</a>{% elif kind == "category" %}<a href="{{ root }}categories/">Disciplines</a>{% elif kind == "country" %}<a href="{{ root }}locations/">Locations</a>{% else %}Remote{% endif %}</nav>
+  <header class="list-head">
+    <h1>{{ heading }}</h1>
+    <p class="lede"><b>{{ jobs | length | thousands }}</b> open job{{ "s" if jobs | length != 1 }}{% if kind == "company" %}{% if company.tags %} · {{ company.tags | join(", ") }}{% endif %}{% if company.remote %} · {{ company.remote }} remote{% endif %}{% endif %}, newest first.</p>
+    <p class="list-actions">{% if filter_param %}<a class="btn ghost" href="{{ root }}?{{ filter_param[0] }}={{ filter_param[1] | urlencode }}">Filter these jobs</a>{% endif %}<a class="btn ghost" href="{{ root }}{{ feed }}">RSS alert</a>{% if kind == "company" and company.board %}<a class="btn ghost" href="{{ company.board }}" rel="nofollow noopener">{{ company.name }}'s careers page ↗</a>{% endif %}</p>
+  </header>
+  <ol class="jobs">{% for j in jobs %}{{ row(j, root, kind != "company") }}{% endfor %}</ol>
+</div>
+{% endblock %}

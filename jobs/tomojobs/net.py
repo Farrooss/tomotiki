@@ -17,6 +17,10 @@ from urllib.parse import urlsplit
 USER_AGENT = "tomotiki-jobs/0.1 (+https://jobs.tomotiki.app/about/)"
 ROBOTS_AGENT = "tomotiki-jobs"
 
+# Discovery probes thousands of guessed addresses, so it turns retries off and shortens waits.
+RETRIES = 2
+TIMEOUT = 30.0
+
 _robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
 _robots_lock = threading.Lock()
 
@@ -53,7 +57,7 @@ def _robots_for(url: str) -> urllib.robotparser.RobotFileParser | None:
             return _robots[host]
     rp: urllib.robotparser.RobotFileParser | None = urllib.robotparser.RobotFileParser()
     try:
-        status, body = _fetch(host + "/robots.txt", 15)
+        status, body = _fetch(host + "/robots.txt", min(15, TIMEOUT))
     except Exception:
         status, body = 0, b""
     if status == 200 and body:
@@ -72,7 +76,9 @@ def allowed(url: str) -> bool:
     return True if rp is None else rp.can_fetch(ROBOTS_AGENT, url)
 
 
-def get(url: str, timeout: float = 30, retries: int = 2) -> bytes:
+def get(url: str, timeout: float | None = None, retries: int | None = None) -> bytes:
+    timeout = TIMEOUT if timeout is None else timeout
+    retries = RETRIES if retries is None else retries
     if not allowed(url):
         raise Blocked(url)
     last: Exception | None = None
@@ -93,5 +99,5 @@ def get(url: str, timeout: float = 30, retries: int = 2) -> bytes:
     raise last or RuntimeError(url)
 
 
-def get_json(url: str, timeout: float = 30):
+def get_json(url: str, timeout: float | None = None):
     return json.loads(get(url, timeout).decode("utf-8", "replace"))

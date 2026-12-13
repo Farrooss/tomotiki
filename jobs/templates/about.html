@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap narrow">
+  <h1>How tomotiki jobs works</h1>
+  <p class="lede">tomotiki jobs lists open jobs at game studios, publishers and game-tech companies. It runs by itself: there is no AI and no editor.</p>
+  <h2>Where the jobs come from</h2>
+  <p>Every few hours it reads each company's own public job board, the same list their careers page shows. Today that is {{ n_companies }} companies on {{ systems | length }} job-board systems ({% for s, n in systems.most_common() %}{{ s | replace("_", " ") | title }}: {{ n }}{{ ", " if not loop.last }}{% endfor %}).</p>
+  <p>Once a week it looks for the job boards of more game companies, and adds a board only when the board's own name, or its postings, match the company.</p>
+  <h2>What it does with them</h2>
+  <ul class="plain">
+    <li>Sorts each job into a discipline, level and job type with fixed keyword rules on its title and team.</li>
+    <li>Reads the location into countries and regions, and marks remote and hybrid roles.</li>
+    <li>Shows pay when the employer publishes a range, either in the board's pay fields or as a range in the job post.</li>
+    <li>Removes a job as soon as it leaves the company's board. Its page stays for two weeks, marked closed.</li>
+  </ul>
+  <p>Job text is shown as the employer wrote it. Every job links to the original posting, and applications go to the employer's own site.</p>
+  <h2>For employers</h2>
+  <p>Your jobs appear here because your careers page publishes them. They update and disappear with your own board. Our crawler names itself <code>tomotiki-jobs</code> and follows robots.txt: disallow it there and the board stops reading yours.</p>
+  {% if mon.paid_listings %}<p>To pin a job to the top, see <a href="../post/">Post a job</a>.</p>{% endif %}
+  <h2>Sister sites</h2>
+  <p>tomotiki jobs is one of the <a href="../links/">tomotiki sites</a>, which all run themselves the same way.</p>
+</div>
+{% endblock %}

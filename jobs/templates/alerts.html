@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap narrow-wide">
+  <h1>Job alerts</h1>
+  <p class="lede">Every list on this site has an RSS feed. Add one to a feed reader (Feedly, Inoreader, NetNewsWire, or your email app's RSS feature) and new jobs arrive on their own.</p>
+  {% if alerts.email_form_action %}
+  <form class="email-alert" method="post" action="{{ alerts.email_form_action }}">
+    <h2>Email me new jobs</h2>
+    <label for="ea-email">Email</label><input id="ea-email" type="email" name="{{ alerts.email_field or 'email' }}" required>
+    {% if alerts.email_feed_field %}<label for="ea-feed">Which jobs</label><select id="ea-feed" name="{{ alerts.email_feed_field }}"><option value="{{ base_url }}feed.xml">All jobs</option><option value="{{ base_url }}remote/feed.xml">Remote jobs</option>{% for c in categories %}<option value="{{ base_url }}categories/{{ c.slug }}/feed.xml">{{ c.name }}</option>{% endfor %}</select>{% endif %}
+    <button class="btn" type="submit">Subscribe</button>
+  </form>
+  {% endif %}
+  <section><h2>Everything</h2><ul class="feeds"><li><a href="../feed.xml">All new jobs</a></li><li><a href="../remote/feed.xml">Remote jobs</a></li></ul></section>
+  <section><h2>By discipline</h2><ul class="feeds">{% for c in categories %}<li><a href="../categories/{{ c.slug }}/feed.xml">{{ c.name }}</a></li>{% endfor %}</ul></section>
+  <section><h2>By country</h2><ul class="feeds">{% for c in countries %}<li><a href="../locations/{{ c.slug }}/feed.xml">{{ c.name }}</a></li>{% endfor %}</ul><p><a href="../locations/">All countries</a> have a feed on their page.</p></section>
+  <section><h2>By company</h2><ul class="feeds">{% for c in companies %}<li><a href="../companies/{{ c.id }}/feed.xml">{{ c.name }}</a></li>{% endfor %}</ul><p>Every <a href="../companies/">company page</a> has its own feed.</p></section>
+</div>
+{% endblock %}

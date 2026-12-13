@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap narrow">
+  <h1>Post a job</h1>
+  <p class="lede">Jobs from your careers page already appear here for free. A featured listing pins one of them to the top of the board and marks it Featured.</p>
+  <p><b>{{ mon.price }}</b></p>
+  {% if mon.checkout_url %}<p><a class="btn" href="{{ mon.checkout_url }}" rel="noopener">Feature a job</a></p>{% endif %}
+  {% if mon.contact_email %}<p>Questions: <a href="mailto:{{ mon.contact_email }}">{{ mon.contact_email }}</a></p>{% endif %}
+</div>
+{% endblock %}

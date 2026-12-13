@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap">
+  <h1>Game jobs by location</h1>
+  <p class="lede"><a href="../remote/"><b>{{ n_remote | thousands }} remote jobs</b></a>, plus jobs in {{ regions | map(attribute=1) | map("length") | sum }} countries.</p>
+  {% for r, cs in regions if cs %}
+  <section class="region"><h2>{{ r }}</h2><ul class="cat-grid">{% for c in cs %}<li><a href="{{ c.slug }}/"><b>{{ c.name }}</b><span>{{ c.count | thousands }} jobs</span></a></li>{% endfor %}</ul></section>
+  {% endfor %}
+</div>
+{% endblock %}
