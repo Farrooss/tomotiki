@@ -194,7 +194,7 @@ def prepare(stories: list[Story], now: datetime, base_url: str,
         devices.append({
             "d": d, "page": f"devices/{d.id}/", "offers": offers, "best": best,
             "lowest": {"price": lowest[0], "date": lowest[1]} if lowest else None,
-            "at_lowest": bool(best and lowest and best["price"] <= lowest[0] + 0.005 and len(all_points) > 1),
+            "at_lowest": bool(best and lowest and best["price"] <= lowest[0] + 0.005 and len({p[1] for p in all_points}) > 1),
             "newest_fw": newest_fw, "release": dates.get(d.id),
             "firmware": [fw_view[f] for f in d.firmware if f in fw_view],
             "chart": chart_svg(series, cur) if series else Markup(""),
