@@ -134,6 +134,14 @@ def device_news(device: tracker.Device, stories: list[Story]) -> list[Story]:
     return out[:NEWS_PER_DEVICE]
 
 
+def _short(name: str, rel: dict) -> dict:
+    """Shown as "<firmware name> <version>", so a version that already starts with the name loses it."""
+    v = rel.get("version") or ""
+    if v.lower().startswith(name.lower() + " "):
+        rel = {**rel, "version": v[len(name):].strip()}
+    return rel
+
+
 def prepare(stories: list[Story], now: datetime, base_url: str,
             cfg: tracker.TrackerConfig | None = None, state: dict | None = None) -> dict | None:
     """Everything the data pages, boxes and JSON need, or None when tracking is off."""
@@ -150,7 +158,7 @@ def prepare(stories: list[Story], now: datetime, base_url: str,
 
     firmware = []
     for fw in cfg.firmware:
-        rels = (state["firmware"].get(fw.id) or {}).get("releases", [])
+        rels = [_short(fw.name, r) for r in (state["firmware"].get(fw.id) or {}).get("releases", [])]
         firmware.append({"fw": fw, "releases": rels, "latest": rels[0] if rels else None,
                          "devices": [d for d in cfg.devices if fw.id in d.firmware]})
     fw_view = {f["fw"].id: f for f in firmware}

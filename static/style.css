@@ -560,7 +560,7 @@ h1,h2,.ev a{overflow-wrap:break-word}
 .dt tbody th a{color:var(--paper)}
 .dt a:hover,.dt a:focus-visible{color:var(--hot)}
 .dt td a{color:var(--hot)}
-.dt .num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dt .amt{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
 .dt small{display:block;font:11.5px/1.3 var(--mono);color:var(--mute);margin-top:3px}
 .dt b{font:600 16px/1.2 var(--mono);color:var(--strong)}
 .dt .ver{font:12.5px/1 var(--mono);color:var(--soft)}

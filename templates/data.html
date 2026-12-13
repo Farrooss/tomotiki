@@ -26,8 +26,8 @@
   </ul>
   {% if tv.sources %}
   <div class="dt-wrap"><table class="dt">
-    <thead><tr><th scope="col">Source</th><th scope="col">Status</th><th scope="col" class="num">Items</th><th scope="col">{{ tv.L.col_checked }}</th></tr></thead>
-    <tbody>{% for s in tv.sources %}<tr><th scope="row">{{ s.name }}</th><td>{% if s.ok %}<span class="deck deck-3">OK</span>{% else %}<span class="deck deck-1">Not working</span>{% endif %}</td><td class="num">{{ s.items }}</td><td>{{ s.checked[:16] | replace('T', ' ') }} UTC</td></tr>{% endfor %}</tbody>
+    <thead><tr><th scope="col">Source</th><th scope="col">Status</th><th scope="col" class="amt">Items</th><th scope="col">{{ tv.L.col_checked }}</th></tr></thead>
+    <tbody>{% for s in tv.sources %}<tr><th scope="row">{{ s.name }}</th><td>{% if s.ok %}<span class="deck deck-3">OK</span>{% else %}<span class="deck deck-1">Not working</span>{% endif %}</td><td class="amt">{{ s.items }}</td><td>{{ s.checked[:16] | replace('T', ' ') }} UTC</td></tr>{% endfor %}</tbody>
   </table></div>
   {% endif %}
 </section>

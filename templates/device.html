@@ -17,15 +17,15 @@
   {% if v.offers %}
   <h2 class="label gap">{{ tv.L.col_price }}</h2>
   <div class="dt-wrap"><table class="dt">
-    <thead><tr><th scope="col">{{ tv.L.col_option }}</th><th scope="col">{{ tv.L.col_store }}</th><th scope="col" class="num">{{ tv.L.col_price }}</th><th scope="col" class="num">{{ tv.L.col_regular }}</th><th scope="col" class="num">{{ tv.L.col_lowest }}</th><th scope="col">{{ tv.L.col_checked }}</th></tr></thead>
+    <thead><tr><th scope="col">{{ tv.L.col_option }}</th><th scope="col">{{ tv.L.col_store }}</th><th scope="col" class="amt">{{ tv.L.col_price }}</th><th scope="col" class="amt">{{ tv.L.col_regular }}</th><th scope="col" class="amt">{{ tv.L.col_lowest }}</th><th scope="col">{{ tv.L.col_checked }}</th></tr></thead>
     <tbody>
     {% for o in v.offers %}
     <tr>
       <th scope="row">{{ o.option }}</th>
       <td>{{ store_a(o) }}</td>
-      <td class="num">{% if o.price is not none %}<b>{{ tv.money(o.price) }}</b>{% else %}<small>{{ tv.L.no_price }}</small>{% endif %}</td>
-      <td class="num">{% if o.regular %}{{ tv.money(o.regular) }}{% else %}–{% endif %}</td>
-      <td class="num">{% if o.low is defined and o.low is not none %}{{ tv.money(o.low) }}<small>{{ day(o.low_date) }}</small>{% else %}–{% endif %}</td>
+      <td class="amt">{% if o.price is not none %}<b>{{ tv.money(o.price) }}</b>{% else %}<small>{{ tv.L.no_price }}</small>{% endif %}</td>
+      <td class="amt">{% if o.regular %}{{ tv.money(o.regular) }}{% else %}–{% endif %}</td>
+      <td class="amt">{% if o.low is defined and o.low is not none %}{{ tv.money(o.low) }}<small>{{ day(o.low_date) }}</small>{% else %}–{% endif %}</td>
       <td>{% if o.checked %}{{ ts(o.checked, 'ago') }}{% else %}–{% endif %}</td>
     </tr>
     {% endfor %}
