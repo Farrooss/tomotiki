@@ -284,3 +284,17 @@ def test_track_stage_runs_from_the_cli(tracked, monkeypatch):
     assert tracker.state_path().is_file()
     for stage in cli.STAGES:
         __import__(f"tomopress.{cli.MODULES.get(stage, stage)}")
+
+
+def test_old_release_beyond_kept_window_is_not_news(tracked, monkeypatch):
+    monkeypatch.setattr(tracker, "RELEASES_KEPT", 1)
+    tracked.bazzite = [("101", "old", "2025-01-01T00:00:00Z"), ("102", "new", "2026-12-01T00:00:00Z")]
+    run(tracked, NOW)
+    state = run(tracked, NOW + timedelta(hours=2))
+    texts = [c["text"] for c in state["changes"] if c["kind"] == "firmware"]
+    assert not any("old" in t for t in texts)
+    state["changes"].append({"at": "2026-12-02T20:00:00Z", "kind": "firmware", "text": "stale",
+                             "at_source": "2026-01-01T00:00:00Z"})
+    tracker.save_state(state)
+    state = run(tracked, NOW + timedelta(hours=3))
+    assert "stale" not in [c["text"] for c in state["changes"]]

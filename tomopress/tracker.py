@@ -560,8 +560,14 @@ def feed_releases(client: httpx.Client, url: str, match: str) -> list[dict]:
     return out
 
 
+def _stale_firmware_change(c: dict) -> bool:
+    at, src = _parse(c.get("at", "")), _parse(c.get("at_source", ""))
+    return c.get("kind") == "firmware" and bool(at and src) and at - src > timedelta(days=FIRST_RUN_RECENT_DAYS)
+
+
 def track_firmware(state: dict, cfg: TrackerConfig, client: httpx.Client, now: datetime) -> None:
     L = cfg.L
+    state["changes"] = [c for c in state["changes"] if not _stale_firmware_change(c)]
     for fw in cfg.firmware:
         name = f"firmware:{fw.id}"
         try:
@@ -582,7 +588,9 @@ def track_firmware(state: dict, cfg: TrackerConfig, client: httpx.Client, now: d
         seen = {r["id"] for r in known["releases"]} if known else set()
         recent = _iso(now - timedelta(days=FIRST_RUN_RECENT_DAYS))
         for r in reversed(rels):
-            is_new = r["id"] not in seen if known else r["published"] >= recent
+            # Only fresh releases are news: an old one that drops out of the kept window and comes back
+            # from the API must not be announced again.
+            is_new = r["published"] >= recent and (r["id"] not in seen if known else True)
             if is_new:
                 version = r["version"] or r["title"]
                 if version.lower().startswith(fw.name.lower()):
