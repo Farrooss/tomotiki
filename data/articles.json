@@ -1,5 +1,20 @@
 [
  {
+  "id": "68a8d6044a7e067459700a1a976ded898d335d07",
+  "url": "https://www.neowin.net/news/ledger-warns-some-bitcoin-users-their-funds-may-be-at-risk",
+  "title": "Ledger warns some Bitcoin users their funds may be at risk",
+  "summary": "Ledger has issued a security advisory for some Bitcoin users, and those affected need to act quickly to keep their funds safe.",
+  "source_id": "neowin",
+  "source_name": "Neowin",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "microsoft"
+  ],
+  "published": "2026-12-13T05:44:01Z",
+  "fetched": "2026-12-13T05:44:51.858671Z"
+ },
+ {
   "id": "df161aacd768c767bcb7dfb1cd039c690daa3a51",
   "url": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
   "title": "Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026",
@@ -13,6 +28,21 @@
   ],
   "published": "2026-12-13T05:31:01Z",
   "fetched": "2026-12-13T05:43:45.644958Z"
+ },
+ {
+  "id": "de90f706addcc92e863207eb1b68a2c261cb3d3b",
+  "url": "https://www.fastcompany.com/91657027/9-refreshingly-simple-apps-for-getting-things-done",
+  "title": "9 refreshingly simple apps for getting things done",
+  "summary": "This article is republished with permission from Wonder Tools , a newsletter that helps you discover the most useful sites and apps. Tools don’t have to be complicated or costly. My favorite apps for keeping track of tasks, notes, and documents are free and easy to use. I’ve written lately about how I’m using agents and cool new tools for visuals , and how to connect your apps to AI . But I keep going back to basics. The simplest stuff is sometimes the most useful. The Simplest To-Do Apps The apps I prefer make two things easy: adding tasks and checking them off. I’ve explored lots of fancy…",
+  "source_id": "fastcompany",
+  "source_name": "Fast Company",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-13T05:24:00Z",
+  "fetched": "2026-12-13T05:44:51.858671Z"
  },
  {
   "id": "b5ea7274155dbbd0207d7ef7a87d5296f7f7e2cc",
@@ -1628,6 +1658,21 @@
   "fetched": "2026-12-13T05:43:45.644958Z"
  },
  {
+  "id": "098fb6f7736bce2dd1f44d33d4cd951f511188c0",
+  "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
+  "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+  "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
+  "source_id": "thedecoder",
+  "source_name": "The Decoder",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-12T18:41:18Z",
+  "fetched": "2026-12-13T05:44:51.858671Z"
+ },
+ {
   "id": "2daae86a3b85fcce584085f07fb22dea3208012d",
   "url": "https://appleinsider.com/articles/26/12/12/paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options",
   "title": "PayPal Pay Later rolling out to Apple Pay as extra checkout options",
@@ -2016,6 +2061,21 @@
   "topics": [],
   "published": "2026-12-12T17:20:14Z",
   "fetched": "2026-12-13T05:43:45.644958Z"
+ },
+ {
+  "id": "8080ec5b87650cd0b138d8cf2d8df53932a10c0f",
+  "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+  "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+  "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .",
+  "source_id": "thedecoder",
+  "source_name": "The Decoder",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-12T17:18:55Z",
+  "fetched": "2026-12-13T05:44:51.858671Z"
  },
  {
   "id": "ab70efba6fcd1d867ffb0d8a1e230b9f9e7be62b",
