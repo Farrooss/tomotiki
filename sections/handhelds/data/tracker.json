@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-13T05:52:20Z",
+ "updated": "2026-12-13T05:54:35Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -18,7 +18,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -35,7 +35,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -52,7 +52,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   }
  },
  "firmware": {
@@ -67,7 +67,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "bazzite": {
    "releases": [
@@ -96,7 +96,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "rocknix": {
    "releases": [
@@ -197,7 +197,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "knulli": {
    "releases": [
@@ -258,7 +258,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "onion": {
    "releases": [
@@ -383,7 +383,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "spruce": {
    "releases": [
@@ -508,7 +508,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "minui": {
    "releases": [
@@ -633,7 +633,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "nextui": {
    "releases": [
@@ -758,7 +758,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   },
   "crossmix": {
    "releases": [
@@ -795,7 +795,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-13T05:54:35Z"
   }
  },
  "games": {
@@ -1733,262 +1733,6 @@
  },
  "changes": [
   {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.7 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.7",
-   "at_source": "2026-02-04T22:36:09Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.6 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.6",
-   "at_source": "2026-02-04T00:36:11Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.5 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.5",
-   "at_source": "2026-02-02T09:06:02Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.4 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.4",
-   "at_source": "2026-01-30T23:58:10Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.3 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.3",
-   "at_source": "2026-01-30T01:48:34Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "MinUI v20240902-0 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240902-0",
-   "at_source": "2024-09-02T03:45:35Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "MinUI v20240901-1 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240901-1",
-   "at_source": "2024-09-01T15:25:05Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "MinUI v20240831-0 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240831-0",
-   "at_source": "2024-08-31T03:41:53Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "MinUI v20240817-2 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240817-2",
-   "at_source": "2024-08-17T20:04:03Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "MinUI v20240723-0 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240723-0",
-   "at_source": "2024-07-23T03:18:20Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "spruceOS v4.1.0 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.1.0",
-   "at_source": "2026-03-08T21:49:01Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "spruceOS v4.0.0 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.0.0",
-   "at_source": "2026-02-01T17:02:13Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "spruceOS v3.3.2 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v3.3.2",
-   "at_source": "2025-02-04T04:57:14Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "spruceOS v3.3.1 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v3.3.1",
-   "at_source": "2025-01-15T05:33:48Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "spruceOS v3.3.0 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v3.3.0",
-   "at_source": "2025-01-12T19:45:20Z"
-  },
-  {
-   "at": "2026-12-13T05:52:20Z",
-   "kind": "firmware",
-   "text": "Onion v4.0.1 released",
-   "firmware_id": "onion",
-   "url": "https://github.com/OnionUI/Onion/releases/tag/v4.0.1",
-   "at_source": "2022-09-13T22:02:18Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.7 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.7",
-   "at_source": "2026-02-04T22:36:09Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.6 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.6",
-   "at_source": "2026-02-04T00:36:11Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.5 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.5",
-   "at_source": "2026-02-02T09:06:02Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.4 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.4",
-   "at_source": "2026-01-30T23:58:10Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "NextUI v6.7.3 released",
-   "firmware_id": "nextui",
-   "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.7.3",
-   "at_source": "2026-01-30T01:48:34Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "MinUI v20240902-0 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240902-0",
-   "at_source": "2024-09-02T03:45:35Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "MinUI v20240901-1 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240901-1",
-   "at_source": "2024-09-01T15:25:05Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "MinUI v20240831-0 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240831-0",
-   "at_source": "2024-08-31T03:41:53Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "MinUI v20240817-2 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240817-2",
-   "at_source": "2024-08-17T20:04:03Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "MinUI v20240723-0 released",
-   "firmware_id": "minui",
-   "url": "https://github.com/shauninman/MinUI/releases/tag/v20240723-0",
-   "at_source": "2024-07-23T03:18:20Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "spruceOS v4.1.0 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.1.0",
-   "at_source": "2026-03-08T21:49:01Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "spruceOS v4.0.0 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.0.0",
-   "at_source": "2026-02-01T17:02:13Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "spruceOS v3.3.2 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v3.3.2",
-   "at_source": "2025-02-04T04:57:14Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "spruceOS v3.3.1 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v3.3.1",
-   "at_source": "2025-01-15T05:33:48Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "spruceOS v3.3.0 released",
-   "firmware_id": "spruce",
-   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v3.3.0",
-   "at_source": "2025-01-12T19:45:20Z"
-  },
-  {
-   "at": "2026-12-13T05:49:53Z",
-   "kind": "firmware",
-   "text": "Onion v4.0.1 released",
-   "firmware_id": "onion",
-   "url": "https://github.com/OnionUI/Onion/releases/tag/v4.0.1",
-   "at_source": "2022-09-13T22:02:18Z"
-  },
-  {
    "at": "2026-12-13T05:46:57Z",
    "kind": "firmware",
    "text": "spruceOS v4.7.0 released",
@@ -2040,67 +1784,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 1,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 3,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-13T05:52:20Z",
+   "checked": "2026-12-13T05:54:35Z",
    "items": 4,
    "error": ""
   },
