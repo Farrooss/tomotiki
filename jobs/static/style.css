@@ -16,6 +16,7 @@
   --hot:#d4451a; --warm:#b86e05; --cool:#0f7f71; --violet:#6a52d4; --green:#3d8a2e; --strong:#000;
   --tint:rgba(0,0,0,.03); --tint2:rgba(0,0,0,.06); color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
 html{background:var(--ink)}
 body{background:var(--ink);color:var(--paper);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
   background-image:radial-gradient(1100px 480px at 85% -10%,color-mix(in srgb,var(--hot) 9%,transparent),transparent 60%);background-repeat:no-repeat}

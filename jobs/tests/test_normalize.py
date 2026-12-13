@@ -82,3 +82,10 @@ def test_discover_ownership():
     assert _belongs("Ace Games", {"name": "ACE Company BV"}, gamey, "ace")[0]
     assert not _belongs("Ace Games", {"name": "ACE Company BV"}, plain, "ace")[0]
     assert _belongs("Discord", {"name": "Discord"}, plain, "discord", games_check=False)[0]
+
+
+def test_dates_and_remote_override():
+    from tomojobs.normalize import parse_date, workplace
+    assert parse_date("Fri, 11 Dec 2026 09:30:00 +0100").isoformat() == "2026-12-11T09:30:00+01:00"
+    assert workplace("onsite", ["Remote, United States"], "") == "remote"
+    assert workplace("onsite", ["Hamburg, Germany"], "") == "onsite"

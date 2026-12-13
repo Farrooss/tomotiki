@@ -7,6 +7,7 @@ import hashlib
 import html
 import re
 import unicodedata
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 
@@ -36,7 +37,11 @@ def parse_date(v) -> datetime | None:
         except ValueError:
             continue
         return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
-    return None
+    try:  # RSS style: "Fri, 11 Dec 2026 09:30:00 +0100"
+        d = parsedate_to_datetime(str(v).strip())
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except (TypeError, ValueError, IndexError):
+        return None
 
 
 # ---------- HTML ----------
@@ -306,9 +311,11 @@ def tags(title: str, text: str, vocab: dict[str, str]) -> list[str]:
 
 
 def workplace(raw_wp: str | None, locations: list[str], text: str) -> str:
+    loc = " ".join(locations)
+    if raw_wp == "onsite" and geo.REMOTE_RE.search(loc) and not geo.HYBRID_RE.search(loc):
+        return "remote"  # the feed's default says on-site but the location itself says remote
     if raw_wp in ("remote", "hybrid", "onsite"):
         return raw_wp
-    loc = " ".join(locations)
     if geo.REMOTE_RE.search(loc):
         return "hybrid" if geo.HYBRID_RE.search(loc) else "remote"
     if geo.HYBRID_RE.search(loc):
