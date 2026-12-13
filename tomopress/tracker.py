@@ -654,8 +654,9 @@ def track_games(state: dict, cfg: TrackerConfig, client: httpx.Client, now: date
 
 WIKIDATA_SPARQL = """
 SELECT ?item ?itemLabel ?date ?precision ?makerLabel WHERE {{
-  ?class rdfs:label "handheld game console"@en .
-  ?item wdt:P31/wdt:P279* ?class .
+  {{ VALUES ?classname {{ "handheld game console"@en "handheld gaming PC"@en "handheld video game console"@en }}
+     ?class rdfs:label ?classname . ?item wdt:P31/wdt:P279? ?class . }}
+  UNION {{ VALUES ?name {{ {names} }} ?item rdfs:label ?name . }}
   VALUES (?p ?psv) {{ (p:P577 psv:P577) (p:P571 psv:P571) }}
   ?item ?p ?st . ?st ?psv ?v . ?v wikibase:timeValue ?date ; wikibase:timePrecision ?precision .
   OPTIONAL {{ ?item wdt:P176 ?maker }}
@@ -665,13 +666,17 @@ SELECT ?item ?itemLabel ?date ?precision ?makerLabel WHERE {{
 """
 
 
-def wikidata_dates(client: httpx.Client, since: date) -> list[dict]:
+def wikidata_dates(client: httpx.Client, since: date, names: list[str] | None = None) -> list[dict]:
+    """Release dates of handheld consoles, and of the configured devices found by their English name."""
+    quoted = " ".join(json.dumps(n) + "@en" for n in (names or []) if n) or '"-"@en'
     r = client.get("https://query.wikidata.org/sparql",
-                   params={"query": WIKIDATA_SPARQL.format(since=since.isoformat()), "format": "json"},
+                   params={"query": WIKIDATA_SPARQL.format(since=since.isoformat(), names=quoted), "format": "json"},
                    headers={"Accept": "application/sparql-results+json"}, timeout=60)
     r.raise_for_status()
     best: dict[str, dict] = {}
-    for b in r.json()["results"]["bindings"]:
+    bindings = r.json()["results"]["bindings"]
+    log.info("wikidata: %d rows", len(bindings))
+    for b in bindings:
         qid = b["item"]["value"].rsplit("/", 1)[-1]
         label = b.get("itemLabel", {}).get("value", qid)
         if re.fullmatch(r"Q\d+", label):
@@ -695,11 +700,11 @@ def track_calendar(state: dict, cfg: TrackerConfig, client: httpx.Client, now: d
         return
     meta = state["calendar_meta"]
     fetched = _parse(meta.get("fetched", ""))
-    query = hashlib.sha1(WIKIDATA_SPARQL.encode()).hexdigest()[:10]
+    query = hashlib.sha1((WIKIDATA_SPARQL + "|".join(d.name for d in cfg.devices)).encode()).hexdigest()[:10]
     if fetched and meta.get("query") == query and now - fetched < timedelta(hours=cfg.calendar.recheck_hours):
         return
     try:
-        items = wikidata_dates(client, cfg.calendar.since)
+        items = wikidata_dates(client, cfg.calendar.since, [d.name for d in cfg.devices])
     except (httpx.HTTPError, ValueError, KeyError, TypeError) as e:
         _source(state, "wikidata", now, False, 0, f"{type(e).__name__}: {e}")
         return
