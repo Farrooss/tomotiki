@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap">
+  <h1>Companies hiring in games</h1>
+  <p class="lede">{{ companies | length }} game studios, publishers and game-tech companies with open jobs, most openings first.</p>
+  <label class="sr" for="co-filter">Find a company</label><input id="co-filter" class="co-filter" type="search" placeholder="Find a company">
+  <ul class="co-list" id="co-list">
+  {% for c in companies %}<li data-name="{{ c.name | lower }}"><a href="{{ c.id }}/"><b>{{ c.name }}</b><span class="n">{{ c.count }} job{{ "s" if c.count != 1 }}</span><span class="muted">{{ c.cats | join(", ") }}{% if c.remote %} · {{ c.remote }} remote{% endif %}</span>{% if c.tags %}<span class="ctags">{% for t in c.tags %}<i>{{ t }}</i>{% endfor %}</span>{% endif %}</a></li>
+  {% endfor %}
+  </ul>
+</div>
+{% endblock %}

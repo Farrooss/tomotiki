@@ -74,6 +74,17 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-13 — tomotiki jobs (owner request 2026-12-12)
+- New automatic jobs board for the game industry in `jobs/` (own package `tomojobs`, see jobs/README.md),
+  workflow `.github/workflows/jobs.yml`, Cloudflare Worker `tomotiki-jobs` at jobs.tomotiki.app.
+- The owner does not own tomotiki.com (said so 2026-12-13): the board lives at jobs.tomotiki.app only.
+- Sources: public company job boards only (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee,
+  Personio, Teamtailor, Breezy, BambooHR), robots.txt honoured. Big publishers on Workday (EA, Activision,
+  Ubisoft, Sony) are not covered; a Workday reader is a possible next step if their terms allow it.
+- Added "tomotiki jobs" to every site's sister-sites links.
+- Next: watch the weekly discovery for false matches; email alerts and paid listings are off until the owner
+  picks a service (config only).
+
 ### 2026-12-13 Handhelds: data pages (prices, firmware, Deck ratings, release dates)
 - Engine from tomopress-template a5b1593 (+ stage fix): new `track` stage and `config/tracker.yml` (docs/TRACKER.md). Switched on for handhelds only (`sections/handhelds/config/tracker.yml`, 18 devices, 9 firmware).
 - Pages: devices/, devices/<id>/, changes/, firmware/, games/, calendar/, data/; JSON under api/; llms.txt; rail boxes on news pages.

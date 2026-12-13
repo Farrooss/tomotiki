@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% set full_title = (title ~ " · " ~ site.name) if title else (site.name ~ " — " ~ site.tagline) %}
+{% set desc = description | default(site.description) %}
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ desc | truncate(300) }}">
+{% if noindex %}<meta name="robots" content="noindex">
+{% else %}<link rel="canonical" href="{{ base_url }}{{ page }}">
+{% endif %}
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ full_title }}">
+<meta property="og:description" content="{{ desc | truncate(300) }}">
+{% if not noindex %}<meta property="og:url" content="{{ base_url }}{{ page }}">{% endif %}
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="{{ root }}favicon.svg?v={{ asset_v['favicon.svg'] }}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}: all new jobs" href="{{ root }}feed.xml">
+{% if feed %}<link rel="alternate" type="application/rss+xml" title="{{ heading }}" href="{{ root }}{{ feed }}">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}style.css?v={{ asset_v['style.css'] }}">
+{% for block in jsonld | default([]) %}<script type="application/ld+json">{{ block | tojson }}</script>
+{% endfor %}
+</head>
+<body{% if is_home %} class="home"{% endif %}>
+<a class="skip" href="#content">Skip to the jobs</a>
+<header class="top"><div class="wrap">
+  <a class="word" href="{{ root }}" aria-label="{{ site.name }}, home">tomotiki <b>jobs</b><span class="dot" aria-hidden="true"></span></a>
+  <nav aria-label="Main">
+    <a href="{{ root }}"{% if page == "" %} aria-current="page"{% endif %}>Jobs</a>
+    <a href="{{ root }}remote/"{% if page == "remote/" %} aria-current="page"{% endif %}>Remote</a>
+    <a href="{{ root }}companies/"{% if page.startswith("companies/") %} aria-current="page"{% endif %}>Companies</a>
+    <a href="{{ root }}salaries/"{% if page == "salaries/" %} aria-current="page"{% endif %}>Salaries</a>
+    <a href="{{ root }}alerts/"{% if page == "alerts/" %} aria-current="page"{% endif %}>Alerts</a>
+    <a href="{{ root }}saved/" class="saved-link"{% if page == "saved/" %} aria-current="page"{% endif %}>Saved <span class="saved-n" hidden></span></a>
+    {% if mon.paid_listings %}<a href="{{ root }}post/" class="post-link">Post a job</a>{% endif %}
+  </nav>
+  <button class="mode" type="button" aria-label="Switch light or dark" title="Light or dark">◐</button>
+</div></header>
+<main id="content">
+{% block content %}{% endblock %}
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-main">
+    <p class="foot-what"><b>{{ site.name }}</b>: {{ total | thousands }} open jobs at {{ n_companies }} game companies, read from each company's own careers page{% if updated %} · updated {{ updated | ago }}{% endif %}. No AI and no editors: every job links to the original posting, and the employer decides who they hire.</p>
+    <p class="foot-nav"><a href="{{ root }}about/">How it works</a> · <a href="{{ root }}categories/">Disciplines</a> · <a href="{{ root }}locations/">Locations</a> · <a href="{{ root }}feed.xml">RSS</a> · <a href="{{ root }}stats/">Stats</a> · <a href="{{ root }}links/">Sister sites</a></p>
+  </div>
+  {% if links %}<div class="foot-links"><span class="lbl">Sister sites</span>{% for l in links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</div>{% endif %}
+</div></footer>
+<script src="{{ root }}app.js?v={{ asset_v['app.js'] }}" defer></script>
+{% if analytics %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics }}"}'></script>{% endif %}
+</body>
+</html>

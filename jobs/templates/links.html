@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap narrow">
+  <h1>Sister sites</h1>
+  <p class="lede">The other tomotiki sites. Each one runs itself.</p>
+  <ul class="cat-grid">{% for l in links %}<li><a href="{{ l.url }}"><b>{{ l.name }}</b><span>{{ l.note }}</span></a></li>{% endfor %}</ul>
+</div>
+{% endblock %}

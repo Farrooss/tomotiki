@@ -1,0 +1,5 @@
+# Paid or pinned listings (only used when monetize.paid_listings is true in site.yml).
+# Each entry names a job already on the board by its address slug, with an end date:
+# - slug: senior-gameplay-engineer-example-studio-1a2b3c
+#   until: 2027-01-31
+[]

@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% from "_macros.html" import row, badge %}
+{% block content %}
+<div class="wrap jobpage">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}">Jobs</a> › <a href="{{ root }}categories/{{ cat_slugs[j.category] }}/">{{ j.category }}</a> › <a href="{{ root }}companies/{{ j.company_slug }}/">{{ j.company }}</a></nav>
+  <article class="jd" data-slug="{{ j.slug }}">
+    <header class="jd-head">
+      {{ badge(j.company) }}
+      <div>
+        <h1>{{ j.title }}</h1>
+        <p class="jd-co"><a href="{{ root }}companies/{{ j.company_slug }}/">{{ j.company }}</a>{% if n_company > 1 %} · <a href="{{ root }}companies/{{ j.company_slug }}/">{{ n_company }} open jobs</a>{% endif %}</p>
+      </div>
+    </header>
+    <dl class="facts">
+      <div><dt>Location</dt><dd>{{ j.locations | join(" · ") if j.locations else "Not given" }}</dd></div>
+      <div><dt>Workplace</dt><dd><span class="wp wp-{{ j.workplace }}">{{ j.wp_label }}</span></dd></div>
+      <div><dt>Pay</dt><dd>{% if j.salary_label %}<b class="pay">{{ j.salary_label }}</b> {{ j.salary.currency }}{% if j.salary.from == "text" %} <span class="muted">(from the job post)</span>{% endif %}{% else %}<span class="muted">Not listed</span>{% endif %}</dd></div>
+      <div><dt>Level</dt><dd>{{ j.seniority }}</dd></div>
+      <div><dt>Type</dt><dd>{{ j.type }}</dd></div>
+      <div><dt>Discipline</dt><dd><a href="{{ root }}categories/{{ cat_slugs[j.category] }}/">{{ j.category }}</a>{% if j.department and j.department != j.category %} · {{ j.department }}{% endif %}</dd></div>
+      <div><dt>Posted</dt><dd><time datetime="{{ j.posted }}">{{ j.posted | date }}</time> ({{ j.posted | ago }})</dd></div>
+    </dl>
+    {% if j.tags %}<p class="job-tags">{% for t in j.tags %}<a class="tag" href="{{ root }}?q={{ t | urlencode }}">{{ t }}</a>{% endfor %}</p>{% endif %}
+    <p class="actions"><a class="btn apply" href="{{ j.apply_url }}" rel="nofollow noopener" target="_blank">Apply on {{ j.company }}'s site ↗</a><button class="btn ghost save" type="button" aria-pressed="false">☆ Save</button></p>
+    <div class="jd-body">
+      {% if j.description_html %}{{ j.description_html | safe }}{% else %}<p>{{ j.excerpt }}</p><p><a href="{{ j.url }}" rel="nofollow noopener">Read the full description on {{ j.company }}'s site</a>.</p>{% endif %}
+    </div>
+    <p class="source-note">This job comes from <a href="{{ j.url }}" rel="nofollow noopener">{{ j.company }}'s own careers page</a>. tomotiki jobs doesn't take applications or edit postings: apply on the employer's site. We last checked it {{ updated | ago }}.</p>
+    <p class="actions"><a class="btn apply" href="{{ j.apply_url }}" rel="nofollow noopener" target="_blank">Apply on {{ j.company }}'s site ↗</a></p>
+  </article>
+  <aside class="side">
+    {% if same_co %}<section><h2>More at {{ j.company }}</h2><ol class="jobs compact">{% for x in same_co %}{{ row(x, root, False) }}{% endfor %}</ol><p><a href="{{ root }}companies/{{ j.company_slug }}/">All {{ n_company }} jobs at {{ j.company }}</a></p></section>{% endif %}
+    {% if similar %}<section><h2>Similar jobs</h2><ol class="jobs compact">{% for x in similar %}{{ row(x, root) }}{% endfor %}</ol></section>{% endif %}
+    <section class="alert-box"><h2>Get jobs like this</h2><p>New {{ j.category | lower }} jobs by RSS: <a href="{{ root }}categories/{{ cat_slugs[j.category] }}/feed.xml">feed</a>. More on the <a href="{{ root }}alerts/">alerts page</a>.</p></section>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,55 @@
+# Job categories, matched against the job title first and then the department, top to bottom.
+# The first rule that matches wins, so specific rules come before broad ones. Patterns are
+# Python regular expressions, case-insensitive. Jobs that match nothing go to "Other".
+- name: People & Operations
+  slug: people-operations
+  title: ['\brecruit', 'talent acquisition', 'talent partner', '\bsourcer\b', 'human resources', '\bhr\b', '\bhrbp\b', 'people (partner|operations|business|experience)', 'payroll', 'account(ant|ing)', '\bfinanc', '\bfp&a\b', '\btax\b', '\btreasury', '\blegal\b', 'counsel', 'paralegal', 'attorney', 'lawyer', 'compliance', 'office (manager|coordinator|assistant)', 'executive assistant', 'administrative', '\breceptionist', 'facilities', 'workplace', '\bit (support|technician|specialist|administrator|manager|engineer)', 'help ?desk', 'procurement', 'purchasing']
+  department: ['people', 'human resources', '\bhr\b', 'talent', 'finance', 'legal', 'operations', '\bit\b', 'workplace', 'admin']
+- name: QA & Testing
+  slug: qa-testing
+  title: ['\bqa\b', 'quality assurance', 'quality engineer', '\btester\b', 'test (analyst|engineer|lead|manager|automation)', '\bsdet\b', 'game ?tester', 'certification', 'compliance tester']
+  department: ['\bqa\b', 'quality']
+- name: Audio
+  slug: audio
+  title: ['\baudio\b', 'sound (designer|engineer|artist|director)', '\bcomposer\b', '\bmusic', 'foley', 'voice (director|over|casting)', 'dialogue']
+  department: ['audio', 'sound', 'music']
+- name: Art & Animation
+  slug: art-animation
+  title: ['\bartist\b', '\bart (director|lead|manager|outsourc)', '\banimat', '\bvfx\b', 'visual effects', '\bconcept\b', 'illustrat', 'modell?er', '\brigg', '\blighting\b', 'cinematic', '\bmotion (graphics|designer)', 'graphic designer', '\b3d\b', 'texture', 'sculpt', 'character art', 'environment art', 'technical art', '\btech art']
+  department: ['\bart\b', 'animation', 'vfx', 'visual', 'cinematic']
+- name: Design
+  slug: design
+  title: ['game ?design', 'level design', 'systems? design', 'narrative design', 'combat design', 'quest design', 'economy design', 'mission design', 'world design', 'encounter design', 'content design', 'technical design', 'gameplay design', '\bux\b', '\bui\b', 'user experience', 'user interface', 'interaction design', 'product design', '\bdesigner\b', 'design director']
+  department: ['design', '\bux\b']
+- name: Writing & Localization
+  slug: writing-localization
+  title: ['\bwriter\b', 'narrative', 'copywriter', 'editor\b', 'locali[sz]ation', 'translat', '\bloc\b', 'linguist', 'story']
+  department: ['narrative', 'writing', 'locali[sz]ation']
+- name: Data & Analytics
+  slug: data-analytics
+  title: ['data scien', '\banalyst\b', 'analytics', 'business intelligence', '\bbi\b', 'insights', 'economist', 'user research', 'ux research', 'player research', 'games? research', 'statistic']
+  department: ['data', 'analytics', 'insights', 'research']
+- name: Engineering
+  slug: engineering
+  title: ['engineer', 'programmer', 'developer', 'software', 'devops', '\bsre\b', 'site reliability', 'architect\b', 'technical director', '\bcto\b', 'machine learning', '\bml\b', 'security', 'infrastructure', 'platform', 'backend', 'back-end', 'frontend', 'front-end', 'full[- ]?stack', 'gameplay', 'graphics', 'rendering', 'build (engineer|master)', 'tools', 'network', '\bcoder\b', 'technical lead', 'tech lead', 'database', 'cloud']
+  department: ['engineering', 'technology', 'programming', 'development', '\btech\b', 'r&d', 'platform', 'online']
+- name: Production & Product
+  slug: production-product
+  title: ['producer', 'production', 'product (manager|owner|lead|director|management|operations)', 'project (manager|coordinator|lead)', 'program(me)? manager', 'scrum', 'agile', 'release manager', 'delivery', 'development director', 'studio director', 'game director', 'creative director', 'head of studio', 'general manager', 'outsourc']
+  department: ['production', 'product', 'project']
+- name: Marketing & Community
+  slug: marketing-community
+  title: ['marketing', 'community', 'social media', 'content (creator|manager|strategist|specialist)', '\bpr\b', 'public relations', 'communications', 'comms', '\bbrand', 'influencer', 'creator (partnerships|program)', 'user acquisition', '\bua\b', 'growth', 'seo', 'creative (producer|strategist|services)', 'video (editor|producer)', 'trailer', 'media buyer', 'campaign']
+  department: ['marketing', 'community', 'communications', 'brand', 'growth', 'publishing']
+- name: Business & Sales
+  slug: business-sales
+  title: ['business development', 'biz ?dev', 'partnership', '\bsales\b', 'account (manager|executive|director)', 'licens', 'publishing', 'monetization', 'ad ops', 'advertising', 'strategy', 'corporate development', 'investor', 'merchandis', 'commercial', 'revenue', 'pricing', 'store']
+  department: ['business', 'sales', 'partnerships', 'strategy', 'commercial']
+- name: Player Support & Live Ops
+  slug: player-support-live-ops
+  title: ['player (support|experience|care)', 'customer (support|service|experience|care)', 'support (agent|specialist|representative|lead|associate)', 'live ?ops', 'game master', 'moderat', 'trust (&|and) safety', 'anti-?cheat', 'fraud', 'community support']
+  department: ['support', 'player experience', 'customer', 'live ?ops', 'trust']
+- name: Esports & Events
+  slug: esports-events
+  title: ['esports', 'e-sports', 'tournament', 'broadcast', 'event', 'league operations', 'shoutcaster', 'caster']
+  department: ['esports', 'events', 'broadcast']

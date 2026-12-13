@@ -1,0 +1,56 @@
+# Companies whose public job boards are read on every update. Written by
+# `tomojobs discover` from candidates.yml; edit freely (disabled: true pauses one).
+- {name: 11 bit studios, ats: recruitee, slug: 11bitstudios}
+- {name: 2K, ats: greenhouse, slug: 2k}
+- {name: AccelByte, ats: bamboohr, slug: accelbyte, tags: [Tech]}
+- {name: AppLovin, ats: greenhouse, slug: applovin}
+- {name: Avalanche Studios, ats: lever, slug: avalanchestudios, tags: [AAA]}
+- {name: Bigpoint, ats: personio, slug: bigpoint}
+- {name: Bungie, ats: greenhouse, slug: bungie, tags: [AAA]}
+- {name: Crystal Dynamics, ats: greenhouse, slug: crystaldynamics}
+- {name: Crytek, ats: lever, slug: crytek}
+- {name: Daybreak Games, ats: greenhouse, slug: daybreakgames}
+- {name: Digital Extremes, ats: greenhouse, slug: digitalextremes}
+- {name: Discord, ats: greenhouse, slug: discord, tags: [Platform]}
+- {name: Dream Games, ats: greenhouse, slug: dreamgames}
+- {name: Edgegap, ats: bamboohr, slug: edgegap, tags: [Tech]}
+- {name: Embark Studios, ats: teamtailor, slug: embarkstudios, tags: [AAA]}
+- {name: Epic Games, ats: greenhouse, slug: epicgames, tags: [AAA, Engine]}
+- {name: Fatshark, ats: teamtailor, slug: fatshark}
+- {name: Frontier Developments, ats: lever_eu, slug: frontier}
+- {name: Goodgame Studios, ats: teamtailor, slug: goodgamestudios}
+- {name: Housemarque, ats: greenhouse, slug: housemarque}
+- {name: Huuuge Games, ats: recruitee, slug: huuuge}
+- {name: Hypixel Studios, ats: bamboohr, slug: hypixel}
+- {name: Immutable, ats: lever, slug: immutable, tags: [Web3]}
+- {name: InnoGames, ats: lever_eu, slug: innogames}
+- {name: Insomniac Games, ats: greenhouse, slug: insomniac}
+- {name: Jam City, ats: lever, slug: jamcity, tags: [Mobile]}
+- {name: Kabam, ats: lever, slug: kabam, tags: [Mobile]}
+- {name: Kolibri Games, ats: lever, slug: kolibrigames}
+- {name: Krafton, ats: greenhouse, slug: krafton}
+- {name: Kwalee, ats: lever_eu, slug: kwalee}
+- {name: Larian Studios, ats: lever, slug: larian}
+- {name: Liquid Swords, ats: teamtailor, slug: liquidswords}
+- {name: Loop Games, ats: lever, slug: loopgames}
+- {name: NetEase Games, ats: greenhouse, slug: neteasegames}
+- {name: Nintendo, ats: greenhouse, slug: nintendo}
+- {name: Paradox Interactive, ats: teamtailor, slug: paradox-interactive, tags: [Publisher]}
+- {name: Peak Games, ats: lever, slug: peakgames}
+- {name: Raw Fury, ats: teamtailor, slug: rawfury}
+- {name: Riot Games, ats: greenhouse, slug: riotgames, tags: [AAA, Publisher]}
+- {name: Roblox, ats: greenhouse, slug: roblox, tags: [Platform]}
+- {name: Rockstar Games, ats: greenhouse, slug: rockstargames}
+- {name: Scopely, ats: greenhouse, slug: scopely, tags: [Mobile, Publisher]}
+- {name: Sharkmob, ats: teamtailor, slug: sharkmob}
+- {name: Sky Mavis, ats: bamboohr, slug: skymavis, tags: [Web3]}
+- {name: Spyke Games, ats: lever, slug: spyke-games}
+- {name: Theorycraft Games, ats: lever, slug: theorycraftgames}
+- {name: Torn Banner Studios, ats: bamboohr, slug: tornbanner}
+- {name: Trailmix, ats: breezy, slug: trailmix}
+- {name: Tripledot Studios, ats: greenhouse, slug: tripledotstudios}
+- {name: Turtle Rock Studios, ats: greenhouse, slug: turtlerockstudios}
+- {name: Twitch, ats: greenhouse, slug: twitch, tags: [Platform]}
+- {name: Unknown Worlds, ats: greenhouse, slug: unknownworlds}
+- {name: Wooga, ats: greenhouse, slug: wooga}
+- {name: Xsolla, ats: lever, slug: xsolla, tags: [Platform]}
