@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs, day, store_a with context %}
+{% from "_macros.html" import ts, badge with context %}
+{% block main %}
+{% set d = v.d %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="dev" id="dt">{{ d.name }}</h1>
+  <p class="devmeta">{{ d.maker }}{% if d.kind %} · {{ d.kind }}{% endif %}{% if v.release %} · {{ (tv.L.release_due if v.release.date > now.date().isoformat() else tv.L.released).format(date=v.release.shown) }}{% endif %}{% if d.site %} · <a href="{{ d.site }}">{{ tv.L.maker_page }}</a>{% endif %}</p>
+  {% if v.best or v.lowest %}
+  <div class="kpis">
+    {% if v.best %}<div><span>{{ tv.L.col_price }}</span><b>{{ tv.money(v.best.price) }}</b><small>{{ tv.L.at_store.format(store=v.best.store) }} · {{ v.best.option }}</small></div>{% endif %}
+    {% if v.lowest %}<div><span>{{ tv.L.lowest_now }}</span><b>{{ tv.money(v.lowest.price) }}</b><small>{{ day(v.lowest.date) }}</small></div>{% endif %}
+    {% if v.newest_fw %}<div><span>{{ tv.L.col_firmware }}</span><b class="sm">{{ v.newest_fw[0].name }} {{ v.newest_fw[1].version }}</b><small>{{ day(v.newest_fw[1].published) }}</small></div>{% endif %}
+  </div>
+  {% endif %}
+  {% if v.offers %}
+  <h2 class="label gap">{{ tv.L.col_price }}</h2>
+  <div class="dt-wrap"><table class="dt">
+    <thead><tr><th scope="col">{{ tv.L.col_option }}</th><th scope="col">{{ tv.L.col_store }}</th><th scope="col" class="num">{{ tv.L.col_price }}</th><th scope="col" class="num">{{ tv.L.col_regular }}</th><th scope="col" class="num">{{ tv.L.col_lowest }}</th><th scope="col">{{ tv.L.col_checked }}</th></tr></thead>
+    <tbody>
+    {% for o in v.offers %}
+    <tr>
+      <th scope="row">{{ o.option }}</th>
+      <td>{{ store_a(o) }}</td>
+      <td class="num">{% if o.price is not none %}<b>{{ tv.money(o.price) }}</b>{% else %}<small>{{ tv.L.no_price }}</small>{% endif %}</td>
+      <td class="num">{% if o.regular %}{{ tv.money(o.regular) }}{% else %}–{% endif %}</td>
+      <td class="num">{% if o.low is defined and o.low is not none %}{{ tv.money(o.low) }}<small>{{ day(o.low_date) }}</small>{% else %}–{% endif %}</td>
+      <td>{% if o.checked %}{{ ts(o.checked, 'ago') }}{% else %}–{% endif %}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% endif %}
+  {% if v.chart %}
+  <h2 class="label gap">{{ tv.L.history }}</h2>
+  <figure class="chartbox">{{ v.chart }}<figcaption>{{ tv.L.history_note.format(date=tv.started) }}</figcaption></figure>
+  {% endif %}
+  {% for f in v.firmware %}
+  {% if loop.first %}<h2 class="label gap">{{ tv.L.nav_firmware }}</h2>{% endif %}
+  <div class="fw">
+    <h3><a href="{{ root }}firmware/#fw-{{ f.fw.id }}">{{ f.fw.name }}</a></h3>
+    {% if f.releases %}<ul class="rel">{% for r in f.releases[:3] %}<li><a href="{{ r.url }}">{{ r.version or r.title }}</a>{% if r.prerelease %} <span class="pre">{{ tv.L.prerelease }}</span>{% endif %}<small>{{ day(r.published) }}</small></li>{% endfor %}</ul>{% else %}<p class="arch-intro">{{ tv.L.empty }}</p>{% endif %}
+  </div>
+  {% endfor %}
+  {% if d.compat == "steam_deck" and tv.games %}
+  <p class="arch-intro gap2"><a class="more" href="{{ root }}games/">{{ tv.L.games_title }} →</a></p>
+  {% endif %}
+  {% if v.news %}
+  <h2 class="label gap">{{ tv.L.latest_news.format(device=d.name) }}</h2>
+  <ul class="bl bl-page">
+    {% for s in v.news %}
+    <li><div class="by">{{ badge(s.source_name) }}<b>{{ s.source_name }}</b><span aria-hidden="true">·</span>{{ ts(s.first_seen, 'ago') }}</div><a href="{{ s.url }}">{{ s.headline }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

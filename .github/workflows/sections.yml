@@ -100,6 +100,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TOMOPRESS_MODEL: ${{ vars.TOMOPRESS_MODEL || vars.TOMOTIKI_MODEL }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
         run: uv run tomopress run
 
       - name: Build from committed data

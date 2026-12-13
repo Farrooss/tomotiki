@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs with context %}
+{% from "_macros.html" import ts with context %}
+{% block main %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="label" id="dt">{{ tv.L.data_title }}</h1>
+  <p class="arch-intro">Everything on these pages is collected automatically every few hours from the sources below, and every page has the same data as plain JSON for programs and AI assistants. No text on the data pages is written by a person or an AI model.</p>
+  <h2 class="label gap">JSON</h2>
+  <ul class="lk lk-page">
+    <li><a href="{{ root }}api/index.json">api/index.json</a><span>Every file, with the time of the last update.</span></li>
+    <li><a href="{{ root }}api/devices.json">api/devices.json</a><span>Devices with prices per store, the lowest price tracked, price history and newest firmware. One device: api/devices/&lt;id&gt;.json</span></li>
+    <li><a href="{{ root }}api/changes.json">api/changes.json</a><span>Price drops and rises, new lows, firmware releases, rating and date changes.</span></li>
+    <li><a href="{{ root }}api/firmware.json">api/firmware.json</a><span>Firmware and operating systems with their releases.</span></li>
+    {% if tv.cfg.games.steam_deck %}<li><a href="{{ root }}api/games.json">api/games.json</a><span>Most played Steam games and their Steam Deck rating.</span></li>{% endif %}
+    <li><a href="{{ root }}api/calendar.json">api/calendar.json</a><span>Release dates, upcoming and recent.</span></li>
+    <li><a href="{{ root }}llms.txt">llms.txt</a><span>A short guide to this site for AI assistants.</span></li>
+  </ul>
+  <h2 class="label gap">{{ tv.L.sources_title }}</h2>
+  <ul class="lk lk-page">
+    <li><a href="https://store.steampowered.com/steamdeck">Steam store (Valve)</a><span>Steam Deck prices and each game's Steam Deck rating. This site is not endorsed by or affiliated with Valve.</span></li>
+    <li><a href="https://www.bestbuy.com/">Best Buy</a><span>Prices of PC handhelds, from the Best Buy Products API.</span></li>
+    <li><a href="https://github.com/">GitHub releases</a><span>Firmware and operating system releases, from each project's own release page.</span></li>
+    <li><a href="https://steamspy.com/">SteamSpy</a><span>The most played Steam games of the last two weeks.</span></li>
+    <li><a href="https://www.wikidata.org/">Wikidata</a><span>Release dates of handheld consoles (CC0).</span></li>
+  </ul>
+  {% if tv.sources %}
+  <div class="dt-wrap"><table class="dt">
+    <thead><tr><th scope="col">Source</th><th scope="col">Status</th><th scope="col" class="num">Items</th><th scope="col">{{ tv.L.col_checked }}</th></tr></thead>
+    <tbody>{% for s in tv.sources %}<tr><th scope="row">{{ s.name }}</th><td>{% if s.ok %}<span class="deck deck-3">OK</span>{% else %}<span class="deck deck-1">Not working</span>{% endif %}</td><td class="num">{{ s.items }}</td><td>{{ s.checked[:16] | replace('T', ' ') }} UTC</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

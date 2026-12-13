@@ -34,6 +34,8 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
 <meta name="twitter:description" content="{{ desc }}">
 <link rel="icon" href="{{ root }}favicon.svg?v={{ asset_v['favicon.svg'] }}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ root }}feed.xml">
+{% if data_nav %}<link rel="alternate" type="application/json" title="{{ site.name }} data" href="{{ root }}{{ ('api/devices/' ~ v.d.id ~ '.json') if v is defined and v.d is defined else 'api/index.json' }}">
+{% endif %}
 <link rel="sitemap" type="application/xml" href="{{ root }}sitemap.xml">
 {% for block in jsonld | default([]) %}<script type="application/ld+json">{{ block | tojson }}</script>
 {% endfor %}
@@ -107,6 +109,8 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
   <nav aria-label="{{ L.nav_aria }}">
     <a href="{{ root }}"{% if current == 'top' %} class="on" aria-current="page"{% endif %}>{{ L.top }}</a>
     <a href="{{ root }}latest/"{% if current == 'latest' %} class="on" aria-current="page"{% endif %}>{{ L.latest }}</a>
+    {% if data_nav %}<a href="{{ root }}{{ data_nav[0].page }}"{% if current in data_nav | map(attribute='key') | list %} class="on" aria-current="page"{% endif %}>{{ data_nav[0].label }}</a>
+    {% endif %}
     {% for t in nav %}
     <a href="{{ root }}{{ t.page }}"{% if current == t.slug %} class="on" aria-current="page"{% endif %}>{{ t.label }}</a>
     {% endfor %}
@@ -122,7 +126,7 @@ try{var r=document.documentElement,t=localStorage.getItem("theme");if(t==="light
 
   <footer>
     <span>{{ L.footer_ranked.format(count=stats.sources | thousands, sources=(L.source if stats.sources == 1 else L.sources)) }}</span>
-    <span>{{ L.built }} <bdi><time datetime="{{ iso(now) }}">{{ now.strftime('%Y-%m-%d %H:%M') }} UTC</time></bdi> · <a href="{{ root }}feed.xml">{{ L.rss }}</a>{% if has_archive %} · <a href="{{ root }}archive/">{{ L.archive }}</a>{% endif %}{% if blogs_page %} · <a href="{{ root }}blogs/">{{ L.blogs_title }}</a>{% endif %}{% if links_page %} · <a href="{{ root }}links/">{{ L.links }}</a>{% endif %}{% if patreon %} · <a href="{{ patreon.url }}" rel="noopener">{{ patreon.button or L.patreon_button }}</a>{% endif %}{% if site.contact %} · <a href="{{ ('mailto:' ~ site.contact) if '@' in site.contact and '://' not in site.contact else site.contact }}">{{ L.contact }}</a>{% endif %}{% if site.credit %} · <a class="credit" href="https://github.com/Farrooss/tomopress-template">{{ L.credit }}</a>{% endif %}</span>
+    <span>{{ L.built }} <bdi><time datetime="{{ iso(now) }}">{{ now.strftime('%Y-%m-%d %H:%M') }} UTC</time></bdi> · <a href="{{ root }}feed.xml">{{ L.rss }}</a>{% if has_archive %} · <a href="{{ root }}archive/">{{ L.archive }}</a>{% endif %}{% if blogs_page %} · <a href="{{ root }}blogs/">{{ L.blogs_title }}</a>{% endif %}{% if links_page %} · <a href="{{ root }}links/">{{ L.links }}</a>{% endif %}{% if data_nav %} · <a href="{{ root }}data/">{{ data_nav[-1].label }}</a>{% endif %}{% if patreon %} · <a href="{{ patreon.url }}" rel="noopener">{{ patreon.button or L.patreon_button }}</a>{% endif %}{% if site.contact %} · <a href="{{ ('mailto:' ~ site.contact) if '@' in site.contact and '://' not in site.contact else site.contact }}">{{ L.contact }}</a>{% endif %}{% if site.credit %} · <a class="credit" href="https://github.com/Farrooss/tomopress-template">{{ L.credit }}</a>{% endif %}</span>
   </footer>
 </div>
 <script>

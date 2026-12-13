@@ -3,11 +3,12 @@
 Usage: tomopress <command>   (or: uv run python -m tomopress <command>)
 
 Pipeline
-  run        collect -> cluster -> rewrite -> archive -> build (the default)
+  run        collect -> cluster -> rewrite -> archive -> track -> build (the default)
   collect    read every feed in config/sources.yml
   cluster    group articles about the same event and rank them
   rewrite    rewrite clickbait headlines with Claude (needs ANTHROPIC_API_KEY)
   archive    add the current top stories to today's archive (data/archive-YYYY-MM-DD.json)
+  track      prices, firmware, games and release dates (only with config/tracker.yml; docs/TRACKER.md)
   build      render the site into site/
 
 Site owner tools
@@ -38,8 +39,8 @@ from datetime import datetime, timedelta
 
 from . import config
 
-STAGES = ["collect", "cluster", "rewrite", "archive", "build"]
-OPTIONAL = {"rewrite", "archive"}
+STAGES = ["collect", "cluster", "rewrite", "archive", "track", "build"]
+OPTIONAL = {"rewrite", "archive", "track"}
 # Commands implemented in their own modules: name -> module. Each module has
 # main(args: list[str]) -> int, where args[0] is the command name.
 TOOLS: dict[str, str] = {
@@ -117,6 +118,12 @@ def check() -> int:
         print("edits     " + ", ".join(f"{len(getattr(live, k))} {k}" for k in edits_mod.SECTIONS if getattr(live, k))
               + (f" ({sum(len(getattr(e, k)) for k in edits_mod.SECTIONS) - sum(len(getattr(live, k)) for k in edits_mod.SECTIONS)} expired)"
                  if live != e else ""))
+    from . import tracker
+
+    if tracker.enabled():
+        t = tracker.load_config()
+        print(f"tracker   {len(t.devices)} devices, {sum(len(d.offers) for d in t.devices)} store offers, "
+              f"{len(t.firmware)} firmware, games {'on' if t.games.steam_deck else 'off'} (config/tracker.yml)")
     if not news:
         print("warning: no enabled news sources; the site will stay empty", file=sys.stderr)
     from . import themes

@@ -1,0 +1,174 @@
+# Data pages for a handheld gaming site (docs/TRACKER.md): prices and price history, firmware,
+# Steam Deck ratings for the most played games, and release dates. Copy to config/tracker.yml to switch the data pages on.
+# Everything is fetched automatically; this file only says which devices and which sources.
+currency: USD
+country: us            # Steam store region; prices are in its currency
+
+# Store links can earn a commission: put your affiliate link template here ({url} = the store's
+# own product address, {url_encoded} = the same, url-encoded). Empty = plain links.
+affiliate:
+  bestbuy: ""
+  steam: ""
+
+devices:
+  # --- PC handhelds -------------------------------------------------------------
+  - id: steam-deck-lcd
+    name: Steam Deck LCD
+    maker: Valve
+    kind: PC
+    released: 2022-02-25
+    aliases: ['steam deck(?! oled)']
+    site: https://store.steampowered.com/steamdeck
+    compat: steam_deck
+    firmware: [steamos, bazzite]
+    offers:
+      - {store: steam, option: 256 GB, match: '256 GB', exclude: 'OLED|w/o PSU'}
+  - id: steam-deck-oled
+    name: Steam Deck OLED
+    maker: Valve
+    kind: PC
+    released: 2023-11-16
+    aliases: ['steam deck oled', 'steam deck']
+    site: https://store.steampowered.com/steamdeck
+    compat: steam_deck
+    firmware: [steamos, bazzite]
+    offers:
+      - {store: steam, option: 512 GB OLED, match: '512 GB OLED', exclude: 'w/o PSU'}
+      - {store: steam, option: 1 TB OLED, match: '1 TB OLED', exclude: 'w/o PSU'}
+  - id: rog-xbox-ally-x
+    name: ROG Xbox Ally X
+    maker: ASUS
+    kind: PC
+    aliases: ['xbox ally x', 'rog xbox ally x']
+    firmware: [bazzite]
+    offers:
+      - {store: bestbuy, option: 1 TB, query: 'ROG Xbox Ally X', match: 'Ally X', exclude: 'case|cover|protector|stand|dock|charger|skin|grip|bag'}
+  - id: rog-xbox-ally
+    name: ROG Xbox Ally
+    maker: ASUS
+    kind: PC
+    aliases: ['xbox ally(?! x)', 'rog xbox ally(?! x)']
+    firmware: [bazzite]
+    offers:
+      - {store: bestbuy, option: 512 GB, query: 'ROG Xbox Ally', match: 'Xbox Ally(?! X)', exclude: 'case|cover|protector|stand|dock|charger|skin|grip|bag'}
+  - id: rog-ally-x
+    name: ROG Ally X
+    maker: ASUS
+    kind: PC
+    released: 2024-07-22
+    aliases: ['(?<!xbox )rog ally x']
+    firmware: [bazzite]
+    offers:
+      - {store: bestbuy, option: 1 TB, query: 'ASUS ROG Ally X', match: 'ROG Ally X', exclude: 'Xbox|case|cover|protector|stand|dock|charger|skin|grip|bag'}
+  - id: legion-go-2
+    name: Legion Go 2
+    maker: Lenovo
+    kind: PC
+    aliases: ['legion go 2']
+    firmware: [bazzite]
+    offers:
+      - {store: bestbuy, query: 'Lenovo Legion Go 2', match: 'Legion Go 2', exclude: 'case|cover|protector|stand|dock|charger|skin|grip|bag'}
+  - id: legion-go-s
+    name: Legion Go S
+    maker: Lenovo
+    kind: PC
+    aliases: ['legion go s\b']
+    firmware: [steamos, bazzite]
+    offers:
+      - {store: bestbuy, query: 'Lenovo Legion Go S', match: 'Legion Go S', exclude: 'case|cover|protector|stand|dock|charger|skin|grip|bag'}
+  - id: msi-claw-8-ai-plus
+    name: MSI Claw 8 AI+
+    maker: MSI
+    kind: PC
+    aliases: ['claw 8 ai', 'msi claw']
+    firmware: [bazzite]
+    offers:
+      - {store: bestbuy, query: 'MSI Claw 8 AI+', match: 'Claw 8', exclude: 'case|cover|protector|stand|dock|charger|skin|grip|bag'}
+
+  # --- Android handhelds --------------------------------------------------------
+  - id: retroid-pocket-5
+    name: Retroid Pocket 5
+    maker: Retroid
+    kind: Android
+    aliases: ['retroid pocket 5', '\brp5\b']
+    firmware: [rocknix]
+  - id: retroid-pocket-mini
+    name: Retroid Pocket Mini
+    maker: Retroid
+    kind: Android
+    aliases: ['retroid pocket mini', 'rp ?mini']
+    firmware: [rocknix]
+  - id: ayn-odin-2
+    name: Odin 2
+    maker: AYN
+    kind: Android
+    aliases: ['odin 2']
+    firmware: [rocknix]
+  - id: ayn-thor
+    name: Thor
+    maker: AYN
+    kind: Android
+    aliases: ['ayn thor']
+
+  # --- Linux handhelds ----------------------------------------------------------
+  - id: anbernic-rg35xx
+    name: RG35XX family
+    maker: Anbernic
+    kind: Linux
+    aliases: ['rg ?35 ?xx', 'rg ?34 ?xx']
+    firmware: [knulli, minui]
+  - id: anbernic-rg40xx
+    name: RG40XX family
+    maker: Anbernic
+    kind: Linux
+    aliases: ['rg ?40 ?xx']
+    firmware: [knulli]
+  - id: miyoo-mini-plus
+    name: Miyoo Mini Plus
+    maker: Miyoo
+    kind: Linux
+    aliases: ['miyoo mini']
+    firmware: [onion, spruce, minui]
+  - id: miyoo-flip
+    name: Miyoo Flip
+    maker: Miyoo
+    kind: Linux
+    aliases: ['miyoo flip']
+    firmware: [spruce]
+  - id: trimui-smart-pro
+    name: TrimUI Smart Pro
+    maker: TrimUI
+    kind: Linux
+    aliases: ['trimui smart pro', 'smart pro']
+    firmware: [crossmix, nextui, knulli, spruce, minui]
+  - id: trimui-brick
+    name: TrimUI Brick
+    maker: TrimUI
+    kind: Linux
+    aliases: ['trimui brick']
+    firmware: [nextui, spruce, minui]
+
+firmware:
+  - id: steamos
+    name: SteamOS
+    official: true
+    site: https://store.steampowered.com/steamos
+    feed: https://store.steampowered.com/feeds/news/app/1675200/
+    match: 'steamos|steam deck client|bios'
+  - {id: bazzite, name: Bazzite, github: ublue-os/bazzite, site: https://bazzite.gg/}
+  - {id: rocknix, name: ROCKNIX, github: ROCKNIX/distribution, site: https://rocknix.org/}
+  - {id: knulli, name: Knulli, github: knulli-cfw/distribution, site: https://knulli.org/}
+  - {id: onion, name: Onion, github: OnionUI/Onion}
+  - {id: spruce, name: spruceOS, github: spruceUI/spruceOS}
+  - {id: minui, name: MinUI, github: shauninman/MinUI}
+  - {id: nextui, name: NextUI, github: LoveRetro/NextUI}
+  - {id: crossmix, name: CrossMix-OS, github: cizia64/CrossMix-OS}
+
+games:
+  steam_deck: true     # Valve's Steam Deck rating for the most played Steam games (SteamSpy)
+  top: 60
+  checks_per_run: 25
+
+calendar:
+  wikidata: true       # release dates of handheld game consoles on Wikidata (CC0)
+  since: 2023-01-01

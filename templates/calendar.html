@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs, countdown with context %}
+{% block main %}
+{% macro item(i) %}<li><div class="t">{{ i.shown }}</div><div>{% if i.page %}<a href="{{ root }}{{ i.page }}">{{ i.name }}</a>{% elif i.url %}<a href="{{ i.url }}">{{ i.name }}</a>{% else %}{{ i.name }}{% endif %}{% if i.maker %}<small>{{ i.maker }}</small>{% endif %} {{ countdown(i) }}</div></li>{% endmacro %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="label" id="dt">{{ tv.L.calendar_title }}</h1>
+  <p class="arch-intro">{{ tv.L.calendar_intro }}</p>
+  {% if not tv.upcoming and not tv.recent %}<p class="arch-intro">{{ tv.L.empty }}</p>{% endif %}
+  {% if tv.upcoming %}<h2 class="label gap">{{ tv.L.upcoming }}</h2><ol class="chg cal">{% for i in tv.upcoming %}{{ item(i) }}{% endfor %}</ol>{% endif %}
+  {% if tv.recent %}<h2 class="label gap">{{ tv.L.recent }}</h2><ol class="chg cal">{% for i in tv.recent %}{{ item(i) }}{% endfor %}</ol>{% endif %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

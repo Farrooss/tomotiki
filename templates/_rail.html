@@ -1,5 +1,22 @@
 {% from "_macros.html" import ts, orig, badge with context %}
 <aside aria-label="{{ L.rail_aria }}">
+  {% for box in data_boxes | default([]) %}
+  <section class="card dbox dbox-{{ box.kind }}">
+    <h2 class="label">{{ box.title }}</h2>
+    <ul class="dl">
+      {% for r in box.rows %}
+      {% if box.kind == "prices" %}
+      <li><a href="{{ root }}{{ r.page }}">{{ r.d.name }}</a><span class="v"><b>{{ tv.money(r.best.price) }}</b>{% if r.at_lowest %}<i class="low">{{ tv.L.lowest_now }}</i>{% else %}<small>{{ tv.L.at_store.format(store=r.best.store) }}</small>{% endif %}</span></li>
+      {% elif box.kind == "firmware" %}
+      <li><a href="{{ r.url }}">{{ r.fw.name }} {{ r.version }}</a><span class="v"><small>{{ r.published[:10] }}</small></span></li>
+      {% else %}
+      <li>{% if r.page %}<a href="{{ root }}{{ r.page }}">{{ r.name }}</a>{% else %}<a href="{{ r.url }}">{{ r.name }}</a>{% endif %}<span class="v"><small>{% if r.days is not none %}{{ tv.L.in_days.format(n=r.days) }}{% else %}{{ r.shown }}{% endif %}</small></span></li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+    <a class="more" href="{{ root }}{{ box.more }}">{{ box.more_label }}<span aria-hidden="true"> →</span></a>
+  </section>
+  {% endfor %}
   {% if just_in %}
   <section class="card">
     <h2 class="label">{{ L.just_in }}</h2>

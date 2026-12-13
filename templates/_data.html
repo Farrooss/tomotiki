@@ -1,0 +1,21 @@
+{# macros for the data pages (config/tracker.yml; tomopress/tracker_build.py) #}
+{% macro tabs() -%}
+<nav class="dtabs" aria-label="{{ tv.L.nav_data }}">{% for n in data_nav %}<a href="{{ root }}{{ n.page }}"{% if current == n.key %} class="on" aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}</nav>
+{%- endmacro %}
+
+{% macro day(iso_text) -%}
+<time datetime="{{ iso_text[:10] }}">{{ iso_text[:10] }}</time>
+{%- endmacro %}
+
+{% macro countdown(item) -%}
+{% if item.days is not none %}{% if item.days > 0 %}<span class="cd">{{ tv.L.in_days.format(n=item.days) }}</span>{% elif item.days == 0 %}<span class="cd">{{ tv.L.today }}</span>{% else %}<span class="cd old">{{ tv.L.days_ago.format(n=-item.days) }}</span>{% endif %}{% endif %}
+{%- endmacro %}
+
+{% macro deck(status, label) -%}
+{% if status is not none %}<span class="deck deck-{{ status }}">{{ label }}</span>{% else %}<span class="deck">–</span>{% endif %}
+{%- endmacro %}
+
+{% macro store_a(o) -%}
+{% if o.url %}<a href="{{ o.url }}"{% if o.sponsored %} rel="sponsored noopener"{% endif %}>{{ tv.L.buy_at.format(store=o.store) }}</a>{% else %}{{ o.store }}{% endif %}
+{%- endmacro %}
+

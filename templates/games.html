@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs, deck with context %}
+{% block main %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="label" id="dt">{{ tv.L.games_title }}</h1>
+  <p class="arch-intro">{{ tv.L.games_intro.format(n=tv.games | length) }}</p>
+  {% if not tv.games %}<p class="arch-intro">{{ tv.L.empty }}</p>{% else %}
+  <p class="deckcount">{% for k in (3, 2, 1, 0) %}{% if tv.counts[k] %}{{ deck(k, tv.L['deck_' ~ k]) }} {{ tv.counts[k] }}{% if not loop.last %}&nbsp;&nbsp;{% endif %}{% endif %}{% endfor %}</p>
+  <div class="dt-wrap"><table class="dt">
+    <thead><tr><th scope="col">{{ tv.L.col_game }}</th><th scope="col">{{ tv.L.col_deck }}</th><th scope="col" class="num">{{ tv.L.col_players }}</th></tr></thead>
+    <tbody>
+    {% for g in tv.games %}
+    <tr><th scope="row"><a href="{{ g.url }}">{{ g.name }}</a>{% if g.developer %}<small>{{ g.developer }}</small>{% endif %}</th><td>{{ deck(g.deck, g.deck_label) }}</td><td class="num">{{ g.ccu | thousands }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% endif %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

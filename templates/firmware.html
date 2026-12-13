@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs, day with context %}
+{% block main %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="label" id="dt">{{ tv.L.firmware_title }}</h1>
+  <p class="arch-intro">{{ tv.L.firmware_intro }}</p>
+  {% for f in tv.firmware %}
+  <div class="fw" id="fw-{{ f.fw.id }}">
+    <h3>{% if f.fw.site or f.fw.github %}<a href="{{ f.fw.site or ('https://github.com/' ~ f.fw.github) }}">{{ f.fw.name }}</a>{% else %}{{ f.fw.name }}{% endif %}</h3>
+    {% if f.devices %}<p class="for">{{ tv.L.firmware_for }}: {% for d in f.devices %}<a href="{{ root }}devices/{{ d.id }}/">{{ d.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    {% if f.releases %}<ul class="rel">{% for r in f.releases[:6] %}<li><a href="{{ r.url }}">{{ r.version or r.title }}</a>{% if r.title and r.title != r.version %}<span class="rt">{{ r.title }}</span>{% endif %}{% if r.prerelease %} <span class="pre">{{ tv.L.prerelease }}</span>{% endif %}<small>{{ day(r.published) }}</small></li>{% endfor %}</ul>
+    {% else %}<p class="arch-intro">{{ tv.L.empty }}</p>{% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

@@ -40,6 +40,7 @@ refreshes them from `data-ts` attributes so an open tab stays correct.
 from __future__ import annotations
 
 import hashlib
+import json
 import logging
 from datetime import date
 import shutil
@@ -54,7 +55,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
 from . import archive as archive_mod
-from . import brand, config, store, themes
+from . import brand, config, store, themes, tracker_build
 from . import edits as edits_mod
 from .models import Article, Story, utcnow
 from .topics import detect as detect_topics
@@ -90,7 +91,7 @@ BADGE_COLOURS = ["var(--badge-hot)", themes.BADGE_FIXED[0], themes.BADGE_FIXED[1
 # Right-to-left scripts: the page gets dir="rtl" and the layout mirrors.
 RTL_LANGS = {"ar", "he", "iw", "fa", "ur", "ps", "sd", "ug", "yi", "dv", "ckb"}
 RESERVED_PAGES = {"index", "latest", "feed", "style", "favicon", "static", "blogs", "sitemap", "robots",
-                  "404", "theme", "themes", "archive", "links"}
+                  "404", "theme", "themes", "archive", "links"} | tracker_build.RESERVED
 NEARBY_DAYS = 14        # days listed beside an archive day
 DESCRIPTION_MAX = 160   # search engines cut meta descriptions around here
 JSONLD_ITEMS = 10       # stories listed in each page's structured data
@@ -553,7 +554,16 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         "wordmark_class": wordmark_class(site.name),
         "empty": not stories,
         "has_archive": bool(archive),
+        "data_nav": [],
+        "data_boxes": [],
     }
+    # data pages (config/tracker.yml): prices, firmware, games, release dates and their JSON
+    archived = [s for day in sorted(archive, reverse=True) for s in archive[day]]
+    tv = tracker_build.prepare(by_score + archived, now, base_url)
+    if tv:
+        common["data_nav"] = tv["nav"]
+        common["data_boxes"] = tv["boxes"]
+        common["tv"] = tv
 
     written: list[Path] = []
 
@@ -565,10 +575,13 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
         root = "../" * page.count("/") or "./"
         title = ctx.get("title")
         desc = short_description(f"{title} · {site.meta_description}") if title else site_desc
+        if "description" in ctx:   # a page's own summary (data pages)
+            desc = short_description(ctx.pop("description"))
         full_title = f"{title} · {site.name}" if title else site.name
         jsonld = page_jsonld(site, base_url, base_url + page, full_title, desc, listed or [], home=page == "")
-        html = env.get_template(template).render(**common, **ctx, page=page, root=root,
-                                                 description=desc, jsonld=jsonld)
+        jsonld += ctx.pop("jsonld_extra", [])
+        html = env.get_template(template).render({**common, **ctx, "page": page, "root": root,
+                                                  "description": desc, "jsonld": jsonld})
         path = out / page / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html, encoding="utf-8")
@@ -585,6 +598,20 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
                lead=members[0], rows=members[1:], first_rank=2,
                lead_label=L["biggest_in"].format(topic=topic_label(t)),
                rows_label=L["more_in"].format(topic=topic_label(t)))
+
+    if tv:
+        render_data_pages(render, tv, site, base_url)
+        for rel, obj in tracker_build.api_files(tv, site.name, base_url).items():
+            path = out / rel
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(obj, indent=1, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
+            written.append(path)
+        (out / "llms.txt").write_text(tracker_build.llms_txt(tv, site.name, base_url, site_desc), encoding="utf-8")
+        written.append(out / "llms.txt")
+    else:
+        for folder in (*tracker_build.PAGES, "api"):
+            shutil.rmtree(out / folder, ignore_errors=True)   # tracking switched off since the last build
+        (out / "llms.txt").unlink(missing_ok=True)
 
     if blogs_on:
         render("blogs.html", "blogs/", None, current="blogs", title=L["blogs_title"],
@@ -679,6 +706,33 @@ def build(stories: list[Story], articles: list[Article], out: Path, now: datetim
                 shutil.copy2(f, out / f.name)
                 written.append(out / f.name)
     return written
+
+
+def render_data_pages(render, tv: dict, site: config.SiteConfig, base_url: str) -> None:
+    """The tracker's pages (tomopress/tracker_build.py), with the site's own rail minus the data boxes."""
+    T = tv["L"]
+    P = tracker_build.PAGES
+    no_boxes = {"data_boxes": []}
+    render("devices.html", P["devices"], None, current="devices", title=T["devices_title"], **no_boxes,
+           description=T["devices_intro"])
+    for v in tv["devices"]:
+        d = v["d"]
+        price = f" {tv['money'](v['best']['price'])} now." if v["best"] else ""
+        low = f" Lowest tracked {tv['money'](v['lowest']['price'])}." if v["lowest"] else ""
+        render("device.html", v["page"], v["news"], current="devices", title=d.name, v=v, **no_boxes,
+               description=f"{d.name}: price{price}{low} Price history, firmware updates and news.",
+               jsonld_extra=[tracker_build.device_jsonld(v, base_url, tv["currency"])])
+    render("changes.html", P["changes"], None, current="changes", title=T["changes_title"], **no_boxes,
+           description=T["changes_intro"])
+    render("firmware.html", P["firmware"], None, current="firmware", title=T["firmware_title"], **no_boxes,
+           description=T["firmware_intro"])
+    if tv["cfg"].games.steam_deck:
+        render("games.html", P["games"], None, current="games", title=T["games_title"], **no_boxes,
+               description=T["games_intro"].format(n=len(tv["games"])))
+    render("calendar.html", P["calendar"], None, current="calendar", title=T["calendar_title"], **no_boxes,
+           description=T["calendar_intro"])
+    render("data.html", P["data"], None, current="data", title=T["data_title"], **no_boxes,
+           jsonld_extra=[tracker_build.dataset_jsonld(tv, site.name, base_url)])
 
 
 def main() -> None:

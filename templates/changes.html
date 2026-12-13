@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs with context %}
+{% from "_macros.html" import ts with context %}
+{% block main %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="label" id="dt">{{ tv.L.changes_title }}</h1>
+  <p class="arch-intro">{{ tv.L.changes_intro }}</p>
+  {% if not tv.changes %}<p class="arch-intro">{{ tv.L.empty }}</p>{% else %}
+  <ol class="chg">
+    {% for c in tv.changes %}
+    <li class="k-{{ c.kind }}"><div class="t">{{ ts(c.when, 'ago') }}</div><div>{% if c.link %}<a href="{{ root }}{{ c.link }}">{{ c.text }}</a>{% elif c.external %}<a href="{{ c.external }}">{{ c.text }}</a>{% else %}{{ c.text }}{% endif %}</div></li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}

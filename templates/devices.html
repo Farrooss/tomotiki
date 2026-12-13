@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% from "_data.html" import tabs, day with context %}
+{% block main %}
+<section class="zone data" aria-labelledby="dt">
+  {{ tabs() }}
+  <h1 class="label" id="dt">{{ tv.L.devices_title }}</h1>
+  <p class="arch-intro">{{ tv.L.devices_intro }}</p>
+  <div class="dt-wrap"><table class="dt">
+    <thead><tr><th scope="col">{{ tv.L.col_device }}</th><th scope="col" class="num">{{ tv.L.col_price }}</th><th scope="col" class="num">{{ tv.L.col_lowest }}</th><th scope="col">{{ tv.L.col_firmware }}</th></tr></thead>
+    <tbody>
+    {% for v in tv.devices %}
+    <tr>
+      <th scope="row"><a href="{{ root }}{{ v.page }}">{{ v.d.name }}</a><small>{{ v.d.maker }}{% if v.d.kind %} · {{ v.d.kind }}{% endif %}{% if v.release %} · {{ v.release.shown[:4] }}{% endif %}</small></th>
+      <td class="num">{% if v.best %}<b>{{ tv.money(v.best.price) }}</b><small>{{ tv.L.at_store.format(store=v.best.store) }}</small>{% if v.at_lowest %}<span class="low">{{ tv.L.lowest_now }}</span>{% endif %}{% else %}<small>{{ tv.L.no_price }}</small>{% endif %}</td>
+      <td class="num">{% if v.lowest %}{{ tv.money(v.lowest.price) }}<small>{{ day(v.lowest.date) }}</small>{% else %}–{% endif %}</td>
+      <td>{% if v.newest_fw %}{{ v.newest_fw[0].name }} <span class="ver">{{ v.newest_fw[1].version }}</span><small>{{ day(v.newest_fw[1].published) }}</small>{% else %}–{% endif %}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</section>
+{% set blogs = [] %}{% set just_in = [] %}{% set heating = [] %}
+{% include "_rail.html" %}
+{% endblock %}
