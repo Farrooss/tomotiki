@@ -274,3 +274,13 @@ def test_pages_removed_when_tracking_stops(tracked):
     tracker.config_path().unlink()
     build.build(load_fixture_stories(), load_fixture_articles(), out, NOW)
     assert not (out / "devices").exists() and not (out / "api").exists() and not (out / "llms.txt").exists()
+
+
+def test_track_stage_runs_from_the_cli(tracked, monkeypatch):
+    from tomopress import __main__ as cli
+
+    monkeypatch.setattr(tracker, "client", lambda transport=None: httpx.Client(transport=httpx.MockTransport(tracked)))
+    cli.run_stage("track")
+    assert tracker.state_path().is_file()
+    for stage in cli.STAGES:
+        __import__(f"tomopress.{cli.MODULES.get(stage, stage)}")

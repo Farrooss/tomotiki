@@ -57,8 +57,11 @@ TOOLS: dict[str, str] = {
 log = logging.getLogger("tomopress")
 
 
+MODULES = {"track": "tracker"}   # stage name -> module, where they differ
+
+
 def run_stage(name: str) -> None:
-    mod = importlib.import_module(f"tomopress.{name}")
+    mod = importlib.import_module(f"tomopress.{MODULES.get(name, name)}")
     log.info("stage %s: start", name)
     mod.main()
     log.info("stage %s: done", name)

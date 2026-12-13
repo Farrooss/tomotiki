@@ -75,7 +75,7 @@ it is what the next Claude session starts from.
 ## Log
 
 ### 2026-12-13 Handhelds: data pages (prices, firmware, Deck ratings, release dates)
-- Engine from tomopress-template a5b1593: new `track` stage and `config/tracker.yml` (docs/TRACKER.md). Switched on for handhelds only (`sections/handhelds/config/tracker.yml`, 18 devices, 9 firmware).
+- Engine from tomopress-template a5b1593 (+ stage fix): new `track` stage and `config/tracker.yml` (docs/TRACKER.md). Switched on for handhelds only (`sections/handhelds/config/tracker.yml`, 18 devices, 9 firmware).
 - Pages: devices/, devices/<id>/, changes/, firmware/, games/, calendar/, data/; JSON under api/; llms.txt; rail boxes on news pages.
 - Sources: Steam store API, Steam news RSS, Steam Deck ratings, SteamSpy, GitHub releases, Wikidata. Best Buy needs the `BESTBUY_API_KEY` secret (not set yet). Maker web stores skipped (terms ban scraping), so Android and Linux devices have no prices.
 - sections.yml passes `GITHUB_TOKEN` and `BESTBUY_API_KEY` to the pipeline. Affiliate templates are empty in tracker.yml.
