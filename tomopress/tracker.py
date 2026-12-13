@@ -33,6 +33,7 @@ site always builds from what was collected before.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import os
@@ -377,17 +378,17 @@ def steam_options(client: httpx.Client, country: str) -> list[dict]:
 
 
 def steam_regular(client: httpx.Client, country: str, ids: list[int]) -> dict[int, float]:
-    """Usual (undiscounted) price per package, when Steam gives it."""
-    if not ids:
-        return {}
-    r = client.get("https://store.steampowered.com/api/packagedetails",
-                   params={"packageids": ",".join(str(i) for i in ids), "cc": country})
-    r.raise_for_status()
+    """Usual (undiscounted) price per package, when Steam gives it. Steam takes one id per call."""
     out = {}
-    for pid, item in r.json().items():
+    for pid in ids:
+        r = client.get("https://store.steampowered.com/api/packagedetails",
+                       params={"packageids": str(pid), "cc": country})
+        r.raise_for_status()
+        item = r.json().get(str(pid)) or {}
         price = (item.get("data") or {}).get("price") or {}
         if item.get("success") and "initial" in price:
-            out[int(pid)] = price["initial"] / 100
+            out[pid] = price["initial"] / 100
+        time.sleep(0.3)
     return out
 
 
@@ -583,8 +584,11 @@ def track_firmware(state: dict, cfg: TrackerConfig, client: httpx.Client, now: d
         for r in reversed(rels):
             is_new = r["id"] not in seen if known else r["published"] >= recent
             if is_new:
+                version = r["version"] or r["title"]
+                if version.lower().startswith(fw.name.lower()):
+                    version = version[len(fw.name):].strip()   # "SteamOS 3.9.8" -> "3.9.8"
                 add_change(state, now, "firmware",
-                           L["change_firmware"].format(firmware=fw.name, version=r["version"] or r["title"]),
+                           L["change_firmware"].format(firmware=fw.name, version=version),
                            firmware_id=fw.id, url=r["url"], at_source=r["published"])
         merged = {r["id"]: r for r in (known["releases"] if known else [])}
         merged.update({r["id"]: r for r in rels})
@@ -650,12 +654,14 @@ def track_games(state: dict, cfg: TrackerConfig, client: httpx.Client, now: date
 
 WIKIDATA_SPARQL = """
 SELECT ?item ?itemLabel ?date ?precision ?makerLabel WHERE {{
-  ?item wdt:P31/wdt:P279* wd:Q941818 .
-  ?item p:P577/psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision ?precision ] .
+  ?class rdfs:label "handheld game console"@en .
+  ?item wdt:P31/wdt:P279* ?class .
+  VALUES (?p ?psv) {{ (p:P577 psv:P577) (p:P571 psv:P571) }}
+  ?item ?p ?st . ?st ?psv ?v . ?v wikibase:timeValue ?date ; wikibase:timePrecision ?precision .
   OPTIONAL {{ ?item wdt:P176 ?maker }}
   FILTER(?date >= "{since}T00:00:00Z"^^xsd:dateTime)
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
-}} LIMIT 500
+}} LIMIT 1000
 """
 
 
@@ -689,12 +695,16 @@ def track_calendar(state: dict, cfg: TrackerConfig, client: httpx.Client, now: d
         return
     meta = state["calendar_meta"]
     fetched = _parse(meta.get("fetched", ""))
-    if fetched and now - fetched < timedelta(hours=cfg.calendar.recheck_hours):
+    query = hashlib.sha1(WIKIDATA_SPARQL.encode()).hexdigest()[:10]
+    if fetched and meta.get("query") == query and now - fetched < timedelta(hours=cfg.calendar.recheck_hours):
         return
     try:
         items = wikidata_dates(client, cfg.calendar.since)
     except (httpx.HTTPError, ValueError, KeyError, TypeError) as e:
         _source(state, "wikidata", now, False, 0, f"{type(e).__name__}: {e}")
+        return
+    if not items:
+        _source(state, "wikidata", now, False, 0, "the query found no release dates")
         return
     L = cfg.L
     cal = state["calendar"]
@@ -709,6 +719,7 @@ def track_calendar(state: dict, cfg: TrackerConfig, client: httpx.Client, now: d
                        url=it["url"])
         cal[it["id"]] = it
     meta["fetched"] = _iso(now)
+    meta["query"] = query   # a changed query fetches again at once
     _source(state, "wikidata", now, True, len(items))
 
 
