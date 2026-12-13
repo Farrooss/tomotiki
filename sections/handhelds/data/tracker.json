@@ -1,0 +1,1673 @@
+{
+ "version": 1,
+ "started": "2026-12-13T05:46:57Z",
+ "updated": "2026-12-13T05:46:57Z",
+ "prices": {
+  "steam-deck-lcd|steam:256 GB": {
+   "device": "steam-deck-lcd",
+   "store": "steam",
+   "option": "256 GB",
+   "currency": "USD",
+   "history": [
+    [
+     "2026-12-13",
+     399.0
+    ]
+   ],
+   "url": "https://store.steampowered.com/steamdeck",
+   "title": "Steam Deck 256 GB",
+   "regular": null,
+   "available": true,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "steam-deck-oled|steam:512 GB OLED": {
+   "device": "steam-deck-oled",
+   "store": "steam",
+   "option": "512 GB OLED",
+   "currency": "USD",
+   "history": [
+    [
+     "2026-12-13",
+     789.0
+    ]
+   ],
+   "url": "https://store.steampowered.com/steamdeck",
+   "title": "Steam Deck 512 GB OLED",
+   "regular": null,
+   "available": true,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "steam-deck-oled|steam:1 TB OLED": {
+   "device": "steam-deck-oled",
+   "store": "steam",
+   "option": "1 TB OLED",
+   "currency": "USD",
+   "history": [
+    [
+     "2026-12-13",
+     949.0
+    ]
+   ],
+   "url": "https://store.steampowered.com/steamdeck",
+   "title": "Steam Deck 1 TB OLED",
+   "regular": null,
+   "available": true,
+   "checked": "2026-12-13T05:46:57Z"
+  }
+ },
+ "firmware": {
+  "steamos": {
+   "releases": [
+    {
+     "id": "https://store.steampowered.com/news/app/1675200/view/687524796634759350",
+     "version": "SteamOS 3.9.8",
+     "title": "SteamOS 3.9.8",
+     "url": "https://store.steampowered.com/news/app/1675200/view/687524796634759350",
+     "published": "2026-12-10T03:30:09Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "bazzite": {
+   "releases": [
+    {
+     "id": "471904467",
+     "version": "45.20261207",
+     "title": "45.20261207: Stable (F45.20261207)",
+     "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261207",
+     "published": "2026-12-07T06:44:18Z",
+     "prerelease": false
+    },
+    {
+     "id": "469925856",
+     "version": "45.20261205",
+     "title": "45.20261205: Stable (F45.20261205)",
+     "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261205",
+     "published": "2026-12-05T01:40:13Z",
+     "prerelease": false
+    },
+    {
+     "id": "468442478",
+     "version": "45.20261203",
+     "title": "45.20261203: Stable (F45.20261203)",
+     "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261203",
+     "published": "2026-12-03T22:35:42Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "rocknix": {
+   "releases": [
+    {
+     "id": "465731174",
+     "version": "20261202",
+     "title": "20261202",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20261202",
+     "published": "2026-12-02T02:32:28Z",
+     "prerelease": false
+    },
+    {
+     "id": "430633367",
+     "version": "20261101",
+     "title": "20261101",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20261101",
+     "published": "2026-11-01T14:29:54Z",
+     "prerelease": false
+    },
+    {
+     "id": "401410719",
+     "version": "20261001",
+     "title": "20261001",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20261001",
+     "published": "2026-10-01T22:56:24Z",
+     "prerelease": false
+    },
+    {
+     "id": "380658257",
+     "version": "20260901",
+     "title": "20260901",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20260901",
+     "published": "2026-09-01T16:32:12Z",
+     "prerelease": false
+    },
+    {
+     "id": "363470888",
+     "version": "20260801",
+     "title": "20260801",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20260801",
+     "published": "2026-08-01T08:25:23Z",
+     "prerelease": false
+    },
+    {
+     "id": "347420438",
+     "version": "20260701",
+     "title": "20260701",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20260701",
+     "published": "2026-07-01T11:55:15Z",
+     "prerelease": false
+    },
+    {
+     "id": "332542954",
+     "version": "20260601",
+     "title": "20260601",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20260601",
+     "published": "2026-06-01T19:32:55Z",
+     "prerelease": false
+    },
+    {
+     "id": "219282920",
+     "version": "20250517",
+     "title": "20250517",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20250517",
+     "published": "2025-05-17T17:15:48Z",
+     "prerelease": false
+    },
+    {
+     "id": "195412676",
+     "version": "20250118",
+     "title": "20250118",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20250118",
+     "published": "2025-01-18T02:28:55Z",
+     "prerelease": false
+    },
+    {
+     "id": "194800004",
+     "version": "20250115",
+     "title": "20250115",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20250115",
+     "published": "2025-01-15T15:29:18Z",
+     "prerelease": false
+    },
+    {
+     "id": "186317513",
+     "version": "20241120",
+     "title": "20241120",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20241120",
+     "published": "2024-11-20T14:53:53Z",
+     "prerelease": false
+    },
+    {
+     "id": "182392291",
+     "version": "20241029",
+     "title": "20241029",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20241029",
+     "published": "2024-10-29T15:24:46Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "knulli": {
+   "releases": [
+    {
+     "id": "239806697",
+     "version": "20250813",
+     "title": "20250813",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20250813",
+     "published": "2025-08-14T00:12:05Z",
+     "prerelease": false
+    },
+    {
+     "id": "216626550",
+     "version": "20250505",
+     "title": "20250505",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20250505",
+     "published": "2025-05-06T14:57:52Z",
+     "prerelease": false
+    },
+    {
+     "id": "189024774",
+     "version": "20241204",
+     "title": "20241204",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20241204",
+     "published": "2024-12-04T22:01:23Z",
+     "prerelease": false
+    },
+    {
+     "id": "166379725",
+     "version": "20240721",
+     "title": "20240721",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20240721",
+     "published": "2024-07-21T04:04:55Z",
+     "prerelease": false
+    },
+    {
+     "id": "158235486",
+     "version": "20240530",
+     "title": "20240530",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20240530",
+     "published": "2024-05-30T19:25:34Z",
+     "prerelease": false
+    },
+    {
+     "id": "156349485",
+     "version": "20240517",
+     "title": "20240517",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20240517",
+     "published": "2024-05-18T01:54:34Z",
+     "prerelease": false
+    },
+    {
+     "id": "155017575",
+     "version": "20240509",
+     "title": "20240509",
+     "url": "https://github.com/knulli-cfw/distribution/releases/tag/20240509",
+     "published": "2024-05-09T21:14:00Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "onion": {
+   "releases": [
+    {
+     "id": "162153157",
+     "version": "v4.3.1-1",
+     "title": "Onion V4.3.1-1",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.3.1-1",
+     "published": "2024-06-24T20:43:46Z",
+     "prerelease": false
+    },
+    {
+     "id": "161923482",
+     "version": "v4.3.1",
+     "title": "Onion V4.3.1",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.3.1",
+     "published": "2024-06-23T20:35:31Z",
+     "prerelease": false
+    },
+    {
+     "id": "143496223",
+     "version": "v4.3.0",
+     "title": "Onion V4.3.0",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.3.0",
+     "published": "2024-02-24T21:14:46Z",
+     "prerelease": false
+    },
+    {
+     "id": "127894921",
+     "version": "v4.2.3",
+     "title": "Onion V4.2.3",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.2.3",
+     "published": "2023-11-03T15:34:47Z",
+     "prerelease": false
+    },
+    {
+     "id": "126080463",
+     "version": "v4.2.2",
+     "title": "Onion V4.2.2",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.2.2",
+     "published": "2023-10-20T22:17:29Z",
+     "prerelease": false
+    },
+    {
+     "id": "125695017",
+     "version": "v4.2.1",
+     "title": "Onion V4.2.1",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.2.1",
+     "published": "2023-10-18T21:53:10Z",
+     "prerelease": false
+    },
+    {
+     "id": "125495311",
+     "version": "v4.2.0",
+     "title": "Onion V4.2.0",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.2.0",
+     "published": "2023-10-17T21:18:29Z",
+     "prerelease": false
+    },
+    {
+     "id": "98668100",
+     "version": "v4.1.4",
+     "title": "Onion V4.1.4",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.1.4",
+     "published": "2023-04-10T01:22:54Z",
+     "prerelease": false
+    },
+    {
+     "id": "97658550",
+     "version": "v4.1.3",
+     "title": "Onion V4.1.3",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.1.3",
+     "published": "2023-03-31T16:12:40Z",
+     "prerelease": false
+    },
+    {
+     "id": "97557667",
+     "version": "v4.1.2",
+     "title": "Onion V4.1.2",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.1.2",
+     "published": "2023-03-30T22:00:28Z",
+     "prerelease": false
+    },
+    {
+     "id": "96414682",
+     "version": "v4.1.1",
+     "title": "Onion V4.1.1",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.1.1",
+     "published": "2023-03-21T22:53:19Z",
+     "prerelease": false
+    },
+    {
+     "id": "96280571",
+     "version": "v4.1.0",
+     "title": "Onion V4.1.0",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.1.0",
+     "published": "2023-03-21T00:46:04Z",
+     "prerelease": false
+    },
+    {
+     "id": "87653115",
+     "version": "v4.0.4",
+     "title": "Onion V4.0.4",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.0.4",
+     "published": "2023-01-01T10:54:02Z",
+     "prerelease": false
+    },
+    {
+     "id": "77869191",
+     "version": "v4.0.3",
+     "title": "Onion V4.0.3",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.0.3",
+     "published": "2022-09-22T11:24:44Z",
+     "prerelease": false
+    },
+    {
+     "id": "77330327",
+     "version": "v4.0.2",
+     "title": "Onion V4.0.2",
+     "url": "https://github.com/OnionUI/Onion/releases/tag/v4.0.2",
+     "published": "2022-09-15T19:32:07Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "spruce": {
+   "releases": [
+    {
+     "id": "470654591",
+     "version": "v4.7.0",
+     "title": "spruceOS v4.7.0",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.7.0",
+     "published": "2026-12-05T21:26:18Z",
+     "prerelease": false
+    },
+    {
+     "id": "437656091",
+     "version": "v4.6.0",
+     "title": "spruceOS v4.6.0",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.6.0",
+     "published": "2026-11-07T17:22:00Z",
+     "prerelease": false
+    },
+    {
+     "id": "423797748",
+     "version": "v4.5.6",
+     "title": "spruceOS v4.5.6",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.5.6",
+     "published": "2026-10-26T03:21:18Z",
+     "prerelease": false
+    },
+    {
+     "id": "409128831",
+     "version": "v4.5.4",
+     "title": "spruceOS v4.5.4",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.5.4",
+     "published": "2026-10-10T19:16:40Z",
+     "prerelease": false
+    },
+    {
+     "id": "404139428",
+     "version": "v4.5.2",
+     "title": "spruceOS v4.5.2",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.5.2",
+     "published": "2026-10-05T22:45:17Z",
+     "prerelease": false
+    },
+    {
+     "id": "402770647",
+     "version": "v4.5.0",
+     "title": "spruceOS v4.5.0",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.5.0",
+     "published": "2026-10-04T02:21:50Z",
+     "prerelease": false
+    },
+    {
+     "id": "392218120",
+     "version": "v4.4.2",
+     "title": "spruceOS v4.4.2",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.4.2",
+     "published": "2026-09-19T21:39:17Z",
+     "prerelease": false
+    },
+    {
+     "id": "387646081",
+     "version": "v4.4.1",
+     "title": "spruceOS v4.4.1",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.4.1",
+     "published": "2026-09-12T20:02:52Z",
+     "prerelease": false
+    },
+    {
+     "id": "387414203",
+     "version": "v4.4.0",
+     "title": "spruceOS v4.4.0",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.4.0",
+     "published": "2026-09-12T03:07:15Z",
+     "prerelease": false
+    },
+    {
+     "id": "371120390",
+     "version": "v4.3.4",
+     "title": "spruceOS v4.3.4",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.3.4",
+     "published": "2026-08-15T18:49:59Z",
+     "prerelease": false
+    },
+    {
+     "id": "370814641",
+     "version": "v4.3.3",
+     "title": "spruceOS v4.3.3",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.3.3",
+     "published": "2026-08-14T21:29:01Z",
+     "prerelease": false
+    },
+    {
+     "id": "367088052",
+     "version": "v4.3.1",
+     "title": "spruceOS v4.3.1",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.3.1",
+     "published": "2026-08-08T02:36:22Z",
+     "prerelease": false
+    },
+    {
+     "id": "365907549",
+     "version": "v4.3.0",
+     "title": "spruceOS v4.3.0",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.3.0",
+     "published": "2026-08-07T01:31:39Z",
+     "prerelease": false
+    },
+    {
+     "id": "310807902",
+     "version": "v4.2.0",
+     "title": "spruceOS v4.2.0",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.2.0",
+     "published": "2026-04-20T12:52:02Z",
+     "prerelease": false
+    },
+    {
+     "id": "299820075",
+     "version": "v4.1.1",
+     "title": "spruceOS v4.1.1",
+     "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.1.1",
+     "published": "2026-03-27T03:12:42Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "minui": {
+   "releases": [
+    {
+     "id": "265799648",
+     "version": "v20251127-1",
+     "title": "MinUI-20251127-1",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20251127-1",
+     "published": "2025-11-27T16:15:39Z",
+     "prerelease": false
+    },
+    {
+     "id": "264621260",
+     "version": "v20251123-1",
+     "title": "MinUI-20251123-1",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20251123-1",
+     "published": "2025-11-23T14:45:58Z",
+     "prerelease": false
+    },
+    {
+     "id": "256538733",
+     "version": "v20251023-0",
+     "title": "MinUI-20251023-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20251023-0",
+     "published": "2025-10-23T02:01:38Z",
+     "prerelease": false
+    },
+    {
+     "id": "248786852",
+     "version": "v20250920-0",
+     "title": "MinUI-20250920-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20250920-0",
+     "published": "2025-09-20T12:45:47Z",
+     "prerelease": false
+    },
+    {
+     "id": "242032753",
+     "version": "v20250823-2",
+     "title": "MinUI-20250823-2",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20250823-2",
+     "published": "2025-08-23T13:56:11Z",
+     "prerelease": false
+    },
+    {
+     "id": "196823151",
+     "version": "v20250126-0",
+     "title": "MinUI-20250126-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20250126-0",
+     "published": "2025-01-26T13:38:10Z",
+     "prerelease": false
+    },
+    {
+     "id": "194257830",
+     "version": "v20250111-0",
+     "title": "MinUI-20250111-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20250111-0",
+     "published": "2025-01-11T17:50:17Z",
+     "prerelease": false
+    },
+    {
+     "id": "192509060",
+     "version": "v20241227-0",
+     "title": "MinUI-20241227-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20241227-0",
+     "published": "2024-12-27T19:38:35Z",
+     "prerelease": false
+    },
+    {
+     "id": "190747708",
+     "version": "v20241214-0",
+     "title": "MinUI-20241214-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20241214-0",
+     "published": "2024-12-14T04:35:54Z",
+     "prerelease": false
+    },
+    {
+     "id": "189520987",
+     "version": "v20241207-1",
+     "title": "MinUI-20241207-1",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20241207-1",
+     "published": "2024-12-07T03:52:07Z",
+     "prerelease": false
+    },
+    {
+     "id": "187079000",
+     "version": "v20241123-0",
+     "title": "MinUI-20241123-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20241123-0",
+     "published": "2024-11-23T02:11:17Z",
+     "prerelease": false
+    },
+    {
+     "id": "184708673",
+     "version": "v20241111-0",
+     "title": "MinUI-20241111-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20241111-0",
+     "published": "2024-11-11T15:47:17Z",
+     "prerelease": false
+    },
+    {
+     "id": "182156840",
+     "version": "v20241028-0",
+     "title": "MinUI-20241028-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20241028-0",
+     "published": "2024-10-28T02:38:30Z",
+     "prerelease": false
+    },
+    {
+     "id": "176668994",
+     "version": "v20240924-2",
+     "title": "MinUI-20240924-2",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20240924-2",
+     "published": "2024-09-24T16:43:40Z",
+     "prerelease": false
+    },
+    {
+     "id": "174016534",
+     "version": "v20240908-0",
+     "title": "MinUI-20240908-0",
+     "url": "https://github.com/shauninman/MinUI/releases/tag/v20240908-0",
+     "published": "2024-09-08T14:46:16Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "nextui": {
+   "releases": [
+    {
+     "id": "412015344",
+     "version": "v6.15.0",
+     "title": "v6.15.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.15.0",
+     "published": "2026-10-13T19:06:57Z",
+     "prerelease": false
+    },
+    {
+     "id": "356448571",
+     "version": "v6.14.0",
+     "title": "v6.14.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.14.0",
+     "published": "2026-07-19T22:41:44Z",
+     "prerelease": false
+    },
+    {
+     "id": "352800007",
+     "version": "v6.13.2",
+     "title": "v6.13.2",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.13.2",
+     "published": "2026-07-12T17:01:12Z",
+     "prerelease": false
+    },
+    {
+     "id": "352754168",
+     "version": "v6.13.1",
+     "title": "v6.13.1",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.13.1",
+     "published": "2026-07-12T13:06:41Z",
+     "prerelease": false
+    },
+    {
+     "id": "352373133",
+     "version": "v6.13.0",
+     "title": "v6.13.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.13.0",
+     "published": "2026-07-10T23:31:07Z",
+     "prerelease": false
+    },
+    {
+     "id": "351631838",
+     "version": "v6.12.0",
+     "title": "v6.12.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.12.0",
+     "published": "2026-07-09T15:54:02Z",
+     "prerelease": false
+    },
+    {
+     "id": "326306668",
+     "version": "v6.11.2",
+     "title": "v6.11.2",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.11.2",
+     "published": "2026-05-20T22:15:14Z",
+     "prerelease": false
+    },
+    {
+     "id": "323915293",
+     "version": "v6.11.1",
+     "title": "v6.11.1",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.11.1",
+     "published": "2026-05-17T15:36:57Z",
+     "prerelease": false
+    },
+    {
+     "id": "322868680",
+     "version": "v6.11.0",
+     "title": "v6.11.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.11.0",
+     "published": "2026-05-14T21:54:47Z",
+     "prerelease": false
+    },
+    {
+     "id": "306336746",
+     "version": "v6.10.0",
+     "title": "v6.10.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.10.0",
+     "published": "2026-04-07T23:30:08Z",
+     "prerelease": false
+    },
+    {
+     "id": "292772882",
+     "version": "v6.9.3",
+     "title": "v6.9.3",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.9.3",
+     "published": "2026-03-04T00:22:35Z",
+     "prerelease": false
+    },
+    {
+     "id": "291152344",
+     "version": "v6.9.2",
+     "title": "v6.9.2",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.9.2",
+     "published": "2026-02-26T23:39:42Z",
+     "prerelease": false
+    },
+    {
+     "id": "291042394",
+     "version": "v6.9.1",
+     "title": "v6.9.1",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.9.1",
+     "published": "2026-02-26T18:13:35Z",
+     "prerelease": false
+    },
+    {
+     "id": "285908870",
+     "version": "v6.9.0",
+     "title": "v6.9.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.9.0",
+     "published": "2026-02-12T23:33:16Z",
+     "prerelease": false
+    },
+    {
+     "id": "284414239",
+     "version": "v6.8.0",
+     "title": "v6.8.0",
+     "url": "https://github.com/LoveRetro/NextUI/releases/tag/v6.8.0",
+     "published": "2026-02-09T13:51:57Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "crossmix": {
+   "releases": [
+    {
+     "id": "191991317",
+     "version": "v1.3.0",
+     "title": "CrossMix-OS v1.3.0",
+     "url": "https://github.com/cizia64/CrossMix-OS/releases/tag/v1.3.0",
+     "published": "2024-12-22T02:21:31Z",
+     "prerelease": false
+    },
+    {
+     "id": "166003971",
+     "version": "v1.2.1",
+     "title": "CrossMix-OS v1.2.1",
+     "url": "https://github.com/cizia64/CrossMix-OS/releases/tag/v1.2.1",
+     "published": "2024-07-18T09:10:24Z",
+     "prerelease": false
+    },
+    {
+     "id": "160465503",
+     "version": "v1.1.0",
+     "title": "CrossMix-OS v1.1.0",
+     "url": "https://github.com/cizia64/CrossMix-OS/releases/tag/v1.1.0",
+     "published": "2024-06-14T10:36:53Z",
+     "prerelease": false
+    },
+    {
+     "id": "158520980",
+     "version": "v1.0.0",
+     "title": "CrossMix-OS v1.0.0",
+     "url": "https://github.com/cizia64/CrossMix-OS/releases/tag/v1.0.0",
+     "published": "2024-06-02T22:30:46Z",
+     "prerelease": false
+    }
+   ],
+   "checked": "2026-12-13T05:46:57Z"
+  }
+ },
+ "games": {
+  "730": {
+   "name": "Counter-Strike: Global Offensive",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "570": {
+   "name": "Dota 2",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "578080": {
+   "name": "PUBG: BATTLEGROUNDS",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "2694490": {
+   "name": "Path of Exile 2",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "4262460": {
+   "name": "ROB RUN",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "1172470": {
+   "name": "Apex Legends",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "1030300": {
+   "name": "Hollow Knight: Silksong",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "440": {
+   "name": "Team Fortress 2",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "431960": {
+   "name": "Wallpaper Engine",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "3240220": {
+   "name": "Grand Theft Auto V Enhanced",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "230410": {
+   "name": "Warframe",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "236390": {
+   "name": "War Thunder",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "359550": {
+   "name": "Tom Clancy's Rainbow Six Siege",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "2767030": {
+   "name": "Marvel Rivals",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "1174180": {
+   "name": "Red Dead Redemption 2",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "1091500": {
+   "name": "Cyberpunk 2077",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "413150": {
+   "name": "Stardew Valley",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "4115450": {
+   "name": "Phantom Blade Zero",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "438100": {
+   "name": "VRChat",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "381210": {
+   "name": "Dead by Daylight",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "1203220": {
+   "name": "NARAKA: BLADEPOINT",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "1623730": {
+   "name": "Palworld",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "108600": {
+   "name": "Project Zomboid",
+   "deck": 3,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "221100": {
+   "name": "DayZ",
+   "deck": 1,
+   "checked": "2026-12-13T05:46:57Z"
+  },
+  "553850": {
+   "name": "HELLDIVERS 2",
+   "deck": 2,
+   "checked": "2026-12-13T05:46:57Z"
+  }
+ },
+ "games_meta": {
+  "top": [
+   {
+    "appid": 730,
+    "name": "Counter-Strike: Global Offensive",
+    "ccu": 1354307,
+    "developer": "Valve"
+   },
+   {
+    "appid": 570,
+    "name": "Dota 2",
+    "ccu": 939906,
+    "developer": "Valve"
+   },
+   {
+    "appid": 578080,
+    "name": "PUBG: BATTLEGROUNDS",
+    "ccu": 880532,
+    "developer": "PUBG Corporation"
+   },
+   {
+    "appid": 2694490,
+    "name": "Path of Exile 2",
+    "ccu": 628924,
+    "developer": "Grinding Gear Games"
+   },
+   {
+    "appid": 4262460,
+    "name": "ROB RUN",
+    "ccu": 429281,
+    "developer": "Kefir"
+   },
+   {
+    "appid": 1172470,
+    "name": "Apex Legends",
+    "ccu": 225669,
+    "developer": "Respawn"
+   },
+   {
+    "appid": 1030300,
+    "name": "Hollow Knight: Silksong",
+    "ccu": 174331,
+    "developer": "Team Cherry"
+   },
+   {
+    "appid": 440,
+    "name": "Team Fortress 2",
+    "ccu": 128512,
+    "developer": "Valve"
+   },
+   {
+    "appid": 431960,
+    "name": "Wallpaper Engine",
+    "ccu": 119859,
+    "developer": "Wallpaper Engine Team"
+   },
+   {
+    "appid": 3240220,
+    "name": "Grand Theft Auto V Enhanced",
+    "ccu": 116159,
+    "developer": "Rockstar North"
+   },
+   {
+    "appid": 230410,
+    "name": "Warframe",
+    "ccu": 112028,
+    "developer": "Digital Extremes"
+   },
+   {
+    "appid": 236390,
+    "name": "War Thunder",
+    "ccu": 94825,
+    "developer": "Gaijin Entertainment"
+   },
+   {
+    "appid": 359550,
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "ccu": 90207,
+    "developer": "Ubisoft Montreal"
+   },
+   {
+    "appid": 2767030,
+    "name": "Marvel Rivals",
+    "ccu": 88263,
+    "developer": "NetEase Games"
+   },
+   {
+    "appid": 1174180,
+    "name": "Red Dead Redemption 2",
+    "ccu": 82198,
+    "developer": "Rockstar Games"
+   },
+   {
+    "appid": 1091500,
+    "name": "Cyberpunk 2077",
+    "ccu": 80720,
+    "developer": "CD PROJEKT RED"
+   },
+   {
+    "appid": 413150,
+    "name": "Stardew Valley",
+    "ccu": 76497,
+    "developer": "ConcernedApe"
+   },
+   {
+    "appid": 4115450,
+    "name": "Phantom Blade Zero",
+    "ccu": 75268,
+    "developer": "S-GAME Studio"
+   },
+   {
+    "appid": 438100,
+    "name": "VRChat",
+    "ccu": 64272,
+    "developer": "VRChat Inc."
+   },
+   {
+    "appid": 381210,
+    "name": "Dead by Daylight",
+    "ccu": 63187,
+    "developer": "Behaviour Interactive Inc."
+   },
+   {
+    "appid": 1203220,
+    "name": "NARAKA: BLADEPOINT",
+    "ccu": 58553,
+    "developer": "24 Entertainment"
+   },
+   {
+    "appid": 1623730,
+    "name": "Palworld",
+    "ccu": 54341,
+    "developer": "Pocketpair"
+   },
+   {
+    "appid": 108600,
+    "name": "Project Zomboid",
+    "ccu": 53970,
+    "developer": "The Indie Stone"
+   },
+   {
+    "appid": 221100,
+    "name": "DayZ",
+    "ccu": 50679,
+    "developer": "Bohemia Interactive"
+   },
+   {
+    "appid": 553850,
+    "name": "HELLDIVERS 2",
+    "ccu": 49016,
+    "developer": "Arrowhead Game Studios"
+   },
+   {
+    "appid": 1086940,
+    "name": "Baldur's Gate 3",
+    "ccu": 47460,
+    "developer": "Larian Studios"
+   },
+   {
+    "appid": 227300,
+    "name": "Euro Truck Simulator 2",
+    "ccu": 46969,
+    "developer": "SCS Software"
+   },
+   {
+    "appid": 1426210,
+    "name": "It Takes Two",
+    "ccu": 46082,
+    "developer": "Hazelight Studios"
+   },
+   {
+    "appid": 892970,
+    "name": "Valheim",
+    "ccu": 41648,
+    "developer": "Iron Gate AB"
+   },
+   {
+    "appid": 105600,
+    "name": "Terraria",
+    "ccu": 38791,
+    "developer": "Re-Logic"
+   },
+   {
+    "appid": 4000,
+    "name": "Garry's Mod",
+    "ccu": 35761,
+    "developer": "Facepunch Studios"
+   },
+   {
+    "appid": 2246340,
+    "name": "Monster Hunter Wilds",
+    "ccu": 35367,
+    "developer": "CAPCOM Co., Ltd."
+   },
+   {
+    "appid": 3241660,
+    "name": "R.E.P.O.",
+    "ccu": 35349,
+    "developer": "semiwork"
+   },
+   {
+    "appid": 550,
+    "name": "Left 4 Dead 2",
+    "ccu": 33791,
+    "developer": "Valve"
+   },
+   {
+    "appid": 1222670,
+    "name": "The Sims 4",
+    "ccu": 31819,
+    "developer": "Maxis"
+   },
+   {
+    "appid": 594650,
+    "name": "Hunt: Showdown 1896",
+    "ccu": 31453,
+    "developer": "Crytek"
+   },
+   {
+    "appid": 1245620,
+    "name": "ELDEN RING",
+    "ccu": 31251,
+    "developer": "FromSoftware, Inc."
+   },
+   {
+    "appid": 2622380,
+    "name": "ELDEN RING NIGHTREIGN",
+    "ccu": 28750,
+    "developer": "FromSoftware, Inc."
+   },
+   {
+    "appid": 526870,
+    "name": "Satisfactory",
+    "ccu": 23210,
+    "developer": "Coffee Stain Studios"
+   },
+   {
+    "appid": 582010,
+    "name": "Monster Hunter: World",
+    "ccu": 22221,
+    "developer": "CAPCOM Co., Ltd."
+   },
+   {
+    "appid": 1665460,
+    "name": "eFootball",
+    "ccu": 21598,
+    "developer": "KONAMI"
+   },
+   {
+    "appid": 739630,
+    "name": "Phasmophobia",
+    "ccu": 21145,
+    "developer": "Kinetic Games"
+   },
+   {
+    "appid": 1085660,
+    "name": "Destiny 2",
+    "ccu": 20639,
+    "developer": "Bungie"
+   },
+   {
+    "appid": 346110,
+    "name": "ARK: Survival Evolved",
+    "ccu": 20591,
+    "developer": "Studio Wildcard, Instinct Games, Efecto Studios, Virtual Basement LLC"
+   },
+   {
+    "appid": 367520,
+    "name": "Hollow Knight",
+    "ccu": 18880,
+    "developer": "Team Cherry"
+   },
+   {
+    "appid": 548430,
+    "name": "Deep Rock Galactic",
+    "ccu": 18126,
+    "developer": "Ghost Ship Games"
+   },
+   {
+    "appid": 8930,
+    "name": "Sid Meier's Civilization V",
+    "ccu": 17511,
+    "developer": "Firaxis Games, Aspyr (Mac), Aspyr (Linux)"
+   },
+   {
+    "appid": 1407200,
+    "name": "World of Tanks",
+    "ccu": 17367,
+    "developer": "Wargaming Group Limited"
+   },
+   {
+    "appid": 2358720,
+    "name": "Black Myth: Wukong",
+    "ccu": 16247,
+    "developer": "Game Science"
+   },
+   {
+    "appid": 2050650,
+    "name": "Resident Evil 4",
+    "ccu": 15726,
+    "developer": "CAPCOM Co., Ltd."
+   },
+   {
+    "appid": 552990,
+    "name": "World of Warships",
+    "ccu": 15507,
+    "developer": "Wargaming Group Limited"
+   },
+   {
+    "appid": 990080,
+    "name": "Hogwarts Legacy",
+    "ccu": 15432,
+    "developer": "Avalanche Software"
+   },
+   {
+    "appid": 218620,
+    "name": "PAYDAY 2",
+    "ccu": 15402,
+    "developer": "OVERKILL - a Starbreeze Studio., Sidetrack Games"
+   },
+   {
+    "appid": 377160,
+    "name": "Fallout 4",
+    "ccu": 15396,
+    "developer": "Bethesda Game Studios"
+   },
+   {
+    "appid": 10,
+    "name": "Counter-Strike",
+    "ccu": 13660,
+    "developer": "Valve"
+   },
+   {
+    "appid": 1551360,
+    "name": "Forza Horizon 5",
+    "ccu": 12491,
+    "developer": "Playground Games"
+   },
+   {
+    "appid": 239140,
+    "name": "Dying Light",
+    "ccu": 12099,
+    "developer": "Techland"
+   },
+   {
+    "appid": 107410,
+    "name": "Arma 3",
+    "ccu": 11293,
+    "developer": "Bohemia Interactive"
+   },
+   {
+    "appid": 3164500,
+    "name": "Schedule I",
+    "ccu": 10551,
+    "developer": "TVGS"
+   },
+   {
+    "appid": 238960,
+    "name": "Path of Exile",
+    "ccu": 10112,
+    "developer": "Grinding Gear Games"
+   },
+   {
+    "appid": 1238810,
+    "name": "Battlefield V",
+    "ccu": 9782,
+    "developer": "DICE"
+   },
+   {
+    "appid": 945360,
+    "name": "Among Us",
+    "ccu": 9176,
+    "developer": "Innersloth"
+   },
+   {
+    "appid": 1326470,
+    "name": "Sons Of The Forest",
+    "ccu": 9119,
+    "developer": "Endnight Games Ltd"
+   },
+   {
+    "appid": 444200,
+    "name": "World of Tanks Blitz",
+    "ccu": 9043,
+    "developer": "Wargaming Group Limited"
+   },
+   {
+    "appid": 648800,
+    "name": "Raft",
+    "ccu": 8900,
+    "developer": "Redbeet Interactive"
+   },
+   {
+    "appid": 632360,
+    "name": "Risk of Rain 2",
+    "ccu": 7329,
+    "developer": "Hopoo Games"
+   },
+   {
+    "appid": 700330,
+    "name": "SCP: Secret Laboratory",
+    "ccu": 6959,
+    "developer": "Northwood Studios"
+   },
+   {
+    "appid": 814380,
+    "name": "Sekiro: Shadows Die Twice - GOTY Edition",
+    "ccu": 6045,
+    "developer": "FromSoftware, Inc."
+   },
+   {
+    "appid": 1966720,
+    "name": "Lethal Company",
+    "ccu": 5756,
+    "developer": "Zeekerss"
+   },
+   {
+    "appid": 242760,
+    "name": "The Forest",
+    "ccu": 4979,
+    "developer": "Endnight Games Ltd"
+   },
+   {
+    "appid": 976730,
+    "name": "Halo: The Master Chief Collection",
+    "ccu": 4892,
+    "developer": "343 Industries, Splash Damage, Ruffian Games, Bungie, Saber Interactive"
+   },
+   {
+    "appid": 1599340,
+    "name": "Lost Ark",
+    "ccu": 4770,
+    "developer": "Smilegate RPG"
+   },
+   {
+    "appid": 1229490,
+    "name": "ULTRAKILL",
+    "ccu": 4107,
+    "developer": "Arsi \"Hakita\" Patala"
+   },
+   {
+    "appid": 240,
+    "name": "Counter-Strike: Source",
+    "ccu": 3932,
+    "developer": "Valve"
+   },
+   {
+    "appid": 219990,
+    "name": "Grim Dawn",
+    "ccu": 3713,
+    "developer": "Crate Entertainment"
+   },
+   {
+    "appid": 477160,
+    "name": "Human Fall Flat",
+    "ccu": 3444,
+    "developer": "No Brakes Games"
+   },
+   {
+    "appid": 49520,
+    "name": "Borderlands 2",
+    "ccu": 3004,
+    "developer": "Gearbox Software, Aspyr (Mac), Aspyr (Linux)"
+   },
+   {
+    "appid": 220,
+    "name": "Half-Life 2",
+    "ccu": 2268,
+    "developer": "Valve"
+   },
+   {
+    "appid": 1240440,
+    "name": "Halo Infinite",
+    "ccu": 2193,
+    "developer": "343 Industries"
+   },
+   {
+    "appid": 767560,
+    "name": "War Robots",
+    "ccu": 2098,
+    "developer": "MY.GAMES"
+   },
+   {
+    "appid": 620,
+    "name": "Portal 2",
+    "ccu": 2029,
+    "developer": "Valve"
+   },
+   {
+    "appid": 8870,
+    "name": "BioShock Infinite",
+    "ccu": 1820,
+    "developer": "Irrational Games, Virtual Programming (Linux)"
+   },
+   {
+    "appid": 72850,
+    "name": "The Elder Scrolls V: Skyrim",
+    "ccu": 1756,
+    "developer": "Bethesda Game Studios"
+   },
+   {
+    "appid": 203160,
+    "name": "Tomb Raider Game of the Year",
+    "ccu": 1643,
+    "developer": "Crystal Dynamics, Eidos-Montr\u00e9al, Feral Interactive (Mac), Nixxes"
+   },
+   {
+    "appid": 1721470,
+    "name": "Poppy Playtime",
+    "ccu": 1556,
+    "developer": "Mob Entertainment"
+   },
+   {
+    "appid": 211500,
+    "name": "RaceRoom Racing Experience",
+    "ccu": 1518,
+    "developer": "KW Studios"
+   },
+   {
+    "appid": 1517290,
+    "name": "Battlefield 2042",
+    "ccu": 1450,
+    "developer": "DICE"
+   },
+   {
+    "appid": 386360,
+    "name": "SMITE",
+    "ccu": 1294,
+    "developer": "Titan Forge Games"
+   },
+   {
+    "appid": 444090,
+    "name": "Paladins",
+    "ccu": 1198,
+    "developer": "Evil Mojo Games"
+   },
+   {
+    "appid": 70,
+    "name": "Half-Life",
+    "ccu": 1141,
+    "developer": "Valve"
+   },
+   {
+    "appid": 899770,
+    "name": "Last Epoch",
+    "ccu": 1043,
+    "developer": "Eleventh Hour Games"
+   },
+   {
+    "appid": 1046930,
+    "name": "Dota Underlords",
+    "ccu": 881,
+    "developer": "Valve"
+   },
+   {
+    "appid": 224260,
+    "name": "No More Room in Hell",
+    "ccu": 824,
+    "developer": "No More Room in Hell Team"
+   },
+   {
+    "appid": 204360,
+    "name": "Castle Crashers",
+    "ccu": 750,
+    "developer": "The Behemoth"
+   },
+   {
+    "appid": 218230,
+    "name": "PlanetSide 2",
+    "ccu": 583,
+    "developer": "Rogue Planet Games"
+   },
+   {
+    "appid": 80,
+    "name": "Counter-Strike: Condition Zero",
+    "ccu": 520,
+    "developer": "Valve"
+   },
+   {
+    "appid": 532210,
+    "name": "Life is Strange 2",
+    "ccu": 324,
+    "developer": "DONTNOD Entertainment, Feral Interactive (Mac), Feral Interactive (Linux)"
+   },
+   {
+    "appid": 550650,
+    "name": "Black Squad",
+    "ccu": 282,
+    "developer": "VALOFE, NS STUDIO"
+   },
+   {
+    "appid": 489520,
+    "name": "Minion Masters",
+    "ccu": 265,
+    "developer": "BetaDwarf"
+   },
+   {
+    "appid": 433850,
+    "name": "Z1 Battle Royale",
+    "ccu": 20,
+    "developer": "Daybreak Game Company"
+   }
+  ],
+  "top_fetched": "2026-12-13T05:46:57Z"
+ },
+ "calendar": {},
+ "calendar_meta": {
+  "fetched": "2026-12-13T05:46:57Z"
+ },
+ "changes": [
+  {
+   "at": "2026-12-13T05:46:57Z",
+   "kind": "firmware",
+   "text": "spruceOS v4.7.0 released",
+   "firmware_id": "spruce",
+   "url": "https://github.com/spruceUI/spruceOS/releases/tag/v4.7.0",
+   "at_source": "2026-12-05T21:26:18Z"
+  },
+  {
+   "at": "2026-12-13T05:46:57Z",
+   "kind": "firmware",
+   "text": "ROCKNIX 20261202 released",
+   "firmware_id": "rocknix",
+   "url": "https://github.com/ROCKNIX/distribution/releases/tag/20261202",
+   "at_source": "2026-12-02T02:32:28Z"
+  },
+  {
+   "at": "2026-12-13T05:46:57Z",
+   "kind": "firmware",
+   "text": "Bazzite 45.20261207 released",
+   "firmware_id": "bazzite",
+   "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261207",
+   "at_source": "2026-12-07T06:44:18Z"
+  },
+  {
+   "at": "2026-12-13T05:46:57Z",
+   "kind": "firmware",
+   "text": "Bazzite 45.20261205 released",
+   "firmware_id": "bazzite",
+   "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261205",
+   "at_source": "2026-12-05T01:40:13Z"
+  },
+  {
+   "at": "2026-12-13T05:46:57Z",
+   "kind": "firmware",
+   "text": "Bazzite 45.20261203 released",
+   "firmware_id": "bazzite",
+   "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261203",
+   "at_source": "2026-12-03T22:35:42Z"
+  },
+  {
+   "at": "2026-12-13T05:46:57Z",
+   "kind": "firmware",
+   "text": "SteamOS SteamOS 3.9.8 released",
+   "firmware_id": "steamos",
+   "url": "https://store.steampowered.com/news/app/1675200/view/687524796634759350",
+   "at_source": "2026-12-10T03:30:09Z"
+  }
+ ],
+ "sources": {
+  "steam": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 3,
+   "error": ""
+  },
+  "bestbuy": {
+   "ok": false,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 0,
+   "error": "BESTBUY_API_KEY is not set"
+  },
+  "firmware:steamos": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 1,
+   "error": ""
+  },
+  "firmware:bazzite": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 3,
+   "error": ""
+  },
+  "firmware:rocknix": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 12,
+   "error": ""
+  },
+  "firmware:knulli": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 7,
+   "error": ""
+  },
+  "firmware:onion": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 16,
+   "error": ""
+  },
+  "firmware:spruce": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 20,
+   "error": ""
+  },
+  "firmware:minui": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 20,
+   "error": ""
+  },
+  "firmware:nextui": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 20,
+   "error": ""
+  },
+  "firmware:crossmix": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 4,
+   "error": ""
+  },
+  "steamspy": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 100,
+   "error": ""
+  },
+  "deck": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 25,
+   "error": ""
+  },
+  "wikidata": {
+   "ok": true,
+   "checked": "2026-12-13T05:46:57Z",
+   "items": 0,
+   "error": ""
+  }
+ }
+}
