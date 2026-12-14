@@ -2,14 +2,14 @@
  "11-bit-studios": {
   "name": "11 bit studios",
   "ats": "recruitee",
-  "jobs": 6,
+  "jobs": 7,
   "error": null,
   "board_name": "11 bit studios"
  },
  "2k": {
   "name": "2K",
   "ats": "greenhouse",
-  "jobs": 78,
+  "jobs": 74,
   "error": null,
   "board_name": "2K"
  },
@@ -107,7 +107,7 @@
  "epic-games": {
   "name": "Epic Games",
   "ats": "greenhouse",
-  "jobs": 106,
+  "jobs": 107,
   "error": null,
   "board_name": "Epic Games"
  },
@@ -138,6 +138,13 @@
   "jobs": 4,
   "error": null,
   "board_name": "Housemarque"
+ },
+ "hutch-games": {
+  "name": "Hutch Games",
+  "ats": "workable",
+  "jobs": 0,
+  "error": "RuntimeError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/hutch?details=true",
+  "kept_from_cache": false
  },
  "huuuge-games": {
   "name": "Huuuge Games",
@@ -177,7 +184,7 @@
  "jam-city": {
   "name": "Jam City",
   "ats": "lever",
-  "jobs": 11,
+  "jobs": 7,
   "error": null,
   "board_name": ""
  },
@@ -265,17 +272,24 @@
   "error": null,
   "board_name": "Raw Fury"
  },
+ "rebellion": {
+  "name": "Rebellion",
+  "ats": "workable",
+  "jobs": 0,
+  "error": "RuntimeError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/rebellion?details=true",
+  "kept_from_cache": false
+ },
  "riot-games": {
   "name": "Riot Games",
   "ats": "greenhouse",
-  "jobs": 194,
+  "jobs": 192,
   "error": null,
   "board_name": "Riot Games"
  },
  "roblox": {
   "name": "Roblox",
   "ats": "greenhouse",
-  "jobs": 257,
+  "jobs": 252,
   "error": null,
   "board_name": "Roblox"
  },
@@ -289,7 +303,7 @@
  "scopely": {
   "name": "Scopely",
   "ats": "greenhouse",
-  "jobs": 161,
+  "jobs": 154,
   "error": null,
   "board_name": "Scopely"
  },
@@ -313,6 +327,13 @@
   "jobs": 4,
   "error": null,
   "board_name": ""
+ },
+ "square-enix": {
+  "name": "Square Enix",
+  "ats": "workable",
+  "jobs": 4,
+  "error": null,
+  "board_name": "Square Enix"
  },
  "theorycraft-games": {
   "name": "Theorycraft Games",
@@ -373,7 +394,7 @@
  "xsolla": {
   "name": "Xsolla",
   "ats": "lever",
-  "jobs": 181,
+  "jobs": 180,
   "error": null,
   "board_name": ""
  }
