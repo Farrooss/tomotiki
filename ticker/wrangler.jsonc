@@ -1,0 +1,15 @@
+// tomotiki ticker: a Cloudflare Worker with no web page, only a Cron Trigger.
+// GitHub fires the repo's own hourly `schedule` crons only a few times a day (docs/PROGRESS.md,
+// 2026-12-07 and 2026-12-15), so the sites went stale. This Worker starts the workflows itself
+// through GitHub's workflow_dispatch API. It needs one Worker secret, GITHUB_DISPATCH_TOKEN: a
+// fine-grained GitHub token with "Actions: Read and write" on Farrooss/tomotiki only. The ticker
+// workflow (.github/workflows/ticker.yml) copies it from the repo secret DISPATCH_TOKEN.
+{
+  "name": "tomotiki-ticker",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": { "crons": ["7 * * * *"] }
+}

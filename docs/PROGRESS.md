@@ -74,6 +74,14 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-15 Outside ticker for scheduled runs (branch claude/outside-ticker)
+- GitHub kept firing the repo's hourly crons only every 6-12 hours, for all workflows together, so
+  tech, manutd, handhelds and startrek went stale (every run that did fire succeeded).
+- New `ticker/`: a Cloudflare Worker (tomotiki-ticker) with a Cron Trigger at minute 7 each hour that
+  starts update and sections every 2 h and jobs every 3 h via workflow_dispatch. If you change
+  update_every_hours, change `ticker/src/index.js` too. GitHub's crons stay as a backup.
+- Deployed by `.github/workflows/ticker.yml` on push to main. Needs repo secret DISPATCH_TOKEN
+  (fine-grained token, Actions: Read and write, this repo only); the workflow copies it into the Worker.
 ### 2026-12-13 — tomotiki jobs (owner request 2026-12-12)
 - New automatic jobs board for the game industry in `jobs/` (own package `tomojobs`, see jobs/README.md),
   workflow `.github/workflows/jobs.yml`, Cloudflare Worker `tomotiki-jobs` at jobs.tomotiki.app.
