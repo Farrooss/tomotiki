@@ -9,7 +9,7 @@
  "2k": {
   "name": "2K",
   "ats": "greenhouse",
-  "jobs": 74,
+  "jobs": 73,
   "error": null,
   "board_name": "2K"
  },
@@ -51,7 +51,7 @@
  "crystal-dynamics": {
   "name": "Crystal Dynamics",
   "ats": "greenhouse",
-  "jobs": 5,
+  "jobs": 7,
   "error": null,
   "board_name": "Crystal Dynamics"
  },
@@ -79,7 +79,7 @@
  "discord": {
   "name": "Discord",
   "ats": "greenhouse",
-  "jobs": 28,
+  "jobs": 27,
   "error": null,
   "board_name": "Discord"
  },
@@ -107,7 +107,7 @@
  "epic-games": {
   "name": "Epic Games",
   "ats": "greenhouse",
-  "jobs": 107,
+  "jobs": 105,
   "error": null,
   "board_name": "Epic Games"
  },
@@ -142,9 +142,9 @@
  "hutch-games": {
   "name": "Hutch Games",
   "ats": "workable",
-  "jobs": 0,
-  "error": "RuntimeError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/hutch?details=true",
-  "kept_from_cache": false
+  "jobs": 2,
+  "error": null,
+  "board_name": "Hutch"
  },
  "huuuge-games": {
   "name": "Huuuge Games",
@@ -184,14 +184,14 @@
  "jam-city": {
   "name": "Jam City",
   "ats": "lever",
-  "jobs": 7,
+  "jobs": 8,
   "error": null,
   "board_name": ""
  },
  "kabam": {
   "name": "Kabam",
   "ats": "lever",
-  "jobs": 22,
+  "jobs": 24,
   "error": null,
   "board_name": ""
  },
@@ -205,7 +205,7 @@
  "krafton": {
   "name": "Krafton",
   "ats": "greenhouse",
-  "jobs": 68,
+  "jobs": 67,
   "error": null,
   "board_name": "KRAFTON"
  },
@@ -268,42 +268,42 @@
  "raw-fury": {
   "name": "Raw Fury",
   "ats": "teamtailor",
-  "jobs": 2,
+  "jobs": 5,
   "error": null,
   "board_name": "Raw Fury"
  },
  "rebellion": {
   "name": "Rebellion",
   "ats": "workable",
-  "jobs": 0,
-  "error": "RuntimeError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/rebellion?details=true",
-  "kept_from_cache": false
+  "jobs": 31,
+  "error": null,
+  "board_name": "Rebellion"
  },
  "riot-games": {
   "name": "Riot Games",
   "ats": "greenhouse",
-  "jobs": 192,
+  "jobs": 193,
   "error": null,
   "board_name": "Riot Games"
  },
  "roblox": {
   "name": "Roblox",
   "ats": "greenhouse",
-  "jobs": 252,
+  "jobs": 249,
   "error": null,
   "board_name": "Roblox"
  },
  "rockstar-games": {
   "name": "Rockstar Games",
   "ats": "greenhouse",
-  "jobs": 15,
+  "jobs": 16,
   "error": null,
   "board_name": "Rockstar Games"
  },
  "scopely": {
   "name": "Scopely",
   "ats": "greenhouse",
-  "jobs": 154,
+  "jobs": 153,
   "error": null,
   "board_name": "Scopely"
  },
