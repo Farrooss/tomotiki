@@ -102,9 +102,9 @@ def label(raw: dict, c: dict, cfg: Config) -> dict:
 _PAY_LINE = re.compile(r"\b(pay|salary|salaries|compensation|wage|base|bonus|equity|range|benefits?)\b|[$£€¥]", re.I)
 
 
-def _text_sig(j: dict) -> str:
-    """The posting's text without its pay lines, numbers and own city names, so the copies a
-    company posts for each city (each with its own pay and "based in ...") match."""
+def _words(j: dict) -> set[str]:
+    """The posting's words without its pay lines, numbers and own city names, so the copies a
+    company posts for each city (each with its own pay and "based in ...") look alike."""
     t = nz.strip_tags(j.get("description_html") or "") or j.get("excerpt") or ""
     t = "\n".join(line for line in t.lower().splitlines() if not _PAY_LINE.search(line))
     for loc in j.get("locations") or []:
@@ -112,24 +112,37 @@ def _text_sig(j: dict) -> str:
             part = part.strip()
             if len(part) > 2:
                 t = t.replace(part, " ")
-    t = re.sub(r"[\d.,;:!?'\"]+", " ", t)
-    return nz.short_hash(" ".join(t.split())[:4000], n=12)
+    return set(re.findall(r"[^\W\d_]{2,}", t))
+
+
+SAME_TEXT = 0.85  # share of words two postings have in common to count as one job
+
+
+def _alike(a: set[str], b: set[str]) -> bool:
+    if not a and not b:
+        return True
+    return len(a & b) / max(1, len(a | b)) >= SAME_TEXT
 
 
 def merge_locations(jobs: list[dict]) -> list[dict]:
     """One listing for a job that a company posts once per city: same company, same title and
     the same text. The kept listing gets every location; the others' keys go in also_keys."""
-    groups: dict[tuple, list[dict]] = {}
-    order = []
+    groups: dict[tuple, list[list]] = {}  # (company, title) -> [[words, job, job...], ...]
+    order: list[list] = []
     for j in jobs:
-        sig = (j["company_slug"], " ".join(j["title"].lower().split()), _text_sig(j))
-        if sig not in groups:
-            groups[sig] = []
-            order.append(sig)
-        groups[sig].append(j)
+        key = (j["company_slug"], " ".join(j["title"].lower().split()))
+        w = _words(j)
+        for g in groups.setdefault(key, []):
+            if _alike(g[0], w):
+                g.append(j)
+                break
+        else:
+            g = [w, j]
+            groups[key].append(g)
+            order.append(g)
     out = []
-    for sig in order:
-        g = groups[sig]
+    for g in order:
+        g = g[1:]
         if len(g) == 1:
             out.append(g[0])
             continue

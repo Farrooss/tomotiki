@@ -27,21 +27,49 @@ ATS_HOSTS = re.compile(r"(greenhouse\.io|lever\.co|ashbyhq\.com|workable\.com|sm
                        r"jobvite\.com|linkedin\.com|google\.com)$", re.I)
 
 
-def company_site(urls: list[str]) -> str | None:
-    """The company's own host, from where its job links point."""
+_GENERIC = {"games", "game", "studios", "studio", "the", "entertainment", "interactive", "digital", "inc", "ltd",
+            "group", "company", "labs", "media", "software", "technologies", "tech", "online", "mobile", "and"}
+_SUBDOMAINS = ("careers", "jobs", "job", "career", "www", "boards", "apply", "work", "join", "hire")
+
+
+def _name_tokens(name: str) -> list[str]:
+    words = [w for w in re.findall(r"[a-z0-9]+", name.lower())]
+    toks = [w for w in words if len(w) >= 3 and w not in _GENERIC]
+    squashed = "".join(words)
+    return list(dict.fromkeys(([squashed] if len(squashed) >= 3 else []) + toks))
+
+
+def _registrable(host: str) -> str:
+    parts = host.lower().split(".")
+    while len(parts) > 2 and parts[0] in _SUBDOMAINS:
+        parts = parts[1:]
+    return ".".join(parts)
+
+
+def company_site(urls: list[str], name: str = "", texts: list[str] = ()) -> str | None:
+    """The company's own host: where its job links point, or else a site its job posts link to
+    whose name matches the company's name ("riotgames.com" for Riot Games)."""
     hosts = Counter()
     for u in urls:
         h = (urlsplit(u or "").hostname or "").lower()
         if h and not ATS_HOSTS.search(h):
-            hosts[h] += 1
-    if not hosts:
+            hosts[_registrable(h)] += 1
+    if hosts:
+        return hosts.most_common(1)[0][0]
+    toks = _name_tokens(name)
+    if not toks:
         return None
-    host = hosts.most_common(1)[0][0]
-    parts = host.split(".")
-    # careers.example.com / jobs.example.com -> example.com (the home page has the icon)
-    if len(parts) > 2 and parts[0] in ("careers", "jobs", "job", "career", "www", "boards", "apply", "work"):
-        host = ".".join(parts[1:])
-    return host
+    linked = Counter()
+    for t in texts:
+        for href in re.findall(r'href="(https?://[^"]+)"', t or ""):
+            h = (urlsplit(href).hostname or "").lower()
+            if not h or ATS_HOSTS.search(h):
+                continue
+            reg = _registrable(h)
+            label = reg.split(".")[0]
+            if any(tok in label for tok in toks):
+                linked[reg] += 1
+    return linked.most_common(1)[0][0] if linked else None
 
 
 def image_kind(b: bytes) -> tuple[str, int] | None:
@@ -109,11 +137,15 @@ def run(cfg, jobs: list[dict], log=print) -> dict[str, str]:
         meta = {}
     now = datetime.now(timezone.utc)
     urls: dict[str, list[str]] = {}
+    texts: dict[str, list[str]] = {}
+    names: dict[str, str] = {}
     for j in jobs:
         urls.setdefault(j["company_slug"], []).extend([j.get("url") or "", j.get("apply_url") or ""])
+        texts.setdefault(j["company_slug"], []).append(j.get("description_html") or "")
+        names[j["company_slug"]] = j["company"]
     got = 0
     for cid, us in sorted(urls.items()):
-        host = company_site(us)
+        host = company_site(us, names[cid], texts[cid][:40])
         m = meta.get(cid) or {}
         fresh = m.get("at") and datetime.fromisoformat(m["at"]) > now - timedelta(days=KEEP_DAYS)
         if fresh and m.get("host") == host:

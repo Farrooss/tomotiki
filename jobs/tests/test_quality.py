@@ -139,6 +139,9 @@ def test_logo_helpers():
     assert logos.company_site(["https://epicgames.com/careers/jobs/1", "https://job-boards.greenhouse.io/x/1"]) == "epicgames.com"
     assert logos.company_site(["https://careers.example.com/a"]) == "example.com"
     assert logos.company_site(["https://jobs.lever.co/x/1"]) is None
+    posts = ['<p>See <a href="https://www.riotgames.com/en/who-we-are">us</a> and <a href="https://twitter.com/x">x</a></p>']
+    assert logos.company_site(["https://jobs.lever.co/x/1"], "Riot Games", posts) == "riotgames.com"
+    assert logos.company_site(["https://jobs.lever.co/x/1"], "Riot Games", ['<a href="https://example.org/">a</a>']) is None
     png = b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (180).to_bytes(4, "big") * 2
     assert logos.image_kind(png) == ("png", 180)
     assert logos.image_kind(b"<svg") is None
