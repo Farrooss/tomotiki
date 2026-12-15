@@ -100,6 +100,10 @@ of truth, and Actions deploys whatever is on `main`.
    - Keep the Single Redirect `tomotiki.app/*` → `tech.tomotiki.app/${1}` for now.
    - Later, the apex becomes a small hub page linking the sections: another Worker with
      `"pattern": "tomotiki.app"`, and drop the redirect and the `192.0.2.1` placeholder.
+   - Until then `tomotiki.app/robots.txt` is served by the 2600-ways site Worker (route
+     `tomotiki.app/robots.txt`, Farrooss/2600-ways dev/WEBSITE.md), so the redirect rule skips `/robots.txt`
+     as well as `/2600-ways`. A hub Worker would take over robots.txt and keep its
+     `Sitemap: https://tomotiki.app/2600-ways/sitemap.xml` line.
 5. `base_url` in `config/site.yml` doesn't change: it's still `https://tech.tomotiki.app/`.
 
 ### 4. After the move
