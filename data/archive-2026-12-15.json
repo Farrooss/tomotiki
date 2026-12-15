@@ -55,12 +55,12 @@
    "ai",
    "apple"
   ],
-  "score": 16.282954,
+  "score": 14.202442,
   "first_seen": "2026-12-14T18:00:00Z",
   "last_updated": "2026-12-15T04:49:55Z",
   "peak_score": 16.282954,
   "best_rank": 1,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "bcb1e0bf3ef2fba7957c4db7e6caea58c7804f2a",
@@ -80,7 +80,9 @@
    "613f465eb4b8f525ff0d1ce5ef854713d80b87bb",
    "405b08c48f78d1b649e6dcb400afb9ea5fb833f0",
    "86b591a39bbba33e12f30fdedbba6a67aed80d75",
-   "ddda2b5d10aa1db57d235e38a85b068fcb8e6167"
+   "ddda2b5d10aa1db57d235e38a85b068fcb8e6167",
+   "7903e1ff3a5852fd0b33c0716d37c3f44b892c53",
+   "c421427f4db38e4aed7da0ec1170031ef2ecb570"
   ],
   "lead_article_id": "169d7a6fe3c6398fe98215200407158487096b8f",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJqcTFOdGlGSXVWbW9hdEtMTEtfb3BXNktFVjdsOUFQcm8zelFNb0VSOTI5RHRJQjhPMG9iUC1NbDU1WVRpbkVnbFJBMExXMUY0VDg0eDRVbEZtMDhJZzJNelVDNk9zZmgzVW15SV8zR3JLWVpGQUl3eDFyNXdkM2Y1MDV0R21qS1Rxd2tvRUluaDBab1FHbklIQzRsVjMycS11UTdNdGRhX2lVQ0x4NWdsSQ",
@@ -102,19 +104,19 @@
    "ZDNET",
    "9to5Mac",
    "AppleInsider",
-   "Digital Trends"
+   "DigiTimes"
   ],
-  "outlet_count": 15,
+  "outlet_count": 17,
   "topics": [
    "apple",
    "ai"
   ],
-  "score": 9.558364,
+  "score": 10.244628,
   "first_seen": "2026-12-14T18:15:51Z",
-  "last_updated": "2026-12-15T02:35:20Z",
-  "peak_score": 9.558364,
+  "last_updated": "2026-12-15T07:50:00Z",
+  "peak_score": 10.244628,
   "best_rank": 2,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "d6ede1bb534fade717076fad71ba436782482591",
@@ -125,11 +127,13 @@
    "77921cb5c7b3b91b0dda5ebbde2442ff0d17c447",
    "48f2e3cdb99509035fa9c8af9577d20187e6c584",
    "4259a97b9c36ad8486d76d3a7190a08ac221dea4",
+   "cdfd436871c5cc377b78c7ea1437eaa71b714122",
    "2986c5693b3c18e337032e8104068e59142dc6e1",
    "6bb8b5342667bf1465d0234c64b7cf66835fdbd7",
    "2f203746348b2b0330bca8d14fae392292b5a508",
    "241c2933ef90294f478384be4c3338eddd787bb4",
    "ca0823e4cc28e3e8dbd85b5e933b147f8abe2c01",
+   "b37af375e0a0e0285c056b14a06a045844a6c94c",
    "02afb9d5308c9c3bb9af12c1df4f268f02b4556c",
    "6121a98e0d3cbc5ffe492b4912d684bdb708d32d"
   ],
@@ -143,6 +147,8 @@
   "description": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
   "outlets": [
    "Ars Technica",
+   "Engadget",
+   "The Information",
    "Wired",
    "9to5Google",
    "9to5Mac",
@@ -151,21 +157,19 @@
    "DigiTimes",
    "Digital Trends",
    "MacRumors",
-   "Neowin",
-   "SiliconANGLE",
-   "The Decoder"
+   "Neowin"
   ],
-  "outlet_count": 13,
+  "outlet_count": 15,
   "topics": [
-   "ai",
-   "google"
+   "google",
+   "ai"
   ],
-  "score": 7.809514,
-  "first_seen": "2026-12-14T17:00:04Z",
+  "score": 8.077581,
+  "first_seen": "2026-12-14T17:00:00Z",
   "last_updated": "2026-12-15T04:44:09Z",
-  "peak_score": 7.809514,
+  "peak_score": 8.077581,
   "best_rank": 3,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "ab3a0da06ce71ecda2b0dd41415eaa1724579f1e",
@@ -219,16 +223,17 @@
    "apple",
    "ai"
   ],
-  "score": 7.345211,
+  "score": 6.406695,
   "first_seen": "2026-12-14T16:34:59Z",
   "last_updated": "2026-12-15T05:42:01Z",
   "peak_score": 7.345211,
   "best_rank": 4,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "519b12234766cb593660dd0e7edcd0427c4d0ff8",
   "article_ids": [
+   "d3ac9fa59f3c6976ba157d277f3faa044bc95792",
    "519b12234766cb593660dd0e7edcd0427c4d0ff8",
    "9758c3ecf984eac64f3b1957d0dd90c684bbdd2b",
    "b787bb1601ee9ebc0cd7979ef8e2dac7379b6b5b",
@@ -236,17 +241,15 @@
    "beb531d9ede50fce0b384f953e8d5387aaf5278e",
    "e2f6fb0cc3ff63c1bde1121da845901ad2199be6",
    "5d978f83c148bbc94a2d019b3052f201fcc847a0",
-   "cdfd436871c5cc377b78c7ea1437eaa71b714122",
    "9461941e72030d74d04419a13e06f9c473413c4f",
    "46f3f06781353626f213e4fed0bf0b8837adbb25",
    "72c648065d3591875bcbd86f5d79ee30746c99ee",
-   "13b6d83023a21fae49041c47ce2219069646d52d",
-   "b37af375e0a0e0285c056b14a06a045844a6c94c"
+   "13b6d83023a21fae49041c47ce2219069646d52d"
   ],
   "lead_article_id": "519b12234766cb593660dd0e7edcd0427c4d0ff8",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjY5Vm5wU0NlbFlNU3Z4c2VlaUF2eTkyZjdubmZUVGtGM0lPTVBPbVlBaUxQanA2N296RldmVEdkeXdIeUJfTjdWUnlLYktXNGJ3QUF6cmpUVmZGTzNCN1VmRkxvbWFMYlpMZjZ4aHA1Y0xRZXdpMkdqZ0lLVkxNNjJrYnc0bzk0QmNsRVdyM2ZlQQ",
   "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
+  "first_reported_by": "Android Authority",
   "original_headline": "Google Unveils Redesigned Personal Agent for Gemini",
   "headline": "Google Unveils Redesigned Personal Agent for Gemini",
   "rewritten": false,
@@ -255,7 +258,6 @@
    "The Wall Street Journal",
    "Business Insider",
    "CNBC",
-   "Engadget",
    "Semafor",
    "TechCrunch",
    "The Information",
@@ -265,17 +267,17 @@
    "Google",
    "Slashdot"
   ],
-  "outlet_count": 12,
+  "outlet_count": 11,
   "topics": [
-   "google",
-   "ai"
+   "ai",
+   "google"
   ],
-  "score": 6.854988,
-  "first_seen": "2026-12-14T17:00:00Z",
-  "last_updated": "2026-12-15T01:00:41Z",
+  "score": 4.357535,
+  "first_seen": "2026-12-14T16:24:59Z",
+  "last_updated": "2026-12-15T00:42:56Z",
   "peak_score": 6.854988,
   "best_rank": 5,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "262d0a58f9da84b87d0c75409c741df7157ad88b",
@@ -286,7 +288,8 @@
    "04740f87acdac7523ef912384bb61225434609e9",
    "a798a249f28b6daf03f2755daadbe93f76c16ec8",
    "97a566cab217b3488e07cbfa52c2f927910dc8b4",
-   "8c1aab696679d287536a08002411dfa7035c106f"
+   "8c1aab696679d287536a08002411dfa7035c106f",
+   "9830f0dd4787305540a3b7b6ccd2711dc6e6060b"
   ],
   "lead_article_id": "07ce384b3fd155b2ccfc567e02801db19ce08b4c",
   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices",
@@ -300,23 +303,24 @@
    "Engadget",
    "Android Authority",
    "Android Police",
+   "DigiTimes",
    "Digital Trends",
    "MacRumors",
    "Mashable",
    "Neowin"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "ai",
    "mobile",
    "apple"
   ],
-  "score": 4.639982,
+  "score": 4.946083,
   "first_seen": "2026-12-14T18:49:29Z",
-  "last_updated": "2026-12-15T04:13:46Z",
-  "peak_score": 4.639982,
-  "best_rank": 6,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_updated": "2026-12-15T06:42:33Z",
+  "peak_score": 4.946083,
+  "best_rank": 5,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "9c77d3898b178f41b822eb9f38a8b998ee0ddee1",
@@ -348,12 +352,12 @@
   "topics": [
    "social"
   ],
-  "score": 3.940734,
+  "score": 3.437217,
   "first_seen": "2026-12-14T17:29:11Z",
   "last_updated": "2026-12-15T04:11:23Z",
   "peak_score": 3.940734,
   "best_rank": 7,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "ad74b6e81720c652b94158d2cdd667fea8724254",
@@ -388,12 +392,12 @@
    "social",
    "ai"
   ],
-  "score": 3.931946,
+  "score": 2.672839,
   "first_seen": "2026-12-14T14:25:40Z",
   "last_updated": "2026-12-15T00:23:43Z",
   "peak_score": 3.931946,
   "best_rank": 8,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "909e18b6bfc5c84a29e2eba7a7fb5832e4c96b95",
@@ -425,12 +429,12 @@
    "ai",
    "business"
   ],
-  "score": 3.760744,
+  "score": 3.280224,
   "first_seen": "2026-12-14T22:31:53Z",
   "last_updated": "2026-12-15T02:49:32Z",
   "peak_score": 3.760744,
-  "best_rank": 9,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "best_rank": 8,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "9b2bec4888b1e783d58e116215316d842cb8d55e",
@@ -468,12 +472,12 @@
    "gaming",
    "security"
   ],
-  "score": 3.429388,
+  "score": 2.991207,
   "first_seen": "2026-12-14T01:51:27Z",
   "last_updated": "2026-12-15T03:30:00Z",
   "peak_score": 3.429388,
-  "best_rank": 10,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "best_rank": 9,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "b6ea7aaa70f9a452d8baa0463f424736e3fa47b8",
@@ -503,12 +507,12 @@
    "chips",
    "business"
   ],
-  "score": 3.363939,
+  "score": 2.93412,
   "first_seen": "2026-12-14T21:09:12Z",
   "last_updated": "2026-12-15T03:30:45Z",
   "peak_score": 3.363939,
   "best_rank": 11,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "879c413d4f8a4ac023195591b0c68977cb1e329a",
@@ -537,12 +541,12 @@
    "microsoft",
    "gaming"
   ],
-  "score": 3.103646,
+  "score": 2.707085,
   "first_seen": "2026-12-14T22:28:01Z",
   "last_updated": "2026-12-15T04:13:06Z",
   "peak_score": 3.103646,
   "best_rank": 12,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "106d800cc223c72a0934a4ac8f747d6b4d46f355",
@@ -572,12 +576,47 @@
    "social",
    "policy"
   ],
-  "score": 3.020529,
+  "score": 2.634589,
   "first_seen": "2026-12-14T20:13:39Z",
   "last_updated": "2026-12-15T02:44:35Z",
   "peak_score": 3.020529,
   "best_rank": 13,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
+  "id": "bdcec04a7a83e82b5fa4bcd753f7748a18114d3f",
+  "article_ids": [
+   "bdcec04a7a83e82b5fa4bcd753f7748a18114d3f",
+   "6a5d4ad35c4c9daaa3fa45c2f4f440bae959adf9",
+   "dc4680fe0fa375d84da760e16c940c7ea638bd06",
+   "36ad3a18ad218719f06fe83209e67f5d0c8e623c"
+  ],
+  "lead_article_id": "bdcec04a7a83e82b5fa4bcd753f7748a18114d3f",
+  "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+  "headline": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+  "rewritten": false,
+  "description": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
+  "outlets": [
+   "CNBC",
+   "CoinDesk",
+   "DigiTimes",
+   "New Scientist"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "science",
+   "business",
+   "ai"
+  ],
+  "score": 2.975775,
+  "first_seen": "2026-12-14T01:33:39Z",
+  "last_updated": "2026-12-15T07:53:16Z",
+  "peak_score": 2.975775,
+  "best_rank": 10,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "ea8d0ea814c4cefaa1457291935c4ffbe23c0da5",
@@ -626,12 +665,45 @@
    "microsoft",
    "cloud"
   ],
-  "score": 2.646012,
+  "score": 1.755825,
   "first_seen": "2026-12-12T16:10:24Z",
   "last_updated": "2026-12-14T19:37:27Z",
   "peak_score": 2.646012,
   "best_rank": 14,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
+  "id": "d694eb98ec62535fd46d0f9b6133bff2e8bb6701",
+  "article_ids": [
+   "d694eb98ec62535fd46d0f9b6133bff2e8bb6701",
+   "8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796",
+   "a37d98de63fe5c6b1c94d766080133ff23257865",
+   "158640d8aea63d0637c4b5b59ecd5666507ef88d"
+  ],
+  "lead_article_id": "d694eb98ec62535fd46d0f9b6133bff2e8bb6701",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
+  "headline": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
+  "rewritten": false,
+  "description": "Prime Minister Andy Burnham called on world leaders to embrace guardrails for artificial intelligence as he warned that a dangerous incident involving the technology could be as little as “weeks away.”",
+  "outlets": [
+   "Bloomberg",
+   "BBC News",
+   "The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 2.410751,
+  "first_seen": "2026-12-14T17:00:00Z",
+  "last_updated": "2026-12-15T07:53:54Z",
+  "peak_score": 2.410751,
+  "best_rank": 15,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "1786d8ca82a1126f2e28a09ca372bc7e692267b0",
@@ -673,6 +745,44 @@
   "last_seen": "2026-12-15T06:11:55.461778Z"
  },
  {
+  "id": "caec2281295c45ae63764da96a0b1ab991137a40",
+  "article_ids": [
+   "caec2281295c45ae63764da96a0b1ab991137a40",
+   "2fcae5a41308ac75f9037d0d6f789cd7b9c614b2",
+   "7ea3c03cbc67c5461b90eb842f543720661e3081",
+   "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb",
+   "25fac3a80d873142b195574073ae788d1912a4f9",
+   "9ae77e5e76517a589748960e971a1fd8698c7a67",
+   "8c82663ca4dc4f58500705ed6fab1805c9f6de78"
+  ],
+  "lead_article_id": "7ea3c03cbc67c5461b90eb842f543720661e3081",
+  "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+  "source_name": "Financial Times",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+  "headline": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+  "rewritten": false,
+  "description": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The Guardian",
+   "South China Morning Post",
+   "DigiTimes",
+   "The Next Web"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.386428,
+  "first_seen": "2026-12-14T03:59:59Z",
+  "last_updated": "2026-12-15T08:17:55Z",
+  "peak_score": 2.386428,
+  "best_rank": 16,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
   "id": "8685264d368a92962f4e03f9ef8492633b224009",
   "article_ids": [
    "8685264d368a92962f4e03f9ef8492633b224009",
@@ -699,12 +809,12 @@
    "apple",
    "mobile"
   ],
-  "score": 2.38529,
+  "score": 2.068773,
   "first_seen": "2026-12-14T16:21:38Z",
   "last_updated": "2026-12-15T02:30:15Z",
   "peak_score": 2.38529,
   "best_rank": 16,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "258a8d7a6eb950ec15ae67c246b12afc0ce36f73",
@@ -713,7 +823,8 @@
    "f22106473ea7c969abbd71eea24f560d31cc36d0",
    "e0ac2aa36c65776c7db5b2ff5acb9d6454ec8aa2",
    "8131df3869a1d712309d947f08d02e74f087cffd",
-   "a2f75d789189a49fac3ed22241d0465c06d88afe"
+   "a2f75d789189a49fac3ed22241d0465c06d88afe",
+   "8e821ec4c27a7811b9168aa021c7b90ce833413f"
   ],
   "lead_article_id": "a2f75d789189a49fac3ed22241d0465c06d88afe",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE",
@@ -733,49 +844,107 @@
    "chips",
    "ai"
   ],
-  "score": 2.381554,
+  "score": 2.077257,
   "first_seen": "2026-12-14T02:49:25Z",
-  "last_updated": "2026-12-15T05:49:00Z",
+  "last_updated": "2026-12-15T08:09:24Z",
   "peak_score": 2.381554,
   "best_rank": 17,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
-  "id": "caec2281295c45ae63764da96a0b1ab991137a40",
+  "id": "2f78a96329360ca600d17f548c758a36b08da3e2",
   "article_ids": [
-   "caec2281295c45ae63764da96a0b1ab991137a40",
-   "2fcae5a41308ac75f9037d0d6f789cd7b9c614b2",
-   "7ea3c03cbc67c5461b90eb842f543720661e3081",
-   "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb",
-   "25fac3a80d873142b195574073ae788d1912a4f9",
-   "9ae77e5e76517a589748960e971a1fd8698c7a67"
+   "2f78a96329360ca600d17f548c758a36b08da3e2",
+   "954aa5df2ae1a4c327b2704ceb0e9e8e63ef5b53",
+   "3d5046a9fa7eb530a7eaea151119dd263fc2e698"
   ],
-  "lead_article_id": "7ea3c03cbc67c5461b90eb842f543720661e3081",
-  "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-  "source_name": "Financial Times",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-  "headline": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+  "lead_article_id": "2f78a96329360ca600d17f548c758a36b08da3e2",
+  "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-that-the-next-version-of-windows-will-no-longer-boot-on-pcs-with-a-legacy-bios-uefi-firmware-now-a-hard-requirement-from-2027",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "Microsoft confirms legacy BIOS support will end for future Windows versions",
+  "headline": "Microsoft confirms legacy BIOS support will end for future Windows versions",
   "rewritten": false,
-  "description": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+  "description": "While Windows 11 has never officially supported PCs with a legacy BIOS, the next version of Windows will outright not boot without a UEFI.",
+  "outlets": [
+   "Neowin",
+   "Windows Central",
+   "XDA"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 2.302009,
+  "first_seen": "2026-12-14T22:49:32Z",
+  "last_updated": "2026-12-15T08:17:30Z",
+  "peak_score": 2.302009,
+  "best_rank": 17,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
+  "id": "22bd5f286d96ec67c384a04a255eac269b957f09",
+  "article_ids": [
+   "22bd5f286d96ec67c384a04a255eac269b957f09",
+   "b9000241f00dccc7b4a35e142f97f551bf53659d",
+   "2731a4f16e71a0857345895f2b5fd36aca5ad78c"
+  ],
+  "lead_article_id": "22bd5f286d96ec67c384a04a255eac269b957f09",
+  "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Nvidia tells Amazon it can delay chip payments for up to a year",
+  "headline": "Nvidia tells Amazon it can delay chip payments for up to a year",
+  "rewritten": false,
+  "description": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
   "outlets": [
    "Bloomberg",
-   "Financial Times",
-   "The Guardian",
-   "South China Morning Post",
-   "DigiTimes",
-   "The Next Web"
+   "Financial Times"
   ],
-  "outlet_count": 6,
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "ai"
+  ],
+  "score": 2.242789,
+  "first_seen": "2026-12-15T05:00:17Z",
+  "last_updated": "2026-12-15T07:44:53Z",
+  "peak_score": 2.242789,
+  "best_rank": 18,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
+  "id": "0b5f1f9de55c9a96f9247b2c2ab7db3947959c15",
+  "article_ids": [
+   "0b5f1f9de55c9a96f9247b2c2ab7db3947959c15",
+   "5febaa2bef7e8a8ade49bd051f07a7447fab740a",
+   "7c95c58bcfac67371b1260888f8bb85fcbb0edba",
+   "f364e69f55307059f7f48f2ad916363003b73ead"
+  ],
+  "lead_article_id": "0b5f1f9de55c9a96f9247b2c2ab7db3947959c15",
+  "url": "https://www.androidauthority.com/chatgpt-dots-explained-3746009",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "What are ChatGPT Dots, and how do you actually use them?",
+  "headline": "What are ChatGPT Dots, and how do you actually use them?",
+  "rewritten": false,
+  "description": "Your ChatGPT Dot can be much more than just another chat window.",
+  "outlets": [
+   "Android Authority",
+   "Digital Trends",
+   "Neowin",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
   "topics": [
    "ai"
   ],
-  "score": 2.228811,
-  "first_seen": "2026-12-14T03:59:59Z",
-  "last_updated": "2026-12-14T22:24:42Z",
-  "peak_score": 2.228811,
-  "best_rank": 18,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "score": 2.169146,
+  "first_seen": "2026-12-14T11:00:34Z",
+  "last_updated": "2026-12-15T07:20:01Z",
+  "peak_score": 2.169146,
+  "best_rank": 19,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "6a0a3ec66d8457299cdf7dbdf1f48829b6656e05",
@@ -806,12 +975,12 @@
   "topics": [
    "chips"
   ],
-  "score": 2.078437,
+  "score": 1.81287,
   "first_seen": "2026-12-13T17:31:07Z",
   "last_updated": "2026-12-15T04:05:33Z",
   "peak_score": 2.078437,
   "best_rank": 19,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "7b20c8fa65c988591e438d3a77564e5488ed95a9",
@@ -881,6 +1050,38 @@
   "last_seen": "2026-12-15T06:11:55.461778Z"
  },
  {
+  "id": "311e7f59b541c25ca595eed0837e4b8b8fe5341e",
+  "article_ids": [
+   "311e7f59b541c25ca595eed0837e4b8b8fe5341e",
+   "d102d1071355aff012e694a8b7aeb1bbab8f8e06",
+   "db3addc122f536010d597359ce0fa984c1a297d8"
+  ],
+  "lead_article_id": "311e7f59b541c25ca595eed0837e4b8b8fe5341e",
+  "url": "https://www.digitaltrends.com/phones/motorolas-flex-teaser-hints-at-its-upcoming-compact-foldable-to-rival-the-iphone-duo",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Motorola’s Flex teaser hints at its upcoming compact foldable to rival the iPhone Duo",
+  "headline": "Motorola’s Flex teaser hints at its upcoming compact foldable to rival the iPhone Duo",
+  "rewritten": false,
+  "description": "Motorola‘s upcoming foldable has been making quite a few appearances online lately. After its purported specifications, design renders, and even promotional images leaked, the company has now dropped a teaser of its own.",
+  "outlets": [
+   "Android Authority",
+   "Digital Trends",
+   "GSMArena"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "mobile",
+   "apple"
+  ],
+  "score": 1.99663,
+  "first_seen": "2026-12-14T15:32:10Z",
+  "last_updated": "2026-12-15T06:30:02Z",
+  "peak_score": 1.99663,
+  "best_rank": 22,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
   "id": "ed517efc709573f5e47aec4e0bb0e690c31d21d1",
   "article_ids": [
    "ed517efc709573f5e47aec4e0bb0e690c31d21d1",
@@ -906,12 +1107,12 @@
   "topics": [
    "cloud"
   ],
-  "score": 1.98953,
+  "score": 1.73469,
   "first_seen": "2026-12-13T15:26:13Z",
   "last_updated": "2026-12-15T02:33:00Z",
   "peak_score": 1.98953,
   "best_rank": 22,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "186970d9c4b640dde12636ee9fde5bf9f3f72a8b",
@@ -937,12 +1138,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.943465,
+  "score": 1.695144,
   "first_seen": "2026-12-14T06:52:11Z",
   "last_updated": "2026-12-15T02:45:11Z",
   "peak_score": 1.943465,
   "best_rank": 23,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "2f4a40380fef597464b641e4e97ff5ec2f0023a6",
@@ -1047,6 +1248,37 @@
   "last_seen": "2026-12-15T06:11:55.461778Z"
  },
  {
+  "id": "5cdf04b345eae5a134bb2b09b996aa53ee54361b",
+  "article_ids": [
+   "5cdf04b345eae5a134bb2b09b996aa53ee54361b",
+   "4fa77ef1486e9fa9bab7b04be1174f868eb7f89f"
+  ],
+  "lead_article_id": "5cdf04b345eae5a134bb2b09b996aa53ee54361b",
+  "url": "https://www.digitaltrends.com/wearables/facers-new-ai-builds-your-dream-smartwatch-face-from-a-single-prompt",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Facer’s new AI builds your dream smartwatch face from a single prompt",
+  "headline": "Facer’s new AI builds your dream smartwatch face from a single prompt",
+  "rewritten": false,
+  "description": "Facer Imagine turns a text, voice, or photo prompt into a full watch face for Apple Watch, Wear OS, and more.",
+  "outlets": [
+   "Android Authority",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "ai",
+   "google"
+  ],
+  "score": 1.876776,
+  "first_seen": "2026-12-15T07:02:33Z",
+  "last_updated": "2026-12-15T07:51:09Z",
+  "peak_score": 1.876776,
+  "best_rank": 23,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
   "id": "c9880866596ad4024b9cc54e3c73a720beebf45b",
   "article_ids": [
    "c9880866596ad4024b9cc54e3c73a720beebf45b",
@@ -1116,12 +1348,43 @@
   "last_seen": "2026-12-15T06:11:55.461778Z"
  },
  {
+  "id": "9b8309e91a6df4dc6f28390a58b34105382a2b04",
+  "article_ids": [
+   "9b8309e91a6df4dc6f28390a58b34105382a2b04",
+   "1e678e54eb7bb9496b98e7392d19fa9b7e2e8229"
+  ],
+  "lead_article_id": "9b8309e91a6df4dc6f28390a58b34105382a2b04",
+  "url": "https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "360Learning acquires Simbel to automate the administration of in-person training",
+  "headline": "360Learning acquires Simbel to automate the administration of in-person training",
+  "rewritten": false,
+  "description": "Enterprise learning management system provider 360Learning SA today announced that it has acquired Paris-based training management startup Simbel SAS for an undisclosed sum.",
+  "outlets": [
+   "SiliconANGLE",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "policy",
+   "business"
+  ],
+  "score": 1.829104,
+  "first_seen": "2026-12-15T07:00:02Z",
+  "last_updated": "2026-12-15T07:00:47Z",
+  "peak_score": 1.829104,
+  "best_rank": 24,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
+ },
+ {
   "id": "b8a6373bd7c05670d005eb805f174688fd905db7",
   "article_ids": [
    "b8a6373bd7c05670d005eb805f174688fd905db7",
    "4e634cd0b8d8774f0c5a5e4cd5ffcf6df515c5a2",
    "2db11bc7d74dbef4c4a9b56f04ba865ddc597396",
-   "4935dc1dc8d15db7b5051e95a6b74cd72377efda"
+   "4935dc1dc8d15db7b5051e95a6b74cd72377efda",
+   "6d520137186b38da8ecf19579af64f9379596687"
   ],
   "lead_article_id": "4e634cd0b8d8774f0c5a5e4cd5ffcf6df515c5a2",
   "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
@@ -1139,15 +1402,14 @@
   "outlet_count": 3,
   "topics": [
    "business",
-   "cloud",
-   "ai"
+   "cloud"
   ],
-  "score": 1.810641,
+  "score": 1.689295,
   "first_seen": "2026-12-14T15:07:00Z",
-  "last_updated": "2026-12-14T23:36:13Z",
+  "last_updated": "2026-12-15T06:46:29Z",
   "peak_score": 1.810641,
   "best_rank": 29,
-  "last_seen": "2026-12-15T06:11:55.461778Z"
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  },
  {
   "id": "8639144557fc3f698a0830498a5ffeafa95810a3",
@@ -1179,5 +1441,42 @@
   "peak_score": 1.807482,
   "best_rank": 30,
   "last_seen": "2026-12-15T06:11:55.461778Z"
+ },
+ {
+  "id": "26e7e886c003ac6dff4113c8cd96cf9400c4c1ca",
+  "article_ids": [
+   "26e7e886c003ac6dff4113c8cd96cf9400c4c1ca",
+   "4f97bb760a715ca3b102141a62431f9d165a7b8e",
+   "d59bd6b648fb28678113132324532d712fb11d56",
+   "f306b30854e6629533ac37532bf850ef2b68ad21",
+   "4b2dca4ed419d675f44a6708148efb6e21e82bc9",
+   "ff08e4a0234496b10ef664a4a2ad779fbb218f13"
+  ],
+  "lead_article_id": "26e7e886c003ac6dff4113c8cd96cf9400c4c1ca",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/liberty-global-backed-2-billion-broadband-deal-blocked-by-uk",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Liberty Global Backed £2 Billion Broadband Deal Blocked",
+  "headline": "Liberty Global Backed £2 Billion Broadband Deal Blocked",
+  "rewritten": false,
+  "description": "Nexfibre Networks Ltd.’s £2 billion ($2.6 billion) deal to buy Netomnia Ltd. was blocked by the UK watchdog in a blow for the tie-up, which was hailed as a turning point for the UK’s “alt-net” fiber broadband market.",
+  "outlets": [
+   "Bloomberg",
+   "The Guardian",
+   "The Register",
+   "DatacenterDynamics",
+   "Light Reading"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "business",
+   "policy"
+  ],
+  "score": 1.790436,
+  "first_seen": "2026-12-14T07:10:24Z",
+  "last_updated": "2026-12-15T08:30:00Z",
+  "peak_score": 1.790436,
+  "best_rank": 26,
+  "last_seen": "2026-12-15T08:33:14.558316Z"
  }
 ]

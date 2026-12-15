@@ -1,5 +1,845 @@
 [
  {
+  "id": "960b01f4ea7b874b5264fb0c47669058ae832daf",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3377933/without-chinese-competition-us-carmakers-may-lose-more-they-gain",
+  "title": "Without Chinese competition, US carmakers may lose more than they gain",
+  "summary": "On December 9, the US House of Representatives passed a bill that could keep major Chinese carmakers out of America until around 2042. The Connected Vehicle Security Act of 2026 would impose its main restrictions for 15 years from enactment, with successive five-year extensions possible on national security grounds. Washington already has formidable barriers in place. In 2024, the United States raised its Section 301 tariffs on electric vehicles and other Chinese products to 100 per cent. In...",
+  "source_id": "scmp",
+  "source_name": "South China Morning Post",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T08:30:06Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "ff08e4a0234496b10ef664a4a2ad779fbb218f13",
+  "url": "https://www.lightreading.com/fttx/blocking-nexfibre-takeover-of-netomnia-will-scare-off-investors",
+  "title": "Blocking Nexfibre takeover of Netomnia will scare off investors",
+  "summary": "The decision by UK competition authorities to prevent Nexfibre from acquiring Netomnia looks badly misguided.",
+  "source_id": "lightreading",
+  "source_name": "Light Reading",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "business"
+  ],
+  "published": "2026-12-15T08:30:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "8c82663ca4dc4f58500705ed6fab1805c9f6de78",
+  "url": "https://thenextweb.com/news/us-remote-access-chip-rule-gulf-g20",
+  "title": "Gulf states face new US rule on remote access to AI chips as G20 meets",
+  "summary": "Saudi Arabia, the UAE, and Qatar are attending the G20 summit in Miami this week under a new US export rule that limits how the American AI chips in their data centres can be used. Saudi Arabia is the Gulf’s only G20 member, while the UAE and Qatar were invited as guests. The Bureau of […] This story continues at The Next Web",
+  "source_id": "tnw",
+  "source_name": "The Next Web",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T08:17:55Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "3d5046a9fa7eb530a7eaea151119dd263fc2e698",
+  "url": "https://www.xda-developers.com/microsoft-legacy-bios-cutting-windows-11",
+  "title": "Microsoft is removing Legacy BIOS support from future Windows 11 releases, starting with Insider builds in January",
+  "summary": "The end is nigh.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-15T08:17:30Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "b289482e5f5a035437b1c84d7539dda7606e1890",
+  "url": "https://semiengineering.com/what-comes-after-axi-bridges",
+  "title": "What Comes After AXI Bridges",
+  "summary": "Simplifying and speeding up data movement in multi-die assemblies.",
+  "source_id": "semiengineering",
+  "source_name": "Semiconductor Engineering",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-15T08:15:33Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "8e821ec4c27a7811b9168aa021c7b90ce833413f",
+  "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+  "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+  "summary": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China’s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture and engineered to handle both the training and running of large language models, as well as complex tasks involving multiple AI agents. Speaking at a launch event in...",
+  "source_id": "scmp",
+  "source_name": "South China Morning Post",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T08:09:24Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "07f87901d1a3537250f19b09745e65ea71888fff",
+  "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15",
+  "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+  "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels.",
+  "source_id": "semiengineering",
+  "source_name": "Semiconductor Engineering",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips"
+  ],
+  "published": "2026-12-15T08:01:52Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "cea595848684324265db2699cae45b71e250e982",
+  "url": "https://www.pcworld.com/article/3310886/type-like-lightning-with-this-lifetime-dictation-app.html",
+  "title": "Type like lightning with this lifetime dictation app",
+  "summary": "TL;DR: Voibe is a fast voice dictation app for Mac and Windows , and a lifetime subscription is on sale for $55.99 (reg. $199) with code GIFT30 through December 20. Your brain can finish a thought in a second, but your fingers take a lot longer to get it onto the screen. Voibe is a voice dictation app that turns what you say into text up to 5x faster than typing, so your ideas show up about as fast as you think them. A lifetime subscription is $55.99 (reg. $199) with code GIFT30. Using Voibe comes down to one key. You hold it, speak naturally, and let go, and your words appear wherever your…",
+  "source_id": "pcworld",
+  "source_name": "PCWorld",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T08:01:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "be5b08ecd2421b72c662ec99592c3cb8eb638f74",
+  "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel",
+  "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+  "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.",
+  "source_id": "securityweek",
+  "source_name": "SecurityWeek",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-15T07:56:38Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "3e2de06591db5aefb00c2bb93eaef6f6cb4b7d7b",
+  "url": "https://insideevs.com/news/818838/tesla-supercharger-private-robotaxi",
+  "title": "Tesla’s First Private Supercharger Stations Are For Robotaxis Only",
+  "summary": "Two private Supercharger stations went online yesterday in Austin, Texas, with enough stalls for 120 Robotaxis.",
+  "source_id": "insideevs",
+  "source_name": "InsideEVs",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "ev"
+  ],
+  "published": "2026-12-15T07:55:34Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "da9bbd88b3b7c7de119fd1e7c0224dcb4c27329d",
+  "url": "https://www.digitimes.com/news/a20261215PD225/ubiqconn-acquisition-industrial-2026-growth.html",
+  "title": "Ubiqconn sees E3 Displays acquisition benefits, deepens US aerospace and defense presence",
+  "summary": "Ubiqconn Technology, the rugged industrial computer unit of First International Computer Group, expects to return to double-digit growth in 2027 after navigating a difficult 2026. CEO Paul Hsieh said customer demand has begun to recover, while the acquisition of E3 Displays has established a US-based aerospace and defense platform that is expected to support future growth.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:55:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "158640d8aea63d0637c4b5b59ecd5666507ef88d",
+  "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+  "title": "Dangerous AI incident could be weeks aways, warns PM",
+  "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T07:53:54Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "36ad3a18ad218719f06fe83209e67f5d0c8e623c",
+  "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+  "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+  "summary": "",
+  "source_id": "coindesk",
+  "source_name": "CoinDesk",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "crypto"
+  ],
+  "published": "2026-12-15T07:53:16Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "4fa77ef1486e9fa9bab7b04be1174f868eb7f89f",
+  "url": "https://www.androidauthority.com/facer-imagine-ai-custom-watch-faces-3746517",
+  "title": "Facer Imagine can turn your ideas into watch faces on Wear OS, watchOS, RTOS, and even Tizen",
+  "summary": "You can now turn your ideas into watch faces without doing all the legwork.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T07:51:09Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "c421427f4db38e4aed7da0ec1170031ef2ecb570",
+  "url": "https://www.digitimes.com/news/a20261215PD227/apple-apple-watch-performance-siri-bloomberg.html",
+  "title": "Apple delays Apple Watch AI features over privacy and performance concerns",
+  "summary": "Apple has delayed two artificial intelligence (AI) features for the Apple Watch, Siri Recap and Live Rewind, after testing raised privacy concerns and found that performance fell short of expectations. The tools, part of Apple's Audio Intelligence suite, had been scheduled to launch in the United States and other markets on December 14 with the watchOS 27.3 update, but the company has not announced a new release date.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:50:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "bd3b41c8108d0afaba869903649685b7e85e3876",
+  "url": "https://www.xda-developers.com/someone-used-a-raspberry-pi-to-make-a-rotary-phone-that-connects-to-a-town-that-doesnt-exist",
+  "title": "Someone used a Raspberry Pi to make a rotary phone that connects to a town that doesn’t exist",
+  "summary": "I love it when people give older technology a second life with the aid of modern-day tech. Suddenly, something that should be past its prime can live once again thanks to the aid of an SBC or a microprocessor. Such is the case with this rotary phone that uses a Raspberry Pi to connect you to a town that doesn't actually exist; no landline required.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-15T07:45:47Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "29dd82756bea2f450f2b8507200188105d587ca4",
+  "url": "https://www.digitimes.com/news/a20261215PD221/automakers-software-autonomous-driving-taiwan.html",
+  "title": "Turing Drive targets smaller automakers, enters US via Japanese supply chains",
+  "summary": "Turing Drive co-founder Hubert Chen said the autonomous-driving software integrator is targeting second- and third-tier automakers that lack R&D capabilities, as well as commercial and specialized applications. He said the company has established a fully operational business model in Japan and aims to use Japanese corporate supply chains to enter the US market.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:45:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "2731a4f16e71a0857345895f2b5fd36aca5ad78c",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
+  "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
+  "summary": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia’s most advanced graphics processing units, the FT said, citing unnamed people familiar with the terms. Bloomberg's Anthony Stephens has more. (Source: Bloomberg)",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T07:44:53Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "123fa33d4ee6b84271c2f1984be22db13039602a",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code",
+  "title": "Fig wants to make SecOps as Code the new standard for cybersecurity engineering",
+  "summary": "Cybersecurity investments are often measured by the tools an organization deploys, the threats it detects, and the incidents it manages to prevent. But there is another factor that can determine whether those investments actually deliver results: the reliability of the infrastructure connecting everything together. A detection platform might be configured correctly, a data pipeline might appear operational, and a security operations center might have all the necessary tools. Yet a seemingly insignificant change somewhere in … More →",
+  "source_id": "helpnetsecurity",
+  "source_name": "Help Net Security",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-15T07:42:35Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "6ab809022fa28883928bb06906131fabcbb891f8",
+  "url": "https://www.androidauthority.com/galaxy-watch-7-one-ui-9-watch-stable-update-3746510",
+  "title": "Galaxy Watch 7 starts receiving its stable Wear OS 7 update",
+  "summary": "The rest of the globe is next in line.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T07:39:08Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "7903e1ff3a5852fd0b33c0716d37c3f44b892c53",
+  "url": "https://www.gsmarena.com/apple_delays_controversial_alwayson_ai_features_for_its_newest_watches-news-75910.php",
+  "title": "Apple delays controversial always-on AI features for its newest watches",
+  "summary": "Siri Recap and Live Rewind, two of the Audio Intelligence features Apple announced for the Apple Watch Series 12 and Apple Watch Ultra 4, arrived in the first watchOS 27.3 developer beta back in early November, so you were probably expecting them to be released to the public as part of watchOS 27.3. But no. In a statement, Apple said it is delaying the public release of Siri Recap and Live Rewind while it continues to refine them and address feedback from customers and the broader community. For now, both features will continue to be available in the developer and public betas, even though...",
+  "source_id": "gsmarena",
+  "source_name": "GSMArena",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-15T07:38:02Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "2d8e92f40b071e4dc6ca3a849c63e8f5a549e824",
+  "url": "https://www.androidauthority.com/ayaneo-controller-flex-microsd-card-slot-3746503",
+  "title": "AYANEO’s first mobile controller lets you expand your phone’s storage with built-in microSD slot",
+  "summary": "More controllers should follow AYANEO's lead and include a microSD card slot.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T07:36:25Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "a37d98de63fe5c6b1c94d766080133ff23257865",
+  "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+  "title": "Burnham plans to embed AI across UK public services and economy",
+  "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for…",
+  "source_id": "guardian",
+  "source_name": "The Guardian",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T07:33:37Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "116180b6643afa877d6c7112e8fa0a684dea5b02",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response",
+  "title": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
+  "summary": "In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday. He also covers compensating controls for slow patching, the monthly release cadence, … More →",
+  "source_id": "helpnetsecurity",
+  "source_name": "Help Net Security",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-15T07:30:30Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "4f7a18e8cabf2baf4be15ae0242bc5539206e2f0",
+  "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
+  "title": "Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform",
+  "summary": "Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and supports measurements of up to 200Gbps per lane, strengthening Ma-tek's wafer and chip analysis capabilities as AI and high-performance computing increase demand for faster data-center interconnects.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:30:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "8d5c58dd54ffb9db2e5207cb899c5be58d68feba",
+  "url": "https://www.androidauthority.com/google-meet-web-dark-theme-3746147",
+  "title": "Google Meet finally gets a dark theme outside the call screen",
+  "summary": "Google Meet's web interface now lets you choose between light and dark themes for all screens other than the call.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T07:29:49Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "afd119c45665a8fe31d5cb7dab7a1de5deb5cbc1",
+  "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
+  "title": "Barnes & Noble discloses data breach exposing customer info",
+  "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
+  "source_id": "bleepingcomputer",
+  "source_name": "BleepingComputer",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-15T07:29:12Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "fbe9a477597bdfe721076422a5d05cb4ee033ee5",
+  "url": "https://www.digitimes.com/news/a20261215VL219/dram-samsung-sk-hynix-capacitor-design.html",
+  "title": "Samsung, SK Hynix race to reinvent DRAM",
+  "summary": "Samsung Electronics and SK Hynix are set to present new DRAM designs at the IEEE International Electron Devices Meeting (IEDM) 2026 in San Francisco as growing demand for AI memory pushes chipmakers to seek higher storage densities beyond the limits of conventional architectures.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:27:38Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "88522bec31b164ff7f707d6c139fcd7e11a6b9ad",
+  "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+  "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+  "summary": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.",
+  "source_id": "theblock",
+  "source_name": "The Block",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "crypto"
+  ],
+  "published": "2026-12-15T07:20:59Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "f364e69f55307059f7f48f2ad916363003b73ead",
+  "url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience",
+  "title": "OpenAI merges Chat and Work into a single ChatGPT experience",
+  "summary": "OpenAI is eliminating the divide between casual conversation and agentic task execution with the new simplified ChatGPT experience.",
+  "source_id": "neowin",
+  "source_name": "Neowin",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "microsoft"
+  ],
+  "published": "2026-12-15T07:20:01Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "43a0966f7a6c002a89c308e1e57d1313e70156df",
+  "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+  "title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case",
+  "summary": "According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:20:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "bcd898755ac7f0a2ce574df405274be25da979d5",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
+  "title": "Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
+  "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao. Previously unreported corporate data and government filings illustrate how Alibaba is connected within China to a network of companies associated with Huang and Shao, central figures of investigations into diversion of Nvidia Corp. chips to China. Bloomberg's Stephen Carroll has more details. (Source: Bloomberg)",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T07:19:53Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "9a7ac843bd250b560b9f5c755d310a2dab856e5b",
+  "url": "https://www.teslarati.com/tesla-cybertruck-jd-power-award",
+  "title": "Tesla Cybertruck just beat every gas truck in a ranking nobody expected",
+  "summary": "Tesla Cybertruck tops J.D. Power's 2026 large pickup rankings ahead of Ford, Chevy and Toyota.",
+  "source_id": "teslarati",
+  "source_name": "Teslarati",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "ev"
+  ],
+  "published": "2026-12-15T07:12:33Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "a86947104d6cf069fee1f49daf963b2263f572ef",
+  "url": "https://www.xda-developers.com/oracle-may-be-killing-off-virtualbox-as-activity-dwindles-claims-phoronix",
+  "title": "Oracle may be killing off VirtualBox as activity dwindles, claims Phoronix",
+  "summary": "If true, it'd be sad to see it go.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-15T07:12:17Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "598d5e28c598360de2cef75ea975e9b2c4b3ca18",
+  "url": "https://www.digitimes.com/news/a20261215PD224/alibaba-qwen-apple-intelligence-siri.html",
+  "title": "Alibaba's Qwen joins Apple Intelligence in China",
+  "summary": "Alibaba's AI model Qwen has been officially integrated into the China version of Apple Intelligence, the company announced on December 15. Users in China can now ask Qwen questions through Siri on eligible iPhone, iPad, and Mac devices once they update to Apple's latest operating systems.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:08:12Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "5cdf04b345eae5a134bb2b09b996aa53ee54361b",
+  "url": "https://www.digitaltrends.com/wearables/facers-new-ai-builds-your-dream-smartwatch-face-from-a-single-prompt",
+  "title": "Facer’s new AI builds your dream smartwatch face from a single prompt",
+  "summary": "Facer Imagine turns a text, voice, or photo prompt into a full watch face for Apple Watch, Wear OS, and more.",
+  "source_id": "digitaltrends",
+  "source_name": "Digital Trends",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T07:02:33Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "1821eaacde6dca0ecce8912be31ed8c48f152461",
+  "url": "https://www.androidauthority.com/nvidia-shield-tv-darcy-nova-dolby-vision-aosp-3746459",
+  "title": "NVIDIA and Google code now points to the next Shield TV with 4GB RAM and Dolby Vision",
+  "summary": "NVIDIA and Google engineers appear to be heavily testing an unreleased device believed to be the next Shield TV.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T07:02:20Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "6784a2511ca05b528a2e737207046bf330a8d9f6",
+  "url": "https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
+  "title": "Acer subsidiaries offset worsening PC market downturn",
+  "summary": "Acer's subsidiaries are helping cushion the company as weak peak-season demand drives a sharp decline in the PC market, with vendors expecting fourth-quarter 2026 shipments to fall at least 20% year-over-year. The downturn is expected to continue through the second quarter of 2027, while the outlook for the second half of the year will depend largely on memory prices.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T07:02:05Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "1e678e54eb7bb9496b98e7392d19fa9b7e2e8229",
+  "url": "https://thenextweb.com/news/360learning-acquires-simbel-training-management",
+  "title": "360Learning buys Paris training management startup Simbel",
+  "summary": "360Learning, which sells a learning management system (LMS) to large companies, has bought Simbel, a Paris startup whose software handles the administration behind in-person corporate training, without disclosing the price. Loïc Jourdain and Charles Gras founded Simbel in 2021. It now works with more than 125 clients in Europe, including Havas, Iliad and Rexel, and […] This story continues at The Next Web",
+  "source_id": "tnw",
+  "source_name": "The Next Web",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T07:00:47Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "4bfa7f28e6312232ddf651f1cc6ccb03131f0a6b",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities",
+  "title": "The critical need to update open-source security defenses",
+  "summary": "Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization’s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can discover multiple vulnerabilities, including chained impacts, in a fraction of the time in both black box and white box scenarios. … More →",
+  "source_id": "helpnetsecurity",
+  "source_name": "Help Net Security",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-15T07:00:42Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "41a7e75f6e75ae5f6b6e4c1e7d0d0f42ccab98f1",
+  "url": "https://www.xda-developers.com/got-3d-printer-for-black-friday-print-5-useful-things-before-benchy",
+  "title": "Got a 3D printer for Black Friday? Print these 5 useful things before the Benchy",
+  "summary": "Swatches, a tool holder, filament clips, Gridfinity bins, and desiccant boxes will do more for your new printer than a test boat ever will.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-15T07:00:20Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "1a73812e3f92b0d4a157c8bafc714c3092989b36",
+  "url": "https://www.siliconrepublic.com/innovation/this-galway-scientist-is-creating-lab-grown-mini-brains-to-probe-strokes",
+  "title": "This Galway scientist is creating lab-grown mini brains to probe strokes",
+  "summary": "Imposter syndrome as an academic is very common, but with doubt comes curiosity, says Crilly.",
+  "source_id": "siliconrepublic",
+  "source_name": "Silicon Republic",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T07:00:14Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "9b8309e91a6df4dc6f28390a58b34105382a2b04",
+  "url": "https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training",
+  "title": "360Learning acquires Simbel to automate the administration of in-person training",
+  "summary": "Enterprise learning management system provider 360Learning SA today announced that it has acquired Paris-based training management startup Simbel SAS for an undisclosed sum. Founded in 2021, Simbel offers an artificial intelligence-native training management system designed to handle the administration behind in-person corporate training. The platform takes in everything from training plans and approvals to session […]",
+  "source_id": "siliconangle",
+  "source_name": "SiliconANGLE",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "cloud",
+   "business"
+  ],
+  "published": "2026-12-15T07:00:02Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "66b8256851abb533a5b2be3518d9c62c262b5e20",
+  "url": "https://science.slashdot.org/story/26/12/15/0322243/the-looming-shortage-of-astronaut-transportation-is-no-longer-theoretical",
+  "title": "The Looming Shortage of Astronaut Transportation Is No Longer Theoretical",
+  "summary": "Two of NASA's next three private astronaut missions to the International Space Station have yet to secure transportation, as SpaceX reportedly looks to retire its Crew Dragon spacecraft as early as 2028 to focus on Starship. With Boeing's Starliner still awaiting certification and crewed Starship flights likely years away, the shortage threatens both upcoming missions and the future of commercial space stations. Ars Technica reports: In the game of musical chairs, players circle a dwindling number of seats while music plays, scrambling to claim a chair when the music stops. Getting a ride to…",
+  "source_id": "slashdot",
+  "source_name": "Slashdot",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T07:00:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "dc4680fe0fa375d84da760e16c940c7ea638bd06",
+  "url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous",
+  "title": "Quantum computers are now closer than ever to being useful – and dangerous",
+  "summary": "Driven by advances in error-correction methods and hardware improvements, 2026 has been an astonishing year for quantum computers",
+  "source_id": "newscientist",
+  "source_name": "New Scientist",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "science"
+  ],
+  "published": "2026-12-15T07:00:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "351aab5e4bfe1d59335d02dcde057e26bc69b07d",
+  "url": "https://www.androidauthority.com/homey-smart-home-schedules-launched-3746470",
+  "title": "Homey’s new Schedules tool can run your smart home on a weekly timetable",
+  "summary": "You can also set up conditions and sunrise- or sunset-based timings for your smart home devices.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T06:59:58Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "b9000241f00dccc7b4a35e142f97f551bf53659d",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+  "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
+  "summary": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T06:55:51Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "11fc32994e7977dfaba7a2667308d73447c8e224",
+  "url": "https://www.androidauthority.com/google-keep-title-generator-3746437",
+  "title": "Google Keep can auto-generate titles for your notes, but not for everyone just yet",
+  "summary": "A little Gemini magic could make organizing your notes easier.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T06:51:01Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "6d520137186b38da8ecf19579af64f9379596687",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
+  "title": "Oracle’s Cloud Revenue Doubles",
+  "summary": "Oracle reported quarterly cloud sales that more than doubled on demand for artificial intelligence work. Revenue in the cloud infrastructure jumped to $10 billion in the fiscal second quarter, which ended Nov. 30. Bloomberg's Neil Campling reports. (Source: Bloomberg)",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T06:46:29Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "9830f0dd4787305540a3b7b6ccd2711dc6e6060b",
+  "url": "https://www.digitimes.com/news/a20261215VL212/claude-anthropic-android-apps-asia.html",
+  "title": "Anthropic lets users build their own phone widgets with Claude",
+  "summary": "Anthropic has released a feature that lets users build custom Home Screen widgets by describing them to its AI assistant, Claude. The release moves Claude beyond the chat window and onto the phone screens people check many times a day.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-15T06:42:33Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "6a0c5e50d5b505c6d4bcb565e488cd7b60a0915a",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
+  "title": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
+  "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T06:36:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "90c0d6445249838d2162c5f0078131f3363a796d",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing",
+  "title": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+  "summary": "Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove. Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fix, … More →",
+  "source_id": "helpnetsecurity",
+  "source_name": "Help Net Security",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "security"
+  ],
+  "published": "2026-12-15T06:30:23Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "db3addc122f536010d597359ce0fa984c1a297d8",
+  "url": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php",
+  "title": "Motorola Razr Flex 27 set for CES 2027 debut, new leaked images compare it with iPhone Duo",
+  "summary": "Motorola has officially confirmed the launch of the rumored Razr Flex 27 wide-screen foldable in a social media post. The phone has already appeared in leaked renders, and new live images have now surfaced showing it alongside Apple's iPhone Duo for a size comparison. The wide-screen foldable phone from Motorola, rumored to be called the Razr Flex 27, will be unveiled on January 6, 2027, during CES. While the company hasn't confirmed the phone's name, its teaser mentions \"a whole new way to flex,\" hinting that it could carry the Flex branding. A whole new way to flex, coming soon....",
+  "source_id": "gsmarena",
+  "source_name": "GSMArena",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-15T06:30:02Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "378496c8eea6c0739ed6057083b36408178a86c8",
+  "url": "https://www.androidauthority.com/google-keep-compact-view-test-apk-teardown-3746443",
+  "title": "Google Keep tests Compact view to fit more notes on the screen",
+  "summary": "The app is also rolling out new chips to filter notes on the home page.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T06:26:09Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "9fe500b0710c035a2c93a9ad5fa4d60d8b9452bd",
+  "url": "https://www.androidauthority.com/whatsapp-call-screening-3746456",
+  "title": "WhatsApp is now getting Pixel-style call screening",
+  "summary": "The app will ask unknown contacts why they're calling and let you read a transcript of their answer.",
+  "source_id": "androidauthority",
+  "source_name": "Android Authority",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "published": "2026-12-15T06:16:21Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
+  "id": "eb106945a2b0edc4411d378ab7892c907775cb80",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/santander-ana-botin-seeks-full-brazil-unit-control-in-effort-to-fix-it",
+  "title": "Santander Seeks Full Brazil Unit Control in Effort to Fix It",
+  "summary": "Banco Santander SA’s Brazil operations have been a drag on the Spanish lender. It’s now preparing to revamp its largest client market.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T06:15:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
   "id": "1e843309aa7dab8b562053017f57d93a54a5aab2",
   "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
   "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
@@ -13,6 +853,21 @@
   ],
   "published": "2026-12-15T06:10:51.619933Z",
   "fetched": "2026-12-15T06:10:51.619933Z"
+ },
+ {
+  "id": "6a8f9164390bcafe43cb7e859ff22ba9b7ad398e",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0l5aU9YX3RTR0dZNVdZUWpXYVlXOXE2dEV5aHVNUGFRMG1OaHRuWHhMRjI0OTBCZElnQVVwazlDeXRsRHdHVUVRcTIxS2FqbU91LXR3aTkzY1NtU3RwNzIzMlVLNi1ENG5CeG8ycGJESlhMR0h4YnlWdHhGaW5ZQTZyUndLVnlYbGUxQ1pIOERncG8taExfUTJPZGVNRXpBeDNCZ29qbFUwNWQyVFJRTTVjcEZRWEY1",
+  "title": "ABB to spend $200 million expanding factories for data centres, electrification components",
+  "summary": "",
+  "source_id": "reuters",
+  "source_name": "Reuters",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-15T06:04:26Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
  },
  {
   "id": "de61806563f3bfadd3845c103038b5bd5de97cf2",
@@ -124,6 +979,19 @@
   ],
   "published": "2026-12-15T05:53:27Z",
   "fetched": "2026-12-15T06:10:51.619933Z"
+ },
+ {
+  "id": "d2d79d6aa7473a0131caadaee81b795813f165da",
+  "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+  "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+  "summary": "And VMware, too, natch",
+  "source_id": "theregister",
+  "source_name": "The Register",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T05:52:19Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
  },
  {
   "id": "a2f75d789189a49fac3ed22241d0465c06d88afe",
@@ -290,6 +1158,19 @@
   ],
   "published": "2026-12-15T05:01:00Z",
   "fetched": "2026-12-15T06:10:51.619933Z"
+ },
+ {
+  "id": "c7a3b87763fa23438c8eb1f29356aabab2cac444",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
+  "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
+  "summary": "",
+  "source_id": "ap",
+  "source_name": "Associated Press",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-15T05:01:00Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
  },
  {
   "id": "90947b101b1e1846d1cef1d52a0d0af52deb443c",
@@ -7275,6 +8156,19 @@
   "fetched": "2026-12-15T06:10:51.619933Z"
  },
  {
+  "id": "3208c177b4edc2e4ed079cdf60ffbfb5b9bf96ef",
+  "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+  "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+  "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant’s Azure cloud computing service suffered outages. In Europe, “network-level issues” affected Microsoft’s 365 services, which include Word, Teams, PowerPoint and Outlook, according to a statement from the company.",
+  "source_id": "guardian",
+  "source_name": "The Guardian",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-14T18:26:54Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
   "id": "16677c18f06c4350f2e6cc2289f80305b8f1f257",
   "url": "https://www.cnet.com/tech/mobile/apple-gym-strength-fitness-plus-feature-review",
   "title": "Apple’s New Gym Strength Feature Pushes Me Harder Than I Push Myself",
@@ -9558,6 +10452,19 @@
   "fetched": "2026-12-15T06:10:51.619933Z"
  },
  {
+  "id": "d014bbe81cc3449f5fb533bc4548c4e33e094d11",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
+  "title": "The age of tech-dread is here – and I am ready to be more analogue than ever | Zoe Williams",
+  "summary": "Hackers are coming for our savings, our data and our fridges, while I’m suddenly dreaming of vinyl records, battery-fuelled torches and five-pound notes On a true crime podcast the other day, someone was describing the amazing breakthroughs in DNA detection. Where once a perpetrator would have had to leave a full hair neatly on their victim in order to be identified, we’re getting towards the point where you could pick up a coffee cup, put it down, someone else could pick it up, drive 200 miles and throw it in a service-station bin, and traces of you would be detectable on multiple items in…",
+  "source_id": "guardian",
+  "source_name": "The Guardian",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-14T16:51:13Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
+ },
+ {
   "id": "95e2719e7125ee8fb55f4b789e087bba0000c46d",
   "url": "https://www.nextgov.com/cybersecurity/2026/12/cisa-did-not-adequately-test-cybersecurity-tools-across-96-agencies-watchdog-finds/417763",
   "title": "CISA did not adequately test cybersecurity tools across 96 agencies, watchdog finds",
@@ -10613,6 +11520,19 @@
   ],
   "published": "2026-12-14T15:35:45Z",
   "fetched": "2026-12-15T06:10:51.619933Z"
+ },
+ {
+  "id": "0404b0b036acca82559be30bf5f0672082ffedb0",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+  "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+  "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia.",
+  "source_id": "guardian",
+  "source_name": "The Guardian",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-14T15:35:35Z",
+  "fetched": "2026-12-15T08:32:57.349842Z"
  },
  {
   "id": "1c08a9a9e98cc46f33077b2a75a42621733a797d",
@@ -23086,217 +24006,6 @@
   "kind": "news",
   "topics": [],
   "published": "2026-12-13T08:33:00Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "2e37c14da43e643dcd2dda2e660e1b30c6aca457",
-  "url": "https://www.neowin.net/news/lg-wants-to-make-robot-faces-feel-a-lot-less-creepy-at-ces-2027",
-  "title": "LG wants to make robot faces feel a lot less creepy at CES 2027",
-  "summary": "LG Display is bringing a screen to CES 2027 designed to make talking to a humanoid robot feel more like talking to a person.",
-  "source_id": "neowin",
-  "source_name": "Neowin",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "microsoft"
-  ],
-  "published": "2026-12-13T08:10:01Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "f45a727d45d027554eb521fa1960046564d4f526",
-  "url": "https://www.gsmarena.com/deals_pixel_11_phones_pair_discounts_with_a_free_watch_or_buds_poco_x8_pro_and_pro_max_also_on_sale-news-75879.php",
-  "title": "Deals: Pixel 11 phones pair discounts with a free watch or buds, Poco X8 Pro and Pro Max also on sale",
-  "summary": "This week, we look at more than just discounts – several of the offers include freebies like TWS buds or even a smartwatch. The Google Pixel 11 Pro XL starts at £1,050 for the base 12/256GB model. Note that this year only 512GB models and above have 16GB of RAM. Here’s how the Pixel 11 Pro XL compares with the S26 Ultra – last week’s cashback offers for Galaxy phones are still live, by the way. As promised, this Pixel comes with a free Pixel Watch 5 (Wi-Fi), which normally costs £370 or £400, depending on whether you pick the 41mm or the 45mm version. And Amazon does let you pick, so...",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-13T08:02:02Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "f411e81c4bc904aee3184518220d91893a822647",
-  "url": "https://www.pcworld.com/article/3309215/let-ai-find-the-bug-for-once-with-visual-studio-2026-at-25.html",
-  "title": "Let AI find the bug for once with Visual Studio 2026 at $25",
-  "summary": "TL;DR: Get AI debugging, IntelliCode, and cross-platform tools with a lifetime license to Visual Studio Professional 2026 for $24.97 (reg. $499.99). Most debuggers are great at telling you something broke and useless at telling you why. You get a stack trace, a red squiggle, and an evening of guesswork. Visual Studio Professional 2026 adds AI profiler and debugger agents that look at the problem and suggest a fix. They work with any GitHub account that has Copilot access, including Copilot Free, and a lifetime license is $24.97 (reg. $499.99). Instead of stepping through breakpoints line by…",
-  "source_id": "pcworld",
-  "source_name": "PCWorld",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T08:00:46Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "c5d91b3a175fe0c936e70625b6ac712c8ea0de0a",
-  "url": "https://www.pcworld.com/article/3309209/ditch-the-microsoft-365-renewal-and-own-office-2024-for-49-97.html",
-  "title": "Ditch the Microsoft 365 renewal and own Office 2024 for $49.97",
-  "summary": "TL;DR: Cancel Microsoft 365 and own Word, Excel, PowerPoint, Outlook , OneNote, and Access with a lifetime Office 2024 Professional Plus license for $49.97 (reg. $249.99) through December 13. Microsoft 365 bills you every single year for Word and Excel, the same apps you’d open either way. Stop renting them. A lifetime license to Microsoft Office 2024 Professional Plus puts the full suite on your Windows PC for a one-time $49.97 (reg. $249.99), and no coupon is needed through December 13. You get Word, Excel, PowerPoint, Outlook, OneNote, and Access, ready to install on one Windows 10 or…",
-  "source_id": "pcworld",
-  "source_name": "PCWorld",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T08:00:17Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "092e5817262490e68da36d4aae6c4acd66c57a76",
-  "url": "https://www.techradar.com/gaming/gaming-accessories/hyperx-cloud-alpha-air-review",
-  "title": "HyperX Cloud Alpha Air review: a super comfortable gaming headset with useful but buggy software",
-  "summary": "The HyperX Cloud Alpha Air is an open-backed wired gaming headset with a light build — but how does it sound?",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T08:00:00Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "32aeead394eee9bb252d972979850c786dbdbb59",
-  "url": "https://www.digitaltrends.com/cars/android-autos-big-redesign-is-finally-rolling-out-with-a-brighter-look-for-your-dash",
-  "title": "Android Auto’s big redesign is finally rolling out, with a brighter look for your dash",
-  "summary": "For years, Android Auto has only been dark, and Google is finally changing that. Back in May, Google previewed a new look, and its light theme is now reaching beta testers. Google says in a Reddit post that anyone can join the Android Auto beta through Google Play, and there’s no cap on testers. The",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T07:48:34Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "23b0fb5d4ccd8e98d5869d3e5d745e26852e4dcb",
-  "url": "https://www.neowin.net/news/7-days-vevo-shuts-down-1year-as-nvidia-ceo-and-australia-fines-tiktok",
-  "title": "7 Days: Vevo shuts down, $1/year as NVIDIA CEO, and Australia fines TikTok",
-  "summary": "Read about Jensen Huang's new salary, social media bans, and Vevo closing doors. Our '7 Days' weekly tech roundup brings the juiciest announcements.",
-  "source_id": "neowin",
-  "source_name": "Neowin",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "microsoft"
-  ],
-  "published": "2026-12-13T07:46:02Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "90466e6b81e2fc05227c6a9014bf8784bdecba5d",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43LU5tTFRfRnNCWkkxcjloOTE4eVYtaTlfM1cxQUh0WHRKZkw3VWgzaXhPMXpMLTVmZkpRZWFoaGdNbVNHbURXV3ZHR1RjODZDaTJ4eVdycFBjWkpXb1NmWGI2NTlfc0U",
-  "title": "How AI-driven cyber chaos is paving the way for a safer internet",
-  "summary": "",
-  "source_id": "axios",
-  "source_name": "Axios",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-13T07:34:02Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "534cdd6df6207b5c298a1f8acf5749058823d5c3",
-  "url": "https://www.digitaltrends.com/computing/google-search-live-stops-making-you-memorize-every-spoken-step-with-new-visual-responses",
-  "title": "Google Search Live stops making you memorize every spoken step with new visual responses",
-  "summary": "Google's Search Live now shows on-screen visual responses during voice chats, powered by Gemini 4 Live. Here's how it works and what it means for you",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T07:09:10Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "2f687e3438751bf20e0bb230bd42f74d01bac716",
-  "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-  "title": "Download with care: fake mobile apps can cost you dear",
-  "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children Your son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him download it and sign in. Shortly afterwards, he asks you for your credit card details saying he wants to buy more coins. You look at the phone and see that there is a request for $49.99 (£38.73) waiting to be processed.",
-  "source_id": "guardian",
-  "source_name": "The Guardian",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T07:00:01Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "f4ac7ff57bcea257f74f280a7f4c574a1e54b925",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
-  "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
-  "summary": "Samsung Electronics Co. is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions Inc., Yonhap News reported on Sunday, citing unidentified industry sources.",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-13T06:45:42Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "b63dd3dca37e6e095e802cc9c939d58b6803ba7b",
-  "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch",
-  "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-  "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks. By Renato Losio",
-  "source_id": "infoq",
-  "source_name": "InfoQ",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud"
-  ],
-  "published": "2026-12-13T06:31:00Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "ee46dbcdcfd6c68a4d10e6e383d2b3911fa5d945",
-  "url": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights",
-  "title": "Gemini adds 7 new Connected Apps, plus a promise to read your Apple Health",
-  "summary": "Google says Gemini and Search will soon connect to Apple Health for fitness insights. Here is what is confirmed, what is missing and the new connected apps",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-13T06:23:49Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "56a924eb7a65c88e33e1ce330e4c8f9a46d4987e",
-  "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-  "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-  "source_id": "thehackernews",
-  "source_name": "The Hacker News",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "security"
-  ],
-  "published": "2026-12-13T06:14:43Z",
-  "fetched": "2026-12-13T22:46:02.587510Z"
- },
- {
-  "id": "a7d7df3e91eb442a4bc5a015134e781d153bc786",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2JGWXRaaHVzd2kweUF6OWJjTDZKb1VWMWNDSDJhN1lOeUN1RExKT2N4N19XNEdxdTVpV3U4YXhtd0ZMT3R5Ym0wRUlyMURISUNaWWtiLURNbGR2TzFYN2JOOFYtb0hFcXMyUzFTdTB1emV0OGtFdjFJbFJBNnY2djI3R3ZyZVhyQXpfV0FhLU9GQkpOQUE",
-  "title": "We visited the giant AI data centers reshaping America's energy map",
-  "summary": "",
-  "source_id": "businessinsider",
-  "source_name": "Business Insider",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-13T06:11:17Z",
   "fetched": "2026-12-13T22:46:02.587510Z"
  },
  {
