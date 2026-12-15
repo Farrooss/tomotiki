@@ -50,6 +50,7 @@ def site(tmp_path, monkeypatch):
             _row("2", "Senior Backend Engineer", "London, England, United Kingdom", recent,
                  text=TEXT + "<p>The pay range for this London role is £90,000 - £110,000 per year.</p>"),
             _row("3", "Lead Artist", "BLANK,BLANK,Multiple Locations", recent, text="<p>Paint worlds.</p>"),
+            _row("5", "Sound Designer", '"Example Studio S.A." (Hybrid)', recent, text="<p>Make sounds.</p>"),
             _row("4", "Old Evergreen Role", "Stockholm, Sweden", old, text="<p>Always hiring.</p>"),
         ] + [_row(str(10 + i), f"Gameplay Engineer {i}", "Austin, TX", recent, text=f"<p>Role {i} in C++.</p>")
              for i in range(6)]
@@ -92,7 +93,7 @@ def test_one_listing_per_job(site):
 def test_placeholders_and_old_jobs(site):
     idx = json.loads((site / "site" / "index.json").read_text())
     F = {f: i for i, f in enumerate(idx["fields"])}
-    assert not any("BLANK" in r[F["location"]] for r in idx["jobs"])
+    assert not any("BLANK" in r[F["location"]] or "Example Studio" in r[F["location"]] for r in idx["jobs"])
     assert not any(r[F["title"]] == "Old Evergreen Role" for r in idx["jobs"])
     state = json.loads((site / "data" / "state.json").read_text())
     old = next(s for s in state["jobs"].values() if s["title"] == "Old Evergreen Role")

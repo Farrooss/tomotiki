@@ -48,6 +48,8 @@ def label(raw: dict, c: dict, cfg: Config) -> dict:
     locs = []
     for l in raw.get("locations") or []:
         l = nz.clean_location(l)
+        if l and c["name"].lower() in l.lower():
+            continue  # some boards put the company's own name where the city goes
         if l and l.lower() not in (x.lower() for x in locs):
             locs.append(l)
     locs = locs or ([c["hq"]] if c.get("hq") else [])
