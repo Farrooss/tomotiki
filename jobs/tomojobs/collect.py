@@ -4,6 +4,7 @@ committed memory: first-seen dates, stable addresses and recently closed jobs)."
 from __future__ import annotations
 
 import json
+import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -44,7 +45,12 @@ def fetch_company(c: dict) -> tuple[dict, dict, list[dict], str | None]:
 def label(raw: dict, c: dict, cfg: Config) -> dict:
     title = raw["title"]
     text = nz.strip_tags(raw.get("description_html") or "")
-    locs = [l for l in raw.get("locations") or [] if l] or ([c["hq"]] if c.get("hq") else [])
+    locs = []
+    for l in raw.get("locations") or []:
+        l = nz.clean_location(l)
+        if l and l.lower() not in (x.lower() for x in locs):
+            locs.append(l)
+    locs = locs or ([c["hq"]] if c.get("hq") else [])
     countries, regions, city = [], [], None
     for l in locs:
         p = geo.parse_location(l)
@@ -56,6 +62,7 @@ def label(raw: dict, c: dict, cfg: Config) -> dict:
                 regions.append(x)
         city = city or p["city"]
     wp = nz.workplace(raw.get("workplace"), locs, text)
+    cat = nz.category(title, raw.get("department") or "", cfg.categories)
     salary = (nz.norm_salary(raw.get("salary")) or nz.parse_salary_text(raw.get("salary_text") or "")
               or nz.parse_salary_text(text))
     if salary and not raw.get("salary"):
@@ -78,18 +85,70 @@ def label(raw: dict, c: dict, cfg: Config) -> dict:
         "regions": regions,
         "city": city,
         "workplace": wp,
-        "category": nz.category(title, raw.get("department") or "", cfg.categories),
+        "category": cat,
         "seniority": nz.seniority(title, raw.get("experience")),
         "type": nz.job_type(raw.get("employment"), title),
         "department": raw.get("department") or "",
         "posted": posted.isoformat() if posted else None,
         "salary": salary,
         "salary_label": nz.salary_label(salary),
-        "tags": nz.tags(title, text, cfg.tags),
+        "tags": nz.tags(title, text, cfg.tags, cat, raw.get("department") or ""),
         "excerpt": nz.excerpt(text),
         "description_html": nz.sanitize_html(raw.get("description_html") or ""),
         "source": c["ats"],
     }
+
+
+_PAY_LINE = re.compile(r"\b(pay|salary|salaries|compensation|wage|base|bonus|equity|range|benefits?)\b|[$£€¥]", re.I)
+
+
+def _text_sig(j: dict) -> str:
+    """The posting's text without its pay lines, numbers and own city names, so the copies a
+    company posts for each city (each with its own pay and "based in ...") match."""
+    t = nz.strip_tags(j.get("description_html") or "") or j.get("excerpt") or ""
+    t = "\n".join(line for line in t.lower().splitlines() if not _PAY_LINE.search(line))
+    for loc in j.get("locations") or []:
+        for part in re.split(r"[,\-–/()]", loc.lower()):
+            part = part.strip()
+            if len(part) > 2:
+                t = t.replace(part, " ")
+    t = re.sub(r"[\d.,;:!?'\"]+", " ", t)
+    return nz.short_hash(" ".join(t.split())[:4000], n=12)
+
+
+def merge_locations(jobs: list[dict]) -> list[dict]:
+    """One listing for a job that a company posts once per city: same company, same title and
+    the same text. The kept listing gets every location; the others' keys go in also_keys."""
+    groups: dict[tuple, list[dict]] = {}
+    order = []
+    for j in jobs:
+        sig = (j["company_slug"], " ".join(j["title"].lower().split()), _text_sig(j))
+        if sig not in groups:
+            groups[sig] = []
+            order.append(sig)
+        groups[sig].append(j)
+    out = []
+    for sig in order:
+        g = groups[sig]
+        if len(g) == 1:
+            out.append(g[0])
+            continue
+        # Keep the one that names the most places, then one that shows pay (pay stays with the
+        # posting that gave it), then the lowest key, so the choice is stable.
+        g.sort(key=lambda x: (-len(x["locations"]), not x.get("salary"), x["key"]))
+        keep = dict(g[0])
+        for field in ("locations", "countries", "regions"):
+            merged = list(keep[field])
+            for x in g[1:]:
+                merged += [v for v in x[field] if v not in merged]
+            keep[field] = merged
+        dates = [x["posted"] for x in g if x.get("posted")]
+        keep["posted"] = max(dates) if dates else keep.get("posted")
+        locs = keep["locations"]
+        keep["location_label"] = (locs[0] + (f" +{len(locs) - 1}" if len(locs) > 1 else "")) if locs else keep["location_label"]
+        keep["also_keys"] = [x["key"] for x in g[1:]]
+        out.append(keep)
+    return out
 
 
 def run(cfg: Config, only: list[str] | None = None, log=print) -> dict:
@@ -134,7 +193,7 @@ def run(cfg: Config, only: list[str] | None = None, log=print) -> dict:
             continue
         seen.add(sig)
         unique.append(j)
-    jobs = unique
+    jobs = merge_locations(unique)
 
     # Stable addresses and first-seen dates from the committed state.
     st = state.setdefault("jobs", {})
@@ -146,12 +205,22 @@ def run(cfg: Config, only: list[str] | None = None, log=print) -> dict:
             s = st[j["key"]] = {"slug": slug, "first_seen": t0.isoformat()}
         s.update({"last_seen": t0.date().isoformat(), "title": j["title"], "company": j["company"],
                   "company_slug": j["company_slug"], "category": j["category"], "closed": None})
+        s.pop("merged_into", None)
+        s.pop("too_old", None)
         j["slug"] = s["slug"]
         j["first_seen"] = s["first_seen"]
         # A posting dated in the future or long before we first saw it keeps its own date; a
         # missing date becomes the day we first saw it.
         j["posted"] = j["posted"] or s["first_seen"]
         live_keys.add(j["key"])
+        # The same job posted once per city is shown once; its other postings point to it.
+        for k in j.get("also_keys", []):
+            a = st.setdefault(k, {"slug": f"{nz.slugify(j['title'], 50)}-{nz.slugify(j['company'], 24)}-{nz.short_hash(k)}",
+                                  "first_seen": t0.isoformat()})
+            a.update({"last_seen": t0.date().isoformat(), "title": j["title"], "company": j["company"],
+                      "company_slug": j["company_slug"], "category": j["category"], "closed": None,
+                      "merged_into": j["slug"]})
+            live_keys.add(k)
 
     # Close jobs that vanished from a board we read successfully; forget them after two weeks.
     ok_companies = {cid for cid, r in report.items() if not r["error"]}
@@ -168,7 +237,17 @@ def run(cfg: Config, only: list[str] | None = None, log=print) -> dict:
 
     max_age = cfg.site.get("max_age_days", 365)
     cutoff = (t0 - timedelta(days=max_age)).isoformat()
-    jobs = [j for j in jobs if (j["posted"] or "") >= cutoff]
+    kept = []
+    for j in jobs:
+        s = st.get(j["key"], {})
+        if (j["posted"] or "") >= cutoff:
+            s.pop("too_old", None)
+            kept.append(j)
+        else:
+            # Still on the company's board, but posted too long ago for this one. Its page says so
+            # and links to the original, so an old link doesn't land on "not found".
+            s.update({"too_old": (j["posted"] or "")[:10], "url": j["url"]})
+    jobs = kept
 
     runs = state.setdefault("runs", [])
     runs.append({"at": t0.isoformat(), "jobs": len(jobs), "companies_ok": len(ok_companies),

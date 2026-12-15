@@ -82,6 +82,16 @@ it is what the next Claude session starts from.
   update_every_hours, change `ticker/src/index.js` too. GitHub's crons stay as a backup.
 - Deployed by `.github/workflows/ticker.yml` on push to main. Needs repo secret DISPATCH_TOKEN
   (fine-grained token, Actions: Read and write, this repo only); the workflow copies it into the Worker.
+### 2026-12-15 — tomotiki jobs: quick wins (owner request 2026-12-15, "Do 1 to 6 push and merge")
+- Placeholder locations ("BLANK", "N/A") dropped; platform tags only from title/department; skill tags from
+  the description only for hands-on disciplines (normalize.tags, clean_location).
+- Numbered pages `page/2/`... so every job is reachable without the script; home's "more" link points there.
+- Same job posted once per city merged into one listing (collect.merge_locations); old addresses redirect.
+- JobPosting markup left out when a job has no place or remote countries; company logo added to it.
+- `max_age_days` 365 -> 120; old jobs' pages say they left the list and link to the original.
+- Logos from each company's own site (tomojobs/logos.py, cached in .cache/logos); link preview image
+  static/og.png (made with Pillow, 1200x630) and summary_large_image cards.
+
 ### 2026-12-13 — tomotiki jobs (owner request 2026-12-12)
 - New automatic jobs board for the game industry in `jobs/` (own package `tomojobs`, see jobs/README.md),
   workflow `.github/workflows/jobs.yml`, Cloudflare Worker `tomotiki-jobs` at jobs.tomotiki.app.

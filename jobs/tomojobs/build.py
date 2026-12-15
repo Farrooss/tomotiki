@@ -20,7 +20,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import ats, geo, normalize as nz
+from . import ats, geo, logos, normalize as nz
 from .config import Config
 
 # Rough exchange rates, used only to sort "highest pay first" across currencies. Labels always
@@ -69,7 +69,7 @@ def _rfc822(iso: str | None) -> str:
     return format_datetime(nz.parse_date(iso) or datetime.now(timezone.utc))
 
 
-def jsonld(j: dict, base: str, company: dict | None, now: datetime) -> dict:
+def jsonld(j: dict, base: str, company: dict | None, now: datetime) -> dict | None:
     """schema.org JobPosting, the format Google's job search reads."""
     posted = nz.parse_date(j["posted"]) or now
     data = {
@@ -82,7 +82,8 @@ def jsonld(j: dict, base: str, company: dict | None, now: datetime) -> dict:
         "employmentType": {"Full-time": "FULL_TIME", "Part-time": "PART_TIME", "Contract": "CONTRACTOR",
                            "Temporary": "TEMPORARY", "Internship": "INTERN"}[j["type"]],
         "hiringOrganization": {"@type": "Organization", "name": j["company"],
-                               **({"sameAs": company["site"]} if company and company.get("site") else {})},
+                               **({"sameAs": company["site"]} if company and company.get("site") else {}),
+                               **({"logo": f"{base}logos/{j['logo']}"} if j.get("logo") else {})},
         "identifier": {"@type": "PropertyValue", "name": j["company"], "value": j["key"].split(":", 2)[-1]},
         "directApply": False,
         "url": f"{base}jobs/{j['slug']}/",
@@ -102,6 +103,8 @@ def jsonld(j: dict, base: str, company: dict | None, now: datetime) -> dict:
         data["jobLocationType"] = "TELECOMMUTE"
         if j["countries"]:
             data["applicantLocationRequirements"] = [{"@type": "Country", "name": c} for c in j["countries"]]
+    if "jobLocation" not in data and "applicantLocationRequirements" not in data:
+        return None  # Google's job search needs a place or the countries a remote job is open to
     s = j.get("salary")
     if s:
         unit = {"year": "YEAR", "hour": "HOUR", "month": "MONTH", "week": "WEEK", "day": "DAY"}[s["interval"]]
@@ -175,6 +178,15 @@ def run(cfg: Config) -> None:
         shutil.copy(f, site.out / f.name)
         site.asset_v[f.name] = hashlib.md5(f.read_bytes()).hexdigest()[:8]
 
+    # Company logos fetched by `tomojobs logos`; companies without one keep their initials.
+    logo_files = logos.available(cfg)
+    if logo_files:
+        (site.out / "logos").mkdir()
+        for cid, name in logo_files.items():
+            shutil.copy(cfg.cache / "logos" / name, site.out / "logos" / name)
+    for j in jobs:
+        j["logo"] = logo_files.get(j["company_slug"], "")
+
     new_cut = (site.now - timedelta(hours=cfg.site.get("new_hours", 48))).isoformat()
     for j in jobs:
         # New: we first saw it lately and the posting itself is recent (an old job on a board we
@@ -217,6 +229,7 @@ def run(cfg: Config) -> None:
     for cid, js in by_company.items():
         c = companies_cfg.get(cid, {"name": js[0]["company"], "id": cid})
         companies.append({"id": cid, "name": c["name"], "count": len(js), "tags": c.get("tags") or [],
+                          "logo": logo_files.get(cid, ""),
                           "board": ats.BOARD_URL.get(c.get("ats", ""), "").format(slug=c.get("slug", "")),
                           "remote": sum(1 for j in js if j["workplace"] == "remote"),
                           "cats": [k for k, _ in Counter(j["category"] for j in js).most_common(3)]})
@@ -232,10 +245,11 @@ def run(cfg: Config) -> None:
 
     rows = [[j["slug"], j["title"], j["company"], j["company_slug"], j["location_label"], j["countries"], j["regions"],
              j["workplace"], j["category"], j["seniority"], j["type"], j["salary_label"], j["pay_usd"],
-             (j["posted"] or "")[:10], j["tags"], 1 if j["is_new"] else 0, 1 if j.get("featured") else 0] for j in jobs]
+             (j["posted"] or "")[:10], j["tags"], 1 if j["is_new"] else 0, 1 if j.get("featured") else 0,
+             j["logo"]] for j in jobs]
     site.write("index.json", json.dumps({"updated": data.get("updated"), "fields": [
         "slug", "title", "company", "company_id", "location", "countries", "regions", "workplace", "category",
-        "seniority", "type", "salary", "pay_usd", "posted", "tags", "new", "featured"], "jobs": rows},
+        "seniority", "type", "salary", "pay_usd", "posted", "tags", "new", "featured", "logo"], "jobs": rows},
         ensure_ascii=False, separators=(",", ":")))
 
     page_size = int(cfg.site.get("page_size", 50))
@@ -248,11 +262,19 @@ def run(cfg: Config) -> None:
         "companies": sorted(companies, key=lambda c: c["name"].lower()),
     }
     top = featured + [j for j in jobs if not j.get("featured")]
-    site.render("index.html", "index.html", jobs=top[:page_size], facets=facets, n_pay=len(with_pay),
+    pages = max(1, -(-len(top) // page_size))
+    site.render("index.html", "index.html", jobs=top[:page_size], facets=facets, pages=pages, n_pay=len(with_pay),
                 n_new=sum(1 for j in jobs if j["is_new"]), companies_top=companies[:10], is_home=True,
                 jsonld=[{"@context": "https://schema.org", "@type": "WebSite", "name": cfg.site["name"], "url": site.base,
                          "potentialAction": {"@type": "SearchAction", "target": site.base + "?q={q}",
                                              "query-input": "required name=q"}}])
+
+    # Plain numbered pages, so every job can be reached by following links (no script needed).
+    for n in range(2, pages + 1):
+        chunk = top[(n - 1) * page_size:n * page_size]
+        site.render("page.html", f"page/{n}/index.html", sitemap=False, jobs=chunk, n=n, pages=pages,
+                    first=(n - 1) * page_size + 1, last=(n - 1) * page_size + len(chunk),
+                    title=f"All jobs, page {n}", description=f"Game industry jobs, page {n} of {pages}, newest first.")
 
     for j in jobs:
         same_co = [x for x in by_company[j["company_slug"]] if x is not j][:6]
@@ -271,14 +293,25 @@ def run(cfg: Config) -> None:
                     description=(f"{j['title']} at {j['company']}" + (f", {j['location_label']}" if j["location_label"] else "")
                                  + f" ({j['wp_label']}). " + (f"{j['salary_label']}. " if j["salary_label"] else "")
                                  + j["excerpt"][:130]),
-                    jsonld=[jsonld(j, site.base, co, site.now)])
+                    jsonld=[x for x in [jsonld(j, site.base, co, site.now)] if x])
 
     live = {j["slug"] for j in jobs}
     for s in state.get("jobs", {}).values():
-        if s.get("closed") and s.get("slug") and s["slug"] not in live:
+        if not s.get("slug") or s["slug"] in live:
+            continue
+        if s.get("merged_into") in live and not s.get("closed"):
+            # The same job in another city: send the old address to the one listing.
+            target = f"{site.base}jobs/{s['merged_into']}/"
+            site.write(f"jobs/{s['slug']}/index.html",
+                       f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{xml_escape(s.get("title") or "")}</title>'
+                       f'<meta name="robots" content="noindex"><link rel="canonical" href="{target}">'
+                       f'<meta http-equiv="refresh" content="0; url={target}"></head>'
+                       f'<body><p><a href="{target}">This job has moved here.</a></p></body></html>\n')
+        elif s.get("closed") or s.get("too_old"):
             site.render("closed.html", f"jobs/{s['slug']}/index.html", sitemap=False, s=s,
                         similar=by_cat.get(s.get("category"), [])[:8],
-                        title=f"Closed: {s.get('title')} at {s.get('company')}", noindex=True)
+                        title=(f"Closed: {s.get('title')} at {s.get('company')}" if s.get("closed")
+                               else f"{s.get('title')} at {s.get('company')}"), noindex=True)
 
     site.render("companies.html", "companies/index.html", companies=companies, title="Companies hiring in games",
                 description=f"{len(companies)} game studios and game-tech companies with open jobs.")

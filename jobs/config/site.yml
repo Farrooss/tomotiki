@@ -10,8 +10,9 @@ description: >-
 subject: video game jobs
 base_url: https://jobs.tomotiki.app/
 update_every_hours: 3
-# Jobs whose posting date is older than this are left out (some boards keep evergreen roles).
-max_age_days: 365
+# Jobs whose posting date is older than this are left out (some boards keep evergreen roles
+# open for months, and a board full of old dates looks abandoned).
+max_age_days: 120
 # How many jobs the home page shows before "Show more" (all of them stay searchable).
 page_size: 50
 # "New" badge for jobs first seen within this many hours.

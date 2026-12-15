@@ -301,13 +301,41 @@ def salary_label(s: dict | None) -> str:
 
 # ---------- tags (skills and engines, by keyword) ----------
 
-def tags(title: str, text: str, vocab: dict[str, str]) -> list[str]:
-    blob = f"{title}\n{text}"
+# Platform tags describe what the team ships, and company boilerplate ("we make games for PC,
+# console and mobile") names every platform, so these come only from the title or department.
+PLATFORM_TAGS = {"PlayStation", "Xbox", "Nintendo Switch", "Mobile", "VR/XR", "Multiplayer", "Live service"}
+# Skill tags are read from the description only for hands-on disciplines. For a recruiter, a
+# marketer or a manager the description's "Python" is the team's stack, not the job's skill.
+SKILL_CATEGORIES = {"Engineering", "Art & Animation", "Design", "Audio", "QA & Testing", "Data & Analytics"}
+
+
+def tags(title: str, text: str, vocab: dict[str, str], category: str | None = None, department: str = "") -> list[str]:
+    head = f"{title}\n{department}"
+    body = text if category is None or category in SKILL_CATEGORIES else ""
     found = []
     for name, pattern in vocab.items():
-        if re.search(pattern, blob, re.I):
+        if re.search(pattern, head, re.I) or (name not in PLATFORM_TAGS and body and re.search(pattern, body, re.I)):
             found.append(name)
     return found[:8]
+
+
+# ---------- locations ----------
+
+# Parts of a location that some boards fill with placeholders ("BLANK,BLANK,Multiple Locations").
+_PLACEHOLDER = re.compile(r"^(blank|n/?a|tbd|tba|null|none|undefined|unknown|not specified|-+|\?+|\.+)$", re.I)
+
+
+def clean_location(s: str) -> str:
+    """Drop placeholder parts and repeats from a location string; "" when nothing real is left."""
+    parts = []
+    for part in re.split(r"\s*,\s*", (s or "").strip()):
+        part = part.strip(" ;|/")
+        if not part or _PLACEHOLDER.match(part):
+            continue
+        if parts and parts[-1].lower() == part.lower():
+            continue
+        parts.append(part)
+    return ", ".join(parts)
 
 
 def workplace(raw_wp: str | None, locations: list[str], text: str) -> str:

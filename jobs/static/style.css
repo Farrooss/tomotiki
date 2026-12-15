@@ -84,6 +84,7 @@ code{font:13px var(--mono);background:var(--tint2);padding:1px 5px;border-radius
 .job:hover{border-color:color-mix(in srgb,var(--hot) 45%,var(--rule))}
 .job.featured{border-color:var(--warm);background:color-mix(in srgb,var(--warm) 6%,var(--ink2))}
 .badge{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font:700 15px var(--brand);color:#0d0e11;background:hsl(var(--h) 70% 72%);flex:none}
+.badge.logo{background:#fff;object-fit:contain;padding:4px;border:1px solid var(--rule)}
 .job-title{font:600 16.5px/1.3 var(--sans);color:var(--strong)}
 .job-title a:hover{text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:3px}
 .job-meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;color:var(--soft);margin-top:3px}
@@ -110,6 +111,8 @@ a.tag:hover{border-color:var(--soft)}
 .jobs.compact .job-title{font-size:14.5px}
 .empty{padding:30px;text-align:center;color:var(--soft);border:1px dashed var(--rule);border-radius:var(--r)}
 .more{margin:18px 0 8px;text-align:center}
+.pager{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin:22px 0 8px}
+.pager .btn{padding:8px 14px;font-size:14px}
 .note{color:var(--soft);margin:14px 0}
 
 /* companies home strip */

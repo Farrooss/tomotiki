@@ -5,7 +5,7 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}">Jobs</a> › <a href="{{ root }}categories/{{ cat_slugs[j.category] }}/">{{ j.category }}</a> › <a href="{{ root }}companies/{{ j.company_slug }}/">{{ j.company }}</a></nav>
   <article class="jd" data-slug="{{ j.slug }}">
     <header class="jd-head">
-      {{ badge(j.company) }}
+      {{ badge(j.company, j.logo, root) }}
       <div>
         <h1>{{ j.title }}</h1>
         <p class="jd-co"><a href="{{ root }}companies/{{ j.company_slug }}/">{{ j.company }}</a>{% if n_company > 1 %} · <a href="{{ root }}companies/{{ j.company_slug }}/">{{ n_company }} open jobs</a>{% endif %}</p>

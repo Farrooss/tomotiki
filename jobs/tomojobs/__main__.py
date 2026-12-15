@@ -1,4 +1,4 @@
-"""tomojobs command line: check | discover | collect | build | run | due"""
+"""tomojobs command line: check | discover | collect | logos | build | run | due"""
 from __future__ import annotations
 
 import argparse
@@ -18,6 +18,7 @@ def main(argv=None) -> int:
     d.add_argument("names", nargs="*", help="only these candidate names (re-checks them)")
     c = sub.add_parser("collect", help="read every company's job board")
     c.add_argument("companies", nargs="*", help="only these company ids")
+    sub.add_parser("logos", help="fetch company logos from their own websites (cached 30 days)")
     sub.add_parser("build", help="build the static site into site/ from the last collect")
     r = sub.add_parser("run", help="collect, then build")
     r.add_argument("companies", nargs="*")
@@ -39,6 +40,15 @@ def main(argv=None) -> int:
         from . import collect
         collect.run(cfg, only=a.companies or None)
         if a.cmd == "collect":
+            return 0
+    if a.cmd in ("logos", "run"):
+        from . import logos
+        try:
+            jobs = json.loads((cfg.cache / "jobs.json").read_text())["jobs"]
+            logos.run(cfg, jobs)
+        except Exception as e:  # logos are a nice-to-have: never stop the build for them
+            print(f"logos: skipped ({type(e).__name__}: {e})")
+        if a.cmd == "logos":
             return 0
     if a.cmd in ("build", "run"):
         from . import build

@@ -34,7 +34,7 @@
     <ol class="jobs" id="jobs">
       {% for j in jobs %}{{ row(j, root) }}{% endfor %}
     </ol>
-    <p class="more"><a href="categories/" id="more" class="btn">Browse all {{ total | thousands }} jobs by discipline</a></p>
+    <p class="more">{% if pages > 1 %}<a href="page/2/" id="more" class="btn">Older jobs: page 2 of {{ pages }}</a>{% else %}<a href="categories/" id="more" class="btn">Browse jobs by discipline</a>{% endif %}</p>
     <noscript><p class="note">The filters need JavaScript. Without it, browse by <a href="categories/">discipline</a>, <a href="locations/">location</a>, <a href="companies/">company</a> or <a href="remote/">remote</a>.</p></noscript>
   </section>
 </div>

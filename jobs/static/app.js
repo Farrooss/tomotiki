@@ -150,7 +150,8 @@
       (r[F.type] !== "Full-time" ? '<span class="tag">' + esc(r[F.type]) + "</span>" : "") +
       r[F.tags].slice(0, 4).map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("");
     return '<li class="job' + (r[F.featured] ? " featured" : "") + '" data-slug="' + esc(r[F.slug]) + '">' +
-      '<span class="badge" style="--h:' + hue(r[F.company]) + '" aria-hidden="true">' + esc(initials(r[F.company])) + "</span>" +
+      (r[F.logo] ? '<img class="badge logo" src="' + root + "logos/" + esc(r[F.logo]) + '" alt="" width="44" height="44" loading="lazy" decoding="async">'
+        : '<span class="badge" style="--h:' + hue(r[F.company]) + '" aria-hidden="true">' + esc(initials(r[F.company])) + "</span>") +
       '<div class="job-main"><h3 class="job-title"><a href="jobs/' + esc(r[F.slug]) + '/">' + esc(r[F.title]) + "</a>" +
       (r[F.featured] ? ' <span class="pill feat">Featured</span>' : r[F["new"]] ? ' <span class="pill new">New</span>' : "") + "</h3>" +
       '<p class="job-meta"><a class="co" href="companies/' + esc(r[F.company_id]) + '/">' + esc(r[F.company]) + "</a>" +
