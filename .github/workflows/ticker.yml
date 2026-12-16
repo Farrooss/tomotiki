@@ -1,7 +1,7 @@
 name: ticker
 
-# Deploys the tomotiki ticker (ticker/), a Cloudflare Worker whose Cron Trigger starts update,
-# sections and jobs on time through workflow_dispatch, because GitHub's own scheduled runs fire
+# Deploys the tomotiki ticker (ticker/), a Cloudflare Worker whose Cron Trigger starts update
+# and sections on time through workflow_dispatch, because GitHub's own scheduled runs fire
 # only a few times a day. See ticker/wrangler.jsonc.
 #
 # Needs the Cloudflare secrets the sections already use, plus DISPATCH_TOKEN: a fine-grained

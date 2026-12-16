@@ -1,8 +1,0 @@
-{% extends "base.html" %}
-{% block content %}
-<div class="wrap">
-  <h1>Game jobs by discipline</h1>
-  <p class="lede">Every job is sorted into one discipline by plain rules on its title and team. Each has its own page and RSS feed.</p>
-  <ul class="cat-grid">{% for c in categories %}<li><a href="{{ c.slug }}/"><b>{{ c.name }}</b><span>{{ c.count | thousands }} jobs</span></a><a class="rss" href="{{ c.slug }}/feed.xml" aria-label="{{ c.name }} RSS">RSS</a></li>{% endfor %}</ul>
-</div>
-{% endblock %}

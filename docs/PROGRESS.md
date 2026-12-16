@@ -76,6 +76,13 @@ it is what the next Claude session starts from.
 
 ## Log
 
+### 2026-12-16 — tomotiki jobs moved to its own repository (owner request 2026-12-16)
+- The jobs board now lives in Farrooss/tomotiki-jobs with its own workflow and ticker. Removed `jobs/`
+  and `.github/workflows/jobs.yml` here, and jobs.yml from this ticker. The sister-site links to
+  jobs.tomotiki.app stay. The jobs entries below are history; new jobs notes go in that repo.
+- It never used the tomopress engine, and tomopress-template had no jobs-only code, so nothing
+  there was reverted.
+
 ### 2026-12-15 Outside ticker for scheduled runs (branch claude/outside-ticker)
 - GitHub kept firing the repo's hourly crons only every 6-12 hours, for all workflows together, so
   tech, manutd, handhelds and startrek went stale (every run that did fire succeeded).

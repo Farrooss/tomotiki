@@ -3,7 +3,7 @@
 // `due` check), so the hours here must match update_every_hours in the configs:
 //   update.yml   (tech)                       config/site.yml               2 h
 //   sections.yml (manutd, handhelds, startrek) sections/*/config/site.yml   2 h
-//   jobs.yml     (jobs)                       jobs/config/site.yml          3 h
+// tomotiki jobs has its own repository (Farrooss/tomotiki-jobs) and its own ticker.
 // GitHub's own crons stay in the workflows as a backup; their `due` check skips them when a
 // dispatched run has just updated.
 
@@ -11,7 +11,6 @@ const REPO = "Farrooss/tomotiki";
 const WORKFLOWS = [
   { file: "update.yml", everyHours: 2 },
   { file: "sections.yml", everyHours: 2 },
-  { file: "jobs.yml", everyHours: 3 },
 ];
 
 export function dueWorkflows(date) {
