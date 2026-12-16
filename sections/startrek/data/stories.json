@@ -45,7 +45,7 @@
   "topics": [
    "cast"
   ],
-  "score": 13.643605,
+  "score": 12.137838,
   "first_seen": "2026-12-14T21:00:00Z",
   "last_updated": "2026-12-15T14:07:09Z",
   "pulse": [
@@ -88,7 +88,7 @@
   ],
   "outlet_count": 6,
   "topics": [],
-  "score": 5.421702,
+  "score": 4.816871,
   "first_seen": "2026-12-14T23:00:00Z",
   "last_updated": "2026-12-15T00:48:12Z",
   "pulse": [
@@ -126,7 +126,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 4.189246,
+  "score": 3.726903,
   "first_seen": "2026-12-14T23:29:08Z",
   "last_updated": "2026-12-15T13:30:44Z",
   "pulse": [
@@ -160,7 +160,7 @@
   "topics": [
    "classic"
   ],
-  "score": 1.83086,
+  "score": 1.628799,
   "first_seen": "2026-12-15T20:52:31Z",
   "last_updated": "2026-12-15T20:52:31Z",
   "pulse": [
@@ -197,7 +197,7 @@
    "series",
    "classic"
   ],
-  "score": 1.731857,
+  "score": 1.540722,
   "first_seen": "2026-12-14T01:01:16Z",
   "last_updated": "2026-12-15T13:33:19Z",
   "pulse": [
@@ -234,7 +234,7 @@
   "topics": [
    "series"
   ],
-  "score": 1.590965,
+  "score": 1.415379,
   "first_seen": "2026-12-14T22:09:43Z",
   "last_updated": "2026-12-15T04:41:14Z",
   "pulse": [
@@ -266,44 +266,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.526674,
+  "score": 1.358184,
   "first_seen": "2026-12-15T02:00:07Z",
   "last_updated": "2026-12-15T02:00:07Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6baaa9a8f74c9d9b067c0e77ec1d33ef381e93f4",
-  "article_ids": [
-   "6baaa9a8f74c9d9b067c0e77ec1d33ef381e93f4"
-  ],
-  "lead_article_id": "6baaa9a8f74c9d9b067c0e77ec1d33ef381e93f4",
-  "url": "https://trekmovie.com/2026/12/14/paul-giamatti-jonathan-frakes-and-brent-spiner-talk-star-trek-starfleet-academy-and-tng-history",
-  "source_name": "TrekMovie",
-  "first_reported_by": "TrekMovie",
-  "original_headline": "Paul Giamatti, Jonathan Frakes, And Brent Spiner Talk ‘Star Trek: Starfleet Academy’ And TNG History",
-  "headline": "Paul Giamatti, Jonathan Frakes, And Brent Spiner Talk ‘Star Trek: Starfleet Academy’ And TNG History",
-  "rewritten": false,
-  "description": "The 'Dropping Names' podcasters also mentioned they play to take their show on the road.",
-  "outlets": [
-   "TrekMovie"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "series",
-   "classic"
-  ],
-  "score": 1.376998,
-  "first_seen": "2026-12-14T15:17:01Z",
-  "last_updated": "2026-12-14T15:17:01Z",
   "pulse": [
    0,
    0,
@@ -337,7 +302,7 @@
   "topics": [
    "series"
   ],
-  "score": 1.282652,
+  "score": 1.141093,
   "first_seen": "2026-12-12T01:00:12Z",
   "last_updated": "2026-12-15T12:00:18Z",
   "pulse": [
@@ -371,9 +336,368 @@
   "topics": [
    "cast"
   ],
-  "score": 1.159304,
+  "score": 1.031358,
   "first_seen": "2026-12-15T19:00:00Z",
   "last_updated": "2026-12-15T19:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6baaa9a8f74c9d9b067c0e77ec1d33ef381e93f4",
+  "article_ids": [
+   "6baaa9a8f74c9d9b067c0e77ec1d33ef381e93f4"
+  ],
+  "lead_article_id": "6baaa9a8f74c9d9b067c0e77ec1d33ef381e93f4",
+  "url": "https://trekmovie.com/2026/12/14/paul-giamatti-jonathan-frakes-and-brent-spiner-talk-star-trek-starfleet-academy-and-tng-history",
+  "source_name": "TrekMovie",
+  "first_reported_by": "TrekMovie",
+  "original_headline": "Paul Giamatti, Jonathan Frakes, And Brent Spiner Talk ‘Star Trek: Starfleet Academy’ And TNG History",
+  "headline": "Paul Giamatti, Jonathan Frakes, And Brent Spiner Talk ‘Star Trek: Starfleet Academy’ And TNG History",
+  "rewritten": false,
+  "description": "The 'Dropping Names' podcasters also mentioned they play to take their show on the road.",
+  "outlets": [
+   "TrekMovie"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "series",
+   "classic"
+  ],
+  "score": 1.018496,
+  "first_seen": "2026-12-14T15:17:01Z",
+  "last_updated": "2026-12-14T15:17:01Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c95cf898ff40750099f0032acdb64937bd51d69e",
+  "article_ids": [
+   "c95cf898ff40750099f0032acdb64937bd51d69e"
+  ],
+  "lead_article_id": "c95cf898ff40750099f0032acdb64937bd51d69e",
+  "url": "https://movieweb.com/captain-kirk-no-win-scenario-quote",
+  "source_name": "MovieWeb",
+  "first_reported_by": "MovieWeb",
+  "original_headline": "44 Years Later, Captain Kirk's Best Star Trek Line Is Still Sci-Fi's Greatest Quote on Leadership",
+  "headline": "44 Years Later, Captain Kirk's Best Star Trek Line Is Still Sci-Fi's Greatest Quote on Leadership",
+  "rewritten": false,
+  "description": "Captain Kirk passed a major test without compromising his beliefs and delivered one of his best quotes.",
+  "outlets": [
+   "MovieWeb"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.982332,
+  "first_seen": "2026-12-16T11:01:17Z",
+  "last_updated": "2026-12-16T11:01:17Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bb6fb0104c7d4f77a31e29a4b3b1344ad4867f2f",
+  "article_ids": [
+   "bb6fb0104c7d4f77a31e29a4b3b1344ad4867f2f"
+  ],
+  "lead_article_id": "bb6fb0104c7d4f77a31e29a4b3b1344ad4867f2f",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uaGltb001anhtVDl2UUdtMTlGYUVxZmc1Q0V5eE9HWUNVdDhBWTNiTjB1UDNZY29aZE9KTlhGRmZHU2dUbE1WODg4NTJsdXRTZmJDQ3RObHYtTVN4TFlvSUtmS205a2VjamMzVGh3",
+  "source_name": "Screen Rant",
+  "first_reported_by": "Screen Rant",
+  "original_headline": "Star Trek: We Are The Borg Is Selling Out At A Staggering Rate For MTG",
+  "headline": "Star Trek: We Are The Borg Is Selling Out At A Staggering Rate For MTG",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Screen Rant"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.940533,
+  "first_seen": "2026-12-16T06:30:17Z",
+  "last_updated": "2026-12-16T06:30:17Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1f4ed1f4adc9ea0cd77f494e5c11ea3f81753f5c",
+  "article_ids": [
+   "1f4ed1f4adc9ea0cd77f494e5c11ea3f81753f5c"
+  ],
+  "lead_article_id": "1f4ed1f4adc9ea0cd77f494e5c11ea3f81753f5c",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGNiQTdJMDF6bVdkczFwYy1jbVZIYkVqVUQ3dGhmX2ZfOXVFeVhBR1R4REctODROUThFcGNmY3VUN1lHWkk2UXVjek5QOXhVZzlNVDNiN0NDdU9Qc2VkaC1RRjFnYXJYTzJGLWl6YjczdVl3NWRZaWdWLTE3aHVZS0tqVG9PMFcyVmhkVGFpQi13MkxSVkt6RHpaWQ",
+  "source_name": "Screen Rant",
+  "first_reported_by": "Screen Rant",
+  "original_headline": "All 110 Episodes Of Star Trek Creator’s Space Sci-Fi Epic Are A Masterclass In Worldbuilding",
+  "headline": "All 110 Episodes Of Star Trek Creator’s Space Sci-Fi Epic Are A Masterclass In Worldbuilding",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Screen Rant"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.883584,
+  "first_seen": "2026-12-16T00:01:00Z",
+  "last_updated": "2026-12-16T00:01:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c2faa3d76e4a2bce578c12d178d8f711075e3186",
+  "article_ids": [
+   "c2faa3d76e4a2bce578c12d178d8f711075e3186"
+  ],
+  "lead_article_id": "c2faa3d76e4a2bce578c12d178d8f711075e3186",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjNEZVVydGs1ZFkwdmtVbU13bFpDNHBmSXBUV3NKcTZ5ZVUyT0hyMTV4c1g3bmNpajlRTzBwOU9xX09NdGZGdDY0cmFxaUs1eElxN0dTQ2dPamx0b0p1TGVfTml1VmIyZkxGRlJFZ3hPc1ZqUTE4WHFMVEpXYnItUnNkWkZOYlJmalBQaE5Vd0FrMm0wUjVR",
+  "source_name": "/Film",
+  "first_reported_by": "/Film",
+  "original_headline": "Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close",
+  "headline": "Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "/Film"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "cast"
+  ],
+  "score": 0.87355,
+  "first_seen": "2026-12-15T01:45:00Z",
+  "last_updated": "2026-12-15T01:45:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ba731be7a060423cb26af72de015fa8120c5079a",
+  "article_ids": [
+   "ba731be7a060423cb26af72de015fa8120c5079a"
+  ],
+  "lead_article_id": "ba731be7a060423cb26af72de015fa8120c5079a",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWRZMUxCakJIVTg1NjN4ZkJLbnd3eGhrczNQOFBNUGM2VmpRb01HeWUtaFhJSHNFd0NxM29idkVKRml1ZXlQbkE5WUtob0xVOW42S3pWLTFMVTFNeW9UQXBEOGZiakN1MXZQOTYtVUhmdVJhanJkekNMcVZVajh6Y3BIVVNSS09SWnVNYVpB",
+  "source_name": "Inverse",
+  "first_reported_by": "Inverse",
+  "original_headline": "60 Years Ago, Star Trek Created Crucial Canon With A Perfect Episode",
+  "headline": "60 Years Ago, Star Trek Created Crucial Canon With A Perfect Episode",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Inverse"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "series"
+  ],
+  "score": 0.862489,
+  "first_seen": "2026-12-15T21:30:24Z",
+  "last_updated": "2026-12-15T21:30:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "72ee8cd680c6322165e69f764591fa53dcf1a506",
+  "article_ids": [
+   "72ee8cd680c6322165e69f764591fa53dcf1a506"
+  ],
+  "lead_article_id": "72ee8cd680c6322165e69f764591fa53dcf1a506",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlNsY0VIQjRwaDN4ZGVIWkFCcGFEQ2ZZbnIwVDZvQjF4VWZlWmxiejRKdC1qSTNfNjJlR2Jhcy1ZMTM3MWo5N1BEQjRwXzNKWUY1LVlaTmJrUkFmQnhIdzd4cUU2WHVZT0g3NHhnOEhnYlEwbWZzUl9LeW5qS2ZzUDVkNA",
+  "source_name": "CBR",
+  "first_reported_by": "CBR",
+  "original_headline": "23 Years Later, Star Trek’s Most Misunderstood Season Is Still Trek at Its 100% Best",
+  "headline": "23 Years Later, Star Trek’s Most Misunderstood Season Is Still Trek at Its 100% Best",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "CBR"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.817981,
+  "first_seen": "2026-12-15T16:00:11Z",
+  "last_updated": "2026-12-15T16:00:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fe4fddf0e748212c66a43418c7a8770ad1a8ae47",
+  "article_ids": [
+   "fe4fddf0e748212c66a43418c7a8770ad1a8ae47"
+  ],
+  "lead_article_id": "fe4fddf0e748212c66a43418c7a8770ad1a8ae47",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUdxcHdUVGpfNjNhUlVyMHJfc2w0QlptQ0VoOGJXMWYxXzFXSDRnRkFmVEN3VWRLSkhjcERRUXdNb3ctektLRlJOQmFoSXllSE5oVUNMTk1aQ01WOGJ1YXZHY0xVQ2pDVnQxTTdocWZ2Q1lzLXB5MDlXc29xaDMxdGE0cU1mcUFSb2hPampjcEh1cW8",
+  "source_name": "Inverse",
+  "first_reported_by": "Inverse",
+  "original_headline": "10 Years Later, Star Trek’s Next Massive Reboot Will Mark A First For The Franchise",
+  "headline": "10 Years Later, Star Trek’s Next Massive Reboot Will Mark A First For The Franchise",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Inverse"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.814977,
+  "first_seen": "2026-12-15T15:37:15Z",
+  "last_updated": "2026-12-15T15:37:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dd17a373ac1e37d63e17481babe81e61f1102b3b",
+  "article_ids": [
+   "dd17a373ac1e37d63e17481babe81e61f1102b3b"
+  ],
+  "lead_article_id": "dd17a373ac1e37d63e17481babe81e61f1102b3b",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDZTQkQzeF83V2luMFJXd0k5LXhpOTFmV1ZMamFWVlZhaVFheXVGVWZZRWFzNGhwSHc5ejVtbGdoM0NYMG9BRWQxSGZuZ3lOVjQyNGhXcEN0OTY3MU9BVVZ6NDNQeWhDR3FjM25hU3picDVvbl9Ucl92dnozaERJWGdObTVweVdFNVJRVA",
+  "source_name": "Screen Rant",
+  "first_reported_by": "Screen Rant",
+  "original_headline": "Paramount's Star Trek Reboot Breaks 5 Franchise Rules To Save The Series",
+  "headline": "Paramount's Star Trek Reboot Breaks 5 Franchise Rules To Save The Series",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Screen Rant"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.792852,
+  "first_seen": "2026-12-15T12:45:43Z",
+  "last_updated": "2026-12-15T12:45:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d34a68a4959f7ae924584360892257841282fc06",
+  "article_ids": [
+   "d34a68a4959f7ae924584360892257841282fc06"
+  ],
+  "lead_article_id": "d34a68a4959f7ae924584360892257841282fc06",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejY2ajhwLWFvT3ctZ0IydXJ2Tk5yZmdfNXRTWEZPdExQVUlJWUtTSWlBS2hBWkFsa25nbndqS24yeGIyU0k3cjc0aGdhTDQ2Nm9LM0d5b1VkeFgwNFU2NjdYY1p6dzhFdEhaN24zLXNvTjJqLU5xc2ZjVEdYUWVqLWsxSjdFaS14anNrRlVEMkFEZlJnRXRwdWpR",
+  "source_name": "Bleeding Cool",
+  "first_reported_by": "Bleeding Cool",
+  "original_headline": "The Walking Dead, YFN Spider-Man & Star Trek/HBO: BCTV Daily Dispatch",
+  "headline": "The Walking Dead, YFN Spider-Man & Star Trek/HBO: BCTV Daily Dispatch",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Bleeding Cool"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.791763,
+  "first_seen": "2026-12-15T12:37:09Z",
+  "last_updated": "2026-12-15T12:37:09Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fe9948efc236baecaf0a91e4cc5319d3361acbb6",
+  "article_ids": [
+   "fe9948efc236baecaf0a91e4cc5319d3361acbb6"
+  ],
+  "lead_article_id": "fe9948efc236baecaf0a91e4cc5319d3361acbb6",
+  "url": "https://www.giantfreakinrobot.com/ent/scifi/orville-star-trek-tribute.html",
+  "source_name": "Giant Freakin Robot",
+  "first_reported_by": "Giant Freakin Robot",
+  "original_headline": "The Orville Was Created On A Star Trek Lie",
+  "headline": "The Orville Was Created On A Star Trek Lie",
+  "rewritten": false,
+  "description": "Seth MacFarlane may still be most well known for his animated shows, Family Guy and American Dad, but in 2017, he launched his …",
+  "outlets": [
+   "Giant Freakin Robot"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.782334,
+  "first_seen": "2026-12-15T21:10:16Z",
+  "last_updated": "2026-12-15T21:10:16Z",
   "pulse": [
    0,
    0,
@@ -409,301 +733,9 @@
    "cast",
    "classic"
   ],
-  "score": 1.07421,
+  "score": 0.756355,
   "first_seen": "2026-12-13T18:01:12Z",
   "last_updated": "2026-12-14T04:59:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1f4ed1f4adc9ea0cd77f494e5c11ea3f81753f5c",
-  "article_ids": [
-   "1f4ed1f4adc9ea0cd77f494e5c11ea3f81753f5c"
-  ],
-  "lead_article_id": "1f4ed1f4adc9ea0cd77f494e5c11ea3f81753f5c",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGNiQTdJMDF6bVdkczFwYy1jbVZIYkVqVUQ3dGhmX2ZfOXVFeVhBR1R4REctODROUThFcGNmY3VUN1lHWkk2UXVjek5QOXhVZzlNVDNiN0NDdU9Qc2VkaC1RRjFnYXJYTzJGLWl6YjczdVl3NWRZaWdWLTE3aHVZS0tqVG9PMFcyVmhkVGFpQi13MkxSVkt6RHpaWQ",
-  "source_name": "Screen Rant",
-  "first_reported_by": "Screen Rant",
-  "original_headline": "All 110 Episodes Of Star Trek Creator’s Space Sci-Fi Epic Are A Masterclass In Worldbuilding",
-  "headline": "All 110 Episodes Of Star Trek Creator’s Space Sci-Fi Epic Are A Masterclass In Worldbuilding",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Screen Rant"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.993198,
-  "first_seen": "2026-12-16T00:01:00Z",
-  "last_updated": "2026-12-16T00:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "c2faa3d76e4a2bce578c12d178d8f711075e3186",
-  "article_ids": [
-   "c2faa3d76e4a2bce578c12d178d8f711075e3186"
-  ],
-  "lead_article_id": "c2faa3d76e4a2bce578c12d178d8f711075e3186",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjNEZVVydGs1ZFkwdmtVbU13bFpDNHBmSXBUV3NKcTZ5ZVUyT0hyMTV4c1g3bmNpajlRTzBwOU9xX09NdGZGdDY0cmFxaUs1eElxN0dTQ2dPamx0b0p1TGVfTml1VmIyZkxGRlJFZ3hPc1ZqUTE4WHFMVEpXYnItUnNkWkZOYlJmalBQaE5Vd0FrMm0wUjVR",
-  "source_name": "/Film",
-  "first_reported_by": "/Film",
-  "original_headline": "Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close",
-  "headline": "Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "/Film"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "cast"
-  ],
-  "score": 0.981919,
-  "first_seen": "2026-12-15T01:45:00Z",
-  "last_updated": "2026-12-15T01:45:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ba731be7a060423cb26af72de015fa8120c5079a",
-  "article_ids": [
-   "ba731be7a060423cb26af72de015fa8120c5079a"
-  ],
-  "lead_article_id": "ba731be7a060423cb26af72de015fa8120c5079a",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWRZMUxCakJIVTg1NjN4ZkJLbnd3eGhrczNQOFBNUGM2VmpRb01HeWUtaFhJSHNFd0NxM29idkVKRml1ZXlQbkE5WUtob0xVOW42S3pWLTFMVTFNeW9UQXBEOGZiakN1MXZQOTYtVUhmdVJhanJkekNMcVZVajh6Y3BIVVNSS09SWnVNYVpB",
-  "source_name": "Inverse",
-  "first_reported_by": "Inverse",
-  "original_headline": "60 Years Ago, Star Trek Created Crucial Canon With A Perfect Episode",
-  "headline": "60 Years Ago, Star Trek Created Crucial Canon With A Perfect Episode",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Inverse"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "series"
-  ],
-  "score": 0.969486,
-  "first_seen": "2026-12-15T21:30:24Z",
-  "last_updated": "2026-12-15T21:30:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "72ee8cd680c6322165e69f764591fa53dcf1a506",
-  "article_ids": [
-   "72ee8cd680c6322165e69f764591fa53dcf1a506"
-  ],
-  "lead_article_id": "72ee8cd680c6322165e69f764591fa53dcf1a506",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlNsY0VIQjRwaDN4ZGVIWkFCcGFEQ2ZZbnIwVDZvQjF4VWZlWmxiejRKdC1qSTNfNjJlR2Jhcy1ZMTM3MWo5N1BEQjRwXzNKWUY1LVlaTmJrUkFmQnhIdzd4cUU2WHVZT0g3NHhnOEhnYlEwbWZzUl9LeW5qS2ZzUDVkNA",
-  "source_name": "CBR",
-  "first_reported_by": "CBR",
-  "original_headline": "23 Years Later, Star Trek’s Most Misunderstood Season Is Still Trek at Its 100% Best",
-  "headline": "23 Years Later, Star Trek’s Most Misunderstood Season Is Still Trek at Its 100% Best",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CBR"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.919456,
-  "first_seen": "2026-12-15T16:00:11Z",
-  "last_updated": "2026-12-15T16:00:11Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fe4fddf0e748212c66a43418c7a8770ad1a8ae47",
-  "article_ids": [
-   "fe4fddf0e748212c66a43418c7a8770ad1a8ae47"
-  ],
-  "lead_article_id": "fe4fddf0e748212c66a43418c7a8770ad1a8ae47",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUdxcHdUVGpfNjNhUlVyMHJfc2w0QlptQ0VoOGJXMWYxXzFXSDRnRkFmVEN3VWRLSkhjcERRUXdNb3ctektLRlJOQmFoSXllSE5oVUNMTk1aQ01WOGJ1YXZHY0xVQ2pDVnQxTTdocWZ2Q1lzLXB5MDlXc29xaDMxdGE0cU1mcUFSb2hPampjcEh1cW8",
-  "source_name": "Inverse",
-  "first_reported_by": "Inverse",
-  "original_headline": "10 Years Later, Star Trek’s Next Massive Reboot Will Mark A First For The Franchise",
-  "headline": "10 Years Later, Star Trek’s Next Massive Reboot Will Mark A First For The Franchise",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Inverse"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.916079,
-  "first_seen": "2026-12-15T15:37:15Z",
-  "last_updated": "2026-12-15T15:37:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0f2e67ca923092b53e620f2db606cd7632220f65",
-  "article_ids": [
-   "0f2e67ca923092b53e620f2db606cd7632220f65"
-  ],
-  "lead_article_id": "0f2e67ca923092b53e620f2db606cd7632220f65",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkkwWnhuLXhVRXdWZV9RTmYtQktDTG5ubHBSdHBZQTE2dDh3enllUG1nangtclpvUXUxTThxR3AyMFhQcEVyQ2lERmdnd0czQnhmNmJJNklvM183X29sWERWNlpPdjk1NnRVMVY3d2M0TjhzVEo2UTI5WUl1N003aC04Ulk",
-  "source_name": "TVLine",
-  "first_reported_by": "TVLine",
-  "original_headline": "5 Best Star Trek Mirror Universe Episodes, Ranked",
-  "headline": "5 Best Star Trek Mirror Universe Episodes, Ranked",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "TVLine"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.913081,
-  "first_seen": "2026-12-14T18:12:00Z",
-  "last_updated": "2026-12-14T18:12:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dd17a373ac1e37d63e17481babe81e61f1102b3b",
-  "article_ids": [
-   "dd17a373ac1e37d63e17481babe81e61f1102b3b"
-  ],
-  "lead_article_id": "dd17a373ac1e37d63e17481babe81e61f1102b3b",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDZTQkQzeF83V2luMFJXd0k5LXhpOTFmV1ZMamFWVlZhaVFheXVGVWZZRWFzNGhwSHc5ejVtbGdoM0NYMG9BRWQxSGZuZ3lOVjQyNGhXcEN0OTY3MU9BVVZ6NDNQeWhDR3FjM25hU3picDVvbl9Ucl92dnozaERJWGdObTVweVdFNVJRVA",
-  "source_name": "Screen Rant",
-  "first_reported_by": "Screen Rant",
-  "original_headline": "Paramount's Star Trek Reboot Breaks 5 Franchise Rules To Save The Series",
-  "headline": "Paramount's Star Trek Reboot Breaks 5 Franchise Rules To Save The Series",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Screen Rant"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.89121,
-  "first_seen": "2026-12-15T12:45:43Z",
-  "last_updated": "2026-12-15T12:45:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d34a68a4959f7ae924584360892257841282fc06",
-  "article_ids": [
-   "d34a68a4959f7ae924584360892257841282fc06"
-  ],
-  "lead_article_id": "d34a68a4959f7ae924584360892257841282fc06",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejY2ajhwLWFvT3ctZ0IydXJ2Tk5yZmdfNXRTWEZPdExQVUlJWUtTSWlBS2hBWkFsa25nbndqS24yeGIyU0k3cjc0aGdhTDQ2Nm9LM0d5b1VkeFgwNFU2NjdYY1p6dzhFdEhaN24zLXNvTjJqLU5xc2ZjVEdYUWVqLWsxSjdFaS14anNrRlVEMkFEZlJnRXRwdWpR",
-  "source_name": "Bleeding Cool",
-  "first_reported_by": "Bleeding Cool",
-  "original_headline": "The Walking Dead, YFN Spider-Man & Star Trek/HBO: BCTV Daily Dispatch",
-  "headline": "The Walking Dead, YFN Spider-Man & Star Trek/HBO: BCTV Daily Dispatch",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Bleeding Cool"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.889986,
-  "first_seen": "2026-12-15T12:37:09Z",
-  "last_updated": "2026-12-15T12:37:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fe9948efc236baecaf0a91e4cc5319d3361acbb6",
-  "article_ids": [
-   "fe9948efc236baecaf0a91e4cc5319d3361acbb6"
-  ],
-  "lead_article_id": "fe9948efc236baecaf0a91e4cc5319d3361acbb6",
-  "url": "https://www.giantfreakinrobot.com/ent/scifi/orville-star-trek-tribute.html",
-  "source_name": "Giant Freakin Robot",
-  "first_reported_by": "Giant Freakin Robot",
-  "original_headline": "The Orville Was Created On A Star Trek Lie",
-  "headline": "The Orville Was Created On A Star Trek Lie",
-  "rewritten": false,
-  "description": "Seth MacFarlane may still be most well known for his animated shows, Family Guy and American Dad, but in 2017, he launched his …",
-  "outlets": [
-   "Giant Freakin Robot"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.879387,
-  "first_seen": "2026-12-15T21:10:16Z",
-  "last_updated": "2026-12-15T21:10:16Z",
   "pulse": [
    0,
    0,
@@ -733,7 +765,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.805884,
+  "score": 0.716943,
   "first_seen": "2026-12-15T02:18:29Z",
   "last_updated": "2026-12-15T02:18:29Z",
   "pulse": [
@@ -767,9 +799,41 @@
   "topics": [
    "classic"
   ],
-  "score": 0.803523,
+  "score": 0.714843,
   "first_seen": "2026-12-15T02:00:12Z",
   "last_updated": "2026-12-15T02:00:12Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0f2e67ca923092b53e620f2db606cd7632220f65",
+  "article_ids": [
+   "0f2e67ca923092b53e620f2db606cd7632220f65"
+  ],
+  "lead_article_id": "0f2e67ca923092b53e620f2db606cd7632220f65",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkkwWnhuLXhVRXdWZV9RTmYtQktDTG5ubHBSdHBZQTE2dDh3enllUG1nangtclpvUXUxTThxR3AyMFhQcEVyQ2lERmdnd0czQnhmNmJJNklvM183X29sWERWNlpPdjk1NnRVMVY3d2M0TjhzVEo2UTI5WUl1N003aC04Ulk",
+  "source_name": "TVLine",
+  "first_reported_by": "TVLine",
+  "original_headline": "5 Best Star Trek Mirror Universe Episodes, Ranked",
+  "headline": "5 Best Star Trek Mirror Universe Episodes, Ranked",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "TVLine"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.714368,
+  "first_seen": "2026-12-14T18:12:00Z",
+  "last_updated": "2026-12-14T18:12:00Z",
   "pulse": [
    0,
    0,
@@ -801,7 +865,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.758433,
+  "score": 0.614354,
   "first_seen": "2026-12-14T20:00:16Z",
   "last_updated": "2026-12-14T20:00:16Z",
   "pulse": [
@@ -833,7 +897,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.722796,
+  "score": 0.531759,
   "first_seen": "2026-12-14T15:00:19Z",
   "last_updated": "2026-12-14T15:00:19Z",
   "pulse": [
@@ -868,7 +932,7 @@
    "cast",
    "classic"
   ],
-  "score": 0.719501,
+  "score": 0.524518,
   "first_seen": "2026-12-14T14:31:50Z",
   "last_updated": "2026-12-14T14:31:50Z",
   "pulse": [
@@ -900,7 +964,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.666611,
+  "score": 0.503734,
   "first_seen": "2026-12-14T16:23:46Z",
   "last_updated": "2026-12-14T16:23:46Z",
   "pulse": [
@@ -935,7 +999,7 @@
    "series",
    "classic"
   ],
-  "score": 0.620948,
+  "score": 0.437212,
   "first_seen": "2026-12-14T01:12:00Z",
   "last_updated": "2026-12-14T01:12:00Z",
   "pulse": [
@@ -969,7 +1033,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.569412,
+  "score": 0.400925,
   "first_seen": "2026-12-13T22:12:00Z",
   "last_updated": "2026-12-13T22:12:00Z",
   "pulse": [
@@ -1001,7 +1065,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.547902,
+  "score": 0.38578,
   "first_seen": "2026-12-13T20:52:00Z",
   "last_updated": "2026-12-13T20:52:00Z",
   "pulse": [
@@ -1034,7 +1098,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.533992,
+  "score": 0.375986,
   "first_seen": "2026-12-14T03:00:11Z",
   "last_updated": "2026-12-14T03:00:11Z",
   "pulse": [
@@ -1066,7 +1130,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.486388,
+  "score": 0.342468,
   "first_seen": "2026-12-13T23:46:12Z",
   "last_updated": "2026-12-13T23:46:12Z",
   "pulse": [
@@ -1100,7 +1164,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.46257,
+  "score": 0.325697,
   "first_seen": "2026-12-13T15:00:17Z",
   "last_updated": "2026-12-13T15:00:17Z",
   "pulse": [
@@ -1134,7 +1198,7 @@
   "topics": [
    "cast"
   ],
-  "score": 0.460729,
+  "score": 0.324401,
   "first_seen": "2026-12-13T14:52:00Z",
   "last_updated": "2026-12-13T14:52:00Z",
   "pulse": [
@@ -1166,7 +1230,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.44934,
+  "score": 0.316382,
   "first_seen": "2026-12-13T14:00:00Z",
   "last_updated": "2026-12-13T14:00:00Z",
   "pulse": [
@@ -1198,7 +1262,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.419164,
+  "score": 0.295135,
   "first_seen": "2026-12-13T18:37:11Z",
   "last_updated": "2026-12-13T18:37:11Z",
   "pulse": [
@@ -1231,7 +1295,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.388673,
+  "score": 0.273666,
   "first_seen": "2026-12-12T06:00:17Z",
   "last_updated": "2026-12-14T09:00:17Z",
   "pulse": [
@@ -1263,7 +1327,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.387357,
+  "score": 0.272739,
   "first_seen": "2026-12-13T19:09:10Z",
   "last_updated": "2026-12-13T19:09:10Z",
   "pulse": [
@@ -1297,7 +1361,7 @@
   "topics": [
    "films"
   ],
-  "score": 0.336413,
+  "score": 0.23687,
   "first_seen": "2026-12-13T11:00:18Z",
   "last_updated": "2026-12-13T11:00:18Z",
   "pulse": [
@@ -1329,7 +1393,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.28933,
+  "score": 0.203718,
   "first_seen": "2026-12-12T22:45:28Z",
   "last_updated": "2026-12-12T22:45:28Z",
   "pulse": [
@@ -1361,7 +1425,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.278778,
+  "score": 0.196288,
   "first_seen": "2026-12-12T21:28:17Z",
   "last_updated": "2026-12-12T21:28:17Z",
   "pulse": [
@@ -1393,7 +1457,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.258575,
+  "score": 0.182064,
   "first_seen": "2026-12-12T18:52:00Z",
   "last_updated": "2026-12-12T18:52:00Z",
   "pulse": [
@@ -1425,7 +1489,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.231097,
+  "score": 0.162716,
   "first_seen": "2026-12-12T22:00:12Z",
   "last_updated": "2026-12-12T22:00:12Z",
   "pulse": [
@@ -1459,7 +1523,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.221523,
+  "score": 0.155975,
   "first_seen": "2026-12-12T20:32:18Z",
   "last_updated": "2026-12-12T20:32:18Z",
   "pulse": [
@@ -1491,7 +1555,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.216704,
+  "score": 0.152582,
   "first_seen": "2026-12-12T12:45:00Z",
   "last_updated": "2026-12-12T12:45:00Z",
   "pulse": [
@@ -1526,7 +1590,7 @@
    "series",
    "cast"
   ],
-  "score": 0.200029,
+  "score": 0.140841,
   "first_seen": "2026-12-12T17:00:16Z",
   "last_updated": "2026-12-12T17:00:16Z",
   "pulse": [
@@ -1560,7 +1624,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.194499,
+  "score": 0.136947,
   "first_seen": "2026-12-11T17:48:35Z",
   "last_updated": "2026-12-11T17:48:35Z",
   "pulse": [
@@ -1594,7 +1658,7 @@
   "topics": [
    "films"
   ],
-  "score": 0.171949,
+  "score": 0.12107,
   "first_seen": "2026-12-12T11:46:01Z",
   "last_updated": "2026-12-12T11:46:01Z",
   "pulse": [
@@ -1629,7 +1693,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.155737,
+  "score": 0.109655,
   "first_seen": "2026-12-05T20:12:00Z",
   "last_updated": "2026-12-13T09:00:17Z",
   "pulse": [
@@ -1666,7 +1730,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.141034,
+  "score": 0.099303,
   "first_seen": "2026-12-08T17:56:33Z",
   "last_updated": "2026-12-10T18:58:39Z",
   "pulse": [
@@ -1698,7 +1762,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.130538,
+  "score": 0.091913,
   "first_seen": "2026-12-11T19:12:00Z",
   "last_updated": "2026-12-11T19:12:00Z",
   "pulse": [
@@ -1732,7 +1796,7 @@
   "topics": [
    "films"
   ],
-  "score": 0.11894,
+  "score": 0.083746,
   "first_seen": "2026-12-11T23:00:18Z",
   "last_updated": "2026-12-11T23:00:18Z",
   "pulse": [
@@ -1768,7 +1832,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.115486,
+  "score": 0.081314,
   "first_seen": "2026-12-09T22:00:19Z",
   "last_updated": "2026-12-10T21:36:38Z",
   "pulse": [
@@ -1802,7 +1866,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.093049,
+  "score": 0.065516,
   "first_seen": "2026-12-11T14:30:18Z",
   "last_updated": "2026-12-11T14:30:18Z",
   "pulse": [
@@ -1834,7 +1898,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.069197,
+  "score": 0.048722,
   "first_seen": "2026-12-11T04:15:00Z",
   "last_updated": "2026-12-11T04:15:00Z",
   "pulse": [
@@ -1868,7 +1932,7 @@
   "topics": [
    "films"
   ],
-  "score": 0.06675,
+  "score": 0.046999,
   "first_seen": "2026-12-11T03:00:12Z",
   "last_updated": "2026-12-11T03:00:12Z",
   "pulse": [
@@ -1901,7 +1965,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.051157,
+  "score": 0.03602,
   "first_seen": "2026-12-09T00:00:00Z",
   "last_updated": "2026-12-11T14:41:13Z",
   "pulse": [
@@ -1933,7 +1997,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.045594,
+  "score": 0.032103,
   "first_seen": "2026-12-09T15:34:54Z",
   "last_updated": "2026-12-09T15:34:54Z",
   "pulse": [
@@ -1967,7 +2031,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.042785,
+  "score": 0.030125,
   "first_seen": "2026-12-06T18:00:20Z",
   "last_updated": "2026-12-09T22:00:12Z",
   "pulse": [
@@ -2001,7 +2065,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.040855,
+  "score": 0.028766,
   "first_seen": "2026-12-10T10:00:19Z",
   "last_updated": "2026-12-10T10:00:19Z",
   "pulse": [
@@ -2035,7 +2099,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.035305,
+  "score": 0.024858,
   "first_seen": "2026-12-10T04:57:00Z",
   "last_updated": "2026-12-10T04:57:00Z",
   "pulse": [
@@ -2069,7 +2133,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.032503,
+  "score": 0.022886,
   "first_seen": "2026-12-10T02:05:13Z",
   "last_updated": "2026-12-10T02:05:13Z",
   "pulse": [
@@ -2101,7 +2165,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031499,
+  "score": 0.022178,
   "first_seen": "2026-12-10T01:00:00Z",
   "last_updated": "2026-12-10T01:00:00Z",
   "pulse": [
@@ -2135,7 +2199,7 @@
   "topics": [
    "cast"
   ],
-  "score": 0.031318,
+  "score": 0.022051,
   "first_seen": "2026-12-10T04:04:00Z",
   "last_updated": "2026-12-10T04:04:00Z",
   "pulse": [
@@ -2170,7 +2234,7 @@
    "films",
    "fans"
   ],
-  "score": 0.028887,
+  "score": 0.02034,
   "first_seen": "2026-12-09T22:00:12Z",
   "last_updated": "2026-12-09T22:00:12Z",
   "pulse": [
@@ -2206,7 +2270,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.025707,
+  "score": 0.018101,
   "first_seen": "2026-12-06T17:01:19Z",
   "last_updated": "2026-12-09T02:12:00Z",
   "pulse": [
@@ -2240,7 +2304,7 @@
   "topics": [
    "cast"
   ],
-  "score": 0.024292,
+  "score": 0.017104,
   "first_seen": "2026-12-09T16:00:19Z",
   "last_updated": "2026-12-09T16:00:19Z",
   "pulse": [
@@ -2272,7 +2336,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024261,
+  "score": 0.017082,
   "first_seen": "2026-12-09T19:13:33Z",
   "last_updated": "2026-12-09T19:13:33Z",
   "pulse": [
@@ -2307,7 +2371,7 @@
    "series",
    "films"
   ],
-  "score": 0.023274,
+  "score": 0.016387,
   "first_seen": "2026-12-09T14:31:20Z",
   "last_updated": "2026-12-09T14:31:20Z",
   "pulse": [
@@ -2324,26 +2388,24 @@
  {
   "id": "dd314c23ffa1707cfc14de83c784e853ca41955c",
   "article_ids": [
-   "acf3dd6e029d43d18d2a14b1319995570edc19fe",
    "dd314c23ffa1707cfc14de83c784e853ca41955c"
   ],
-  "lead_article_id": "acf3dd6e029d43d18d2a14b1319995570edc19fe",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2xobTQxaXJIMGJPcE93MEd0SktPSFpOOVNRNTREWE55YVZOUktTUWM5cEZCUnNUSzBsQWVXdE15M3BsdVlQVUhvVk1JQTBaSkp2YnhHaldzbTFwenB4dmtMQXY4MXBYbDVROTNWdENzbmFDQjZ5aHp5VVdYeUlVdWVnbnpnWXhQNGpPeg",
-  "source_name": "Collider",
-  "first_reported_by": "Collider",
-  "original_headline": "44 Years Later, Star Trek’s Best Quote Is Still the Greatest in Space Opera History",
-  "headline": "44 Years Later, Star Trek’s Best Quote Is Still the Greatest in Space Opera History",
+  "lead_article_id": "dd314c23ffa1707cfc14de83c784e853ca41955c",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb2RZUWhtT2x2cDl3NEw3Q3FOVk9vMTdjWVVSdEtkSnUzdVptY2FjRE9BU3hLZHdPZkJ3b2pER1NCYnNXamw4cm5uVTFJdG1kWHdkUEQ3NDY1OGxGT3VrdlNsR2dMdGk2YjFlMWJHNmFPTXF2ZmlreUcxT3JLWjFQam1kYzVmYWp3Z2hTT1JR",
+  "source_name": "CBR",
+  "first_reported_by": "CBR",
+  "original_headline": "McCoy’s Best Star Trek II Line Is Still the Greatest Quote in Sci-Fi Movie History",
+  "headline": "McCoy’s Best Star Trek II Line Is Still the Greatest Quote in Sci-Fi Movie History",
   "rewritten": false,
   "description": "",
   "outlets": [
-   "CBR",
-   "Collider"
+   "CBR"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
    "films"
   ],
-  "score": 0.021616,
+  "score": 0.00988,
   "first_seen": "2026-12-02T16:00:12Z",
   "last_updated": "2026-12-08T21:00:12Z",
   "pulse": [
@@ -2358,28 +2420,24 @@
   ]
  },
  {
-  "id": "4f80cd2f1f117c45a83af6a6108a98c8ad8545dd",
+  "id": "ecf2a12906633a7d9f38baf3a91f1a7556eed4b0",
   "article_ids": [
-   "4f80cd2f1f117c45a83af6a6108a98c8ad8545dd",
    "ecf2a12906633a7d9f38baf3a91f1a7556eed4b0"
   ],
-  "lead_article_id": "4f80cd2f1f117c45a83af6a6108a98c8ad8545dd",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xQUdYU2ltY0t1ZVdOZHRwa2dqdmZCemE1eE9zRWI1Rkx3OE5iS1ZsOE5RcWVGSURyRjhuZFo3c1R4YXVzZnQ4ZElBbTh0cWtWVkxPa0RfbnRkbFZtQkMtYVFMQW5TLVgycS1sUmxub1dkeG1XY0E",
-  "source_name": "Screen Rant",
-  "first_reported_by": "Screen Rant",
-  "original_headline": "Star Trek: Lower Decks Coming Back Would Be Skydance’s Smartest Move",
-  "headline": "Star Trek: Lower Decks Coming Back Would Be Skydance’s Smartest Move",
+  "lead_article_id": "ecf2a12906633a7d9f38baf3a91f1a7556eed4b0",
+  "url": "https://movieweb.com/star-trek-voyager-style-reboot-skydance",
+  "source_name": "MovieWeb",
+  "first_reported_by": "MovieWeb",
+  "original_headline": "31 Years Later, Star Trek's Best Classic-Era Reboot Is the Perfect Strategy for Skydance",
+  "headline": "31 Years Later, Star Trek's Best Classic-Era Reboot Is the Perfect Strategy for Skydance",
   "rewritten": false,
-  "description": "",
+  "description": "Take note, Skydance. Star Trek has done this before.",
   "outlets": [
-   "MovieWeb",
-   "Screen Rant"
+   "MovieWeb"
   ],
-  "outlet_count": 2,
-  "topics": [
-   "series"
-  ],
-  "score": 0.018336,
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.008313,
   "first_seen": "2026-12-06T01:30:00Z",
   "last_updated": "2026-12-08T15:01:18Z",
   "pulse": [
@@ -2414,7 +2472,7 @@
    "series",
    "cast"
   ],
-  "score": 0.011736,
+  "score": 0.008263,
   "first_seen": "2026-12-02T20:57:55Z",
   "last_updated": "2026-12-07T16:35:25Z",
   "pulse": [
@@ -2448,7 +2506,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.011465,
+  "score": 0.008072,
   "first_seen": "2026-12-08T14:00:20Z",
   "last_updated": "2026-12-08T14:00:20Z",
   "pulse": [
@@ -2482,7 +2540,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.011301,
+  "score": 0.007957,
   "first_seen": "2026-12-03T14:12:12Z",
   "last_updated": "2026-12-08T13:30:25Z",
   "pulse": [
@@ -2514,7 +2572,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011277,
+  "score": 0.00794,
   "first_seen": "2026-12-08T13:26:08Z",
   "last_updated": "2026-12-08T13:26:08Z",
   "pulse": [
@@ -2548,7 +2606,7 @@
   "topics": [
    "cast"
   ],
-  "score": 0.010163,
+  "score": 0.007156,
   "first_seen": "2026-12-08T09:50:00Z",
   "last_updated": "2026-12-08T09:50:00Z",
   "pulse": [
@@ -2582,7 +2640,7 @@
   "topics": [
    "cast"
   ],
-  "score": 0.008644,
+  "score": 0.006086,
   "first_seen": "2026-12-07T21:12:00Z",
   "last_updated": "2026-12-07T21:12:00Z",
   "pulse": [
@@ -2617,7 +2675,7 @@
    "series",
    "fans"
   ],
-  "score": 0.007856,
+  "score": 0.005531,
   "first_seen": "2026-12-08T04:11:00Z",
   "last_updated": "2026-12-08T04:11:00Z",
   "pulse": [
@@ -2649,7 +2707,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007651,
+  "score": 0.005387,
   "first_seen": "2026-12-03T08:00:00Z",
   "last_updated": "2026-12-08T00:00:12Z",
   "pulse": [
@@ -2681,7 +2739,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006548,
+  "score": 0.00461,
   "first_seen": "2026-12-07T18:36:38Z",
   "last_updated": "2026-12-07T18:36:38Z",
   "pulse": [
@@ -2713,7 +2771,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006073,
+  "score": 0.004276,
   "first_seen": "2026-12-07T16:00:12Z",
   "last_updated": "2026-12-07T16:00:12Z",
   "pulse": [
@@ -2747,7 +2805,7 @@
   "topics": [
    "films"
   ],
-  "score": 0.005986,
+  "score": 0.004215,
   "first_seen": "2026-12-07T15:30:20Z",
   "last_updated": "2026-12-07T15:30:20Z",
   "pulse": [
@@ -2779,7 +2837,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005666,
+  "score": 0.003989,
   "first_seen": "2026-12-07T13:36:00Z",
   "last_updated": "2026-12-07T13:36:00Z",
   "pulse": [
@@ -2811,7 +2869,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005566,
+  "score": 0.003919,
   "first_seen": "2026-12-07T16:15:00Z",
   "last_updated": "2026-12-07T16:15:00Z",
   "pulse": [
@@ -2846,7 +2904,7 @@
    "classic",
    "fans"
   ],
-  "score": 0.004754,
+  "score": 0.003347,
   "first_seen": "2026-12-07T00:30:00Z",
   "last_updated": "2026-12-07T00:30:00Z",
   "pulse": [
@@ -2878,7 +2936,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004411,
+  "score": 0.003106,
   "first_seen": "2026-12-07T04:56:00Z",
   "last_updated": "2026-12-07T04:56:00Z",
   "pulse": [
@@ -2910,7 +2968,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004322,
+  "score": 0.003043,
   "first_seen": "2026-12-06T21:12:00Z",
   "last_updated": "2026-12-06T21:12:00Z",
   "pulse": [
@@ -2942,7 +3000,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004053,
+  "score": 0.002854,
   "first_seen": "2026-12-07T02:00:00Z",
   "last_updated": "2026-12-07T02:00:00Z",
   "pulse": [
@@ -2976,7 +3034,7 @@
   "topics": [
    "cast"
   ],
-  "score": 0.00394,
+  "score": 0.002774,
   "first_seen": "2026-12-06T18:00:00Z",
   "last_updated": "2026-12-06T18:00:00Z",
   "pulse": [
@@ -3010,7 +3068,7 @@
   "topics": [
    "series"
   ],
-  "score": 0.00384,
+  "score": 0.002704,
   "first_seen": "2026-12-03T00:52:00Z",
   "last_updated": "2026-12-07T00:08:00Z",
   "pulse": [
@@ -3044,7 +3102,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.003592,
+  "score": 0.002529,
   "first_seen": "2026-12-07T01:05:12Z",
   "last_updated": "2026-12-07T01:05:12Z",
   "pulse": [
@@ -3076,7 +3134,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003411,
+  "score": 0.002401,
   "first_seen": "2026-12-06T13:00:00Z",
   "last_updated": "2026-12-06T13:00:00Z",
   "pulse": [
@@ -3110,7 +3168,7 @@
   "topics": [
    "classic"
   ],
-  "score": 0.00295,
+  "score": 0.002077,
   "first_seen": "2026-12-06T15:00:00Z",
   "last_updated": "2026-12-06T15:00:00Z",
   "pulse": [
@@ -3144,7 +3202,7 @@
   "topics": [
    "films"
   ],
-  "score": 0.002825,
+  "score": 0.001989,
   "first_seen": "2026-12-06T13:30:24Z",
   "last_updated": "2026-12-06T13:30:24Z",
   "pulse": [
@@ -3178,75 +3236,9 @@
   "topics": [
    "classic"
   ],
-  "score": 0.002781,
+  "score": 0.001958,
   "first_seen": "2026-12-06T16:13:40Z",
   "last_updated": "2026-12-06T16:13:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2c62be0efe1e6640e2bb85f0ab959ae949cbf8ab",
-  "article_ids": [
-   "2c62be0efe1e6640e2bb85f0ab959ae949cbf8ab"
-  ],
-  "lead_article_id": "2c62be0efe1e6640e2bb85f0ab959ae949cbf8ab",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkpBc2JLZEpnalM3emg3M0otX09vbVZ4U3o4T2U3UmJ1aTV1a2VyYnd3THdFcmxSUUJMQS1qRFlpdTNSRzFPZWhya3dxQU56Zl9aM3hJMzlWMWZKcmlwYldfM29wa2ctUW5jbjBYUVN1QTV5VUp5UHF0d0lTZ1BzX19JVWhuSmxSNGVFLWF6WThaRG9CVGpSTFNrRmluTkttdFRXTi13",
-  "source_name": "TVLine",
-  "first_reported_by": "TVLine",
-  "original_headline": "Star Trek's Leonard Nimoy Got Romantic In A Failed Pilot For A Love Story Anthology Show",
-  "headline": "Star Trek's Leonard Nimoy Got Romantic In A Failed Pilot For A Love Story Anthology Show",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "TVLine"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "cast"
-  ],
-  "score": 0.002497,
-  "first_seen": "2026-12-06T02:12:00Z",
-  "last_updated": "2026-12-06T02:12:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2516e53ec1c73ecd87c514d83aa6e98870f22266",
-  "article_ids": [
-   "2516e53ec1c73ecd87c514d83aa6e98870f22266"
-  ],
-  "lead_article_id": "2516e53ec1c73ecd87c514d83aa6e98870f22266",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RSmhITzA4SGMwQXRyU0Jua1R1cXotVkYzSjNXSkRGb3hjeTdfc3RObEpYbFFYTzRub1RiekhHalAwcTdfME51bEhtYi1VLXhUZXA4Q1dJajJJdVJtanJSXzJFMFVRWWN5",
-  "source_name": "Screen Rant",
-  "first_reported_by": "Screen Rant",
-  "original_headline": "Star Trek Has Nothing On Prime Video's Ambitious 6-Part Sci-Fi Series",
-  "headline": "Star Trek Has Nothing On Prime Video's Ambitious 6-Part Sci-Fi Series",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Screen Rant"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.002409,
-  "first_seen": "2026-12-06T07:59:18Z",
-  "last_updated": "2026-12-06T07:59:18Z",
   "pulse": [
    0,
    0,
