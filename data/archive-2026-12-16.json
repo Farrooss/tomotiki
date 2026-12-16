@@ -1,5 +1,67 @@
 [
  {
+  "id": "31f18b2101e8a2d7a7871301d40cf998775f50b4",
+  "article_ids": [
+   "31f18b2101e8a2d7a7871301d40cf998775f50b4",
+   "7df2261b845ab5397850266c0f851f3985f288db",
+   "ddacc549729b4062dfcdec0cf461071abe9339c9",
+   "be42c42727c9464ae8b3ce78bdd9223d8d276e81",
+   "0418693892c96973d8f0411f18626d654aa74c1c",
+   "4829d99a2333716fe29ba24b5126a14a87b39281",
+   "a1f4737a6fdaac5cb91c96aebb95f86800bf0889",
+   "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+   "ded5b6cdc6fee4b51090d480463a464045c4019d",
+   "705b1e9bbf68a8c2c0ff888afbb7c8170937de04",
+   "26085c7e1964fa23329cb215fdcc3bb274eb5ac2",
+   "cb00285e094aec0b17860737f3ce89e0083adfdb",
+   "6c775951c0cbde25aaabd4079967cf6c910ca2bc",
+   "12538595329a0230eae9aab07a487401d2ecb4de",
+   "28ee932ba25ce64e3bae94a8bfa0af61dc9ed241",
+   "abea8cd5d8bf9f23620b1f69d056d613b22858a6",
+   "3c944e17c8ca568b0109a3522fcf44f6c16a8554",
+   "75c5a1ef40a9c9465761bf8d914a54b3c59e1d65",
+   "cefe6658d20530274b3f823b88e5cf9da014d399",
+   "ade3a3296a7578b1ebd11d892421d6982f616c71",
+   "4e8046ff6ca0388348829054c1de0ee47270c546",
+   "ae47a3da18e1525a63fc1df897af964520187c2d",
+   "2a374b4d74f03253e521666a6c1ebc698621e67c"
+  ],
+  "lead_article_id": "31f18b2101e8a2d7a7871301d40cf998775f50b4",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
+  "headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
+  "rewritten": false,
+  "description": "Alphabet Inc.’s Google agreed to pay a $1 billion penalty and allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission, a major concession…",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "The Wall Street Journal",
+   "Associated Press",
+   "BBC News",
+   "The Washington Post",
+   "Ars Technica",
+   "Engadget",
+   "Politico",
+   "South China Morning Post",
+   "TechCrunch"
+  ],
+  "outlet_count": 23,
+  "topics": [
+   "ai",
+   "google",
+   "business"
+  ],
+  "score": 21.208909,
+  "first_seen": "2026-12-16T16:49:54Z",
+  "last_updated": "2026-12-16T22:35:00Z",
+  "peak_score": 21.208909,
+  "best_rank": 1,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
   "id": "782f8f31dcba7aee838602a89d8822406e0afef3",
   "article_ids": [
    "782f8f31dcba7aee838602a89d8822406e0afef3",
@@ -12,7 +74,16 @@
    "9dd85cc13717f447b0cb889c342457f1dc39f61a",
    "dba64e12b8b4ccfa4be69ab935da778856d49eef",
    "38ff7d47e6938708c2373a394b805ca5530bb53d",
-   "d3badaaa4a57be56b4fb076c92ce8acd9b3ef286"
+   "d3badaaa4a57be56b4fb076c92ce8acd9b3ef286",
+   "8ee1643bda993d5df99e7eb0429bb89b815f360d",
+   "94f9d8397ad6445dd8786541a499652ce9912fe2",
+   "a998225d8bf2fb912ec01a8275cc39c14993fdfd",
+   "57e55e4fa5c803377d77df359b77738280a84781",
+   "04147efab5895b8eeb07ec4ef5e0b5361469ef43",
+   "0162f4366c9fcfb857772ecbd57ccdd5f8cbec96",
+   "f2bb559c61828f98b3e6f0f5507572eb1cacf92a",
+   "98768c16d1552bdd1c06a6538c88fe5deab642a0",
+   "c32e81e0c05c4feab91e371b82236de51e4805fc"
   ],
   "lead_article_id": "7b63afdbc176486119f659b64385c6585160eb50",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXgwS0ViRmRiWFpNeWJHNDIzbmVxbUFMN21aamNvdkVkWmVuRnhQN1NabDZFWXN0UWx6SEFST0szWFE3Wk1CRmRKY0s4X1YxbC1OemJ2el9Td3U2M2FoWFF5cXVoMmZtVUc2NGdpdFRKMjBESGFoUDEtMER6ZE9IV0hGU04zMkgxczdGd29mbnF2Y3dwWW40aTZZTTY",
@@ -31,21 +102,77 @@
    "The Washington Post",
    "Axios",
    "CNBC",
+   "Engadget",
+   "Fortune",
    "South China Morning Post",
-   "The Verge",
-   "The Next Web"
+   "TechCrunch"
   ],
-  "outlet_count": 11,
+  "outlet_count": 20,
   "topics": [
    "ai",
    "policy"
   ],
-  "score": 12.129377,
+  "score": 16.333644,
   "first_seen": "2026-12-16T12:52:11Z",
-  "last_updated": "2026-12-16T15:49:31Z",
-  "peak_score": 12.129377,
+  "last_updated": "2026-12-16T22:06:52Z",
+  "peak_score": 16.333644,
   "best_rank": 1,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "0c19e254b404590231ea78433f3b655389c655eb",
+  "article_ids": [
+   "0c19e254b404590231ea78433f3b655389c655eb",
+   "6d1aade10c4ed9f336d872124b972ada642653d9",
+   "d4277fc725cd51b58685c2eb8e623eb1c63216a2",
+   "23695ecd0b830734f6ab9a0c3f2b76ddc7fbea3a",
+   "c5fc3d19ee437b40fad41b4f66d9729287a7b007",
+   "93033dab4869c39b7c9377f885ce68acf54f7c9f",
+   "c7aeeb00af0583b80c2d6e113551554bf7187594",
+   "5f5a5637f31a11f34cd517216add37fd93f892b0",
+   "7d609a2297bd4ff841039c62b4854d00dd445d1e",
+   "57cc98b324633e43b4e289c6603d7f4c0a9501c3",
+   "f66b774f47e93ae629a03749d9c23d1e6b8b9e18",
+   "6c19b8c1195ab69919465057377f8743ce161545",
+   "7f98f0741a24ff50e7077440b974564c392a2ddb",
+   "c3424dd3bc60758e8f432cc9d3a6bc54cbbedfb5",
+   "0e555d8606ec1bbe26433017886d92984c3ed49c",
+   "8777dc6e88832f949d339f97c5eb3582c31c0b09"
+  ],
+  "lead_article_id": "57cc98b324633e43b4e289c6603d7f4c0a9501c3",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "VentureBeat",
+  "original_headline": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+  "headline": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "CNBC",
+   "TechCrunch",
+   "The Information",
+   "CyberScoop",
+   "VentureBeat",
+   "ZDNET",
+   "9to5Google",
+   "Google",
+   "Google DeepMind",
+   "Neowin",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 16,
+  "topics": [
+   "security",
+   "ai",
+   "google"
+  ],
+  "score": 12.563962,
+  "first_seen": "2026-12-16T16:00:00Z",
+  "last_updated": "2026-12-16T22:29:55Z",
+  "peak_score": 12.563962,
+  "best_rank": 3,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
@@ -126,6 +253,52 @@
   "last_seen": "2026-12-16T04:17:11.570578Z"
  },
  {
+  "id": "df5a7d58c7f54370318456d24db208dd10f1adc5",
+  "article_ids": [
+   "df5a7d58c7f54370318456d24db208dd10f1adc5",
+   "ae3a4a40df672fd497fa1aa5abbdf6b09fc3ca50",
+   "c7b4390d78707fa609f6e24608a6015c76dbc959",
+   "d1631b35e36d53595a371994cb631933382b2ddc",
+   "42b8ef91d22d25d61fa87ea420f7a26eda41522e",
+   "df6a04f92c8458b1d2abd954f146b0c42dfc17ec",
+   "5381580743360ec71b0a7867eefb75e0a81105ad",
+   "a7053be1c20ee048b28327f6315cc1f4a6f78857",
+   "35248225b73f26fb457d436d9b98a6c5f5c87d40",
+   "28567fbc0b414133608d02b003becafcd127be7f",
+   "85874d110fabd7d7fbdae32253d78bb69a773b37",
+   "468d0ec93efff492a927425e180ff59c41762734"
+  ],
+  "lead_article_id": "df5a7d58c7f54370318456d24db208dd10f1adc5",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+  "headline": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Reuters",
+   "The Wall Street Journal",
+   "BBC News",
+   "Engadget",
+   "TechCrunch",
+   "Decrypt",
+   "Mashable"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "chips"
+  ],
+  "score": 7.230764,
+  "first_seen": "2026-12-15T06:36:00Z",
+  "last_updated": "2026-12-16T22:33:13Z",
+  "peak_score": 7.230764,
+  "best_rank": 4,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
   "id": "8eb0b20de3aa0744ab5b435c683308f3c909f81a",
   "article_ids": [
    "8eb0b20de3aa0744ab5b435c683308f3c909f81a",
@@ -134,7 +307,10 @@
    "99a063546729296dbd6daa8b7a892e86339a897a",
    "509a50a8237450f62c4bf12393e7b0bbf7f7f6c3",
    "4778e4247017d40710cd542e7a111ace53f92f59",
-   "187221a411efe2fa662f49fa22546c1a4a2e2308"
+   "187221a411efe2fa662f49fa22546c1a4a2e2308",
+   "588508ee3aa7bc116f48f5adc42e49d9f9df6729",
+   "f12c9c2b7b1d1ef5d987c9d89c725f2bb852ab47",
+   "ca75d1519e88e5fc3e57630b0b0073d23adf3774"
   ],
   "lead_article_id": "99a063546729296dbd6daa8b7a892e86339a897a",
   "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
@@ -147,24 +323,27 @@
   "outlets": [
    "Bloomberg",
    "CNBC",
+   "The Information",
    "Tom's Hardware",
    "9to5Mac",
    "Apple Newsroom",
    "AppleInsider",
-   "MacRumors"
+   "Daring Fireball",
+   "MacRumors",
+   "Slashdot"
   ],
-  "outlet_count": 7,
+  "outlet_count": 10,
   "topics": [
    "apple",
    "chips",
    "business"
   ],
-  "score": 7.063187,
+  "score": 7.077356,
   "first_seen": "2026-12-16T14:15:02Z",
-  "last_updated": "2026-12-16T15:50:06Z",
-  "peak_score": 7.063187,
+  "last_updated": "2026-12-16T19:51:30Z",
+  "peak_score": 7.077356,
   "best_rank": 2,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "49283106f727661387e9d5867076ac2adbc052a5",
@@ -211,12 +390,188 @@
    "google",
    "ai"
   ],
-  "score": 4.873605,
+  "score": 2.707202,
   "first_seen": "2026-12-15T18:00:00Z",
   "last_updated": "2026-12-16T15:27:54Z",
   "peak_score": 6.710579,
   "best_rank": 2,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "911552abefa9738be225d579da3ca4660b5979fb",
+  "article_ids": [
+   "911552abefa9738be225d579da3ca4660b5979fb",
+   "bcaf25148d28525ab7c7b5274f0471f13231f50e",
+   "da7780ebcf2caed63448ccecb8e958c078f207b2",
+   "44ce92d2aea1c9a33c7b8aaadc8d5d6d7620fa30",
+   "31089b236d895bef30e346116d3d5cb03b0e3496",
+   "3cce6695feef00b362ce44a1fc83843fd3658c48",
+   "b00a7293a02945916b867b969d7ef318ef1a7798",
+   "db265855994373128337d03389a0f801d69a4a0f"
+  ],
+  "lead_article_id": "db265855994373128337d03389a0f801d69a4a0f",
+  "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+  "source_name": "The Verge",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+  "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+  "rewritten": false,
+  "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead.",
+  "outlets": [
+   "The Verge",
+   "9to5Mac",
+   "AppleInsider",
+   "Digital Trends",
+   "MacRumors",
+   "Mashable",
+   "The Next Web",
+   "Thurrott"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "apple"
+  ],
+  "score": 6.54039,
+  "first_seen": "2026-12-16T18:37:47Z",
+  "last_updated": "2026-12-16T20:21:56Z",
+  "peak_score": 6.54039,
+  "best_rank": 6,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "c871c7e258dc7245a5c145f0d794ec9ab6e2afbb",
+  "article_ids": [
+   "c871c7e258dc7245a5c145f0d794ec9ab6e2afbb",
+   "abd11cb3bd40f8e353072d28a02d823f58596a00",
+   "fdb1fe06eeab91226db1d73b9c6a125b783393f0",
+   "28bed04c2aa0bdfebeec2ed92b6d8851c10c662e",
+   "61ef878be921531be5f62d81564cf9e9f8ffa5fb",
+   "2bbc7881355f7d18563daf4e2a40e5ca8836b444",
+   "bff910e433c58cc80c396248b85c1f31f54fab82",
+   "ca46aaf4c3ad6a14dbd862e54351e01b9d7bc086"
+  ],
+  "lead_article_id": "c871c7e258dc7245a5c145f0d794ec9ab6e2afbb",
+  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "rewritten": false,
+  "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+  "outlets": [
+   "Engadget",
+   "TechCrunch",
+   "The Verge",
+   "Digital Trends",
+   "PCWorld",
+   "TechRadar",
+   "The Next Web",
+   "Thurrott"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "ai"
+  ],
+  "score": 6.209202,
+  "first_seen": "2026-12-16T14:00:00Z",
+  "last_updated": "2026-12-16T21:59:11Z",
+  "peak_score": 6.209202,
+  "best_rank": 7,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "81019a0fc109dadf61685c7ce2840c64963cded1",
+  "article_ids": [
+   "81019a0fc109dadf61685c7ce2840c64963cded1",
+   "90e3c65efb2eaec4d7507e53bad8aa2ce31fb889",
+   "c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
+   "c78e54e87cae9a84c01c7b50abd3b6c0e59563ce",
+   "9c7036b81d381216c286a93bfe063f9c703ab8e4",
+   "d3376d7163b3080aa81368e297d32830eee9176b",
+   "d49ba5ac55636730ea158ca757854071bbd43c2a",
+   "79a71e5abd1c5fd9b72fbec1ecf4f423c0ade568"
+  ],
+  "lead_article_id": "81019a0fc109dadf61685c7ce2840c64963cded1",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ",
+  "source_name": "Associated Press",
+  "first_reported_by": "Associated Press",
+  "original_headline": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+  "headline": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Associated Press",
+   "Axios",
+   "Business Insider",
+   "CNBC",
+   "The Register",
+   "The Verge",
+   "Tom's Hardware",
+   "TechSpot"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 6.205035,
+  "first_seen": "2026-12-16T14:00:20Z",
+  "last_updated": "2026-12-16T19:31:00Z",
+  "peak_score": 6.205035,
+  "best_rank": 8,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "7b6819c86f73f20d154865fa126594d0f737831b",
+  "article_ids": [
+   "26e291871ac4a4b4013b1c7cd7efdf0824edf92a",
+   "7b6819c86f73f20d154865fa126594d0f737831b",
+   "3765540da7d1ce8272bee64b7a0c1c0fc9b39e3d",
+   "b4a7dbed6aa8a1cdc6c79255da96efc7d2365aa7",
+   "708d63d6d7c24a24764785572fa15d6fba8d3a32",
+   "f5685b3a9a9ffa357855ed354c79039edd6e1c8d",
+   "5457bc41926ea56cace366582d59fa0eb91c42b0",
+   "4c06974ced00f6b867d2f0d930e41651ef15ff7f",
+   "a3a009f38c04f21cd06ec7bc00c6fb3d923d9229",
+   "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+   "fff9cfbffc16b1b87e4d41e9b964fe54e7862f57",
+   "5e3329be4c562f014cc6ba5c7a27028d704b660f",
+   "3a438e27385ce0321a5bcec610c264c1bcc6033c",
+   "82562f582f8ebd64e487e661454d1e0f26686a13"
+  ],
+  "lead_article_id": "f5685b3a9a9ffa357855ed354c79039edd6e1c8d",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/south-korea-s-pickle-ai-agent-is-a-homegrown-rival-to-meta-s-muse",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Neowin",
+  "original_headline": "South Korea’s Pickle AI Agent Is a Homegrown Rival to Meta’s Muse",
+  "headline": "South Korea’s Pickle AI Agent Is a Homegrown Rival to Meta’s Muse",
+  "rewritten": false,
+  "description": "The homegrown service was created by a small group of engineers",
+  "outlets": [
+   "Bloomberg",
+   "Engadget",
+   "TechCrunch",
+   "The Verge",
+   "CNET",
+   "9to5Google",
+   "Digital Trends",
+   "Meta",
+   "Neowin",
+   "Thurrott",
+   "Windows Central"
+  ],
+  "outlet_count": 11,
+  "topics": [
+   "ai",
+   "social",
+   "microsoft"
+  ],
+  "score": 5.903555,
+  "first_seen": "2026-12-15T17:22:01Z",
+  "last_updated": "2026-12-16T22:36:00Z",
+  "peak_score": 5.903555,
+  "best_rank": 6,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "bc316f4832a7be6df4b97a20be78a8df159c927a",
@@ -265,67 +620,86 @@
   "last_seen": "2026-12-16T15:56:14.166699Z"
  },
  {
-  "id": "d6ede1bb534fade717076fad71ba436782482591",
+  "id": "20f6aaedfd611da0cda01394224e57769088700d",
   "article_ids": [
-   "d6ede1bb534fade717076fad71ba436782482591",
-   "a168e4567312fb08ead5762ff9fc495435ff72e7",
-   "a80b73a18b064ca0e2c86123ac34703ec47d83d4",
-   "77921cb5c7b3b91b0dda5ebbde2442ff0d17c447",
-   "48f2e3cdb99509035fa9c8af9577d20187e6c584",
-   "4259a97b9c36ad8486d76d3a7190a08ac221dea4",
-   "2986c5693b3c18e337032e8104068e59142dc6e1",
-   "6bb8b5342667bf1465d0234c64b7cf66835fdbd7",
-   "2f203746348b2b0330bca8d14fae392292b5a508",
-   "241c2933ef90294f478384be4c3338eddd787bb4",
-   "ca0823e4cc28e3e8dbd85b5e933b147f8abe2c01",
-   "02afb9d5308c9c3bb9af12c1df4f268f02b4556c",
-   "6121a98e0d3cbc5ffe492b4912d684bdb708d32d",
-   "8ac64f7a48c52eb797ab0aad43243177d444a6ee",
-   "360fc933fbd9b86ae2eb033880d1748b9ae2dc55",
-   "b02c33c9cc89dbb5e81f2d4959e58baf1e5b3599",
-   "148cc5976e815946fd9d9d1b5226d1747e2b44e0",
-   "6b619ddc782c4b89c4a307cc539598aa1b956cde",
-   "87fb623a9fbc1cd11ab5eb39f3dad81bbd5be263",
-   "169888abbaf4f6150d6b250c4e207030b6311a3b",
    "20f6aaedfd611da0cda01394224e57769088700d",
    "fa16b8bad1e161d27599d0152a18c6cae4dd8ee2",
    "a5551e32088aee4bb6436f0ff267167e23b17f57",
-   "9eb782422ff23c7a083ad214b8287ab5b6589b15"
+   "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+   "0235d4688106c289bcf97a4b6246437cd49cb368",
+   "524cb5790f4902a6d6e33ded9816fbfc130663a4",
+   "7ff5ca552d8dda86bb0864fb8fff13a1dac576f9",
+   "c5fab86a4bb16b05e5d6fa8170472076b4a79fc0"
   ],
-  "lead_article_id": "d6ede1bb534fade717076fad71ba436782482591",
-  "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "The free Gemini Agent begins rolling out in Gemini app today",
-  "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+  "lead_article_id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "source_name": "The Verge",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Gemini’s computer use is now free on Mac",
+  "headline": "Gemini’s computer use is now free on Mac",
   "rewritten": false,
-  "description": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+  "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
   "outlets": [
-   "Ars Technica",
-   "Wired",
+   "Engadget",
+   "The Verge",
    "CNET",
-   "ZDNET",
-   "9to5Google",
-   "9to5Mac",
-   "Android Authority",
-   "Android Central",
-   "AppleInsider",
-   "DigiTimes",
+   "Android Police",
    "Digital Trends",
-   "MacRumors"
+   "MacRumors",
+   "The Next Web",
+   "Thurrott"
   ],
-  "outlet_count": 18,
+  "outlet_count": 8,
   "topics": [
    "ai",
    "google",
    "apple"
   ],
-  "score": 4.556974,
+  "score": 2.588938,
   "first_seen": "2026-12-14T16:24:59Z",
-  "last_updated": "2026-12-15T21:23:38Z",
+  "last_updated": "2026-12-16T18:45:10Z",
   "peak_score": 5.736298,
   "best_rank": 4,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "fd6044761ce0141af67b0bb0005117d49d47e72a",
+  "article_ids": [
+   "fd6044761ce0141af67b0bb0005117d49d47e72a",
+   "f82f0784b0705ee53bfeb79fc3d105e137f0a382",
+   "e9c2fa6e409ad66364bfb9dda25368d6e4cacf02",
+   "61928550e0d7d14c023852b8bd0eddb1fda6d1c2",
+   "b7370d74316ded4d1c67931ef04450803fe2e3be",
+   "863abee4f834d9e5fe3bc1c51ae6776cbeaeab4a",
+   "e331131c56b0ffbb9beeae0d24e493f1e6111136"
+  ],
+  "lead_article_id": "b7370d74316ded4d1c67931ef04450803fe2e3be",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZjE5SXVyQzlWdkQtTmNTRWwybzN2X3Q1VG9GOVBmM2N2Rm9OVy14blNXWVMxR1ozbExHcUg0ZWxFQlFheFlQeklHZ09XTV9tblZ1clBtdlpkUjhvT19UQ3NWNDFZRVNIRUV6TERiTUI4UjItNW51SVZiOWUxVm1ZclYyZWRQSFFsei1zU1ZPaThDWGd3NHRyNg",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "Semafor",
+  "original_headline": "House Democrats Target AI With New Taxes and Regulations",
+  "headline": "House Democrats Target AI With New Taxes and Regulations",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "CNBC",
+   "Politico",
+   "Semafor",
+   "The Information",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 5.706625,
+  "first_seen": "2026-12-16T15:27:00Z",
+  "last_updated": "2026-12-16T22:13:00Z",
+  "peak_score": 5.706625,
+  "best_rank": 10,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "619b59dced51a36c0327107c5eefd2a94a6cde1a",
@@ -424,7 +798,9 @@
    "8f7c46519b232c36ced9c5ce7c4e8e66d0bfdbb6",
    "ec0efb121e08e3d335d07f507d2bbdbd7cce2042",
    "14c5fd078f28634966cf41d542d8ed1007a2c750",
-   "09d793cf9e5c87d07a05c9fa8ca78422d2e89a86"
+   "09d793cf9e5c87d07a05c9fa8ca78422d2e89a86",
+   "01f78b15665aa178d1714553922eceac40c890d8",
+   "bb1f2014f82b4381d262de7227a3016fa31cb436"
   ],
   "lead_article_id": "2a8f81090c21306590be5c383b840641c430a3f6",
   "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant",
@@ -437,63 +813,65 @@
   "outlets": [
    "Bloomberg",
    "Eurogamer",
+   "GamesIndustry.biz",
    "Kotaku",
+   "Mashable",
    "Neowin",
    "PC Gamer"
   ],
-  "outlet_count": 5,
+  "outlet_count": 7,
   "topics": [
-   "gaming"
+   "gaming",
+   "business"
   ],
-  "score": 4.933192,
+  "score": 4.757778,
   "first_seen": "2026-12-16T13:02:06Z",
-  "last_updated": "2026-12-16T15:38:01Z",
+  "last_updated": "2026-12-16T19:22:59Z",
   "peak_score": 4.933192,
   "best_rank": 4,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
-  "id": "7b6819c86f73f20d154865fa126594d0f737831b",
+  "id": "4bed3de326c4f72d38a7332e6b67a75df31c7e03",
   "article_ids": [
-   "26e291871ac4a4b4013b1c7cd7efdf0824edf92a",
-   "7b6819c86f73f20d154865fa126594d0f737831b",
-   "3765540da7d1ce8272bee64b7a0c1c0fc9b39e3d",
-   "b4a7dbed6aa8a1cdc6c79255da96efc7d2365aa7",
-   "708d63d6d7c24a24764785572fa15d6fba8d3a32",
-   "f5685b3a9a9ffa357855ed354c79039edd6e1c8d",
-   "5457bc41926ea56cace366582d59fa0eb91c42b0",
-   "4c06974ced00f6b867d2f0d930e41651ef15ff7f"
+   "4bed3de326c4f72d38a7332e6b67a75df31c7e03",
+   "6e041aacb59626e3b58453f4e2f32d776f3e6330",
+   "1768695a9eb5150683586e2cec848aacaeafd9d3",
+   "dc6d29a5adafcfce36555f25331ad0e85f3d191e",
+   "81ddb808842755d52caa57dc91bf409a9b4c11cf",
+   "4a7c730bc5233ec46389a09e3d0235a42188bbf7",
+   "0500b5e952916125fa6683e30f91f50c4fa4e34a",
+   "0254b078945f915777a2f27157327aa5f9c2b201"
   ],
-  "lead_article_id": "f5685b3a9a9ffa357855ed354c79039edd6e1c8d",
-  "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/south-korea-s-pickle-ai-agent-is-a-homegrown-rival-to-meta-s-muse",
+  "lead_article_id": "4bed3de326c4f72d38a7332e6b67a75df31c7e03",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
   "source_name": "Bloomberg",
-  "first_reported_by": "Neowin",
-  "original_headline": "South Korea’s Pickle AI Agent Is a Homegrown Rival to Meta’s Muse",
-  "headline": "South Korea’s Pickle AI Agent Is a Homegrown Rival to Meta’s Muse",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
+  "headline": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
   "rewritten": false,
-  "description": "The homegrown service was created by a small group of engineers",
+  "description": "Allstate Corp. was hit by artificial intelligence-driven cyberattacks last month, the latest in a spate of breaches that have sparked turmoil at US insurers.",
   "outlets": [
    "Bloomberg",
    "TechCrunch",
-   "The Verge",
-   "Digital Trends",
-   "Meta",
-   "Neowin",
-   "Thurrott",
-   "Windows Central"
+   "BleepingComputer",
+   "CIO Dive",
+   "Dark Reading",
+   "SecurityWeek",
+   "TechRadar",
+   "Help Net Security"
   ],
   "outlet_count": 8,
   "topics": [
-   "ai",
-   "social",
-   "microsoft"
+   "security",
+   "cloud"
   ],
-  "score": 4.866786,
-  "first_seen": "2026-12-15T17:22:01Z",
-  "last_updated": "2026-12-16T15:30:21Z",
-  "peak_score": 4.866786,
-  "best_rank": 6,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "score": 4.631778,
+  "first_seen": "2026-12-15T22:33:36Z",
+  "last_updated": "2026-12-16T22:23:17Z",
+  "peak_score": 4.631778,
+  "best_rank": 12,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "651d5807e6ad00f93e2ff0a158676ccae63c7f73",
@@ -532,13 +910,49 @@
   "last_seen": "2026-12-16T04:17:11.570578Z"
  },
  {
+  "id": "03a3da5ba824d714c0673b28b6c0f96c3cd06cb8",
+  "article_ids": [
+   "03a3da5ba824d714c0673b28b6c0f96c3cd06cb8",
+   "7caf1e7af9db69f4bed569c825e573ba4155570f",
+   "e47df684e51ccb8c595bedc507eba569149a044a",
+   "255ea578dc5411c533c8845b6cc752ed314a3095",
+   "5eb82d852853d94973bf78c6c127f2025d6df2dc",
+   "3bfcebce91af20096da7daebb4d616d038e74f5d"
+  ],
+  "lead_article_id": "3bfcebce91af20096da7daebb4d616d038e74f5d",
+  "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "Mashable",
+  "original_headline": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
+  "headline": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
+  "rewritten": false,
+  "description": "Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.",
+  "outlets": [
+   "The New York Times",
+   "BBC News",
+   "Engadget",
+   "Politico",
+   "Mashable",
+   "Neowin"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "social"
+  ],
+  "score": 4.573229,
+  "first_seen": "2026-12-16T13:30:00Z",
+  "last_updated": "2026-12-16T20:57:22Z",
+  "peak_score": 4.573229,
+  "best_rank": 8,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
   "id": "00cb93b9a232175482ca1089a53417943ca1b5a9",
   "article_ids": [
    "e9f6f05f076a033e2cfd7dff88a7a71dd9c35b5f",
    "00cb93b9a232175482ca1089a53417943ca1b5a9",
    "529869b17206bd0e3534a19b82be05e8bcca47a0",
    "3749dfefdf536ce4fdc920237357e2400092a112",
-   "f52831b73035f5d53a06a22f46514c3f8d73e97a",
    "6bd5dc429bee0b528c5a7595fe656edb058d52e8",
    "5708428973e8336fa9444097f79d064c2ad1791b",
    "84a1631960ff042c1eeecd70bfb1406f0f22d3ea"
@@ -562,15 +976,14 @@
   ],
   "outlet_count": 7,
   "topics": [
-   "security",
-   "microsoft"
+   "security"
   ],
-  "score": 4.506918,
+  "score": 2.489574,
   "first_seen": "2026-12-14T11:03:06Z",
   "last_updated": "2026-12-16T15:25:00Z",
   "peak_score": 4.506918,
   "best_rank": 7,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "d2335a83c7493fc319b0e5505b73692b4780d617",
@@ -612,76 +1025,81 @@
   "last_seen": "2026-12-16T04:17:11.570578Z"
  },
  {
-  "id": "03a3da5ba824d714c0673b28b6c0f96c3cd06cb8",
-  "article_ids": [
-   "03a3da5ba824d714c0673b28b6c0f96c3cd06cb8",
-   "7caf1e7af9db69f4bed569c825e573ba4155570f",
-   "e47df684e51ccb8c595bedc507eba569149a044a",
-   "255ea578dc5411c533c8845b6cc752ed314a3095"
-  ],
-  "lead_article_id": "255ea578dc5411c533c8845b6cc752ed314a3095",
-  "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
-  "source_name": "BBC News",
-  "first_reported_by": "Mashable",
-  "original_headline": "Meta launches changes for teens in US following $18bn settlement",
-  "headline": "Meta launches changes for teens in US following $18bn settlement",
-  "rewritten": false,
-  "description": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-  "outlets": [
-   "BBC News",
-   "Engadget",
-   "Politico",
-   "Mashable"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "social",
-   "business"
-  ],
-  "score": 3.93448,
-  "first_seen": "2026-12-16T13:30:00Z",
-  "last_updated": "2026-12-16T13:31:55Z",
-  "peak_score": 3.93448,
-  "best_rank": 8,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
   "id": "da4ac4283facf9325d273294ff67ecc9b8b1f458",
   "article_ids": [
    "da4ac4283facf9325d273294ff67ecc9b8b1f458",
    "834c899743eec86d0845b24dec2c8627c4fed8c0",
-   "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
-   "0235d4688106c289bcf97a4b6246437cd49cb368",
-   "524cb5790f4902a6d6e33ded9816fbfc130663a4",
-   "7ff5ca552d8dda86bb0864fb8fff13a1dac576f9"
+   "7160f061aeac9c90e7ae78e3209de776f343cc6f",
+   "5315fd38f9158b30f10514b795f4e8478f802a91",
+   "25b9ac3f13021b276cb6b4468d86594ea94b59f9",
+   "315fa576ef828460e8baa41c2e2ea432e06d8359",
+   "418bc006d459475cfaa13e96655925ba90ce649f",
+   "c09e079366ebc2ad5dc78a1ebddc75617b79bdf0",
+   "7c8244d1623c10b864eb8efbfe9d76708b085ed2",
+   "6fbaeb5a8eb5369dd2f212c21cf80833324cd291"
   ],
-  "lead_article_id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-  "source_name": "The Verge",
+  "lead_article_id": "7c8244d1623c10b864eb8efbfe9d76708b085ed2",
+  "url": "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook",
+  "source_name": "CNET",
   "first_reported_by": "Android Authority",
-  "original_headline": "Gemini’s computer use is now free on Mac",
-  "headline": "Gemini’s computer use is now free on Mac",
+  "original_headline": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
+  "headline": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
   "rewritten": false,
-  "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+  "description": "You can create your own custom “show” that includes music and more.",
   "outlets": [
-   "Engadget",
-   "The Verge",
+   "CNET",
+   "9to5Google",
    "Android Authority",
    "Digital Trends",
-   "MacRumors"
+   "Google",
+   "The Next Web"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 3.8002,
+  "first_seen": "2026-12-15T12:28:16Z",
+  "last_updated": "2026-12-16T21:52:30Z",
+  "peak_score": 3.8002,
+  "best_rank": 8,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "4ffe440aa5cbd78f714504d35955282b8ed35de2",
+  "article_ids": [
+   "4ffe440aa5cbd78f714504d35955282b8ed35de2",
+   "4eca2237cec59873fbbefb895caf73e06fa589f3",
+   "3cec60e80b7af1c0c3f87e47c82a71d649eafa30",
+   "908b7a20544b83eb094326120b92b9e37fa78667",
+   "9abbf49cb079ece059034866a733893f5a09105b"
+  ],
+  "lead_article_id": "4ffe440aa5cbd78f714504d35955282b8ed35de2",
+  "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+  "headline": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+  "rewritten": false,
+  "description": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year.",
+  "outlets": [
+   "TechCrunch",
+   "The Verge",
+   "CNET",
+   "9to5Mac",
+   "Android Central"
   ],
   "outlet_count": 5,
   "topics": [
-   "ai",
-   "google",
-   "apple"
+   "social"
   ],
-  "score": 3.748688,
-  "first_seen": "2026-12-15T12:28:16Z",
-  "last_updated": "2026-12-16T03:15:56Z",
-  "peak_score": 3.748688,
-  "best_rank": 8,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
+  "score": 3.764975,
+  "first_seen": "2026-12-16T13:30:00Z",
+  "last_updated": "2026-12-16T21:35:35Z",
+  "peak_score": 3.764975,
+  "best_rank": 15,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "af0cb2068752406ecfb230c65600acb543311650",
@@ -726,6 +1144,43 @@
   "peak_score": 3.734163,
   "best_rank": 7,
   "last_seen": "2026-12-16T15:56:14.166699Z"
+ },
+ {
+  "id": "49dcec8d857afc447293d0787aa00f0d41a7a783",
+  "article_ids": [
+   "49dcec8d857afc447293d0787aa00f0d41a7a783",
+   "568891ffb53679e41f29efbde1f30492df567893",
+   "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+   "e856aa3d514edf26cece683b808ca8190d3bde9c",
+   "9cfe4d310efcc2c56a93125ee85eafc84a64c89d"
+  ],
+  "lead_article_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Android Authority",
+  "original_headline": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+  "headline": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+  "rewritten": false,
+  "description": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch.",
+  "outlets": [
+   "Tom's Hardware",
+   "9to5Mac",
+   "Android Authority",
+   "Decrypt",
+   "XDA"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "mobile",
+   "security"
+  ],
+  "score": 3.460031,
+  "first_seen": "2026-12-16T10:00:31Z",
+  "last_updated": "2026-12-16T22:15:02Z",
+  "peak_score": 3.460031,
+  "best_rank": 16,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "bcb1e0bf3ef2fba7957c4db7e6caea58c7804f2a",
@@ -800,7 +1255,8 @@
    "d546dfce04761f39bbc3c179b4e55d2a7626de45",
    "55780fcdc52f3acce16d8751cf84f30a2c3ddacb",
    "6623064f3da164f387bd4fe5151d10cfdbd052e0",
-   "cc723ecfda4d982f8b8f28beb3473f220a3d2446"
+   "cc723ecfda4d982f8b8f28beb3473f220a3d2446",
+   "2e8435d10678832bf1451a59c07d7ce0604eab1b"
   ],
   "lead_article_id": "cc723ecfda4d982f8b8f28beb3473f220a3d2446",
   "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
@@ -817,20 +1273,56 @@
    "Android Central",
    "Android Police",
    "Neowin",
+   "PC Gamer",
    "TechRadar",
    "TechSpot"
   ],
-  "outlet_count": 8,
+  "outlet_count": 9,
   "topics": [
    "chips",
-   "google"
+   "google",
+   "mobile"
   ],
-  "score": 3.419653,
+  "score": 2.681644,
   "first_seen": "2026-12-15T04:35:01Z",
-  "last_updated": "2026-12-16T15:26:57Z",
+  "last_updated": "2026-12-16T16:11:55Z",
   "peak_score": 3.419653,
   "best_rank": 9,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "a3145b5d142a9229749bdacc61b09e9d6272c28a",
+  "article_ids": [
+   "a3145b5d142a9229749bdacc61b09e9d6272c28a",
+   "1d0dc0b3cb147c48e3cbc0f0020ad407fbf88756",
+   "fa825985ca009140cea53da9d09d30c59831ca13",
+   "b54774a18c80c21309dc8c15b5b35a8c85f2104b"
+  ],
+  "lead_article_id": "a3145b5d142a9229749bdacc61b09e9d6272c28a",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+  "headline": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The New York Times",
+   "The Wall Street Journal",
+   "DatacenterDynamics",
+   "EE Times"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 3.367974,
+  "first_seen": "2026-12-16T10:42:00Z",
+  "last_updated": "2026-12-16T22:37:16Z",
+  "peak_score": 3.367974,
+  "best_rank": 17,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
@@ -896,6 +1388,76 @@
   "peak_score": 3.305902,
   "best_rank": 13,
   "last_seen": "2026-12-16T15:56:14.166699Z"
+ },
+ {
+  "id": "569adeef65f0065a122f331625e6374ecc67e06e",
+  "article_ids": [
+   "569adeef65f0065a122f331625e6374ecc67e06e",
+   "810c80bda0dfc6362f5ccd4403746c315f7e6879",
+   "9edcf68dcabca9ec4c8c1b45509682c2cac64a6f",
+   "c415266cbe7125e5a670707aaf2b64abd739c68c"
+  ],
+  "lead_article_id": "c415266cbe7125e5a670707aaf2b64abd739c68c",
+  "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Electrek",
+  "original_headline": "Tesla kicks off regulatory push to bring robotaxi service to California",
+  "headline": "Tesla kicks off regulatory push to bring robotaxi service to California",
+  "rewritten": false,
+  "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+  "outlets": [
+   "TechCrunch",
+   "Electrek",
+   "InsideEVs",
+   "Teslarati"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ev",
+   "google",
+   "policy"
+  ],
+  "score": 3.26094,
+  "first_seen": "2026-12-16T15:59:07Z",
+  "last_updated": "2026-12-16T22:30:49Z",
+  "peak_score": 3.26094,
+  "best_rank": 18,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "68892bfc800a1c6ea6cc895bb2d48d283efbf9d5",
+  "article_ids": [
+   "68892bfc800a1c6ea6cc895bb2d48d283efbf9d5",
+   "07a97e6e0ca072f7d30c1d90d327f7cfc97071c6",
+   "aecdad9aea9bbe9427bd3d4f620eb681126def63",
+   "75e6b199c23ddfd321e2eb69b1866106d92d25c4",
+   "35cd18403ad376e77dc455e2ae4226263f187798"
+  ],
+  "lead_article_id": "68892bfc800a1c6ea6cc895bb2d48d283efbf9d5",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round",
+  "headline": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round",
+  "rewritten": false,
+  "description": "Corporate spending management platform Ramp has raised a new funding round at a $78 billion valuation, marking its third large financing deal of the year and cementing its place as one of the world’s most valuable…",
+  "outlets": [
+   "Bloomberg",
+   "Reuters",
+   "TechCrunch",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "score": 3.243115,
+  "first_seen": "2026-12-16T13:00:14Z",
+  "last_updated": "2026-12-16T19:14:46Z",
+  "peak_score": 3.243115,
+  "best_rank": 19,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "cbd8232e63e321ddc3d6b442c26aba8b0f2718f4",
@@ -1031,72 +1593,40 @@
   "last_seen": "2026-12-16T15:56:14.166699Z"
  },
  {
-  "id": "81019a0fc109dadf61685c7ce2840c64963cded1",
+  "id": "4afa42db7b1f7a2cee9a936a1cde167b5dc53a89",
   "article_ids": [
-   "81019a0fc109dadf61685c7ce2840c64963cded1",
-   "c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
-   "c78e54e87cae9a84c01c7b50abd3b6c0e59563ce"
+   "4afa42db7b1f7a2cee9a936a1cde167b5dc53a89",
+   "1047c897cfec58bd3104e41726a1e626a5a0b953",
+   "dbde044a9fb0e43511c61aefc025044ff4d26d88",
+   "b58f395e0bf103549574fa0de870fb7da5d7abed",
+   "24d5705315e06601bf4be2b2a10e142e0b837d0a",
+   "d8ba55a853df86969899c66c3ff95e69f25dec47"
   ],
-  "lead_article_id": "81019a0fc109dadf61685c7ce2840c64963cded1",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ",
-  "source_name": "Associated Press",
-  "first_reported_by": "Associated Press",
-  "original_headline": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
-  "headline": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+  "lead_article_id": "4afa42db7b1f7a2cee9a936a1cde167b5dc53a89",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "AI is getting smarter — and better at hiding what it’s up to",
+  "headline": "AI is getting smarter — and better at hiding what it’s up to",
   "rewritten": false,
-  "description": "",
+  "description": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August…",
   "outlets": [
-   "Associated Press",
    "The Verge",
-   "TechSpot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "score": 3.162337,
-  "first_seen": "2026-12-16T14:00:20Z",
-  "last_updated": "2026-12-16T15:31:00Z",
-  "peak_score": 3.162337,
-  "best_rank": 14,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
-  "id": "4bed3de326c4f72d38a7332e6b67a75df31c7e03",
-  "article_ids": [
-   "4bed3de326c4f72d38a7332e6b67a75df31c7e03",
-   "6e041aacb59626e3b58453f4e2f32d776f3e6330",
-   "1768695a9eb5150683586e2cec848aacaeafd9d3",
-   "dc6d29a5adafcfce36555f25331ad0e85f3d191e",
-   "81ddb808842755d52caa57dc91bf409a9b4c11cf"
-  ],
-  "lead_article_id": "4bed3de326c4f72d38a7332e6b67a75df31c7e03",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
-  "headline": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
-  "rewritten": false,
-  "description": "Allstate Corp. was hit by artificial intelligence-driven cyberattacks last month, the latest in a spate of breaches that have sparked turmoil at US insurers.",
-  "outlets": [
-   "Bloomberg",
-   "TechCrunch",
-   "BleepingComputer",
-   "SecurityWeek",
-   "Help Net Security"
+   "Wired",
+   "TechRadar",
+   "The Decoder",
+   "Google Cloud"
   ],
   "outlet_count": 5,
   "topics": [
-   "security",
-   "cloud"
+   "ai"
   ],
-  "score": 3.097559,
-  "first_seen": "2026-12-15T22:33:36Z",
-  "last_updated": "2026-12-16T11:31:30Z",
-  "peak_score": 3.097559,
-  "best_rank": 16,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "score": 3.159376,
+  "first_seen": "2026-12-15T01:25:50Z",
+  "last_updated": "2026-12-16T20:45:00Z",
+  "peak_score": 3.159376,
+  "best_rank": 20,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "262d0a58f9da84b87d0c75409c741df7157ad88b",
@@ -1186,35 +1716,39 @@
   "last_seen": "2026-12-16T04:17:11.570578Z"
  },
  {
-  "id": "4ffe440aa5cbd78f714504d35955282b8ed35de2",
+  "id": "552afa1b1a9c7eaec99da2c4263cd84593cdc4be",
   "article_ids": [
-   "4ffe440aa5cbd78f714504d35955282b8ed35de2",
-   "4eca2237cec59873fbbefb895caf73e06fa589f3",
-   "3cec60e80b7af1c0c3f87e47c82a71d649eafa30"
+   "552afa1b1a9c7eaec99da2c4263cd84593cdc4be",
+   "9dd17da030a778270ab512cf7ac641e1603d2029",
+   "fdb8c2d24573fd1b1795d0e68e62beb1a9ec9cfa",
+   "70249fbb304e72e7eb3b36c7e2a0a57359cc2369"
   ],
-  "lead_article_id": "4ffe440aa5cbd78f714504d35955282b8ed35de2",
-  "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-  "source_name": "The Verge",
-  "first_reported_by": "The Verge",
-  "original_headline": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-  "headline": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+  "lead_article_id": "fdb8c2d24573fd1b1795d0e68e62beb1a9ec9cfa",
+  "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
+  "source_name": "Financial Times",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+  "headline": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
   "rewritten": false,
-  "description": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year.",
+  "description": "Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems",
   "outlets": [
-   "TechCrunch",
-   "The Verge",
-   "9to5Mac"
+   "Financial Times",
+   "Decrypt",
+   "The Block",
+   "Slashdot"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
-   "social"
+   "ai",
+   "security",
+   "crypto"
   ],
-  "score": 3.018992,
-  "first_seen": "2026-12-16T13:30:00Z",
-  "last_updated": "2026-12-16T15:34:04Z",
-  "peak_score": 3.018992,
-  "best_rank": 17,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "score": 3.043465,
+  "first_seen": "2026-12-16T11:00:00Z",
+  "last_updated": "2026-12-16T20:36:03Z",
+  "peak_score": 3.043465,
+  "best_rank": 21,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "651e7e4ade0be8009b65298fb993e3523a71cd66",
@@ -1368,6 +1902,106 @@
   "last_seen": "2026-12-16T15:56:14.166699Z"
  },
  {
+  "id": "628aa122ff78eb021ada33dc6ab188a38d313af5",
+  "article_ids": [
+   "628aa122ff78eb021ada33dc6ab188a38d313af5",
+   "aea8713510815f78a0bb0da131fbb3e4c281726e",
+   "d37b44aebecbde386691665912dd70f3f7de22eb"
+  ],
+  "lead_article_id": "aea8713510815f78a0bb0da131fbb3e4c281726e",
+  "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Decoder",
+  "original_headline": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+  "headline": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+  "rewritten": false,
+  "description": "Early users praise voice-activated tool to control computers, but also raise questions about privacy and token requirements",
+  "outlets": [
+   "Financial Times",
+   "Engadget",
+   "The Decoder"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.648642,
+  "first_seen": "2026-12-16T14:03:42Z",
+  "last_updated": "2026-12-16T21:00:00Z",
+  "peak_score": 2.648642,
+  "best_rank": 24,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "14465fb702c69ef85287a0ac00c63cdcb6b57f8d",
+  "article_ids": [
+   "14465fb702c69ef85287a0ac00c63cdcb6b57f8d",
+   "f3437b1a31cc01feb1696bf45cc5891536fa48e1",
+   "c48bd5621c87703b6b2d4a4f4491eac2e94c21cc",
+   "3ef58f4a296a73a0fbe9c0c40a5007af84f1fe02"
+  ],
+  "lead_article_id": "c48bd5621c87703b6b2d4a4f4491eac2e94c21cc",
+  "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "headline": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "rewritten": false,
+  "description": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
+  "outlets": [
+   "BleepingComputer",
+   "Network World",
+   "SecurityWeek",
+   "The Hacker News"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "cloud",
+   "security"
+  ],
+  "score": 2.645405,
+  "first_seen": "2026-12-16T06:26:32Z",
+  "last_updated": "2026-12-16T20:49:06Z",
+  "peak_score": 2.645405,
+  "best_rank": 25,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "fe75d1ac1587818b7308dd74f8f9a42c6e00c3d6",
+  "article_ids": [
+   "fe75d1ac1587818b7308dd74f8f9a42c6e00c3d6",
+   "8084db0a1cc2ddb9919395824da5773606f067f4",
+   "6fcec3adce9d4e98093e04e719a2144ba801fb40",
+   "8173df42b08e210b2396f801aca4eee2062489be",
+   "909e867405aefb734d64c5e1a180a5d10ed2606d"
+  ],
+  "lead_article_id": "8084db0a1cc2ddb9919395824da5773606f067f4",
+  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "AI agents are running into a busywork problem",
+  "headline": "AI agents are running into a busywork problem",
+  "rewritten": false,
+  "description": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+  "outlets": [
+   "TechCrunch",
+   "Tom's Hardware",
+   "SiliconANGLE",
+   "TechRadar",
+   "The Decoder"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.613418,
+  "first_seen": "2026-12-15T17:05:00Z",
+  "last_updated": "2026-12-16T19:05:00Z",
+  "peak_score": 2.613418,
+  "best_rank": 26,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
   "id": "5353a070fc49cf92008d06765bc56f104bf18d56",
   "article_ids": [
    "c34c0278071570dd0abd5a3539c0db553d06d995",
@@ -1506,37 +2140,72 @@
   "last_seen": "2026-12-16T04:17:11.570578Z"
  },
  {
-  "id": "49dcec8d857afc447293d0787aa00f0d41a7a783",
+  "id": "b129bdfc3fcdb5947a016edad5b0e7409ab920c5",
   "article_ids": [
-   "49dcec8d857afc447293d0787aa00f0d41a7a783",
-   "568891ffb53679e41f29efbde1f30492df567893",
-   "f9b95e78cb7b4e0ca00c0268740701394f87793b"
+   "b129bdfc3fcdb5947a016edad5b0e7409ab920c5",
+   "dd4a2072a83c13996b894140cafd3455fa8b92c8",
+   "362d60363c95f52682a83882d7a5aaaf068bd179",
+   "e88e6d8cd6a4fb76f3507b934627166a49360b8b"
   ],
-  "lead_article_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Android Authority",
-  "original_headline": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
-  "headline": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+  "lead_article_id": "362d60363c95f52682a83882d7a5aaaf068bd179",
+  "url": "https://www.cnet.com/tech/mobile/dune-part-three-smart-ring",
+  "source_name": "CNET",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Dune: Part Three Now Has Its Own Smart Ring",
+  "headline": "Dune: Part Three Now Has Its Own Smart Ring",
   "rewritten": false,
-  "description": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch.",
+  "description": "It comes with an exclusive Ultrahuman app experience.",
   "outlets": [
-   "Tom's Hardware",
-   "9to5Mac",
-   "Android Authority"
+   "CNET",
+   "Android Central",
+   "GSMArena",
+   "TechRadar"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
-   "ai",
-   "mobile",
-   "apple"
+   "mobile"
   ],
-  "score": 2.518549,
-  "first_seen": "2026-12-16T10:00:31Z",
-  "last_updated": "2026-12-16T14:15:56Z",
-  "peak_score": 2.518549,
-  "best_rank": 21,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
+  "score": 2.505505,
+  "first_seen": "2026-12-16T12:00:00Z",
+  "last_updated": "2026-12-16T20:44:02Z",
+  "peak_score": 2.505505,
+  "best_rank": 24,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
+ },
+ {
+  "id": "8e2b8662f7727c96b66b6904eabde5d437c493bb",
+  "article_ids": [
+   "f364e69f55307059f7f48f2ad916363003b73ead",
+   "0a5db8de925e45462fbc434d89bf80915252baf9",
+   "8e2b8662f7727c96b66b6904eabde5d437c493bb",
+   "1f0fa2569a654f94888537fd3f00902efd86eb21",
+   "050ab3886fd14a5d6ff65d0e18e31fb80abf07b2"
+  ],
+  "lead_article_id": "1f0fa2569a654f94888537fd3f00902efd86eb21",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Neowin",
+  "original_headline": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+  "headline": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+  "rewritten": false,
+  "description": "OpenAI said it’s been able to persuade more website owners to unblock its artificial intelligence assistant, a key development in its push to bring so-called AI agents into the mainstream.",
+  "outlets": [
+   "Bloomberg",
+   "9to5Mac",
+   "Computerworld",
+   "Neowin",
+   "TechRadar"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.481896,
+  "first_seen": "2026-12-15T07:20:01Z",
+  "last_updated": "2026-12-16T18:56:19Z",
+  "peak_score": 2.481896,
+  "best_rank": 30,
+  "last_seen": "2026-12-16T23:01:02.033606Z"
  },
  {
   "id": "53375a4d2e5569f6ab4c77f9f78f46c0ce5ced43",
@@ -1642,37 +2311,6 @@
   "last_updated": "2026-12-16T12:49:00Z",
   "peak_score": 2.473138,
   "best_rank": 23,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
-  "id": "b129bdfc3fcdb5947a016edad5b0e7409ab920c5",
-  "article_ids": [
-   "b129bdfc3fcdb5947a016edad5b0e7409ab920c5",
-   "dd4a2072a83c13996b894140cafd3455fa8b92c8",
-   "362d60363c95f52682a83882d7a5aaaf068bd179"
-  ],
-  "lead_article_id": "362d60363c95f52682a83882d7a5aaaf068bd179",
-  "url": "https://www.cnet.com/tech/mobile/dune-part-three-smart-ring",
-  "source_name": "CNET",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Dune: Part Three Now Has Its Own Smart Ring",
-  "headline": "Dune: Part Three Now Has Its Own Smart Ring",
-  "rewritten": false,
-  "description": "It comes with an exclusive Ultrahuman app experience.",
-  "outlets": [
-   "CNET",
-   "Android Central",
-   "TechRadar"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "mobile"
-  ],
-  "score": 2.452226,
-  "first_seen": "2026-12-16T12:00:00Z",
-  "last_updated": "2026-12-16T12:02:00Z",
-  "peak_score": 2.452226,
-  "best_rank": 24,
   "last_seen": "2026-12-16T15:56:14.166699Z"
  },
  {
@@ -1818,351 +2456,6 @@
   "last_updated": "2026-12-15T21:16:07Z",
   "peak_score": 2.339843,
   "best_rank": 22,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
- },
- {
-  "id": "31f34208fbf1a60cc1d5ad9d0dec7f801488d0a6",
-  "article_ids": [
-   "31f34208fbf1a60cc1d5ad9d0dec7f801488d0a6",
-   "f254f26226edd83aa2b72c19a050e105e0267ce8",
-   "b54bb8b9c2cd5e0dbf7e8e04663504aa79088d58",
-   "d454583ac73b081cc73b7836681a2fdc713e517b",
-   "38d72831f025706885db07d4c0ed5c4a1e8411f2",
-   "e36437441bb76fd301dcb2a2986b46e7e3594080"
-  ],
-  "lead_article_id": "31f34208fbf1a60cc1d5ad9d0dec7f801488d0a6",
-  "url": "https://9to5mac.com/2026/12/15/apple-home-collection-first-impressions-of-lgs-thermostat-and-indoor-camera",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple Home Collection: First impressions of LG’s thermostat and indoor camera",
-  "headline": "Apple Home Collection: First impressions of LG’s thermostat and indoor camera",
-  "rewritten": false,
-  "description": "The first wave of Apple Home Collection smart home products will be widely available tomorrow, including availability at Apple Stores.",
-  "outlets": [
-   "9to5Mac",
-   "Apple Newsroom",
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "apple"
-  ],
-  "score": 2.320739,
-  "first_seen": "2026-12-15T14:00:14Z",
-  "last_updated": "2026-12-16T14:57:30Z",
-  "peak_score": 2.320739,
-  "best_rank": 27,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
-  "id": "f884a6d05e97d808eaf548c1c90a44c17b177480",
-  "article_ids": [
-   "8c82663ca4dc4f58500705ed6fab1805c9f6de78",
-   "73c255d896720e675a33ade59c59af992cc1d740",
-   "ac90202dc58757f5126bf73e27c0404ab65975d1",
-   "f815d8508230b9a94682d705294fdc82cc8fa27d",
-   "8dc28c83a1500b5456f34b50091b9c0883a6ae88",
-   "f884a6d05e97d808eaf548c1c90a44c17b177480"
-  ],
-  "lead_article_id": "ac90202dc58757f5126bf73e27c0404ab65975d1",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-regulation-should-be-done-for-global-good-murphy-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "The Next Web",
-  "original_headline": "US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy",
-  "headline": "US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy",
-  "rewritten": false,
-  "description": "Former representative from Florida Stephanie Murphy said that she doesn't expect that Trump and Xi will discuss AI regulation during their G20 dinner meeting, but that guardrails between the two countries should get put…",
-  "outlets": [
-   "Bloomberg",
-   "South China Morning Post",
-   "Fast Company",
-   "The Next Web"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "policy"
-  ],
-  "score": 2.311109,
-  "first_seen": "2026-12-15T08:17:55Z",
-  "last_updated": "2026-12-15T22:00:15Z",
-  "peak_score": 2.311109,
-  "best_rank": 21,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
- },
- {
-  "id": "00db4adb80cb6c0c517080058470ee35e3b0743f",
-  "article_ids": [
-   "00db4adb80cb6c0c517080058470ee35e3b0743f",
-   "4d96fd5f89c7b855a41c5cb1a0fd6dd605f6c4d7",
-   "97802b860bc0e92781568b4e6cde23917e1c231e",
-   "ccfc0238591fdefad4f92488e1d87a2db39c10e4"
-  ],
-  "lead_article_id": "00db4adb80cb6c0c517080058470ee35e3b0743f",
-  "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness",
-  "source_name": "ZDNET",
-  "first_reported_by": "ZDNET",
-  "original_headline": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-  "headline": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-  "rewritten": false,
-  "description": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
-  "outlets": [
-   "ZDNET",
-   "TechRadar",
-   "The Decoder",
-   "The Next Web"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 2.296128,
-  "first_seen": "2026-12-15T18:30:20Z",
-  "last_updated": "2026-12-16T14:31:13Z",
-  "peak_score": 2.296128,
-  "best_rank": 28,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
-  "id": "4748c421f257ce2ceb8c53a6b52ff3c9a5af98ed",
-  "article_ids": [
-   "4748c421f257ce2ceb8c53a6b52ff3c9a5af98ed",
-   "afce8991c68d63e88c00bdddd40a6f250a1ca40e",
-   "a2518be6579baa1fd626a018a8d2305f71d8534c"
-  ],
-  "lead_article_id": "afce8991c68d63e88c00bdddd40a6f250a1ca40e",
-  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-  "source_name": "TechCrunch",
-  "first_reported_by": "The New Stack",
-  "original_headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
-  "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
-  "rewritten": false,
-  "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-  "outlets": [
-   "TechCrunch",
-   "VentureBeat",
-   "The New Stack"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "ai"
-  ],
-  "score": 1.889539,
-  "first_seen": "2026-12-15T16:20:57Z",
-  "last_updated": "2026-12-15T21:43:00Z",
-  "peak_score": 2.291484,
-  "best_rank": 24,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
- },
- {
-  "id": "4d9baf3a7832b75a7f8c8c68f624a63ffa1571d4",
-  "article_ids": [
-   "4d9baf3a7832b75a7f8c8c68f624a63ffa1571d4",
-   "377cf3ea1d2d5e44f7def33c43683aa27bab82ba",
-   "a267d3776472015aaf499e27e38c88f59720d522",
-   "aba5a762c94477cc932774befc6018233881d582",
-   "835b9d520999fc40ef8f2eb6715c8b4aabac00ca",
-   "9e9156be83af2b740be8b85a6b5d5410f0f29c11"
-  ],
-  "lead_article_id": "377cf3ea1d2d5e44f7def33c43683aa27bab82ba",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas",
-  "source_name": "Bloomberg",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-  "headline": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-  "rewritten": false,
-  "description": "Taiwan Semiconductor Manufacturing Co. has selected the site for a $22.6 billion plant in Texas, moving ahead with a major expansion in US chipmaking.",
-  "outlets": [
-   "Bloomberg",
-   "The Information",
-   "DigiTimes",
-   "TechSpot"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "business",
-   "chips"
-  ],
-  "score": 2.271471,
-  "first_seen": "2026-12-15T03:55:00Z",
-  "last_updated": "2026-12-16T13:08:00Z",
-  "peak_score": 2.271471,
-  "best_rank": 29,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
-  "id": "68892bfc800a1c6ea6cc895bb2d48d283efbf9d5",
-  "article_ids": [
-   "68892bfc800a1c6ea6cc895bb2d48d283efbf9d5",
-   "07a97e6e0ca072f7d30c1d90d327f7cfc97071c6"
-  ],
-  "lead_article_id": "68892bfc800a1c6ea6cc895bb2d48d283efbf9d5",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round",
-  "headline": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round",
-  "rewritten": false,
-  "description": "Corporate spending management platform Ramp has raised a new funding round at a $78 billion valuation, marking its third large financing deal of the year and cementing its place as one of the world’s most valuable…",
-  "outlets": [
-   "Bloomberg",
-   "TechCrunch"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business"
-  ],
-  "score": 2.246972,
-  "first_seen": "2026-12-16T13:00:14Z",
-  "last_updated": "2026-12-16T15:54:58Z",
-  "peak_score": 2.246972,
-  "best_rank": 30,
-  "last_seen": "2026-12-16T15:56:14.166699Z"
- },
- {
-  "id": "2f78a96329360ca600d17f548c758a36b08da3e2",
-  "article_ids": [
-   "2f78a96329360ca600d17f548c758a36b08da3e2",
-   "954aa5df2ae1a4c327b2704ceb0e9e8e63ef5b53",
-   "3d5046a9fa7eb530a7eaea151119dd263fc2e698",
-   "e8bfdd205718697300ef2a97d01b0c3f1e458b6e",
-   "da18df1ac7b7b05fbe280f20ae1d6ab7d07638e9"
-  ],
-  "lead_article_id": "e8bfdd205718697300ef2a97d01b0c3f1e458b6e",
-  "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Windows Central",
-  "original_headline": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2",
-  "headline": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2",
-  "rewritten": false,
-  "description": "Microsoft has announced that it is removing legacy BIOS boot support from future versions of Windows.",
-  "outlets": [
-   "Tom's Hardware",
-   "Neowin",
-   "TechSpot",
-   "Windows Central",
-   "XDA"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 2.066678,
-  "first_seen": "2026-12-14T22:49:32Z",
-  "last_updated": "2026-12-15T20:40:00Z",
-  "peak_score": 2.066678,
-  "best_rank": 28,
-  "last_seen": "2026-12-16T02:05:23.898067Z"
- },
- {
-  "id": "22bd5f286d96ec67c384a04a255eac269b957f09",
-  "article_ids": [
-   "22bd5f286d96ec67c384a04a255eac269b957f09",
-   "b9000241f00dccc7b4a35e142f97f551bf53659d",
-   "2731a4f16e71a0857345895f2b5fd36aca5ad78c",
-   "6cf2189320134e6974fecf95680f4588c5012560",
-   "2b9784f8373f9c7b9be4b5fec9fa5c478e401321",
-   "3c2b469698d75b1b882d5120ff58ad836c859049",
-   "1efa9c3108c0a0718eaedde314a3c3af8da34a21",
-   "386723dec8238fe57dfe077e3642e2e587d597fa",
-   "703843820fc6d1c6af99185348e1cbd4f9380e24"
-  ],
-  "lead_article_id": "22bd5f286d96ec67c384a04a255eac269b957f09",
-  "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Nvidia tells Amazon it can delay chip payments for up to a year",
-  "headline": "Nvidia tells Amazon it can delay chip payments for up to a year",
-  "rewritten": false,
-  "description": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "South China Morning Post",
-   "The Information",
-   "CoinDesk",
-   "Neowin",
-   "TechSpot"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "chips",
-   "ai"
-  ],
-  "score": 1.982267,
-  "first_seen": "2026-12-15T05:00:17Z",
-  "last_updated": "2026-12-15T19:56:00Z",
-  "peak_score": 1.982267,
-  "best_rank": 25,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
- },
- {
-  "id": "2fb18c80dfa3ad83c8a18ef88382ffa4b7df2a45",
-  "article_ids": [
-   "2fb18c80dfa3ad83c8a18ef88382ffa4b7df2a45",
-   "8dbcbed4e62600db1294fc5aea297e8ff5c5793c",
-   "ad54c03f7896326a8353ae81b6a836b64a85e41d",
-   "d052001a2b865f8b4bacb83d9c12bd54830bace6",
-   "afba2d98513ca45948623e03dc16b88f32ca7e45",
-   "60966d9dd8db46839140bde392300ae7de994eaf"
-  ],
-  "lead_article_id": "2fb18c80dfa3ad83c8a18ef88382ffa4b7df2a45",
-  "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "Windows Task Manager loses track of CPU speed after update",
-  "headline": "Windows Task Manager loses track of CPU speed after update",
-  "rewritten": false,
-  "description": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
-  "outlets": [
-   "The Register",
-   "BleepingComputer",
-   "Neowin",
-   "PC Gamer",
-   "PCWorld"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "microsoft",
-   "chips"
-  ],
-  "score": 1.910183,
-  "first_seen": "2026-12-14T18:41:58Z",
-  "last_updated": "2026-12-15T21:28:02Z",
-  "peak_score": 1.910183,
-  "best_rank": 27,
-  "last_seen": "2026-12-16T04:17:11.570578Z"
- },
- {
-  "id": "31fb5c601a464a0def3ad2f29a87b9cc7ed225f8",
-  "article_ids": [
-   "31fb5c601a464a0def3ad2f29a87b9cc7ed225f8",
-   "fc3c0bcec0763e55c2196436e978f1a29aa2d628"
-  ],
-  "lead_article_id": "31fb5c601a464a0def3ad2f29a87b9cc7ed225f8",
-  "url": "https://www.macrumors.com/2026/12/15/apple-savings-interest-rate-3-75-apy",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "Apple Savings Account Interest Rate Increased to 3.75% APY",
-  "headline": "Apple Savings Account Interest Rate Increased to 3.75% APY",
-  "rewritten": false,
-  "description": "Apple has increased the interest rate on its Apple Savings account to an annual percentage yield (APY) of 3.75%, up from 3.5%.",
-  "outlets": [
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.892181,
-  "first_seen": "2026-12-16T03:00:46Z",
-  "last_updated": "2026-12-16T03:37:57Z",
-  "peak_score": 1.892181,
-  "best_rank": 28,
   "last_seen": "2026-12-16T04:17:11.570578Z"
  }
 ]
