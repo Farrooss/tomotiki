@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-17T02:46:22Z",
+ "updated": "2026-12-17T10:29:42Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -34,7 +34,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -67,7 +67,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -100,7 +100,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   }
  },
  "firmware": {
@@ -131,10 +131,18 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "bazzite": {
    "releases": [
+    {
+     "id": "485881791",
+     "version": "45.20261217",
+     "title": "45.20261217: Stable (F45.20261217)",
+     "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261217",
+     "published": "2026-12-17T05:28:42Z",
+     "prerelease": false
+    },
     {
      "id": "484265339",
      "version": "45.20261216",
@@ -168,7 +176,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "rocknix": {
    "releases": [
@@ -269,7 +277,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "knulli": {
    "releases": [
@@ -330,7 +338,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "onion": {
    "releases": [
@@ -455,7 +463,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "spruce": {
    "releases": [
@@ -580,7 +588,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "minui": {
    "releases": [
@@ -705,7 +713,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "nextui": {
    "releases": [
@@ -830,7 +838,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   },
   "crossmix": {
    "releases": [
@@ -867,7 +875,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-17T02:46:22Z"
+   "checked": "2026-12-17T10:29:42Z"
   }
  },
  "games": {
@@ -2000,6 +2008,14 @@
  },
  "changes": [
   {
+   "at": "2026-12-17T10:29:42Z",
+   "kind": "firmware",
+   "text": "Bazzite 45.20261217 released",
+   "firmware_id": "bazzite",
+   "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261217",
+   "at_source": "2026-12-17T05:28:42Z"
+  },
+  {
    "at": "2026-12-16T12:52:27Z",
    "kind": "firmware",
    "text": "Bazzite 45.20261216 released",
@@ -2059,67 +2075,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 1,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 3,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-17T10:29:42Z",
    "items": 4,
    "error": ""
   },
