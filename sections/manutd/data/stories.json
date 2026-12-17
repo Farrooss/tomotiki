@@ -4,7 +4,8 @@
   "article_ids": [
    "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac",
    "380e507aad2207a40a4a7e4f4a36a4387f59fbd8",
-   "0b97cf845bba11a7b787d1537c348fc1e96edd6e"
+   "0b97cf845bba11a7b787d1537c348fc1e96edd6e",
+   "0fa27e05d8dc97d22053b16bed8d916463438e0e"
   ],
   "lead_article_id": "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac",
   "url": "https://www.manchestereveningnews.co.uk/news/uk-news/ex-manchester-united-star-paul-35070582",
@@ -16,20 +17,21 @@
   "description": "The former midfielder is accused of drink-driving, failing to provide a specimen, and two counts of assault",
   "outlets": [
    "MEN United",
+   "The Athletic",
    "The Independent",
    "Goal"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [],
-  "score": 3.612865,
+  "score": 4.422861,
   "first_seen": "2026-12-17T15:14:28Z",
-  "last_updated": "2026-12-17T16:06:47Z",
+  "last_updated": "2026-12-17T18:23:16Z",
   "pulse": [
    0,
-   1,
-   1,
    0,
-   1,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -59,7 +61,7 @@
   "topics": [
    "manager"
   ],
-  "score": 3.598274,
+  "score": 3.15279,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T16:09:58Z",
   "pulse": [
@@ -68,7 +70,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0,
    0
   ]
@@ -79,7 +81,8 @@
    "df494f04aacbd18729bcc542b0f4d91bdb5c0286",
    "52e01e3c37f2a478dfde131eb6b6b9ce99bf8c9e",
    "e93fe33ad29a07d9ca4f63a53c6a974f00d6cc81",
-   "b1b2ff098fcc9ebe4ac5e139f9012dc5da6fcba6"
+   "b1b2ff098fcc9ebe4ac5e139f9012dc5da6fcba6",
+   "139922edc17152c0307311629e443bce51e5d20a"
   ],
   "lead_article_id": "df494f04aacbd18729bcc542b0f4d91bdb5c0286",
   "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
@@ -96,15 +99,14 @@
   ],
   "outlet_count": 3,
   "topics": [
-   "transfers",
-   "manager"
+   "transfers"
   ],
-  "score": 3.473808,
+  "score": 3.043734,
   "first_seen": "2026-12-17T10:25:31Z",
-  "last_updated": "2026-12-17T15:14:00Z",
+  "last_updated": "2026-12-17T17:20:00Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -137,7 +139,7 @@
   "topics": [
    "matches"
   ],
-  "score": 2.691425,
+  "score": 2.248407,
   "first_seen": "2026-12-17T06:45:03Z",
   "last_updated": "2026-12-17T08:39:40Z",
   "pulse": [
@@ -176,14 +178,14 @@
   "topics": [
    "transfers"
   ],
-  "score": 2.472436,
+  "score": 2.166337,
   "first_seen": "2026-12-08T19:45:00Z",
   "last_updated": "2026-12-17T15:40:51Z",
   "pulse": [
    0,
-   1,
    0,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -210,13 +212,13 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 2.247117,
+  "score": 1.968913,
   "first_seen": "2026-12-17T07:24:00Z",
   "last_updated": "2026-12-17T15:33:54Z",
   "pulse": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -225,34 +227,33 @@
   ]
  },
  {
-  "id": "81b71b5d0699712fc85270b48a8e4b930e1692e7",
+  "id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
   "article_ids": [
-   "81b71b5d0699712fc85270b48a8e4b930e1692e7",
-   "0c4d8ac2e12846eaabdcd0bba41739c8ba8f5c8f",
-   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-   "c5d98d04963bcab9106e88f37294704e30b9b591",
-   "d7fe9dcf8b7d8154a213429e319e140904bad22d"
+   "aea5d509fdabf8cacf44f6af80d3b1d3c8ac420f",
+   "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
+   "3a88d556cbdca0dd11850d2d9993166220095319"
   ],
-  "lead_article_id": "81b71b5d0699712fc85270b48a8e4b930e1692e7",
-  "url": "https://www.skysports.com/football/news/11667/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
-  "headline": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+  "lead_article_id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
+  "source_name": "MEN United",
+  "first_reported_by": "Goal",
+  "original_headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
+  "headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
   "rewritten": false,
-  "description": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
+  "description": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
   "outlets": [
    "MEN United",
-   "Sky Sports",
-   "Goal"
+   "Goal",
+   "Mirror Football"
   ],
   "outlet_count": 3,
   "topics": [
-   "matches"
+   "injuries",
+   "transfers"
   ],
-  "score": 2.026954,
-  "first_seen": "2026-12-16T16:20:00Z",
-  "last_updated": "2026-12-17T08:09:19Z",
+  "score": 1.801171,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-17T11:33:02Z",
   "pulse": [
    0,
    0,
@@ -289,7 +290,7 @@
    "transfers",
    "ownership"
   ],
-  "score": 1.947926,
+  "score": 1.706763,
   "first_seen": "2026-12-14T12:12:52Z",
   "last_updated": "2026-12-17T14:05:09Z",
   "pulse": [
@@ -304,30 +305,136 @@
   ]
  },
  {
-  "id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
+  "id": "45158da51cc37cc4ed4942651c0f0b7ee8e7f27a",
   "article_ids": [
-   "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
-   "3a88d556cbdca0dd11850d2d9993166220095319"
+   "45158da51cc37cc4ed4942651c0f0b7ee8e7f27a",
+   "b518b86223a8ea81a319283293b1859cc1895f9d",
+   "22401e21be6bc91b9d23a7c5e35962a87c37343b"
   ],
-  "lead_article_id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
+  "lead_article_id": "22401e21be6bc91b9d23a7c5e35962a87c37343b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/ollie-watkins-fight-manchester-united-35072245",
   "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
-  "headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
+  "first_reported_by": "Goal",
+  "original_headline": "Man United target Ollie Watkins in huge bust-up with teammate as striker pulled away by boss",
+  "headline": "Man United target Ollie Watkins in huge bust-up with teammate as striker pulled away by boss",
   "rewritten": false,
-  "description": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
+  "description": "Ollie Watkins is on Manchester United's radar ahead of the January transfer window reopening on New Year's Day",
   "outlets": [
    "MEN United",
-   "Mirror Football"
+   "Goal"
   ],
   "outlet_count": 2,
   "topics": [
-   "injuries"
+   "transfers",
+   "manager"
   ],
-  "score": 1.83138,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-17T11:33:02Z",
+  "score": 1.678438,
+  "first_seen": "2026-12-16T08:16:20Z",
+  "last_updated": "2026-12-17T19:23:42Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "81b71b5d0699712fc85270b48a8e4b930e1692e7",
+  "article_ids": [
+   "81b71b5d0699712fc85270b48a8e4b930e1692e7",
+   "0c4d8ac2e12846eaabdcd0bba41739c8ba8f5c8f",
+   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+   "c5d98d04963bcab9106e88f37294704e30b9b591",
+   "d7fe9dcf8b7d8154a213429e319e140904bad22d"
+  ],
+  "lead_article_id": "81b71b5d0699712fc85270b48a8e4b930e1692e7",
+  "url": "https://www.skysports.com/football/news/11667/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+  "headline": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+  "rewritten": false,
+  "description": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
+  "outlets": [
+   "MEN United",
+   "Sky Sports",
+   "Goal"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "matches"
+  ],
+  "score": 1.644551,
+  "first_seen": "2026-12-16T16:20:00Z",
+  "last_updated": "2026-12-17T08:09:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0f1093f3b67b6461df8dfe8a74ab5fbd2e367d8e",
+  "article_ids": [
+   "0f1093f3b67b6461df8dfe8a74ab5fbd2e367d8e"
+  ],
+  "lead_article_id": "0f1093f3b67b6461df8dfe8a74ab5fbd2e367d8e",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-city-star-erling-haaland-35072368",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Man City star Erling Haaland leaves kids and parents stunned after going undercover as Santa at The Trafford Centre",
+  "headline": "Man City star Erling Haaland leaves kids and parents stunned after going undercover as Santa at The Trafford Centre",
+  "rewritten": false,
+  "description": "The Blues striker's festive stunt left football fans in disbelief",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.364716,
+  "first_seen": "2026-12-17T21:13:36Z",
+  "last_updated": "2026-12-17T21:13:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "a1377de9ca538646177f73215dd9a8b336d7ad1b",
+  "article_ids": [
+   "a1377de9ca538646177f73215dd9a8b336d7ad1b"
+  ],
+  "lead_article_id": "a1377de9ca538646177f73215dd9a8b336d7ad1b",
+  "url": "https://www.skysports.com/football/news/11667/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+  "headline": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Sky Sports"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.222514,
+  "first_seen": "2026-12-17T17:25:00Z",
+  "last_updated": "2026-12-17T17:25:00Z",
   "pulse": [
    0,
    0,
@@ -361,7 +468,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 1.381506,
+  "score": 1.210469,
   "first_seen": "2026-12-15T21:16:00Z",
   "last_updated": "2026-12-17T12:32:33Z",
   "pulse": [
@@ -395,7 +502,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.34022,
+  "score": 1.174294,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-17T13:00:38Z",
   "pulse": [
@@ -445,9 +552,44 @@
    "transfers",
    "manager"
   ],
-  "score": 1.232461,
+  "score": 1.079876,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-17T11:14:13Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e1ba9b774f16fd9c9bc343da589735b6a634afc8",
+  "article_ids": [
+   "e1ba9b774f16fd9c9bc343da589735b6a634afc8"
+  ],
+  "lead_article_id": "e1ba9b774f16fd9c9bc343da589735b6a634afc8",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZlpaWGF5TGFmWm1aSmJJYVM5dVI4T0E5LUF5bDVHWGxQdWUzd1JnUHlib2d5dFJla3NMeUNMbjFHdmNTMkRpWlVXXzU5d1o2SUNyUkVwQkU2dVE5ZWMyYkEyRjFnUkgzWTJEOUMtam9Sa2xRRlJhMlBHQmh2NXNsdUVZT1FtcF9yMzdpMmRjb0w5NFRzam9RcTFwMndqRE1DT05kUlFIVmhpSkZWandUcnJoWkdmRlVFNnlfVzNqVkZtTjBGX2RBNWhFS0xqVzZ0NnpkSmpWVjhCZzRONU8yU2FOUFF1aDkwbDRLQ3A5dG5JeDA",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Man Utd consider ex-Inter chief Piero Ausilio to replace Jason Wilcox as Mauricio Pochettino plots January signings",
+  "headline": "Man Utd consider ex-Inter chief Piero Ausilio to replace Jason Wilcox as Mauricio Pochettino plots January signings",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers",
+   "manager"
+  ],
+  "score": 1.040358,
+  "first_seen": "2026-12-17T18:46:42Z",
+  "last_updated": "2026-12-17T18:46:42Z",
   "pulse": [
    0,
    0,
@@ -479,7 +621,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 1.155942,
+  "score": 1.01283,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -513,7 +655,7 @@
   "topics": [
    "matches"
   ],
-  "score": 1.151164,
+  "score": 1.008644,
   "first_seen": "2026-12-17T14:03:30Z",
   "last_updated": "2026-12-17T14:03:30Z",
   "pulse": [
@@ -547,9 +689,43 @@
   "topics": [
    "manager"
   ],
-  "score": 1.143041,
+  "score": 1.001526,
   "first_seen": "2026-12-17T10:30:47Z",
   "last_updated": "2026-12-17T10:30:47Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "25f53d8dca6e513d991e51da11d668c597b3bc39",
+  "article_ids": [
+   "25f53d8dca6e513d991e51da11d668c597b3bc39"
+  ],
+  "lead_article_id": "25f53d8dca6e513d991e51da11d668c597b3bc39",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX25wekdoVHkyelkwVkNIWHZiWm9sWXlVcE5xWVlZSncxci0xUHZRcGRGMnZLSFExcGlEWGVBZVN1QkpkMWk3czVNY0dwMjh4ZThlV3F4WGJhSXk5NUU0cHc5eWhmblZIV2kwU0s4YWhiRl9PT3NhRWxBRHFTX21DcExyTmJlQlZ4QWJJcUFXVnV6RWJtVlRRVXBBVTlJZ3FIWFpWb1oxWEdMRkpHVUt1MDg3Mm80MzdyNm9odFhGM0JuYXZ4eVBuc0hBNmZBM1NKNkQ4UmlaLVdQUDVwa0E",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "1. 'There is a real, live chance Man United could go down' - Alan Shearer warns Mauricio Pochettino ahead of Arsenal trip",
+  "headline": "1. 'There is a real, live chance Man United could go down' - Alan Shearer warns Mauricio Pochettino ahead of Arsenal trip",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "manager"
+  ],
+  "score": 0.989464,
+  "first_seen": "2026-12-17T17:02:30Z",
+  "last_updated": "2026-12-17T17:02:30Z",
   "pulse": [
    0,
    0,
@@ -579,13 +755,13 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.084202,
+  "score": 0.949973,
   "first_seen": "2026-12-17T15:37:53Z",
   "last_updated": "2026-12-17T15:37:53Z",
   "pulse": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -613,118 +789,9 @@
   "topics": [
    "transfers"
   ],
-  "score": 1.035582,
+  "score": 0.907372,
   "first_seen": "2026-12-17T14:02:34Z",
   "last_updated": "2026-12-17T14:02:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d15e96e6cc47d6fdea0333e594fd326f3726edd5",
-  "article_ids": [
-   "d15e96e6cc47d6fdea0333e594fd326f3726edd5"
-  ],
-  "lead_article_id": "d15e96e6cc47d6fdea0333e594fd326f3726edd5",
-  "url": "https://www.nytimes.com/athletic/7865897/2026/12/17/best-players-premier-league-season",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "Ranking the 50 best players in the Premier League this season - and still none from Man United",
-  "headline": "Ranking the 50 best players in the Premier League this season - and still none from Man United",
-  "rewritten": false,
-  "description": "Manchester United remain conspicuous by their absence as we pick the 50 best players in the division this season purely on form",
-  "outlets": [
-   "The Athletic"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.982021,
-  "first_seen": "2026-12-17T05:15:21Z",
-  "last_updated": "2026-12-17T05:15:21Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "093a182645b12a67f7aa79d05ae2ee6ef7a44ee7",
-  "article_ids": [
-   "093a182645b12a67f7aa79d05ae2ee6ef7a44ee7"
-  ],
-  "lead_article_id": "093a182645b12a67f7aa79d05ae2ee6ef7a44ee7",
-  "url": "https://www.nytimes.com/athletic/7857018/2026/12/17/mauricio-pochettino-man-management-style-players-coaching",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "'It’s like he knows everything about you': How Pochettino manages players - and gets so many to love him",
-  "headline": "'It’s like he knows everything about you': How Pochettino manages players - and gets so many to love him",
-  "rewritten": false,
-  "description": "There are some players on whom his man-management techniques didn’t work, but there are many who speak in glowing terms of his tactile style",
-  "outlets": [
-   "The Athletic"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "manager"
-  ],
-  "score": 0.97988,
-  "first_seen": "2026-12-17T05:10:49Z",
-  "last_updated": "2026-12-17T05:10:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "60617488dedf67a2478ef410c7954dbbdc0269e4",
-  "article_ids": [
-   "60617488dedf67a2478ef410c7954dbbdc0269e4",
-   "ecb106652d676ecf680c69f2faae923a5f1e8cb6",
-   "f8c35527fd30781a756301a833ad25a286784d81",
-   "62b1cf108eaf47d2f1849304f0f71caaee6ed7b9",
-   "e31d7e168548489136d53818789b5952654fc530"
-  ],
-  "lead_article_id": "60617488dedf67a2478ef410c7954dbbdc0269e4",
-  "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-  "headline": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-  "rewritten": false,
-  "description": "Fans have no faith in club hierarchy to get it right in transfer window even as spectre of relegation looms large The Manchester United School for Delinquents had arrived for their trip to London on Sunday and the head…",
-  "outlets": [
-   "The Guardian",
-   "Sky Sports",
-   "The Athletic",
-   "The Independent"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "manager"
-  ],
-  "score": 0.936309,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-16T20:30:00Z",
   "pulse": [
    0,
    0,
@@ -756,7 +823,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.933813,
+  "score": 0.818202,
   "first_seen": "2026-12-17T10:27:40Z",
   "last_updated": "2026-12-17T10:27:40Z",
   "pulse": [
@@ -790,43 +857,9 @@
   "topics": [
    "matches"
   ],
-  "score": 0.929549,
+  "score": 0.814466,
   "first_seen": "2026-12-17T14:22:51Z",
   "last_updated": "2026-12-17T14:22:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "11f36ff9d1f72bd3212f93acb94dc2817b3ea256",
-  "article_ids": [
-   "11f36ff9d1f72bd3212f93acb94dc2817b3ea256"
-  ],
-  "lead_article_id": "11f36ff9d1f72bd3212f93acb94dc2817b3ea256",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUk3SVd0dmM2ckZqVlo2T0hITVI5S0ZPazRHOG5KNkJicGMwSk9wNTZ5UDJDaFVkcmE1Z0JGR1lNVDBBVThEUG1PbkNNOHdjMXJsNkdpbXAwVUVsR2RTMTZIUDNnLTFvcHJlWDRtbWVWeTJCRFRzNGxwYjQ3N01oemFHMVdrQ0dpX043MFJNLXl5QldyY0ZRcURST1BmajdtbE8xMVItLVpxYldKSDBxTnFuYjRYM3BYc09iUXljZmM",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Perfect fit for Man Utd? Brian Brobbey transfer discussed by ex-Sunderland star Jermain Defoe with Red Devils crying out for a game-changing striker",
-  "headline": "Perfect fit for Man Utd? Brian Brobbey transfer discussed by ex-Sunderland star Jermain Defoe with Red Devils crying out for a game-changing striker",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.870433,
-  "first_seen": "2026-12-17T08:01:39Z",
-  "last_updated": "2026-12-17T08:01:39Z",
   "pulse": [
    0,
    0,
@@ -856,7 +889,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.836802,
+  "score": 0.733202,
   "first_seen": "2026-12-17T10:44:29Z",
   "last_updated": "2026-12-17T10:44:29Z",
   "pulse": [
@@ -891,9 +924,43 @@
    "manager",
    "women"
   ],
-  "score": 0.836382,
+  "score": 0.732834,
   "first_seen": "2026-12-17T12:30:00Z",
   "last_updated": "2026-12-17T12:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "11f36ff9d1f72bd3212f93acb94dc2817b3ea256",
+  "article_ids": [
+   "11f36ff9d1f72bd3212f93acb94dc2817b3ea256"
+  ],
+  "lead_article_id": "11f36ff9d1f72bd3212f93acb94dc2817b3ea256",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUk3SVd0dmM2ckZqVlo2T0hITVI5S0ZPazRHOG5KNkJicGMwSk9wNTZ5UDJDaFVkcmE1Z0JGR1lNVDBBVThEUG1PbkNNOHdjMXJsNkdpbXAwVUVsR2RTMTZIUDNnLTFvcHJlWDRtbWVWeTJCRFRzNGxwYjQ3N01oemFHMVdrQ0dpX043MFJNLXl5QldyY0ZRcURST1BmajdtbE8xMVItLVpxYldKSDBxTnFuYjRYM3BYc09iUXljZmM",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Perfect fit for Man Utd? Brian Brobbey transfer discussed by ex-Sunderland star Jermain Defoe with Red Devils crying out for a game-changing striker",
+  "headline": "Perfect fit for Man Utd? Brian Brobbey transfer discussed by ex-Sunderland star Jermain Defoe with Red Devils crying out for a game-changing striker",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.701025,
+  "first_seen": "2026-12-17T08:01:39Z",
+  "last_updated": "2026-12-17T08:01:39Z",
   "pulse": [
    0,
    0,
@@ -925,7 +992,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.789807,
+  "score": 0.692025,
   "first_seen": "2026-12-17T10:30:58Z",
   "last_updated": "2026-12-17T10:30:58Z",
   "pulse": [
@@ -957,9 +1024,77 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.778427,
+  "score": 0.682054,
   "first_seen": "2026-12-17T10:00:49Z",
   "last_updated": "2026-12-17T10:00:49Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d15e96e6cc47d6fdea0333e594fd326f3726edd5",
+  "article_ids": [
+   "d15e96e6cc47d6fdea0333e594fd326f3726edd5"
+  ],
+  "lead_article_id": "d15e96e6cc47d6fdea0333e594fd326f3726edd5",
+  "url": "https://www.nytimes.com/athletic/7865897/2026/12/17/best-players-premier-league-season",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Ranking the 50 best players in the Premier League this season - and still none from Man United",
+  "headline": "Ranking the 50 best players in the Premier League this season - and still none from Man United",
+  "rewritten": false,
+  "description": "Manchester United remain conspicuous by their absence as we pick the 50 best players in the division this season purely on form",
+  "outlets": [
+   "The Athletic"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.67389,
+  "first_seen": "2026-12-17T05:15:21Z",
+  "last_updated": "2026-12-17T05:15:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "093a182645b12a67f7aa79d05ae2ee6ef7a44ee7",
+  "article_ids": [
+   "093a182645b12a67f7aa79d05ae2ee6ef7a44ee7"
+  ],
+  "lead_article_id": "093a182645b12a67f7aa79d05ae2ee6ef7a44ee7",
+  "url": "https://www.nytimes.com/athletic/7857018/2026/12/17/mauricio-pochettino-man-management-style-players-coaching",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "'It’s like he knows everything about you': How Pochettino manages players - and gets so many to love him",
+  "headline": "'It’s like he knows everything about you': How Pochettino manages players - and gets so many to love him",
+  "rewritten": false,
+  "description": "There are some players on whom his man-management techniques didn’t work, but there are many who speak in glowing terms of his tactile style",
+  "outlets": [
+   "The Athletic"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "manager"
+  ],
+  "score": 0.669493,
+  "first_seen": "2026-12-17T05:10:49Z",
+  "last_updated": "2026-12-17T05:10:49Z",
   "pulse": [
    0,
    0,
@@ -992,7 +1127,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.760715,
+  "score": 0.666535,
   "first_seen": "2026-12-17T09:13:00Z",
   "last_updated": "2026-12-17T13:11:00Z",
   "pulse": [
@@ -1011,7 +1146,6 @@
   "article_ids": [
    "c73cb4992fe0118c6862b58e1429af5ab9161cac",
    "9376682908203d87630943f4fad84d75ff3c5037",
-   "2b3ae5a8bc59c10fdc63a591d0e5f18a99ac922c",
    "a82cfc9521faf9a26267c594339ddb4e71ad4ee5"
   ],
   "lead_article_id": "c73cb4992fe0118c6862b58e1429af5ab9161cac",
@@ -1031,7 +1165,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.66235,
+  "score": 0.482464,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-17T00:20:27Z",
   "pulse": [
@@ -1040,6 +1174,46 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1f6dd6a5cd25c91642fafb8b166fd4ad8216cc15",
+  "article_ids": [
+   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+   "ae867c8442e8d05aee02a0bdc6fd09941fbb009b",
+   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0",
+   "1f6dd6a5cd25c91642fafb8b166fd4ad8216cc15",
+   "5d1f0bda85fd3e1ea81a8c1a3ebf94f4a1af44a0"
+  ],
+  "lead_article_id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-manchester-united-takeover-news-35056226",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "rewritten": false,
+  "description": "A vast majority of Manchester United supporters are pushing for the Glazers to sell their controlling stake in the club sooner rather than later",
+  "outlets": [
+   "MEN United",
+   "Mirror Football"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ownership",
+   "transfers"
+  ],
+  "score": 0.427871,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-17T20:39:08Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -1068,7 +1242,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.591397,
+  "score": 0.397815,
   "first_seen": "2026-12-16T12:41:39Z",
   "last_updated": "2026-12-16T20:34:46Z",
   "pulse": [
@@ -1106,7 +1280,7 @@
    "matches",
    "manager"
   ],
-  "score": 0.535588,
+  "score": 0.360274,
   "first_seen": "2026-12-16T13:35:19Z",
   "last_updated": "2026-12-16T16:09:52Z",
   "pulse": [
@@ -1151,7 +1325,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.520624,
+  "score": 0.350208,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-16T15:46:35Z",
   "pulse": [
@@ -1183,7 +1357,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.509123,
+  "score": 0.342472,
   "first_seen": "2026-12-16T21:26:37Z",
   "last_updated": "2026-12-16T21:26:37Z",
   "pulse": [
@@ -1217,9 +1391,133 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.467295,
+  "score": 0.314336,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "60617488dedf67a2478ef410c7954dbbdc0269e4",
+  "article_ids": [
+   "60617488dedf67a2478ef410c7954dbbdc0269e4",
+   "f8c35527fd30781a756301a833ad25a286784d81",
+   "62b1cf108eaf47d2f1849304f0f71caaee6ed7b9"
+  ],
+  "lead_article_id": "60617488dedf67a2478ef410c7954dbbdc0269e4",
+  "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+  "headline": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+  "rewritten": false,
+  "description": "Fans have no faith in club hierarchy to get it right in transfer window even as spectre of relegation looms large The Manchester United School for Delinquents had arrived for their trip to London on Sunday and the head…",
+  "outlets": [
+   "The Guardian",
+   "The Athletic",
+   "The Independent"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "manager",
+   "transfers"
+  ],
+  "score": 0.28851,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-16T13:00:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8d336bebd7b94fb904bfad928e2b58ee443a38b9",
+  "article_ids": [
+   "6759cd3653f32f6210e8a7f50d4e017a774cc0c3",
+   "e19e3827214a92087dabf326dc0de186b96dd4b4",
+   "a32c714f40aa9c47c29a63d12c680a5d04dbd534",
+   "8d336bebd7b94fb904bfad928e2b58ee443a38b9",
+   "e10841502a4499893ef98285c50ecf51fe9c85cb",
+   "f456445204448e767b1910438991594acb5c6f3e",
+   "c7c50f89e88b392b41036a6616838d103d32de86",
+   "89422444eebc1f14c6e38a4edbce8257d8315edd",
+   "b4fdd347f5b2ea67456f7454bca9a3b59c89f74e",
+   "fbe78b59b5b8ee020e5c99794ebb8f456f5bb9d0",
+   "ecb106652d676ecf680c69f2faae923a5f1e8cb6",
+   "e31d7e168548489136d53818789b5952654fc530"
+  ],
+  "lead_article_id": "a32c714f40aa9c47c29a63d12c680a5d04dbd534",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cmn4k5q717g9o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "The Independent",
+  "original_headline": "‘The lowest point in a season of lows’ - Man Utd fan",
+  "headline": "‘The lowest point in a season of lows’ - Man Utd fan",
+  "rewritten": false,
+  "description": "Man Utd fan Jay Motty says the club are 'in relegation form'.",
+  "outlets": [
+   "BBC Sport",
+   "Sky Sports",
+   "The Athletic",
+   "The Independent",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.281165,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-16T20:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a02ea80b4549b63298aa8bcb9ec8f1c0ff57902d",
+  "article_ids": [
+   "a02ea80b4549b63298aa8bcb9ec8f1c0ff57902d",
+   "4d267b32caea3242eb3138abd014d6af58847bc0"
+  ],
+  "lead_article_id": "a02ea80b4549b63298aa8bcb9ec8f1c0ff57902d",
+  "url": "https://www.independent.co.uk/bulletin/sport/manchester-united-transfer-news-wayne-rooney-b3103200.html",
+  "source_name": "The Independent",
+  "first_reported_by": "The Independent",
+  "original_headline": "Manchester United legend names four stars the club should sell amid relegation threat",
+  "headline": "Manchester United legend names four stars the club should sell amid relegation threat",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Independent"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.26273,
+  "first_seen": "2026-12-15T15:28:48Z",
+  "last_updated": "2026-12-17T15:02:53Z",
   "pulse": [
    0,
    0,
@@ -1251,7 +1549,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.384002,
+  "score": 0.258307,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -1285,7 +1583,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.343681,
+  "score": 0.231184,
   "first_seen": "2026-12-16T16:54:29Z",
   "last_updated": "2026-12-16T16:54:29Z",
   "pulse": [
@@ -1319,7 +1617,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.317863,
+  "score": 0.213817,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -1353,46 +1651,11 @@
   "topics": [
    "academy"
   ],
-  "score": 0.304729,
+  "score": 0.204982,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-16T15:31:11Z",
   "pulse": [
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a02ea80b4549b63298aa8bcb9ec8f1c0ff57902d",
-  "article_ids": [
-   "a02ea80b4549b63298aa8bcb9ec8f1c0ff57902d",
-   "4d267b32caea3242eb3138abd014d6af58847bc0"
-  ],
-  "lead_article_id": "a02ea80b4549b63298aa8bcb9ec8f1c0ff57902d",
-  "url": "https://www.independent.co.uk/bulletin/sport/manchester-united-transfer-news-wayne-rooney-b3103200.html",
-  "source_name": "The Independent",
-  "first_reported_by": "The Independent",
-  "original_headline": "Manchester United legend names four stars the club should sell amid relegation threat",
-  "headline": "Manchester United legend names four stars the club should sell amid relegation threat",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Independent"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.299853,
-  "first_seen": "2026-12-15T15:28:48Z",
-  "last_updated": "2026-12-17T15:02:53Z",
-  "pulse": [
-   1,
    0,
    0,
    0,
@@ -1422,9 +1685,49 @@
   "topics": [
    "matches"
   ],
-  "score": 0.292536,
+  "score": 0.19678,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "60901b13b8a919a00cec16221ffd6effd30bac2e",
+  "article_ids": [
+   "60901b13b8a919a00cec16221ffd6effd30bac2e",
+   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
+   "7d28eecbb718733363abd143da064549954562f5",
+   "b79d68190c853fc3fef12ea824874ea96a43f2b1",
+   "2b3ae5a8bc59c10fdc63a591d0e5f18a99ac922c"
+  ],
+  "lead_article_id": "60901b13b8a919a00cec16221ffd6effd30bac2e",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkZGdGhxRGhNU1lqcTZONWhvYjVVTGM3bjZ3WWJnSkpEeFJxRlRMUmtmUjB6N0R3M1AyXy1HR19UTl9GVWtWNUFBdnBYTkZqQjJzeTdZUTNTT2lQR3hvQzRhR3NvX3FEUE94RF96Z0QyWHE5VnVIdEEwMGJDclFEOUhzdEFOUQ",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Man Utd team to face Crystal Palace",
+  "headline": "Man Utd team to face Crystal Palace",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site",
+   "MEN United",
+   "football.london"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.196532,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-16T20:05:53Z",
   "pulse": [
    0,
    0,
@@ -1461,7 +1764,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.287408,
+  "score": 0.193331,
   "first_seen": "2026-12-14T11:05:53Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1495,7 +1798,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.285069,
+  "score": 0.191758,
   "first_seen": "2026-12-16T14:45:00Z",
   "last_updated": "2026-12-16T14:45:00Z",
   "pulse": [
@@ -1529,7 +1832,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.242353,
+  "score": 0.163024,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-16T12:52:35Z",
   "pulse": [
@@ -1563,54 +1866,9 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.220773,
+  "score": 0.148507,
   "first_seen": "2026-12-16T11:48:00Z",
   "last_updated": "2026-12-16T11:48:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fbe78b59b5b8ee020e5c99794ebb8f456f5bb9d0",
-  "article_ids": [
-   "a32c714f40aa9c47c29a63d12c680a5d04dbd534",
-   "c7c50f89e88b392b41036a6616838d103d32de86",
-   "fbe78b59b5b8ee020e5c99794ebb8f456f5bb9d0",
-   "491d38142df0a095e8a005c61516cfb08274c8de",
-   "d882dcab60438c13463c15ef4ec63010b9e31daf",
-   "158354f154bfb70881007525c54c04bf5a9be83f",
-   "d1e82be204ad1ff402b405447c65a05cddec956f",
-   "3f07ed45bfa4abe7965aab673a5f85f50663a7e1",
-   "a2e916d6f0a1f5bac2fe9738ad26b5a48e94b37a"
-  ],
-  "lead_article_id": "a32c714f40aa9c47c29a63d12c680a5d04dbd534",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cmn4k5q717g9o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "‘The lowest point in a season of lows’ - Man Utd fan",
-  "headline": "‘The lowest point in a season of lows’ - Man Utd fan",
-  "rewritten": false,
-  "description": "Man Utd fan Jay Motty says the club are 'in relegation form'.",
-  "outlets": [
-   "BBC Sport",
-   "Sky Sports",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "manager"
-  ],
-  "score": 0.218813,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-16T10:25:53Z",
   "pulse": [
    0,
    0,
@@ -1642,7 +1900,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.208919,
+  "score": 0.140533,
   "first_seen": "2026-12-16T12:15:47Z",
   "last_updated": "2026-12-16T12:15:47Z",
   "pulse": [
@@ -1676,7 +1934,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.205988,
+  "score": 0.138562,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1708,7 +1966,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.191575,
+  "score": 0.128867,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1742,7 +2000,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.191097,
+  "score": 0.128545,
   "first_seen": "2026-12-16T12:27:00Z",
   "last_updated": "2026-12-16T12:27:00Z",
   "pulse": [
@@ -1778,7 +2036,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.189312,
+  "score": 0.127345,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
@@ -1793,33 +2051,35 @@
   ]
  },
  {
-  "id": "1f6dd6a5cd25c91642fafb8b166fd4ad8216cc15",
+  "id": "491d38142df0a095e8a005c61516cfb08274c8de",
   "article_ids": [
-   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
-   "ae867c8442e8d05aee02a0bdc6fd09941fbb009b",
-   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0",
-   "1f6dd6a5cd25c91642fafb8b166fd4ad8216cc15"
+   "491d38142df0a095e8a005c61516cfb08274c8de",
+   "d882dcab60438c13463c15ef4ec63010b9e31daf",
+   "158354f154bfb70881007525c54c04bf5a9be83f",
+   "d1e82be204ad1ff402b405447c65a05cddec956f",
+   "3f07ed45bfa4abe7965aab673a5f85f50663a7e1",
+   "a2e916d6f0a1f5bac2fe9738ad26b5a48e94b37a"
   ],
-  "lead_article_id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-manchester-united-takeover-news-35056226",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
-  "headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "lead_article_id": "491d38142df0a095e8a005c61516cfb08274c8de",
+  "url": "https://www.skysports.com/watch/video/13623895/jamie-carragher-on-man-utd-away-games-they-cant-keep-playing-like-a-top-team",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Carra dissects Man Utd's away form: 'Got to play like they're in relegation fight!'",
+  "headline": "Carra dissects Man Utd's away form: 'Got to play like they're in relegation fight!'",
   "rewritten": false,
-  "description": "A vast majority of Manchester United supporters are pushing for the Glazers to sell their controlling stake in the club sooner rather than later",
+  "description": "Jamie Carragher believes Mauricio Pochettino has to change the mentality when Manchester United play away, stating they need to stop playing like they're a top team and instead like they're in a relegation fight.",
   "outlets": [
-   "MEN United",
+   "Sky Sports",
+   "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
-   "ownership",
-   "transfers"
+   "manager"
   ],
-  "score": 0.174703,
+  "score": 0.124567,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-16T11:06:54Z",
+  "last_updated": "2026-12-16T10:25:53Z",
   "pulse": [
    0,
    0,
@@ -1849,7 +2109,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.171486,
+  "score": 0.115354,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T07:52:48Z",
   "pulse": [
@@ -1884,7 +2144,7 @@
    "manager",
    "transfers"
   ],
-  "score": 0.165561,
+  "score": 0.111368,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-16T07:28:27Z",
   "pulse": [
@@ -1919,66 +2179,9 @@
    "matches",
    "manager"
   ],
-  "score": 0.16141,
+  "score": 0.108576,
   "first_seen": "2026-12-16T10:30:05Z",
   "last_updated": "2026-12-16T10:30:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c6e69a53ff035910e1a3441650008dee1f9f57b8",
-  "article_ids": [
-   "c6e69a53ff035910e1a3441650008dee1f9f57b8",
-   "be9241619023a533c19253f790ffa3c8b21fd1b3",
-   "5403c6b2816b42939ccfdcea892275d3fa232c36",
-   "701eb871d296ab4874566fb8149952a98ffcee4f",
-   "9c848a8bd09c2be58a55d8df927f7ec166dbd71f",
-   "317e61bd9ec2e723b875dc34758d5ab210a0c467",
-   "f0ef3aa46ca7bc3b88d81a813ef235158025e63f",
-   "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
-   "9832f6f9303daac9f2e2dd73683ee509db96d097",
-   "5e66eadddcc7a58287792d4609c9dbdd453ae481",
-   "dfbea6d0efb036844c71797b577d21f891dddb4e",
-   "76c7031a8aae1f3fdbe50873b75d8c1d3a485356",
-   "e19e3827214a92087dabf326dc0de186b96dd4b4",
-   "4f78988083f0ab950df91bc079d14bd08ccda7a2",
-   "24941624187473dff6fa974db4a21e26a4b1d472",
-   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
-   "bfa5999150941f10582857c8557da473edf932f4"
-  ],
-  "lead_article_id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
-  "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
-  "source_name": "The Guardian",
-  "first_reported_by": "MEN United",
-  "original_headline": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
-  "headline": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
-  "rewritten": false,
-  "description": "Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”.",
-  "outlets": [
-   "The Guardian",
-   "MEN United",
-   "Sky Sports",
-   "The Athletic",
-   "The Independent",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "manager",
-   "matches"
-  ],
-  "score": 0.1596,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -2019,45 +2222,9 @@
   "topics": [
    "matches"
   ],
-  "score": 0.157702,
+  "score": 0.106081,
   "first_seen": "2026-12-15T10:26:26Z",
   "last_updated": "2026-12-15T15:42:21Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "45158da51cc37cc4ed4942651c0f0b7ee8e7f27a",
-  "article_ids": [
-   "45158da51cc37cc4ed4942651c0f0b7ee8e7f27a",
-   "b518b86223a8ea81a319283293b1859cc1895f9d"
-  ],
-  "lead_article_id": "45158da51cc37cc4ed4942651c0f0b7ee8e7f27a",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd3JYb216WkVqRW9CQnpueV9XUFhaempaY3BCR2FmdXM0OVZHOERMcXNxUjR5YWdoVnpIaFNwTkJGc1l1ckdGYWcwME9pMGNUOFg0QUFkbUFiVVhGWHpCeFVrN3A0RW1vNTNLaE9kc2VTMVRxR3J0MThQQmhEalc4d0JNUkFLMm9jTVBxU21MYWlGUWEyaFJQdno3WVl0R3ZkNjNibElVTjNPQQ",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Manchester United confirm first signing in Mauricio Pochettino era as Red Devils snap up striker in relegation battle boost",
-  "headline": "Manchester United confirm first signing in Mauricio Pochettino era as Red Devils snap up striker in relegation battle boost",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers",
-   "manager"
-  ],
-  "score": 0.157568,
-  "first_seen": "2026-12-16T08:16:20Z",
-  "last_updated": "2026-12-16T11:11:56Z",
   "pulse": [
    0,
    0,
@@ -2100,9 +2267,65 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.141648,
+  "score": 0.095283,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-15T17:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8ed5bc191cd3983a5e41ab405bbb126f510c2a64",
+  "article_ids": [
+   "d77914455a880730fdcc7669282e212a862d142d",
+   "5e66eadddcc7a58287792d4609c9dbdd453ae481",
+   "dfbea6d0efb036844c71797b577d21f891dddb4e",
+   "eb4859826bc173a2b431bb019ddee834c818b21d",
+   "4f78988083f0ab950df91bc079d14bd08ccda7a2",
+   "efece2820587528897f9fd867a2bb77063b29fb2",
+   "24941624187473dff6fa974db4a21e26a4b1d472",
+   "83ceb429e8c1e611ab0a59afc41f50a490ac2899",
+   "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
+   "64a4077357c64dacd8d93b93b623b478e5108dfb",
+   "07fbf0f9d0aa51709341aaf2d1f904fd763c2a59",
+   "d842f7ea25166c37bcf24be1f4ef23da53a56eba",
+   "f9a2ce328be48e90d17212760dfc68f9715fd6bf",
+   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
+   "8ed5bc191cd3983a5e41ab405bbb126f510c2a64",
+   "aaecce9f74a50ab5864dea624832a0e8e7d97798"
+  ],
+  "lead_article_id": "4f78988083f0ab950df91bc079d14bd08ccda7a2",
+  "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Telegraph",
+  "original_headline": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+  "headline": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+  "rewritten": false,
+  "description": "Crystal Palace loss leaves team only off bottom on goal difference Pochettino: ‘We have enough quality to be in a different place’ Mauricio Pochettino said that Manchester United must learn from their defeat to Crystal…",
+  "outlets": [
+   "BBC Sport",
+   "The Guardian",
+   "MEN United",
+   "Sky Sports",
+   "The Telegraph",
+   "The Independent",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "manager"
+  ],
+  "score": 0.093304,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
    0,
    0,
@@ -2140,61 +2363,9 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.131462,
+  "score": 0.088431,
   "first_seen": "2026-12-14T17:18:00Z",
   "last_updated": "2026-12-15T19:27:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8ed5bc191cd3983a5e41ab405bbb126f510c2a64",
-  "article_ids": [
-   "0b84d674b964722001ab27deb69b57071e3c3778",
-   "d77914455a880730fdcc7669282e212a862d142d",
-   "eb4859826bc173a2b431bb019ddee834c818b21d",
-   "efece2820587528897f9fd867a2bb77063b29fb2",
-   "83ceb429e8c1e611ab0a59afc41f50a490ac2899",
-   "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
-   "07fbf0f9d0aa51709341aaf2d1f904fd763c2a59",
-   "d842f7ea25166c37bcf24be1f4ef23da53a56eba",
-   "f9a2ce328be48e90d17212760dfc68f9715fd6bf",
-   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
-   "8ed5bc191cd3983a5e41ab405bbb126f510c2a64",
-   "aaecce9f74a50ab5864dea624832a0e8e7d97798"
-  ],
-  "lead_article_id": "aaecce9f74a50ab5864dea624832a0e8e7d97798",
-  "url": "https://www.bbc.co.uk/sport/videos/cj20qvn3d147o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "Goal",
-  "original_headline": "Pochettino needs time but does Man Utd have any to spare?",
-  "headline": "Pochettino needs time but does Man Utd have any to spare?",
-  "rewritten": false,
-  "description": "Pochettino doesn't have time to turn Manchester United around",
-  "outlets": [
-   "BBC Sport",
-   "MEN United",
-   "Sky Sports",
-   "The Telegraph",
-   "The Independent",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "manager",
-   "transfers"
-  ],
-  "score": 0.129702,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
    0,
    0,
@@ -2226,7 +2397,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.125194,
+  "score": 0.084214,
   "first_seen": "2026-12-16T05:15:10Z",
   "last_updated": "2026-12-16T05:15:10Z",
   "pulse": [
@@ -2258,7 +2429,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.108464,
+  "score": 0.07296,
   "first_seen": "2026-12-16T03:35:50Z",
   "last_updated": "2026-12-16T03:35:50Z",
   "pulse": [
@@ -2292,51 +2463,9 @@
   "topics": [
    "women"
   ],
-  "score": 0.10509,
+  "score": 0.070691,
   "first_seen": "2026-12-16T07:30:00Z",
   "last_updated": "2026-12-16T07:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ce99410a9303e9f3021d505070fe533e83a9615",
-  "article_ids": [
-   "1a3d2acdba46f3d37b7373c5546f1e78a4e70ff3",
-   "30a50930bb83c01ed75ce3350291c15d55d1e051",
-   "60901b13b8a919a00cec16221ffd6effd30bac2e",
-   "080073080f02c4cbfe7addb89468f8d9f08bbde8",
-   "6ce99410a9303e9f3021d505070fe533e83a9615",
-   "7d28eecbb718733363abd143da064549954562f5",
-   "b79d68190c853fc3fef12ea824874ea96a43f2b1"
-  ],
-  "lead_article_id": "60901b13b8a919a00cec16221ffd6effd30bac2e",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkZGdGhxRGhNU1lqcTZONWhvYjVVTGM3bjZ3WWJnSkpEeFJxRlRMUmtmUjB6N0R3M1AyXy1HR19UTl9GVWtWNUFBdnBYTkZqQjJzeTdZUTNTT2lQR3hvQzRhR3NvX3FEUE94RF96Z0QyWHE5VnVIdEEwMGJDclFEOUhzdEFOUQ",
-  "source_name": "Club site",
-  "first_reported_by": "Goal",
-  "original_headline": "Man Utd team to face Crystal Palace",
-  "headline": "Man Utd team to face Crystal Palace",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Club site",
-   "Goal",
-   "football.london"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.104145,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-16T05:37:36Z",
   "pulse": [
    0,
    0,
@@ -2374,7 +2503,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.1038,
+  "score": 0.069823,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-15T21:04:59Z",
   "pulse": [
@@ -2406,7 +2535,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.102492,
+  "score": 0.068943,
   "first_seen": "2026-12-16T02:56:37Z",
   "last_updated": "2026-12-16T02:56:37Z",
   "pulse": [
@@ -2443,7 +2572,7 @@
    "matches",
    "women"
   ],
-  "score": 0.078458,
+  "score": 0.052777,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-15T19:49:22Z",
   "pulse": [
@@ -2475,7 +2604,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.07762,
+  "score": 0.052213,
   "first_seen": "2026-12-15T23:44:08Z",
   "last_updated": "2026-12-15T23:44:08Z",
   "pulse": [
@@ -2511,9 +2640,49 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.074883,
+  "score": 0.050372,
   "first_seen": "2026-12-15T05:08:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
+  "article_ids": [
+   "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
+   "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
+   "76c7031a8aae1f3fdbe50873b75d8c1d3a485356",
+   "1a024149ba215aabe076c4fbfffb9e672b01812d",
+   "bfa5999150941f10582857c8557da473edf932f4"
+  ],
+  "lead_article_id": "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
+  "url": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
+  "headline": "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
+  "rewritten": false,
+  "description": "Mauricio Pochettino’s side found new ways to be bad as Jean-Philippe Mateta kicked them while they were down On the subject of Lammens … “Utd have no excuses not to win this one,” says Tim Stappard, “especially as you…",
+  "outlets": [
+   "The Guardian",
+   "MEN United",
+   "The Independent"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.050214,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -2546,7 +2715,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.068312,
+  "score": 0.045951,
   "first_seen": "2026-12-15T22:03:00Z",
   "last_updated": "2026-12-15T22:22:00Z",
   "pulse": [
@@ -2584,7 +2753,7 @@
    "ownership",
    "transfers"
   ],
-  "score": 0.066381,
+  "score": 0.044653,
   "first_seen": "2026-12-13T13:15:33Z",
   "last_updated": "2026-12-15T22:04:18Z",
   "pulse": [
@@ -2620,7 +2789,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.049282,
+  "score": 0.033151,
   "first_seen": "2026-12-14T14:20:00Z",
   "last_updated": "2026-12-15T17:00:01Z",
   "pulse": [
@@ -2654,7 +2823,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.043634,
+  "score": 0.029352,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
   "pulse": [
@@ -2686,49 +2855,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038402,
+  "score": 0.025832,
   "first_seen": "2026-12-15T15:36:49Z",
   "last_updated": "2026-12-15T15:36:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "412cf70cfdbf10cf5b426e10a041fd7836581c96",
-  "article_ids": [
-   "412cf70cfdbf10cf5b426e10a041fd7836581c96",
-   "eb9de4a9c1a0f924be9019eed668fd4544ae72b7",
-   "39d6bd64dd6c5f38a29617da187c2472a26e2597",
-   "91e7d3be6b5cf57b1d44488012491429acc51999"
-  ],
-  "lead_article_id": "412cf70cfdbf10cf5b426e10a041fd7836581c96",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/ayden-heaven-crystal-palace-united-35050760",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
-  "headline": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
-  "rewritten": false,
-  "description": "Things went from bad to worse for Manchester United",
-  "outlets": [
-   "MEN United",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "manager",
-   "matches"
-  ],
-  "score": 0.037556,
-  "first_seen": "2026-12-13T20:36:43Z",
-  "last_updated": "2026-12-15T09:34:15Z",
   "pulse": [
    0,
    0,
@@ -2758,7 +2887,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.033402,
+  "score": 0.022469,
   "first_seen": "2026-12-15T14:00:13Z",
   "last_updated": "2026-12-15T14:00:13Z",
   "pulse": [
@@ -2790,7 +2919,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.032113,
+  "score": 0.021602,
   "first_seen": "2026-12-12T14:41:14Z",
   "last_updated": "2026-12-15T13:32:58Z",
   "pulse": [
@@ -2822,7 +2951,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031291,
+  "score": 0.021048,
   "first_seen": "2026-12-15T13:15:00Z",
   "last_updated": "2026-12-15T13:15:00Z",
   "pulse": [
@@ -2856,7 +2985,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.030926,
+  "score": 0.020803,
   "first_seen": "2026-12-15T16:47:24Z",
   "last_updated": "2026-12-15T16:47:24Z",
   "pulse": [
@@ -2871,31 +3000,30 @@
   ]
  },
  {
-  "id": "aea5d509fdabf8cacf44f6af80d3b1d3c8ac420f",
+  "id": "39d6bd64dd6c5f38a29617da187c2472a26e2597",
   "article_ids": [
-   "64a4077357c64dacd8d93b93b623b478e5108dfb",
-   "aea5d509fdabf8cacf44f6af80d3b1d3c8ac420f"
+   "39d6bd64dd6c5f38a29617da187c2472a26e2597",
+   "91e7d3be6b5cf57b1d44488012491429acc51999"
   ],
-  "lead_article_id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-  "headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+  "lead_article_id": "39d6bd64dd6c5f38a29617da187c2472a26e2597",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlJoSXRBSWRySEpUaVpJZWdTM2ZHNTVCeHlqUlRraXh6ZVZPbGJQdG0wQjFaVkhzOU5wWWxhYWktTnllRnM0cVFjTC1DTFNvbFlTd3NMbmlvQWNQT2M0Q1N5VV9ESFJHY1RnRTFsdlVyS2FSeWZXaV85VlduUjdNRVJOSjZzUndZLXpkQUxubWJLdUt4SGhYRkhXLUNvNkVQZXZFWHB0THZnQWlCTTRPOXNxclFqTWowbG11ZVBfdnJnVm9TNE1BcVVndjJOMzVxNnUtamcyc3VuOXdS",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "'Thrown to the lions' - Paul Scholes blames Man Utd recruitment as he says Ayden Heaven is 'away with the fairies' after Palace defeat",
+  "headline": "'Thrown to the lions' - Paul Scholes blames Man Utd recruitment as he says Ayden Heaven is 'away with the fairies' after Palace defeat",
   "rewritten": false,
-  "description": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
+  "description": "",
   "outlets": [
-   "MEN United",
-   "Goal"
+   "Goal",
+   "Mirror Football"
   ],
   "outlet_count": 2,
   "topics": [
-   "manager",
-   "transfers"
+   "matches"
   ],
-  "score": 0.029762,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-15T09:04:31Z",
+  "score": 0.02,
+  "first_seen": "2026-12-13T20:36:43Z",
+  "last_updated": "2026-12-15T09:34:15Z",
   "pulse": [
    0,
    0,
@@ -2925,7 +3053,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029678,
+  "score": 0.019964,
   "first_seen": "2026-12-15T14:57:19Z",
   "last_updated": "2026-12-15T14:57:19Z",
   "pulse": [
@@ -2965,7 +3093,7 @@
    "matches",
    "women"
   ],
-  "score": 0.028471,
+  "score": 0.019152,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-15T13:00:54Z",
   "pulse": [
@@ -2999,9 +3127,43 @@
   "topics": [
    "matches"
   ],
-  "score": 0.028209,
+  "score": 0.018975,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-15T12:03:12Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d26cd6bb13123c5b4d8e61ce62014be2b41b46b0",
+  "article_ids": [
+   "d26cd6bb13123c5b4d8e61ce62014be2b41b46b0"
+  ],
+  "lead_article_id": "d26cd6bb13123c5b4d8e61ce62014be2b41b46b0",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMF9RdWZqUXJCWXBGUzUwY2dTOVhVUXczVldIS1dMUXZJZy02dERnSFZuUXpkTkpycUV4ZTAzUVN6ZkdlcHE4N1piYXNubmRTNm4zdmN6QUg2SmlTbGdHTmk0Zi1LNkJBM0NvS0EtcHg4TWdFZXRobEc1U1Vid0pSZ0ZsWlpCcVdqSVpKckVaaE1ZZTk0SmZWNEN3",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Match preview: Arsenal (A)",
+  "headline": "Match preview: Arsenal (A)",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.018829,
+  "first_seen": "2026-12-15T11:57:51Z",
+  "last_updated": "2026-12-15T11:57:51Z",
   "pulse": [
    0,
    0,
@@ -3033,7 +3195,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.022975,
+  "score": 0.015454,
   "first_seen": "2026-12-15T12:00:02Z",
   "last_updated": "2026-12-15T12:00:02Z",
   "pulse": [
@@ -3070,7 +3232,7 @@
    "women",
    "academy"
   ],
-  "score": 0.022935,
+  "score": 0.015428,
   "first_seen": "2026-12-14T11:24:45Z",
   "last_updated": "2026-12-15T07:00:32Z",
   "pulse": [
@@ -3102,7 +3264,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022654,
+  "score": 0.015239,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -3134,7 +3296,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.021547,
+  "score": 0.014494,
   "first_seen": "2026-12-12T03:51:32Z",
   "last_updated": "2026-12-15T08:56:38Z",
   "pulse": [
@@ -3168,7 +3330,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.021156,
+  "score": 0.014231,
   "first_seen": "2026-12-15T13:00:00Z",
   "last_updated": "2026-12-15T13:00:00Z",
   "pulse": [
@@ -3202,7 +3364,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.01924,
+  "score": 0.012942,
   "first_seen": "2026-12-15T09:57:11Z",
   "last_updated": "2026-12-15T09:57:11Z",
   "pulse": [
@@ -3236,7 +3398,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.018876,
+  "score": 0.012697,
   "first_seen": "2026-12-15T11:05:31Z",
   "last_updated": "2026-12-15T11:05:31Z",
   "pulse": [
@@ -3270,7 +3432,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.018334,
+  "score": 0.012333,
   "first_seen": "2026-12-15T09:23:47Z",
   "last_updated": "2026-12-15T09:23:47Z",
   "pulse": [
@@ -3305,7 +3467,7 @@
    "transfers",
    "matches"
   ],
-  "score": 0.018207,
+  "score": 0.012247,
   "first_seen": "2026-12-15T07:00:00Z",
   "last_updated": "2026-12-15T07:00:00Z",
   "pulse": [
@@ -3337,7 +3499,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017868,
+  "score": 0.012019,
   "first_seen": "2026-12-11T23:25:59Z",
   "last_updated": "2026-12-15T06:46:59Z",
   "pulse": [
@@ -3371,7 +3533,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.016885,
+  "score": 0.011358,
   "first_seen": "2026-12-15T08:26:46Z",
   "last_updated": "2026-12-15T08:26:46Z",
   "pulse": [
@@ -3407,7 +3569,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.016126,
+  "score": 0.010847,
   "first_seen": "2026-12-14T10:14:30Z",
   "last_updated": "2026-12-14T23:07:40Z",
   "pulse": [
@@ -3443,7 +3605,7 @@
    "manager",
    "matches"
   ],
-  "score": 0.015757,
+  "score": 0.010599,
   "first_seen": "2026-12-14T19:54:13Z",
   "last_updated": "2026-12-15T13:31:12Z",
   "pulse": [
@@ -3477,7 +3639,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.015601,
+  "score": 0.010494,
   "first_seen": "2026-12-15T05:13:02Z",
   "last_updated": "2026-12-15T05:13:02Z",
   "pulse": [
@@ -3509,7 +3671,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014659,
+  "score": 0.00986,
   "first_seen": "2026-12-15T08:10:25Z",
   "last_updated": "2026-12-15T08:10:25Z",
   "pulse": [
@@ -3544,50 +3706,9 @@
    "transfers",
    "manager"
   ],
-  "score": 0.01459,
+  "score": 0.009814,
   "first_seen": "2026-12-15T06:45:35Z",
   "last_updated": "2026-12-15T06:45:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8d336bebd7b94fb904bfad928e2b58ee443a38b9",
-  "article_ids": [
-   "8d336bebd7b94fb904bfad928e2b58ee443a38b9",
-   "e10841502a4499893ef98285c50ecf51fe9c85cb",
-   "f456445204448e767b1910438991594acb5c6f3e",
-   "89422444eebc1f14c6e38a4edbce8257d8315edd",
-   "b4fdd347f5b2ea67456f7454bca9a3b59c89f74e"
-  ],
-  "lead_article_id": "8d336bebd7b94fb904bfad928e2b58ee443a38b9",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-  "headline": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-  "rewritten": false,
-  "description": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-  "outlets": [
-   "BBC Sport",
-   "Sky Sports",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.013233,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-14T14:30:17Z",
   "pulse": [
    0,
    0,
@@ -3621,7 +3742,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.011836,
+  "score": 0.007962,
   "first_seen": "2026-12-14T17:55:00Z",
   "last_updated": "2026-12-14T19:23:55Z",
   "pulse": [
@@ -3656,7 +3777,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.010951,
+  "score": 0.007366,
   "first_seen": "2026-12-14T11:17:36Z",
   "last_updated": "2026-12-15T11:31:35Z",
   "pulse": [
@@ -3690,7 +3811,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.010499,
+  "score": 0.007063,
   "first_seen": "2026-12-14T17:59:49Z",
   "last_updated": "2026-12-14T18:25:12Z",
   "pulse": [
@@ -3724,7 +3845,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.010301,
+  "score": 0.006929,
   "first_seen": "2026-12-12T21:47:56Z",
   "last_updated": "2026-12-15T00:25:34Z",
   "pulse": [
@@ -3741,118 +3862,33 @@
  {
   "id": "57520156570efbc1b34b0445477f72eaeec75bb9",
   "article_ids": [
-   "096fb2541fba4ebadcca393dc7967d0bb3c9b05f",
    "57520156570efbc1b34b0445477f72eaeec75bb9",
+   "9832f6f9303daac9f2e2dd73683ee509db96d097",
    "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
+   "eb9de4a9c1a0f924be9019eed668fd4544ae72b7",
    "5f6824dde2576b2f2af4fa01450f833c71ec4492"
   ],
   "lead_article_id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
   "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
   "source_name": "The Guardian",
-  "first_reported_by": "The Independent",
+  "first_reported_by": "The Athletic",
   "original_headline": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
   "headline": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
   "rewritten": false,
   "description": "Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find…",
   "outlets": [
    "The Guardian",
+   "MEN United",
    "The Athletic",
-   "The Independent",
    "Mirror Football"
   ],
   "outlet_count": 4,
   "topics": [
-   "matches",
    "manager"
   ],
-  "score": 0.009432,
+  "score": 0.006248,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-14T11:43:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
-  "article_ids": [
-   "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
-   "9a4d9edce5065f9b8a45cd28d8f10ef376af3783",
-   "1a024149ba215aabe076c4fbfffb9e672b01812d"
-  ],
-  "lead_article_id": "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-manchester-united-can-35050862",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Poll: Should Manchester United do all they can to try and sign Jean-Philippe Mateta in January?",
-  "headline": "Poll: Should Manchester United do all they can to try and sign Jean-Philippe Mateta in January?",
-  "rewritten": false,
-  "description": "Jean-Philippe Mateta scored twice on Sunday as Crystal Palace condemned Man United to yet another defeat.",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.009137,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-15T11:43:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-  "article_ids": [
-   "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-   "253c764f42b53379094b8df0c7dbb031aa9768c4",
-   "6fc07f24eda048712089992eef2be29cba7b9d27",
-   "adb106171a3aaf891c926483c5c876bc7221d175",
-   "ae3613851e334e406613cdfec8cd05e161728feb",
-   "d310314d9e397171477adb09cfcd5033da0a574c",
-   "8458c55ac25bc7692337ac3e05ff5bffdb5109b2",
-   "e5ff3d59fd6dd14f0fdf4239b9310d92b17ed11a",
-   "6759cd3653f32f6210e8a7f50d4e017a774cc0c3"
-  ],
-  "lead_article_id": "ae3613851e334e406613cdfec8cd05e161728feb",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "MEN United",
-  "original_headline": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-  "headline": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-  "rewritten": false,
-  "description": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-  "outlets": [
-   "BBC Sport",
-   "Club site",
-   "MEN United",
-   "Sky Sports",
-   "The Athletic",
-   "The Times",
-   "The Independent",
-   "Goal"
-  ],
-  "outlet_count": 8,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.007994,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-13T22:03:41Z",
   "pulse": [
    0,
    0,
@@ -3882,7 +3918,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007801,
+  "score": 0.005247,
   "first_seen": "2026-12-14T21:13:02Z",
   "last_updated": "2026-12-14T21:13:02Z",
   "pulse": [
@@ -3918,7 +3954,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.007732,
+  "score": 0.005201,
   "first_seen": "2026-12-14T12:15:00Z",
   "last_updated": "2026-12-14T15:24:18Z",
   "pulse": [
@@ -3958,7 +3994,7 @@
    "manager",
    "transfers"
   ],
-  "score": 0.007341,
+  "score": 0.004938,
   "first_seen": "2026-12-14T06:00:00Z",
   "last_updated": "2026-12-14T14:31:32Z",
   "pulse": [
@@ -3990,7 +4026,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006994,
+  "score": 0.004705,
   "first_seen": "2026-12-14T19:57:26Z",
   "last_updated": "2026-12-14T19:57:26Z",
   "pulse": [
@@ -4022,7 +4058,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006758,
+  "score": 0.004546,
   "first_seen": "2026-12-14T18:33:28Z",
   "last_updated": "2026-12-14T18:33:28Z",
   "pulse": [
@@ -4058,7 +4094,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.006017,
+  "score": 0.004048,
   "first_seen": "2026-12-14T06:09:00Z",
   "last_updated": "2026-12-14T11:00:05Z",
   "pulse": [
@@ -4090,9 +4126,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005815,
+  "score": 0.003912,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-14T16:49:25Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2819b63d40201b7b527772ea1101f4b004ae317b",
+  "article_ids": [
+   "2819b63d40201b7b527772ea1101f4b004ae317b"
+  ],
+  "lead_article_id": "2819b63d40201b7b527772ea1101f4b004ae317b",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUWYxVWxWN2JxMWp5TS01T0pzdlEwbk1POFh4X2t1TW1YcTJfcnF6dzlETGtPS1hsREhVRGl2TkVpUFBqaGgySTNBQzJobERibFlqUF9IM1Q2NTVtd1N3Z3dGcFB3dXZSbU5mS2EyN25XUG9GYldVV2VnVXVvOGpibGZjc0JnVmpfaHdR",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Ugarte steps up recovery bid",
+  "headline": "Ugarte steps up recovery bid",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.00333,
+  "first_seen": "2026-12-14T15:58:04Z",
+  "last_updated": "2026-12-14T15:58:04Z",
   "pulse": [
    0,
    0,
@@ -4122,7 +4192,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004823,
+  "score": 0.003245,
   "first_seen": "2026-12-14T15:40:08Z",
   "last_updated": "2026-12-14T15:40:08Z",
   "pulse": [
@@ -4156,7 +4226,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.004595,
+  "score": 0.003091,
   "first_seen": "2026-12-14T18:47:05Z",
   "last_updated": "2026-12-14T18:47:05Z",
   "pulse": [
@@ -4190,7 +4260,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004175,
+  "score": 0.002808,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-15T01:39:44Z",
   "pulse": [
@@ -4224,7 +4294,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.003889,
+  "score": 0.002616,
   "first_seen": "2026-12-11T15:57:31Z",
   "last_updated": "2026-12-14T14:17:01Z",
   "pulse": [
@@ -4258,7 +4328,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.003698,
+  "score": 0.002488,
   "first_seen": "2026-12-14T13:42:10Z",
   "last_updated": "2026-12-14T13:42:10Z",
   "pulse": [
@@ -4290,7 +4360,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003458,
+  "score": 0.002326,
   "first_seen": "2026-12-14T11:49:41Z",
   "last_updated": "2026-12-14T11:49:41Z",
   "pulse": [
@@ -4324,7 +4394,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.002709,
+  "score": 0.001822,
   "first_seen": "2026-12-14T08:00:28Z",
   "last_updated": "2026-12-14T08:00:28Z",
   "pulse": [
@@ -4358,7 +4428,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.002632,
+  "score": 0.00177,
   "first_seen": "2026-12-14T10:59:35Z",
   "last_updated": "2026-12-14T10:59:35Z",
   "pulse": [
@@ -4390,75 +4460,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002296,
+  "score": 0.001545,
   "first_seen": "2026-12-14T09:25:09Z",
   "last_updated": "2026-12-14T09:25:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bfbcf754d04844abce2adcaf51cc1980d6c81857",
-  "article_ids": [
-   "bfbcf754d04844abce2adcaf51cc1980d6c81857"
-  ],
-  "lead_article_id": "bfbcf754d04844abce2adcaf51cc1980d6c81857",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNei1MYTNEdW9aLWVBT081LVhZUmpLTWN3eHpmeVlhX0NvbFlFU1o5TGZmNVFjMVl5Y2dyMHdENWs2ZlpBMHZmSEF0cXMzZWlRQ3BFOTRSam01MDNxSHVyNUdFV05sT0ZubkVfaU02eXBMSFpueV9WNURCb2lKUXdMMnBXNXVIeTdjZVdrV2RCRQ",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Where to watch Manchester United today? Live football streams and TV channels for upcoming games",
-  "headline": "Where to watch Manchester United today? Live football streams and TV channels for upcoming games",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.002188,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-14T08:51:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "90100f67b5918faa20c38143797a8dec3b5b6380",
-  "article_ids": [
-   "90100f67b5918faa20c38143797a8dec3b5b6380"
-  ],
-  "lead_article_id": "90100f67b5918faa20c38143797a8dec3b5b6380",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-sends-warning-mauricio-35050835",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
-  "headline": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
-  "rewritten": false,
-  "description": "Crystal Palace manager Thomas Frank spoke after his side's 2-1 win over Man Utd in the Premier League on Sunday.",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "manager"
-  ],
-  "score": 0.002179,
-  "first_seen": "2026-12-13T21:39:43Z",
-  "last_updated": "2026-12-14T06:30:00Z",
   "pulse": [
    0,
    0,
@@ -4494,9 +4498,82 @@
    "women",
    "matches"
   ],
-  "score": 0.002171,
+  "score": 0.001461,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-14T12:20:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6ce99410a9303e9f3021d505070fe533e83a9615",
+  "article_ids": [
+   "080073080f02c4cbfe7addb89468f8d9f08bbde8",
+   "1a3d2acdba46f3d37b7373c5546f1e78a4e70ff3",
+   "6ce99410a9303e9f3021d505070fe533e83a9615",
+   "bfbcf754d04844abce2adcaf51cc1980d6c81857"
+  ],
+  "lead_article_id": "080073080f02c4cbfe7addb89468f8d9f08bbde8",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUNoTUZHbVliaVRVX084ME9zVE41c192LThXYlZHLWpLTU1MSmQxU2VsQ09raDZmS1MwTGRCbDBLWWtEYk1naUpwSVRpaVRRZFctbnFqa3QyaVBkT0FHUVNjNWdRVEE3Z1BFMjJVakJwWDVBMTdiTFE5Z0pHQnpRamlaOXpUSkw0M0lndUVKMzNlME9CZVdLR0NPREF5X0N3R2RIWi0zSmVhUQ",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Is Crystal Palace vs Manchester United on Sky Sports or TNT Sports? TV and streaming details, commentators, kick-off time and more",
+  "headline": "Is Crystal Palace vs Manchester United on Sky Sports or TNT Sports? TV and streaming details, commentators, kick-off time and more",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.001435,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-14T08:51:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "90100f67b5918faa20c38143797a8dec3b5b6380",
+  "article_ids": [
+   "9a4d9edce5065f9b8a45cd28d8f10ef376af3783",
+   "90100f67b5918faa20c38143797a8dec3b5b6380"
+  ],
+  "lead_article_id": "9a4d9edce5065f9b8a45cd28d8f10ef376af3783",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-gives-transfer-update-35050915",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester United links",
+  "headline": "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester United links",
+  "rewritten": false,
+  "description": "Crystal Palace striker Jean-Philippe Mateta has been linked with a move away from Selhurst Park again this winter.",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers",
+   "manager"
+  ],
+  "score": 0.001384,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-14T06:30:00Z",
   "pulse": [
    0,
    0,
@@ -4526,7 +4603,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001914,
+  "score": 0.001287,
   "first_seen": "2026-12-14T05:00:00Z",
   "last_updated": "2026-12-14T05:00:00Z",
   "pulse": [
@@ -4558,7 +4635,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001636,
+  "score": 0.001101,
   "first_seen": "2026-12-14T05:30:23Z",
   "last_updated": "2026-12-14T05:30:23Z",
   "pulse": [
@@ -4590,7 +4667,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001537,
+  "score": 0.001034,
   "first_seen": "2026-12-14T06:08:31Z",
   "last_updated": "2026-12-14T06:08:31Z",
   "pulse": [
@@ -4625,7 +4702,7 @@
    "matches",
    "manager"
   ],
-  "score": 0.001499,
+  "score": 0.001008,
   "first_seen": "2026-12-14T02:10:46Z",
   "last_updated": "2026-12-14T02:10:46Z",
   "pulse": [
@@ -4659,7 +4736,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.001315,
+  "score": 0.000884,
   "first_seen": "2026-12-08T23:44:52Z",
   "last_updated": "2026-12-14T00:39:57Z",
   "pulse": [
@@ -4693,107 +4770,9 @@
   "topics": [
    "manager"
   ],
-  "score": 0.001104,
+  "score": 0.000743,
   "first_seen": "2026-12-13T22:39:06Z",
   "last_updated": "2026-12-13T22:39:06Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f56039f40dbc8c3ca8d40f374efb9821d30101d7",
-  "article_ids": [
-   "f56039f40dbc8c3ca8d40f374efb9821d30101d7"
-  ],
-  "lead_article_id": "f56039f40dbc8c3ca8d40f374efb9821d30101d7",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/luke-shaw-united-palace-neck-35050788",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
-  "headline": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
-  "rewritten": false,
-  "description": "Luke Shaw was spotted with strange marks on his necks during Manchester United's trip to Selhurst Park on Sunday evening, with social media ablaze with questions",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000939,
-  "first_seen": "2026-12-13T20:46:55Z",
-  "last_updated": "2026-12-13T20:46:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d601feb865c50b37891b6e51456a44ed15751ce9",
-  "article_ids": [
-   "d601feb865c50b37891b6e51456a44ed15751ce9"
-  ],
-  "lead_article_id": "d601feb865c50b37891b6e51456a44ed15751ce9",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm9ESlU5QzNkY1ZDWlpDdnhtU1NFZmhzSTc0SDBBS2kzTk9nMHY3RU5BRTM2czJwNmNVbjBBbUs0ajlQVUkya2sxcU44WHQ3V1ZUUjBic1ZaN2d6ekVPLXE2VFNGZDkwdkdHNW9WNVlHMEx2R3ZmTTc3SlV1cEdXYUFYek0tMlRfczEtM3V5NmJCUTFPUHI0",
-  "source_name": "Club site",
-  "first_reported_by": "Club site",
-  "original_headline": "Villa clash makes Premier League history",
-  "headline": "Villa clash makes Premier League history",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Club site"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.000871,
-  "first_seen": "2026-12-13T19:54:37Z",
-  "last_updated": "2026-12-13T19:54:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f8498caff79a927e19d4dff2fdb573931038a38f",
-  "article_ids": [
-   "f8498caff79a927e19d4dff2fdb573931038a38f"
-  ],
-  "lead_article_id": "f8498caff79a927e19d4dff2fdb573931038a38f",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN0ZzdjR1ZzBzN09GSEowVXlVWGZlUEhpcVRsanFuSDhwYjlaRVV6aVhuV2ZfQkdmMWlhZG9EQ0FkbFcyWjNTOTdsTWtiYU8zZlp0TTdJMW1qTTNRMnk4aDl6NHJ5bTdZelM5VXJSX3hiYVhOY0Q4WVVfRmxPQjkzWGNMS0NhZG9GbmI2eUxoRVlLMTFWOEZCVTFuMWVOZ1RwWVNzYVZZaF9CZkNJQzd5djRQdTZiQlJNSDBKOXdJLVpqRUFOdmNtQUxoRjkzWGJn",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Rashford returns after two months out as Manchester United await his Barcelona version",
-  "headline": "Rashford returns after two months out as Manchester United await his Barcelona version",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000746,
-  "first_seen": "2026-12-13T20:26:36Z",
-  "last_updated": "2026-12-13T20:26:36Z",
   "pulse": [
    0,
    0,
