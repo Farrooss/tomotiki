@@ -32,7 +32,9 @@
    "770dccd04415588623db5c3b184a5f6fd4ca2c3f",
    "05775dc15094900340444d08f21b8c45a3a9ca27",
    "205bca750f3d56ba4dfa2afc33338871bc5654e0",
-   "b386514133bf9aeb72f5938ec7b1b54f62c3faa6"
+   "b386514133bf9aeb72f5938ec7b1b54f62c3faa6",
+   "b8275bfa6b4e4340a9769fe80ca631f761a6ab61",
+   "5e11528c508fbf3f6b94492a2d25069e60377e71"
   ],
   "lead_article_id": "31f18b2101e8a2d7a7871301d40cf998775f50b4",
   "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
@@ -56,18 +58,18 @@
    "Politico",
    "South China Morning Post"
   ],
-  "outlet_count": 31,
+  "outlet_count": 33,
   "topics": [
    "ai",
    "google",
    "policy"
   ],
-  "score": 11.575979,
+  "score": 10.456514,
   "first_seen": "2026-12-16T16:49:54Z",
-  "last_updated": "2026-12-17T14:30:00Z",
+  "last_updated": "2026-12-17T20:25:28Z",
   "peak_score": 18.388402,
   "best_rank": 1,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "782f8f31dcba7aee838602a89d8822406e0afef3",
@@ -123,12 +125,12 @@
   "topics": [
    "ai"
   ],
-  "score": 7.475804,
+  "score": 3.283765,
   "first_seen": "2026-12-16T12:52:11Z",
   "last_updated": "2026-12-17T11:15:00Z",
   "peak_score": 14.483499,
   "best_rank": 2,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "b3bc70eebbbc8dcf141024660ecf0aabc693dda5",
@@ -147,7 +149,10 @@
    "d8be517719a66d10e858340f19cf9c7d2336fc26",
    "2ee5b77e099423a334a0d3444334057d55cfc205",
    "fb36a20a9ed44aebde4f88744cacb5ad75ea91ac",
-   "695fec034297bbcad867b30d32151e5bd78d4adc"
+   "695fec034297bbcad867b30d32151e5bd78d4adc",
+   "26481c496eccac4a5c2f45a719050b81171a0f7d",
+   "f1d5fbfa458d4219c920582263c0b33e754f2650",
+   "94dbd8c791ffcb39b277be0d84f8e33a55e2f599"
   ],
   "lead_article_id": "b3bc70eebbbc8dcf141024660ecf0aabc693dda5",
   "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
@@ -162,27 +167,96 @@
    "Financial Times",
    "The Wall Street Journal",
    "BBC News",
+   "Ars Technica",
    "CNBC",
    "Engadget",
    "South China Morning Post",
    "TechCrunch",
    "The Verge",
    "Wired",
-   "BleepingComputer",
-   "CNET"
+   "BleepingComputer"
   ],
-  "outlet_count": 15,
+  "outlet_count": 18,
   "topics": [
    "social",
    "business",
    "policy"
   ],
-  "score": 13.5708,
+  "score": 12.949081,
   "first_seen": "2026-12-17T11:00:00Z",
-  "last_updated": "2026-12-17T15:14:50Z",
+  "last_updated": "2026-12-17T20:00:00Z",
   "peak_score": 13.5708,
   "best_rank": 1,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
+  "article_ids": [
+   "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
+   "d8656303d20ba4f09a60dfd0773b3114ba358da3",
+   "107786b0f1e0599df36596fb85dcf327731b1cbe",
+   "67ec718fe894657bf7519389bafc7ac06ee17551",
+   "f6d9ce3a9ac58ae26b3428d9898072c3d49ba832",
+   "cceb57bee261625bcdd657accd2c522c657beac3",
+   "a28f0fe7a7cffda76c21534ad6159fb79d1a04fa",
+   "579c40e28a8cb5c2e191f012280d27738c8f68f6",
+   "e5dcc102223cd955bf64475a7c158d6ad8f5ab8d",
+   "fe2fa3bea685899dd1ec6c44c97224a9863f3560",
+   "a5f388ecfdb3701b4d0de7504e8a73bad1ca1eb9",
+   "e4efcf270f6f8468aadcf578be35613aba5b7ba5",
+   "37aec233da59b458d222f10caa8360f2e6758c7f",
+   "82f82f157b889e233e3fffd88caa98d6d729b7f4",
+   "77f76f94f4b3b1d77a35925a1558690652336a45",
+   "7858fcae695c406f9f87980a6e58bd648aea4efa",
+   "b3e1eb6f2758386e0b1bed6bd25f08b8a7b1bb9b",
+   "f95b81bca7fdcdb2a7cc9e0d01c7a4f349a1d72e",
+   "c054b6ccaaf769287649b2516b807c988e47a6d3",
+   "f9486c6f69edde9376c1de78dbf117753647b814",
+   "6d0451867cc50285681625d0fbaebed8422e9043",
+   "a7d5d33229f89d8cb24fb2a74dac9628e69e7c49",
+   "b7cd4ee1fb5c18139c33f1e41b5bd047487de49b",
+   "2907e158b0854aad8da48b4e38ce9a8352a6fed8",
+   "ba7705680e2b3b8e906730d0ead2e7b6a7ded663",
+   "4d82233ead6393f8672a9c706436d0a556087e90",
+   "f5bb7c120a91d1c99cb90a2c91cb5abba4f4ce52",
+   "220676b59bc90765673999f5947965deec9c5bbc",
+   "5ec0fe81bee0944e1c4ce6dbe3f36645b6b1c9dd",
+   "316e1ff6546c72c4186b2fb8f6872507735cd972",
+   "e3d7346ce673ea206e1fe4620568144b143f5a3a"
+  ],
+  "lead_article_id": "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
+  "headline": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
+  "rewritten": false,
+  "description": "Senator Thom Tillis, a Republican from North Carolina, previews Thursday’s Senate hearing on Nvidia and what he wants to hear from Commerce Secretary Howard Lutnick.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "Associated Press",
+   "BBC News",
+   "Axios",
+   "Business Insider",
+   "CNBC",
+   "Engadget",
+   "Politico",
+   "TechCrunch",
+   "The Information"
+  ],
+  "outlet_count": 16,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 11.777993,
+  "first_seen": "2026-12-16T13:55:09Z",
+  "last_updated": "2026-12-17T21:24:03Z",
+  "peak_score": 11.777993,
+  "best_rank": 2,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "0c19e254b404590231ea78433f3b655389c655eb",
@@ -258,7 +332,9 @@
    "4934749840eb9097bce103da987813e69354a501",
    "7feaaa5c821aeb2a06cdc81321c67c5e99c51c6c",
    "ae2a2b86e46757199e908af91c4e2f3a305a018e",
-   "5b0463ef899c223f05eb58352050f8ecb38f0e49"
+   "5b0463ef899c223f05eb58352050f8ecb38f0e49",
+   "d24b998c188937aa8bb7cff91be520bde799edb2",
+   "c35b28dc0cf984531b03df8ca8fe99636649cb4d"
   ],
   "lead_article_id": "99a063546729296dbd6daa8b7a892e86339a897a",
   "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
@@ -270,6 +346,7 @@
   "description": "Apple Inc. and Micron Technology Inc. said they have an $8.5 billion partnership to develop memory that can be integrated into Apple’s 5G cellular modems, the iPhone maker’s latest effort to follow through on a $600…",
   "outlets": [
    "Bloomberg",
+   "Ars Technica",
    "CNBC",
    "The Information",
    "Tom's Hardware",
@@ -279,21 +356,20 @@
    "Daring Fireball",
    "DigiTimes",
    "EE Times",
-   "GSMArena",
-   "MacRumors"
+   "GSMArena"
   ],
-  "outlet_count": 15,
+  "outlet_count": 17,
   "topics": [
    "chips",
    "apple",
    "business"
   ],
-  "score": 4.920615,
+  "score": 5.69498,
   "first_seen": "2026-12-15T08:01:52Z",
-  "last_updated": "2026-12-17T10:57:10Z",
+  "last_updated": "2026-12-17T19:51:27Z",
   "peak_score": 7.333112,
   "best_rank": 4,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "911552abefa9738be225d579da3ca4660b5979fb",
@@ -310,17 +386,20 @@
    "fab1c43fbee64ab2bd1b3deca48ca563e693c1c5",
    "3be34266db423b665587eb6ed6e23fddc049f830",
    "37970a93fe1f78ec0da392e73885c548e4ce7827",
-   "06d83bc19f0ac17e321e4e6a7dac51ef6c63ede2"
+   "06d83bc19f0ac17e321e4e6a7dac51ef6c63ede2",
+   "fc57d51eee4de59c826fe05c7447bce12f8ce571",
+   "3040827aea060fada552c44120264d5bc5816b11"
   ],
-  "lead_article_id": "db265855994373128337d03389a0f801d69a4a0f",
-  "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-  "source_name": "The Verge",
+  "lead_article_id": "fc57d51eee4de59c826fe05c7447bce12f8ce571",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-17/power-on-end-of-the-road-for-apple-s-vision-pro-video",
+  "source_name": "Bloomberg",
   "first_reported_by": "9to5Mac",
-  "original_headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-  "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+  "original_headline": "Power On: End of the Road for Apple’s Vision Pro?",
+  "headline": "Power On: End of the Road for Apple’s Vision Pro?",
   "rewritten": false,
-  "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead.",
+  "description": "Apple is scaling back sales of its Vision Pro less than three years after its debut. On this episode of the Power On podcast, Mark Gurman and Chris Welch discuss the uncertain future of the headset and design flaws that…",
   "outlets": [
+   "Bloomberg",
    "TechCrunch",
    "The Verge",
    "9to5Mac",
@@ -331,19 +410,18 @@
    "MacRumors",
    "Mashable",
    "The Next Web",
-   "Thurrott",
-   "Slashdot"
+   "Thurrott"
   ],
-  "outlet_count": 12,
+  "outlet_count": 13,
   "topics": [
    "apple"
   ],
-  "score": 4.474569,
+  "score": 4.498236,
   "first_seen": "2026-12-16T18:37:47Z",
-  "last_updated": "2026-12-17T15:28:02Z",
+  "last_updated": "2026-12-17T19:19:51Z",
   "peak_score": 6.937799,
   "best_rank": 5,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "81019a0fc109dadf61685c7ce2840c64963cded1",
@@ -360,7 +438,8 @@
    "477a5f4a321910050847bad9d7599aa7d96274b8",
    "7c4e327efb466f699b5679e953be81499b84a768",
    "96e11447e0e1ce38f8018f44b4c5cf56869a8845",
-   "c1f99d22ea66b890fd554d2702e98e114e8a9b3f"
+   "c1f99d22ea66b890fd554d2702e98e114e8a9b3f",
+   "f9117100d40616d7dc6feb2f17e50c5ba83d1b6a"
   ],
   "lead_article_id": "81019a0fc109dadf61685c7ce2840c64963cded1",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ",
@@ -384,17 +463,63 @@
    "Tom's Hardware",
    "PC Gamer"
   ],
-  "outlet_count": 13,
+  "outlet_count": 14,
   "topics": [
    "chips",
    "business"
   ],
-  "score": 6.687921,
+  "score": 5.809135,
   "first_seen": "2026-12-16T14:00:20Z",
-  "last_updated": "2026-12-17T16:51:38Z",
+  "last_updated": "2026-12-17T18:00:00Z",
   "peak_score": 6.687921,
   "best_rank": 4,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "db106a69ac143598b255cc880e48f40483067768",
+  "article_ids": [
+   "db106a69ac143598b255cc880e48f40483067768",
+   "cce6daffb1d8ec5e09c659af5d87994ad24353c7",
+   "8f143b606a3f649188a93344a46ea5daff848daa",
+   "f5c9d214a46e16828780bda409c4f175e1e4cca1",
+   "fae7bb21bf26076cf186c075b131d81cebaae618",
+   "7438978e9d155c6c2a4c07d86aef08566666d07e",
+   "7312796b326ded759692e63ff2acc5044b0b8090",
+   "d2df176c61ee5f011645a137d5081a887cbcc20b",
+   "01c571d6785db59674a829bd751e525653f31333",
+   "035ecf06e809148d4c576f03592edb80445ef11e",
+   "56fb237d39ded5e9d7f6a8827da25f65424b72a3"
+  ],
+  "lead_article_id": "7312796b326ded759692e63ff2acc5044b0b8090",
+  "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop",
+  "source_name": "Engadget",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Google restricts how many Search results logged-out users can see on desktop",
+  "headline": "Google restricts how many Search results logged-out users can see on desktop",
+  "rewritten": false,
+  "description": "You may only see 30 search results for your query unless you're signed in to a Google Account.",
+  "outlets": [
+   "Engadget",
+   "CNET",
+   "Android Authority",
+   "Digital Trends",
+   "Kotaku",
+   "Mashable",
+   "Neowin",
+   "TechSpot",
+   "Thurrott",
+   "Slashdot"
+  ],
+  "outlet_count": 10,
+  "topics": [
+   "google"
+  ],
+  "score": 6.625714,
+  "first_seen": "2026-12-17T07:47:16Z",
+  "last_updated": "2026-12-17T20:26:34Z",
+  "peak_score": 6.625714,
+  "best_rank": 4,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "c871c7e258dc7245a5c145f0d794ec9ab6e2afbb",
@@ -440,12 +565,12 @@
   "topics": [
    "ai"
   ],
-  "score": 5.327619,
+  "score": 4.042086,
   "first_seen": "2026-12-16T14:00:00Z",
   "last_updated": "2026-12-17T16:53:35Z",
   "peak_score": 6.621691,
   "best_rank": 6,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "2c9025bcbfd461f16c61472f222a5fa0feb75360",
@@ -456,7 +581,8 @@
    "6ddcf0ec07c23f27dc4731d0a1f241ca15c13552",
    "bc5e14e13c7647dfe7df4185ab23e5f67e7c3ed4",
    "e2b6d03ab95a2ea59878d8c5e97422e8430d3173",
-   "b46f21f0f231ff1d8bcf5e4947982248e83d3a2a"
+   "b46f21f0f231ff1d8bcf5e4947982248e83d3a2a",
+   "9d8a2de7b4ff44c2fb7439605a1d7b19572edce7"
   ],
   "lead_article_id": "396f899a46c33921240a913aed54cc76d295bed8",
   "url": "https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending",
@@ -469,23 +595,24 @@
   "outlets": [
    "Bloomberg",
    "The Verge",
+   "Tom's Hardware",
    "Eurogamer",
    "GamesIndustry.biz",
    "Kotaku",
    "Polygon",
    "Video Games Chronicle"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "gaming",
    "business"
   ],
-  "score": 6.436946,
+  "score": 5.700472,
   "first_seen": "2026-12-17T14:00:00Z",
-  "last_updated": "2026-12-17T16:36:43Z",
+  "last_updated": "2026-12-17T17:13:27Z",
   "peak_score": 6.436946,
   "best_rank": 5,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "319f9605f97eff3e98d8b67d72fc5fb2b7ba15e3",
@@ -548,100 +675,6 @@
   "last_seen": "2026-12-17T10:54:23.101209Z"
  },
  {
-  "id": "db106a69ac143598b255cc880e48f40483067768",
-  "article_ids": [
-   "db106a69ac143598b255cc880e48f40483067768",
-   "cce6daffb1d8ec5e09c659af5d87994ad24353c7",
-   "8f143b606a3f649188a93344a46ea5daff848daa",
-   "f5c9d214a46e16828780bda409c4f175e1e4cca1",
-   "fae7bb21bf26076cf186c075b131d81cebaae618",
-   "7438978e9d155c6c2a4c07d86aef08566666d07e",
-   "7312796b326ded759692e63ff2acc5044b0b8090",
-   "d2df176c61ee5f011645a137d5081a887cbcc20b",
-   "01c571d6785db59674a829bd751e525653f31333"
-  ],
-  "lead_article_id": "7312796b326ded759692e63ff2acc5044b0b8090",
-  "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop",
-  "source_name": "Engadget",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Google restricts how many Search results logged-out users can see on desktop",
-  "headline": "Google restricts how many Search results logged-out users can see on desktop",
-  "rewritten": false,
-  "description": "You may only see 30 search results for your query unless you're signed in to a Google Account.",
-  "outlets": [
-   "Engadget",
-   "Android Authority",
-   "Digital Trends",
-   "Kotaku",
-   "Mashable",
-   "Neowin",
-   "TechSpot",
-   "Slashdot"
-  ],
-  "outlet_count": 8,
-  "topics": [
-   "google"
-  ],
-  "score": 6.416355,
-  "first_seen": "2026-12-17T07:47:16Z",
-  "last_updated": "2026-12-17T17:00:00Z",
-  "peak_score": 6.416355,
-  "best_rank": 6,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
- },
- {
-  "id": "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
-  "article_ids": [
-   "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
-   "d8656303d20ba4f09a60dfd0773b3114ba358da3",
-   "107786b0f1e0599df36596fb85dcf327731b1cbe",
-   "67ec718fe894657bf7519389bafc7ac06ee17551",
-   "f6d9ce3a9ac58ae26b3428d9898072c3d49ba832",
-   "cceb57bee261625bcdd657accd2c522c657beac3",
-   "a28f0fe7a7cffda76c21534ad6159fb79d1a04fa",
-   "579c40e28a8cb5c2e191f012280d27738c8f68f6",
-   "e5dcc102223cd955bf64475a7c158d6ad8f5ab8d",
-   "fe2fa3bea685899dd1ec6c44c97224a9863f3560",
-   "a5f388ecfdb3701b4d0de7504e8a73bad1ca1eb9",
-   "e4efcf270f6f8468aadcf578be35613aba5b7ba5",
-   "37aec233da59b458d222f10caa8360f2e6758c7f",
-   "82f82f157b889e233e3fffd88caa98d6d729b7f4",
-   "7858fcae695c406f9f87980a6e58bd648aea4efa",
-   "b3e1eb6f2758386e0b1bed6bd25f08b8a7b1bb9b",
-   "f95b81bca7fdcdb2a7cc9e0d01c7a4f349a1d72e"
-  ],
-  "lead_article_id": "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
-  "headline": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
-  "rewritten": false,
-  "description": "Senator Thom Tillis, a Republican from North Carolina, previews Thursday’s Senate hearing on Nvidia and what he wants to hear from Commerce Secretary Howard Lutnick.",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "The New York Times",
-   "BBC News",
-   "Axios",
-   "CNBC",
-   "TechCrunch",
-   "The Information",
-   "The Next Web"
-  ],
-  "outlet_count": 9,
-  "topics": [
-   "chips",
-   "policy"
-  ],
-  "score": 6.345307,
-  "first_seen": "2026-12-16T13:55:09Z",
-  "last_updated": "2026-12-17T16:54:03Z",
-  "peak_score": 6.345307,
-  "best_rank": 7,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
- },
- {
   "id": "1347dd0f53a7a1ac05011ed4017e79383bff7c1f",
   "article_ids": [
    "1347dd0f53a7a1ac05011ed4017e79383bff7c1f",
@@ -651,7 +684,11 @@
    "ff967ca0c8190477150d180840d5f8ff2844a14a",
    "1f1e11569a34632cd8f50a7d504694abb0515588",
    "668e4f82260776283f56405bd76abfb1f2015e93",
-   "c463f6f6c95d54f86b78e6085366884bfc46aba5"
+   "c463f6f6c95d54f86b78e6085366884bfc46aba5",
+   "4f346fcb2e1911dd604b9fa44c26977ed262a40d",
+   "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
+   "4117daad11b3882d0896faf753d77042589ef7f0",
+   "2cdb6b1ad7fff4b4129a96c01a146a267fab5989"
   ],
   "lead_article_id": "39bc0ebefdb5ff0215e7fdd35b06d69e4c617344",
   "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos",
@@ -665,24 +702,26 @@
    "Engadget",
    "TechCrunch",
    "VentureBeat",
+   "9to5Mac",
    "Digital Trends",
    "Mashable",
    "Meta",
    "Neowin",
-   "The Decoder"
+   "SiliconANGLE",
+   "The Decoder",
+   "The New Stack"
   ],
-  "outlet_count": 8,
+  "outlet_count": 11,
   "topics": [
    "social",
-   "ai",
-   "google"
+   "ai"
   ],
-  "score": 3.113565,
+  "score": 5.426596,
   "first_seen": "2026-12-16T10:00:38Z",
-  "last_updated": "2026-12-17T09:34:17Z",
-  "peak_score": 5.406536,
+  "last_updated": "2026-12-17T21:23:50Z",
+  "peak_score": 5.426596,
   "best_rank": 5,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "d9b03ee4f112a2fba7b8b88e261cb86ea92f754c",
@@ -717,12 +756,12 @@
    "google",
    "mobile"
   ],
-  "score": 5.135663,
+  "score": 3.896449,
   "first_seen": "2026-12-16T05:51:54Z",
   "last_updated": "2026-12-17T17:04:00Z",
   "peak_score": 5.135663,
   "best_rank": 9,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "7b6819c86f73f20d154865fa126594d0f737831b",
@@ -909,6 +948,153 @@
   "last_seen": "2026-12-17T17:12:29.211463Z"
  },
  {
+  "id": "a6e916c77fbfbbbf40cd13cf9917da8595247b71",
+  "article_ids": [
+   "a6e916c77fbfbbbf40cd13cf9917da8595247b71",
+   "a4033fb4e261dbedd3c3779c3b8fb841a16ee62e",
+   "31086c7309f76d342409bc63f7d1db973bc7cbf0",
+   "6c830e077fc996adfa5cb0af7cbb15863dd2c92c",
+   "bd3564bfa9b11cb73a5d190a4eb7fac146f18be9",
+   "78dc76a3a7d0664e17585fb1237f211f811bce81",
+   "3fd325c2521f846903a0e867692b81cc7eb87826",
+   "cf4e57722c8bb15021f731bbeeed26cdcd27d9f1"
+  ],
+  "lead_article_id": "a4033fb4e261dbedd3c3779c3b8fb841a16ee62e",
+  "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+  "source_name": "The Register",
+  "first_reported_by": "Neowin",
+  "original_headline": "Microsoft extends classic Outlook's life support to at least 2035",
+  "headline": "Microsoft extends classic Outlook's life support to at least 2035",
+  "rewritten": false,
+  "description": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
+  "outlets": [
+   "The Register",
+   "Neowin",
+   "PCWorld",
+   "TechRadar",
+   "TechSpot",
+   "Thurrott",
+   "Windows Central",
+   "Slashdot"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "business",
+   "microsoft"
+  ],
+  "score": 4.201535,
+  "first_seen": "2026-12-16T07:52:02Z",
+  "last_updated": "2026-12-17T18:40:27Z",
+  "peak_score": 4.201535,
+  "best_rank": 10,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "ef0a917a13be6e030cdd3332769c975e9baad23b",
+  "article_ids": [
+   "ef0a917a13be6e030cdd3332769c975e9baad23b",
+   "abe583889b70cd577ed76a8309ce1756e0d2fc4b",
+   "476972d98cc843a59b272d3e9ba40c24d9bffca1",
+   "e258212afb135775b1bd99bb1407b1a48e1cc330",
+   "5b00d021c465eab91a33d78b5e8b43d248fca664"
+  ],
+  "lead_article_id": "abe583889b70cd577ed76a8309ce1756e0d2fc4b",
+  "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "Engadget",
+  "original_headline": "Congress Sends Bill Banning Chinese Cars to Trump",
+  "headline": "Congress Sends Bill Banning Chinese Cars to Trump",
+  "rewritten": false,
+  "description": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "Engadget",
+   "Wired",
+   "Electrek"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "policy"
+  ],
+  "score": 4.185325,
+  "first_seen": "2026-12-17T03:41:54Z",
+  "last_updated": "2026-12-17T19:02:36Z",
+  "peak_score": 4.185325,
+  "best_rank": 11,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "5004236b2894c2ae5392f3f347fbc95b0884faa9",
+  "article_ids": [
+   "5004236b2894c2ae5392f3f347fbc95b0884faa9",
+   "40a1b5d54d6618a46f40b5c359ce6c91fdab1cbf",
+   "913f8a7777f6b702dce2402008fe84c2aab3a3b4",
+   "b5a8c1b27f5d67c0dbbc7b4dcb2c58165cacf780",
+   "b2f3d63839d6c07806edd184ea6b3659a7043820"
+  ],
+  "lead_article_id": "b5a8c1b27f5d67c0dbbc7b4dcb2c58165cacf780",
+  "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Google",
+  "original_headline": "Google Finance lands on iPhone with a dedicated iOS app",
+  "headline": "Google Finance lands on iPhone with a dedicated iOS app",
+  "rewritten": false,
+  "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+  "outlets": [
+   "TechCrunch",
+   "Android Authority",
+   "AppleInsider",
+   "Google",
+   "The Decoder"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "apple",
+   "google",
+   "business"
+  ],
+  "score": 4.17263,
+  "first_seen": "2026-12-17T17:00:00Z",
+  "last_updated": "2026-12-17T21:08:16Z",
+  "peak_score": 4.17263,
+  "best_rank": 12,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "3fd80df1bac6f9808222714341fd9e61c20e3c68",
+  "article_ids": [
+   "3fd80df1bac6f9808222714341fd9e61c20e3c68",
+   "0787358da91d103c44fd2ed50aae6f6f5af85f33",
+   "59579ddb71957e174450e198dff9462311937b7f",
+   "9554547b29f60fa64dd885180464e46f8ee05089"
+  ],
+  "lead_article_id": "0787358da91d103c44fd2ed50aae6f6f5af85f33",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ",
+  "source_name": "Reuters",
+  "first_reported_by": "CNBC",
+  "original_headline": "Anthropic rolls out dictation tool for desktop, expands language support",
+  "headline": "Anthropic rolls out dictation tool for desktop, expands language support",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "CNBC",
+   "Engadget",
+   "CNET"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.980962,
+  "first_seen": "2026-12-17T18:01:52Z",
+  "last_updated": "2026-12-17T21:38:05Z",
+  "peak_score": 3.980962,
+  "best_rank": 14,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
   "id": "c09e079366ebc2ad5dc78a1ebddc75617b79bdf0",
   "article_ids": [
    "46a107ca0988dae486e0a907e02b24a63c3604e2",
@@ -951,43 +1137,107 @@
   "last_seen": "2026-12-17T17:12:29.211463Z"
  },
  {
-  "id": "7b555de9d7977f64ce501bdb0c326bee4ae68b41",
+  "id": "065e18396af54bd802f7e28071cf8b1af12942c5",
   "article_ids": [
-   "7b555de9d7977f64ce501bdb0c326bee4ae68b41",
-   "8c0a473a074c782d123a30699cef628244dbf199",
-   "c72a22ae8aa7f90c19edd84e3903a651044623e8",
-   "1ed9645e688281b5323472052ce36e1c6e56ce4c",
    "065e18396af54bd802f7e28071cf8b1af12942c5",
    "2c10dc304d184e6a38695b8d4b5368356739db8b",
-   "69b5b5f942b030656a89b3fd4430f07162616223"
+   "69b5b5f942b030656a89b3fd4430f07162616223",
+   "8a351246812d9d8b69f38818efd082a1fea20de4"
   ],
-  "lead_article_id": "1ed9645e688281b5323472052ce36e1c6e56ce4c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
-  "source_name": "Bloomberg",
+  "lead_article_id": "8a351246812d9d8b69f38818efd082a1fea20de4",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+  "source_name": "TechCrunch",
   "first_reported_by": "DigiTimes",
-  "original_headline": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
-  "headline": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
+  "original_headline": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "headline": "Nvidia’s board told to testify publicly about chip smuggling next year",
   "rewritten": false,
-  "description": "Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China, adding to concern about smuggling powerful AI semiconductors.",
+  "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
   "outlets": [
-   "Bloomberg",
-   "The Information",
+   "TechCrunch",
    "Tom's Hardware",
    "9to5Mac",
-   "DigiTimes",
-   "The Decoder"
+   "DigiTimes"
   ],
-  "outlet_count": 6,
+  "outlet_count": 4,
   "topics": [
    "chips",
-   "business"
+   "ai",
+   "apple"
   ],
-  "score": 3.682864,
+  "score": 2.843164,
   "first_seen": "2026-12-16T04:52:04Z",
-  "last_updated": "2026-12-17T15:15:00Z",
+  "last_updated": "2026-12-17T17:42:57Z",
   "peak_score": 3.682864,
   "best_rank": 14,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "cb6e0340c4a9503f3785c42f9ad8975bd5f6d62c",
+  "article_ids": [
+   "cb6e0340c4a9503f3785c42f9ad8975bd5f6d62c",
+   "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+   "4226f7c112046f23fadab991ede0a536be5248f1",
+   "3ed41f0bd9cb36e734d1ab9bd213c8dc133ab7c8"
+  ],
+  "lead_article_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "source_name": "The Verge",
+  "first_reported_by": "ZDNET",
+  "original_headline": "You can use Claude to dictate text in other apps and websites now",
+  "headline": "You can use Claude to dictate text in other apps and websites now",
+  "rewritten": false,
+  "description": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
+  "outlets": [
+   "The Verge",
+   "ZDNET",
+   "Digital Trends",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.648852,
+  "first_seen": "2026-12-17T18:00:00Z",
+  "last_updated": "2026-12-17T21:33:54Z",
+  "peak_score": 3.648852,
+  "best_rank": 16,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "460b149b75d27da14f141123b6badb428e75deba",
+  "article_ids": [
+   "460b149b75d27da14f141123b6badb428e75deba",
+   "9c80dc04aebb8ad5c7e118ca652bbd1eb88c3323",
+   "ff2388e66dc93e849b7ae3f0f57649be4be0f454",
+   "36a76c3978dfe7ae1664b886e3aff4ca05bf1253"
+  ],
+  "lead_article_id": "460b149b75d27da14f141123b6badb428e75deba",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Mistral takes aim at China’s open AI dominance with two new models",
+  "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+  "rewritten": false,
+  "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+  "outlets": [
+   "TechCrunch",
+   "Wired",
+   "SiliconANGLE",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "open-source",
+   "chips"
+  ],
+  "score": 3.641618,
+  "first_seen": "2026-12-17T18:29:37Z",
+  "last_updated": "2026-12-17T20:25:08Z",
+  "peak_score": 3.641618,
+  "best_rank": 17,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "c2a49da9fa7c0c3f1fdd6d4f15b93a860f8b1213",
@@ -1114,17 +1364,21 @@
    "e856aa3d514edf26cece683b808ca8190d3bde9c",
    "9cfe4d310efcc2c56a93125ee85eafc84a64c89d",
    "dbb09bfdc1d1a6a267cd324bf374803edb37d5b0",
-   "7baa64bd4f242c6a3f3d7a62a35d3fb8f9ff63b6"
+   "7baa64bd4f242c6a3f3d7a62a35d3fb8f9ff63b6",
+   "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+   "cf5b9fac024d8cc82f4cb45d121a4233a6f31251"
   ],
-  "lead_article_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
-  "source_name": "Tom's Hardware",
+  "lead_article_id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "source_name": "The Verge",
   "first_reported_by": "Android Authority",
-  "original_headline": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
-  "headline": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+  "original_headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
   "rewritten": false,
-  "description": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch.",
+  "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
   "outlets": [
+   "The Register",
+   "The Verge",
    "Tom's Hardware",
    "9to5Mac",
    "Android Authority",
@@ -1132,18 +1386,53 @@
    "Decrypt",
    "XDA"
   ],
-  "outlet_count": 6,
+  "outlet_count": 8,
   "topics": [
    "ai",
    "mobile",
    "security"
   ],
-  "score": 2.042436,
+  "score": 3.25629,
   "first_seen": "2026-12-16T10:00:31Z",
-  "last_updated": "2026-12-17T03:57:28Z",
+  "last_updated": "2026-12-17T21:06:00Z",
   "peak_score": 3.553421,
   "best_rank": 14,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "73a53d0076a8dc5ef7f082761085fe32028572c1",
+  "article_ids": [
+   "73a53d0076a8dc5ef7f082761085fe32028572c1",
+   "9acf71d2bf8ffb18dab2acd9058f1c2c72125cac",
+   "a6bec05e4e2044864a257144bfdd9307698b061d",
+   "7df030751b5ec4884d8aaa7a40fb025a8a278d6e",
+   "06bbc34dee48f38c5af4f4031cd3aecc0d56b67c"
+  ],
+  "lead_article_id": "a6bec05e4e2044864a257144bfdd9307698b061d",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Wired",
+  "original_headline": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+  "headline": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+  "rewritten": false,
+  "description": "Israeli firm Candiru used AI tools to exploit a security vulnerability in Tencent Holdings Ltd.’s ubiquitous WeChat messaging and social media app, researchers found, in one of the first known instances of artificial…",
+  "outlets": [
+   "Bloomberg",
+   "Wired",
+   "CyberScoop",
+   "The Record",
+   "The Hacker News"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security"
+  ],
+  "score": 3.540097,
+  "first_seen": "2026-12-17T12:00:00Z",
+  "last_updated": "2026-12-17T19:33:00Z",
+  "peak_score": 3.540097,
+  "best_rank": 17,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "03a3da5ba824d714c0673b28b6c0f96c3cd06cb8",
@@ -1189,7 +1478,8 @@
    "6569c2dfee91e3bcc7b156c773cdcb15139f2bf8",
    "a82e564db209e945f641c3edc275f49c9e378bbb",
    "c5a2a5484b754b2f5e810152c09eade729004f62",
-   "2a684c1ab0237f32e217b034eaec03345524c5b5"
+   "2a684c1ab0237f32e217b034eaec03345524c5b5",
+   "a2a3d5e8a21354d351a77c9608a5271af4a5ac7c"
   ],
   "lead_article_id": "2a684c1ab0237f32e217b034eaec03345524c5b5",
   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
@@ -1202,93 +1492,169 @@
   "outlets": [
    "BleepingComputer",
    "Phoronix",
+   "SecurityWeek",
    "TechSpot",
    "The Hacker News"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "security",
    "open-source"
   ],
-  "score": 3.479815,
+  "score": 3.462627,
   "first_seen": "2026-12-17T08:47:35Z",
-  "last_updated": "2026-12-17T16:38:25Z",
+  "last_updated": "2026-12-17T18:35:51Z",
   "peak_score": 3.479815,
   "best_rank": 16,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
-  "id": "73a53d0076a8dc5ef7f082761085fe32028572c1",
+  "id": "4e6646d828c40bf5857627feddbbf660b22ebcd1",
   "article_ids": [
-   "73a53d0076a8dc5ef7f082761085fe32028572c1",
-   "9acf71d2bf8ffb18dab2acd9058f1c2c72125cac",
-   "a6bec05e4e2044864a257144bfdd9307698b061d",
-   "7df030751b5ec4884d8aaa7a40fb025a8a278d6e"
+   "4e6646d828c40bf5857627feddbbf660b22ebcd1",
+   "99ded86ba0839ebc5169064cd0efec0eff481ce8",
+   "13917c18b8a9142cd46c1ad86c25c181ae7b7887",
+   "408ce740bed20cf7e79de369d274554bde046d15",
+   "d682d53a7b7560f45cd613ad90ffd46cc3cc1196"
   ],
-  "lead_article_id": "a6bec05e4e2044864a257144bfdd9307698b061d",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Wired",
-  "original_headline": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
-  "headline": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+  "lead_article_id": "d682d53a7b7560f45cd613ad90ffd46cc3cc1196",
+  "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+  "source_name": "CNBC",
+  "first_reported_by": "Teslarati",
+  "original_headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+  "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
   "rewritten": false,
-  "description": "Israeli firm Candiru used AI tools to exploit a security vulnerability in Tencent Holdings Ltd.’s ubiquitous WeChat messaging and social media app, researchers found, in one of the first known instances of artificial…",
+  "description": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+  "outlets": [
+   "CNBC",
+   "Mashable",
+   "Neowin",
+   "The Next Web",
+   "Teslarati"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "space",
+   "business"
+  ],
+  "score": 3.39768,
+  "first_seen": "2026-12-17T07:06:39Z",
+  "last_updated": "2026-12-17T21:40:31Z",
+  "peak_score": 3.39768,
+  "best_rank": 20,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "13cb8a387c28fb83392486472a55308455c17ab9",
+  "article_ids": [
+   "c2a49da9fa7c0c3f1fdd6d4f15b93a860f8b1213",
+   "78756fa3b44df79a0c47320632f44bbccf5be011",
+   "544fa0474d955171431a18f9e35509eea4e34f03",
+   "f348edb65f9ec76db5099d5de3d8946ab855ba18",
+   "13cb8a387c28fb83392486472a55308455c17ab9",
+   "ad4a6d2611b910fb014fa80477a60cc9f84ace1a",
+   "25010d39e5b2166fde7b33d0cca324dc28a45a0a",
+   "df60d944f6c081d30126507dcc3d3382065407a7"
+  ],
+  "lead_article_id": "78756fa3b44df79a0c47320632f44bbccf5be011",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/doj-says-legacy-system-was-impacted-in-cybersecurity-incident",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Decrypt",
+  "original_headline": "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident",
+  "headline": "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident",
+  "rewritten": false,
+  "description": "The US Justice Department said one of its “legacy” systems was impacted in a recent cybersecurity incident but that there had been no significant service disruption.",
   "outlets": [
    "Bloomberg",
-   "Wired",
-   "CyberScoop",
+   "Engadget",
+   "The Register",
+   "BleepingComputer",
+   "Decrypt",
+   "SecurityWeek",
+   "Silicon Republic",
    "The Hacker News"
   ],
-  "outlet_count": 4,
+  "outlet_count": 8,
   "topics": [
-   "security",
-   "ai",
-   "google"
+   "security"
   ],
-  "score": 3.434706,
-  "first_seen": "2026-12-17T12:00:00Z",
-  "last_updated": "2026-12-17T13:51:19Z",
-  "peak_score": 3.434706,
-  "best_rank": 17,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "score": 3.314291,
+  "first_seen": "2026-12-16T18:19:29Z",
+  "last_updated": "2026-12-17T15:34:00Z",
+  "peak_score": 3.314291,
+  "best_rank": 21,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
-  "id": "a6e916c77fbfbbbf40cd13cf9917da8595247b71",
+  "id": "984db652807e330e841c0f5ad4939c521d2bf095",
   "article_ids": [
-   "a6e916c77fbfbbbf40cd13cf9917da8595247b71",
-   "a4033fb4e261dbedd3c3779c3b8fb841a16ee62e",
-   "31086c7309f76d342409bc63f7d1db973bc7cbf0",
-   "6c830e077fc996adfa5cb0af7cbb15863dd2c92c",
-   "bd3564bfa9b11cb73a5d190a4eb7fac146f18be9",
-   "78dc76a3a7d0664e17585fb1237f211f811bce81"
+   "984db652807e330e841c0f5ad4939c521d2bf095",
+   "e450d69976e8e04ef32bbc374d69dc3b3999438e",
+   "536a931fc6bfc1e8022dbfb3b58147988dd4ae29",
+   "6d95b4b05690804a142e80bb9bf77f106ca23eb2",
+   "47f6a051df1b928cf458a71f1ebecfb49e447f0e",
+   "30cc59200bba8211de56fd20634cbf1a15fe15ed"
   ],
-  "lead_article_id": "a4033fb4e261dbedd3c3779c3b8fb841a16ee62e",
-  "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-  "source_name": "The Register",
-  "first_reported_by": "Neowin",
-  "original_headline": "Microsoft extends classic Outlook's life support to at least 2035",
-  "headline": "Microsoft extends classic Outlook's life support to at least 2035",
+  "lead_article_id": "984db652807e330e841c0f5ad4939c521d2bf095",
+  "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
+  "headline": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
   "rewritten": false,
-  "description": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
+  "description": "Samsung seems to have kept the inward fold for its next tri-folding phone, citing durability concerns.",
   "outlets": [
+   "Android Authority",
+   "Android Central",
+   "Digital Trends",
+   "GSMArena",
+   "Mashable"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "mobile"
+  ],
+  "score": 3.215375,
+  "first_seen": "2026-12-17T08:07:05Z",
+  "last_updated": "2026-12-17T21:00:45Z",
+  "peak_score": 3.215375,
+  "best_rank": 24,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
+  "id": "46dc351979f9ab8c9c9d0dbf443972a4ea3a5704",
+  "article_ids": [
+   "46dc351979f9ab8c9c9d0dbf443972a4ea3a5704",
+   "9cf711ae355e621fbbd4fa0914c1478ea9077654",
+   "8f321d585e051b2776a55ad9f4cfb33a1d468102",
+   "0e33f29625c1186a86b836c5fd8f8ce846722588",
+   "b3545a53db9ec082cf1f86f2682b87516f4b624b"
+  ],
+  "lead_article_id": "9cf711ae355e621fbbd4fa0914c1478ea9077654",
+  "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action",
+  "source_name": "Engadget",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+  "headline": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+  "rewritten": false,
+  "description": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
+  "outlets": [
+   "Engadget",
    "The Register",
+   "Tom's Hardware",
    "Neowin",
-   "TechRadar",
-   "Thurrott",
-   "Windows Central",
    "Slashdot"
   ],
-  "outlet_count": 6,
+  "outlet_count": 5,
   "topics": [
-   "business",
    "microsoft"
   ],
-  "score": 3.425551,
-  "first_seen": "2026-12-16T07:52:02Z",
-  "last_updated": "2026-12-17T16:56:07Z",
-  "peak_score": 3.425551,
-  "best_rank": 18,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "score": 3.18571,
+  "first_seen": "2026-12-16T20:00:00Z",
+  "last_updated": "2026-12-17T21:04:24Z",
+  "peak_score": 3.18571,
+  "best_rank": 25,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "da4ac4283facf9325d273294ff67ecc9b8b1f458",
@@ -1330,6 +1696,45 @@
   "peak_score": 3.167041,
   "best_rank": 16,
   "last_seen": "2026-12-17T03:12:42.615865Z"
+ },
+ {
+  "id": "8173df42b08e210b2396f801aca4eee2062489be",
+  "article_ids": [
+   "7a134c44aaa055f4ad56903376ac234f710f6aa0",
+   "8173df42b08e210b2396f801aca4eee2062489be",
+   "909e867405aefb734d64c5e1a180a5d10ed2606d",
+   "2fd7c44a922f7b9ddf2aee3172f56214619305cd",
+   "5cb29a4922866e0f1e8757064742a71212c4f2d3",
+   "4be6dc96faad476e6baad65ece0fcb5f24acd123",
+   "f6dcb713a7b3d3ba2072fccc842de661a267978a"
+  ],
+  "lead_article_id": "2fd7c44a922f7b9ddf2aee3172f56214619305cd",
+  "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+  "source_name": "Wired",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+  "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+  "rewritten": false,
+  "description": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+  "outlets": [
+   "Axios",
+   "Fortune",
+   "Wired",
+   "DigiTimes",
+   "TechRadar",
+   "The Decoder"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "science"
+  ],
+  "score": 3.141871,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-17T18:39:41Z",
+  "peak_score": 3.141871,
+  "best_rank": 26,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "381459dbd14730b133bd3fef74bfd86fbd1ec5f8",
@@ -1377,6 +1782,39 @@
   "last_seen": "2026-12-17T10:54:23.101209Z"
  },
  {
+  "id": "efabef45ff8a93ad310de86c9b733597e94de877",
+  "article_ids": [
+   "efabef45ff8a93ad310de86c9b733597e94de877",
+   "3ff809fcd5a654fb6eecae3e801508bdc14b28ca",
+   "a9bcffbdf052374676c1ef0454f4eb136001fe6f"
+  ],
+  "lead_article_id": "3ff809fcd5a654fb6eecae3e801508bdc14b28ca",
+  "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The Information",
+  "original_headline": "Senators Ask Nvidia’s Board and Others to Testify",
+  "headline": "Senators Ask Nvidia’s Board and Others to Testify",
+  "rewritten": false,
+  "description": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+  "outlets": [
+   "The New York Times",
+   "The Information",
+   "Decrypt"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "policy",
+   "ai"
+  ],
+  "score": 3.115997,
+  "first_seen": "2026-12-17T18:07:50Z",
+  "last_updated": "2026-12-17T21:35:52Z",
+  "peak_score": 3.115997,
+  "best_rank": 27,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
+ },
+ {
   "id": "559fc16076293982309fcff8b33da5a14117b0a6",
   "article_ids": [
    "559fc16076293982309fcff8b33da5a14117b0a6",
@@ -1407,39 +1845,6 @@
   "peak_score": 3.098463,
   "best_rank": 11,
   "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "13cb8a387c28fb83392486472a55308455c17ab9",
-  "article_ids": [
-   "13cb8a387c28fb83392486472a55308455c17ab9",
-   "ad4a6d2611b910fb014fa80477a60cc9f84ace1a",
-   "25010d39e5b2166fde7b33d0cca324dc28a45a0a",
-   "df60d944f6c081d30126507dcc3d3382065407a7"
-  ],
-  "lead_article_id": "df60d944f6c081d30126507dcc3d3382065407a7",
-  "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-  "source_name": "The Register",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-  "headline": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-  "rewritten": false,
-  "description": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
-  "outlets": [
-   "The Register",
-   "SecurityWeek",
-   "Silicon Republic",
-   "The Hacker News"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "security"
-  ],
-  "score": 3.023929,
-  "first_seen": "2026-12-17T08:01:26Z",
-  "last_updated": "2026-12-17T15:34:00Z",
-  "peak_score": 3.023929,
-  "best_rank": 21,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
  },
  {
   "id": "2a8f81090c21306590be5c383b840641c430a3f6",
@@ -1524,37 +1929,42 @@
   "last_seen": "2026-12-17T17:12:29.211463Z"
  },
  {
-  "id": "5004236b2894c2ae5392f3f347fbc95b0884faa9",
+  "id": "5d1fcd179b7193c53feab9fb726e1982b90f4ff9",
   "article_ids": [
-   "5004236b2894c2ae5392f3f347fbc95b0884faa9",
-   "40a1b5d54d6618a46f40b5c359ce6c91fdab1cbf",
-   "913f8a7777f6b702dce2402008fe84c2aab3a3b4"
+   "5d1fcd179b7193c53feab9fb726e1982b90f4ff9",
+   "36f091734c97c5b4b164b117326501e618def8d2",
+   "9d3065cf201a161052a427531453671008b1958e",
+   "09daa46bdf04485bef93f48470d6159a1a05c560",
+   "ad1c79490784b311a426f2cf5e409d09e420f872",
+   "d049358ad7469e3d67365f835b9fd12e75a9d55d",
+   "c9ed5adece991ecf6291bef745f8eb3675220a12"
   ],
-  "lead_article_id": "5004236b2894c2ae5392f3f347fbc95b0884faa9",
-  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-  "source_name": "Google",
-  "first_reported_by": "Google",
-  "original_headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-  "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "lead_article_id": "5d1fcd179b7193c53feab9fb726e1982b90f4ff9",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
+  "headline": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
   "rewritten": false,
-  "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+  "description": "Cyberattacks are the greatest fear for investors going into 2027, eclipsing surprise central bank interest-rate hikes, French political turmoil and ballooning government debts, according to a Deutsche Bank AG survey.",
   "outlets": [
-   "AppleInsider",
-   "Google",
-   "The Decoder"
+   "Bloomberg",
+   "TechCrunch",
+   "The Record",
+   "Risky Business",
+   "The Decoder",
+   "The Hacker News"
   ],
-  "outlet_count": 3,
+  "outlet_count": 6,
   "topics": [
-   "apple",
-   "google",
-   "business"
+   "security"
   ],
-  "score": 2.966486,
-  "first_seen": "2026-12-17T17:00:00Z",
-  "last_updated": "2026-12-17T17:00:48Z",
-  "peak_score": 2.966486,
-  "best_rank": 24,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "score": 2.971374,
+  "first_seen": "2026-12-16T12:58:12Z",
+  "last_updated": "2026-12-17T19:25:53Z",
+  "peak_score": 2.971374,
+  "best_rank": 28,
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "0174bee87e17a138f552d9c4c8aef79f410286b2",
@@ -1720,74 +2130,36 @@
   "last_seen": "2026-12-17T17:12:29.211463Z"
  },
  {
-  "id": "5d1fcd179b7193c53feab9fb726e1982b90f4ff9",
+  "id": "a15e3e664875373319f6324a85be01a56cfb1749",
   "article_ids": [
-   "5d1fcd179b7193c53feab9fb726e1982b90f4ff9",
-   "36f091734c97c5b4b164b117326501e618def8d2",
-   "9d3065cf201a161052a427531453671008b1958e",
-   "09daa46bdf04485bef93f48470d6159a1a05c560",
-   "ad1c79490784b311a426f2cf5e409d09e420f872",
-   "d049358ad7469e3d67365f835b9fd12e75a9d55d"
+   "a15e3e664875373319f6324a85be01a56cfb1749",
+   "9908d686d744bdfe51335c2c145663a358c530c8",
+   "9ea3aa4ecfb9e75b7e748d017e115fa1ec61eefb"
   ],
-  "lead_article_id": "5d1fcd179b7193c53feab9fb726e1982b90f4ff9",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
-  "headline": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
+  "lead_article_id": "9ea3aa4ecfb9e75b7e748d017e115fa1ec61eefb",
+  "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Electrek",
+  "original_headline": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+  "headline": "VW spinoff Scout Motors will build an off-road Audi for the US market",
   "rewritten": false,
-  "description": "Cyberattacks are the greatest fear for investors going into 2027, eclipsing surprise central bank interest-rate hikes, French political turmoil and ballooning government debts, according to a Deutsche Bank AG survey.",
+  "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
   "outlets": [
-   "Bloomberg",
    "TechCrunch",
-   "The Record",
-   "Risky Business",
-   "The Hacker News"
+   "Electrek",
+   "InsideEVs"
   ],
-  "outlet_count": 5,
+  "outlet_count": 3,
   "topics": [
-   "security"
+   "ev",
+   "business"
   ],
-  "score": 2.77883,
-  "first_seen": "2026-12-16T12:58:12Z",
-  "last_updated": "2026-12-17T13:45:00Z",
-  "peak_score": 2.77883,
-  "best_rank": 29,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
- },
- {
-  "id": "46dc351979f9ab8c9c9d0dbf443972a4ea3a5704",
-  "article_ids": [
-   "46dc351979f9ab8c9c9d0dbf443972a4ea3a5704",
-   "9cf711ae355e621fbbd4fa0914c1478ea9077654",
-   "8f321d585e051b2776a55ad9f4cfb33a1d468102",
-   "0e33f29625c1186a86b836c5fd8f8ce846722588"
-  ],
-  "lead_article_id": "9cf711ae355e621fbbd4fa0914c1478ea9077654",
-  "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action",
-  "source_name": "Engadget",
-  "first_reported_by": "Slashdot",
-  "original_headline": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
-  "headline": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
-  "rewritten": false,
-  "description": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
-  "outlets": [
-   "Engadget",
-   "Tom's Hardware",
-   "Neowin",
-   "Slashdot"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "microsoft",
-   "cloud"
-  ],
-  "score": 2.760556,
-  "first_seen": "2026-12-16T20:00:00Z",
-  "last_updated": "2026-12-17T14:50:51Z",
-  "peak_score": 2.760556,
+  "score": 2.810247,
+  "first_seen": "2026-12-17T18:22:54Z",
+  "last_updated": "2026-12-17T21:03:48Z",
+  "peak_score": 2.810247,
   "best_rank": 30,
-  "last_seen": "2026-12-17T17:12:29.211463Z"
+  "last_seen": "2026-12-17T21:59:05.994760Z"
  },
  {
   "id": "b19f062bd1cde781fd8e83bce6dd2e46db39b0bc",
@@ -2095,295 +2467,6 @@
   "last_updated": "2026-12-17T05:16:22Z",
   "peak_score": 2.23708,
   "best_rank": 15,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "552afa1b1a9c7eaec99da2c4263cd84593cdc4be",
-  "article_ids": [
-   "552afa1b1a9c7eaec99da2c4263cd84593cdc4be",
-   "9dd17da030a778270ab512cf7ac641e1603d2029",
-   "fdb8c2d24573fd1b1795d0e68e62beb1a9ec9cfa",
-   "70249fbb304e72e7eb3b36c7e2a0a57359cc2369"
-  ],
-  "lead_article_id": "fdb8c2d24573fd1b1795d0e68e62beb1a9ec9cfa",
-  "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
-  "source_name": "Financial Times",
-  "first_reported_by": "Slashdot",
-  "original_headline": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
-  "headline": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
-  "rewritten": false,
-  "description": "Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems",
-  "outlets": [
-   "Financial Times",
-   "Decrypt",
-   "The Block",
-   "Slashdot"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "security",
-   "crypto"
-  ],
-  "score": 2.225829,
-  "first_seen": "2026-12-16T11:00:00Z",
-  "last_updated": "2026-12-16T20:36:03Z",
-  "peak_score": 2.225829,
-  "best_rank": 30,
-  "last_seen": "2026-12-17T03:12:42.615865Z"
- },
- {
-  "id": "582abeb584dba2d8bba676e621c29451b35d7d8e",
-  "article_ids": [
-   "582abeb584dba2d8bba676e621c29451b35d7d8e",
-   "bb5623773f7e047918d3f23bb8690ab5ae0ff887",
-   "e143aff333b63e71bbe8442c302d2342e074efea",
-   "8648e61c6537d01eca0fc80151b4572d9fb806e9"
-  ],
-  "lead_article_id": "bb5623773f7e047918d3f23bb8690ab5ae0ff887",
-  "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "The Guardian",
-  "original_headline": "How to Protect Your Private Information From Hackers",
-  "headline": "How to Protect Your Private Information From Hackers",
-  "rewritten": false,
-  "description": "You can’t prevent data breaches, but you can try to limit your exposure.",
-  "outlets": [
-   "The New York Times",
-   "BBC News",
-   "The Guardian",
-   "TechRadar"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "security"
-  ],
-  "score": 2.078521,
-  "first_seen": "2026-12-16T08:00:33Z",
-  "last_updated": "2026-12-17T10:07:16Z",
-  "peak_score": 2.078521,
-  "best_rank": 17,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "d056fa3321f0187e78203985c268a2c9aa413d6c",
-  "article_ids": [
-   "d056fa3321f0187e78203985c268a2c9aa413d6c",
-   "8c8ceda52e302feeaf408fd82ba615f868e9f212",
-   "ba931e5c757ad48ad8a040cb61d0e274e6fc22a5"
-  ],
-  "lead_article_id": "d056fa3321f0187e78203985c268a2c9aa413d6c",
-  "url": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "X Money expands to free accounts in the US with Apple Pay support",
-  "headline": "X Money expands to free accounts in the US with Apple Pay support",
-  "rewritten": false,
-  "description": "X announced today that X Money is now available to all US users. That includes folks who don’t pay for X. more…",
-  "outlets": [
-   "9to5Mac",
-   "GSMArena",
-   "Neowin"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple",
-   "social"
-  ],
-  "score": 2.00331,
-  "first_seen": "2026-12-16T20:19:34Z",
-  "last_updated": "2026-12-17T08:16:01Z",
-  "peak_score": 2.00331,
-  "best_rank": 19,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "629ce2bac2f167f2ca63d0b9ae8b496854c050a7",
-  "article_ids": [
-   "5b5f540e8609ff5ecc9602f2abc363ee0d66ba72",
-   "629ce2bac2f167f2ca63d0b9ae8b496854c050a7",
-   "5e37b9913a00c99814dbf0e5a3e4c8bea4c118c8",
-   "333b5062d6eb4384fa01cfb08bdc15ceae473694"
-  ],
-  "lead_article_id": "629ce2bac2f167f2ca63d0b9ae8b496854c050a7",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR",
-  "source_name": "Associated Press",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
-  "headline": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Associated Press",
-   "Ars Technica",
-   "DigiTimes",
-   "The Next Web"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "chips",
-   "policy",
-   "ai"
-  ],
-  "score": 1.910954,
-  "first_seen": "2026-12-16T08:48:42Z",
-  "last_updated": "2026-12-17T10:31:57Z",
-  "peak_score": 1.910954,
-  "best_rank": 20,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "03613f4deef3f1639594c5ef36b57aee98e4f53e",
-  "article_ids": [
-   "03613f4deef3f1639594c5ef36b57aee98e4f53e",
-   "6fcec3adce9d4e98093e04e719a2144ba801fb40",
-   "ea0fb83cc59d7127dfd0fc433f9936d3d84ea49b",
-   "cf5475f0f4c5578a9acbbf838d34d3d95a9425d3"
-  ],
-  "lead_article_id": "03613f4deef3f1639594c5ef36b57aee98e4f53e",
-  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-  "source_name": "Anthropic",
-  "first_reported_by": "Anthropic",
-  "original_headline": "Advancing the Model Hardware Standard with Arm",
-  "headline": "Advancing the Model Hardware Standard with Arm",
-  "rewritten": false,
-  "description": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-  "outlets": [
-   "Anthropic",
-   "DigiTimes",
-   "SiliconANGLE",
-   "The New Stack"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "chips",
-   "ai"
-  ],
-  "score": 1.899325,
-  "first_seen": "2026-12-15T11:09:00Z",
-  "last_updated": "2026-12-17T09:54:49Z",
-  "peak_score": 1.899325,
-  "best_rank": 21,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "85e7263061ac3e81b3e66bf2afb301b42b0db95a",
-  "article_ids": [
-   "85e7263061ac3e81b3e66bf2afb301b42b0db95a",
-   "cbc030a4d45ad567ff1dc44a2bcca2b2ee0de3ad",
-   "8bf8e0e1190fb75aac985a5c11e405bc1a989f2c"
-  ],
-  "lead_article_id": "cbc030a4d45ad567ff1dc44a2bcca2b2ee0de3ad",
-  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-  "headline": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-  "rewritten": false,
-  "description": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
-  "outlets": [
-   "BleepingComputer",
-   "SecurityWeek",
-   "The Hacker News"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "security"
-  ],
-  "score": 1.810047,
-  "first_seen": "2026-12-16T18:49:03Z",
-  "last_updated": "2026-12-17T10:37:49Z",
-  "peak_score": 1.810047,
-  "best_rank": 22,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "b036b85f25cc95ee4720d09d375c20c194d916c0",
-  "article_ids": [
-   "b036b85f25cc95ee4720d09d375c20c194d916c0",
-   "75c30aaf61fcb21a705cec664e33d44afabdc81f"
-  ],
-  "lead_article_id": "75c30aaf61fcb21a705cec664e33d44afabdc81f",
-  "url": "https://www.ft.com/content/fabfd11a-fb87-42d1-b28f-1fe9158394fa",
-  "source_name": "Financial Times",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Tech’s AI rollercoaster set to ride into 2027",
-  "headline": "Tech’s AI rollercoaster set to ride into 2027",
-  "rewritten": false,
-  "description": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
-  "outlets": [
-   "Financial Times",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.778268,
-  "first_seen": "2026-12-17T03:30:29Z",
-  "last_updated": "2026-12-17T08:24:57Z",
-  "peak_score": 1.778268,
-  "best_rank": 24,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "73bbfccfe375f8e63e3321149b822ec38f8d2fbc",
-  "article_ids": [
-   "73bbfccfe375f8e63e3321149b822ec38f8d2fbc",
-   "7923a8c82b259436d421b45a738b555fc4e76898"
-  ],
-  "lead_article_id": "73bbfccfe375f8e63e3321149b822ec38f8d2fbc",
-  "url": "https://www.androidauthority.com/android-heads-up-digital-wellbeing-shutdown-3747523",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "It’s official: Android’s Heads Up safety tool is going away next year",
-  "headline": "It’s official: Android’s Heads Up safety tool is going away next year",
-  "rewritten": false,
-  "description": "Heads Up, you will be missed. By those who knew of you, anyway.",
-  "outlets": [
-   "Android Authority",
-   "Digital Trends"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.731403,
-  "first_seen": "2026-12-17T06:55:28Z",
-  "last_updated": "2026-12-17T09:46:25Z",
-  "peak_score": 1.731403,
-  "best_rank": 27,
-  "last_seen": "2026-12-17T10:54:23.101209Z"
- },
- {
-  "id": "984db652807e330e841c0f5ad4939c521d2bf095",
-  "article_ids": [
-   "984db652807e330e841c0f5ad4939c521d2bf095",
-   "e450d69976e8e04ef32bbc374d69dc3b3999438e",
-   "536a931fc6bfc1e8022dbfb3b58147988dd4ae29"
-  ],
-  "lead_article_id": "984db652807e330e841c0f5ad4939c521d2bf095",
-  "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
-  "headline": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
-  "rewritten": false,
-  "description": "Samsung seems to have kept the inward fold for its next tri-folding phone, citing durability concerns.",
-  "outlets": [
-   "Android Authority",
-   "Digital Trends"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "mobile"
-  ],
-  "score": 1.713757,
-  "first_seen": "2026-12-17T08:07:05Z",
-  "last_updated": "2026-12-17T10:00:33Z",
-  "peak_score": 1.713757,
-  "best_rank": 28,
   "last_seen": "2026-12-17T10:54:23.101209Z"
  }
 ]
