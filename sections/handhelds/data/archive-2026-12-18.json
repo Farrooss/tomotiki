@@ -3,44 +3,53 @@
   "id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
   "article_ids": [
    "b6f96135144d8649cf0f2bdb83a881f6fe4d170b",
+   "d730f21b8037184b309b75f960feb3b040cb89ed",
    "c464983832798094b1e7f0c4a7aec2d0324545d1",
    "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
    "50f0b164dcbef0422fc6e45b04bb21bc86f0bc89",
    "38bd2921a1e760be84b780c14612fa875b393778",
    "5f527f6a9fa9073f4b386a45df0b31caebc1d3ba",
-   "2134ca940ad04b4b87735d5b84b163134f9ea3f4"
+   "2134ca940ad04b4b87735d5b84b163134f9ea3f4",
+   "16727d772b51e7615e1c257bd7ace2fd389a857f",
+   "0722c986cc066e81aa27ead6973cd599a2f4e659",
+   "de08a36665b59ac84d5091f9606a77a7c1ebb240"
   ],
-  "lead_article_id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
-  "url": "https://www.androidauthority.com/retroid-pocket-flip-3-confirmed-3747981",
-  "source_name": "Android Authority",
+  "lead_article_id": "d730f21b8037184b309b75f960feb3b040cb89ed",
+  "url": "https://retrohandhelds.gg/retroids-not-done-yet-heres-our-first-look-at-the-retroid-pocket-flip-3",
+  "source_name": "Retro Handhelds",
   "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
-  "headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
+  "original_headline": "Retroid’s Not Done Yet: Here’s Our First Look at the Retroid Pocket Flip 3",
+  "headline": "Retroid’s Not Done Yet: Here’s Our First Look at the Retroid Pocket Flip 3",
   "rewritten": false,
-  "description": "Love clamshell handhelds but don't care for DS emulation? Retroid's next clamshell handheld could be for you.",
+  "description": "Retroid saved one more clamshell for the end of 2026, teasing the Pocket Flip 3 with a new hinge and familiar single-screen design.",
   "outlets": [
+   "Retro Handhelds",
+   "Retro Dodo",
    "Android Authority",
    "Notebookcheck",
    "DROIX",
+   "VideoCardz",
    "Google News (Android handhelds)"
   ],
-  "outlet_count": 4,
+  "outlet_count": 7,
   "topics": [
    "android"
   ],
-  "score": 3.507672,
+  "score": 5.960593,
   "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-18T12:14:00Z",
-  "peak_score": 3.507672,
+  "last_updated": "2026-12-18T17:17:39Z",
+  "peak_score": 5.960593,
   "best_rank": 1,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "a21356325bf0c044ca221f4a941e70872e02ab54",
   "article_ids": [
    "a21356325bf0c044ca221f4a941e70872e02ab54",
    "dfc9cd0d999b2d4de169400e3b844867a2260bb8",
-   "7da181a943eea764f74420bf77c5cfeab9ff14b4"
+   "7da181a943eea764f74420bf77c5cfeab9ff14b4",
+   "d0016bf43e167df288d54c195f0eab2ed4730b5e",
+   "e1b17a5c4997a717e7dca7bfcc0d211c3c5bf0a4"
   ],
   "lead_article_id": "7da181a943eea764f74420bf77c5cfeab9ff14b4",
   "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
@@ -59,12 +68,71 @@
   "topics": [
    "linux"
   ],
-  "score": 1.07437,
+  "score": 1.588917,
   "first_seen": "2026-12-17T15:53:00Z",
-  "last_updated": "2026-12-17T17:09:31Z",
+  "last_updated": "2026-12-18T09:00:00Z",
   "peak_score": 2.69281,
   "best_rank": 1,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "85a957fe3e580bd9bae90bec6a67d4b7ca97fe53",
+  "article_ids": [
+   "85a957fe3e580bd9bae90bec6a67d4b7ca97fe53",
+   "fb2bdea1def2940c5762621c5d50cee03f327326"
+  ],
+  "lead_article_id": "fb2bdea1def2940c5762621c5d50cee03f327326",
+  "url": "https://retrohandhelds.gg/latest-anbernic-rg-dds-update-adds-azahar-rf-new-turnip-driver-and-more",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More",
+  "headline": "Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More",
+  "rewritten": false,
+  "description": "RG DDS firmware V1.6.27 makes troubleshooting easier with emulator configuration repair while also adding Azahar RF and a new Turnip driver.",
+  "outlets": [
+   "Retro Handhelds",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "linux",
+   "emulation"
+  ],
+  "score": 2.034368,
+  "first_seen": "2026-12-18T14:37:08Z",
+  "last_updated": "2026-12-18T14:37:08Z",
+  "peak_score": 2.034368,
+  "best_rank": 2,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "article_ids": [
+   "145a5ea853fe4a15b73a8381b0b866308d35d136",
+   "bf5b71cb2d66fce98558cfa7d7c0472ba913ba40"
+  ],
+  "lead_article_id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "rewritten": false,
+  "description": "Another two releases of SteamOS have been released for testing, with SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.987777,
+  "first_seen": "2026-12-18T08:17:55Z",
+  "last_updated": "2026-12-18T17:43:02Z",
+  "peak_score": 1.987777,
+  "best_rank": 3,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "92a9b61bb7a68338b106cf76a821400116f3a226",
@@ -88,12 +156,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 1.95196,
+  "score": 1.69571,
   "first_seen": "2026-12-18T12:15:00Z",
   "last_updated": "2026-12-18T12:15:21Z",
   "peak_score": 1.95196,
   "best_rank": 2,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "64a16743ac60816bf109cbf483d84ab65779a377",
@@ -117,12 +185,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.590807,
+  "score": 0.387335,
   "first_seen": "2026-12-17T12:39:27Z",
   "last_updated": "2026-12-17T15:22:53Z",
   "peak_score": 1.640894,
   "best_rank": 2,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "0523934d39cbfaebf16bb7d29096c72a3d68d976",
@@ -146,12 +214,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.489107,
+  "score": 0.32066,
   "first_seen": "2026-12-17T08:36:00Z",
   "last_updated": "2026-12-17T14:23:55Z",
   "peak_score": 1.43778,
   "best_rank": 3,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "177b56b726144b8c6b60629c04ff935953d4330f",
@@ -176,12 +244,39 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.457311,
+  "score": 0.299815,
   "first_seen": "2026-12-16T16:52:28Z",
   "last_updated": "2026-12-17T15:06:00Z",
   "peak_score": 1.290939,
   "best_rank": 4,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+  "article_ids": [
+   "582984ecf0fad005a88d2f48af4bacdf6f0d9608"
+  ],
+  "lead_article_id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+  "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+  "headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+  "rewritten": false,
+  "description": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "reviews"
+  ],
+  "score": 1.105851,
+  "first_seen": "2026-12-18T15:00:00Z",
+  "last_updated": "2026-12-18T15:00:00Z",
+  "peak_score": 1.105851,
+  "best_rank": 6,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "6231919dcc9621d96640a571e34445808479438e",
@@ -203,12 +298,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.082851,
+  "score": 0.940696,
   "first_seen": "2026-12-18T13:02:51Z",
   "last_updated": "2026-12-18T13:02:51Z",
   "peak_score": 1.082851,
   "best_rank": 3,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
@@ -228,39 +323,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.606208,
+  "score": 0.397432,
   "first_seen": "2026-12-17T23:14:00Z",
   "last_updated": "2026-12-17T23:14:00Z",
   "peak_score": 1.069754,
   "best_rank": 5,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
- },
- {
-  "id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
-  "article_ids": [
-   "145a5ea853fe4a15b73a8381b0b866308d35d136"
-  ],
-  "lead_article_id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
-  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
-  "headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
-  "rewritten": false,
-  "description": "Another two releases of SteamOS have been released for testing, with SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 1.048966,
-  "first_seen": "2026-12-18T08:17:55Z",
-  "last_updated": "2026-12-18T08:17:55Z",
-  "peak_score": 1.048966,
-  "best_rank": 5,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "416ba4f43c8caeb1302faea167e1112938ebee57",
@@ -282,12 +350,89 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.024982,
+  "score": 0.890424,
   "first_seen": "2026-12-18T11:08:45Z",
   "last_updated": "2026-12-18T11:08:45Z",
   "peak_score": 1.024982,
   "best_rank": 6,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "901d9115f2b44daacaffbfe3cb29eb4555f40537",
+  "article_ids": [
+   "901d9115f2b44daacaffbfe3cb29eb4555f40537"
+  ],
+  "lead_article_id": "901d9115f2b44daacaffbfe3cb29eb4555f40537",
+  "url": "https://steamdeckhq.com/news/hot-wheels-infinite-rush-ferrari-review",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "Hot Wheels: Infinite Rush’s Ferrari Expansion Gives Us More of the Same",
+  "headline": "Hot Wheels: Infinite Rush’s Ferrari Expansion Gives Us More of the Same",
+  "rewritten": false,
+  "description": "Hot Wheels: Infinite Rush's Ferrari Expansion is a love letter to Ferrari, but doesn't add much in the way of new content.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.021861,
+  "first_seen": "2026-12-18T15:54:47Z",
+  "last_updated": "2026-12-18T15:54:47Z",
+  "peak_score": 1.021861,
+  "best_rank": 7,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "894331f5215d44743cf08cc81360d6f4dbe116f8",
+  "article_ids": [
+   "894331f5215d44743cf08cc81360d6f4dbe116f8"
+  ],
+  "lead_article_id": "894331f5215d44743cf08cc81360d6f4dbe116f8",
+  "url": "https://steamdeckhq.com/news/dragonsword-awakening-1-2-update-3-new-heroes",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "DragonSword: Awakening’s 1.2 Update Is Here With 3 New Heroes And English Voiceovers",
+  "headline": "DragonSword: Awakening’s 1.2 Update Is Here With 3 New Heroes And English Voiceovers",
+  "rewritten": false,
+  "description": "DragonSword: Awakening's new 1.2 update has released with 3 new heroes, English voiceovers, and some great quality of life improvements.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.999948,
+  "first_seen": "2026-12-18T15:09:45Z",
+  "last_updated": "2026-12-18T15:09:45Z",
+  "peak_score": 0.999948,
+  "best_rank": 8,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "6630105e82add278dbfa73118a2845c2bb0b6157",
+  "article_ids": [
+   "6630105e82add278dbfa73118a2845c2bb0b6157"
+  ],
+  "lead_article_id": "6630105e82add278dbfa73118a2845c2bb0b6157",
+  "url": "https://steamdeckhq.com/news/vampire-survivors-mod-support-terraria",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "Vampire Survivors Gets Initial Mod Support With Custom Characters And Announces Terraria Collaboration",
+  "headline": "Vampire Survivors Gets Initial Mod Support With Custom Characters And Announces Terraria Collaboration",
+  "rewritten": false,
+  "description": "Vampire Survivors has added the initial mod support, alongside announcing a collaboration with Terraria and its final update roadmap.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "tinkering"
+  ],
+  "score": 0.985414,
+  "first_seen": "2026-12-18T14:39:20Z",
+  "last_updated": "2026-12-18T14:39:20Z",
+  "peak_score": 0.985414,
+  "best_rank": 9,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "84d3fd86a798ce01930fb46c2070cb12686bc0db",
@@ -312,12 +457,12 @@
    "steam-deck",
    "tinkering"
   ],
-  "score": 0.302253,
+  "score": 0.198158,
   "first_seen": "2026-12-16T13:15:51Z",
   "last_updated": "2026-12-17T10:10:00Z",
   "peak_score": 0.964552,
   "best_rank": 6,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83",
@@ -337,12 +482,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.359463,
+  "score": 0.235665,
   "first_seen": "2026-12-17T15:59:08Z",
   "last_updated": "2026-12-17T15:59:08Z",
   "peak_score": 0.964124,
   "best_rank": 7,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "1a6081855466d2a46e3f87e1597a38724c34c396",
@@ -364,12 +509,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.932578,
+  "score": 0.81015,
   "first_seen": "2026-12-18T11:57:10Z",
   "last_updated": "2026-12-18T11:57:10Z",
   "peak_score": 0.932578,
   "best_rank": 7,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "ebf306e823f425684714831bc554fe46bf9fc449",
@@ -391,12 +536,39 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.399371,
+  "score": 0.261829,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-17T18:25:00Z",
   "peak_score": 0.930826,
   "best_rank": 7,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
+ },
+ {
+  "id": "29d92e6d99e78aec67abf2532784a1cd14dc1b83",
+  "article_ids": [
+   "29d92e6d99e78aec67abf2532784a1cd14dc1b83"
+  ],
+  "lead_article_id": "29d92e6d99e78aec67abf2532784a1cd14dc1b83",
+  "url": "https://www.windowscentral.com/hardware/desktops/a-new-mini-pc-using-the-xbox-allys-amd-chip-has-been-revealed-but-most-of-us-probably-cant-buy-it",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "A mini PC using the Xbox Ally's AMD chip has been revealed by a Chinese brand",
+  "headline": "A mini PC using the Xbox Ally's AMD chip has been revealed by a Chinese brand",
+  "rewritten": false,
+  "description": "We've been seeing more and more gaming-capable Mini PCs over the years, but now they're starting to incorporate Xbox Ally chips, as seen in the newly unveiled PELADN WO7.",
+  "outlets": [
+   "Windows Central"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.913729,
+  "first_seen": "2026-12-18T16:07:07Z",
+  "last_updated": "2026-12-18T16:07:07Z",
+  "peak_score": 0.913729,
+  "best_rank": 11,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "0821f85f4c51a1a680006dbee3632921e10a39c8",
@@ -418,12 +590,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.893157,
+  "score": 0.775905,
   "first_seen": "2026-12-18T12:14:00Z",
   "last_updated": "2026-12-18T12:14:00Z",
   "peak_score": 0.893157,
   "best_rank": 8,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "b7c79c6a5b418b01c5d5a5c68b60eecec0b73c3b",
@@ -445,12 +617,12 @@
   "topics": [
    "linux"
   ],
-  "score": 0.820765,
+  "score": 0.713016,
   "first_seen": "2026-12-18T09:18:24Z",
   "last_updated": "2026-12-18T09:18:24Z",
   "peak_score": 0.820765,
   "best_rank": 9,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
@@ -473,12 +645,12 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.777567,
+  "score": 0.675489,
   "first_seen": "2026-12-18T09:18:24Z",
   "last_updated": "2026-12-18T09:18:24Z",
   "peak_score": 0.777567,
   "best_rank": 10,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "be23019f0c8fab1513f81b4062535b4f3a9ec8e4",
@@ -500,12 +672,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.290212,
+  "score": 0.190264,
   "first_seen": "2026-12-17T16:05:28Z",
   "last_updated": "2026-12-17T16:05:28Z",
   "peak_score": 0.773654,
   "best_rank": 9,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "d0016bf43e167df288d54c195f0eab2ed4730b5e",
@@ -561,12 +733,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.29244,
+  "score": 0.191725,
   "first_seen": "2026-12-14T23:07:00Z",
   "last_updated": "2026-12-17T17:32:00Z",
   "peak_score": 0.717279,
   "best_rank": 11,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "0469aa70c10908469241461c886dcd1916fef22f",
@@ -586,17 +758,18 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.177554,
+  "score": 0.116405,
   "first_seen": "2026-12-17T10:25:13Z",
   "last_updated": "2026-12-17T10:25:13Z",
   "peak_score": 0.56661,
   "best_rank": 12,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
   "article_ids": [
-   "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a"
+   "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
+   "c6473a7f3ca25a960a982db9f345b1bc497789b2"
   ],
   "lead_article_id": "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lYzVDR0tseTVZSmRQdzg2WG5uRllsd3RXcmlQTWpYN21SaV9wX2RQR2ZGdk9zQW5ZN2xieTdfRmRkZFJYYlpITFhtQVZPcTdGWlNWSmlnYW1ERHNETW8zWlFtal9MNHJmZTNDZ252bHY1bXRoSzdQMHlzaUE1dw",
@@ -613,12 +786,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.16049,
+  "score": 0.362106,
   "first_seen": "2026-12-17T09:50:46Z",
-  "last_updated": "2026-12-17T09:50:46Z",
+  "last_updated": "2026-12-18T14:04:30Z",
   "peak_score": 0.512157,
   "best_rank": 13,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "8dddf5b0c24ac9fb035afcdcbb4b459e3df79d05",
@@ -638,12 +811,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.138672,
+  "score": 0.090914,
   "first_seen": "2026-12-17T03:53:32Z",
   "last_updated": "2026-12-17T03:53:32Z",
   "peak_score": 0.442532,
   "best_rank": 14,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "c698543cb2d010350f1264128f5521177dc4c9a9",
@@ -665,12 +838,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.138371,
+  "score": 0.090717,
   "first_seen": "2026-12-17T08:45:31Z",
   "last_updated": "2026-12-17T08:45:31Z",
   "peak_score": 0.441571,
   "best_rank": 15,
-  "last_seen": "2026-12-18T14:22:13.534154Z"
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "1766d2f5f80cb3f489ca3c32c5d1f8c3c488717f",
@@ -698,6 +871,31 @@
   "peak_score": 0.422456,
   "best_rank": 16,
   "last_seen": "2026-12-18T14:22:13.534154Z"
+ },
+ {
+  "id": "ebb0643adf1d34acb66705f4367306469d5cf5b4",
+  "article_ids": [
+   "ebb0643adf1d34acb66705f4367306469d5cf5b4"
+  ],
+  "lead_article_id": "ebb0643adf1d34acb66705f4367306469d5cf5b4",
+  "url": "https://boilingsteam.com/beyond-the-strand-my-take-on-the-exhibition-in-japan",
+  "source_name": "Boiling Steam",
+  "first_reported_by": "Boiling Steam",
+  "original_headline": "Beyond the Strand, My Take on the Exhibition of Death Stranding in Japan",
+  "headline": "Beyond the Strand, My Take on the Exhibition of Death Stranding in Japan",
+  "rewritten": false,
+  "description": "Just yesterday I went to Azabudai Hills, not far from Roppongi in Tokyo, where they had an exhibition called “Beyond the Strand”, a retrospective of what happened around Death Stranding 1 and 2 (a game by Hideo Kojima…",
+  "outlets": [
+   "Boiling Steam"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.377537,
+  "first_seen": "2026-12-18T00:00:00Z",
+  "last_updated": "2026-12-18T00:00:00Z",
+  "peak_score": 0.377537,
+  "best_rank": 19,
+  "last_seen": "2026-12-18T19:14:35.689422Z"
  },
  {
   "id": "7b0c934dec1029be68aa845e33c10be979355e2a",

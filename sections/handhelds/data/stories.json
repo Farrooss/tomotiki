@@ -3,37 +3,117 @@
   "id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
   "article_ids": [
    "b6f96135144d8649cf0f2bdb83a881f6fe4d170b",
+   "d730f21b8037184b309b75f960feb3b040cb89ed",
    "c464983832798094b1e7f0c4a7aec2d0324545d1",
    "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
    "50f0b164dcbef0422fc6e45b04bb21bc86f0bc89",
    "38bd2921a1e760be84b780c14612fa875b393778",
    "5f527f6a9fa9073f4b386a45df0b31caebc1d3ba",
-   "2134ca940ad04b4b87735d5b84b163134f9ea3f4"
+   "2134ca940ad04b4b87735d5b84b163134f9ea3f4",
+   "16727d772b51e7615e1c257bd7ace2fd389a857f",
+   "0722c986cc066e81aa27ead6973cd599a2f4e659",
+   "de08a36665b59ac84d5091f9606a77a7c1ebb240"
   ],
-  "lead_article_id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
-  "url": "https://www.androidauthority.com/retroid-pocket-flip-3-confirmed-3747981",
-  "source_name": "Android Authority",
+  "lead_article_id": "d730f21b8037184b309b75f960feb3b040cb89ed",
+  "url": "https://retrohandhelds.gg/retroids-not-done-yet-heres-our-first-look-at-the-retroid-pocket-flip-3",
+  "source_name": "Retro Handhelds",
   "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
-  "headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
+  "original_headline": "Retroid’s Not Done Yet: Here’s Our First Look at the Retroid Pocket Flip 3",
+  "headline": "Retroid’s Not Done Yet: Here’s Our First Look at the Retroid Pocket Flip 3",
   "rewritten": false,
-  "description": "Love clamshell handhelds but don't care for DS emulation? Retroid's next clamshell handheld could be for you.",
+  "description": "Retroid saved one more clamshell for the end of 2026, teasing the Pocket Flip 3 with a new hinge and familiar single-screen design.",
   "outlets": [
+   "Retro Handhelds",
+   "Retro Dodo",
    "Android Authority",
    "Notebookcheck",
    "DROIX",
+   "VideoCardz",
    "Google News (Android handhelds)"
   ],
-  "outlet_count": 4,
+  "outlet_count": 7,
   "topics": [
    "android"
   ],
-  "score": 3.507672,
+  "score": 5.960593,
   "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-18T12:14:00Z",
+  "last_updated": "2026-12-18T17:17:39Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "85a957fe3e580bd9bae90bec6a67d4b7ca97fe53",
+  "article_ids": [
+   "85a957fe3e580bd9bae90bec6a67d4b7ca97fe53",
+   "fb2bdea1def2940c5762621c5d50cee03f327326"
+  ],
+  "lead_article_id": "fb2bdea1def2940c5762621c5d50cee03f327326",
+  "url": "https://retrohandhelds.gg/latest-anbernic-rg-dds-update-adds-azahar-rf-new-turnip-driver-and-more",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More",
+  "headline": "Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More",
+  "rewritten": false,
+  "description": "RG DDS firmware V1.6.27 makes troubleshooting easier with emulator configuration repair while also adding Azahar RF and a new Turnip driver.",
+  "outlets": [
+   "Retro Handhelds",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "linux",
+   "emulation"
+  ],
+  "score": 2.034368,
+  "first_seen": "2026-12-18T14:37:08Z",
+  "last_updated": "2026-12-18T14:37:08Z",
   "pulse": [
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "article_ids": [
+   "145a5ea853fe4a15b73a8381b0b866308d35d136",
+   "bf5b71cb2d66fce98558cfa7d7c0472ba913ba40"
+  ],
+  "lead_article_id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "rewritten": false,
+  "description": "Another two releases of SteamOS have been released for testing, with SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.987777,
+  "first_seen": "2026-12-18T08:17:55Z",
+  "last_updated": "2026-12-18T17:43:02Z",
+  "pulse": [
+   0,
+   1,
    0,
    0,
    0,
@@ -64,9 +144,181 @@
   "topics": [
    "emulation"
   ],
-  "score": 1.95196,
+  "score": 1.69571,
   "first_seen": "2026-12-18T12:15:00Z",
   "last_updated": "2026-12-18T12:15:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a21356325bf0c044ca221f4a941e70872e02ab54",
+  "article_ids": [
+   "a21356325bf0c044ca221f4a941e70872e02ab54",
+   "dfc9cd0d999b2d4de169400e3b844867a2260bb8",
+   "7da181a943eea764f74420bf77c5cfeab9ff14b4",
+   "d0016bf43e167df288d54c195f0eab2ed4730b5e",
+   "e1b17a5c4997a717e7dca7bfcc0d211c3c5bf0a4"
+  ],
+  "lead_article_id": "7da181a943eea764f74420bf77c5cfeab9ff14b4",
+  "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
+  "headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
+  "rewritten": false,
+  "description": "Anbernic has finally revealed RG 47G1 pricing and availability, with its Snapdragon G1 Gen 2 vertical handheld launching December 19 from $139.99.",
+  "outlets": [
+   "Retro Handhelds",
+   "Notebookcheck",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "linux"
+  ],
+  "score": 1.588917,
+  "first_seen": "2026-12-17T15:53:00Z",
+  "last_updated": "2026-12-18T09:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+  "article_ids": [
+   "582984ecf0fad005a88d2f48af4bacdf6f0d9608"
+  ],
+  "lead_article_id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+  "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+  "headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+  "rewritten": false,
+  "description": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "reviews"
+  ],
+  "score": 1.105851,
+  "first_seen": "2026-12-18T15:00:00Z",
+  "last_updated": "2026-12-18T15:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "901d9115f2b44daacaffbfe3cb29eb4555f40537",
+  "article_ids": [
+   "901d9115f2b44daacaffbfe3cb29eb4555f40537"
+  ],
+  "lead_article_id": "901d9115f2b44daacaffbfe3cb29eb4555f40537",
+  "url": "https://steamdeckhq.com/news/hot-wheels-infinite-rush-ferrari-review",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "Hot Wheels: Infinite Rush’s Ferrari Expansion Gives Us More of the Same",
+  "headline": "Hot Wheels: Infinite Rush’s Ferrari Expansion Gives Us More of the Same",
+  "rewritten": false,
+  "description": "Hot Wheels: Infinite Rush's Ferrari Expansion is a love letter to Ferrari, but doesn't add much in the way of new content.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.021861,
+  "first_seen": "2026-12-18T15:54:47Z",
+  "last_updated": "2026-12-18T15:54:47Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "894331f5215d44743cf08cc81360d6f4dbe116f8",
+  "article_ids": [
+   "894331f5215d44743cf08cc81360d6f4dbe116f8"
+  ],
+  "lead_article_id": "894331f5215d44743cf08cc81360d6f4dbe116f8",
+  "url": "https://steamdeckhq.com/news/dragonsword-awakening-1-2-update-3-new-heroes",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "DragonSword: Awakening’s 1.2 Update Is Here With 3 New Heroes And English Voiceovers",
+  "headline": "DragonSword: Awakening’s 1.2 Update Is Here With 3 New Heroes And English Voiceovers",
+  "rewritten": false,
+  "description": "DragonSword: Awakening's new 1.2 update has released with 3 new heroes, English voiceovers, and some great quality of life improvements.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.999948,
+  "first_seen": "2026-12-18T15:09:45Z",
+  "last_updated": "2026-12-18T15:09:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6630105e82add278dbfa73118a2845c2bb0b6157",
+  "article_ids": [
+   "6630105e82add278dbfa73118a2845c2bb0b6157"
+  ],
+  "lead_article_id": "6630105e82add278dbfa73118a2845c2bb0b6157",
+  "url": "https://steamdeckhq.com/news/vampire-survivors-mod-support-terraria",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "Vampire Survivors Gets Initial Mod Support With Custom Characters And Announces Terraria Collaboration",
+  "headline": "Vampire Survivors Gets Initial Mod Support With Custom Characters And Announces Terraria Collaboration",
+  "rewritten": false,
+  "description": "Vampire Survivors has added the initial mod support, alongside announcing a collaboration with Terraria and its final update roadmap.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "tinkering"
+  ],
+  "score": 0.985414,
+  "first_seen": "2026-12-18T14:39:20Z",
+  "last_updated": "2026-12-18T14:39:20Z",
   "pulse": [
    0,
    0,
@@ -98,50 +350,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.082851,
+  "score": 0.940696,
   "first_seen": "2026-12-18T13:02:51Z",
   "last_updated": "2026-12-18T13:02:51Z",
   "pulse": [
    0,
    0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a21356325bf0c044ca221f4a941e70872e02ab54",
-  "article_ids": [
-   "a21356325bf0c044ca221f4a941e70872e02ab54",
-   "dfc9cd0d999b2d4de169400e3b844867a2260bb8",
-   "7da181a943eea764f74420bf77c5cfeab9ff14b4"
-  ],
-  "lead_article_id": "7da181a943eea764f74420bf77c5cfeab9ff14b4",
-  "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-  "headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-  "rewritten": false,
-  "description": "Anbernic has finally revealed RG 47G1 pricing and availability, with its Snapdragon G1 Gen 2 vertical handheld launching December 19 from $139.99.",
-  "outlets": [
-   "Retro Handhelds",
-   "Notebookcheck",
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "linux"
-  ],
-  "score": 1.07437,
-  "first_seen": "2026-12-17T15:53:00Z",
-  "last_updated": "2026-12-17T17:09:31Z",
-  "pulse": [
-   0,
-   0,
    0,
    0,
    0,
@@ -151,28 +365,28 @@
   ]
  },
  {
-  "id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "id": "29d92e6d99e78aec67abf2532784a1cd14dc1b83",
   "article_ids": [
-   "145a5ea853fe4a15b73a8381b0b866308d35d136"
+   "29d92e6d99e78aec67abf2532784a1cd14dc1b83"
   ],
-  "lead_article_id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
-  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
-  "headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "lead_article_id": "29d92e6d99e78aec67abf2532784a1cd14dc1b83",
+  "url": "https://www.windowscentral.com/hardware/desktops/a-new-mini-pc-using-the-xbox-allys-amd-chip-has-been-revealed-but-most-of-us-probably-cant-buy-it",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "A mini PC using the Xbox Ally's AMD chip has been revealed by a Chinese brand",
+  "headline": "A mini PC using the Xbox Ally's AMD chip has been revealed by a Chinese brand",
   "rewritten": false,
-  "description": "Another two releases of SteamOS have been released for testing, with SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview. Read the full article on GamingOnLinux .",
+  "description": "We've been seeing more and more gaming-capable Mini PCs over the years, but now they're starting to incorporate Xbox Ally chips, as seen in the newly unveiled PELADN WO7.",
   "outlets": [
-   "GamingOnLinux"
+   "Windows Central"
   ],
   "outlet_count": 1,
   "topics": [
-   "steam-deck"
+   "pc-handhelds"
   ],
-  "score": 1.048966,
-  "first_seen": "2026-12-18T08:17:55Z",
-  "last_updated": "2026-12-18T08:17:55Z",
+  "score": 0.913729,
+  "first_seen": "2026-12-18T16:07:07Z",
+  "last_updated": "2026-12-18T16:07:07Z",
   "pulse": [
    0,
    0,
@@ -204,7 +418,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.024982,
+  "score": 0.890424,
   "first_seen": "2026-12-18T11:08:45Z",
   "last_updated": "2026-12-18T11:08:45Z",
   "pulse": [
@@ -238,7 +452,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.932578,
+  "score": 0.81015,
   "first_seen": "2026-12-18T11:57:10Z",
   "last_updated": "2026-12-18T11:57:10Z",
   "pulse": [
@@ -272,7 +486,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.893157,
+  "score": 0.775905,
   "first_seen": "2026-12-18T12:14:00Z",
   "last_updated": "2026-12-18T12:14:00Z",
   "pulse": [
@@ -306,7 +520,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.820765,
+  "score": 0.713016,
   "first_seen": "2026-12-18T09:18:24Z",
   "last_updated": "2026-12-18T09:18:24Z",
   "pulse": [
@@ -341,7 +555,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.777567,
+  "score": 0.675489,
   "first_seen": "2026-12-18T09:18:24Z",
   "last_updated": "2026-12-18T09:18:24Z",
   "pulse": [
@@ -373,7 +587,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.606208,
+  "score": 0.397432,
   "first_seen": "2026-12-17T23:14:00Z",
   "last_updated": "2026-12-17T23:14:00Z",
   "pulse": [
@@ -409,9 +623,76 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.590807,
+  "score": 0.387335,
   "first_seen": "2026-12-17T12:39:27Z",
   "last_updated": "2026-12-17T15:22:53Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ebb0643adf1d34acb66705f4367306469d5cf5b4",
+  "article_ids": [
+   "ebb0643adf1d34acb66705f4367306469d5cf5b4"
+  ],
+  "lead_article_id": "ebb0643adf1d34acb66705f4367306469d5cf5b4",
+  "url": "https://boilingsteam.com/beyond-the-strand-my-take-on-the-exhibition-in-japan",
+  "source_name": "Boiling Steam",
+  "first_reported_by": "Boiling Steam",
+  "original_headline": "Beyond the Strand, My Take on the Exhibition of Death Stranding in Japan",
+  "headline": "Beyond the Strand, My Take on the Exhibition of Death Stranding in Japan",
+  "rewritten": false,
+  "description": "Just yesterday I went to Azabudai Hills, not far from Roppongi in Tokyo, where they had an exhibition called “Beyond the Strand”, a retrospective of what happened around Death Stranding 1 and 2 (a game by Hideo Kojima…",
+  "outlets": [
+   "Boiling Steam"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.377537,
+  "first_seen": "2026-12-18T00:00:00Z",
+  "last_updated": "2026-12-18T00:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
+  "article_ids": [
+   "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
+   "c6473a7f3ca25a960a982db9f345b1bc497789b2"
+  ],
+  "lead_article_id": "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lYzVDR0tseTVZSmRQdzg2WG5uRllsd3RXcmlQTWpYN21SaV9wX2RQR2ZGdk9zQW5ZN2xieTdfRmRkZFJYYlpITFhtQVZPcTdGWlNWSmlnYW1ERHNETW8zWlFtal9MNHJmZTNDZ252bHY1bXRoSzdQMHlzaUE1dw",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "New Emulator Updates Let Snapdragon 865 Play Original Xbox Games",
+  "headline": "New Emulator Updates Let Snapdragon 865 Play Original Xbox Games",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.362106,
+  "first_seen": "2026-12-17T09:50:46Z",
+  "last_updated": "2026-12-18T14:04:30Z",
   "pulse": [
    0,
    0,
@@ -445,7 +726,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.489107,
+  "score": 0.32066,
   "first_seen": "2026-12-17T08:36:00Z",
   "last_updated": "2026-12-17T14:23:55Z",
   "pulse": [
@@ -482,7 +763,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.457311,
+  "score": 0.299815,
   "first_seen": "2026-12-16T16:52:28Z",
   "last_updated": "2026-12-17T15:06:00Z",
   "pulse": [
@@ -516,7 +797,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.399371,
+  "score": 0.261829,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-17T18:25:00Z",
   "pulse": [
@@ -548,43 +829,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.359463,
+  "score": 0.235665,
   "first_seen": "2026-12-17T15:59:08Z",
   "last_updated": "2026-12-17T15:59:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d0016bf43e167df288d54c195f0eab2ed4730b5e",
-  "article_ids": [
-   "d0016bf43e167df288d54c195f0eab2ed4730b5e"
-  ],
-  "lead_article_id": "d0016bf43e167df288d54c195f0eab2ed4730b5e",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjdqUDRJQXVsVmJJUlBTeVB3QURreUFEQk9PR3FtcVd0WTJsbjNicVZYbTVMclFld3NmMXE0TWo5dDNlMXphMWljbEt1aExWazNFajFNYTQyWGdHengwcWJFZ1VxRVg3YlhabzVEaUkyS3hRdG4ySVA1eThHa1hrMmRwNEpuZw",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-  "headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.302418,
-  "first_seen": "2026-12-17T17:09:31Z",
-  "last_updated": "2026-12-17T17:09:31Z",
   "pulse": [
    0,
    0,
@@ -619,7 +866,7 @@
    "steam-deck",
    "tinkering"
   ],
-  "score": 0.302253,
+  "score": 0.198158,
   "first_seen": "2026-12-16T13:15:51Z",
   "last_updated": "2026-12-17T10:10:00Z",
   "pulse": [
@@ -660,7 +907,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.29244,
+  "score": 0.191725,
   "first_seen": "2026-12-14T23:07:00Z",
   "last_updated": "2026-12-17T17:32:00Z",
   "pulse": [
@@ -694,7 +941,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.290212,
+  "score": 0.190264,
   "first_seen": "2026-12-17T16:05:28Z",
   "last_updated": "2026-12-17T16:05:28Z",
   "pulse": [
@@ -726,43 +973,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.177554,
+  "score": 0.116405,
   "first_seen": "2026-12-17T10:25:13Z",
   "last_updated": "2026-12-17T10:25:13Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
-  "article_ids": [
-   "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a"
-  ],
-  "lead_article_id": "37c0da0f377d17e5d6c97a4b5da0c69a7e9b881a",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lYzVDR0tseTVZSmRQdzg2WG5uRllsd3RXcmlQTWpYN21SaV9wX2RQR2ZGdk9zQW5ZN2xieTdfRmRkZFJYYlpITFhtQVZPcTdGWlNWSmlnYW1ERHNETW8zWlFtal9MNHJmZTNDZ252bHY1bXRoSzdQMHlzaUE1dw",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "New Emulator Updates Let Snapdragon 865 Play Original Xbox Games",
-  "headline": "New Emulator Updates Let Snapdragon 865 Play Original Xbox Games",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.16049,
-  "first_seen": "2026-12-17T09:50:46Z",
-  "last_updated": "2026-12-17T09:50:46Z",
   "pulse": [
    0,
    0,
@@ -792,7 +1005,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.138672,
+  "score": 0.090914,
   "first_seen": "2026-12-17T03:53:32Z",
   "last_updated": "2026-12-17T03:53:32Z",
   "pulse": [
@@ -826,7 +1039,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.138371,
+  "score": 0.090717,
   "first_seen": "2026-12-17T08:45:31Z",
   "last_updated": "2026-12-17T08:45:31Z",
   "pulse": [
@@ -860,7 +1073,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.132381,
+  "score": 0.08679,
   "first_seen": "2026-12-17T03:21:23Z",
   "last_updated": "2026-12-17T03:21:23Z",
   "pulse": [
@@ -892,7 +1105,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.079935,
+  "score": 0.052406,
   "first_seen": "2026-12-16T23:51:00Z",
   "last_updated": "2026-12-16T23:51:00Z",
   "pulse": [
@@ -928,7 +1141,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.063816,
+  "score": 0.041838,
   "first_seen": "2026-12-15T08:00:00Z",
   "last_updated": "2026-12-16T17:04:28Z",
   "pulse": [
@@ -962,7 +1175,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.062077,
+  "score": 0.040698,
   "first_seen": "2026-12-16T22:53:00Z",
   "last_updated": "2026-12-16T22:53:00Z",
   "pulse": [
@@ -994,49 +1207,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060787,
+  "score": 0.039852,
   "first_seen": "2026-12-16T20:41:22Z",
   "last_updated": "2026-12-16T20:41:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5ec4f1dfef5b1399517c3ef580e445775fd1f301",
-  "article_ids": [
-   "5ec4f1dfef5b1399517c3ef580e445775fd1f301",
-   "3eb9a9edf367b8608cf0a7b776f24e6ce3c05813",
-   "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
-   "d9b5bc1f593c0f00b32502aa2eb8cf3344711075",
-   "0e54d0c8d1d9e837cd5f3b44b8d71701f382fce6"
-  ],
-  "lead_article_id": "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
-  "url": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290",
-  "source_name": "Android Authority",
-  "first_reported_by": "DROIX",
-  "original_headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
-  "headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
-  "rewritten": false,
-  "description": "The two gaming handhelds now have another avenue for software updates.",
-  "outlets": [
-   "Android Authority",
-   "DROIX",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "android"
-  ],
-  "score": 0.053213,
-  "first_seen": "2026-12-14T10:34:00Z",
-  "last_updated": "2026-12-17T01:53:21Z",
   "pulse": [
    0,
    0,
@@ -1070,7 +1243,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.053034,
+  "score": 0.034769,
   "first_seen": "2026-12-13T00:00:00Z",
   "last_updated": "2026-12-16T13:07:56Z",
   "pulse": [
@@ -1104,7 +1277,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.052764,
+  "score": 0.034592,
   "first_seen": "2026-12-16T19:03:21Z",
   "last_updated": "2026-12-16T19:03:21Z",
   "pulse": [
@@ -1137,9 +1310,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.051137,
+  "score": 0.033526,
   "first_seen": "2026-12-14T19:25:00Z",
   "last_updated": "2026-12-17T18:20:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3eb9a9edf367b8608cf0a7b776f24e6ce3c05813",
+  "article_ids": [
+   "3eb9a9edf367b8608cf0a7b776f24e6ce3c05813",
+   "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
+   "d9b5bc1f593c0f00b32502aa2eb8cf3344711075",
+   "0e54d0c8d1d9e837cd5f3b44b8d71701f382fce6"
+  ],
+  "lead_article_id": "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
+  "url": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290",
+  "source_name": "Android Authority",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
+  "headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
+  "rewritten": false,
+  "description": "The two gaming handhelds now have another avenue for software updates.",
+  "outlets": [
+   "Android Authority",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "android"
+  ],
+  "score": 0.024325,
+  "first_seen": "2026-12-14T10:34:00Z",
+  "last_updated": "2026-12-17T01:53:21Z",
   "pulse": [
    0,
    0,
@@ -1169,7 +1380,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034171,
+  "score": 0.022402,
   "first_seen": "2026-12-16T15:24:03Z",
   "last_updated": "2026-12-16T15:24:03Z",
   "pulse": [
@@ -1184,10 +1395,47 @@
   ]
  },
  {
+  "id": "fef184005c2e8e79cc708e5ce527f53adb381d09",
+  "article_ids": [
+   "91267464d9afc41c71c22415fb4dba8de3f4f45a",
+   "0b285bf7672c3ca2904a04d774f9758a28872d22",
+   "2fe76d63e06b906a0b27110d891b389837ef57ca",
+   "fef184005c2e8e79cc708e5ce527f53adb381d09",
+   "b3c8831e9cf1ecbdd2eb1f6454a8113f70aa4d5e"
+  ],
+  "lead_article_id": "91267464d9afc41c71c22415fb4dba8de3f4f45a",
+  "url": "https://www.notebookcheck.net/GTA-6-modder-brings-20-year-old-Vice-City-Stories-back-to-life-on-Jason-s-in-game-TV.1479476.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "GTA 6 modder brings 20-year-old Vice City Stories back to life on Jason’s in-game TV",
+  "headline": "GTA 6 modder brings 20-year-old Vice City Stories back to life on Jason’s in-game TV",
+  "rewritten": false,
+  "description": "A developer known as Sword has demonstrated a functioning PlayStation 2 emulator, PS6SX2, running alongside GTA 6 on a jailbroken PS5 Pro.",
+  "outlets": [
+   "Notebookcheck",
+   "Google News (emulation)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.018705,
+  "first_seen": "2026-12-12T11:43:58Z",
+  "last_updated": "2026-12-16T13:09:13Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "524ce8c6fb59a0a48b98496ac52dbb498175c324",
   "article_ids": [
-   "9ec23772429630e7cc3c6e081189e7f2524b5c4b",
-   "2ea157948d59e9f1db244bfe07de0e10f96373bb",
    "8aa0184d77be0ca46fb6f26461a734a63a868f6a",
    "2a95ab86f2d6878fb78c048996eca0f83e5e0946",
    "2d8e92f40b071e4dc6ca3a849c63e8f5a549e824",
@@ -1212,51 +1460,9 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.025074,
+  "score": 0.018675,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-16T16:51:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "783c3c0f5ecb0ab4497b3ba0d30fd33e8590d080",
-  "article_ids": [
-   "783c3c0f5ecb0ab4497b3ba0d30fd33e8590d080",
-   "2cb7f39d97bb9365c4bf3d608ebf54508bd1815f",
-   "03478fbbafdaa7e7cd69c82c521364823d018716",
-   "3011920943bc78b17b2e1a9f781f17c74978b46a",
-   "91267464d9afc41c71c22415fb4dba8de3f4f45a",
-   "0b285bf7672c3ca2904a04d774f9758a28872d22",
-   "2fe76d63e06b906a0b27110d891b389837ef57ca",
-   "b3c8831e9cf1ecbdd2eb1f6454a8113f70aa4d5e"
-  ],
-  "lead_article_id": "91267464d9afc41c71c22415fb4dba8de3f4f45a",
-  "url": "https://www.notebookcheck.net/GTA-6-modder-brings-20-year-old-Vice-City-Stories-back-to-life-on-Jason-s-in-game-TV.1479476.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "GTA 6 modder brings 20-year-old Vice City Stories back to life on Jason’s in-game TV",
-  "headline": "GTA 6 modder brings 20-year-old Vice City Stories back to life on Jason’s in-game TV",
-  "rewritten": false,
-  "description": "A developer known as Sword has demonstrated a functioning PlayStation 2 emulator, PS6SX2, running alongside GTA 6 on a jailbroken PS5 Pro.",
-  "outlets": [
-   "Notebookcheck",
-   "Google News (emulation)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.02283,
-  "first_seen": "2026-12-12T11:43:58Z",
-  "last_updated": "2026-12-16T13:09:13Z",
   "pulse": [
    0,
    0,
@@ -1290,7 +1496,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.021555,
+  "score": 0.014132,
   "first_seen": "2026-12-11T14:31:31Z",
   "last_updated": "2026-12-17T05:08:47Z",
   "pulse": [
@@ -1327,7 +1533,7 @@
    "reviews",
    "emulation"
   ],
-  "score": 0.021496,
+  "score": 0.014093,
   "first_seen": "2026-12-16T10:00:30Z",
   "last_updated": "2026-12-16T10:04:21Z",
   "pulse": [
@@ -1361,7 +1567,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.021233,
+  "score": 0.013921,
   "first_seen": "2026-12-16T09:54:34Z",
   "last_updated": "2026-12-16T09:54:34Z",
   "pulse": [
@@ -1395,41 +1601,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.018574,
+  "score": 0.012177,
   "first_seen": "2026-12-16T07:00:20Z",
   "last_updated": "2026-12-16T07:00:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fef184005c2e8e79cc708e5ce527f53adb381d09",
-  "article_ids": [
-   "fef184005c2e8e79cc708e5ce527f53adb381d09"
-  ],
-  "lead_article_id": "fef184005c2e8e79cc708e5ce527f53adb381d09",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1psSV9zX1pCZkVSREtocjZvZkVkdDF2WEYwQVhLM0lEM2h3YVc2MU5lT2haY3NUdm05OXo1UFJBT2N6WXc2eElmdzk0SXVWWnluRElfVDcyRFpIdHJWRWhIX3lBbzVDakIxY2NHZndEQ3pldUdwN3Q0N3B5SnF6cXNTTmNKQjQ",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "Someone Got a PS2 Running Inside 'Grand Theft Auto VI,' and It Plays 'Vice City Stories'",
-  "headline": "Someone Got a PS2 Running Inside 'Grand Theft Auto VI,' and It Plays 'Vice City Stories'",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.018197,
-  "first_seen": "2026-12-12T11:43:58Z",
-  "last_updated": "2026-12-16T08:43:13Z",
   "pulse": [
    0,
    0,
@@ -1462,7 +1636,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.011179,
+  "score": 0.007329,
   "first_seen": "2026-12-15T08:00:55Z",
   "last_updated": "2026-12-16T07:53:15Z",
   "pulse": [
@@ -1496,7 +1670,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.010709,
+  "score": 0.007021,
   "first_seen": "2026-12-16T00:39:00Z",
   "last_updated": "2026-12-16T00:39:00Z",
   "pulse": [
@@ -1530,7 +1704,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.008011,
+  "score": 0.005252,
   "first_seen": "2026-12-15T20:05:04Z",
   "last_updated": "2026-12-15T20:05:04Z",
   "pulse": [
@@ -1564,7 +1738,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.006977,
+  "score": 0.004574,
   "first_seen": "2026-12-15T17:23:21Z",
   "last_updated": "2026-12-15T17:23:21Z",
   "pulse": [
@@ -1598,7 +1772,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.006766,
+  "score": 0.004436,
   "first_seen": "2026-12-15T19:21:00Z",
   "last_updated": "2026-12-15T19:21:00Z",
   "pulse": [
@@ -1630,7 +1804,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005285,
+  "score": 0.003465,
   "first_seen": "2026-12-15T16:30:00Z",
   "last_updated": "2026-12-15T16:30:00Z",
   "pulse": [
@@ -1664,7 +1838,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.004603,
+  "score": 0.003017,
   "first_seen": "2026-12-15T14:54:13Z",
   "last_updated": "2026-12-15T14:54:13Z",
   "pulse": [
@@ -1698,7 +1872,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.004179,
+  "score": 0.00274,
   "first_seen": "2026-12-15T13:47:21Z",
   "last_updated": "2026-12-15T13:47:21Z",
   "pulse": [
@@ -1733,7 +1907,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.00412,
+  "score": 0.002701,
   "first_seen": "2026-12-10T18:08:37Z",
   "last_updated": "2026-12-15T15:34:34Z",
   "pulse": [
@@ -1767,7 +1941,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.003418,
+  "score": 0.002241,
   "first_seen": "2026-12-15T12:49:49Z",
   "last_updated": "2026-12-15T12:49:49Z",
   "pulse": [
@@ -1801,7 +1975,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003137,
+  "score": 0.002057,
   "first_seen": "2026-12-15T12:25:53Z",
   "last_updated": "2026-12-15T12:25:53Z",
   "pulse": [
@@ -1833,7 +2007,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002797,
+  "score": 0.001834,
   "first_seen": "2026-12-12T10:55:39Z",
   "last_updated": "2026-12-15T07:56:23Z",
   "pulse": [
@@ -1867,7 +2041,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.002392,
+  "score": 0.001568,
   "first_seen": "2026-12-15T09:55:37Z",
   "last_updated": "2026-12-15T09:55:37Z",
   "pulse": [
@@ -1901,7 +2075,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.0022,
+  "score": 0.001442,
   "first_seen": "2026-12-15T08:20:03Z",
   "last_updated": "2026-12-15T08:20:03Z",
   "pulse": [
@@ -1935,75 +2109,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001161,
+  "score": 0.000761,
   "first_seen": "2026-12-14T23:00:22Z",
   "last_updated": "2026-12-14T23:00:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "726d1a8750852f4bab0e8c0dd942bbe8a9878ac9",
-  "article_ids": [
-   "726d1a8750852f4bab0e8c0dd942bbe8a9878ac9"
-  ],
-  "lead_article_id": "726d1a8750852f4bab0e8c0dd942bbe8a9878ac9",
-  "url": "https://steamdeckhq.com/news/exodus-is-like-mass-effect-but-not-good-on-steam-deck",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "Upcoming Sci-Fi RPG EXODUS Feels Like Mass Effect, But It Doesn’t Look Good on Steam Deck",
-  "headline": "Upcoming Sci-Fi RPG EXODUS Feels Like Mass Effect, But It Doesn’t Look Good on Steam Deck",
-  "rewritten": false,
-  "description": "The upcoming sci-fi RPG EXODUS looks and feels like Mass Effect, but based on its demo, it may not be a great experience on the Steam Deck.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.000723,
-  "first_seen": "2026-12-14T17:32:54Z",
-  "last_updated": "2026-12-14T17:32:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6891ccfdd345b8bc0585be8fe4740ddd54139470",
-  "article_ids": [
-   "6891ccfdd345b8bc0585be8fe4740ddd54139470"
-  ],
-  "lead_article_id": "6891ccfdd345b8bc0585be8fe4740ddd54139470",
-  "url": "https://steamdeckhq.com/news/the-bioshock-remake-may-get-a-linux-version",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "The BioShock Remake May Get A Native Linux Version",
-  "headline": "The BioShock Remake May Get A Native Linux Version",
-  "rewritten": false,
-  "description": "The upcoming BioShock remake may get a native Linux version when it releases in 2028.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00062,
-  "first_seen": "2026-12-14T15:45:44Z",
-  "last_updated": "2026-12-14T15:45:44Z",
   "pulse": [
    0,
    0,
