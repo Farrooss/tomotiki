@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-18T00:58:39Z",
+ "updated": "2026-12-18T07:10:03Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -38,7 +38,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -75,7 +75,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -112,7 +112,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   }
  },
  "firmware": {
@@ -143,7 +143,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "bazzite": {
    "releases": [
@@ -188,7 +188,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "rocknix": {
    "releases": [
@@ -289,7 +289,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "knulli": {
    "releases": [
@@ -350,7 +350,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "onion": {
    "releases": [
@@ -475,7 +475,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "spruce": {
    "releases": [
@@ -600,7 +600,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "minui": {
    "releases": [
@@ -725,7 +725,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "nextui": {
    "releases": [
@@ -850,7 +850,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   },
   "crossmix": {
    "releases": [
@@ -887,7 +887,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-18T00:58:39Z"
+   "checked": "2026-12-18T07:10:03Z"
   }
  },
  "games": {
@@ -2015,7 +2015,7 @@
   }
  },
  "calendar_meta": {
-  "fetched": "2026-12-17T02:46:22Z",
+  "fetched": "2026-12-18T07:10:03Z",
   "query": "45e6f0202b"
  },
  "changes": [
@@ -2087,67 +2087,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 1,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 3,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-18T00:58:39Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 4,
    "error": ""
   },
@@ -2165,7 +2165,7 @@
   },
   "wikidata": {
    "ok": true,
-   "checked": "2026-12-17T02:46:22Z",
+   "checked": "2026-12-18T07:10:03Z",
    "items": 2,
    "error": ""
   }

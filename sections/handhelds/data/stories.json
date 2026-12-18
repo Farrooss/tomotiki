@@ -23,7 +23,7 @@
   "topics": [
    "linux"
   ],
-  "score": 2.69281,
+  "score": 2.005288,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-17T17:09:31Z",
   "pulse": [
@@ -59,7 +59,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.640894,
+  "score": 1.102728,
   "first_seen": "2026-12-17T12:39:27Z",
   "last_updated": "2026-12-17T15:22:53Z",
   "pulse": [
@@ -68,6 +68,40 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
+  "article_ids": [
+   "31a8992048b4030ad4cc6f11d1f4bcca810419d1"
+  ],
+  "lead_article_id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
+  "url": "https://www.androidauthority.com/retroid-pocket-flip-3-confirmed-3747981",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
+  "headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
+  "rewritten": false,
+  "description": "Love clamshell handhelds but don't care for DS emulation? Retroid's next clamshell handheld could be for you.",
+  "outlets": [
+   "Android Authority"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 1.094302,
+  "first_seen": "2026-12-18T06:12:33Z",
+  "last_updated": "2026-12-18T06:12:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -95,9 +129,41 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.43778,
+  "score": 0.912907,
   "first_seen": "2026-12-17T08:36:00Z",
   "last_updated": "2026-12-17T14:23:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
+  "article_ids": [
+   "48cc186f564d4f6eb98bc16f06d8d9ced169341a"
+  ],
+  "lead_article_id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
+  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-74-worth-of-Steam-Deck-compatible-games-for-15.1480974.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
+  "headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
+  "rewritten": false,
+  "description": "Deal | Humble Bundle has introduced a new game bundle titled Automated Triumph: Auto Battlers Bundle. Just like the name suggests, this bundle features games in the auto-battler genre.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.894622,
+  "first_seen": "2026-12-17T23:14:00Z",
+  "last_updated": "2026-12-17T23:14:00Z",
   "pulse": [
    0,
    0,
@@ -132,110 +198,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.290939,
+  "score": 0.853561,
   "first_seen": "2026-12-16T16:52:28Z",
   "last_updated": "2026-12-17T15:06:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
-  "article_ids": [
-   "48cc186f564d4f6eb98bc16f06d8d9ced169341a"
-  ],
-  "lead_article_id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
-  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-74-worth-of-Steam-Deck-compatible-games-for-15.1480974.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
-  "headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
-  "rewritten": false,
-  "description": "Deal | Humble Bundle has introduced a new game bundle titled Automated Triumph: Auto Battlers Bundle. Just like the name suggests, this bundle features games in the auto-battler genre.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.069754,
-  "first_seen": "2026-12-17T23:14:00Z",
-  "last_updated": "2026-12-17T23:14:00Z",
-  "pulse": [
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "84d3fd86a798ce01930fb46c2070cb12686bc0db",
-  "article_ids": [
-   "84d3fd86a798ce01930fb46c2070cb12686bc0db",
-   "ee14fa3455c676d554de46aca63d2882da582b52"
-  ],
-  "lead_article_id": "84d3fd86a798ce01930fb46c2070cb12686bc0db",
-  "url": "https://steamdeckhq.com/news/sbox-free-to-play-and-its-great-on-steam-deck",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "s&box Goes Free to Play With New Sandbox Mode, And It’s Great on the Steam Deck",
-  "headline": "s&box Goes Free to Play With New Sandbox Mode, And It’s Great on the Steam Deck",
-  "rewritten": false,
-  "description": "s&box has gone free to play with its new sandbox mode, making it feel like Garry's Mod 2.0, and it runs quite well on the Steam Deck.",
-  "outlets": [
-   "Notebookcheck",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "steam-deck",
-   "tinkering"
-  ],
-  "score": 0.964552,
-  "first_seen": "2026-12-16T13:15:51Z",
-  "last_updated": "2026-12-17T10:10:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83",
-  "article_ids": [
-   "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83"
-  ],
-  "lead_article_id": "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83",
-  "url": "https://retrododo.com/astral-flux-origins-review",
-  "source_name": "Retro Dodo",
-  "first_reported_by": "Retro Dodo",
-  "original_headline": "Astral Flux Origins: A Perfectly Crafted GBC Game With Character & Heart",
-  "headline": "Astral Flux Origins: A Perfectly Crafted GBC Game With Character & Heart",
-  "rewritten": false,
-  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK !",
-  "outlets": [
-   "Retro Dodo"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.964124,
-  "first_seen": "2026-12-17T15:59:08Z",
-  "last_updated": "2026-12-17T15:59:08Z",
   "pulse": [
    0,
    0,
@@ -267,7 +232,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.930826,
+  "score": 0.745417,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-17T18:25:00Z",
   "pulse": [
@@ -282,28 +247,26 @@
   ]
  },
  {
-  "id": "be23019f0c8fab1513f81b4062535b4f3a9ec8e4",
+  "id": "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83",
   "article_ids": [
-   "be23019f0c8fab1513f81b4062535b4f3a9ec8e4"
+   "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83"
   ],
-  "lead_article_id": "be23019f0c8fab1513f81b4062535b4f3a9ec8e4",
-  "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/i-bought-a-new-handheld-gaming-pc-not-knowing-it-had-this-feature-and-im-amazed-more-dont-have-it",
-  "source_name": "Windows Central",
-  "first_reported_by": "Windows Central",
-  "original_headline": "Why don't more handheld gaming PCs have trigger stops when so many controllers do?",
-  "headline": "Why don't more handheld gaming PCs have trigger stops when so many controllers do?",
+  "lead_article_id": "76b2ab5b2cbbf6f9ba2d919de5419eea3c9adc83",
+  "url": "https://retrododo.com/astral-flux-origins-review",
+  "source_name": "Retro Dodo",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "Astral Flux Origins: A Perfectly Crafted GBC Game With Character & Heart",
+  "headline": "Astral Flux Origins: A Perfectly Crafted GBC Game With Character & Heart",
   "rewritten": false,
-  "description": "Every controller I use on XBOX or PC has to have trigger stops, but I'd never even considered it on a handheld. Now I have one that has them, and they need to be a feature on more.",
+  "description": "🤝 Like our website? Support us as an independent publisher by tipping , joining our paid community or checking out our accessories brand GAMENOOK !",
   "outlets": [
-   "Windows Central"
+   "Retro Dodo"
   ],
   "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.773654,
-  "first_seen": "2026-12-17T16:05:28Z",
-  "last_updated": "2026-12-17T16:05:28Z",
+  "topics": [],
+  "score": 0.67093,
+  "first_seen": "2026-12-17T15:59:08Z",
+  "last_updated": "2026-12-17T15:59:08Z",
   "pulse": [
    0,
    0,
@@ -335,9 +298,46 @@
   "topics": [
    "linux"
   ],
-  "score": 0.757984,
+  "score": 0.564457,
   "first_seen": "2026-12-17T17:09:31Z",
   "last_updated": "2026-12-17T17:09:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "84d3fd86a798ce01930fb46c2070cb12686bc0db",
+  "article_ids": [
+   "84d3fd86a798ce01930fb46c2070cb12686bc0db",
+   "ee14fa3455c676d554de46aca63d2882da582b52"
+  ],
+  "lead_article_id": "84d3fd86a798ce01930fb46c2070cb12686bc0db",
+  "url": "https://steamdeckhq.com/news/sbox-free-to-play-and-its-great-on-steam-deck",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "s&box Goes Free to Play With New Sandbox Mode, And It’s Great on the Steam Deck",
+  "headline": "s&box Goes Free to Play With New Sandbox Mode, And It’s Great on the Steam Deck",
+  "rewritten": false,
+  "description": "s&box has gone free to play with its new sandbox mode, making it feel like Garry's Mod 2.0, and it runs quite well on the Steam Deck.",
+  "outlets": [
+   "Notebookcheck",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck",
+   "tinkering"
+  ],
+  "score": 0.564149,
+  "first_seen": "2026-12-16T13:15:51Z",
+  "last_updated": "2026-12-17T10:10:00Z",
   "pulse": [
    0,
    0,
@@ -376,9 +376,43 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.717279,
+  "score": 0.545833,
   "first_seen": "2026-12-14T23:07:00Z",
   "last_updated": "2026-12-17T17:32:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "be23019f0c8fab1513f81b4062535b4f3a9ec8e4",
+  "article_ids": [
+   "be23019f0c8fab1513f81b4062535b4f3a9ec8e4"
+  ],
+  "lead_article_id": "be23019f0c8fab1513f81b4062535b4f3a9ec8e4",
+  "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/i-bought-a-new-handheld-gaming-pc-not-knowing-it-had-this-feature-and-im-amazed-more-dont-have-it",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "Why don't more handheld gaming PCs have trigger stops when so many controllers do?",
+  "headline": "Why don't more handheld gaming PCs have trigger stops when so many controllers do?",
+  "rewritten": false,
+  "description": "Every controller I use on XBOX or PC has to have trigger stops, but I'd never even considered it on a handheld. Now I have one that has them, and they need to be a feature on more.",
+  "outlets": [
+   "Windows Central"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.541675,
+  "first_seen": "2026-12-17T16:05:28Z",
+  "last_updated": "2026-12-17T16:05:28Z",
   "pulse": [
    0,
    0,
@@ -408,7 +442,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.56661,
+  "score": 0.3314,
   "first_seen": "2026-12-17T10:25:13Z",
   "last_updated": "2026-12-17T10:25:13Z",
   "pulse": [
@@ -442,7 +476,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.512157,
+  "score": 0.299551,
   "first_seen": "2026-12-17T09:50:46Z",
   "last_updated": "2026-12-17T09:50:46Z",
   "pulse": [
@@ -474,7 +508,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.442532,
+  "score": 0.258829,
   "first_seen": "2026-12-17T03:53:32Z",
   "last_updated": "2026-12-17T03:53:32Z",
   "pulse": [
@@ -508,7 +542,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.441571,
+  "score": 0.258267,
   "first_seen": "2026-12-17T08:45:31Z",
   "last_updated": "2026-12-17T08:45:31Z",
   "pulse": [
@@ -542,7 +576,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.422456,
+  "score": 0.247087,
   "first_seen": "2026-12-17T03:21:23Z",
   "last_updated": "2026-12-17T03:21:23Z",
   "pulse": [
@@ -574,7 +608,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.255088,
+  "score": 0.149197,
   "first_seen": "2026-12-16T23:51:00Z",
   "last_updated": "2026-12-16T23:51:00Z",
   "pulse": [
@@ -610,7 +644,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.203651,
+  "score": 0.119112,
   "first_seen": "2026-12-15T08:00:00Z",
   "last_updated": "2026-12-16T17:04:28Z",
   "pulse": [
@@ -644,7 +678,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.198101,
+  "score": 0.115866,
   "first_seen": "2026-12-16T22:53:00Z",
   "last_updated": "2026-12-16T22:53:00Z",
   "pulse": [
@@ -676,7 +710,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.193983,
+  "score": 0.113457,
   "first_seen": "2026-12-16T20:41:22Z",
   "last_updated": "2026-12-16T20:41:22Z",
   "pulse": [
@@ -712,7 +746,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.169242,
+  "score": 0.098987,
   "first_seen": "2026-12-13T00:00:00Z",
   "last_updated": "2026-12-16T13:07:56Z",
   "pulse": [
@@ -746,9 +780,42 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.168381,
+  "score": 0.098483,
   "first_seen": "2026-12-16T19:03:21Z",
   "last_updated": "2026-12-16T19:03:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e93acc4b3fd7b8f44cb7eaa139177cdc0adaaead",
+  "article_ids": [
+   "e93acc4b3fd7b8f44cb7eaa139177cdc0adaaead",
+   "ea9c77544c49e1c5c94a77a41829dbf8e007ba47"
+  ],
+  "lead_article_id": "e93acc4b3fd7b8f44cb7eaa139177cdc0adaaead",
+  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-190-worth-of-Steam-Deck-friendly-games-for-13.1477596.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Humble Bundle offers $190 worth of Steam Deck-friendly games for $13",
+  "headline": "Humble Bundle offers $190 worth of Steam Deck-friendly games for $13",
+  "rewritten": false,
+  "description": "Humble Bundle has introduced a new game bundle called the Full Throttle Racing Bundle. This new bundle is filled with racing games. It contains a total of 11 games with a combined MSRP of $187.88 and costs $13.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.095447,
+  "first_seen": "2026-12-14T19:25:00Z",
+  "last_updated": "2026-12-17T18:20:00Z",
   "pulse": [
    0,
    0,
@@ -788,42 +855,9 @@
   "topics": [
    "android"
   ],
-  "score": 0.156885,
+  "score": 0.091759,
   "first_seen": "2026-12-14T10:34:00Z",
   "last_updated": "2026-12-17T01:53:21Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e93acc4b3fd7b8f44cb7eaa139177cdc0adaaead",
-  "article_ids": [
-   "e93acc4b3fd7b8f44cb7eaa139177cdc0adaaead",
-   "ea9c77544c49e1c5c94a77a41829dbf8e007ba47"
-  ],
-  "lead_article_id": "e93acc4b3fd7b8f44cb7eaa139177cdc0adaaead",
-  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-190-worth-of-Steam-Deck-friendly-games-for-13.1477596.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Humble Bundle offers $190 worth of Steam Deck-friendly games for $13",
-  "headline": "Humble Bundle offers $190 worth of Steam Deck-friendly games for $13",
-  "rewritten": false,
-  "description": "Humble Bundle has introduced a new game bundle called the Full Throttle Racing Bundle. This new bundle is filled with racing games. It contains a total of 11 games with a combined MSRP of $187.88 and costs $13.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.119763,
-  "first_seen": "2026-12-14T19:25:00Z",
-  "last_updated": "2026-12-17T18:20:00Z",
   "pulse": [
    0,
    0,
@@ -853,7 +887,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.109045,
+  "score": 0.063779,
   "first_seen": "2026-12-16T15:24:03Z",
   "last_updated": "2026-12-16T15:24:03Z",
   "pulse": [
@@ -870,38 +904,37 @@
  {
   "id": "524ce8c6fb59a0a48b98496ac52dbb498175c324",
   "article_ids": [
-   "3cadbb6539abed16f09f175e49d8dc849bc60a9e",
-   "d22225affe1be6eca55fb789f959026f5d8ab3f1",
    "8d34129c21e78bc50aef17ec74433a7ba483cc61",
    "f32f600fda6a1a227f3946238ce3b3a60ad516e6",
    "319d6a2775360bee33b2daab002dfbf4470d605c",
    "e22bb1e8dd9683d5bb2cd468b96ed52ed85080ac",
    "9ec23772429630e7cc3c6e081189e7f2524b5c4b",
    "2ea157948d59e9f1db244bfe07de0e10f96373bb",
+   "8aa0184d77be0ca46fb6f26461a734a63a868f6a",
    "2a95ab86f2d6878fb78c048996eca0f83e5e0946",
    "2d8e92f40b071e4dc6ca3a849c63e8f5a549e824",
+   "0c8c3c68c30e739e085e8a9507216cc195d6c8d2",
    "524ce8c6fb59a0a48b98496ac52dbb498175c324",
    "3c28eb8f18e2f1471472247022d8c3d582823dea",
    "494178c98a94e49f9cb844b8dcee367a0faeb080"
   ],
-  "lead_article_id": "d22225affe1be6eca55fb789f959026f5d8ab3f1",
-  "url": "https://www.notebookcheck.net/Ayaneo-s-first-controller-has-a-microSD-card-slot-TMR-sticks-and-more-for-70.1476807.0.html",
-  "source_name": "Notebookcheck",
+  "lead_article_id": "2d8e92f40b071e4dc6ca3a849c63e8f5a549e824",
+  "url": "https://www.androidauthority.com/ayaneo-controller-flex-microsd-card-slot-3746503",
+  "source_name": "Android Authority",
   "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "Ayaneo's first controller has a microSD card slot, TMR sticks, and more for $70",
-  "headline": "Ayaneo's first controller has a microSD card slot, TMR sticks, and more for $70",
+  "original_headline": "AYANEO’s first mobile controller lets you expand your phone’s storage with built-in microSD slot",
+  "headline": "AYANEO’s first mobile controller lets you expand your phone’s storage with built-in microSD slot",
   "rewritten": false,
-  "description": "Ayaneo has released its first telescopic controller for smartphones and tablets. Boasting features such as TMR joysticks, four customizable buttons, and dual-stage triggers, the controller also has an unusual feature —…",
+  "description": "More controllers should follow AYANEO's lead and include a microSD card slot.",
   "outlets": [
    "Android Authority",
-   "Notebookcheck",
    "Google News (niche PC handhelds)"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.095913,
+  "score": 0.044239,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-16T16:51:10Z",
   "pulse": [
@@ -945,7 +978,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.071027,
+  "score": 0.041542,
   "first_seen": "2026-12-12T11:43:58Z",
   "last_updated": "2026-12-16T13:09:13Z",
   "pulse": [
@@ -981,7 +1014,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.068786,
+  "score": 0.040232,
   "first_seen": "2026-12-11T14:31:31Z",
   "last_updated": "2026-12-17T05:08:47Z",
   "pulse": [
@@ -1018,7 +1051,7 @@
    "reviews",
    "emulation"
   ],
-  "score": 0.068597,
+  "score": 0.040121,
   "first_seen": "2026-12-16T10:00:30Z",
   "last_updated": "2026-12-16T10:04:21Z",
   "pulse": [
@@ -1052,7 +1085,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.06776,
+  "score": 0.039631,
   "first_seen": "2026-12-16T09:54:34Z",
   "last_updated": "2026-12-16T09:54:34Z",
   "pulse": [
@@ -1086,7 +1119,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.059273,
+  "score": 0.034668,
   "first_seen": "2026-12-16T07:00:20Z",
   "last_updated": "2026-12-16T07:00:20Z",
   "pulse": [
@@ -1121,7 +1154,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.035676,
+  "score": 0.020866,
   "first_seen": "2026-12-15T08:00:55Z",
   "last_updated": "2026-12-16T07:53:15Z",
   "pulse": [
@@ -1155,7 +1188,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.034175,
+  "score": 0.019988,
   "first_seen": "2026-12-16T00:39:00Z",
   "last_updated": "2026-12-16T00:39:00Z",
   "pulse": [
@@ -1189,7 +1222,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.025566,
+  "score": 0.014953,
   "first_seen": "2026-12-15T20:05:04Z",
   "last_updated": "2026-12-15T20:05:04Z",
   "pulse": [
@@ -1223,7 +1256,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.022266,
+  "score": 0.013023,
   "first_seen": "2026-12-15T17:23:21Z",
   "last_updated": "2026-12-15T17:23:21Z",
   "pulse": [
@@ -1257,7 +1290,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.021591,
+  "score": 0.012628,
   "first_seen": "2026-12-15T19:21:00Z",
   "last_updated": "2026-12-15T19:21:00Z",
   "pulse": [
@@ -1289,7 +1322,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016867,
+  "score": 0.009865,
   "first_seen": "2026-12-15T16:30:00Z",
   "last_updated": "2026-12-15T16:30:00Z",
   "pulse": [
@@ -1323,7 +1356,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.014688,
+  "score": 0.008591,
   "first_seen": "2026-12-15T14:54:13Z",
   "last_updated": "2026-12-15T14:54:13Z",
   "pulse": [
@@ -1357,7 +1390,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.013336,
+  "score": 0.0078,
   "first_seen": "2026-12-15T13:47:21Z",
   "last_updated": "2026-12-15T13:47:21Z",
   "pulse": [
@@ -1392,7 +1425,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.013147,
+  "score": 0.00769,
   "first_seen": "2026-12-10T18:08:37Z",
   "last_updated": "2026-12-15T15:34:34Z",
   "pulse": [
@@ -1426,7 +1459,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.010909,
+  "score": 0.006381,
   "first_seen": "2026-12-15T12:49:49Z",
   "last_updated": "2026-12-15T12:49:49Z",
   "pulse": [
@@ -1460,7 +1493,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.010012,
+  "score": 0.005856,
   "first_seen": "2026-12-15T12:25:53Z",
   "last_updated": "2026-12-15T12:25:53Z",
   "pulse": [
@@ -1492,7 +1525,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008926,
+  "score": 0.005221,
   "first_seen": "2026-12-12T10:55:39Z",
   "last_updated": "2026-12-15T07:56:23Z",
   "pulse": [
@@ -1526,7 +1559,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.007635,
+  "score": 0.004465,
   "first_seen": "2026-12-15T09:55:37Z",
   "last_updated": "2026-12-15T09:55:37Z",
   "pulse": [
@@ -1560,44 +1593,9 @@
   "topics": [
    "linux"
   ],
-  "score": 0.00702,
+  "score": 0.004106,
   "first_seen": "2026-12-15T08:20:03Z",
   "last_updated": "2026-12-15T08:20:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8aa0184d77be0ca46fb6f26461a734a63a868f6a",
-  "article_ids": [
-   "8aa0184d77be0ca46fb6f26461a734a63a868f6a",
-   "0c8c3c68c30e739e085e8a9507216cc195d6c8d2"
-  ],
-  "lead_article_id": "8aa0184d77be0ca46fb6f26461a734a63a868f6a",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VzRBWDZadkI5U3FBdlJ5TW82QTRucHI2Y1ZNemgtbVdhaVVfblE3eHF3am5neWprYTBJNXJDV3FGd0FDSjNWaHlXeGdUUUlaaVFvNmhqN2lFTGNYNXFINVI4VEpLeGpjSWZZck9mUTlwRlNPOEEwUDJ2OEtxSlU",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "Ayaneo launches the Controller Flex",
-  "headline": "Ayaneo launches the Controller Flex",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.006838,
-  "first_seen": "2026-12-08T08:13:00Z",
-  "last_updated": "2026-12-15T11:19:31Z",
   "pulse": [
    0,
    0,
@@ -1634,7 +1632,7 @@
    "pc-handhelds",
    "emulation"
   ],
-  "score": 0.003861,
+  "score": 0.002258,
   "first_seen": "2026-12-11T01:22:00Z",
   "last_updated": "2026-12-14T13:00:00Z",
   "pulse": [
@@ -1668,7 +1666,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003705,
+  "score": 0.002167,
   "first_seen": "2026-12-14T23:00:22Z",
   "last_updated": "2026-12-14T23:00:22Z",
   "pulse": [
@@ -1704,7 +1702,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003155,
+  "score": 0.001846,
   "first_seen": "2026-12-14T10:23:19Z",
   "last_updated": "2026-12-14T12:58:33Z",
   "pulse": [
@@ -1738,7 +1736,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.002309,
+  "score": 0.00135,
   "first_seen": "2026-12-14T17:32:54Z",
   "last_updated": "2026-12-14T17:32:54Z",
   "pulse": [
@@ -1770,7 +1768,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001978,
+  "score": 0.001157,
   "first_seen": "2026-12-14T15:45:44Z",
   "last_updated": "2026-12-14T15:45:44Z",
   "pulse": [
@@ -1804,7 +1802,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001282,
+  "score": 0.00075,
   "first_seen": "2026-12-14T00:25:00Z",
   "last_updated": "2026-12-14T10:45:18Z",
   "pulse": [
@@ -1836,7 +1834,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001133,
+  "score": 0.000663,
   "first_seen": "2026-12-12T10:55:39Z",
   "last_updated": "2026-12-14T08:06:56Z",
   "pulse": [
@@ -1871,7 +1869,7 @@
    "android",
    "pc-handhelds"
   ],
-  "score": 0.001076,
+  "score": 0.000629,
   "first_seen": "2026-12-12T19:55:00Z",
   "last_updated": "2026-12-14T10:41:00Z",
   "pulse": [
@@ -1903,7 +1901,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001018,
+  "score": 0.000595,
   "first_seen": "2026-12-14T10:02:45Z",
   "last_updated": "2026-12-14T10:02:45Z",
   "pulse": [
@@ -1937,7 +1935,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.001006,
+  "score": 0.000589,
   "first_seen": "2026-12-14T09:19:30Z",
   "last_updated": "2026-12-14T09:19:30Z",
   "pulse": [
@@ -1971,7 +1969,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.000857,
+  "score": 0.000501,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-14T08:41:00Z",
   "pulse": [
@@ -2005,148 +2003,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.000824,
+  "score": 0.000482,
   "first_seen": "2026-12-11T22:40:06Z",
   "last_updated": "2026-12-14T07:36:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
-  "article_ids": [
-   "82a692ea1ea1261b25fa6e8d662e93e894e647a7"
-  ],
-  "lead_article_id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmJCa1dIUjZLaVdZa25uNzR4UUhuREZtTnFiUzdka081RXhVTXhoMmlBQWxGNWJiVzJPZm9rVXdQeUNmYmNsakhLT0FjVzRyWUxsX1UtaDFIOVV6a3FnS24zM2R5aE5hYkpNX3drc1FfOGd1Ym1FUlpaOGdKSDZyQ3FYc3BDSEpwUUhwTmxyTzFESGliSldj",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "Review: AYANEO KONKR Pocket Advance - The Nintendo GBA, Perfected",
-  "headline": "Review: AYANEO KONKR Pocket Advance - The Nintendo GBA, Perfected",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds",
-   "reviews"
-  ],
-  "score": 0.000677,
-  "first_seen": "2026-12-05T19:01:21Z",
-  "last_updated": "2026-12-14T05:58:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "707bf7068e73981ef5fa3298ba959dd4ef23f8ee",
-  "article_ids": [
-   "707bf7068e73981ef5fa3298ba959dd4ef23f8ee"
-  ],
-  "lead_article_id": "707bf7068e73981ef5fa3298ba959dd4ef23f8ee",
-  "url": "https://www.notebookcheck.net/Acer-Predator-Atlas-8-Reviews-and-Specs.1477927.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Acer Predator Atlas 8 - Reviews and Specs",
-  "headline": "Acer Predator Atlas 8 - Reviews and Specs",
-  "rewritten": false,
-  "description": "Reviews of the Acer Predator Atlas 8 pair Tech Spurt’s favorable verdict with a 70% score from 01Net. The Windows gaming handheld features an 8-inch, 120 Hz touchscreen and Intel Arc B370 integrated graphics.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "reviews"
-  ],
-  "score": 0.000669,
-  "first_seen": "2026-12-14T03:15:37Z",
-  "last_updated": "2026-12-14T03:15:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "578b009fc62429efecb3a9d651bc2b3da7309d6a",
-  "article_ids": [
-   "578b009fc62429efecb3a9d651bc2b3da7309d6a"
-  ],
-  "lead_article_id": "578b009fc62429efecb3a9d651bc2b3da7309d6a",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9jX0pmSWs2SHZ5dkZIcVdNTWN5Q3AwTkNwSGVEMHNBT0h5aGJ0Rm5UelFrS3FwZWViZ1NWVVV6S1VzZw",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Beyond the Emulator's Retro Recap latest Trimui custom firmware news ep 21",
-  "headline": "Beyond the Emulator's Retro Recap latest Trimui custom firmware news ep 21",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux",
-   "emulation",
-   "tinkering"
-  ],
-  "score": 0.000621,
-  "first_seen": "2026-12-14T04:20:08Z",
-  "last_updated": "2026-12-14T04:20:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c08d4e3d3ace80e3e1a92d4ce05cc0f2667caf44",
-  "article_ids": [
-   "c08d4e3d3ace80e3e1a92d4ce05cc0f2667caf44"
-  ],
-  "lead_article_id": "c08d4e3d3ace80e3e1a92d4ce05cc0f2667caf44",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMkM4MmUyeTZuTkRWLTBKbE5zV1ZBdVhtVmtRckh2TExqVTYxOFMtMlVxd1VmSjFKeVF0XzgtMGNyZlZsc3dNazZkQ0t4MWdiWDA3RUZ5LTlhQlNCaGNicW5XdVRhTDlDZHg2eHhwNlBnUml3ek8zNzBnQnJ3aEdGMWZOUWpkRWdaYkZaZE9aTWQyWFZMZmZ0Rl9wM3ZNN2VUR08tZUZHS0hKU3o2SGZ1M1k0LW8",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "A Windows Laptop This Small? Meet the GPD Pocket 4",
-  "headline": "A Windows Laptop This Small? Meet the GPD Pocket 4",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.000614,
-  "first_seen": "2026-12-14T04:50:29Z",
-  "last_updated": "2026-12-14T04:50:29Z",
   "pulse": [
    0,
    0,
