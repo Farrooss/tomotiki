@@ -10,6 +10,7 @@
    "08f2e8ddc01e4357b14cb94b5519a16af1e2b751",
    "50fd7236776b178dc1e6617fbe0dc6e93ebc5543",
    "29cdb13d52b199c37ce3643abe24259fff0408f2",
+   "6a383742a38d4db26d106382c65d1b9c0ffd6de4",
    "d5ab9c7de92bd6877a68e2f44eafd9b2762b7820",
    "052498a79c08dbe46a591ae914b295c18eb7252b",
    "76e2ba899f9995e1599c4730aa24164461c1fe8b",
@@ -21,7 +22,8 @@
    "f1d5fbfa458d4219c920582263c0b33e754f2650",
    "94dbd8c791ffcb39b277be0d84f8e33a55e2f599",
    "0ccd53950724082e2b7ba00365203c49dce6f357",
-   "b679c55cecb432cd8ee674cf3d02f3124aacb1c8"
+   "b679c55cecb432cd8ee674cf3d02f3124aacb1c8",
+   "0363ffe985144a6f3b30b00e3e226a39dd375265"
   ],
   "lead_article_id": "b3bc70eebbbc8dcf141024660ecf0aabc693dda5",
   "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
@@ -36,27 +38,27 @@
    "Financial Times",
    "The Wall Street Journal",
    "BBC News",
+   "The Guardian",
    "Ars Technica",
    "CNBC",
    "Engadget",
    "South China Morning Post",
    "TechCrunch",
    "The Verge",
-   "Wired",
-   "BleepingComputer"
+   "Wired"
   ],
-  "outlet_count": 20,
+  "outlet_count": 22,
   "topics": [
    "social",
-   "business",
-   "policy"
+   "policy",
+   "business"
   ],
-  "score": 8.634233,
+  "score": 6.151723,
   "first_seen": "2026-12-17T11:00:00Z",
-  "last_updated": "2026-12-18T04:21:17Z",
+  "last_updated": "2026-12-18T08:09:02Z",
   "peak_score": 10.600064,
   "best_rank": 1,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "fb7df71019f7168ce0a1e2663f7e6b13f23c037d",
@@ -288,6 +290,51 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
+  "id": "460b149b75d27da14f141123b6badb428e75deba",
+  "article_ids": [
+   "460b149b75d27da14f141123b6badb428e75deba",
+   "9c80dc04aebb8ad5c7e118ca652bbd1eb88c3323",
+   "ff2388e66dc93e849b7ae3f0f57649be4be0f454",
+   "36a76c3978dfe7ae1664b886e3aff4ca05bf1253",
+   "845684610ebeb667556a16cb5d4c9e4f148bf3f0",
+   "05d61d15b63cfa909ee6371fbf0441d7e4f493d4",
+   "4605191b095c45aef09e5ce341f6708cd9716fba",
+   "dc02f8c9c1fd1f29f3bbc8d5cb74e38c5c5e9888",
+   "8cf8478d96742313c9c9dc8cfed8a5e8c57ab837"
+  ],
+  "lead_article_id": "460b149b75d27da14f141123b6badb428e75deba",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "Mistral takes aim at China’s open AI dominance with two new models",
+  "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+  "rewritten": false,
+  "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+  "outlets": [
+   "TechCrunch",
+   "Wired",
+   "Tom's Hardware",
+   "VentureBeat",
+   "Silicon Republic",
+   "SiliconANGLE",
+   "The Decoder",
+   "The Next Web",
+   "MarkTechPost"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "ai",
+   "open-source",
+   "chips"
+  ],
+  "score": 5.029912,
+  "first_seen": "2026-12-17T18:29:37Z",
+  "last_updated": "2026-12-18T12:10:00Z",
+  "peak_score": 5.029912,
+  "best_rank": 2,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "8eb0b20de3aa0744ab5b435c683308f3c909f81a",
   "article_ids": [
    "8eb0b20de3aa0744ab5b435c683308f3c909f81a",
@@ -349,41 +396,36 @@
   "article_ids": [
    "e8685bab8acee141de454f4efe9b7edf0e09f07e",
    "c235c5e15c41ff011680fad4cd2600d7f42ae9a9",
-   "b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a",
-   "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
    "f84559112fa08fe19e3d9a10c800c91b6518b9a0",
-   "195b3c9e1fa69de3fe9b463f5bb5a11438a6bea5",
-   "941a494053758800b871a82c3aad088d2686795e"
+   "941a494053758800b871a82c3aad088d2686795e",
+   "ce30e57c68822a67eb56b299e79fd927f5e6dad7"
   ],
-  "lead_article_id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
-  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-  "source_name": "BBC News",
+  "lead_article_id": "e8685bab8acee141de454f4efe9b7edf0e09f07e",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmRuakc1MVVQTDhqYmJwbnRFNUUyb21tMWNvbjE4VU5JNlJfRVJLZmlMRjA1amdNZlhnZVdvV2VMaHB0bUxOYlpQU3RqRXZRR2IyNzVzaEU2aDRUQnBQdm5GV19YUkItX0RCcHlhenBZQ2ZUU1M1Q0NjZDJUaGltR0VYeXBFcm9ucGF0eHREN1JDQWc",
+  "source_name": "Business Insider",
   "first_reported_by": "Business Insider",
-  "original_headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-  "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "original_headline": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
+  "headline": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
   "rewritten": false,
-  "description": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+  "description": "",
   "outlets": [
-   "BBC News",
    "Business Insider",
    "TechCrunch",
-   "Tom's Hardware",
    "DigiTimes",
    "Mashable",
-   "SiliconANGLE"
+   "The Next Web"
   ],
-  "outlet_count": 7,
+  "outlet_count": 5,
   "topics": [
    "chips",
-   "security",
-   "policy"
+   "ai"
   ],
-  "score": 4.567895,
+  "score": 2.661108,
   "first_seen": "2026-12-17T17:03:00Z",
-  "last_updated": "2026-12-18T07:08:54Z",
+  "last_updated": "2026-12-18T12:49:11Z",
   "peak_score": 4.567895,
   "best_rank": 2,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "f5685b3a9a9ffa357855ed354c79039edd6e1c8d",
@@ -438,6 +480,74 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
+  "id": "1cd8a463c6b19422f2f542f4370dfcf193f19d7e",
+  "article_ids": [
+   "1cd8a463c6b19422f2f542f4370dfcf193f19d7e",
+   "c8041f7789adf708d0770eb9a1831cff370b1671",
+   "3bcc4ce07ddbcaf029c61e8b13b2840690fb6351",
+   "73562f1d93a25fb8095f586925234776d18ae591",
+   "6fa9fc9d3f16ea1f7f38debfcb50646680d5193c"
+  ],
+  "lead_article_id": "73562f1d93a25fb8095f586925234776d18ae591",
+  "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "source_name": "The Register",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+  "headline": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+  "rewritten": false,
+  "description": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+  "outlets": [
+   "The Register",
+   "BleepingComputer",
+   "Neowin",
+   "SecurityWeek",
+   "The Hacker News"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security"
+  ],
+  "score": 4.380071,
+  "first_seen": "2026-12-18T06:04:58Z",
+  "last_updated": "2026-12-18T14:31:09Z",
+  "peak_score": 4.380071,
+  "best_rank": 3,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "fdc91593f3925427124857435905d01ee66886c3",
+  "article_ids": [
+   "fdc91593f3925427124857435905d01ee66886c3",
+   "172f78a57eee363cc1082f4188fad3ac9290576f",
+   "45fc14a85c6f6b2ce9f8e3115e05f32ed9f79000",
+   "4dd3380db2494beb46ea6b5d29bc2e9164f1aaf4"
+  ],
+  "lead_article_id": "fdc91593f3925427124857435905d01ee66886c3",
+  "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+  "headline": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+  "rewritten": false,
+  "description": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO…",
+  "outlets": [
+   "BBC News",
+   "The Guardian",
+   "Kotaku",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming"
+  ],
+  "score": 4.244824,
+  "first_seen": "2026-12-18T14:00:10Z",
+  "last_updated": "2026-12-18T14:20:15Z",
+  "peak_score": 4.244824,
+  "best_rank": 4,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "81019a0fc109dadf61685c7ce2840c64963cded1",
   "article_ids": [
    "81019a0fc109dadf61685c7ce2840c64963cded1",
@@ -488,6 +598,39 @@
   "peak_score": 4.023653,
   "best_rank": 9,
   "last_seen": "2026-12-18T01:26:52.081549Z"
+ },
+ {
+  "id": "6294283ad5df7afd9bdfb7ba96ae719aee02ff12",
+  "article_ids": [
+   "6294283ad5df7afd9bdfb7ba96ae719aee02ff12",
+   "ff6d8b516d1b06f9352388b6e47c1779b5ca4329",
+   "1ad46f1099ea033cc68aabcc64963ea5932065c4",
+   "a9dfd7a2cd308de294f2839f9e61be220260ec68"
+  ],
+  "lead_article_id": "1ad46f1099ea033cc68aabcc64963ea5932065c4",
+  "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+  "source_name": "The Verge",
+  "first_reported_by": "Video Games Chronicle",
+  "original_headline": "The first live-action Zelda movie footage is coming next week",
+  "headline": "The first live-action Zelda movie footage is coming next week",
+  "rewritten": false,
+  "description": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda…",
+  "outlets": [
+   "The Verge",
+   "Kotaku",
+   "Polygon",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming"
+  ],
+  "score": 3.994105,
+  "first_seen": "2026-12-18T14:10:14Z",
+  "last_updated": "2026-12-18T14:26:58Z",
+  "peak_score": 3.994105,
+  "best_rank": 5,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "cb6e0340c4a9503f3785c42f9ad8975bd5f6d62c",
@@ -570,7 +713,8 @@
    "14a435aee2cb33bc951fbd9d2d81b4c061a3b0e2",
    "e662493a4196cdf37ee4d50e099c073a17163865",
    "8cb150b265d52e2e84733672a62f916b0d4b4ccf",
-   "f8922f5f4439a907250d4ed609adf0b53fcfef23"
+   "f8922f5f4439a907250d4ed609adf0b53fcfef23",
+   "f59ababc8b438cf8aff2faf1480cf66a76979a22"
   ],
   "lead_article_id": "1cd16cf051368c18dc2ac11b24fd9cd249f65881",
   "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c",
@@ -585,18 +729,19 @@
    "Engadget",
    "CoinDesk",
    "Decrypt",
+   "Silicon Republic",
    "The Block"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "business"
   ],
-  "score": 3.75366,
+  "score": 3.23756,
   "first_seen": "2026-12-17T21:08:37Z",
-  "last_updated": "2026-12-18T06:12:39Z",
+  "last_updated": "2026-12-18T09:09:42Z",
   "peak_score": 3.75366,
   "best_rank": 5,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "911552abefa9738be225d579da3ca4660b5979fb",
@@ -652,6 +797,47 @@
   "last_seen": "2026-12-18T01:26:52.081549Z"
  },
  {
+  "id": "6a21d9bd83b2bf7eba2098ba0a0cfd31d9e22893",
+  "article_ids": [
+   "7cd7823ce94617efb1196ca20f4f32dfbbf2ee2d",
+   "3a8b6748dd9f24fbe4020bc60b6e82653c0c7865",
+   "7379159793efdd5e636919084ef9743f2d8035a1",
+   "6a21d9bd83b2bf7eba2098ba0a0cfd31d9e22893",
+   "a92afd44187870b5d4ba41331285e6ae973e76a7",
+   "24065f047fd2f76f1b7c486571035208f865b9d4",
+   "cc7c27cc773948b7cb6b255e78e983c414ae4ffa",
+   "a5529644b00426d578482462c25d13d9dec42562"
+  ],
+  "lead_article_id": "7cd7823ce94617efb1196ca20f4f32dfbbf2ee2d",
+  "url": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "How ChatGPT Memory Works and Where to See What It Saved About You",
+  "headline": "How ChatGPT Memory Works and Where to See What It Saved About You",
+  "rewritten": false,
+  "description": "OpenAI had said the chatbot would avoid saving sensitive details. It recorded them for more than a third of users in an analysis.",
+  "outlets": [
+   "Bloomberg",
+   "Engadget",
+   "9to5Mac",
+   "Digital Trends",
+   "Mashable",
+   "Neowin",
+   "OpenAI"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "ai",
+   "apple"
+  ],
+  "score": 3.62433,
+  "first_seen": "2026-12-16T22:00:32Z",
+  "last_updated": "2026-12-18T09:05:48Z",
+  "peak_score": 3.62433,
+  "best_rank": 6,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "2c9025bcbfd461f16c61472f222a5fa0feb75360",
   "article_ids": [
    "2c9025bcbfd461f16c61472f222a5fa0feb75360",
@@ -659,9 +845,11 @@
    "f3c258c4f78329bc6b0ffadfaf76dcd4bc9ebcc4",
    "6ddcf0ec07c23f27dc4731d0a1f241ca15c13552",
    "bc5e14e13c7647dfe7df4185ab23e5f67e7c3ed4",
+   "fcf2213de8756e4e5adbd00851376d369c4c045f",
    "e2b6d03ab95a2ea59878d8c5e97422e8430d3173",
    "b46f21f0f231ff1d8bcf5e4947982248e83d3a2a",
-   "9d8a2de7b4ff44c2fb7439605a1d7b19572edce7"
+   "9d8a2de7b4ff44c2fb7439605a1d7b19572edce7",
+   "c32966961ea876a4cf12f2fba3a7dbaa6e88de60"
   ],
   "lead_article_id": "396f899a46c33921240a913aed54cc76d295bed8",
   "url": "https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending",
@@ -679,19 +867,20 @@
    "GamesIndustry.biz",
    "Kotaku",
    "Polygon",
+   "The Next Web",
    "Video Games Chronicle"
   ],
-  "outlet_count": 8,
+  "outlet_count": 9,
   "topics": [
    "gaming",
    "business"
   ],
-  "score": 3.609899,
+  "score": 3.125546,
   "first_seen": "2026-12-17T14:00:00Z",
-  "last_updated": "2026-12-17T17:13:27Z",
+  "last_updated": "2026-12-18T14:44:35Z",
   "peak_score": 3.609899,
-  "best_rank": 13,
-  "last_seen": "2026-12-18T01:26:52.081549Z"
+  "best_rank": 12,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "5004236b2894c2ae5392f3f347fbc95b0884faa9",
@@ -731,6 +920,81 @@
   "peak_score": 3.415698,
   "best_rank": 10,
   "last_seen": "2026-12-18T08:04:37.865038Z"
+ },
+ {
+  "id": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
+  "article_ids": [
+   "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
+   "d01c9851a5025645db7e35a542c8148185c3cab2",
+   "52efd27b11bd99973f72755be1e9fe1c13a761f6",
+   "23f22f30f3b1adb6c1314c2d831b1e2057f066c4",
+   "2b1d83740602a9e5337cd7a159fe02aca2c5fa4c",
+   "431a60e0fc4a17f14a1c1b75190ef3e0e2e7c9c3",
+   "793659159d8e98f5f8c88b3c18bc2bf49c5efaa0"
+  ],
+  "lead_article_id": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+  "headline": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+  "rewritten": false,
+  "description": "Nvidia Corp. has begun proposing pricing terms and other details of a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers.",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "DigiTimes",
+   "TechRadar",
+   "The Next Web"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips",
+   "cloud",
+   "ai"
+  ],
+  "score": 3.411945,
+  "first_seen": "2026-12-17T18:40:55Z",
+  "last_updated": "2026-12-18T14:05:10Z",
+  "peak_score": 3.411945,
+  "best_rank": 7,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "5cb29a4922866e0f1e8757064742a71212c4f2d3",
+  "article_ids": [
+   "5cb29a4922866e0f1e8757064742a71212c4f2d3",
+   "4be6dc96faad476e6baad65ece0fcb5f24acd123",
+   "8444b6121ce43531282d0436779afa32264b80f0",
+   "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
+   "719e087891e268cf6ad3f0fa14e771e2ebbc56d3"
+  ],
+  "lead_article_id": "8444b6121ce43531282d0436779afa32264b80f0",
+  "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+  "source_name": "BBC News",
+  "first_reported_by": "Fortune",
+  "original_headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "rewritten": false,
+  "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "outlets": [
+   "BBC News",
+   "Axios",
+   "Fortune",
+   "The Verge",
+   "Decrypt"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "science"
+  ],
+  "score": 3.365424,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-18T13:07:43Z",
+  "peak_score": 3.365424,
+  "best_rank": 8,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "a15e3e664875373319f6324a85be01a56cfb1749",
@@ -775,7 +1039,8 @@
    "f6dcb713a7b3d3ba2072fccc842de661a267978a",
    "54401ec3b0ea99e4e46c6f42464e7761ab7cbc7e",
    "ebedc49869261d1a3d9b040bf174645a860afdc7",
-   "26fe8d97f8b93af338fec4ba0cda6c42930dbe5c"
+   "26fe8d97f8b93af338fec4ba0cda6c42930dbe5c",
+   "a05c8eb97dec0053471729ca9ff261061760a3e9"
   ],
   "lead_article_id": "2fd7c44a922f7b9ddf2aee3172f56214619305cd",
   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
@@ -786,6 +1051,7 @@
   "rewritten": false,
   "description": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
   "outlets": [
+   "Engadget",
    "Wired",
    "Anthropic",
    "Mashable",
@@ -794,18 +1060,18 @@
    "The Next Web",
    "Slashdot"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "ai",
    "science",
    "business"
   ],
-  "score": 2.24455,
+  "score": 3.083918,
   "first_seen": "2026-12-16T08:35:09Z",
-  "last_updated": "2026-12-17T23:00:00Z",
+  "last_updated": "2026-12-18T11:19:43Z",
   "peak_score": 3.314114,
-  "best_rank": 15,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
+  "best_rank": 14,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "ef0a917a13be6e030cdd3332769c975e9baad23b",
@@ -880,6 +1146,42 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
+  "id": "8f64ba1416ff1ce70b7afb0d188065c3d29e05df",
+  "article_ids": [
+   "8f64ba1416ff1ce70b7afb0d188065c3d29e05df",
+   "5fa540d5fd6339eea9ed78483f95aa8ed4d6a442",
+   "29432c2cb4a6038868929b7de6aec03a1651209d",
+   "0fe753c7b8203e43b76b4c250bef89512abd75f6",
+   "f0c924e34cbdbc7f2545b5723eb9c47157443957"
+  ],
+  "lead_article_id": "8f64ba1416ff1ce70b7afb0d188065c3d29e05df",
+  "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+  "source_name": "The Record",
+  "first_reported_by": "The Record",
+  "original_headline": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+  "headline": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+  "rewritten": false,
+  "description": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+  "outlets": [
+   "The Record",
+   "Tom's Hardware",
+   "Decrypt",
+   "The Block"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "crypto",
+   "business",
+   "security"
+  ],
+  "score": 3.261398,
+  "first_seen": "2026-12-18T09:17:00Z",
+  "last_updated": "2026-12-18T14:20:00Z",
+  "peak_score": 3.261398,
+  "best_rank": 9,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "3fd80df1bac6f9808222714341fd9e61c20e3c68",
   "article_ids": [
    "3fd80df1bac6f9808222714341fd9e61c20e3c68",
@@ -911,6 +1213,45 @@
   "peak_score": 3.258799,
   "best_rank": 19,
   "last_seen": "2026-12-18T01:26:52.081549Z"
+ },
+ {
+  "id": "852dcf6fd3ce3b55811faadcad0e473540656fe8",
+  "article_ids": [
+   "d920a088ff9c2d0436c175a9170cf5ea363cf8ca",
+   "c5261949b53fd923108eb88439acb50d0eeaf160",
+   "852dcf6fd3ce3b55811faadcad0e473540656fe8",
+   "3df2963f802c46119fb21c707d781d5a63a7dbc3",
+   "35e80968075497873ffab0b154fb880756464634",
+   "d475f3bedc4e41b4fbc941ce3643862fcaa237b7",
+   "e0218b7682c490e33eee8ea01958cf7ff9a67e52"
+  ],
+  "lead_article_id": "d920a088ff9c2d0436c175a9170cf5ea363cf8ca",
+  "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+  "source_name": "The Information",
+  "first_reported_by": "The Information",
+  "original_headline": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+  "headline": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+  "rewritten": false,
+  "description": "OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy.",
+  "outlets": [
+   "Ars Technica",
+   "The Information",
+   "9to5Mac",
+   "Android Authority",
+   "Digital Trends",
+   "SiliconANGLE",
+   "The Decoder"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.242314,
+  "first_seen": "2026-12-17T14:01:03Z",
+  "last_updated": "2026-12-18T11:07:38Z",
+  "peak_score": 3.242314,
+  "best_rank": 10,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "a6e916c77fbfbbbf40cd13cf9917da8595247b71",
@@ -992,13 +1333,45 @@
   "last_seen": "2026-12-18T01:26:52.081549Z"
  },
  {
+  "id": "9e68e4bb20ebcb785bf3fdae9474d6630120df9c",
+  "article_ids": [
+   "9e68e4bb20ebcb785bf3fdae9474d6630120df9c",
+   "c6dacd8825f07aeacf770bc39583a0d67db19c62",
+   "48a8a21d7806f8dff05a37eb68948a53adde48d1"
+  ],
+  "lead_article_id": "9e68e4bb20ebcb785bf3fdae9474d6630120df9c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
+  "headline": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
+  "rewritten": false,
+  "description": "Anthropic PBC’s UK workers earned about £1.2 million ($1.5 million) on average in 2025, more than double the previous year’s figure, highlighting the wealth on offer to staff working in artificial intelligence.",
+  "outlets": [
+   "Bloomberg",
+   "The Guardian",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.084967,
+  "first_seen": "2026-12-18T10:10:40Z",
+  "last_updated": "2026-12-18T14:11:10Z",
+  "peak_score": 3.084967,
+  "best_rank": 13,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "9e5aebff30108814c12b8313a6bd29076d3b65c2",
   "article_ids": [
    "9e5aebff30108814c12b8313a6bd29076d3b65c2",
    "6b9fe4216748ed36d0f46f61e25b8faa5dd979de",
    "e9d812b96d9d8feaea4d9b8e67e47faa55ac0183",
    "ea16344a1979a2813f0603c53dcddeb718127026",
-   "0f115d3db0ad17a6281154678f472833793974be"
+   "0f115d3db0ad17a6281154678f472833793974be",
+   "e777dcee76a4d80209504163228db849c477c31a"
   ],
   "lead_article_id": "9e5aebff30108814c12b8313a6bd29076d3b65c2",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1Nzamd4VGdLLVZmcFM2UHZIR2ZZeVYxekNseU0tdkEzdTBmU3ozckxpemUwU2pGMjRMZ19VMlRmVERCUDBSb1Zzem5GUUlmaTcwaFFSTUJTRHV1SmZkdG1zdWJFZjR0WEVJU1RldzE3LVQ2d0FoYVBBX3BZRkRBbG13cVR0eVB4Y3lwamx1Z1c1UFZqZkE",
@@ -1013,56 +1386,20 @@
    "The Wall Street Journal",
    "Tom's Hardware",
    "DigiTimes",
-   "SiliconANGLE"
+   "SiliconANGLE",
+   "The Next Web"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "chips",
    "business"
   ],
-  "score": 2.994936,
+  "score": 2.932038,
   "first_seen": "2026-12-17T14:57:00Z",
-  "last_updated": "2026-12-18T04:15:14Z",
+  "last_updated": "2026-12-18T13:30:36Z",
   "peak_score": 2.994936,
   "best_rank": 11,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "460b149b75d27da14f141123b6badb428e75deba",
-  "article_ids": [
-   "460b149b75d27da14f141123b6badb428e75deba",
-   "9c80dc04aebb8ad5c7e118ca652bbd1eb88c3323",
-   "ff2388e66dc93e849b7ae3f0f57649be4be0f454",
-   "36a76c3978dfe7ae1664b886e3aff4ca05bf1253",
-   "845684610ebeb667556a16cb5d4c9e4f148bf3f0"
-  ],
-  "lead_article_id": "460b149b75d27da14f141123b6badb428e75deba",
-  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "Mistral takes aim at China’s open AI dominance with two new models",
-  "headline": "Mistral takes aim at China’s open AI dominance with two new models",
-  "rewritten": false,
-  "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-  "outlets": [
-   "TechCrunch",
-   "Wired",
-   "VentureBeat",
-   "SiliconANGLE",
-   "The Next Web"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "ai",
-   "open-source",
-   "chips"
-  ],
-  "score": 2.874736,
-  "first_seen": "2026-12-17T18:29:37Z",
-  "last_updated": "2026-12-18T03:50:50Z",
-  "peak_score": 2.981013,
-  "best_rank": 12,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "657beaf3c94d959dc0b23f205ef8c9afc37a15e7",
@@ -1099,6 +1436,78 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
+  "id": "669b895dbe508a14edcf61e5b74a0434c9b8fd41",
+  "article_ids": [
+   "669b895dbe508a14edcf61e5b74a0434c9b8fd41",
+   "61634b92e5c411e7c6bb6945780aed06e823c2f1",
+   "be49dd82e30a62d00673475bf28ecf4eb89bce75",
+   "2b6d664b29f330960a7c1904c300acc147b4a26b",
+   "82acda1d36e512627c03b256d4a7c92a5b231c49",
+   "9af7f73f5c747310dad75811b02aa98f232925d6",
+   "c1f172c1491b8e8e5c8fb5976ebfdadb2ebb44ee"
+  ],
+  "lead_article_id": "61634b92e5c411e7c6bb6945780aed06e823c2f1",
+  "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+  "source_name": "The Verge",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Googlebooks are getting a new Apps Lab for running Linux apps",
+  "headline": "Googlebooks are getting a new Apps Lab for running Linux apps",
+  "rewritten": false,
+  "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app.",
+  "outlets": [
+   "The Verge",
+   "Android Authority",
+   "Digital Trends",
+   "Neowin",
+   "Thurrott"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "open-source",
+   "google",
+   "science"
+  ],
+  "score": 2.831379,
+  "first_seen": "2026-12-17T16:34:38Z",
+  "last_updated": "2026-12-18T14:48:11Z",
+  "peak_score": 2.831379,
+  "best_rank": 16,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
+  "article_ids": [
+   "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
+   "03356b8d9fc40ac5f5222d7d1778a1dc74fab0f3",
+   "f32d97a58e6094f76543c3a03ba22df97fdcede0"
+  ],
+  "lead_article_id": "f32d97a58e6094f76543c3a03ba22df97fdcede0",
+  "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+  "source_name": "The Verge",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+  "headline": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+  "rewritten": false,
+  "description": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A…",
+  "outlets": [
+   "The Verge",
+   "9to5Google",
+   "Android Authority"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "google",
+   "ev",
+   "chips"
+  ],
+  "score": 2.804345,
+  "first_seen": "2026-12-18T11:22:26Z",
+  "last_updated": "2026-12-18T14:18:28Z",
+  "peak_score": 2.804345,
+  "best_rank": 17,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "4e6646d828c40bf5857627feddbbf660b22ebcd1",
   "article_ids": [
    "4e6646d828c40bf5857627feddbbf660b22ebcd1",
@@ -1133,6 +1542,148 @@
   "peak_score": 2.781326,
   "best_rank": 23,
   "last_seen": "2026-12-18T01:26:52.081549Z"
+ },
+ {
+  "id": "7ac70dde2d11525ff650d75efa920f1bf303bd41",
+  "article_ids": [
+   "7ac70dde2d11525ff650d75efa920f1bf303bd41",
+   "4f4751cf360044f1a9edcb4b66205d401d3e15f3",
+   "8fd9e12796d4d6aef597a25c27a074019dfbe2b1",
+   "ebc4b964bf68e5bf7a6bf9cd70fc4059f35dde7d",
+   "4ed0355d3f296c1e7614eb8c4f30abd11bc34201"
+  ],
+  "lead_article_id": "7ac70dde2d11525ff650d75efa920f1bf303bd41",
+  "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+  "headline": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+  "rewritten": false,
+  "description": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
+  "outlets": [
+   "GamesIndustry.biz",
+   "Kotaku",
+   "Neowin",
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.769052,
+  "first_seen": "2026-12-17T21:04:26Z",
+  "last_updated": "2026-12-18T12:06:11Z",
+  "peak_score": 2.769052,
+  "best_rank": 18,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "2f542cb8e7729779a7198f95dc1a2f6e385896f7",
+  "article_ids": [
+   "2f542cb8e7729779a7198f95dc1a2f6e385896f7",
+   "6be675d185bbc4bfd977f5fc322eb96cf2447c37",
+   "f3499bd84add8a5755064c9c7900944ced16421b",
+   "08dc0edb818c3da66cc98159ff7ce2e782199c00",
+   "8185f964524d8362db216189c33af28bcc5f3292",
+   "8438141d50dc5b0593322b17603311dd5d15ffac"
+  ],
+  "lead_article_id": "2f542cb8e7729779a7198f95dc1a2f6e385896f7",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "headline": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "rewritten": false,
+  "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin",
+   "PC Gamer",
+   "TechRadar",
+   "Windows Central",
+   "Slashdot"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 2.715188,
+  "first_seen": "2026-12-16T10:54:04Z",
+  "last_updated": "2026-12-18T11:36:54Z",
+  "peak_score": 2.715188,
+  "best_rank": 19,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "a4b113452b85b981839ee0feb0b30a9b382dc320",
+  "article_ids": [
+   "67ec718fe894657bf7519389bafc7ac06ee17551",
+   "f6d9ce3a9ac58ae26b3428d9898072c3d49ba832",
+   "107786b0f1e0599df36596fb85dcf327731b1cbe",
+   "cceb57bee261625bcdd657accd2c522c657beac3",
+   "a28f0fe7a7cffda76c21534ad6159fb79d1a04fa",
+   "579c40e28a8cb5c2e191f012280d27738c8f68f6",
+   "e5dcc102223cd955bf64475a7c158d6ad8f5ab8d",
+   "fe2fa3bea685899dd1ec6c44c97224a9863f3560",
+   "a5f388ecfdb3701b4d0de7504e8a73bad1ca1eb9",
+   "e4efcf270f6f8468aadcf578be35613aba5b7ba5",
+   "37aec233da59b458d222f10caa8360f2e6758c7f",
+   "77f76f94f4b3b1d77a35925a1558690652336a45",
+   "7858fcae695c406f9f87980a6e58bd648aea4efa",
+   "b3e1eb6f2758386e0b1bed6bd25f08b8a7b1bb9b",
+   "f95b81bca7fdcdb2a7cc9e0d01c7a4f349a1d72e",
+   "c054b6ccaaf769287649b2516b807c988e47a6d3",
+   "dc4d4192a8d0db79bff3ffe7e5d05996d6c35be5",
+   "f9486c6f69edde9376c1de78dbf117753647b814",
+   "6d0451867cc50285681625d0fbaebed8422e9043",
+   "a7d5d33229f89d8cb24fb2a74dac9628e69e7c49",
+   "b7cd4ee1fb5c18139c33f1e41b5bd047487de49b",
+   "2907e158b0854aad8da48b4e38ce9a8352a6fed8",
+   "ba7705680e2b3b8e906730d0ead2e7b6a7ded663",
+   "4d82233ead6393f8672a9c706436d0a556087e90",
+   "f5bb7c120a91d1c99cb90a2c91cb5abba4f4ce52",
+   "220676b59bc90765673999f5947965deec9c5bbc",
+   "5ec0fe81bee0944e1c4ce6dbe3f36645b6b1c9dd",
+   "316e1ff6546c72c4186b2fb8f6872507735cd972",
+   "e3d7346ce673ea206e1fe4620568144b143f5a3a",
+   "f54a2b0f697b194dd3d53841864d496f40c26129",
+   "195b3c9e1fa69de3fe9b463f5bb5a11438a6bea5",
+   "a4b113452b85b981839ee0feb0b30a9b382dc320"
+  ],
+  "lead_article_id": "67ec718fe894657bf7519389bafc7ac06ee17551",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+  "headline": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+  "rewritten": false,
+  "description": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee as lawmakers examine the Jensen Huang-Nvidia scandal, US semiconductor sales to China, and the enforcement of export controls.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "Associated Press",
+   "BBC News",
+   "The Guardian",
+   "Axios",
+   "Business Insider",
+   "CNBC",
+   "Engadget",
+   "Politico",
+   "TechCrunch"
+  ],
+  "outlet_count": 17,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 2.693519,
+  "first_seen": "2026-12-16T11:02:44Z",
+  "last_updated": "2026-12-18T02:38:56Z",
+  "peak_score": 2.693519,
+  "best_rank": 20,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "49dcec8d857afc447293d0787aa00f0d41a7a783",
@@ -1325,6 +1876,77 @@
   "last_seen": "2026-12-18T01:26:52.081549Z"
  },
  {
+  "id": "7829509fb294d566f17e9d13beddbc36f7d9b0b9",
+  "article_ids": [
+   "7829509fb294d566f17e9d13beddbc36f7d9b0b9",
+   "2621a255233d0a9a834720edae2609933d45959e",
+   "73d77e45cf9bd7fb14f080b5e149bb6aba97b627",
+   "44f45bbc5e25b261ed81ca1a44afc4b8f16cc7f2",
+   "2d9de40b59387e5cd7dacea642654245eae07c64",
+   "c2d57bd0db91b25f2ddbdf1e187a0fecd4bea54d"
+  ],
+  "lead_article_id": "2d9de40b59387e5cd7dacea642654245eae07c64",
+  "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+  "headline": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+  "rewritten": false,
+  "description": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
+  "outlets": [
+   "BleepingComputer",
+   "SecurityWeek",
+   "The Hacker News",
+   "Help Net Security"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security"
+  ],
+  "score": 2.594881,
+  "first_seen": "2026-12-17T08:36:28Z",
+  "last_updated": "2026-12-18T13:02:58Z",
+  "peak_score": 2.594881,
+  "best_rank": 22,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
+  "article_ids": [
+   "8e77b065e380b2ccb499a3c9cfb8008d2c50502a",
+   "d0b420bdc278abfb4c17e4675c8087a89397f6a1",
+   "8de7e602403e0ca22ed488d022d8085a78cbed95",
+   "96f1626b6b00c023d03f275b755d2d3fde764753",
+   "cb63705f5c9dfe1ac6b5146d8d0cd927ff0a4195",
+   "c08bffa8834e32560580e687efab34be46acfe8e"
+  ],
+  "lead_article_id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
+  "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent",
+  "source_name": "9to5Mac",
+  "first_reported_by": "MarkTechPost",
+  "original_headline": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+  "headline": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+  "rewritten": false,
+  "description": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task. more…",
+  "outlets": [
+   "9to5Mac",
+   "SiliconANGLE",
+   "The Decoder",
+   "The Next Web",
+   "MarkTechPost"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.58531,
+  "first_seen": "2026-12-17T05:25:14Z",
+  "last_updated": "2026-12-18T12:38:44Z",
+  "peak_score": 2.58531,
+  "best_rank": 23,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
   "id": "7852360d63cf3c339dda48b6d4fdd86d71408406",
   "article_ids": [
    "7852360d63cf3c339dda48b6d4fdd86d71408406",
@@ -1332,7 +1954,8 @@
    "a82e564db209e945f641c3edc275f49c9e378bbb",
    "c5a2a5484b754b2f5e810152c09eade729004f62",
    "2a684c1ab0237f32e217b034eaec03345524c5b5",
-   "a2a3d5e8a21354d351a77c9608a5271af4a5ac7c"
+   "a2a3d5e8a21354d351a77c9608a5271af4a5ac7c",
+   "69c1b32395bfd5f0cd3686fb6e408c38d68ca124"
   ],
   "lead_article_id": "2a684c1ab0237f32e217b034eaec03345524c5b5",
   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
@@ -1346,87 +1969,217 @@
    "BleepingComputer",
    "Phoronix",
    "SecurityWeek",
+   "TechRadar",
    "TechSpot",
    "The Hacker News"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "security",
    "open-source"
   ],
-  "score": 2.569759,
+  "score": 2.244755,
   "first_seen": "2026-12-17T08:47:35Z",
-  "last_updated": "2026-12-17T18:35:51Z",
+  "last_updated": "2026-12-18T14:00:00Z",
   "peak_score": 2.569759,
-  "best_rank": 30,
-  "last_seen": "2026-12-18T01:26:52.081549Z"
+  "best_rank": 28,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
-  "id": "5cb29a4922866e0f1e8757064742a71212c4f2d3",
+  "id": "065e18396af54bd802f7e28071cf8b1af12942c5",
   "article_ids": [
-   "5cb29a4922866e0f1e8757064742a71212c4f2d3",
-   "4be6dc96faad476e6baad65ece0fcb5f24acd123",
-   "8444b6121ce43531282d0436779afa32264b80f0"
+   "065e18396af54bd802f7e28071cf8b1af12942c5",
+   "2c10dc304d184e6a38695b8d4b5368356739db8b",
+   "69b5b5f942b030656a89b3fd4430f07162616223",
+   "fc39118f9eed76e4c4b3b2f99090c97074a7a4d3",
+   "efcb0315b824d90a197e826d8658f4d27d875019",
+   "cea58676729f957cb51aaca9810db39f1735a687"
   ],
-  "lead_article_id": "8444b6121ce43531282d0436779afa32264b80f0",
-  "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-  "source_name": "BBC News",
-  "first_reported_by": "Fortune",
-  "original_headline": "Anthropic unveils hundreds of potential biological AI discoveries",
-  "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "lead_article_id": "fc39118f9eed76e4c4b3b2f99090c97074a7a4d3",
+  "url": "https://www.washingtonpost.com/technology/2026/12/18/nvidia-braces-year-government-investigations-courtroom-drama",
+  "source_name": "The Washington Post",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Nvidia braces for a year of government investigations and courtroom drama",
+  "headline": "Nvidia braces for a year of government investigations and courtroom drama",
   "rewritten": false,
-  "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "description": "Chief executive Jensen Huang got his job back but now faces a daunting series of probes into his personal conduct and his company’s knowledge of chip smuggling.",
   "outlets": [
-   "BBC News",
-   "Axios",
-   "Fortune"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "science"
-  ],
-  "score": 2.141287,
-  "first_seen": "2026-12-16T08:35:09Z",
-  "last_updated": "2026-12-18T07:06:04Z",
-  "peak_score": 2.141287,
-  "best_rank": 16,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
-  "article_ids": [
-   "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
-   "d01c9851a5025645db7e35a542c8148185c3cab2",
-   "52efd27b11bd99973f72755be1e9fe1c13a761f6",
-   "23f22f30f3b1adb6c1314c2d831b1e2057f066c4",
-   "2b1d83740602a9e5337cd7a159fe02aca2c5fa4c"
-  ],
-  "lead_article_id": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
-  "headline": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
-  "rewritten": false,
-  "description": "Nvidia Corp. has begun proposing pricing terms and other details of a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers.",
-  "outlets": [
-   "Bloomberg",
+   "The Washington Post",
+   "Tom's Hardware",
+   "9to5Mac",
    "DigiTimes",
-   "TechRadar"
+   "TechSpot"
   ],
-  "outlet_count": 3,
+  "outlet_count": 5,
   "topics": [
    "chips",
-   "cloud",
+   "ai",
+   "security"
+  ],
+  "score": 2.412392,
+  "first_seen": "2026-12-17T13:12:12Z",
+  "last_updated": "2026-12-18T12:00:00Z",
+  "peak_score": 2.412392,
+  "best_rank": 24,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "a6106a42219b1d776cfb284cd5f638b1e7c01036",
+  "article_ids": [
+   "a6106a42219b1d776cfb284cd5f638b1e7c01036",
+   "40908dd33ae60ff6de9c1aa7891ea35631abbe7b"
+  ],
+  "lead_article_id": "40908dd33ae60ff6de9c1aa7891ea35631abbe7b",
+  "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f",
+  "source_name": "Financial Times",
+  "first_reported_by": "Associated Press",
+  "original_headline": "US tech stocks slip after one-day surge",
+  "headline": "US tech stocks slip after one-day surge",
+  "rewritten": false,
+  "description": "Markets extend uncertain run as investors grapple with outlook for AI",
+  "outlets": [
+   "Financial Times",
+   "Associated Press"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 2.336248,
+  "first_seen": "2026-12-18T12:35:00Z",
+  "last_updated": "2026-12-18T14:31:56Z",
+  "peak_score": 2.336248,
+  "best_rank": 25,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "ca3163270378d6dcab44886d124ac21bfa5932d6",
+  "article_ids": [
+   "ca3163270378d6dcab44886d124ac21bfa5932d6",
+   "cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b",
+   "60fcd7f64405f6ee3b99499a2e9b715ea5b29ed0",
+   "51b3811283a153a6a181dee93883e57f888a96a4"
+  ],
+  "lead_article_id": "ca3163270378d6dcab44886d124ac21bfa5932d6",
+  "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
+  "headline": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
+  "rewritten": false,
+  "description": "Jensen Huang at the Capitol last week.",
+  "outlets": [
+   "The New York Times",
+   "The Verge",
+   "Decrypt",
+   "TechSpot"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 2.312314,
+  "first_seen": "2026-12-17T11:55:24Z",
+  "last_updated": "2026-12-18T11:51:00Z",
+  "peak_score": 2.312314,
+  "best_rank": 26,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "7cd4eaa9f5b979308b9e01957862b1bf065d309f",
+  "article_ids": [
+   "7cd4eaa9f5b979308b9e01957862b1bf065d309f",
+   "3d15cf3af49a8a17586340e75b09fe6d4588afae",
+   "da563f1a2940187d81a841b79f2636b95bd25a95",
+   "afc72c8bb29f85a2b23a5d68b944723439b1d34f",
+   "817097cd7f4a855894d8c2659b1575a465d0a019"
+  ],
+  "lead_article_id": "da563f1a2940187d81a841b79f2636b95bd25a95",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnVLekdSRzIyV3k2eUJLMVplUjZYZU1tZGRsNVNiNXpjSE1LeVk4YzhtNHRHSFRvVV90X2RmN0xzWTFycWxjdFRycE9zdWN6cHl5VzlJMTdQcHBWaFhjNXJNZFUxWUJvTllFd1I0dTZJNmhpVWgwUkMtX0liclRBbXVXN3NvdUhndUJiaGMyYjRvMkZpQkZPZTBYcjlfeTZ6ZkliUEVYeTQ2eGM3RS12OQ",
+  "source_name": "Reuters",
+  "first_reported_by": "MIT Technology Review",
+  "original_headline": "NEWSLETTER: AI in 2026: Five surprises that defined the year",
+  "headline": "NEWSLETTER: AI in 2026: Five surprises that defined the year",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "Fast Company",
+   "MIT Technology Review",
+   "Digital Trends"
+  ],
+  "outlet_count": 4,
+  "topics": [
    "ai"
   ],
-  "score": 2.060297,
-  "first_seen": "2026-12-17T18:40:55Z",
-  "last_updated": "2026-12-18T04:04:23Z",
-  "peak_score": 2.060297,
-  "best_rank": 17,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
+  "score": 2.293106,
+  "first_seen": "2026-12-17T09:40:09Z",
+  "last_updated": "2026-12-18T11:30:00Z",
+  "peak_score": 2.293106,
+  "best_rank": 27,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "cc1e56a836ebb94f2fccefc190ffaf24eba39883",
+  "article_ids": [
+   "cc1e56a836ebb94f2fccefc190ffaf24eba39883",
+   "1535ade765ef974f30a11c2a8d70a2ad539a08bc",
+   "4ccf6c50ec7dfbb636c1eb2c85b88a319de54c5f",
+   "fb7b2337963f1d544227d73f117987231ef64d29",
+   "c9853496b815057457be1d0dea5edb66dd6c19eb"
+  ],
+  "lead_article_id": "cc1e56a836ebb94f2fccefc190ffaf24eba39883",
+  "url": "https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Galaxy S27 Ultra's camera bump now has its exact measurements outed",
+  "headline": "Galaxy S27 Ultra's camera bump now has its exact measurements outed",
+  "rewritten": false,
+  "description": "Yesterday, we covered the camera bump thickness of the Galaxy S27 Pro, based on a CAD render shared by Ice Universe. Today, the tipster has posted a similar render, this time for the Galaxy S27 Ultra.",
+  "outlets": [
+   "Android Authority",
+   "Android Central",
+   "Digital Trends",
+   "GSMArena"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "mobile"
+  ],
+  "score": 2.197396,
+  "first_seen": "2026-12-16T22:23:02Z",
+  "last_updated": "2026-12-18T09:29:41Z",
+  "peak_score": 2.197396,
+  "best_rank": 29,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
+ },
+ {
+  "id": "e2ce1d0a3dcea61dc04ba8872c06ef125cce4006",
+  "article_ids": [
+   "e2ce1d0a3dcea61dc04ba8872c06ef125cce4006",
+   "d205f1c25870dc6420ddf6e8e149aee092904504"
+  ],
+  "lead_article_id": "e2ce1d0a3dcea61dc04ba8872c06ef125cce4006",
+  "url": "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "Theranos founder Elizabeth Holmes files motion to vacate conviction",
+  "headline": "Theranos founder Elizabeth Holmes files motion to vacate conviction",
+  "rewritten": false,
+  "description": "Holmes’s legal team accused the U.S. government of suppressing data during her trial.",
+  "outlets": [
+   "The Washington Post",
+   "Engadget"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 2.18952,
+  "first_seen": "2026-12-18T13:32:20Z",
+  "last_updated": "2026-12-18T13:33:53Z",
+  "peak_score": 2.18952,
+  "best_rank": 30,
+  "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
   "id": "985b1ba99d32ee92fde4822936ca791280e0e7c2",
@@ -1462,41 +2215,6 @@
   "last_updated": "2026-12-18T06:54:01Z",
   "peak_score": 2.048303,
   "best_rank": 18,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "852dcf6fd3ce3b55811faadcad0e473540656fe8",
-  "article_ids": [
-   "d920a088ff9c2d0436c175a9170cf5ea363cf8ca",
-   "c5261949b53fd923108eb88439acb50d0eeaf160",
-   "852dcf6fd3ce3b55811faadcad0e473540656fe8",
-   "3df2963f802c46119fb21c707d781d5a63a7dbc3",
-   "35e80968075497873ffab0b154fb880756464634"
-  ],
-  "lead_article_id": "d920a088ff9c2d0436c175a9170cf5ea363cf8ca",
-  "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
-  "headline": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
-  "rewritten": false,
-  "description": "OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy.",
-  "outlets": [
-   "Ars Technica",
-   "The Information",
-   "9to5Mac",
-   "SiliconANGLE",
-   "The Decoder"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.993833,
-  "first_seen": "2026-12-17T14:01:03Z",
-  "last_updated": "2026-12-18T00:09:00Z",
-  "peak_score": 1.993833,
-  "best_rank": 19,
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
@@ -1658,130 +2376,6 @@
   "last_updated": "2026-12-18T05:27:09Z",
   "peak_score": 1.801429,
   "best_rank": 24,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "669b895dbe508a14edcf61e5b74a0434c9b8fd41",
-  "article_ids": [
-   "669b895dbe508a14edcf61e5b74a0434c9b8fd41",
-   "61634b92e5c411e7c6bb6945780aed06e823c2f1",
-   "be49dd82e30a62d00673475bf28ecf4eb89bce75",
-   "2b6d664b29f330960a7c1904c300acc147b4a26b"
-  ],
-  "lead_article_id": "61634b92e5c411e7c6bb6945780aed06e823c2f1",
-  "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-  "source_name": "The Verge",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Googlebooks are getting a new Apps Lab for running Linux apps",
-  "headline": "Googlebooks are getting a new Apps Lab for running Linux apps",
-  "rewritten": false,
-  "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app.",
-  "outlets": [
-   "The Verge",
-   "Android Authority",
-   "Digital Trends"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "open-source",
-   "google",
-   "science"
-  ],
-  "score": 1.793727,
-  "first_seen": "2026-12-17T16:34:38Z",
-  "last_updated": "2026-12-18T02:55:20Z",
-  "peak_score": 1.793727,
-  "best_rank": 25,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "a4b113452b85b981839ee0feb0b30a9b382dc320",
-  "article_ids": [
-   "a4b113452b85b981839ee0feb0b30a9b382dc320",
-   "a5c326d22ced972cc95d7579b827e1f6727e489e"
-  ],
-  "lead_article_id": "a5c326d22ced972cc95d7579b827e1f6727e489e",
-  "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-  "headline": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-  "rewritten": false,
-  "description": "The Trump administration’s trade team blocked plans to put Chinese memory chipmaker ChangXin Memory Technologies (CXMT) and artificial intelligence developer DeepSeek on a US export blacklist during trade talks with…",
-  "outlets": [
-   "South China Morning Post",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "policy",
-   "cloud"
-  ],
-  "score": 1.751127,
-  "first_seen": "2026-12-18T02:38:56Z",
-  "last_updated": "2026-12-18T06:00:07Z",
-  "peak_score": 1.751127,
-  "best_rank": 27,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "6a21d9bd83b2bf7eba2098ba0a0cfd31d9e22893",
-  "article_ids": [
-   "6a21d9bd83b2bf7eba2098ba0a0cfd31d9e22893",
-   "24065f047fd2f76f1b7c486571035208f865b9d4"
-  ],
-  "lead_article_id": "6a21d9bd83b2bf7eba2098ba0a0cfd31d9e22893",
-  "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
-  "headline": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
-  "rewritten": false,
-  "description": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
-  "outlets": [
-   "9to5Mac",
-   "Digital Trends"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "apple"
-  ],
-  "score": 1.728505,
-  "first_seen": "2026-12-18T02:58:07Z",
-  "last_updated": "2026-12-18T07:47:43Z",
-  "peak_score": 1.728505,
-  "best_rank": 28,
-  "last_seen": "2026-12-18T08:04:37.865038Z"
- },
- {
-  "id": "3da5a2017817a5122a42fa3febc6192717206ecc",
-  "article_ids": [
-   "3da5a2017817a5122a42fa3febc6192717206ecc",
-   "85f498ab727f5ef6f194e617f83d659ac406e846"
-  ],
-  "lead_article_id": "3da5a2017817a5122a42fa3febc6192717206ecc",
-  "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-  "source_name": "The Block",
-  "first_reported_by": "The Block",
-  "original_headline": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-  "headline": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-  "rewritten": false,
-  "description": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
-  "outlets": [
-   "CoinDesk",
-   "The Block"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "crypto",
-   "science"
-  ],
-  "score": 1.687175,
-  "first_seen": "2026-12-18T04:44:13Z",
-  "last_updated": "2026-12-18T05:30:56Z",
-  "peak_score": 1.687175,
-  "best_rank": 30,
   "last_seen": "2026-12-18T08:04:37.865038Z"
  }
 ]
