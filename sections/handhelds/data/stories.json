@@ -1,5 +1,118 @@
 [
  {
+  "id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
+  "article_ids": [
+   "b6f96135144d8649cf0f2bdb83a881f6fe4d170b",
+   "c464983832798094b1e7f0c4a7aec2d0324545d1",
+   "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
+   "50f0b164dcbef0422fc6e45b04bb21bc86f0bc89",
+   "38bd2921a1e760be84b780c14612fa875b393778",
+   "5f527f6a9fa9073f4b386a45df0b31caebc1d3ba",
+   "2134ca940ad04b4b87735d5b84b163134f9ea3f4"
+  ],
+  "lead_article_id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
+  "url": "https://www.androidauthority.com/retroid-pocket-flip-3-confirmed-3747981",
+  "source_name": "Android Authority",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
+  "headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
+  "rewritten": false,
+  "description": "Love clamshell handhelds but don't care for DS emulation? Retroid's next clamshell handheld could be for you.",
+  "outlets": [
+   "Android Authority",
+   "Notebookcheck",
+   "DROIX",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "android"
+  ],
+  "score": 3.507672,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-18T12:14:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "92a9b61bb7a68338b106cf76a821400116f3a226",
+  "article_ids": [
+   "92a9b61bb7a68338b106cf76a821400116f3a226",
+   "da203d15b24dc7b7a78b041e1167e81f35a5c3f7"
+  ],
+  "lead_article_id": "da203d15b24dc7b7a78b041e1167e81f35a5c3f7",
+  "url": "https://www.androidauthority.com/machlator-mac-apple-silicon-games-android-3748059",
+  "source_name": "Android Authority",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "Machlator lets you play Mac games on Android without emulation, including Cyberpunk 2077",
+  "headline": "Machlator lets you play Mac games on Android without emulation, including Cyberpunk 2077",
+  "rewritten": false,
+  "description": "Users report that Control and Cyberpunk 2077 run well enough, and don't leave you with a scorching device.",
+  "outlets": [
+   "Android Authority",
+   "Google News (emulation)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "emulation"
+  ],
+  "score": 1.95196,
+  "first_seen": "2026-12-18T12:15:00Z",
+  "last_updated": "2026-12-18T12:15:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6231919dcc9621d96640a571e34445808479438e",
+  "article_ids": [
+   "6231919dcc9621d96640a571e34445808479438e"
+  ],
+  "lead_article_id": "6231919dcc9621d96640a571e34445808479438e",
+  "url": "https://steamdeckhq.com/news/persona-4-revival-may-not-be-playable-steam-deck",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "Persona 4 Revival May Not Be As Playable on the Steam Deck As I Hoped",
+  "headline": "Persona 4 Revival May Not Be As Playable on the Steam Deck As I Hoped",
+  "rewritten": false,
+  "description": "Persona 4 Revival may not be as playable on the Steam Deck as I had hoped, based on its system requirements.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.082851,
+  "first_seen": "2026-12-18T13:02:51Z",
+  "last_updated": "2026-12-18T13:02:51Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "a21356325bf0c044ca221f4a941e70872e02ab54",
   "article_ids": [
    "a21356325bf0c044ca221f4a941e70872e02ab54",
@@ -23,9 +136,246 @@
   "topics": [
    "linux"
   ],
-  "score": 2.005288,
+  "score": 1.07437,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-17T17:09:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "article_ids": [
+   "145a5ea853fe4a15b73a8381b0b866308d35d136"
+  ],
+  "lead_article_id": "145a5ea853fe4a15b73a8381b0b866308d35d136",
+  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "headline": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+  "rewritten": false,
+  "description": "Another two releases of SteamOS have been released for testing, with SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.048966,
+  "first_seen": "2026-12-18T08:17:55Z",
+  "last_updated": "2026-12-18T08:17:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "416ba4f43c8caeb1302faea167e1112938ebee57",
+  "article_ids": [
+   "416ba4f43c8caeb1302faea167e1112938ebee57"
+  ],
+  "lead_article_id": "416ba4f43c8caeb1302faea167e1112938ebee57",
+  "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
+  "headline": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
+  "rewritten": false,
+  "description": "A paid Steam release is planned for the future.",
+  "outlets": [
+   "PC Gamer"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.024982,
+  "first_seen": "2026-12-18T11:08:45Z",
+  "last_updated": "2026-12-18T11:08:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1a6081855466d2a46e3f87e1597a38724c34c396",
+  "article_ids": [
+   "1a6081855466d2a46e3f87e1597a38724c34c396"
+  ],
+  "lead_article_id": "1a6081855466d2a46e3f87e1597a38724c34c396",
+  "url": "https://droix.net/blogs/onexplayer-x2-mini-and-x2-mini-pro-pre-orders",
+  "source_name": "DROIX",
+  "first_reported_by": "DROIX",
+  "original_headline": "ONEXPLAYER X2 Mini and X2 Mini Pro Pre-Orders: One 3-in-1 Handheld, Intel or AMD Inside",
+  "headline": "ONEXPLAYER X2 Mini and X2 Mini Pro Pre-Orders: One 3-in-1 Handheld, Intel or AMD Inside",
+  "rewritten": false,
+  "description": "Pre-order the ONEXPLAYER X2 Mini (Intel Arc G3 Extreme) or X2 Mini Pro (Ryzen AI Max+ 388) at DROIX. Specs compared, prices and release date.",
+  "outlets": [
+   "DROIX"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.932578,
+  "first_seen": "2026-12-18T11:57:10Z",
+  "last_updated": "2026-12-18T11:57:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0821f85f4c51a1a680006dbee3632921e10a39c8",
+  "article_ids": [
+   "0821f85f4c51a1a680006dbee3632921e10a39c8"
+  ],
+  "lead_article_id": "0821f85f4c51a1a680006dbee3632921e10a39c8",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeHk3UjhrMUdtdkFfaGg2MjZCTzFXLTlHTmpuSEQ5RG9ja2VNOGFJdG1EVnZSSXFPZlZLemdRR3RzU3VaOF9reFNQaUtEUUpRWWxOTXM1RUpVYkJzNzZyT29YdDgwWkdIOVpQcVNfV1hCcjkyTzVMOC0wVjRqb200QVJDdUFDMmIzdy1xSDVmTXEzOU9QbXlJeHhMM1hUVFVUYkp5c29sampqRlpKWU9zUEluaEY4azdU",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid shares a first look at its highly anticipated clamshell handheld",
+  "headline": "Retroid shares a first look at its highly anticipated clamshell handheld",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.893157,
+  "first_seen": "2026-12-18T12:14:00Z",
+  "last_updated": "2026-12-18T12:14:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b7c79c6a5b418b01c5d5a5c68b60eecec0b73c3b",
+  "article_ids": [
+   "b7c79c6a5b418b01c5d5a5c68b60eecec0b73c3b"
+  ],
+  "lead_article_id": "b7c79c6a5b418b01c5d5a5c68b60eecec0b73c3b",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45WFY5N0Z3WmI4b0dhMF9tZ3RUQmN3dnBZT2h3MG9LM2YwRHNOU2l4OG4wU25DTmRuVmNUanpWMjhMbW9ianljNDZ1MzY4QXFlbHpnd1d2OGZKbmVQYzdqUW8xTFFndEM2RGh2d1k1OA",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "Anbernic RG DDS Costs $300 for a Dedicated Dual-Screen Games Console",
+  "headline": "Anbernic RG DDS Costs $300 for a Dedicated Dual-Screen Games Console",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.820765,
+  "first_seen": "2026-12-18T09:18:24Z",
+  "last_updated": "2026-12-18T09:18:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
+  "article_ids": [
+   "82a692ea1ea1261b25fa6e8d662e93e894e647a7"
+  ],
+  "lead_article_id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmJCa1dIUjZLaVdZa25uNzR4UUhuREZtTnFiUzdka081RXhVTXhoMmlBQWxGNWJiVzJPZm9rVXdQeUNmYmNsakhLT0FjVzRyWUxsX1UtaDFIOVV6a3FnS24zM2R5aE5hYkpNX3drc1FfOGd1Ym1FUlpaOGdKSDZyQ3FYc3BDSEpwUUhwTmxyTzFESGliSldj",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "Review: AYANEO KONKR Pocket Advance - The Nintendo GBA, Perfected",
+  "headline": "Review: AYANEO KONKR Pocket Advance - The Nintendo GBA, Perfected",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds",
+   "reviews"
+  ],
+  "score": 0.777567,
+  "first_seen": "2026-12-18T09:18:24Z",
+  "last_updated": "2026-12-18T09:18:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
+  "article_ids": [
+   "48cc186f564d4f6eb98bc16f06d8d9ced169341a"
+  ],
+  "lead_article_id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
+  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-74-worth-of-Steam-Deck-compatible-games-for-15.1480974.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
+  "headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
+  "rewritten": false,
+  "description": "Deal | Humble Bundle has introduced a new game bundle titled Automated Triumph: Auto Battlers Bundle. Just like the name suggests, this bundle features games in the auto-battler genre.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.606208,
+  "first_seen": "2026-12-17T23:14:00Z",
+  "last_updated": "2026-12-17T23:14:00Z",
   "pulse": [
    0,
    0,
@@ -59,7 +409,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.102728,
+  "score": 0.590807,
   "first_seen": "2026-12-17T12:39:27Z",
   "last_updated": "2026-12-17T15:22:53Z",
   "pulse": [
@@ -68,40 +418,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
-  "article_ids": [
-   "31a8992048b4030ad4cc6f11d1f4bcca810419d1"
-  ],
-  "lead_article_id": "31a8992048b4030ad4cc6f11d1f4bcca810419d1",
-  "url": "https://www.androidauthority.com/retroid-pocket-flip-3-confirmed-3747981",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
-  "headline": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
-  "rewritten": false,
-  "description": "Love clamshell handhelds but don't care for DS emulation? Retroid's next clamshell handheld could be for you.",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "android"
-  ],
-  "score": 1.094302,
-  "first_seen": "2026-12-18T06:12:33Z",
-  "last_updated": "2026-12-18T06:12:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -129,41 +445,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.912907,
+  "score": 0.489107,
   "first_seen": "2026-12-17T08:36:00Z",
   "last_updated": "2026-12-17T14:23:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
-  "article_ids": [
-   "48cc186f564d4f6eb98bc16f06d8d9ced169341a"
-  ],
-  "lead_article_id": "48cc186f564d4f6eb98bc16f06d8d9ced169341a",
-  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-74-worth-of-Steam-Deck-compatible-games-for-15.1480974.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
-  "headline": "Humble Bundle offers $74 worth of Steam Deck-compatible games for $15",
-  "rewritten": false,
-  "description": "Deal | Humble Bundle has introduced a new game bundle titled Automated Triumph: Auto Battlers Bundle. Just like the name suggests, this bundle features games in the auto-battler genre.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.894622,
-  "first_seen": "2026-12-17T23:14:00Z",
-  "last_updated": "2026-12-17T23:14:00Z",
   "pulse": [
    0,
    0,
@@ -198,7 +482,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.853561,
+  "score": 0.457311,
   "first_seen": "2026-12-16T16:52:28Z",
   "last_updated": "2026-12-17T15:06:00Z",
   "pulse": [
@@ -232,7 +516,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.745417,
+  "score": 0.399371,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-17T18:25:00Z",
   "pulse": [
@@ -264,7 +548,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.67093,
+  "score": 0.359463,
   "first_seen": "2026-12-17T15:59:08Z",
   "last_updated": "2026-12-17T15:59:08Z",
   "pulse": [
@@ -298,7 +582,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.564457,
+  "score": 0.302418,
   "first_seen": "2026-12-17T17:09:31Z",
   "last_updated": "2026-12-17T17:09:31Z",
   "pulse": [
@@ -335,7 +619,7 @@
    "steam-deck",
    "tinkering"
   ],
-  "score": 0.564149,
+  "score": 0.302253,
   "first_seen": "2026-12-16T13:15:51Z",
   "last_updated": "2026-12-17T10:10:00Z",
   "pulse": [
@@ -376,7 +660,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.545833,
+  "score": 0.29244,
   "first_seen": "2026-12-14T23:07:00Z",
   "last_updated": "2026-12-17T17:32:00Z",
   "pulse": [
@@ -410,7 +694,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.541675,
+  "score": 0.290212,
   "first_seen": "2026-12-17T16:05:28Z",
   "last_updated": "2026-12-17T16:05:28Z",
   "pulse": [
@@ -442,7 +726,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.3314,
+  "score": 0.177554,
   "first_seen": "2026-12-17T10:25:13Z",
   "last_updated": "2026-12-17T10:25:13Z",
   "pulse": [
@@ -476,7 +760,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.299551,
+  "score": 0.16049,
   "first_seen": "2026-12-17T09:50:46Z",
   "last_updated": "2026-12-17T09:50:46Z",
   "pulse": [
@@ -508,7 +792,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.258829,
+  "score": 0.138672,
   "first_seen": "2026-12-17T03:53:32Z",
   "last_updated": "2026-12-17T03:53:32Z",
   "pulse": [
@@ -542,7 +826,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.258267,
+  "score": 0.138371,
   "first_seen": "2026-12-17T08:45:31Z",
   "last_updated": "2026-12-17T08:45:31Z",
   "pulse": [
@@ -576,7 +860,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.247087,
+  "score": 0.132381,
   "first_seen": "2026-12-17T03:21:23Z",
   "last_updated": "2026-12-17T03:21:23Z",
   "pulse": [
@@ -608,7 +892,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.149197,
+  "score": 0.079935,
   "first_seen": "2026-12-16T23:51:00Z",
   "last_updated": "2026-12-16T23:51:00Z",
   "pulse": [
@@ -644,7 +928,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.119112,
+  "score": 0.063816,
   "first_seen": "2026-12-15T08:00:00Z",
   "last_updated": "2026-12-16T17:04:28Z",
   "pulse": [
@@ -678,7 +962,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.115866,
+  "score": 0.062077,
   "first_seen": "2026-12-16T22:53:00Z",
   "last_updated": "2026-12-16T22:53:00Z",
   "pulse": [
@@ -710,9 +994,49 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.113457,
+  "score": 0.060787,
   "first_seen": "2026-12-16T20:41:22Z",
   "last_updated": "2026-12-16T20:41:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5ec4f1dfef5b1399517c3ef580e445775fd1f301",
+  "article_ids": [
+   "5ec4f1dfef5b1399517c3ef580e445775fd1f301",
+   "3eb9a9edf367b8608cf0a7b776f24e6ce3c05813",
+   "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
+   "d9b5bc1f593c0f00b32502aa2eb8cf3344711075",
+   "0e54d0c8d1d9e837cd5f3b44b8d71701f382fce6"
+  ],
+  "lead_article_id": "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
+  "url": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290",
+  "source_name": "Android Authority",
+  "first_reported_by": "DROIX",
+  "original_headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
+  "headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
+  "rewritten": false,
+  "description": "The two gaming handhelds now have another avenue for software updates.",
+  "outlets": [
+   "Android Authority",
+   "DROIX",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "android"
+  ],
+  "score": 0.053213,
+  "first_seen": "2026-12-14T10:34:00Z",
+  "last_updated": "2026-12-17T01:53:21Z",
   "pulse": [
    0,
    0,
@@ -746,7 +1070,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.098987,
+  "score": 0.053034,
   "first_seen": "2026-12-13T00:00:00Z",
   "last_updated": "2026-12-16T13:07:56Z",
   "pulse": [
@@ -780,7 +1104,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.098483,
+  "score": 0.052764,
   "first_seen": "2026-12-16T19:03:21Z",
   "last_updated": "2026-12-16T19:03:21Z",
   "pulse": [
@@ -813,51 +1137,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.095447,
+  "score": 0.051137,
   "first_seen": "2026-12-14T19:25:00Z",
   "last_updated": "2026-12-17T18:20:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4ad5a5a6c267b1cb27e3f9da41efa62477eea9de",
-  "article_ids": [
-   "4ad5a5a6c267b1cb27e3f9da41efa62477eea9de",
-   "6bcec9d22a8253534403805df8faaeb2bffc4fcd",
-   "5ec4f1dfef5b1399517c3ef580e445775fd1f301",
-   "3eb9a9edf367b8608cf0a7b776f24e6ce3c05813",
-   "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
-   "d9b5bc1f593c0f00b32502aa2eb8cf3344711075",
-   "0e54d0c8d1d9e837cd5f3b44b8d71701f382fce6"
-  ],
-  "lead_article_id": "49edc8aca5054c3cecd3a7b55542e245bf3cbf60",
-  "url": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290",
-  "source_name": "Android Authority",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
-  "headline": "LineageOS brings Android 17 to the Odin 3 Portal and Retroid Pocket Duo",
-  "rewritten": false,
-  "description": "The two gaming handhelds now have another avenue for software updates.",
-  "outlets": [
-   "Android Authority",
-   "DROIX",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "android"
-  ],
-  "score": 0.091759,
-  "first_seen": "2026-12-14T10:34:00Z",
-  "last_updated": "2026-12-17T01:53:21Z",
   "pulse": [
    0,
    0,
@@ -887,7 +1169,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.063779,
+  "score": 0.034171,
   "first_seen": "2026-12-16T15:24:03Z",
   "last_updated": "2026-12-16T15:24:03Z",
   "pulse": [
@@ -904,10 +1186,6 @@
  {
   "id": "524ce8c6fb59a0a48b98496ac52dbb498175c324",
   "article_ids": [
-   "8d34129c21e78bc50aef17ec74433a7ba483cc61",
-   "f32f600fda6a1a227f3946238ce3b3a60ad516e6",
-   "319d6a2775360bee33b2daab002dfbf4470d605c",
-   "e22bb1e8dd9683d5bb2cd468b96ed52ed85080ac",
    "9ec23772429630e7cc3c6e081189e7f2524b5c4b",
    "2ea157948d59e9f1db244bfe07de0e10f96373bb",
    "8aa0184d77be0ca46fb6f26461a734a63a868f6a",
@@ -934,7 +1212,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.044239,
+  "score": 0.025074,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-16T16:51:10Z",
   "pulse": [
@@ -951,7 +1229,6 @@
  {
   "id": "783c3c0f5ecb0ab4497b3ba0d30fd33e8590d080",
   "article_ids": [
-   "0827e9ce5c6ed646ba1bf37c5a29c6c267af3c3a",
    "783c3c0f5ecb0ab4497b3ba0d30fd33e8590d080",
    "2cb7f39d97bb9365c4bf3d608ebf54508bd1815f",
    "03478fbbafdaa7e7cd69c82c521364823d018716",
@@ -959,7 +1236,6 @@
    "91267464d9afc41c71c22415fb4dba8de3f4f45a",
    "0b285bf7672c3ca2904a04d774f9758a28872d22",
    "2fe76d63e06b906a0b27110d891b389837ef57ca",
-   "fef184005c2e8e79cc708e5ce527f53adb381d09",
    "b3c8831e9cf1ecbdd2eb1f6454a8113f70aa4d5e"
   ],
   "lead_article_id": "91267464d9afc41c71c22415fb4dba8de3f4f45a",
@@ -978,7 +1254,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.041542,
+  "score": 0.02283,
   "first_seen": "2026-12-12T11:43:58Z",
   "last_updated": "2026-12-16T13:09:13Z",
   "pulse": [
@@ -1014,7 +1290,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.040232,
+  "score": 0.021555,
   "first_seen": "2026-12-11T14:31:31Z",
   "last_updated": "2026-12-17T05:08:47Z",
   "pulse": [
@@ -1051,7 +1327,7 @@
    "reviews",
    "emulation"
   ],
-  "score": 0.040121,
+  "score": 0.021496,
   "first_seen": "2026-12-16T10:00:30Z",
   "last_updated": "2026-12-16T10:04:21Z",
   "pulse": [
@@ -1085,7 +1361,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.039631,
+  "score": 0.021233,
   "first_seen": "2026-12-16T09:54:34Z",
   "last_updated": "2026-12-16T09:54:34Z",
   "pulse": [
@@ -1119,9 +1395,41 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.034668,
+  "score": 0.018574,
   "first_seen": "2026-12-16T07:00:20Z",
   "last_updated": "2026-12-16T07:00:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fef184005c2e8e79cc708e5ce527f53adb381d09",
+  "article_ids": [
+   "fef184005c2e8e79cc708e5ce527f53adb381d09"
+  ],
+  "lead_article_id": "fef184005c2e8e79cc708e5ce527f53adb381d09",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1psSV9zX1pCZkVSREtocjZvZkVkdDF2WEYwQVhLM0lEM2h3YVc2MU5lT2haY3NUdm05OXo1UFJBT2N6WXc2eElmdzk0SXVWWnluRElfVDcyRFpIdHJWRWhIX3lBbzVDakIxY2NHZndEQ3pldUdwN3Q0N3B5SnF6cXNTTmNKQjQ",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "Someone Got a PS2 Running Inside 'Grand Theft Auto VI,' and It Plays 'Vice City Stories'",
+  "headline": "Someone Got a PS2 Running Inside 'Grand Theft Auto VI,' and It Plays 'Vice City Stories'",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.018197,
+  "first_seen": "2026-12-12T11:43:58Z",
+  "last_updated": "2026-12-16T08:43:13Z",
   "pulse": [
    0,
    0,
@@ -1154,7 +1462,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.020866,
+  "score": 0.011179,
   "first_seen": "2026-12-15T08:00:55Z",
   "last_updated": "2026-12-16T07:53:15Z",
   "pulse": [
@@ -1188,7 +1496,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.019988,
+  "score": 0.010709,
   "first_seen": "2026-12-16T00:39:00Z",
   "last_updated": "2026-12-16T00:39:00Z",
   "pulse": [
@@ -1222,7 +1530,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.014953,
+  "score": 0.008011,
   "first_seen": "2026-12-15T20:05:04Z",
   "last_updated": "2026-12-15T20:05:04Z",
   "pulse": [
@@ -1256,7 +1564,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.013023,
+  "score": 0.006977,
   "first_seen": "2026-12-15T17:23:21Z",
   "last_updated": "2026-12-15T17:23:21Z",
   "pulse": [
@@ -1290,7 +1598,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.012628,
+  "score": 0.006766,
   "first_seen": "2026-12-15T19:21:00Z",
   "last_updated": "2026-12-15T19:21:00Z",
   "pulse": [
@@ -1322,7 +1630,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009865,
+  "score": 0.005285,
   "first_seen": "2026-12-15T16:30:00Z",
   "last_updated": "2026-12-15T16:30:00Z",
   "pulse": [
@@ -1356,7 +1664,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.008591,
+  "score": 0.004603,
   "first_seen": "2026-12-15T14:54:13Z",
   "last_updated": "2026-12-15T14:54:13Z",
   "pulse": [
@@ -1390,7 +1698,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.0078,
+  "score": 0.004179,
   "first_seen": "2026-12-15T13:47:21Z",
   "last_updated": "2026-12-15T13:47:21Z",
   "pulse": [
@@ -1425,7 +1733,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.00769,
+  "score": 0.00412,
   "first_seen": "2026-12-10T18:08:37Z",
   "last_updated": "2026-12-15T15:34:34Z",
   "pulse": [
@@ -1459,7 +1767,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.006381,
+  "score": 0.003418,
   "first_seen": "2026-12-15T12:49:49Z",
   "last_updated": "2026-12-15T12:49:49Z",
   "pulse": [
@@ -1493,7 +1801,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.005856,
+  "score": 0.003137,
   "first_seen": "2026-12-15T12:25:53Z",
   "last_updated": "2026-12-15T12:25:53Z",
   "pulse": [
@@ -1525,7 +1833,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005221,
+  "score": 0.002797,
   "first_seen": "2026-12-12T10:55:39Z",
   "last_updated": "2026-12-15T07:56:23Z",
   "pulse": [
@@ -1559,7 +1867,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.004465,
+  "score": 0.002392,
   "first_seen": "2026-12-15T09:55:37Z",
   "last_updated": "2026-12-15T09:55:37Z",
   "pulse": [
@@ -1593,48 +1901,9 @@
   "topics": [
    "linux"
   ],
-  "score": 0.004106,
+  "score": 0.0022,
   "first_seen": "2026-12-15T08:20:03Z",
   "last_updated": "2026-12-15T08:20:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5e5e178dc5b5b7699f36d86c9a12898182946596",
-  "article_ids": [
-   "5e5e178dc5b5b7699f36d86c9a12898182946596",
-   "9d634f6c415568dffe35d4db1fe27ba791ab95e7",
-   "87544f1c7176a7a2afba45f9998a6ccba6929527"
-  ],
-  "lead_article_id": "5e5e178dc5b5b7699f36d86c9a12898182946596",
-  "url": "https://www.notebookcheck.net/Ayaneo-s-Pocket-Ace-returns-in-a-special-B-Duck-edition-with-a-new-configuration.1476808.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Ayaneo's Pocket Ace returns in a special B.Duck edition with a new configuration",
-  "headline": "Ayaneo's Pocket Ace returns in a special B.Duck edition with a new configuration",
-  "rewritten": false,
-  "description": "The Ayaneo Pocket Ace is back in stock, albeit in a special edition with a new configuration. The new handheld marks the company's latest partnership with B.Duck, the Hong Kong-based brand.",
-  "outlets": [
-   "Notebookcheck",
-   "Google News (emulation)",
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "pc-handhelds",
-   "emulation"
-  ],
-  "score": 0.002258,
-  "first_seen": "2026-12-11T01:22:00Z",
-  "last_updated": "2026-12-14T13:00:00Z",
   "pulse": [
    0,
    0,
@@ -1666,45 +1935,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.002167,
+  "score": 0.001161,
   "first_seen": "2026-12-14T23:00:22Z",
   "last_updated": "2026-12-14T23:00:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6c45e33b81dd011b939cb76b1584d779b1d5b399",
-  "article_ids": [
-   "6c45e33b81dd011b939cb76b1584d779b1d5b399",
-   "1c99871a2774e21eb7ee20d5f62edd7987a99efe"
-  ],
-  "lead_article_id": "6c45e33b81dd011b939cb76b1584d779b1d5b399",
-  "url": "https://www.gamingonlinux.com/2026/12/new-anime-open-world-detective-action-rpg-silver-palace-works-on-linux",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "New Anime open-world detective action RPG 'Silver Palace' works on Linux",
-  "headline": "New Anime open-world detective action RPG 'Silver Palace' works on Linux",
-  "rewritten": false,
-  "description": "Silver Palace is another big open-world Anime RPG that just launched, and thankfully it appears to work just fine on Linux with Proton. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.001846,
-  "first_seen": "2026-12-14T10:23:19Z",
-  "last_updated": "2026-12-14T12:58:33Z",
   "pulse": [
    0,
    0,
@@ -1736,7 +1969,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.00135,
+  "score": 0.000723,
   "first_seen": "2026-12-14T17:32:54Z",
   "last_updated": "2026-12-14T17:32:54Z",
   "pulse": [
@@ -1768,244 +2001,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001157,
+  "score": 0.00062,
   "first_seen": "2026-12-14T15:45:44Z",
   "last_updated": "2026-12-14T15:45:44Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "83ac04e3e3a165c5b3085f902c14e04cec77555a",
-  "article_ids": [
-   "83ac04e3e3a165c5b3085f902c14e04cec77555a"
-  ],
-  "lead_article_id": "83ac04e3e3a165c5b3085f902c14e04cec77555a",
-  "url": "https://www.androidauthority.com/apksim-run-android-apps-on-mac-without-emulator-3746024",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Google is building a way to run Android apps on a Mac without an emulator, and you can try it now",
-  "headline": "Google is building a way to run Android apps on a Mac without an emulator, and you can try it now",
-  "rewritten": false,
-  "description": "The hidden \"apksim\" tool also works on Linux, but it's meant for developers.",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.00075,
-  "first_seen": "2026-12-14T00:25:00Z",
-  "last_updated": "2026-12-14T10:45:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ee477d2f410d08fc4bfc70580a87409afc618e3",
-  "article_ids": [
-   "6ee477d2f410d08fc4bfc70580a87409afc618e3"
-  ],
-  "lead_article_id": "6ee477d2f410d08fc4bfc70580a87409afc618e3",
-  "url": "https://www.gamingonlinux.com/2026/12/proton-cachyos-11-0-20261203-brings-plenty-of-pipewire-and-wayland-improvements",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "Proton-CachyOS 11.0-20261203 brings plenty of PipeWire and Wayland improvements",
-  "headline": "Proton-CachyOS 11.0-20261203 brings plenty of PipeWire and Wayland improvements",
-  "rewritten": false,
-  "description": "The latest update to Proton-CachyOS is out now for this community-maintained compatibility layer to run more Windows games on SteamOS / Linux. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000663,
-  "first_seen": "2026-12-12T10:55:39Z",
-  "last_updated": "2026-12-14T08:06:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "533dbac0c2ff15dca913681e950d01d9a1b71c79",
-  "article_ids": [
-   "533dbac0c2ff15dca913681e950d01d9a1b71c79"
-  ],
-  "lead_article_id": "533dbac0c2ff15dca913681e950d01d9a1b71c79",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVkRNaFp5X2Q5NjY4MkFhQkRHS3hmQzl5aGhsSFRRWFNBZTFmTl9oM0FaTHNMRzhXeFdXM1NpZWJJQmwtcVFoOHJzUWtTWTFYdGppbUY5WWwxa1VlUDEyTDFWaFFSZ090SjJpUVRCWXNEQl9WVV9nTUpiTlJJRW5zV3hUQTZDZmYxbDhkMFJ3Q3ZHZGUtdnAwbEVOT0hpVWxKcXhHazgyM1RRWGYyeUxHdnhaUFpCTGJxaV9vTXVJNTVleWVKMlh5MWoyRXZmMlpDS0lHbVEtZGdXS3ky0gHcAUFVX3lxTFBWRE1oWnlfZDk2NjgyQWFCREdLeGZDOXloaGxIVFFYU0FlMWZOX2gzQVpMc0xHOFd4V1czU2llYklCbC1xUWg4cnNRa1NZMVh0amltRjlZbDFrVWVQMTJMMVZoUVJnT3RKMmlRVEJZc0RCX1ZVX2dNSmJOUklFbnNXeFRBNkNmZjFsOGQwUndDdkdkZS12cDBsRU5PSGlVbEpxeEdrODIzVFFYZjJ5TEd2eFpQWkJMYnFpX29NdUk1NWV5ZUoyWHkxajJFdmYyWkNLSUdtUS1kZ1dLeTI",
-  "source_name": "Google News (Android handhelds)",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Various games were launched on the Ayaneo Pocket Ace handheld console in the “Retro Party” colorway",
-  "headline": "Various games were launched on the Ayaneo Pocket Ace handheld console in the “Retro Party” colorway",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "android",
-   "pc-handhelds"
-  ],
-  "score": 0.000629,
-  "first_seen": "2026-12-12T19:55:00Z",
-  "last_updated": "2026-12-14T10:41:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "53b88a36247f4e800dfc4ac70be8d2595ef4f90a",
-  "article_ids": [
-   "53b88a36247f4e800dfc4ac70be8d2595ef4f90a"
-  ],
-  "lead_article_id": "53b88a36247f4e800dfc4ac70be8d2595ef4f90a",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWRtcEJDejh1a0FjRnZBb2N4LUVTQ3Uxdm9FZk5PSU1ublhFVlRFUURzZmZ1aFFWTGtiVFdUdm43SHZjUnU4NXRwcXA2N2lpSEJ4eHZIVEx6MWVfRjN2SzloMmFfa3hwcUNRd2xhM0dMZnlIenMtRnh4d3NDQTlXMFgwMTlKY1B3MDdSdFRnMzhXNi16THfSAZsBQVVfeXFMTnJhYTI1V1h6bTVjYnN6OEdRMElUVnVWeUowME5XZUdVTkxCWnZUYkJvcktYSG91ZFREcVpTZUJIcEt1TTdrOVpFX3F1NUpFNmRjUEdFSkZyWmozWHlva0JqeXJLYzR4aVpCZlY3RlpPamNXMkYwUUd3ZUJGV0cyS2JGVE9fZUJkOEtQczFzZEIzRUV4QmtOeThmVjA",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "U.S. Air Force wants MEO satellite to test MUOS-like phone service",
-  "headline": "U.S. Air Force wants MEO satellite to test MUOS-like phone service",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000595,
-  "first_seen": "2026-12-14T10:02:45Z",
-  "last_updated": "2026-12-14T10:02:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "21bb2808fb251747466279a83adb62febe18b806",
-  "article_ids": [
-   "21bb2808fb251747466279a83adb62febe18b806"
-  ],
-  "lead_article_id": "21bb2808fb251747466279a83adb62febe18b806",
-  "url": "https://droix.net/blogs/epomaker-rt98-review",
-  "source_name": "DROIX",
-  "first_reported_by": "DROIX",
-  "original_headline": "EPOMAKER RT98 Review – Gasket-Tuned 98% Keyboard with a Movable Numpad and Magnetic Mini TV",
-  "headline": "EPOMAKER RT98 Review – Gasket-Tuned 98% Keyboard with a Movable Numpad and Magnetic Mini TV",
-  "rewritten": false,
-  "description": "The EPOMAKER RT98 is a 98% gasket-mounted tri-mode keyboard with a movable numpad and a magnetic Mini TV display. We tested its sound, build, numpad relocation and wireless performance.",
-  "outlets": [
-   "DROIX"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "reviews"
-  ],
-  "score": 0.000589,
-  "first_seen": "2026-12-14T09:19:30Z",
-  "last_updated": "2026-12-14T09:19:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "40c0c5c0169e27c147aab7b18bfbfb8774eebf0d",
-  "article_ids": [
-   "40c0c5c0169e27c147aab7b18bfbfb8774eebf0d"
-  ],
-  "lead_article_id": "40c0c5c0169e27c147aab7b18bfbfb8774eebf0d",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVU10T3dwUGdBQzdtUmdTUkIzalpJeVpYNU5lN01QclBKWG52VGMzcGxkdzFwcG0xanBKSG9hMlY0cEp1TEFGd25uUWFIRTdJY3cwLTVaNlJ3ZU82aVRDUEJscW1SQTNEeXlxTDJnUlhUOFRpOEdYazJGOVBXXzdpYnlHSXR0b1ZfdFJ2aFhtZHY0a2xCRUtxdTlHZVFCUFdWMmh3NXdLcng0aU9KemNBS2kzODVOUWhSRXJvNHVaMnE3MTZ0UjF4M01ILW5YYXlBSEQyX2NmZzB0bm85VWfSAd4BQVVfeXFMUFVNdE93cFBnQUM3bVJnU1JCM2paSXlaWDVOZTdNUHJQSlhudlRjM3BsZHcxcHBtMWpwSkhvYTJWNHBKdUxBRndublFhSEU3SWN3MC01WjZSd2VPNmlUQ1BCbHFtUkEzRHl5cUwyZ1JYVDhUaThHWGsyRjlQV183aWJ5R0l0dG9WX3RSdmhYbWR2NGtsQkVLcXU5R2VRQlBXVjJodzV3S3J4NGlPSnpjQUtpMzg1TlFoUkVybzR1WjJxNzE2dFIxeDNNSC1uWGF5QUhEMl9jZmcwdG5vOVVn",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "Resident Evil Requiem and Stardew Valley played with the Ayaneo Controller Flex telescopic gamepad",
-  "headline": "Resident Evil Requiem and Stardew Valley played with the Ayaneo Controller Flex telescopic gamepad",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.000501,
-  "first_seen": "2026-12-08T08:13:00Z",
-  "last_updated": "2026-12-14T08:41:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "691ee6efe3ebf83442e58725cbb49a5974fcbc36",
-  "article_ids": [
-   "691ee6efe3ebf83442e58725cbb49a5974fcbc36"
-  ],
-  "lead_article_id": "691ee6efe3ebf83442e58725cbb49a5974fcbc36",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW9zOW5TbnV3aW5jS0h5WlE5Y1pyb2tWLVhUMFNRMW9Wdm90WWx4SkpubGRNTUEtUDhtdWh4RXFYbEp6SklwRnhTeEJPcDZUY0J0ZUtPQV9sQVBIaGtwSUF4UjBDdnlfMDdNZGd1OWdTeGdtUTNEZ0wzRk9uS0d4cGFYR2I1U0ZKaFVQSGVHbUlHMk1PRlRGWGtoSFFVYm1BVXFQazFoZkc",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "Best Switch Emulator for PC: Eden Tops 4 Windows Picks",
-  "headline": "Best Switch Emulator for PC: Eden Tops 4 Windows Picks",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.000482,
-  "first_seen": "2026-12-11T22:40:06Z",
-  "last_updated": "2026-12-14T07:36:26Z",
   "pulse": [
    0,
    0,
