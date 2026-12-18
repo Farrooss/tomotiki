@@ -243,12 +243,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 8.971967,
+  "score": 7.028411,
   "first_seen": "2026-12-18T14:00:10Z",
   "last_updated": "2026-12-18T17:27:41Z",
   "peak_score": 8.971967,
   "best_rank": 1,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -261,7 +261,10 @@
    "a02d95410808f71dd6af8f8b8cba98d07d125300",
    "a744a3ae848a5c844be342d4145cf070aba83891",
    "1c222287a759bc11de440f4755589ed8e08f6f27",
-   "81712eebd4430177aaedaebd4e31d2fc64022fc2"
+   "81712eebd4430177aaedaebd4e31d2fc64022fc2",
+   "4898d178c2e4729863b7e41b9d4a4d714a20570b",
+   "256041358d70297652ced9801a1a53bb69b8c786",
+   "586e0821433e698f0cc0e0e878d786a157a83d40"
   ],
   "lead_article_id": "a744a3ae848a5c844be342d4145cf070aba83891",
   "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video",
@@ -276,22 +279,25 @@
    "Engadget",
    "TechCrunch",
    "9to5Mac",
+   "Android Authority",
+   "MacRumors",
    "Neowin",
    "OpenAI",
    "TechRadar",
    "The Decoder",
-   "The New Stack"
+   "The New Stack",
+   "Slashdot"
   ],
-  "outlet_count": 9,
+  "outlet_count": 12,
   "topics": [
    "ai"
   ],
-  "score": 7.772781,
+  "score": 8.74666,
   "first_seen": "2026-12-18T08:00:00Z",
-  "last_updated": "2026-12-18T17:43:37Z",
-  "peak_score": 7.772781,
-  "best_rank": 2,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_updated": "2026-12-18T23:07:29Z",
+  "peak_score": 8.74666,
+  "best_rank": 1,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
@@ -302,6 +308,7 @@
    "0d6596e9ff6ce57d92eebe01b79182e0782e705e",
    "2229bf4ae61bfef872d4d9b3d11db5526dca631f",
    "906763434871701d6ea4d4e7d973cf7a81d6df28",
+   "6fd9ced79577e2ea7a11d8af0aed4dec49a84085",
    "c82034aacc2357c61874ad727caa2cd8d490d37b",
    "1c8cc8d6dc2b26a7267b00aa5a7c89a49c5d9332"
   ],
@@ -316,6 +323,7 @@
   "outlets": [
    "Ars Technica",
    "CNBC",
+   "VentureBeat",
    "9to5Mac",
    "Android Authority",
    "Digital Trends",
@@ -323,17 +331,66 @@
    "The Decoder",
    "The New Stack"
   ],
-  "outlet_count": 8,
+  "outlet_count": 9,
   "topics": [
    "ai",
    "google"
   ],
-  "score": 7.430399,
+  "score": 6.765667,
   "first_seen": "2026-12-18T16:00:00Z",
   "last_updated": "2026-12-18T19:38:56Z",
   "peak_score": 7.430399,
   "best_rank": 3,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
+  "id": "5cb29a4922866e0f1e8757064742a71212c4f2d3",
+  "article_ids": [
+   "5cb29a4922866e0f1e8757064742a71212c4f2d3",
+   "4be6dc96faad476e6baad65ece0fcb5f24acd123",
+   "8444b6121ce43531282d0436779afa32264b80f0",
+   "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
+   "719e087891e268cf6ad3f0fa14e771e2ebbc56d3",
+   "5f6db9d9d9eea96df3bd1b66a5df358d4c23b0fa",
+   "b92221d49b5db082dbdeeca91a0fa1251ab23c49",
+   "c6b72aad3176f521952d1b8ddaf1056bee1f1bbd",
+   "4c50912fe4c4da3e44069d310b05d6df4274d06e",
+   "3b7112032653616ada408d4c2275c2d81a27b56c",
+   "55ad88ed34dbddcbb1bc0531b5d20e0e4f6fc4d2"
+  ],
+  "lead_article_id": "4c50912fe4c4da3e44069d310b05d6df4274d06e",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Fortune",
+  "original_headline": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+  "headline": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+  "rewritten": false,
+  "description": "The two firms are cautioning against fully automating future AI development",
+  "outlets": [
+   "Bloomberg",
+   "BBC News",
+   "Ars Technica",
+   "Axios",
+   "Fortune",
+   "TechCrunch",
+   "The Register",
+   "The Verge",
+   "Decrypt",
+   "GSMArena",
+   "New Scientist"
+  ],
+  "outlet_count": 11,
+  "topics": [
+   "ai",
+   "science",
+   "business"
+  ],
+  "score": 7.185643,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-18T21:21:02Z",
+  "peak_score": 7.185643,
+  "best_rank": 2,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "db106a69ac143598b255cc880e48f40483067768",
@@ -384,49 +441,6 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
-  "id": "5cb29a4922866e0f1e8757064742a71212c4f2d3",
-  "article_ids": [
-   "5cb29a4922866e0f1e8757064742a71212c4f2d3",
-   "4be6dc96faad476e6baad65ece0fcb5f24acd123",
-   "8444b6121ce43531282d0436779afa32264b80f0",
-   "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
-   "719e087891e268cf6ad3f0fa14e771e2ebbc56d3",
-   "5f6db9d9d9eea96df3bd1b66a5df358d4c23b0fa",
-   "b92221d49b5db082dbdeeca91a0fa1251ab23c49",
-   "c6b72aad3176f521952d1b8ddaf1056bee1f1bbd"
-  ],
-  "lead_article_id": "8444b6121ce43531282d0436779afa32264b80f0",
-  "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-  "source_name": "BBC News",
-  "first_reported_by": "Fortune",
-  "original_headline": "Anthropic unveils hundreds of potential biological AI discoveries",
-  "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
-  "rewritten": false,
-  "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-  "outlets": [
-   "BBC News",
-   "Ars Technica",
-   "Axios",
-   "Fortune",
-   "The Register",
-   "The Verge",
-   "Decrypt",
-   "New Scientist"
-  ],
-  "outlet_count": 8,
-  "topics": [
-   "ai",
-   "science",
-   "business"
-  ],
-  "score": 5.360749,
-  "first_seen": "2026-12-16T08:35:09Z",
-  "last_updated": "2026-12-18T17:14:36Z",
-  "peak_score": 5.360749,
-  "best_rank": 4,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
- },
- {
   "id": "d98c24c54f1e5f5f2a7e0c69f60cded396ab1c17",
   "article_ids": [
    "d98c24c54f1e5f5f2a7e0c69f60cded396ab1c17",
@@ -468,13 +482,51 @@
   "last_seen": "2026-12-18T19:42:26.256715Z"
  },
  {
+  "id": "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
+  "article_ids": [
+   "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
+   "1500ad5790040071ed64b061301571442f50fcaa",
+   "af5ae91dff989e2249b35a85a22788b629d4cb0f",
+   "98f811ad93776511e27d4c9a81ef5ba83f5ef8fb",
+   "ea35ae01875ed9e3f1d97de54be2b86fc569b189",
+   "6d8b0dddd4b130d42e9bdcf756d0c98a891122ac"
+  ],
+  "lead_article_id": "af5ae91dff989e2249b35a85a22788b629d4cb0f",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVUazlScmtNV1VyeU8yeWw5WVJBUVZYVGZ5am9zaUY4WFpLb3k2bkNXM09CaTI2MmRiQzQwdElJdHAyYXRRN1VPblZDR1RWWXROQUJTRTROVVh3MUlTX0F4WjM3dlp4dnFvNjhLc0d0cjVlU3l1UDd5WHNIX2p4YzdaU3JycnA4",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "Amazon",
+  "original_headline": "Amazon Picks Startup Zipline for Drone Delivery",
+  "headline": "Amazon Picks Startup Zipline for Drone Delivery",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Bloomberg",
+   "The Wall Street Journal",
+   "CNBC",
+   "GeekWire",
+   "Amazon",
+   "The Next Web"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "business"
+  ],
+  "score": 5.135425,
+  "first_seen": "2026-12-18T17:03:08Z",
+  "last_updated": "2026-12-18T19:38:20Z",
+  "peak_score": 5.135425,
+  "best_rank": 5,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
   "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
   "article_ids": [
    "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
    "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
    "df6b694fb507c887914c65bb464ea0174f122abe",
    "eab81d388db0cdd6a712edf476ccdab0dad7336f",
-   "f2c945da045bae7602dd6e0066581d803d536293"
+   "f2c945da045bae7602dd6e0066581d803d536293",
+   "2414218535d5e8c56fa3fa068797b60e2bc18e11"
   ],
   "lead_article_id": "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
   "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
@@ -487,22 +539,23 @@
   "outlets": [
    "Bloomberg",
    "Reuters",
+   "CNBC",
    "CyberScoop",
    "The Decoder",
    "The Next Web"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "microsoft",
    "security",
    "ai"
   ],
-  "score": 5.101661,
+  "score": 5.00135,
   "first_seen": "2026-12-18T17:00:00Z",
-  "last_updated": "2026-12-18T19:14:55Z",
+  "last_updated": "2026-12-18T19:58:58Z",
   "peak_score": 5.101661,
   "best_rank": 5,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "460b149b75d27da14f141123b6badb428e75deba",
@@ -544,12 +597,12 @@
    "open-source",
    "chips"
   ],
-  "score": 4.641489,
+  "score": 3.143882,
   "first_seen": "2026-12-17T18:29:37Z",
   "last_updated": "2026-12-18T16:12:09Z",
   "peak_score": 5.029912,
   "best_rank": 2,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "6294283ad5df7afd9bdfb7ba96ae719aee02ff12",
@@ -581,12 +634,52 @@
   "topics": [
    "gaming"
   ],
-  "score": 4.899114,
+  "score": 3.907564,
   "first_seen": "2026-12-18T14:10:14Z",
   "last_updated": "2026-12-18T18:14:42Z",
   "peak_score": 4.899114,
   "best_rank": 5,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
+  "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
+  "article_ids": [
+   "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
+   "03356b8d9fc40ac5f5222d7d1778a1dc74fab0f3",
+   "f32d97a58e6094f76543c3a03ba22df97fdcede0",
+   "cf6542d9687ea0add501649b46e692aeb8c13a6b",
+   "91c313ed97bc72cef38c48f99da536dd55daa82b",
+   "b3a433c80bb6c19e508732382ac6b869c54b363c",
+   "1849092a1e6a9ac01b5f467a7f8854e3bc3a102c"
+  ],
+  "lead_article_id": "f32d97a58e6094f76543c3a03ba22df97fdcede0",
+  "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+  "source_name": "The Verge",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+  "headline": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+  "rewritten": false,
+  "description": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A…",
+  "outlets": [
+   "The Verge",
+   "CNET",
+   "9to5Google",
+   "Android Authority",
+   "Android Central",
+   "Android Police",
+   "Digital Trends"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "google",
+   "ev"
+  ],
+  "score": 4.698118,
+  "first_seen": "2026-12-18T11:22:26Z",
+  "last_updated": "2026-12-18T21:17:49Z",
+  "peak_score": 4.698118,
+  "best_rank": 7,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "8eb0b20de3aa0744ab5b435c683308f3c909f81a",
@@ -744,7 +837,8 @@
    "3bcc4ce07ddbcaf029c61e8b13b2840690fb6351",
    "73562f1d93a25fb8095f586925234776d18ae591",
    "6fa9fc9d3f16ea1f7f38debfcb50646680d5193c",
-   "99b16df66c04475628a627c1ef02a40023165cae"
+   "99b16df66c04475628a627c1ef02a40023165cae",
+   "48388d8edfa67ed9997c7cf5d69d20de917d16e0"
   ],
   "lead_article_id": "73562f1d93a25fb8095f586925234776d18ae591",
   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
@@ -760,51 +854,20 @@
    "Neowin",
    "SecurityWeek",
    "TechRadar",
-   "The Hacker News"
+   "The Hacker News",
+   "Slashdot"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
-   "security"
+   "security",
+   "open-source"
   ],
-  "score": 4.245531,
+  "score": 4.18148,
   "first_seen": "2026-12-18T06:04:58Z",
-  "last_updated": "2026-12-18T18:10:00Z",
+  "last_updated": "2026-12-18T21:00:00Z",
   "peak_score": 4.380071,
   "best_rank": 3,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
- },
- {
-  "id": "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
-  "article_ids": [
-   "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
-   "1500ad5790040071ed64b061301571442f50fcaa",
-   "af5ae91dff989e2249b35a85a22788b629d4cb0f",
-   "98f811ad93776511e27d4c9a81ef5ba83f5ef8fb"
-  ],
-  "lead_article_id": "af5ae91dff989e2249b35a85a22788b629d4cb0f",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVUazlScmtNV1VyeU8yeWw5WVJBUVZYVGZ5am9zaUY4WFpLb3k2bkNXM09CaTI2MmRiQzQwdElJdHAyYXRRN1VPblZDR1RWWXROQUJTRTROVVh3MUlTX0F4WjM3dlp4dnFvNjhLc0d0cjVlU3l1UDd5WHNIX2p4YzdaU3JycnA4",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "Amazon",
-  "original_headline": "Amazon Picks Startup Zipline for Drone Delivery",
-  "headline": "Amazon Picks Startup Zipline for Drone Delivery",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Bloomberg",
-   "The Wall Street Journal",
-   "GeekWire",
-   "Amazon"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "business"
-  ],
-  "score": 4.31014,
-  "first_seen": "2026-12-18T17:03:08Z",
-  "last_updated": "2026-12-18T18:59:01Z",
-  "peak_score": 4.31014,
-  "best_rank": 8,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
@@ -843,12 +906,12 @@
    "cloud",
    "ai"
   ],
-  "score": 4.17858,
+  "score": 3.332862,
   "first_seen": "2026-12-17T16:19:14Z",
   "last_updated": "2026-12-18T19:11:25Z",
   "peak_score": 4.17858,
   "best_rank": 7,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "81019a0fc109dadf61685c7ce2840c64963cded1",
@@ -901,6 +964,45 @@
   "peak_score": 4.023653,
   "best_rank": 9,
   "last_seen": "2026-12-18T01:26:52.081549Z"
+ },
+ {
+  "id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
+  "article_ids": [
+   "8de7e602403e0ca22ed488d022d8085a78cbed95",
+   "96f1626b6b00c023d03f275b755d2d3fde764753",
+   "cb63705f5c9dfe1ac6b5146d8d0cd927ff0a4195",
+   "c08bffa8834e32560580e687efab34be46acfe8e",
+   "5bb9cee4e8659bc1dd191a2b24b1df27cabec1f9",
+   "e69d17c7cceeae51f9fca8235b066a964bb4f008",
+   "8fd269a1bc6521b66780330423b31a7a003774b6"
+  ],
+  "lead_article_id": "8fd269a1bc6521b66780330423b31a7a003774b6",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+  "source_name": "The Register",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Perplexity's new agent collaborates with a medley of models",
+  "headline": "Perplexity's new agent collaborates with a medley of models",
+  "rewritten": false,
+  "description": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+  "outlets": [
+   "The Register",
+   "VentureBeat",
+   "9to5Mac",
+   "SiliconANGLE",
+   "The Decoder",
+   "The New Stack",
+   "The Next Web"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "ai"
+  ],
+  "score": 4.01508,
+  "first_seen": "2026-12-17T05:25:14Z",
+  "last_updated": "2026-12-18T21:24:17Z",
+  "peak_score": 4.01508,
+  "best_rank": 9,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "cb6e0340c4a9503f3785c42f9ad8975bd5f6d62c",
@@ -977,58 +1079,62 @@
   "last_seen": "2026-12-18T01:26:52.081549Z"
  },
  {
-  "id": "cc7c27cc773948b7cb6b255e78e983c414ae4ffa",
+  "id": "a5529644b00426d578482462c25d13d9dec42562",
   "article_ids": [
-   "cc7c27cc773948b7cb6b255e78e983c414ae4ffa",
    "a5529644b00426d578482462c25d13d9dec42562",
    "bcd68e3977e5e7f752bae0a2fde9cb12f9e4681f",
    "b52d21821303f53f4108fd98cb05e5ddfafcf1f0",
    "c051bcd71dd8d59dc168bd8895af192dc7549e2f"
   ],
-  "lead_article_id": "cc7c27cc773948b7cb6b255e78e983c414ae4ffa",
-  "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-  "headline": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+  "lead_article_id": "b52d21821303f53f4108fd98cb05e5ddfafcf1f0",
+  "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch",
+  "source_name": "ZDNET",
+  "first_reported_by": "Mashable",
+  "original_headline": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+  "headline": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
   "rewritten": false,
-  "description": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+  "description": "Here’s how to access them, and why they could spell trouble for Siri AI.",
   "outlets": [
-   "Engadget",
    "ZDNET",
    "AppleInsider",
    "MacRumors",
    "Mashable"
   ],
-  "outlet_count": 5,
+  "outlet_count": 4,
   "topics": [
    "apple",
-   "ai"
+   "ai",
+   "mobile"
   ],
-  "score": 3.798688,
+  "score": 2.534477,
   "first_seen": "2026-12-16T22:00:32Z",
   "last_updated": "2026-12-18T18:19:39Z",
   "peak_score": 3.798688,
   "best_rank": 6,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "ca3163270378d6dcab44886d124ac21bfa5932d6",
   "article_ids": [
    "1d9ef980bd44510044f0cd778529be33c065d382",
+   "c63fbe394212395fc734e5ce1799ed3370801fe5",
    "d5e057dc17d9d99fd88468a3714d54fefb8e75db",
    "90185e009aca5ffdc11708a6f649ff92dde850ac",
    "ca3163270378d6dcab44886d124ac21bfa5932d6",
    "3ce16b02ab6566f49c8896939bd65a468ecaf49a",
+   "f95b81bca7fdcdb2a7cc9e0d01c7a4f349a1d72e",
+   "a7d5d33229f89d8cb24fb2a74dac9628e69e7c49",
+   "f5bb7c120a91d1c99cb90a2c91cb5abba4f4ce52",
+   "220676b59bc90765673999f5947965deec9c5bbc",
+   "e3d7346ce673ea206e1fe4620568144b143f5a3a",
    "36558cfecb5853572159ccfe78c3a47e18b4534e",
    "cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b",
-   "fc39118f9eed76e4c4b3b2f99090c97074a7a4d3",
    "60fcd7f64405f6ee3b99499a2e9b715ea5b29ed0",
-   "51b3811283a153a6a181dee93883e57f888a96a4",
    "6c608190365a91e41fe8285cc32c71d9562cd428",
    "c7c662320dbe6c6e6893b56084733eae93e8ba7f",
    "d86bd6751890b293d2ea12222f0c76fe33a96731",
-   "2661ac29c38c211c9822f2056f84e02e92996c6e"
+   "2661ac29c38c211c9822f2056f84e02e92996c6e",
+   "e62ceb4dfc9ddfa90bb5b4e6de2a5c3308083954"
   ],
   "lead_article_id": "1d9ef980bd44510044f0cd778529be33c065d382",
   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
@@ -1040,26 +1146,28 @@
   "description": "A senior House Democrat accused the heads of the Justice Department and FBI of turning a “blind eye” to the national security risks of Nvidia Corp.",
   "outlets": [
    "Bloomberg",
+   "Financial Times",
    "The New York Times",
-   "The Washington Post",
    "CNBC",
+   "Politico",
+   "TechCrunch",
    "The Verge",
+   "Tom's Hardware",
    "Daring Fireball",
    "Decrypt",
-   "TechSpot",
    "The Next Web"
   ],
-  "outlet_count": 9,
+  "outlet_count": 11,
   "topics": [
    "chips",
    "policy"
   ],
-  "score": 3.768744,
-  "first_seen": "2026-12-17T09:45:00Z",
-  "last_updated": "2026-12-18T18:26:39Z",
+  "score": 3.525168,
+  "first_seen": "2026-12-16T11:02:44Z",
+  "last_updated": "2026-12-18T20:02:02Z",
   "peak_score": 3.768744,
-  "best_rank": 12,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "best_rank": 11,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "1cd16cf051368c18dc2ac11b24fd9cd249f65881",
@@ -1097,42 +1205,6 @@
   "peak_score": 3.75366,
   "best_rank": 5,
   "last_seen": "2026-12-18T14:57:58.076995Z"
- },
- {
-  "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
-  "article_ids": [
-   "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
-   "03356b8d9fc40ac5f5222d7d1778a1dc74fab0f3",
-   "f32d97a58e6094f76543c3a03ba22df97fdcede0",
-   "cf6542d9687ea0add501649b46e692aeb8c13a6b",
-   "91c313ed97bc72cef38c48f99da536dd55daa82b"
-  ],
-  "lead_article_id": "f32d97a58e6094f76543c3a03ba22df97fdcede0",
-  "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-  "source_name": "The Verge",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-  "headline": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-  "rewritten": false,
-  "description": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A…",
-  "outlets": [
-   "The Verge",
-   "9to5Google",
-   "Android Authority",
-   "Android Police",
-   "Digital Trends"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "google",
-   "ev"
-  ],
-  "score": 3.701515,
-  "first_seen": "2026-12-18T11:22:26Z",
-  "last_updated": "2026-12-18T15:38:22Z",
-  "peak_score": 3.701515,
-  "best_rank": 13,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
  },
  {
   "id": "911552abefa9738be225d579da3ca4660b5979fb",
@@ -1415,12 +1487,12 @@
    "gaming",
    "business"
   ],
-  "score": 3.284117,
+  "score": 2.619432,
   "first_seen": "2026-12-17T21:49:12Z",
   "last_updated": "2026-12-18T17:55:10Z",
   "peak_score": 3.284117,
   "best_rank": 14,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "81dcdeb12f4e2cece0c97d2e4fb9561b19f4b7e4",
@@ -1465,7 +1537,8 @@
    "8f64ba1416ff1ce70b7afb0d188065c3d29e05df",
    "5fa540d5fd6339eea9ed78483f95aa8ed4d6a442",
    "29432c2cb4a6038868929b7de6aec03a1651209d",
-   "0fe753c7b8203e43b76b4c250bef89512abd75f6"
+   "0fe753c7b8203e43b76b4c250bef89512abd75f6",
+   "8137b0a719088cf4253f13642f278b5e995ab5a2"
   ],
   "lead_article_id": "20635b0e48df2842f81080ae9e6a60f7b1626787",
   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
@@ -1489,12 +1562,12 @@
    "business",
    "security"
   ],
-  "score": 3.040801,
+  "score": 2.537785,
   "first_seen": "2026-12-17T20:05:00Z",
-  "last_updated": "2026-12-18T13:18:36Z",
+  "last_updated": "2026-12-18T21:36:02Z",
   "peak_score": 3.261398,
   "best_rank": 9,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "3fd80df1bac6f9808222714341fd9e61c20e3c68",
@@ -1635,12 +1708,12 @@
    "policy",
    "chips"
   ],
-  "score": 3.126595,
+  "score": 2.493792,
   "first_seen": "2026-12-18T18:38:32Z",
   "last_updated": "2026-12-18T18:52:37Z",
   "peak_score": 3.126595,
   "best_rank": 15,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "ad3e4fa9d8d8d4ff73b3b1b702853f9272647455",
@@ -1736,12 +1809,48 @@
   "topics": [
    "business"
   ],
-  "score": 3.039704,
+  "score": 2.424487,
   "first_seen": "2026-12-18T03:32:43Z",
   "last_updated": "2026-12-18T18:00:00Z",
   "peak_score": 3.039704,
   "best_rank": 17,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
+  "id": "c72f0f068de53bd2547c0baee3afc4d60f2d5cf8",
+  "article_ids": [
+   "c72f0f068de53bd2547c0baee3afc4d60f2d5cf8",
+   "585196bb46163a3a98158bbb5a9a7055993ef37b",
+   "79d9edd57c5d7c29e58d65f51a20bd0976386f8e",
+   "63784dc6777c73654bda9226348030f5a919c932",
+   "769adf56fc76954a57928359cd73dfbac7d669f1"
+  ],
+  "lead_article_id": "c72f0f068de53bd2547c0baee3afc4d60f2d5cf8",
+  "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+  "headline": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+  "rewritten": false,
+  "description": "Apple's upcoming iPhone 18 could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev.",
+  "outlets": [
+   "9to5Mac",
+   "Daring Fireball",
+   "Digital Trends",
+   "GSMArena",
+   "MacRumors"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 3.025019,
+  "first_seen": "2026-12-18T00:09:50Z",
+  "last_updated": "2026-12-18T22:51:02Z",
+  "peak_score": 3.025019,
+  "best_rank": 14,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "72633335aa92b0427528513cdef9d0edb65e1517",
@@ -1767,12 +1876,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 2.996841,
+  "score": 2.390299,
   "first_seen": "2026-12-18T18:36:00Z",
   "last_updated": "2026-12-18T19:01:12Z",
   "peak_score": 2.996841,
   "best_rank": 18,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "9e5aebff30108814c12b8313a6bd29076d3b65c2",
@@ -1842,12 +1951,12 @@
   "topics": [
    "ai"
   ],
-  "score": 2.954657,
+  "score": 2.162306,
   "first_seen": "2026-12-17T21:04:26Z",
   "last_updated": "2026-12-18T16:52:20Z",
   "peak_score": 2.954657,
   "best_rank": 18,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  },
  {
   "id": "7829509fb294d566f17e9d13beddbc36f7d9b0b9",
@@ -1960,6 +2069,73 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
+  "id": "46b4e0862c4e38ba46f99bf0561b8e145c46f429",
+  "article_ids": [
+   "46b4e0862c4e38ba46f99bf0561b8e145c46f429",
+   "e91f0aebeeeac455e36c9b1c4e86e622be49b2d0",
+   "b3010038e9e54d7bc78239b119c3a34923448ca9",
+   "70a2b735fb4239669015aec0834304e9d643a504",
+   "51e0c5d462788abf0769d5b0930d9fa8ce357361"
+  ],
+  "lead_article_id": "51e0c5d462788abf0769d5b0930d9fa8ce357361",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "The Block",
+  "original_headline": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+  "headline": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+  "rewritten": false,
+  "description": "Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month.",
+  "outlets": [
+   "Bloomberg",
+   "CoinDesk",
+   "Decrypt",
+   "The Block"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "crypto",
+   "business"
+  ],
+  "score": 2.848703,
+  "first_seen": "2026-12-18T10:42:08Z",
+  "last_updated": "2026-12-18T21:42:09Z",
+  "peak_score": 2.848703,
+  "best_rank": 15,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
+  "id": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
+  "article_ids": [
+   "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
+   "7df8069ab82b9fd1e1002e00c7960ff4432585ce",
+   "9bd710e8024748010fc24d4c363d8b47e49e2693"
+  ],
+  "lead_article_id": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+  "headline": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+  "rewritten": false,
+  "description": "The EFF wants to know",
+  "outlets": [
+   "TechCrunch",
+   "The Register",
+   "Digital Trends"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 2.842578,
+  "first_seen": "2026-12-18T11:00:00Z",
+  "last_updated": "2026-12-18T23:30:55Z",
+  "peak_score": 2.842578,
+  "best_rank": 16,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
   "id": "669b895dbe508a14edcf61e5b74a0434c9b8fd41",
   "article_ids": [
    "669b895dbe508a14edcf61e5b74a0434c9b8fd41",
@@ -1999,6 +2175,39 @@
   "last_seen": "2026-12-18T14:57:58.076995Z"
  },
  {
+  "id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
+  "article_ids": [
+   "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
+   "12beffe3c1d2f4b628daae2beebc3f06a0c72704",
+   "98353b615ad9db0ebb1a232ab0378b8c468d29d1",
+   "e2aeae5d8176b99aa4d83b32c2b33ce81a7e7e7e"
+  ],
+  "lead_article_id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
+  "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "TP-Link changed its name to Arqorem in the US",
+  "headline": "TP-Link changed its name to Arqorem in the US",
+  "rewritten": false,
+  "description": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers.",
+  "outlets": [
+   "The Verge",
+   "CNET",
+   "Tom's Hardware",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "policy"
+  ],
+  "score": 2.817265,
+  "first_seen": "2026-12-18T11:55:56Z",
+  "last_updated": "2026-12-18T21:06:55Z",
+  "peak_score": 2.817265,
+  "best_rank": 17,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
+ },
+ {
   "id": "4e6646d828c40bf5857627feddbbf660b22ebcd1",
   "article_ids": [
    "4e6646d828c40bf5857627feddbbf660b22ebcd1",
@@ -2033,44 +2242,6 @@
   "peak_score": 2.781326,
   "best_rank": 23,
   "last_seen": "2026-12-18T01:26:52.081549Z"
- },
- {
-  "id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
-  "article_ids": [
-   "8e77b065e380b2ccb499a3c9cfb8008d2c50502a",
-   "d0b420bdc278abfb4c17e4675c8087a89397f6a1",
-   "8de7e602403e0ca22ed488d022d8085a78cbed95",
-   "96f1626b6b00c023d03f275b755d2d3fde764753",
-   "cb63705f5c9dfe1ac6b5146d8d0cd927ff0a4195",
-   "c08bffa8834e32560580e687efab34be46acfe8e",
-   "5bb9cee4e8659bc1dd191a2b24b1df27cabec1f9"
-  ],
-  "lead_article_id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
-  "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent",
-  "source_name": "9to5Mac",
-  "first_reported_by": "MarkTechPost",
-  "original_headline": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
-  "headline": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
-  "rewritten": false,
-  "description": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task. more…",
-  "outlets": [
-   "9to5Mac",
-   "SiliconANGLE",
-   "The Decoder",
-   "The New Stack",
-   "The Next Web",
-   "MarkTechPost"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "ai"
-  ],
-  "score": 2.774611,
-  "first_seen": "2026-12-17T05:25:14Z",
-  "last_updated": "2026-12-18T16:01:47Z",
-  "peak_score": 2.774611,
-  "best_rank": 23,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
  },
  {
   "id": "88ccc9ccff85e3153122b48d67622a79ef2a9ca8",
@@ -2299,181 +2470,34 @@
   "last_seen": "2026-12-18T08:04:37.865038Z"
  },
  {
-  "id": "984db652807e330e841c0f5ad4939c521d2bf095",
+  "id": "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
   "article_ids": [
-   "984db652807e330e841c0f5ad4939c521d2bf095",
-   "e450d69976e8e04ef32bbc374d69dc3b3999438e",
-   "536a931fc6bfc1e8022dbfb3b58147988dd4ae29",
-   "6d95b4b05690804a142e80bb9bf77f106ca23eb2",
-   "47f6a051df1b928cf458a71f1ebecfb49e447f0e",
-   "30cc59200bba8211de56fd20634cbf1a15fe15ed"
+   "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
+   "9149ceed9bc52507ef1b77e792ae3132a985707c",
+   "4fc0767f616b4620285a94305f36e95e1a95e5ff"
   ],
-  "lead_article_id": "984db652807e330e841c0f5ad4939c521d2bf095",
-  "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
-  "headline": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
+  "lead_article_id": "9149ceed9bc52507ef1b77e792ae3132a985707c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+  "source_name": "Bloomberg",
+  "first_reported_by": "CNET",
+  "original_headline": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
+  "headline": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
   "rewritten": false,
-  "description": "Samsung seems to have kept the inward fold for its next tri-folding phone, citing durability concerns.",
+  "description": "The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public…",
   "outlets": [
-   "Android Authority",
-   "Android Central",
-   "Digital Trends",
-   "GSMArena",
-   "Mashable"
+   "Bloomberg",
+   "CNET",
+   "FedScoop"
   ],
-  "outlet_count": 5,
+  "outlet_count": 3,
   "topics": [
-   "mobile"
+   "ai"
   ],
-  "score": 2.632093,
-  "first_seen": "2026-12-17T08:07:05Z",
-  "last_updated": "2026-12-17T21:00:45Z",
-  "peak_score": 2.632093,
-  "best_rank": 27,
-  "last_seen": "2026-12-18T01:26:52.081549Z"
- },
- {
-  "id": "46dc351979f9ab8c9c9d0dbf443972a4ea3a5704",
-  "article_ids": [
-   "46dc351979f9ab8c9c9d0dbf443972a4ea3a5704",
-   "9cf711ae355e621fbbd4fa0914c1478ea9077654",
-   "8f321d585e051b2776a55ad9f4cfb33a1d468102",
-   "0e33f29625c1186a86b836c5fd8f8ce846722588",
-   "b3545a53db9ec082cf1f86f2682b87516f4b624b"
-  ],
-  "lead_article_id": "9cf711ae355e621fbbd4fa0914c1478ea9077654",
-  "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action",
-  "source_name": "Engadget",
-  "first_reported_by": "Slashdot",
-  "original_headline": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
-  "headline": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
-  "rewritten": false,
-  "description": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
-  "outlets": [
-   "Engadget",
-   "The Register",
-   "Tom's Hardware",
-   "Neowin",
-   "Slashdot"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 2.607809,
-  "first_seen": "2026-12-16T20:00:00Z",
-  "last_updated": "2026-12-17T21:04:24Z",
-  "peak_score": 2.607809,
-  "best_rank": 28,
-  "last_seen": "2026-12-18T01:26:52.081549Z"
- },
- {
-  "id": "7852360d63cf3c339dda48b6d4fdd86d71408406",
-  "article_ids": [
-   "7852360d63cf3c339dda48b6d4fdd86d71408406",
-   "6569c2dfee91e3bcc7b156c773cdcb15139f2bf8",
-   "a82e564db209e945f641c3edc275f49c9e378bbb",
-   "c5a2a5484b754b2f5e810152c09eade729004f62",
-   "2a684c1ab0237f32e217b034eaec03345524c5b5",
-   "a2a3d5e8a21354d351a77c9608a5271af4a5ac7c",
-   "69c1b32395bfd5f0cd3686fb6e408c38d68ca124"
-  ],
-  "lead_article_id": "2a684c1ab0237f32e217b034eaec03345524c5b5",
-  "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "PHP fixes two critical RCE flaws in Apache mod_php",
-  "headline": "PHP fixes two critical RCE flaws in Apache mod_php",
-  "rewritten": false,
-  "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.",
-  "outlets": [
-   "BleepingComputer",
-   "Phoronix",
-   "SecurityWeek",
-   "TechRadar",
-   "TechSpot",
-   "The Hacker News"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "security",
-   "open-source"
-  ],
-  "score": 2.244755,
-  "first_seen": "2026-12-17T08:47:35Z",
-  "last_updated": "2026-12-18T14:00:00Z",
-  "peak_score": 2.569759,
-  "best_rank": 28,
-  "last_seen": "2026-12-18T14:57:58.076995Z"
- },
- {
-  "id": "6bede353710060146424db737533ea172b0fbf51",
-  "article_ids": [
-   "6bede353710060146424db737533ea172b0fbf51",
-   "481a252b2617a957d890db4e309b156604b8f3d4",
-   "21aa7796a8b703ad3fd00cb4125bdb9c5bfaf7e3",
-   "12b1897c7a48e38ecfbea9b07ae6f75bfdcb792a"
-  ],
-  "lead_article_id": "6bede353710060146424db737533ea172b0fbf51",
-  "url": "https://venturebeat.com/infrastructure/your-gpu-capacity-problem-may-be-a-cache-problem",
-  "source_name": "VentureBeat",
-  "first_reported_by": "VentureBeat",
-  "original_headline": "Your GPU capacity problem may be a cache problem",
-  "headline": "Your GPU capacity problem may be a cache problem",
-  "rewritten": false,
-  "description": "Presented by WEKA",
-  "outlets": [
-   "VentureBeat",
-   "Digital Trends",
-   "PC Gamer",
-   "XDA"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "chips"
-  ],
-  "score": 2.522035,
-  "first_seen": "2026-12-17T16:00:00Z",
-  "last_updated": "2026-12-18T18:30:21Z",
-  "peak_score": 2.522035,
-  "best_rank": 27,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
- },
- {
-  "id": "71010a84d69536de27059da12fabe59dbbff6b2b",
-  "article_ids": [
-   "71010a84d69536de27059da12fabe59dbbff6b2b",
-   "eec186710146e93529b135f1588e73156724a2ff",
-   "120eeed860244b3d866c24624144b24178525ad6",
-   "687d25f40f741d1a17c0ba13367a1ed2ab04ae01"
-  ],
-  "lead_article_id": "71010a84d69536de27059da12fabe59dbbff6b2b",
-  "url": "https://www.engadget.com/2347863/honor-magic9-pro-max-review",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar",
-  "headline": "Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar",
-  "rewritten": false,
-  "description": "Honor's latest flagship is a compelling device in its own right, it doesn't need to pretend to be an iPhone.",
-  "outlets": [
-   "Engadget",
-   "9to5Google",
-   "Android Central",
-   "GSMArena"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "mobile",
-   "apple",
-   "google"
-  ],
-  "score": 2.451161,
-  "first_seen": "2026-12-17T13:00:00Z",
-  "last_updated": "2026-12-18T15:42:17Z",
-  "peak_score": 2.451161,
-  "best_rank": 28,
-  "last_seen": "2026-12-18T19:42:26.256715Z"
+  "score": 2.637351,
+  "first_seen": "2026-12-18T17:33:37Z",
+  "last_updated": "2026-12-18T21:24:48Z",
+  "peak_score": 2.637351,
+  "best_rank": 18,
+  "last_seen": "2026-12-18T23:37:11.528375Z"
  }
 ]
