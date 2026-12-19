@@ -149,12 +149,12 @@
    "ai",
    "google"
   ],
-  "score": 4.209122,
+  "score": 3.318473,
   "first_seen": "2026-12-18T04:11:09Z",
   "last_updated": "2026-12-19T16:30:00Z",
   "peak_score": 6.019646,
   "best_rank": 1,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
@@ -164,7 +164,8 @@
    "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
    "cc1fb3f0f996ed7eb62478837a839f603bf69d65",
    "a0d4560699832900d770d3aa32f2285ba797c303",
-   "d4df4becaf58e20a1b82e3c8523c2c69d96515e0"
+   "d4df4becaf58e20a1b82e3c8523c2c69d96515e0",
+   "8f6216493f820db939c95696df13fd8b355bb85c"
   ],
   "lead_article_id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
   "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
@@ -179,20 +180,56 @@
    "GamesIndustry.biz",
    "Kotaku",
    "Neowin",
+   "PC Gamer",
    "Polygon",
    "Windows Central"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "microsoft",
    "gaming"
   ],
-  "score": 3.749668,
+  "score": 4.112026,
   "first_seen": "2026-12-19T04:52:21Z",
-  "last_updated": "2026-12-19T15:16:02Z",
+  "last_updated": "2026-12-19T22:50:57Z",
   "peak_score": 4.701936,
   "best_rank": 1,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
+ },
+ {
+  "id": "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
+  "article_ids": [
+   "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
+   "3ca9dd03dba43ae36171972f12dd90a234484b69",
+   "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
+   "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd",
+   "a0810aa18a74df2c7cdf1e705a3597a885c71d03"
+  ],
+  "lead_article_id": "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c",
+  "source_name": "Business Insider",
+  "first_reported_by": "XDA",
+  "original_headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+  "headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Business Insider",
+   "TechCrunch",
+   "The Information",
+   "The Decoder",
+   "XDA"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.771434,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-19T20:05:57Z",
+  "peak_score": 3.771434,
+  "best_rank": 2,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
@@ -203,7 +240,8 @@
    "eab81d388db0cdd6a712edf476ccdab0dad7336f",
    "f2c945da045bae7602dd6e0066581d803d536293",
    "2414218535d5e8c56fa3fa068797b60e2bc18e11",
-   "612dfaeb29347e206adbfeb8b1d072d1789bb77e"
+   "612dfaeb29347e206adbfeb8b1d072d1789bb77e",
+   "dd6c6bc082b1d4a38cbd81f5266a10fc6d587519"
   ],
   "lead_article_id": "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
   "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
@@ -220,55 +258,21 @@
    "CyberScoop",
    "Neowin",
    "The Decoder",
-   "The Next Web"
+   "The Next Web",
+   "Slashdot"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "microsoft",
    "security",
    "ai"
   ],
-  "score": 1.953533,
+  "score": 2.486606,
   "first_seen": "2026-12-18T17:00:00Z",
-  "last_updated": "2026-12-19T07:28:02Z",
+  "last_updated": "2026-12-19T20:00:00Z",
   "peak_score": 3.470864,
   "best_rank": 2,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
-  "article_ids": [
-   "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
-   "3ca9dd03dba43ae36171972f12dd90a234484b69",
-   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1",
-   "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
-   "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd"
-  ],
-  "lead_article_id": "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c",
-  "source_name": "Business Insider",
-  "first_reported_by": "XDA",
-  "original_headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
-  "headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Business Insider",
-   "The Information",
-   "The Decoder",
-   "XDA"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "science"
-  ],
-  "score": 3.36273,
-  "first_seen": "2026-12-16T08:35:09Z",
-  "last_updated": "2026-12-19T19:34:37Z",
-  "peak_score": 3.36273,
-  "best_rank": 3,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "e8685bab8acee141de454f4efe9b7edf0e09f07e",
@@ -373,7 +377,8 @@
    "cf6542d9687ea0add501649b46e692aeb8c13a6b",
    "91c313ed97bc72cef38c48f99da536dd55daa82b",
    "b3a433c80bb6c19e508732382ac6b869c54b363c",
-   "1849092a1e6a9ac01b5f467a7f8854e3bc3a102c"
+   "1849092a1e6a9ac01b5f467a7f8854e3bc3a102c",
+   "e7d3181a573495eee3711183aad6c1f0169adfb3"
   ],
   "lead_article_id": "f32d97a58e6094f76543c3a03ba22df97fdcede0",
   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
@@ -390,19 +395,20 @@
    "Android Authority",
    "Android Central",
    "Android Police",
-   "Digital Trends"
+   "Digital Trends",
+   "GSMArena"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "google",
    "ev"
   ],
-  "score": 1.057197,
+  "score": 2.185043,
   "first_seen": "2026-12-18T11:22:26Z",
-  "last_updated": "2026-12-18T21:17:49Z",
+  "last_updated": "2026-12-19T22:21:02Z",
   "peak_score": 2.841755,
   "best_rank": 5,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
@@ -486,40 +492,38 @@
   "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
-  "id": "e71016782955fd42e618143b8073945b4254a57c",
+  "id": "cbb2d6f6097c678be3d81810f012999130a1ea9f",
   "article_ids": [
-   "e71016782955fd42e618143b8073945b4254a57c",
-   "2fe628f83eba969fa66464b849053e1454add39a",
    "cbb2d6f6097c678be3d81810f012999130a1ea9f",
-   "5a8021aa894631a56c43f4df6a5969b612f47bee",
-   "e8604875345befdc956fe2e3c5847eb15737b74a"
+   "e8604875345befdc956fe2e3c5847eb15737b74a",
+   "51ca8739f8bad0b33f9d1829eaba9a2210f7413a",
+   "c4e3213a8c94e7e92b9eb5e9d071714652c420a9"
   ],
-  "lead_article_id": "2fe628f83eba969fa66464b849053e1454add39a",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "source_name": "The Verge",
-  "first_reported_by": "Daring Fireball",
-  "original_headline": "ChatGPT’s Skydive voice control is now on Windows",
-  "headline": "ChatGPT’s Skydive voice control is now on Windows",
+  "lead_article_id": "cbb2d6f6097c678be3d81810f012999130a1ea9f",
+  "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free",
+  "headline": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free",
   "rewritten": false,
-  "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+  "description": "So far, Skydive has been exclusive to Mac, but that finally changes. Moreover, ChatGPT Plus subscribers are getting a limited-time access to it, as well.",
   "outlets": [
-   "The Verge",
-   "Fast Company",
-   "Daring Fireball",
    "Digital Trends",
-   "Neowin"
+   "Neowin",
+   "The Decoder",
+   "XDA"
   ],
-  "outlet_count": 5,
+  "outlet_count": 4,
   "topics": [
    "ai",
    "microsoft"
   ],
-  "score": 1.667694,
-  "first_seen": "2026-12-17T20:37:29Z",
-  "last_updated": "2026-12-19T08:10:01Z",
+  "score": 2.197241,
+  "first_seen": "2026-12-17T12:02:01Z",
+  "last_updated": "2026-12-19T21:00:19Z",
   "peak_score": 2.732921,
   "best_rank": 6,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "ef99be9b514702cc76fe948541267f0d0d0ce257",
@@ -588,6 +592,43 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+  "article_ids": [
+   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+   "0c10f50768ccccc2056255b6c046c8deb35167ac",
+   "3d0a38651d9986f50a6d1f7525c25530b357b83e",
+   "aafdc45f96b0522fa38d8548e0a081e8a35d3b59"
+  ],
+  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "rewritten": false,
+  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
+  "outlets": [
+   "Associated Press",
+   "The Guardian",
+   "Mashable",
+   "TechRadar",
+   "The Decoder"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "google",
+   "science"
+  ],
+  "score": 2.664762,
+  "first_seen": "2026-12-18T19:37:05Z",
+  "last_updated": "2026-12-19T20:30:00Z",
+  "peak_score": 2.664762,
+  "best_rank": 4,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
+ },
+ {
   "id": "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
   "article_ids": [
    "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
@@ -619,12 +660,12 @@
   "topics": [
    "business"
   ],
-  "score": 2.438149,
+  "score": 2.027785,
   "first_seen": "2026-12-18T17:03:08Z",
   "last_updated": "2026-12-19T18:00:00Z",
   "peak_score": 2.564789,
   "best_rank": 5,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "c925244f592fe707d699220b906670eec5a43152",
@@ -833,41 +874,6 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
-  "article_ids": [
-   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
-   "0c10f50768ccccc2056255b6c046c8deb35167ac",
-   "3d0a38651d9986f50a6d1f7525c25530b357b83e"
-  ],
-  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-  "rewritten": false,
-  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
-  "outlets": [
-   "Associated Press",
-   "The Guardian",
-   "Mashable",
-   "The Decoder"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "google",
-   "science"
-  ],
-  "score": 2.161091,
-  "first_seen": "2026-12-18T19:37:05Z",
-  "last_updated": "2026-12-19T16:10:26Z",
-  "peak_score": 2.161091,
-  "best_rank": 6,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
- },
- {
   "id": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
   "article_ids": [
    "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
@@ -986,12 +992,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.509783,
+  "score": 1.060449,
   "first_seen": "2026-12-19T14:17:14Z",
   "last_updated": "2026-12-19T15:30:00Z",
   "peak_score": 1.893209,
   "best_rank": 7,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
@@ -1181,12 +1187,12 @@
    "security",
    "open-source"
   ],
-  "score": 1.736139,
+  "score": 1.44393,
   "first_seen": "2026-12-19T15:26:32Z",
   "last_updated": "2026-12-19T17:55:45Z",
   "peak_score": 1.736139,
   "best_rank": 8,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "55036d1e032c374383c6f5465eab8c8722def385",
@@ -1208,12 +1214,45 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.70449,
+  "score": 1.35608,
   "first_seen": "2026-12-19T15:00:00Z",
   "last_updated": "2026-12-19T16:34:43Z",
   "peak_score": 1.70449,
   "best_rank": 9,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
+ },
+ {
+  "id": "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
+  "article_ids": [
+   "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
+   "9149ceed9bc52507ef1b77e792ae3132a985707c",
+   "4fc0767f616b4620285a94305f36e95e1a95e5ff",
+   "db3842156396b615935ce90f60e7d6544cbf441d"
+  ],
+  "lead_article_id": "9149ceed9bc52507ef1b77e792ae3132a985707c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+  "source_name": "Bloomberg",
+  "first_reported_by": "CNET",
+  "original_headline": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
+  "headline": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
+  "rewritten": false,
+  "description": "The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public…",
+  "outlets": [
+   "Bloomberg",
+   "TechCrunch",
+   "CNET",
+   "FedScoop"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.695272,
+  "first_seen": "2026-12-18T17:33:37Z",
+  "last_updated": "2026-12-19T20:43:28Z",
+  "peak_score": 1.695272,
+  "best_rank": 9,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "72633335aa92b0427528513cdef9d0edb65e1517",
@@ -1272,12 +1311,12 @@
    "google",
    "mobile"
   ],
-  "score": 1.68525,
+  "score": 1.401606,
   "first_seen": "2026-12-19T12:00:38Z",
   "last_updated": "2026-12-19T18:00:10Z",
   "peak_score": 1.68525,
   "best_rank": 10,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
@@ -1336,12 +1375,12 @@
    "ai",
    "business"
   ],
-  "score": 1.664346,
+  "score": 1.250506,
   "first_seen": "2026-12-19T15:50:00Z",
   "last_updated": "2026-12-19T16:05:00Z",
   "peak_score": 1.664346,
   "best_rank": 11,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "6294283ad5df7afd9bdfb7ba96ae719aee02ff12",
@@ -1379,6 +1418,37 @@
   "peak_score": 1.661298,
   "best_rank": 22,
   "last_seen": "2026-12-19T04:58:22.384267Z"
+ },
+ {
+  "id": "87c2b3b8a9d25c7f0f78357cdcefc8beea781ca2",
+  "article_ids": [
+   "87c2b3b8a9d25c7f0f78357cdcefc8beea781ca2",
+   "3ec38474256a24de996ad5f579e6b018c3d6bf72"
+  ],
+  "lead_article_id": "87c2b3b8a9d25c7f0f78357cdcefc8beea781ca2",
+  "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Grok Build can now run Xcode on a virtual Mac",
+  "headline": "Grok Build can now run Xcode on a virtual Mac",
+  "rewritten": false,
+  "description": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself. more…",
+  "outlets": [
+   "9to5Mac",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "apple",
+   "mobile"
+  ],
+  "score": 1.629581,
+  "first_seen": "2026-12-19T17:00:55Z",
+  "last_updated": "2026-12-19T21:31:31Z",
+  "peak_score": 1.629581,
+  "best_rank": 10,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "18b1251b4efc13773e903f7f56ddd8305c1c4645",
@@ -1467,12 +1537,12 @@
    "chips",
    "gaming"
   ],
-  "score": 1.62256,
+  "score": 1.349468,
   "first_seen": "2026-12-19T12:47:00Z",
   "last_updated": "2026-12-19T18:58:11Z",
   "peak_score": 1.62256,
   "best_rank": 12,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "ca3163270378d6dcab44886d124ac21bfa5932d6",
@@ -1524,35 +1594,62 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
+  "id": "a27d85b4e610590f00bf5d8f04701eaefca11208",
   "article_ids": [
-   "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
-   "9149ceed9bc52507ef1b77e792ae3132a985707c",
-   "4fc0767f616b4620285a94305f36e95e1a95e5ff"
+   "a27d85b4e610590f00bf5d8f04701eaefca11208",
+   "c67b785a5ec1156b08ad4736f928fb4fd95a01eb"
   ],
-  "lead_article_id": "9149ceed9bc52507ef1b77e792ae3132a985707c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
-  "source_name": "Bloomberg",
-  "first_reported_by": "CNET",
-  "original_headline": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
-  "headline": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
+  "lead_article_id": "a27d85b4e610590f00bf5d8f04701eaefca11208",
+  "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+  "headline": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
   "rewritten": false,
-  "description": "The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public…",
+  "description": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
+  "outlets": [
+   "Tom's Hardware",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.609935,
+  "first_seen": "2026-12-19T16:20:00Z",
+  "last_updated": "2026-12-19T20:41:21Z",
+  "peak_score": 1.609935,
+  "best_rank": 11,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
+ },
+ {
+  "id": "6d9c713b3aad143dfe114e3af004b9b7e34afafc",
+  "article_ids": [
+   "6d9c713b3aad143dfe114e3af004b9b7e34afafc",
+   "e2d6470a199609da64d022e363aa2014bf84e84e"
+  ],
+  "lead_article_id": "e2d6470a199609da64d022e363aa2014bf84e84e",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Slashdot",
+  "original_headline": "US Chip Export Controls Face Mounting Scrutiny",
+  "headline": "US Chip Export Controls Face Mounting Scrutiny",
+  "rewritten": false,
+  "description": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls…",
   "outlets": [
    "Bloomberg",
-   "CNET",
-   "FedScoop"
+   "Slashdot"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
-   "ai"
+   "chips"
   ],
-  "score": 1.616851,
-  "first_seen": "2026-12-18T17:33:37Z",
-  "last_updated": "2026-12-18T21:24:48Z",
-  "peak_score": 1.616851,
-  "best_rank": 25,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "score": 1.595187,
+  "first_seen": "2026-12-16T11:02:44Z",
+  "last_updated": "2026-12-19T17:20:38Z",
+  "peak_score": 1.595187,
+  "best_rank": 12,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "8f64ba1416ff1ce70b7afb0d188065c3d29e05df",
@@ -1651,12 +1748,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.581008,
+  "score": 1.176508,
   "first_seen": "2026-12-19T14:00:00Z",
   "last_updated": "2026-12-19T16:00:00Z",
   "peak_score": 1.581008,
   "best_rank": 13,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "648c1d9e5060026c0fc08863309d1b280629a30f",
@@ -1716,12 +1813,12 @@
    "ai",
    "security"
   ],
-  "score": 1.565151,
+  "score": 1.301722,
   "first_seen": "2026-12-18T12:25:00Z",
   "last_updated": "2026-12-19T19:16:16Z",
   "peak_score": 1.565151,
   "best_rank": 14,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
+  "last_seen": "2026-12-19T22:57:49.921954Z"
  },
  {
   "id": "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
@@ -1852,6 +1949,41 @@
   "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
+  "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+  "article_ids": [
+   "7937d54a3be5daec3de13cfff543576a1791928e",
+   "4c50912fe4c4da3e44069d310b05d6df4274d06e",
+   "55ad88ed34dbddcbb1bc0531b5d20e0e4f6fc4d2",
+   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1",
+   "95512419d9850ed616af48fb38c259fa11d4bab6"
+  ],
+  "lead_article_id": "4c50912fe4c4da3e44069d310b05d6df4274d06e",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+  "source_name": "Bloomberg",
+  "first_reported_by": "OpenAI",
+  "original_headline": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+  "headline": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+  "rewritten": false,
+  "description": "The two firms are cautioning against fully automating future AI development",
+  "outlets": [
+   "Bloomberg",
+   "Axios",
+   "GSMArena",
+   "OpenAI",
+   "The Decoder"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.537044,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-19T15:05:31Z",
+  "peak_score": 1.537044,
+  "best_rank": 13,
+  "last_seen": "2026-12-19T22:57:49.921954Z"
+ },
+ {
   "id": "617211e10085aa6778b7bfc690b5f84f993cf280",
   "article_ids": [
    "2ab4c66535908af41980a3261fb79a349b5d6439",
@@ -1915,40 +2047,6 @@
   "peak_score": 1.452038,
   "best_rank": 16,
   "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "d38a54fd2180d31cf4d10d823468e4b4390bff6c",
-  "article_ids": [
-   "d38a54fd2180d31cf4d10d823468e4b4390bff6c",
-   "034b93c412f218afbebd44e136103c4052756db0",
-   "0630c26b4c48ad412444ba0b53a97316ca05ede8",
-   "6d9c713b3aad143dfe114e3af004b9b7e34afafc",
-   "e2d6470a199609da64d022e363aa2014bf84e84e"
-  ],
-  "lead_article_id": "034b93c412f218afbebd44e136103c4052756db0",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Wired",
-  "original_headline": "China’s AI Advances Put US Chip Controls to the Test",
-  "headline": "China’s AI Advances Put US Chip Controls to the Test",
-  "rewritten": false,
-  "description": "Decoding Discontinuity founder and CEO Raphaelle D’Ornano discusses the effectiveness of US chip export controls following Commerce Secretary Howard Lutnick’s congressional testimony.",
-  "outlets": [
-   "Bloomberg",
-   "Wired",
-   "Slashdot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "ai"
-  ],
-  "score": 1.334504,
-  "first_seen": "2026-12-16T11:02:44Z",
-  "last_updated": "2026-12-19T17:20:38Z",
-  "peak_score": 1.433883,
-  "best_rank": 17,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "bb4735b68a2d505423de135ec847104003432232",
@@ -2040,97 +2138,6 @@
   "last_updated": "2026-12-19T15:00:00Z",
   "peak_score": 1.303621,
   "best_rank": 20,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "5b77f789d1200fa9da07b6aa8162c2803e56a61c",
-  "article_ids": [
-   "5b77f789d1200fa9da07b6aa8162c2803e56a61c",
-   "f2e7b284d7e3b06cb49b4d44eac288858942b56c"
-  ],
-  "lead_article_id": "5b77f789d1200fa9da07b6aa8162c2803e56a61c",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc",
-  "source_name": "Reuters",
-  "first_reported_by": "Reuters",
-  "original_headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-  "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Reuters",
-   "The Decoder"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "science"
-  ],
-  "score": 1.298025,
-  "first_seen": "2026-12-18T21:13:51Z",
-  "last_updated": "2026-12-19T18:46:58Z",
-  "peak_score": 1.298025,
-  "best_rank": 22,
-  "last_seen": "2026-12-19T19:46:26.113098Z"
- },
- {
-  "id": "ce4284af74293f49c8f69937d3a28183b93bac34",
-  "article_ids": [
-   "ce4284af74293f49c8f69937d3a28183b93bac34",
-   "a325a7c33da245ba81201847069f17c97daa544c"
-  ],
-  "lead_article_id": "ce4284af74293f49c8f69937d3a28183b93bac34",
-  "url": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
-  "source_name": "PCWorld",
-  "first_reported_by": "PCWorld",
-  "original_headline": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
-  "headline": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
-  "rewritten": false,
-  "description": "A new security vulnerability in the Linux kernel is causing problems: a flaw known as ‘Dirty Wrap’ has come to light, which allows local users without special privileges to gain root privileges in a very short space of…",
-  "outlets": [
-   "PCWorld",
-   "The Hacker News"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "open-source",
-   "security",
-   "google"
-  ],
-  "score": 1.295985,
-  "first_seen": "2026-12-18T21:33:11Z",
-  "last_updated": "2026-12-19T07:23:54Z",
-  "peak_score": 1.295985,
-  "best_rank": 20,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "7937d54a3be5daec3de13cfff543576a1791928e",
-  "article_ids": [
-   "7937d54a3be5daec3de13cfff543576a1791928e",
-   "95512419d9850ed616af48fb38c259fa11d4bab6"
-  ],
-  "lead_article_id": "95512419d9850ed616af48fb38c259fa11d4bab6",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE",
-  "source_name": "Axios",
-  "first_reported_by": "OpenAI",
-  "original_headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-  "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Axios",
-   "OpenAI"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "google"
-  ],
-  "score": 1.294869,
-  "first_seen": "2026-12-18T11:30:00Z",
-  "last_updated": "2026-12-19T15:05:31Z",
-  "peak_score": 1.294869,
-  "best_rank": 21,
   "last_seen": "2026-12-19T15:51:22.639952Z"
  }
 ]
