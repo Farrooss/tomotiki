@@ -99,17 +99,16 @@
   "topics": [
    "ai"
   ],
-  "score": 3.826982,
+  "score": 3.051915,
   "first_seen": "2026-12-17T12:02:01Z",
   "last_updated": "2026-12-19T14:30:32Z",
   "peak_score": 6.674753,
   "best_rank": 2,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
-  "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
+  "id": "3aea1c76104f04b8ace3aa89921403f5fce02967",
   "article_ids": [
-   "fb9ba942e81c1ff6bd54a96a42358c271209a986",
    "3aea1c76104f04b8ace3aa89921403f5fce02967",
    "06d6426bd3ada8fee573f47cc89cca20e3daec67",
    "0d6596e9ff6ce57d92eebe01b79182e0782e705e",
@@ -120,12 +119,13 @@
    "1c8cc8d6dc2b26a7267b00aa5a7c89a49c5d9332",
    "76882b42d1985989ac71a34bb57534ba43a5045a",
    "6bd662c5034aaf5bfd72aadc1c749a41116c6130",
-   "57a6e6dff971a92cb084d21051cc25990d83f9c1"
+   "57a6e6dff971a92cb084d21051cc25990d83f9c1",
+   "aa8982046c7fbd3014c676dd43a52e00b67f4c0e"
   ],
   "lead_article_id": "06d6426bd3ada8fee573f47cc89cca20e3daec67",
   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
   "source_name": "Ars Technica",
-  "first_reported_by": "Google",
+  "first_reported_by": "9to5Mac",
   "original_headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
   "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
   "rewritten": false,
@@ -133,12 +133,12 @@
   "outlets": [
    "Ars Technica",
    "CNBC",
+   "Engadget",
    "VentureBeat",
    "9to5Mac",
    "Android Authority",
    "Digital Trends",
    "GSMArena",
-   "Google",
    "Neowin",
    "SiliconANGLE",
    "The Decoder",
@@ -149,12 +149,12 @@
    "ai",
    "google"
   ],
-  "score": 4.33648,
+  "score": 4.209122,
   "first_seen": "2026-12-18T04:11:09Z",
-  "last_updated": "2026-12-19T10:09:02Z",
+  "last_updated": "2026-12-19T16:30:00Z",
   "peak_score": 6.019646,
   "best_rank": 1,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
@@ -187,12 +187,12 @@
    "microsoft",
    "gaming"
   ],
-  "score": 4.701936,
+  "score": 3.749668,
   "first_seen": "2026-12-19T04:52:21Z",
   "last_updated": "2026-12-19T15:16:02Z",
   "peak_score": 4.701936,
   "best_rank": 1,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
@@ -234,6 +234,41 @@
   "peak_score": 3.470864,
   "best_rank": 2,
   "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
+  "article_ids": [
+   "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
+   "3ca9dd03dba43ae36171972f12dd90a234484b69",
+   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1",
+   "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
+   "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd"
+  ],
+  "lead_article_id": "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c",
+  "source_name": "Business Insider",
+  "first_reported_by": "XDA",
+  "original_headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+  "headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Business Insider",
+   "The Information",
+   "The Decoder",
+   "XDA"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "science"
+  ],
+  "score": 3.36273,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-19T19:34:37Z",
+  "peak_score": 3.36273,
+  "best_rank": 3,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "e8685bab8acee141de454f4efe9b7edf0e09f07e",
@@ -282,10 +317,6 @@
  {
   "id": "bf1e3fb2fed98674246110bdced9c385cadf3479",
   "article_ids": [
-   "4f346fcb2e1911dd604b9fa44c26977ed262a40d",
-   "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
-   "4117daad11b3882d0896faf753d77042589ef7f0",
-   "67225a644b9741b5caed4f07f1b8474ff97005c2",
    "2cdb6b1ad7fff4b4129a96c01a146a267fab5989",
    "e315e76ed9fd202dda654b204f77f2ecdc85581a",
    "bf1e3fb2fed98674246110bdced9c385cadf3479",
@@ -295,26 +326,29 @@
    "6fdc7eb5824e59ae5a0f11201650c8e71efa3819",
    "2da155bc41152e499b740fc29a19cdbf96af260d",
    "57df2bab96a95b6e7cd01d36a18334fda7894696",
-   "64e9ec9a13fa21d9d52375d58682b2a64f70331e"
+   "64e9ec9a13fa21d9d52375d58682b2a64f70331e",
+   "c925244f592fe707d699220b906670eec5a43152",
+   "2bccd793874989e351b880acb8e61987e6b9c705",
+   "1676da9219688a5e1e4b6fbc389f58d338fd9a7d"
   ],
-  "lead_article_id": "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
-  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-  "source_name": "TechCrunch",
-  "first_reported_by": "The New Stack",
-  "original_headline": "Meta’s Muse wants to be the voice of your app",
-  "headline": "Meta’s Muse wants to be the voice of your app",
+  "lead_article_id": "6fdc7eb5824e59ae5a0f11201650c8e71efa3819",
+  "url": "https://www.theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting",
+  "source_name": "The Information",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
+  "headline": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
   "rewritten": false,
-  "description": "The same model powering Muse's voice interactions is now available to developers.",
+  "description": "Meta Platforms is rolling out an optional feature for Muse that will share information on users’ interests and shopping preferences from the AI assistant to personalize content, recommendations and advertisements on the…",
   "outlets": [
    "Engadget",
-   "TechCrunch",
    "The Information",
-   "9to5Mac",
+   "Digital Trends",
    "MacRumors",
    "Meta",
    "SiliconANGLE",
    "TechRadar",
    "The Decoder",
+   "The Hacker News",
    "The New Stack",
    "The Next Web",
    "MarkTechPost"
@@ -323,12 +357,12 @@
   "topics": [
    "social"
   ],
-  "score": 1.186967,
+  "score": 1.864662,
   "first_seen": "2026-12-17T09:33:28Z",
-  "last_updated": "2026-12-19T02:24:49Z",
+  "last_updated": "2026-12-19T08:11:28Z",
   "peak_score": 2.910775,
   "best_rank": 4,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
@@ -561,7 +595,8 @@
    "af5ae91dff989e2249b35a85a22788b629d4cb0f",
    "98f811ad93776511e27d4c9a81ef5ba83f5ef8fb",
    "ea35ae01875ed9e3f1d97de54be2b86fc569b189",
-   "6d8b0dddd4b130d42e9bdcf756d0c98a891122ac"
+   "6d8b0dddd4b130d42e9bdcf756d0c98a891122ac",
+   "2754c929d025d2ee718a565048260545f687cfd6"
   ],
   "lead_article_id": "af5ae91dff989e2249b35a85a22788b629d4cb0f",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVUazlScmtNV1VyeU8yeWw5WVJBUVZYVGZ5am9zaUY4WFpLb3k2bkNXM09CaTI2MmRiQzQwdElJdHAyYXRRN1VPblZDR1RWWXROQUJTRTROVVh3MUlTX0F4WjM3dlp4dnFvNjhLc0d0cjVlU3l1UDd5WHNIX2p4YzdaU3JycnA4",
@@ -577,18 +612,19 @@
    "CNBC",
    "GeekWire",
    "Amazon",
-   "The Next Web"
+   "The Next Web",
+   "Slashdot"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "business"
   ],
-  "score": 2.564789,
+  "score": 2.438149,
   "first_seen": "2026-12-18T17:03:08Z",
-  "last_updated": "2026-12-18T19:38:20Z",
+  "last_updated": "2026-12-19T18:00:00Z",
   "peak_score": 2.564789,
-  "best_rank": 11,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "best_rank": 5,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "c925244f592fe707d699220b906670eec5a43152",
@@ -797,6 +833,41 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+  "article_ids": [
+   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+   "0c10f50768ccccc2056255b6c046c8deb35167ac",
+   "3d0a38651d9986f50a6d1f7525c25530b357b83e"
+  ],
+  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "rewritten": false,
+  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
+  "outlets": [
+   "Associated Press",
+   "The Guardian",
+   "Mashable",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "google",
+   "science"
+  ],
+  "score": 2.161091,
+  "first_seen": "2026-12-18T19:37:05Z",
+  "last_updated": "2026-12-19T16:10:26Z",
+  "peak_score": 2.161091,
+  "best_rank": 6,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
+ },
+ {
   "id": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
   "article_ids": [
    "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
@@ -886,12 +957,12 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.968155,
+  "score": 1.520974,
   "first_seen": "2026-12-18T19:21:07Z",
   "last_updated": "2026-12-19T13:30:00Z",
   "peak_score": 1.968155,
   "best_rank": 5,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "492fc99af6ad146a50092a5b93427bfa4bcb8754",
@@ -915,12 +986,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.893209,
+  "score": 1.509783,
   "first_seen": "2026-12-19T14:17:14Z",
   "last_updated": "2026-12-19T15:30:00Z",
   "peak_score": 1.893209,
   "best_rank": 7,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
@@ -946,12 +1017,12 @@
   "topics": [
    "cloud"
   ],
-  "score": 1.881257,
+  "score": 1.320387,
   "first_seen": "2026-12-18T22:55:08Z",
   "last_updated": "2026-12-19T12:40:00Z",
   "peak_score": 1.881257,
   "best_rank": 9,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "7efa4843279d67a95658f6cf2793430992147a5f",
@@ -976,12 +1047,12 @@
    "gaming",
    "ai"
   ],
-  "score": 1.813822,
+  "score": 1.446475,
   "first_seen": "2026-12-19T11:34:00Z",
   "last_updated": "2026-12-19T14:00:00Z",
   "peak_score": 1.813822,
   "best_rank": 10,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "46b4e0862c4e38ba46f99bf0561b8e145c46f429",
@@ -1086,6 +1157,65 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "7aa8f2228cb7987a793e1c5f6a5416117abc2cfc",
+  "article_ids": [
+   "7624aa623a6f6d9fc36c58508bcd2d5a3cc5d998",
+   "7aa8f2228cb7987a793e1c5f6a5416117abc2cfc",
+   "f72fb20a3e3b9ac52aa3d0f2b2ee94480d87ad76"
+  ],
+  "lead_article_id": "7624aa623a6f6d9fc36c58508bcd2d5a3cc5d998",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "rewritten": false,
+  "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+  "outlets": [
+   "BleepingComputer",
+   "9to5Mac"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security",
+   "open-source"
+  ],
+  "score": 1.736139,
+  "first_seen": "2026-12-19T15:26:32Z",
+  "last_updated": "2026-12-19T17:55:45Z",
+  "peak_score": 1.736139,
+  "best_rank": 8,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
+ },
+ {
+  "id": "55036d1e032c374383c6f5465eab8c8722def385",
+  "article_ids": [
+   "55036d1e032c374383c6f5465eab8c8722def385",
+   "a8181f25f294d1078a8896c387c4c7b92785f8ef"
+  ],
+  "lead_article_id": "55036d1e032c374383c6f5465eab8c8722def385",
+  "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "The Verge’s 2026 holiday gift guide for kids",
+  "headline": "The Verge’s 2026 holiday gift guide for kids",
+  "rewritten": false,
+  "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that…",
+  "outlets": [
+   "The Verge",
+   "Mashable"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.70449,
+  "first_seen": "2026-12-19T15:00:00Z",
+  "last_updated": "2026-12-19T16:34:43Z",
+  "peak_score": 1.70449,
+  "best_rank": 9,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
+ },
+ {
   "id": "72633335aa92b0427528513cdef9d0edb65e1517",
   "article_ids": [
    "72633335aa92b0427528513cdef9d0edb65e1517",
@@ -1119,37 +1249,35 @@
   "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
-  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+  "id": "df45eb822187c7c43788d29dc962712e12717e05",
   "article_ids": [
-   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
-   "0c10f50768ccccc2056255b6c046c8deb35167ac"
+   "df45eb822187c7c43788d29dc962712e12717e05",
+   "708fc21b5f3890e4e1c72fbf76aeed7640d7df96"
   ],
-  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+  "lead_article_id": "df45eb822187c7c43788d29dc962712e12717e05",
+  "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
   "source_name": "The Guardian",
   "first_reported_by": "The Guardian",
-  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "original_headline": "‘It’s me but not me’: can AI give good beauty advice?",
+  "headline": "‘It’s me but not me’: can AI give good beauty advice?",
   "rewritten": false,
-  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
+  "description": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini?",
   "outlets": [
-   "Associated Press",
    "The Guardian",
-   "The Decoder"
+   "Android Police"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
    "ai",
    "google",
-   "science"
+   "mobile"
   ],
-  "score": 1.691288,
-  "first_seen": "2026-12-18T19:37:05Z",
-  "last_updated": "2026-12-19T11:09:35Z",
-  "peak_score": 1.691288,
-  "best_rank": 12,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "score": 1.68525,
+  "first_seen": "2026-12-19T12:00:38Z",
+  "last_updated": "2026-12-19T18:00:10Z",
+  "peak_score": 1.68525,
+  "best_rank": 10,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
@@ -1185,39 +1313,35 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
+  "id": "572ac9e291bf7222646be8597b527bcdcf2e3f5b",
   "article_ids": [
-   "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
-   "4c50912fe4c4da3e44069d310b05d6df4274d06e",
-   "3b7112032653616ada408d4c2275c2d81a27b56c",
-   "55ad88ed34dbddcbb1bc0531b5d20e0e4f6fc4d2",
-   "3ca9dd03dba43ae36171972f12dd90a234484b69",
-   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1"
+   "572ac9e291bf7222646be8597b527bcdcf2e3f5b",
+   "5de0adad5891a445430299f2df514f2b1da1c955"
   ],
-  "lead_article_id": "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
-  "headline": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+  "lead_article_id": "572ac9e291bf7222646be8597b527bcdcf2e3f5b",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+  "headline": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
   "rewritten": false,
-  "description": "Baillie Gifford & Co., an early Anthropic PBC investor, has increased its stake in the artificial intelligence lab since its listing, betting that corporate adoption of AI is still in its infancy and that capital…",
+  "description": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
   "outlets": [
-   "Bloomberg",
-   "TechCrunch",
-   "GSMArena",
-   "The Decoder"
+   "Tom's Hardware",
+   "DigiTimes"
   ],
-  "outlet_count": 4,
+  "outlet_count": 2,
   "topics": [
-   "ai"
+   "chips",
+   "ai",
+   "business"
   ],
-  "score": 1.666062,
-  "first_seen": "2026-12-16T08:35:09Z",
-  "last_updated": "2026-12-19T12:31:48Z",
-  "peak_score": 1.666062,
-  "best_rank": 14,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "score": 1.664346,
+  "first_seen": "2026-12-19T15:50:00Z",
+  "last_updated": "2026-12-19T16:05:00Z",
+  "peak_score": 1.664346,
+  "best_rank": 11,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "6294283ad5df7afd9bdfb7ba96ae719aee02ff12",
@@ -1319,6 +1443,36 @@
   "peak_score": 1.624233,
   "best_rank": 23,
   "last_seen": "2026-12-19T04:58:22.384267Z"
+ },
+ {
+  "id": "eb1c9e42cf1e79880677d31f7a3a1898c8e7d092",
+  "article_ids": [
+   "eb1c9e42cf1e79880677d31f7a3a1898c8e7d092",
+   "21e05d0cdd70f7d62e79f43865271f5efddd86bd"
+  ],
+  "lead_article_id": "eb1c9e42cf1e79880677d31f7a3a1898c8e7d092",
+  "url": "https://www.techspot.com/news/115035-sony-patent-describes-ps6-take-dlss-ray-reconstruction.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "TechSpot",
+  "original_headline": "Sony patent describes the PS6's take on DLSS Ray Reconstruction",
+  "headline": "Sony patent describes the PS6's take on DLSS Ray Reconstruction",
+  "rewritten": false,
+  "description": "A recently filed US patent from Sony describes rendering technology in which a cloud-based AI trains another AI to denoise video game graphics at runtime.",
+  "outlets": [
+   "Mashable",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "gaming"
+  ],
+  "score": 1.62256,
+  "first_seen": "2026-12-19T12:47:00Z",
+  "last_updated": "2026-12-19T18:58:11Z",
+  "peak_score": 1.62256,
+  "best_rank": 12,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "ca3163270378d6dcab44886d124ac21bfa5932d6",
@@ -1476,6 +1630,35 @@
   "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
+  "id": "598e06b53d826de1e13acbb1ba2c023400dc1146",
+  "article_ids": [
+   "598e06b53d826de1e13acbb1ba2c023400dc1146",
+   "f99d1288161299d5c70cd484006d033e32ffdb22"
+  ],
+  "lead_article_id": "f99d1288161299d5c70cd484006d033e32ffdb22",
+  "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Windows Central",
+  "original_headline": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
+  "headline": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
+  "rewritten": false,
+  "description": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOLED FHD panel with 540 Hz.",
+  "outlets": [
+   "Tom's Hardware",
+   "Windows Central"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.581008,
+  "first_seen": "2026-12-19T14:00:00Z",
+  "last_updated": "2026-12-19T16:00:00Z",
+  "peak_score": 1.581008,
+  "best_rank": 13,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
+ },
+ {
   "id": "648c1d9e5060026c0fc08863309d1b280629a30f",
   "article_ids": [
    "648c1d9e5060026c0fc08863309d1b280629a30f",
@@ -1507,6 +1690,38 @@
   "peak_score": 1.579214,
   "best_rank": 13,
   "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "847c39142ce6fbc5cf4a379b5a34788dde45e616",
+  "article_ids": [
+   "847c39142ce6fbc5cf4a379b5a34788dde45e616",
+   "5a93a4e957c82a004bb90612914242a540234908",
+   "0002a16efef203e08868d63a06ea5ea8098b4141"
+  ],
+  "lead_article_id": "5a93a4e957c82a004bb90612914242a540234908",
+  "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Cybersecurity leaders are not alright",
+  "headline": "Cybersecurity leaders are not alright",
+  "rewritten": false,
+  "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+  "outlets": [
+   "TechCrunch",
+   "Digital Trends",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.565151,
+  "first_seen": "2026-12-18T12:25:00Z",
+  "last_updated": "2026-12-19T19:16:16Z",
+  "peak_score": 1.565151,
+  "best_rank": 14,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
@@ -1637,6 +1852,41 @@
   "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
+  "id": "617211e10085aa6778b7bfc690b5f84f993cf280",
+  "article_ids": [
+   "2ab4c66535908af41980a3261fb79a349b5d6439",
+   "f39a6f50abdab72ba28ebe3bebc87ed4697d05ac",
+   "0c77bc41e960fc57f8e79d8d0b039ea41853c1af",
+   "617211e10085aa6778b7bfc690b5f84f993cf280"
+  ],
+  "lead_article_id": "0c77bc41e960fc57f8e79d8d0b039ea41853c1af",
+  "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+  "source_name": "Financial Times",
+  "first_reported_by": "Business Insider",
+  "original_headline": "How AI is warping the job market for software developers",
+  "headline": "How AI is warping the job market for software developers",
+  "rewritten": false,
+  "description": "Coders capable of using AI agents can command much higher salaries, according to recruitment data",
+  "outlets": [
+   "Financial Times",
+   "Axios",
+   "Business Insider",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "business",
+   "science"
+  ],
+  "score": 1.462532,
+  "first_seen": "2026-12-18T10:25:00Z",
+  "last_updated": "2026-12-19T12:48:12Z",
+  "peak_score": 1.462532,
+  "best_rank": 17,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
+ },
+ {
   "id": "a7be2f8478fcb986254172961aaa98088048e2b3",
   "article_ids": [
    "a7be2f8478fcb986254172961aaa98088048e2b3",
@@ -1667,33 +1917,38 @@
   "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
-  "id": "0264521a404966317f78c0009901e30b45aa791d",
+  "id": "d38a54fd2180d31cf4d10d823468e4b4390bff6c",
   "article_ids": [
-   "0264521a404966317f78c0009901e30b45aa791d",
-   "0630c26b4c48ad412444ba0b53a97316ca05ede8"
+   "d38a54fd2180d31cf4d10d823468e4b4390bff6c",
+   "034b93c412f218afbebd44e136103c4052756db0",
+   "0630c26b4c48ad412444ba0b53a97316ca05ede8",
+   "6d9c713b3aad143dfe114e3af004b9b7e34afafc",
+   "e2d6470a199609da64d022e363aa2014bf84e84e"
   ],
-  "lead_article_id": "0630c26b4c48ad412444ba0b53a97316ca05ede8",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+  "lead_article_id": "034b93c412f218afbebd44e136103c4052756db0",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
   "source_name": "Bloomberg",
-  "first_reported_by": "Associated Press",
-  "original_headline": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
-  "headline": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+  "first_reported_by": "Wired",
+  "original_headline": "China’s AI Advances Put US Chip Controls to the Test",
+  "headline": "China’s AI Advances Put US Chip Controls to the Test",
   "rewritten": false,
-  "description": "Taiwan’s Ministry of Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+  "description": "Decoding Discontinuity founder and CEO Raphaelle D’Ornano discusses the effectiveness of US chip export controls following Commerce Secretary Howard Lutnick’s congressional testimony.",
   "outlets": [
    "Bloomberg",
-   "Associated Press"
+   "Wired",
+   "Slashdot"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
-   "chips"
+   "chips",
+   "ai"
   ],
-  "score": 1.433883,
-  "first_seen": "2026-12-18T08:37:00Z",
-  "last_updated": "2026-12-19T08:44:06Z",
+  "score": 1.334504,
+  "first_seen": "2026-12-16T11:02:44Z",
+  "last_updated": "2026-12-19T17:20:38Z",
   "peak_score": 1.433883,
   "best_rank": 17,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "bb4735b68a2d505423de135ec847104003432232",
@@ -1718,12 +1973,45 @@
    "apple",
    "mobile"
   ],
-  "score": 1.402948,
+  "score": 1.118813,
   "first_seen": "2026-12-19T04:00:00Z",
   "last_updated": "2026-12-19T14:00:20Z",
   "peak_score": 1.402948,
   "best_rank": 18,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
+  "last_seen": "2026-12-19T19:46:26.113098Z"
+ },
+ {
+  "id": "d31d51b5c60cc32a4a1037aba8531758b9d7a3ff",
+  "article_ids": [
+   "d31d51b5c60cc32a4a1037aba8531758b9d7a3ff",
+   "b9857856f712828e03e503a9541acf6447bfe2e7",
+   "4366cff2bb141180352938d5d4a545e136bfcd3d"
+  ],
+  "lead_article_id": "b9857856f712828e03e503a9541acf6447bfe2e7",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+  "source_name": "The Register",
+  "first_reported_by": "The New Stack",
+  "original_headline": "Open-weight models as good as frontier LLMs for diagnosing outages",
+  "headline": "Open-weight models as good as frontier LLMs for diagnosing outages",
+  "rewritten": false,
+  "description": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
+  "outlets": [
+   "The Register",
+   "The New Stack",
+   "XDA"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "open-source",
+   "cloud"
+  ],
+  "score": 1.385366,
+  "first_seen": "2026-12-18T16:11:27Z",
+  "last_updated": "2026-12-19T17:30:20Z",
+  "peak_score": 1.385366,
+  "best_rank": 19,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "817097cd7f4a855894d8c2659b1575a465d0a019",
@@ -1753,6 +2041,36 @@
   "peak_score": 1.303621,
   "best_rank": 20,
   "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "5b77f789d1200fa9da07b6aa8162c2803e56a61c",
+  "article_ids": [
+   "5b77f789d1200fa9da07b6aa8162c2803e56a61c",
+   "f2e7b284d7e3b06cb49b4d44eac288858942b56c"
+  ],
+  "lead_article_id": "5b77f789d1200fa9da07b6aa8162c2803e56a61c",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc",
+  "source_name": "Reuters",
+  "first_reported_by": "Reuters",
+  "original_headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+  "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "The Decoder"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "science"
+  ],
+  "score": 1.298025,
+  "first_seen": "2026-12-18T21:13:51Z",
+  "last_updated": "2026-12-19T18:46:58Z",
+  "peak_score": 1.298025,
+  "best_rank": 22,
+  "last_seen": "2026-12-19T19:46:26.113098Z"
  },
  {
   "id": "ce4284af74293f49c8f69937d3a28183b93bac34",
@@ -1814,295 +2132,5 @@
   "peak_score": 1.294869,
   "best_rank": 21,
   "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "52cf820035703f30a3ff4df9d80b2f001d88ba20",
-  "article_ids": [
-   "52cf820035703f30a3ff4df9d80b2f001d88ba20",
-   "8efe751fb010f18ca162c999187ce709ae6c0a85"
-  ],
-  "lead_article_id": "52cf820035703f30a3ff4df9d80b2f001d88ba20",
-  "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11",
-  "source_name": "ServeTheHome",
-  "first_reported_by": "ServeTheHome",
-  "original_headline": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
-  "headline": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
-  "rewritten": false,
-  "description": "Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference",
-  "outlets": [
-   "ServeTheHome",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.288663,
-  "first_seen": "2026-12-18T21:00:51Z",
-  "last_updated": "2026-12-19T15:00:00Z",
-  "peak_score": 1.288663,
-  "best_rank": 22,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "eae38cdd8b302e2a33a96de1f964040970c7bfa5",
-  "article_ids": [
-   "eae38cdd8b302e2a33a96de1f964040970c7bfa5",
-   "edf95eb9bade8792ca68b6faf3909801db275255"
-  ],
-  "lead_article_id": "eae38cdd8b302e2a33a96de1f964040970c7bfa5",
-  "url": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "For the first time in 7 years, research teams unlock new superconductivity record",
-  "headline": "For the first time in 7 years, research teams unlock new superconductivity record",
-  "rewritten": false,
-  "description": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "science"
-  ],
-  "score": 1.283378,
-  "first_seen": "2026-12-18T17:45:00Z",
-  "last_updated": "2026-12-19T15:34:00Z",
-  "peak_score": 1.283378,
-  "best_rank": 23,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "363c0de18235d1513f70c00e76cfc41bbc1e84a6",
-  "article_ids": [
-   "363c0de18235d1513f70c00e76cfc41bbc1e84a6",
-   "e6af6f31f6db170c7373cb8469c4921cbed5678c"
-  ],
-  "lead_article_id": "363c0de18235d1513f70c00e76cfc41bbc1e84a6",
-  "url": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple News+ puzzles are now available in more countries",
-  "headline": "Apple News+ puzzles are now available in more countries",
-  "rewritten": false,
-  "description": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and…",
-  "outlets": [
-   "9to5Mac",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.269859,
-  "first_seen": "2026-12-18T22:42:00Z",
-  "last_updated": "2026-12-19T14:00:12Z",
-  "peak_score": 1.269859,
-  "best_rank": 24,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "eff277f97532a4035c4275aca823614f74a558fb",
-  "article_ids": [
-   "eff277f97532a4035c4275aca823614f74a558fb",
-   "b4b75a0299931a777207803eed3a211b3b416e16"
-  ],
-  "lead_article_id": "b4b75a0299931a777207803eed3a211b3b416e16",
-  "url": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space",
-  "source_name": "Engadget",
-  "first_reported_by": "AppleInsider",
-  "original_headline": "Why does iOS 27 take up so much storage? (And how to clear space)",
-  "headline": "Why does iOS 27 take up so much storage? (And how to clear space)",
-  "rewritten": false,
-  "description": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.",
-  "outlets": [
-   "Engadget",
-   "AppleInsider"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 1.259202,
-  "first_seen": "2026-12-18T12:54:58Z",
-  "last_updated": "2026-12-19T14:15:00Z",
-  "peak_score": 1.259202,
-  "best_rank": 26,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "12e94c01b0874a64c123610f55b6c63d2f708c5d",
-  "article_ids": [
-   "12e94c01b0874a64c123610f55b6c63d2f708c5d",
-   "03c6573bfc50819454d9adfc0e65cf2575b0b5c4"
-  ],
-  "lead_article_id": "12e94c01b0874a64c123610f55b6c63d2f708c5d",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
-  "source_name": "Associated Press",
-  "first_reported_by": "Associated Press",
-  "original_headline": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-  "headline": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Associated Press",
-   "Fast Company"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.254562,
-  "first_seen": "2026-12-18T05:01:00Z",
-  "last_updated": "2026-12-19T10:00:00Z",
-  "peak_score": 1.254562,
-  "best_rank": 21,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
-  "article_ids": [
-   "c26507d2b348439307cd174d2b7934af4fb77ee8",
-   "5aa1c7e21bac57c4a762ae18a17c87371c53a310",
-   "5cefddb17d84a0c2a37d419cd4450367556ebed9"
-  ],
-  "lead_article_id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
-  "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-  "headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-  "rewritten": false,
-  "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-  "outlets": [
-   "Ars Technica",
-   "Space.com"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "space"
-  ],
-  "score": 1.237535,
-  "first_seen": "2026-12-18T21:06:44Z",
-  "last_updated": "2026-12-19T15:41:30Z",
-  "peak_score": 1.237535,
-  "best_rank": 27,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "8c4ab125cb0e46dbc0b2eb98fa05bc2d752ca8bf",
-  "article_ids": [
-   "8c4ab125cb0e46dbc0b2eb98fa05bc2d752ca8bf"
-  ],
-  "lead_article_id": "8c4ab125cb0e46dbc0b2eb98fa05bc2d752ca8bf",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "We’re Finally Seeing a Desire for National AI Regulation",
-  "headline": "We’re Finally Seeing a Desire for National AI Regulation",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "policy"
-  ],
-  "score": 1.237412,
-  "first_seen": "2026-12-19T15:00:00Z",
-  "last_updated": "2026-12-19T15:00:00Z",
-  "peak_score": 1.237412,
-  "best_rank": 28,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
-  "article_ids": [
-   "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
-   "d23bd95d299f47a8c3a2f642e220cd34996e14d6"
-  ],
-  "lead_article_id": "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
-  "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2",
-  "source_name": "The New Stack",
-  "first_reported_by": "The New Stack",
-  "original_headline": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
-  "headline": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
-  "rewritten": false,
-  "description": "Last month, I tested OpenAI’s GPT-6.2 Astra against Anthropic’s Claude Fable 5.2. Fable 5.2 won by two points, but those",
-  "outlets": [
-   "The Decoder",
-   "The New Stack"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.232019,
-  "first_seen": "2026-12-18T15:37:15Z",
-  "last_updated": "2026-12-19T08:50:32Z",
-  "peak_score": 1.232019,
-  "best_rank": 22,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
-  "article_ids": [
-   "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
-   "21c17732bdd0e7cbf4eb1b3637ce18112d9d5de4"
-  ],
-  "lead_article_id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
-  "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
-  "headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
-  "rewritten": false,
-  "description": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.207667,
-  "first_seen": "2026-12-18T15:00:00Z",
-  "last_updated": "2026-12-19T15:00:00Z",
-  "peak_score": 1.207667,
-  "best_rank": 29,
-  "last_seen": "2026-12-19T15:51:22.639952Z"
- },
- {
-  "id": "6e2189de4b3e3205e234df9df6250795cae5924f",
-  "article_ids": [
-   "6e2189de4b3e3205e234df9df6250795cae5924f"
-  ],
-  "lead_article_id": "6e2189de4b3e3205e234df9df6250795cae5924f",
-  "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "Never-before-seen cyberweapon used in US water system attacks",
-  "headline": "Never-before-seen cyberweapon used in US water system attacks",
-  "rewritten": false,
-  "description": "Turntag is the tenth known strain of ICS malware",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 1.148159,
-  "first_seen": "2026-12-19T10:39:00Z",
-  "last_updated": "2026-12-19T10:39:00Z",
-  "peak_score": 1.148159,
-  "best_rank": 23,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
  }
 ]
