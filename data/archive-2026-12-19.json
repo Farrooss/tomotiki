@@ -10,7 +10,6 @@
    "54401ec3b0ea99e4e46c6f42464e7761ab7cbc7e",
    "ebedc49869261d1a3d9b040bf174645a860afdc7",
    "26fe8d97f8b93af338fec4ba0cda6c42930dbe5c",
-   "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
    "8444b6121ce43531282d0436779afa32264b80f0",
    "a05c8eb97dec0053471729ca9ff261061760a3e9",
    "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
@@ -18,54 +17,53 @@
    "5f6db9d9d9eea96df3bd1b66a5df358d4c23b0fa",
    "b92221d49b5db082dbdeeca91a0fa1251ab23c49",
    "c6b72aad3176f521952d1b8ddaf1056bee1f1bbd",
-   "4c50912fe4c4da3e44069d310b05d6df4274d06e",
-   "3b7112032653616ada408d4c2275c2d81a27b56c",
-   "55ad88ed34dbddcbb1bc0531b5d20e0e4f6fc4d2",
    "dd29116e9cf3b93bc1b9fbd4378bce34494493e4"
   ],
-  "lead_article_id": "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia",
-  "source_name": "Bloomberg",
+  "lead_article_id": "8444b6121ce43531282d0436779afa32264b80f0",
+  "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+  "source_name": "BBC News",
   "first_reported_by": "Wired",
-  "original_headline": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
-  "headline": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+  "original_headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
   "rewritten": false,
-  "description": "Baillie Gifford & Co., an early Anthropic PBC investor, has increased its stake in the artificial intelligence lab since its listing, betting that corporate adoption of AI is still in its infancy and that capital…",
+  "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
   "outlets": [
-   "Bloomberg",
    "BBC News",
    "Ars Technica",
    "Axios",
    "Engadget",
    "Fortune",
-   "TechCrunch",
    "The Register",
    "The Verge",
    "Wired",
    "Decrypt",
-   "GSMArena"
+   "Mashable",
+   "New Scientist",
+   "SiliconANGLE"
   ],
-  "outlet_count": 19,
+  "outlet_count": 16,
   "topics": [
    "ai",
    "science",
    "business"
   ],
-  "score": 6.819994,
+  "score": 2.118082,
   "first_seen": "2026-12-16T08:35:09Z",
   "last_updated": "2026-12-18T23:45:00Z",
   "peak_score": 6.819994,
   "best_rank": 1,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
   "article_ids": [
    "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
+   "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
    "c3ff9a9fc983fa0e3c243a8c453772e6bc8ed199",
    "d714817ae2f94085971ba95ef7d49af2b4c27843",
    "2e63eddc2854a5053e0d734b820d419179659eb2",
    "9688e69b7ad1fa0c31d212cc4a9b84db20f5425f",
+   "a02d95410808f71dd6af8f8b8cba98d07d125300",
    "a744a3ae848a5c844be342d4145cf070aba83891",
    "1c222287a759bc11de440f4755589ed8e08f6f27",
    "81712eebd4430177aaedaebd4e31d2fc64022fc2",
@@ -94,22 +92,23 @@
    "OpenAI",
    "TechRadar",
    "The Decoder",
-   "Slashdot"
+   "The New Stack"
   ],
-  "outlet_count": 12,
+  "outlet_count": 13,
   "topics": [
    "ai"
   ],
-  "score": 6.674753,
-  "first_seen": "2026-12-18T08:00:00Z",
+  "score": 3.04928,
+  "first_seen": "2026-12-17T12:02:01Z",
   "last_updated": "2026-12-19T00:07:23Z",
   "peak_score": 6.674753,
   "best_rank": 2,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
   "article_ids": [
+   "62d768f112108699f9376a3702ec2022d640aef1",
    "fb9ba942e81c1ff6bd54a96a42358c271209a986",
    "3aea1c76104f04b8ace3aa89921403f5fce02967",
    "06d6426bd3ada8fee573f47cc89cca20e3daec67",
@@ -119,12 +118,14 @@
    "6fd9ced79577e2ea7a11d8af0aed4dec49a84085",
    "c82034aacc2357c61874ad727caa2cd8d490d37b",
    "1c8cc8d6dc2b26a7267b00aa5a7c89a49c5d9332",
-   "76882b42d1985989ac71a34bb57534ba43a5045a"
+   "76882b42d1985989ac71a34bb57534ba43a5045a",
+   "6bd662c5034aaf5bfd72aadc1c749a41116c6130",
+   "57a6e6dff971a92cb084d21051cc25990d83f9c1"
   ],
   "lead_article_id": "06d6426bd3ada8fee573f47cc89cca20e3daec67",
   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
   "source_name": "Ars Technica",
-  "first_reported_by": "Google",
+  "first_reported_by": "DigiTimes",
   "original_headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
   "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
   "rewritten": false,
@@ -135,23 +136,66 @@
    "VentureBeat",
    "9to5Mac",
    "Android Authority",
+   "DigiTimes",
    "Digital Trends",
+   "GSMArena",
    "Google",
+   "Neowin",
    "SiliconANGLE",
-   "The Decoder",
-   "The New Stack"
+   "The Decoder"
   ],
-  "outlet_count": 10,
+  "outlet_count": 13,
   "topics": [
    "ai",
    "google"
   ],
-  "score": 5.729093,
-  "first_seen": "2026-12-18T16:00:00Z",
-  "last_updated": "2026-12-19T00:17:40Z",
-  "peak_score": 5.729093,
-  "best_rank": 3,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "score": 6.019646,
+  "first_seen": "2026-12-18T04:11:09Z",
+  "last_updated": "2026-12-19T10:09:02Z",
+  "peak_score": 6.019646,
+  "best_rank": 1,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
+  "article_ids": [
+   "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
+   "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
+   "df6b694fb507c887914c65bb464ea0174f122abe",
+   "eab81d388db0cdd6a712edf476ccdab0dad7336f",
+   "f2c945da045bae7602dd6e0066581d803d536293",
+   "2414218535d5e8c56fa3fa068797b60e2bc18e11",
+   "612dfaeb29347e206adbfeb8b1d072d1789bb77e"
+  ],
+  "lead_article_id": "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
+  "source_name": "Bloomberg",
+  "first_reported_by": "CyberScoop",
+  "original_headline": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
+  "headline": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
+  "rewritten": false,
+  "description": "Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.",
+  "outlets": [
+   "Bloomberg",
+   "Reuters",
+   "CNBC",
+   "CyberScoop",
+   "Neowin",
+   "The Decoder",
+   "The Next Web"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "microsoft",
+   "security",
+   "ai"
+  ],
+  "score": 3.470864,
+  "first_seen": "2026-12-18T17:00:00Z",
+  "last_updated": "2026-12-19T07:28:02Z",
+  "peak_score": 3.470864,
+  "best_rank": 2,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "e8685bab8acee141de454f4efe9b7edf0e09f07e",
@@ -198,6 +242,57 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "bf1e3fb2fed98674246110bdced9c385cadf3479",
+  "article_ids": [
+   "4f346fcb2e1911dd604b9fa44c26977ed262a40d",
+   "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
+   "4117daad11b3882d0896faf753d77042589ef7f0",
+   "67225a644b9741b5caed4f07f1b8474ff97005c2",
+   "2cdb6b1ad7fff4b4129a96c01a146a267fab5989",
+   "e315e76ed9fd202dda654b204f77f2ecdc85581a",
+   "bf1e3fb2fed98674246110bdced9c385cadf3479",
+   "e611669fdc18da65af1213a7ed033ada0c12a0ae",
+   "2d45cb4228140f28e2781953db727422dcedc4d1",
+   "6ee7c6d9390c036208412157bb6bd8a901a7b6ef",
+   "6fdc7eb5824e59ae5a0f11201650c8e71efa3819",
+   "2da155bc41152e499b740fc29a19cdbf96af260d",
+   "57df2bab96a95b6e7cd01d36a18334fda7894696",
+   "64e9ec9a13fa21d9d52375d58682b2a64f70331e"
+  ],
+  "lead_article_id": "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+  "source_name": "TechCrunch",
+  "first_reported_by": "The New Stack",
+  "original_headline": "Meta’s Muse wants to be the voice of your app",
+  "headline": "Meta’s Muse wants to be the voice of your app",
+  "rewritten": false,
+  "description": "The same model powering Muse's voice interactions is now available to developers.",
+  "outlets": [
+   "Engadget",
+   "TechCrunch",
+   "The Information",
+   "9to5Mac",
+   "MacRumors",
+   "Meta",
+   "SiliconANGLE",
+   "TechRadar",
+   "The Decoder",
+   "The New Stack",
+   "The Next Web",
+   "MarkTechPost"
+  ],
+  "outlet_count": 12,
+  "topics": [
+   "social"
+  ],
+  "score": 2.910775,
+  "first_seen": "2026-12-17T09:33:28Z",
+  "last_updated": "2026-12-19T02:24:49Z",
+  "peak_score": 2.910775,
+  "best_rank": 4,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
   "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
   "article_ids": [
    "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
@@ -230,12 +325,45 @@
    "google",
    "ev"
   ],
-  "score": 2.841755,
+  "score": 1.057197,
   "first_seen": "2026-12-18T11:22:26Z",
   "last_updated": "2026-12-18T21:17:49Z",
   "peak_score": 2.841755,
   "best_rank": 5,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
+  "article_ids": [
+   "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
+   "ffbc1e2f57bdaf9be3f606e8a9c6bebefe51f49d",
+   "e3550922a0434b6766434dc524019ba1a96aaf5b",
+   "fe93b60f2fc507cebd8e6bd18f0fa340673c0c82"
+  ],
+  "lead_article_id": "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
+  "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+  "headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+  "rewritten": false,
+  "description": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+  "outlets": [
+   "Engadget",
+   "Wired",
+   "CoinDesk",
+   "Slashdot"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "crypto"
+  ],
+  "score": 2.786692,
+  "first_seen": "2026-12-18T23:41:56Z",
+  "last_updated": "2026-12-19T10:10:37Z",
+  "peak_score": 2.786692,
+  "best_rank": 5,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "fdc91593f3925427124857435905d01ee66886c3",
@@ -278,12 +406,48 @@
   "topics": [
    "gaming"
   ],
-  "score": 2.77909,
+  "score": 1.033884,
   "first_seen": "2026-12-18T14:00:10Z",
   "last_updated": "2026-12-18T17:27:41Z",
   "peak_score": 2.77909,
   "best_rank": 6,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "e71016782955fd42e618143b8073945b4254a57c",
+  "article_ids": [
+   "e71016782955fd42e618143b8073945b4254a57c",
+   "2fe628f83eba969fa66464b849053e1454add39a",
+   "cbb2d6f6097c678be3d81810f012999130a1ea9f",
+   "5a8021aa894631a56c43f4df6a5969b612f47bee",
+   "e8604875345befdc956fe2e3c5847eb15737b74a"
+  ],
+  "lead_article_id": "2fe628f83eba969fa66464b849053e1454add39a",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source_name": "The Verge",
+  "first_reported_by": "Daring Fireball",
+  "original_headline": "ChatGPT’s Skydive voice control is now on Windows",
+  "headline": "ChatGPT’s Skydive voice control is now on Windows",
+  "rewritten": false,
+  "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+  "outlets": [
+   "The Verge",
+   "Fast Company",
+   "Daring Fireball",
+   "Digital Trends",
+   "Neowin"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "microsoft"
+  ],
+  "score": 2.732921,
+  "first_seen": "2026-12-17T20:37:29Z",
+  "last_updated": "2026-12-19T08:10:01Z",
+  "peak_score": 2.732921,
+  "best_rank": 6,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "ef99be9b514702cc76fe948541267f0d0d0ce257",
@@ -312,12 +476,12 @@
    "policy",
    "chips"
   ],
-  "score": 2.69872,
+  "score": 1.514027,
   "first_seen": "2026-12-18T18:38:32Z",
   "last_updated": "2026-12-19T02:31:39Z",
   "peak_score": 2.69872,
   "best_rank": 7,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "6fdc7eb5824e59ae5a0f11201650c8e71efa3819",
@@ -349,80 +513,6 @@
   "last_updated": "2026-12-19T02:24:49Z",
   "peak_score": 2.695221,
   "best_rank": 8,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
- },
- {
-  "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
-  "article_ids": [
-   "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
-   "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
-   "df6b694fb507c887914c65bb464ea0174f122abe",
-   "eab81d388db0cdd6a712edf476ccdab0dad7336f",
-   "f2c945da045bae7602dd6e0066581d803d536293",
-   "2414218535d5e8c56fa3fa068797b60e2bc18e11"
-  ],
-  "lead_article_id": "bd2bc07f479e1af71b5dc2e2607b0008593c31d5",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
-  "source_name": "Bloomberg",
-  "first_reported_by": "CyberScoop",
-  "original_headline": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-  "headline": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-  "rewritten": false,
-  "description": "Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.",
-  "outlets": [
-   "Bloomberg",
-   "Reuters",
-   "CNBC",
-   "CyberScoop",
-   "The Decoder",
-   "The Next Web"
-  ],
-  "outlet_count": 6,
-  "topics": [
-   "microsoft",
-   "security",
-   "ai"
-  ],
-  "score": 2.599058,
-  "first_seen": "2026-12-18T17:00:00Z",
-  "last_updated": "2026-12-18T19:58:58Z",
-  "peak_score": 2.599058,
-  "best_rank": 9,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
- },
- {
-  "id": "e71016782955fd42e618143b8073945b4254a57c",
-  "article_ids": [
-   "e71016782955fd42e618143b8073945b4254a57c",
-   "2fe628f83eba969fa66464b849053e1454add39a",
-   "cbb2d6f6097c678be3d81810f012999130a1ea9f",
-   "5a8021aa894631a56c43f4df6a5969b612f47bee"
-  ],
-  "lead_article_id": "2fe628f83eba969fa66464b849053e1454add39a",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "source_name": "The Verge",
-  "first_reported_by": "Daring Fireball",
-  "original_headline": "ChatGPT’s Skydive voice control is now on Windows",
-  "headline": "ChatGPT’s Skydive voice control is now on Windows",
-  "rewritten": false,
-  "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-  "outlets": [
-   "The Verge",
-   "Fast Company",
-   "Daring Fireball",
-   "Digital Trends"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "microsoft",
-   "apple"
-  ],
-  "score": 2.597184,
-  "first_seen": "2026-12-17T20:37:29Z",
-  "last_updated": "2026-12-19T01:25:23Z",
-  "peak_score": 2.597184,
-  "best_rank": 10,
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
@@ -461,6 +551,40 @@
   "peak_score": 2.564789,
   "best_rank": 11,
   "last_seen": "2026-12-19T04:58:22.384267Z"
+ },
+ {
+  "id": "c925244f592fe707d699220b906670eec5a43152",
+  "article_ids": [
+   "c925244f592fe707d699220b906670eec5a43152",
+   "2bccd793874989e351b880acb8e61987e6b9c705",
+   "1676da9219688a5e1e4b6fbc389f58d338fd9a7d",
+   "8d7697861a87d4fa9cff3153c4c87027f01b876f"
+  ],
+  "lead_article_id": "c925244f592fe707d699220b906670eec5a43152",
+  "url": "https://www.digitaltrends.com/computing/metas-muse-glimmer-1-5-brings-agent-level-ai-to-your-own-hardware",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Meta’s Muse Glimmer 1.5 brings agent-level AI to your own hardware",
+  "headline": "Meta’s Muse Glimmer 1.5 brings agent-level AI to your own hardware",
+  "rewritten": false,
+  "description": "Meta has launched Muse Glimmer 1.5, a new open-source AI model that can run on your own machine, rather than from a data center.",
+  "outlets": [
+   "Digital Trends",
+   "The Decoder",
+   "The Hacker News"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "social",
+   "ai",
+   "apple"
+  ],
+  "score": 2.537582,
+  "first_seen": "2026-12-19T06:07:35Z",
+  "last_updated": "2026-12-19T10:00:53Z",
+  "peak_score": 2.537582,
+  "best_rank": 7,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
@@ -502,6 +626,63 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "0f53019632d281d22d73ed1acfa084ebc77f09d9",
+  "article_ids": [
+   "d5e057dc17d9d99fd88468a3714d54fefb8e75db",
+   "3ce16b02ab6566f49c8896939bd65a468ecaf49a",
+   "f95b81bca7fdcdb2a7cc9e0d01c7a4f349a1d72e",
+   "a7d5d33229f89d8cb24fb2a74dac9628e69e7c49",
+   "f5bb7c120a91d1c99cb90a2c91cb5abba4f4ce52",
+   "220676b59bc90765673999f5947965deec9c5bbc",
+   "e3d7346ce673ea206e1fe4620568144b143f5a3a",
+   "36558cfecb5853572159ccfe78c3a47e18b4534e",
+   "cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b",
+   "a28f0fe7a7cffda76c21534ad6159fb79d1a04fa",
+   "60fcd7f64405f6ee3b99499a2e9b715ea5b29ed0",
+   "51b3811283a153a6a181dee93883e57f888a96a4",
+   "6c608190365a91e41fe8285cc32c71d9562cd428",
+   "c7c662320dbe6c6e6893b56084733eae93e8ba7f",
+   "d86bd6751890b293d2ea12222f0c76fe33a96731",
+   "2661ac29c38c211c9822f2056f84e02e92996c6e",
+   "e62ceb4dfc9ddfa90bb5b4e6de2a5c3308083954",
+   "0f53019632d281d22d73ed1acfa084ebc77f09d9",
+   "842f704994b6c59d116162cc9f0be03f8296f0d0"
+  ],
+  "lead_article_id": "d5e057dc17d9d99fd88468a3714d54fefb8e75db",
+  "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+  "headline": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+  "rewritten": false,
+  "description": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "Politico",
+   "TechCrunch",
+   "The Verge",
+   "Tom's Hardware",
+   "Daring Fireball",
+   "Decrypt",
+   "TechSpot",
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 12,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 2.446481,
+  "first_seen": "2026-12-16T11:02:44Z",
+  "last_updated": "2026-12-19T03:30:00Z",
+  "peak_score": 2.446481,
+  "best_rank": 8,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
   "id": "1cd8a463c6b19422f2f542f4370dfcf193f19d7e",
   "article_ids": [
    "1cd8a463c6b19422f2f542f4370dfcf193f19d7e",
@@ -539,37 +720,6 @@
   "last_updated": "2026-12-18T21:00:00Z",
   "peak_score": 2.443962,
   "best_rank": 13,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
- },
- {
-  "id": "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
-  "article_ids": [
-   "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
-   "ffbc1e2f57bdaf9be3f606e8a9c6bebefe51f49d",
-   "e3550922a0434b6766434dc524019ba1a96aaf5b"
-  ],
-  "lead_article_id": "f5bd2af4e0be669ffa16f71b6c19f41323dd9073",
-  "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-  "headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-  "rewritten": false,
-  "description": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-  "outlets": [
-   "Wired",
-   "CoinDesk",
-   "Slashdot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "crypto"
-  ],
-  "score": 2.321267,
-  "first_seen": "2026-12-18T23:41:56Z",
-  "last_updated": "2026-12-19T01:00:00Z",
-  "peak_score": 2.321267,
-  "best_rank": 14,
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
@@ -641,81 +791,38 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "bf1e3fb2fed98674246110bdced9c385cadf3479",
+  "id": "342fdb95c21441e20aab74f37c37d6bd29d6f78d",
   "article_ids": [
-   "668e4f82260776283f56405bd76abfb1f2015e93",
-   "c463f6f6c95d54f86b78e6085366884bfc46aba5",
-   "4f346fcb2e1911dd604b9fa44c26977ed262a40d",
-   "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
-   "4117daad11b3882d0896faf753d77042589ef7f0",
-   "67225a644b9741b5caed4f07f1b8474ff97005c2",
-   "2cdb6b1ad7fff4b4129a96c01a146a267fab5989",
-   "e315e76ed9fd202dda654b204f77f2ecdc85581a",
-   "bf1e3fb2fed98674246110bdced9c385cadf3479",
-   "e611669fdc18da65af1213a7ed033ada0c12a0ae",
-   "2d45cb4228140f28e2781953db727422dcedc4d1",
-   "6ee7c6d9390c036208412157bb6bd8a901a7b6ef"
+   "342fdb95c21441e20aab74f37c37d6bd29d6f78d",
+   "50bca39d157ab334047fe1f25b581da8ff217fc6",
+   "928678d88c3537ced047e531af6f2d95c9d15d88",
+   "e032943181823fdb1ada898eb84932c4b1ddf996"
   ],
-  "lead_article_id": "6c5f962414b29bba71967cc826ef3f591b7e0d0b",
-  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-  "source_name": "TechCrunch",
-  "first_reported_by": "The Decoder",
-  "original_headline": "Meta’s Muse wants to be the voice of your app",
-  "headline": "Meta’s Muse wants to be the voice of your app",
+  "lead_article_id": "342fdb95c21441e20aab74f37c37d6bd29d6f78d",
+  "url": "https://www.androidauthority.com/samsung-galaxy-s27-ram-storage-leak-3748135",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage",
+  "headline": "Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage",
   "rewritten": false,
-  "description": "The same model powering Muse's voice interactions is now available to developers.",
+  "description": "Familiar hardware could come with an unfamiliar price tag.",
   "outlets": [
-   "TechCrunch",
-   "The Information",
-   "9to5Mac",
-   "Mashable",
-   "Meta",
-   "SiliconANGLE",
-   "TechRadar",
-   "The Decoder",
-   "The New Stack",
-   "The Next Web"
+   "Android Authority",
+   "Android Police",
+   "Digital Trends",
+   "GSMArena"
   ],
-  "outlet_count": 10,
+  "outlet_count": 4,
   "topics": [
-   "social"
+   "mobile",
+   "chips"
   ],
-  "score": 1.969135,
-  "first_seen": "2026-12-17T09:33:28Z",
-  "last_updated": "2026-12-18T21:00:00Z",
-  "peak_score": 1.969135,
-  "best_rank": 17,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
- },
- {
-  "id": "0f53019632d281d22d73ed1acfa084ebc77f09d9",
-  "article_ids": [
-   "0f53019632d281d22d73ed1acfa084ebc77f09d9",
-   "842f704994b6c59d116162cc9f0be03f8296f0d0"
-  ],
-  "lead_article_id": "0f53019632d281d22d73ed1acfa084ebc77f09d9",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
-  "headline": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
-  "rewritten": false,
-  "description": "Jensen Huang wasn’t the only Nvidia Corp. executive to make a dramatic appearance at the GTC conference in Washington in early December.",
-  "outlets": [
-   "Bloomberg",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "policy"
-  ],
-  "score": 1.812217,
-  "first_seen": "2026-12-18T23:46:10Z",
-  "last_updated": "2026-12-19T03:30:00Z",
-  "peak_score": 1.812217,
-  "best_rank": 18,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "score": 2.037,
+  "first_seen": "2026-12-18T12:25:03Z",
+  "last_updated": "2026-12-19T09:26:12Z",
+  "peak_score": 2.037,
+  "best_rank": 10,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "46b4e0862c4e38ba46f99bf0561b8e145c46f429",
@@ -751,6 +858,37 @@
   "peak_score": 1.805748,
   "best_rank": 19,
   "last_seen": "2026-12-19T04:58:22.384267Z"
+ },
+ {
+  "id": "8d15397ce7e3cfc6f9f7a429d433f1110729299b",
+  "article_ids": [
+   "8d15397ce7e3cfc6f9f7a429d433f1110729299b",
+   "bf47190a95a9ec969b59b89d3ae997bc462a452d",
+   "4c43cc76b929dfd270cb1b197eae416df0103b7d"
+  ],
+  "lead_article_id": "8d15397ce7e3cfc6f9f7a429d433f1110729299b",
+  "url": "https://www.pcworld.com/article/3314020/compare-20-ai-models-side-by-side-for-life-for-a-one-time-55-30-through-12-20.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "Compare 20+ AI models side by side for life for a one-time $55.30 through 12/20",
+  "headline": "Compare 20+ AI models side by side for life for a one-time $55.30 through 12/20",
+  "rewritten": false,
+  "description": "TL;DR: ChatPlayground AI compares answers from 20+ AI models in one window, and a lifetime Unlimited Plan is $55.30 (reg. $619) with code GIFT30.",
+  "outlets": [
+   "Mashable",
+   "PCWorld"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 1.765187,
+  "first_seen": "2026-12-19T08:01:02Z",
+  "last_updated": "2026-12-19T10:00:00Z",
+  "peak_score": 1.765187,
+  "best_rank": 11,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
   "id": "3407074755010a73dede14a2d1c748256865be38",
@@ -1010,6 +1148,68 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "e0dbc7cf91dd2cc7197ad7511db420755e3bc99f",
+  "article_ids": [
+   "e0dbc7cf91dd2cc7197ad7511db420755e3bc99f",
+   "f487b08c550d3c9b019aabbde1e68f9782af79e7"
+  ],
+  "lead_article_id": "e0dbc7cf91dd2cc7197ad7511db420755e3bc99f",
+  "url": "https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams",
+  "source_name": "The Information",
+  "first_reported_by": "The Information",
+  "original_headline": "The Secret to Making AI Stick on Legal Teams",
+  "headline": "The Secret to Making AI Stick on Legal Teams",
+  "rewritten": false,
+  "description": "This year, 2026, may be remembered as the moment the AI industry turned its attention to the legal profession, with frontier models and startups vying for a place in legal teams’ tech stacks.",
+  "outlets": [
+   "The Information",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.581429,
+  "first_seen": "2026-12-18T22:44:30Z",
+  "last_updated": "2026-12-19T09:30:00Z",
+  "peak_score": 1.581429,
+  "best_rank": 12,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "648c1d9e5060026c0fc08863309d1b280629a30f",
+  "article_ids": [
+   "648c1d9e5060026c0fc08863309d1b280629a30f",
+   "99d4930b428f7fad05fdbaa076823fbbf03a9ee8",
+   "82c1a8afdee7343b59f0a77bb5979c2578af511c",
+   "44a27614e68e7e3e9db5c575da886fcb5fef387e"
+  ],
+  "lead_article_id": "648c1d9e5060026c0fc08863309d1b280629a30f",
+  "url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
+  "headline": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
+  "rewritten": false,
+  "description": "Grok Bot now works with Apple CarPlay, a week after launching on Apple Watch . CarPlay support also means Grok Bot will now work with the new Apple HomeView. more…",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "Digital Trends"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "apple"
+  ],
+  "score": 1.579214,
+  "first_seen": "2026-12-18T17:27:12Z",
+  "last_updated": "2026-12-19T06:54:39Z",
+  "peak_score": 1.579214,
+  "best_rank": 13,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
   "id": "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
   "article_ids": [
    "d78bbcf7d262fa9ba6386d3cea9805078437c5a5",
@@ -1105,35 +1305,394 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "342fdb95c21441e20aab74f37c37d6bd29d6f78d",
+  "id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
   "article_ids": [
-   "342fdb95c21441e20aab74f37c37d6bd29d6f78d",
-   "50bca39d157ab334047fe1f25b581da8ff217fc6",
-   "928678d88c3537ced047e531af6f2d95c9d15d88"
+   "f3e3df20c91de284fd4a939c2a42afe9229366ac",
+   "f1d7cfe966ac42105ffbd034b91366a3e8cc74e8"
   ],
-  "lead_article_id": "342fdb95c21441e20aab74f37c37d6bd29d6f78d",
-  "url": "https://www.androidauthority.com/samsung-galaxy-s27-ram-storage-leak-3748135",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage",
-  "headline": "Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage",
+  "lead_article_id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
+  "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+  "headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
   "rewritten": false,
-  "description": "Familiar hardware could come with an unfamiliar price tag.",
+  "description": "If at first you don't succeed...",
   "outlets": [
-   "Android Authority",
-   "Digital Trends",
-   "GSMArena"
+   "Kotaku",
+   "Windows Central"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "gaming"
+  ],
+  "score": 1.528496,
+  "first_seen": "2026-12-19T04:52:21Z",
+  "last_updated": "2026-12-19T07:06:07Z",
+  "peak_score": 1.528496,
+  "best_rank": 14,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "a7be2f8478fcb986254172961aaa98088048e2b3",
+  "article_ids": [
+   "a7be2f8478fcb986254172961aaa98088048e2b3",
+   "9db60164a04231686986545a6a78efecaedb6af9"
+  ],
+  "lead_article_id": "a7be2f8478fcb986254172961aaa98088048e2b3",
+  "url": "https://www.androidpolice.com/sony-wh-ch520-wireless-28-deal",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "Sony WH-CH520 headphones offer 50 hours of playtime for just $28",
+  "headline": "Sony WH-CH520 headphones offer 50 hours of playtime for just $28",
+  "rewritten": false,
+  "description": "These headphones are a steal",
+  "outlets": [
+   "Android Police",
+   "Mashable"
+  ],
+  "outlet_count": 2,
   "topics": [
    "mobile",
+   "google"
+  ],
+  "score": 1.452038,
+  "first_seen": "2026-12-18T22:19:58Z",
+  "last_updated": "2026-12-19T10:00:19Z",
+  "peak_score": 1.452038,
+  "best_rank": 16,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "0264521a404966317f78c0009901e30b45aa791d",
+  "article_ids": [
+   "0264521a404966317f78c0009901e30b45aa791d",
+   "0630c26b4c48ad412444ba0b53a97316ca05ede8"
+  ],
+  "lead_article_id": "0630c26b4c48ad412444ba0b53a97316ca05ede8",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Associated Press",
+  "original_headline": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+  "headline": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+  "rewritten": false,
+  "description": "Taiwan’s Ministry of Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+  "outlets": [
+   "Bloomberg",
+   "Associated Press"
+  ],
+  "outlet_count": 2,
+  "topics": [
    "chips"
   ],
-  "score": 1.538043,
-  "first_seen": "2026-12-18T12:25:03Z",
-  "last_updated": "2026-12-19T00:11:02Z",
-  "peak_score": 1.538043,
+  "score": 1.433883,
+  "first_seen": "2026-12-18T08:37:00Z",
+  "last_updated": "2026-12-19T08:44:06Z",
+  "peak_score": 1.433883,
+  "best_rank": 17,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+  "article_ids": [
+   "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+   "9065ab4c3e3d4dc7bd92826ba6829fe476a19433"
+  ],
+  "lead_article_id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+  "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "rewritten": false,
+  "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+  "outlets": [
+   "Ars Technica",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.331033,
+  "first_seen": "2026-12-18T22:55:08Z",
+  "last_updated": "2026-12-19T07:00:00Z",
+  "peak_score": 1.331033,
+  "best_rank": 18,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "3d73051680687bbf12ff217613968f3c9e609827",
+  "article_ids": [
+   "3d73051680687bbf12ff217613968f3c9e609827",
+   "ca6ac60fb7d1f833185b25ba1170617f12b6b3b2"
+  ],
+  "lead_article_id": "3d73051680687bbf12ff217613968f3c9e609827",
+  "url": "https://www.cnet.com/culture/entertainment/avengers-doomsday-infinity-vision-spaceballs-2",
+  "source_name": "CNET",
+  "first_reported_by": "CNET",
+  "original_headline": "‘Avengers: Doomsday’ Infinity Vision Gets Parodied by ‘Spaceballs: The New One’",
+  "headline": "‘Avengers: Doomsday’ Infinity Vision Gets Parodied by ‘Spaceballs: The New One’",
+  "rewritten": false,
+  "description": "Disney’s newest film format, which you need to pay for to see the Avengers: Doomsday postcredits scene, gets skewered by the upcoming Spaceballs sequel.",
+  "outlets": [
+   "CNET",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.300472,
+  "first_seen": "2026-12-18T19:21:07Z",
+  "last_updated": "2026-12-19T08:00:16Z",
+  "peak_score": 1.300472,
+  "best_rank": 19,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "ce4284af74293f49c8f69937d3a28183b93bac34",
+  "article_ids": [
+   "ce4284af74293f49c8f69937d3a28183b93bac34",
+   "a325a7c33da245ba81201847069f17c97daa544c"
+  ],
+  "lead_article_id": "ce4284af74293f49c8f69937d3a28183b93bac34",
+  "url": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
+  "headline": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
+  "rewritten": false,
+  "description": "A new security vulnerability in the Linux kernel is causing problems: a flaw known as ‘Dirty Wrap’ has come to light, which allows local users without special privileges to gain root privileges in a very short space of…",
+  "outlets": [
+   "PCWorld",
+   "The Hacker News"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "security",
+   "google"
+  ],
+  "score": 1.295985,
+  "first_seen": "2026-12-18T21:33:11Z",
+  "last_updated": "2026-12-19T07:23:54Z",
+  "peak_score": 1.295985,
+  "best_rank": 20,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "12e94c01b0874a64c123610f55b6c63d2f708c5d",
+  "article_ids": [
+   "12e94c01b0874a64c123610f55b6c63d2f708c5d",
+   "03c6573bfc50819454d9adfc0e65cf2575b0b5c4"
+  ],
+  "lead_article_id": "12e94c01b0874a64c123610f55b6c63d2f708c5d",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
+  "source_name": "Associated Press",
+  "first_reported_by": "Associated Press",
+  "original_headline": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+  "headline": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Associated Press",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.254562,
+  "first_seen": "2026-12-18T05:01:00Z",
+  "last_updated": "2026-12-19T10:00:00Z",
+  "peak_score": 1.254562,
+  "best_rank": 21,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
+  "article_ids": [
+   "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
+   "d23bd95d299f47a8c3a2f642e220cd34996e14d6"
+  ],
+  "lead_article_id": "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
+  "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2",
+  "source_name": "The New Stack",
+  "first_reported_by": "The New Stack",
+  "original_headline": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+  "headline": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+  "rewritten": false,
+  "description": "Last month, I tested OpenAI’s GPT-6.2 Astra against Anthropic’s Claude Fable 5.2. Fable 5.2 won by two points, but those",
+  "outlets": [
+   "The Decoder",
+   "The New Stack"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.232019,
+  "first_seen": "2026-12-18T15:37:15Z",
+  "last_updated": "2026-12-19T08:50:32Z",
+  "peak_score": 1.232019,
+  "best_rank": 22,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "6e2189de4b3e3205e234df9df6250795cae5924f",
+  "article_ids": [
+   "6e2189de4b3e3205e234df9df6250795cae5924f"
+  ],
+  "lead_article_id": "6e2189de4b3e3205e234df9df6250795cae5924f",
+  "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Never-before-seen cyberweapon used in US water system attacks",
+  "headline": "Never-before-seen cyberweapon used in US water system attacks",
+  "rewritten": false,
+  "description": "Turntag is the tenth known strain of ICS malware",
+  "outlets": [
+   "The Register"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 1.148159,
+  "first_seen": "2026-12-19T10:39:00Z",
+  "last_updated": "2026-12-19T10:39:00Z",
+  "peak_score": 1.148159,
+  "best_rank": 23,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "128e15a0da7a3c2b5378892e719a2ec69257adf3",
+  "article_ids": [
+   "128e15a0da7a3c2b5378892e719a2ec69257adf3"
+  ],
+  "lead_article_id": "128e15a0da7a3c2b5378892e719a2ec69257adf3",
+  "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+  "headline": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+  "rewritten": false,
+  "description": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.10585,
+  "first_seen": "2026-12-19T10:00:00Z",
+  "last_updated": "2026-12-19T10:00:00Z",
+  "peak_score": 1.10585,
+  "best_rank": 24,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "6707a864ed8cfa144e1d7742e8f4834df3d021fa",
+  "article_ids": [
+   "6707a864ed8cfa144e1d7742e8f4834df3d021fa"
+  ],
+  "lead_article_id": "6707a864ed8cfa144e1d7742e8f4834df3d021fa",
+  "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+  "headline": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+  "rewritten": false,
+  "description": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.10585,
+  "first_seen": "2026-12-19T10:00:00Z",
+  "last_updated": "2026-12-19T10:00:00Z",
+  "peak_score": 1.10585,
+  "best_rank": 25,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "cebcd543758a1dcd609a2118b94be90a41a0083d",
+  "article_ids": [
+   "cebcd543758a1dcd609a2118b94be90a41a0083d"
+  ],
+  "lead_article_id": "cebcd543758a1dcd609a2118b94be90a41a0083d",
+  "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+  "headline": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+  "rewritten": false,
+  "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+  "outlets": [
+   "CNBC"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "gaming"
+  ],
+  "score": 1.091957,
+  "first_seen": "2026-12-19T09:46:52Z",
+  "last_updated": "2026-12-19T09:46:52Z",
+  "peak_score": 1.091957,
+  "best_rank": 26,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "57b1d0a4f67a756dcf24494f91a08d39f12f230e",
+  "article_ids": [
+   "57b1d0a4f67a756dcf24494f91a08d39f12f230e"
+  ],
+  "lead_article_id": "57b1d0a4f67a756dcf24494f91a08d39f12f230e",
+  "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "British space worms splash down to help long-term space missions",
+  "headline": "British space worms splash down to help long-term space missions",
+  "rewritten": false,
+  "description": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
+  "outlets": [
+   "The Register"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.063052,
+  "first_seen": "2026-12-19T09:19:00Z",
+  "last_updated": "2026-12-19T09:19:00Z",
+  "peak_score": 1.063052,
+  "best_rank": 27,
+  "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "2b23c31d4276170ec252ef78bf98540718e6fe66",
+  "article_ids": [
+   "2b23c31d4276170ec252ef78bf98540718e6fe66"
+  ],
+  "lead_article_id": "2b23c31d4276170ec252ef78bf98540718e6fe66",
+  "url": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
+  "source_name": "Fast Company",
+  "first_reported_by": "Fast Company",
+  "original_headline": "This free grammar checker is like Grammarly without AI",
+  "headline": "This free grammar checker is like Grammarly without AI",
+  "rewritten": false,
+  "description": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose…",
+  "outlets": [
+   "Fast Company"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.03373,
+  "first_seen": "2026-12-19T10:00:00Z",
+  "last_updated": "2026-12-19T10:00:00Z",
+  "peak_score": 1.03373,
   "best_rank": 30,
-  "last_seen": "2026-12-19T04:58:22.384267Z"
+  "last_seen": "2026-12-19T10:40:43.827862Z"
  }
 ]
