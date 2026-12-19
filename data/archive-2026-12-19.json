@@ -70,7 +70,8 @@
    "4898d178c2e4729863b7e41b9d4a4d714a20570b",
    "256041358d70297652ced9801a1a53bb69b8c786",
    "586e0821433e698f0cc0e0e878d786a157a83d40",
-   "0fa6ffbc04dbd762f0c5e49178c7f81f59145987"
+   "0fa6ffbc04dbd762f0c5e49178c7f81f59145987",
+   "51ca8739f8bad0b33f9d1829eaba9a2210f7413a"
   ],
   "lead_article_id": "a744a3ae848a5c844be342d4145cf070aba83891",
   "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video",
@@ -98,17 +99,16 @@
   "topics": [
    "ai"
   ],
-  "score": 3.04928,
+  "score": 3.826982,
   "first_seen": "2026-12-17T12:02:01Z",
-  "last_updated": "2026-12-19T00:07:23Z",
+  "last_updated": "2026-12-19T14:30:32Z",
   "peak_score": 6.674753,
   "best_rank": 2,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
   "article_ids": [
-   "62d768f112108699f9376a3702ec2022d640aef1",
    "fb9ba942e81c1ff6bd54a96a42358c271209a986",
    "3aea1c76104f04b8ace3aa89921403f5fce02967",
    "06d6426bd3ada8fee573f47cc89cca20e3daec67",
@@ -125,7 +125,7 @@
   "lead_article_id": "06d6426bd3ada8fee573f47cc89cca20e3daec67",
   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
   "source_name": "Ars Technica",
-  "first_reported_by": "DigiTimes",
+  "first_reported_by": "Google",
   "original_headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
   "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
   "rewritten": false,
@@ -136,25 +136,63 @@
    "VentureBeat",
    "9to5Mac",
    "Android Authority",
-   "DigiTimes",
    "Digital Trends",
    "GSMArena",
    "Google",
    "Neowin",
    "SiliconANGLE",
-   "The Decoder"
+   "The Decoder",
+   "The New Stack"
   ],
-  "outlet_count": 13,
+  "outlet_count": 12,
   "topics": [
    "ai",
    "google"
   ],
-  "score": 6.019646,
+  "score": 4.33648,
   "first_seen": "2026-12-18T04:11:09Z",
   "last_updated": "2026-12-19T10:09:02Z",
   "peak_score": 6.019646,
   "best_rank": 1,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
+  "article_ids": [
+   "f3e3df20c91de284fd4a939c2a42afe9229366ac",
+   "f1d7cfe966ac42105ffbd034b91366a3e8cc74e8",
+   "81b6e95d01a5524693b14cfc4a25b8b72ec8d83c",
+   "cc1fb3f0f996ed7eb62478837a839f603bf69d65",
+   "a0d4560699832900d770d3aa32f2285ba797c303",
+   "d4df4becaf58e20a1b82e3c8523c2c69d96515e0"
+  ],
+  "lead_article_id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
+  "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+  "headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+  "rewritten": false,
+  "description": "If at first you don't succeed...",
+  "outlets": [
+   "Eurogamer",
+   "GamesIndustry.biz",
+   "Kotaku",
+   "Neowin",
+   "Polygon",
+   "Windows Central"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "microsoft",
+   "gaming"
+  ],
+  "score": 4.701936,
+  "first_seen": "2026-12-19T04:52:21Z",
+  "last_updated": "2026-12-19T15:16:02Z",
+  "peak_score": 4.701936,
+  "best_rank": 1,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
@@ -190,12 +228,12 @@
    "security",
    "ai"
   ],
-  "score": 3.470864,
+  "score": 1.953533,
   "first_seen": "2026-12-18T17:00:00Z",
   "last_updated": "2026-12-19T07:28:02Z",
   "peak_score": 3.470864,
   "best_rank": 2,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "e8685bab8acee141de454f4efe9b7edf0e09f07e",
@@ -285,12 +323,12 @@
   "topics": [
    "social"
   ],
-  "score": 2.910775,
+  "score": 1.186967,
   "first_seen": "2026-12-17T09:33:28Z",
   "last_updated": "2026-12-19T02:24:49Z",
   "peak_score": 2.910775,
   "best_rank": 4,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
@@ -358,12 +396,12 @@
   "topics": [
    "crypto"
   ],
-  "score": 2.786692,
+  "score": 2.066485,
   "first_seen": "2026-12-18T23:41:56Z",
   "last_updated": "2026-12-19T10:10:37Z",
   "peak_score": 2.786692,
-  "best_rank": 5,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "best_rank": 4,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "fdc91593f3925427124857435905d01ee66886c3",
@@ -442,12 +480,12 @@
    "ai",
    "microsoft"
   ],
-  "score": 2.732921,
+  "score": 1.667694,
   "first_seen": "2026-12-17T20:37:29Z",
   "last_updated": "2026-12-19T08:10:01Z",
   "peak_score": 2.732921,
   "best_rank": 6,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "ef99be9b514702cc76fe948541267f0d0d0ce257",
@@ -579,12 +617,12 @@
    "ai",
    "apple"
   ],
-  "score": 2.537582,
+  "score": 1.881757,
   "first_seen": "2026-12-19T06:07:35Z",
   "last_updated": "2026-12-19T10:00:53Z",
   "peak_score": 2.537582,
   "best_rank": 7,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "8de7e602403e0ca22ed488d022d8085a78cbed95",
@@ -817,12 +855,133 @@
    "mobile",
    "chips"
   ],
-  "score": 2.037,
+  "score": 1.43941,
   "first_seen": "2026-12-18T12:25:03Z",
   "last_updated": "2026-12-19T09:26:12Z",
   "peak_score": 2.037,
   "best_rank": 10,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "3d73051680687bbf12ff217613968f3c9e609827",
+  "article_ids": [
+   "3d73051680687bbf12ff217613968f3c9e609827",
+   "ca6ac60fb7d1f833185b25ba1170617f12b6b3b2",
+   "43cb97c37d510adc54642a5ce0f3f4f67fa9ca5f"
+  ],
+  "lead_article_id": "43cb97c37d510adc54642a5ce0f3f4f67fa9ca5f",
+  "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday",
+  "source_name": "Engadget",
+  "first_reported_by": "CNET",
+  "original_headline": "Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday",
+  "headline": "Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday",
+  "rewritten": false,
+  "description": "At the very least, Infinity Vision pushed theaters to make some upgrades.",
+  "outlets": [
+   "Engadget",
+   "CNET",
+   "Polygon"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.968155,
+  "first_seen": "2026-12-18T19:21:07Z",
+  "last_updated": "2026-12-19T13:30:00Z",
+  "peak_score": 1.968155,
+  "best_rank": 5,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "492fc99af6ad146a50092a5b93427bfa4bcb8754",
+  "article_ids": [
+   "492fc99af6ad146a50092a5b93427bfa4bcb8754",
+   "5351cbed6d4225c5544b7685be4366a0abdfe19b"
+  ],
+  "lead_article_id": "492fc99af6ad146a50092a5b93427bfa4bcb8754",
+  "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+  "source_name": "The Decoder",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+  "headline": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+  "rewritten": false,
+  "description": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code.",
+  "outlets": [
+   "The Decoder",
+   "The New Stack"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.893209,
+  "first_seen": "2026-12-19T14:17:14Z",
+  "last_updated": "2026-12-19T15:30:00Z",
+  "peak_score": 1.893209,
+  "best_rank": 7,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+  "article_ids": [
+   "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+   "9065ab4c3e3d4dc7bd92826ba6829fe476a19433",
+   "c37ed7025b8ea01f710fefaaefbeb99e6a04a52f"
+  ],
+  "lead_article_id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+  "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "rewritten": false,
+  "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+  "outlets": [
+   "Ars Technica",
+   "Tom's Hardware",
+   "Slashdot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "cloud"
+  ],
+  "score": 1.881257,
+  "first_seen": "2026-12-18T22:55:08Z",
+  "last_updated": "2026-12-19T12:40:00Z",
+  "peak_score": 1.881257,
+  "best_rank": 9,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "7efa4843279d67a95658f6cf2793430992147a5f",
+  "article_ids": [
+   "7efa4843279d67a95658f6cf2793430992147a5f",
+   "e6d959b1ae835dece1267cffb15b221fd345c10b"
+  ],
+  "lead_article_id": "e6d959b1ae835dece1267cffb15b221fd345c10b",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "source_name": "The Verge",
+  "first_reported_by": "TechSpot",
+  "original_headline": "Of course AI can’t make GTA VI",
+  "headline": "Of course AI can’t make GTA VI",
+  "rewritten": false,
+  "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+  "outlets": [
+   "The Verge",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "ai"
+  ],
+  "score": 1.813822,
+  "first_seen": "2026-12-19T11:34:00Z",
+  "last_updated": "2026-12-19T14:00:00Z",
+  "peak_score": 1.813822,
+  "best_rank": 10,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "46b4e0862c4e38ba46f99bf0561b8e145c46f429",
@@ -883,12 +1042,12 @@
    "ai",
    "google"
   ],
-  "score": 1.765187,
+  "score": 1.308983,
   "first_seen": "2026-12-19T08:01:02Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "peak_score": 1.765187,
   "best_rank": 11,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "3407074755010a73dede14a2d1c748256865be38",
@@ -927,6 +1086,72 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
+  "id": "72633335aa92b0427528513cdef9d0edb65e1517",
+  "article_ids": [
+   "72633335aa92b0427528513cdef9d0edb65e1517",
+   "fbaf83306f195b6b14d5bc24ab0b64eeeeed62a1",
+   "b600dea6435c5afab13eb05917bca3338eea86bd",
+   "f2dd5f956e05d1e2afea7970ab5883a12fa05b61"
+  ],
+  "lead_article_id": "b600dea6435c5afab13eb05917bca3338eea86bd",
+  "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+  "source_name": "The Verge",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+  "headline": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+  "rewritten": false,
+  "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents.",
+  "outlets": [
+   "The Verge",
+   "Eurogamer",
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.691509,
+  "first_seen": "2026-12-18T18:36:00Z",
+  "last_updated": "2026-12-19T11:00:27Z",
+  "peak_score": 1.691509,
+  "best_rank": 11,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+  "article_ids": [
+   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+   "0c10f50768ccccc2056255b6c046c8deb35167ac"
+  ],
+  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "rewritten": false,
+  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
+  "outlets": [
+   "Associated Press",
+   "The Guardian",
+   "The Decoder"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "google",
+   "science"
+  ],
+  "score": 1.691288,
+  "first_seen": "2026-12-18T19:37:05Z",
+  "last_updated": "2026-12-19T11:09:35Z",
+  "peak_score": 1.691288,
+  "best_rank": 12,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
   "id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
   "article_ids": [
    "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
@@ -958,6 +1183,41 @@
   "peak_score": 1.668691,
   "best_rank": 21,
   "last_seen": "2026-12-19T04:58:22.384267Z"
+ },
+ {
+  "id": "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
+  "article_ids": [
+   "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
+   "4c50912fe4c4da3e44069d310b05d6df4274d06e",
+   "3b7112032653616ada408d4c2275c2d81a27b56c",
+   "55ad88ed34dbddcbb1bc0531b5d20e0e4f6fc4d2",
+   "3ca9dd03dba43ae36171972f12dd90a234484b69",
+   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1"
+  ],
+  "lead_article_id": "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+  "headline": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+  "rewritten": false,
+  "description": "Baillie Gifford & Co., an early Anthropic PBC investor, has increased its stake in the artificial intelligence lab since its listing, betting that corporate adoption of AI is still in its infancy and that capital…",
+  "outlets": [
+   "Bloomberg",
+   "TechCrunch",
+   "GSMArena",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.666062,
+  "first_seen": "2026-12-16T08:35:09Z",
+  "last_updated": "2026-12-19T12:31:48Z",
+  "peak_score": 1.666062,
+  "best_rank": 14,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "6294283ad5df7afd9bdfb7ba96ae719aee02ff12",
@@ -995,6 +1255,39 @@
   "peak_score": 1.661298,
   "best_rank": 22,
   "last_seen": "2026-12-19T04:58:22.384267Z"
+ },
+ {
+  "id": "18b1251b4efc13773e903f7f56ddd8305c1c4645",
+  "article_ids": [
+   "18b1251b4efc13773e903f7f56ddd8305c1c4645",
+   "44eb90b4b669ab15f3d855bbac076ed9318afa0c",
+   "e60b274b8fa3384e40dd147c06ca376c60c49cf3",
+   "688492ed7e36bc0df482e9176629d1b0fc1aa83a",
+   "ca64a5a20c72f919bf0d3ab1869ee2b6d47fdad7",
+   "b6a72089d40a115d72c89d35c71f69f4dcf3a7eb"
+  ],
+  "lead_article_id": "18b1251b4efc13773e903f7f56ddd8305c1c4645",
+  "url": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-apple-deals-2026",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "The best Apple deals in Amazons Super Saturday sale: AirPods, Apple Watches, and more with fast delivery",
+  "headline": "The best Apple deals in Amazons Super Saturday sale: AirPods, Apple Watches, and more with fast delivery",
+  "rewritten": false,
+  "description": "Early deals in Amazon's last-minute Christmas sale. Save $45 on AirPods, $500 on a MacBook, and $150 on an iPad.",
+  "outlets": [
+   "9to5Mac",
+   "Mashable"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.625579,
+  "first_seen": "2026-12-19T11:29:59Z",
+  "last_updated": "2026-12-19T15:19:54Z",
+  "peak_score": 1.625579,
+  "best_rank": 15,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "08b40269223fad666ff2c8f9ae257198f490d9b5",
@@ -1148,33 +1441,39 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "e0dbc7cf91dd2cc7197ad7511db420755e3bc99f",
+  "id": "7b63afdbc176486119f659b64385c6585160eb50",
   "article_ids": [
-   "e0dbc7cf91dd2cc7197ad7511db420755e3bc99f",
+   "7b63afdbc176486119f659b64385c6585160eb50",
+   "7f21f2178b4264b2a8f9832b7bef25ac6669afae",
+   "bd3f0930ef64fdf42f850b929eed0d38df97c71a",
    "f487b08c550d3c9b019aabbde1e68f9782af79e7"
   ],
-  "lead_article_id": "e0dbc7cf91dd2cc7197ad7511db420755e3bc99f",
-  "url": "https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "The Secret to Making AI Stick on Legal Teams",
-  "headline": "The Secret to Making AI Stick on Legal Teams",
+  "lead_article_id": "7b63afdbc176486119f659b64385c6585160eb50",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXgwS0ViRmRiWFpNeWJHNDIzbmVxbUFMN21aamNvdkVkWmVuRnhQN1NabDZFWXN0UWx6SEFST0szWFE3Wk1CRmRKY0s4X1YxbC1OemJ2el9Td3U2M2FoWFF5cXVoMmZtVUc2NGdpdFRKMjBESGFoUDEtMER6ZE9IV0hGU04zMkgxczdGd29mbnF2Y3dwWW40aTZZTTY",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
+  "headline": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
   "rewritten": false,
-  "description": "This year, 2026, may be remembered as the moment the AI industry turned its attention to the legal profession, with frontier models and startups vying for a place in legal teams’ tech stacks.",
+  "description": "",
   "outlets": [
-   "The Information",
-   "Fast Company"
+   "The Wall Street Journal",
+   "Fast Company",
+   "DigiTimes",
+   "SiliconANGLE"
   ],
-  "outlet_count": 2,
+  "outlet_count": 4,
   "topics": [
-   "ai"
+   "ai",
+   "policy",
+   "security"
   ],
-  "score": 1.581429,
-  "first_seen": "2026-12-18T22:44:30Z",
+  "score": 1.25989,
+  "first_seen": "2026-12-18T05:53:14Z",
   "last_updated": "2026-12-19T09:30:00Z",
   "peak_score": 1.581429,
   "best_rank": 12,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "648c1d9e5060026c0fc08863309d1b280629a30f",
@@ -1305,34 +1604,37 @@
   "last_seen": "2026-12-19T04:58:22.384267Z"
  },
  {
-  "id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
+  "id": "04498fc7f84ade25bf6232e6b94cafa600482227",
   "article_ids": [
-   "f3e3df20c91de284fd4a939c2a42afe9229366ac",
-   "f1d7cfe966ac42105ffbd034b91366a3e8cc74e8"
+   "04498fc7f84ade25bf6232e6b94cafa600482227",
+   "9f3ac7358d974ca403858adf5ab27f1960d0fd09",
+   "39cd81a010e8e3429b06d554409a095ac7757586"
   ],
-  "lead_article_id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
-  "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
-  "source_name": "Kotaku",
-  "first_reported_by": "Kotaku",
-  "original_headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
-  "headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+  "lead_article_id": "04498fc7f84ade25bf6232e6b94cafa600482227",
+  "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+  "headline": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
   "rewritten": false,
-  "description": "If at first you don't succeed...",
+  "description": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
   "outlets": [
-   "Kotaku",
-   "Windows Central"
+   "Tom's Hardware",
+   "Phoronix",
+   "XDA"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
-   "microsoft",
-   "gaming"
+   "chips",
+   "gaming",
+   "open-source"
   ],
-  "score": 1.528496,
-  "first_seen": "2026-12-19T04:52:21Z",
-  "last_updated": "2026-12-19T07:06:07Z",
-  "peak_score": 1.528496,
-  "best_rank": 14,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "score": 1.537401,
+  "first_seen": "2026-12-18T21:30:00Z",
+  "last_updated": "2026-12-19T11:02:00Z",
+  "peak_score": 1.537401,
+  "best_rank": 16,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "a7be2f8478fcb986254172961aaa98088048e2b3",
@@ -1394,60 +1696,63 @@
   "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
-  "id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
+  "id": "bb4735b68a2d505423de135ec847104003432232",
   "article_ids": [
-   "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
-   "9065ab4c3e3d4dc7bd92826ba6829fe476a19433"
+   "bb4735b68a2d505423de135ec847104003432232",
+   "411b6e67f705580cc2d07a84a809f131114b5be6"
   ],
-  "lead_article_id": "d1cc674af69dd92fe5d31939dda65a71b853a5b9",
-  "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "PBS station learned “important lessons” after losing access to 50TB of data",
-  "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "lead_article_id": "bb4735b68a2d505423de135ec847104003432232",
+  "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+  "headline": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
   "rewritten": false,
-  "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+  "description": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start.",
   "outlets": [
-   "Ars Technica",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 1.331033,
-  "first_seen": "2026-12-18T22:55:08Z",
-  "last_updated": "2026-12-19T07:00:00Z",
-  "peak_score": 1.331033,
-  "best_rank": 18,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "3d73051680687bbf12ff217613968f3c9e609827",
-  "article_ids": [
-   "3d73051680687bbf12ff217613968f3c9e609827",
-   "ca6ac60fb7d1f833185b25ba1170617f12b6b3b2"
-  ],
-  "lead_article_id": "3d73051680687bbf12ff217613968f3c9e609827",
-  "url": "https://www.cnet.com/culture/entertainment/avengers-doomsday-infinity-vision-spaceballs-2",
-  "source_name": "CNET",
-  "first_reported_by": "CNET",
-  "original_headline": "‘Avengers: Doomsday’ Infinity Vision Gets Parodied by ‘Spaceballs: The New One’",
-  "headline": "‘Avengers: Doomsday’ Infinity Vision Gets Parodied by ‘Spaceballs: The New One’",
-  "rewritten": false,
-  "description": "Disney’s newest film format, which you need to pay for to see the Avengers: Doomsday postcredits scene, gets skewered by the upcoming Spaceballs sequel.",
-  "outlets": [
-   "CNET",
-   "Polygon"
+   "9to5Mac",
+   "PCWorld"
   ],
   "outlet_count": 2,
   "topics": [
-   "gaming"
+   "apple",
+   "mobile"
   ],
-  "score": 1.300472,
-  "first_seen": "2026-12-18T19:21:07Z",
-  "last_updated": "2026-12-19T08:00:16Z",
-  "peak_score": 1.300472,
-  "best_rank": 19,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
+  "score": 1.402948,
+  "first_seen": "2026-12-19T04:00:00Z",
+  "last_updated": "2026-12-19T14:00:20Z",
+  "peak_score": 1.402948,
+  "best_rank": 18,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "817097cd7f4a855894d8c2659b1575a465d0a019",
+  "article_ids": [
+   "817097cd7f4a855894d8c2659b1575a465d0a019",
+   "62ac0a4ffafce5f9cc0df7c4afc54232647085e5"
+  ],
+  "lead_article_id": "62ac0a4ffafce5f9cc0df7c4afc54232647085e5",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "source_name": "The Verge",
+  "first_reported_by": "Fast Company",
+  "original_headline": "The year AI got better, and the backlash got worse",
+  "headline": "The year AI got better, and the backlash got worse",
+  "rewritten": false,
+  "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+  "outlets": [
+   "The Verge",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.303621,
+  "first_seen": "2026-12-18T11:30:00Z",
+  "last_updated": "2026-12-19T15:00:00Z",
+  "peak_score": 1.303621,
+  "best_rank": 20,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "ce4284af74293f49c8f69937d3a28183b93bac34",
@@ -1481,6 +1786,154 @@
   "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
+  "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+  "article_ids": [
+   "7937d54a3be5daec3de13cfff543576a1791928e",
+   "95512419d9850ed616af48fb38c259fa11d4bab6"
+  ],
+  "lead_article_id": "95512419d9850ed616af48fb38c259fa11d4bab6",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE",
+  "source_name": "Axios",
+  "first_reported_by": "OpenAI",
+  "original_headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+  "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Axios",
+   "OpenAI"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 1.294869,
+  "first_seen": "2026-12-18T11:30:00Z",
+  "last_updated": "2026-12-19T15:05:31Z",
+  "peak_score": 1.294869,
+  "best_rank": 21,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "52cf820035703f30a3ff4df9d80b2f001d88ba20",
+  "article_ids": [
+   "52cf820035703f30a3ff4df9d80b2f001d88ba20",
+   "8efe751fb010f18ca162c999187ce709ae6c0a85"
+  ],
+  "lead_article_id": "52cf820035703f30a3ff4df9d80b2f001d88ba20",
+  "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11",
+  "source_name": "ServeTheHome",
+  "first_reported_by": "ServeTheHome",
+  "original_headline": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
+  "headline": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
+  "rewritten": false,
+  "description": "Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference",
+  "outlets": [
+   "ServeTheHome",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.288663,
+  "first_seen": "2026-12-18T21:00:51Z",
+  "last_updated": "2026-12-19T15:00:00Z",
+  "peak_score": 1.288663,
+  "best_rank": 22,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "eae38cdd8b302e2a33a96de1f964040970c7bfa5",
+  "article_ids": [
+   "eae38cdd8b302e2a33a96de1f964040970c7bfa5",
+   "edf95eb9bade8792ca68b6faf3909801db275255"
+  ],
+  "lead_article_id": "eae38cdd8b302e2a33a96de1f964040970c7bfa5",
+  "url": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "For the first time in 7 years, research teams unlock new superconductivity record",
+  "headline": "For the first time in 7 years, research teams unlock new superconductivity record",
+  "rewritten": false,
+  "description": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "science"
+  ],
+  "score": 1.283378,
+  "first_seen": "2026-12-18T17:45:00Z",
+  "last_updated": "2026-12-19T15:34:00Z",
+  "peak_score": 1.283378,
+  "best_rank": 23,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "363c0de18235d1513f70c00e76cfc41bbc1e84a6",
+  "article_ids": [
+   "363c0de18235d1513f70c00e76cfc41bbc1e84a6",
+   "e6af6f31f6db170c7373cb8469c4921cbed5678c"
+  ],
+  "lead_article_id": "363c0de18235d1513f70c00e76cfc41bbc1e84a6",
+  "url": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Apple News+ puzzles are now available in more countries",
+  "headline": "Apple News+ puzzles are now available in more countries",
+  "rewritten": false,
+  "description": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and…",
+  "outlets": [
+   "9to5Mac",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.269859,
+  "first_seen": "2026-12-18T22:42:00Z",
+  "last_updated": "2026-12-19T14:00:12Z",
+  "peak_score": 1.269859,
+  "best_rank": 24,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "eff277f97532a4035c4275aca823614f74a558fb",
+  "article_ids": [
+   "eff277f97532a4035c4275aca823614f74a558fb",
+   "b4b75a0299931a777207803eed3a211b3b416e16"
+  ],
+  "lead_article_id": "b4b75a0299931a777207803eed3a211b3b416e16",
+  "url": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space",
+  "source_name": "Engadget",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Why does iOS 27 take up so much storage? (And how to clear space)",
+  "headline": "Why does iOS 27 take up so much storage? (And how to clear space)",
+  "rewritten": false,
+  "description": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.",
+  "outlets": [
+   "Engadget",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.259202,
+  "first_seen": "2026-12-18T12:54:58Z",
+  "last_updated": "2026-12-19T14:15:00Z",
+  "peak_score": 1.259202,
+  "best_rank": 26,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
   "id": "12e94c01b0874a64c123610f55b6c63d2f708c5d",
   "article_ids": [
    "12e94c01b0874a64c123610f55b6c63d2f708c5d",
@@ -1508,6 +1961,64 @@
   "peak_score": 1.254562,
   "best_rank": 21,
   "last_seen": "2026-12-19T10:40:43.827862Z"
+ },
+ {
+  "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
+  "article_ids": [
+   "c26507d2b348439307cd174d2b7934af4fb77ee8",
+   "5aa1c7e21bac57c4a762ae18a17c87371c53a310",
+   "5cefddb17d84a0c2a37d419cd4450367556ebed9"
+  ],
+  "lead_article_id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
+  "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+  "headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+  "rewritten": false,
+  "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+  "outlets": [
+   "Ars Technica",
+   "Space.com"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "space"
+  ],
+  "score": 1.237535,
+  "first_seen": "2026-12-18T21:06:44Z",
+  "last_updated": "2026-12-19T15:41:30Z",
+  "peak_score": 1.237535,
+  "best_rank": 27,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
+  "id": "8c4ab125cb0e46dbc0b2eb98fa05bc2d752ca8bf",
+  "article_ids": [
+   "8c4ab125cb0e46dbc0b2eb98fa05bc2d752ca8bf"
+  ],
+  "lead_article_id": "8c4ab125cb0e46dbc0b2eb98fa05bc2d752ca8bf",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "We’re Finally Seeing a Desire for National AI Regulation",
+  "headline": "We’re Finally Seeing a Desire for National AI Regulation",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.237412,
+  "first_seen": "2026-12-19T15:00:00Z",
+  "last_updated": "2026-12-19T15:00:00Z",
+  "peak_score": 1.237412,
+  "best_rank": 28,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
  },
  {
   "id": "c9345b2a966765c4b16c24edbe7d8eb371471f5f",
@@ -1539,6 +2050,35 @@
   "last_seen": "2026-12-19T10:40:43.827862Z"
  },
  {
+  "id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+  "article_ids": [
+   "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+   "21c17732bdd0e7cbf4eb1b3637ce18112d9d5de4"
+  ],
+  "lead_article_id": "582984ecf0fad005a88d2f48af4bacdf6f0d9608",
+  "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+  "headline": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+  "rewritten": false,
+  "description": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.207667,
+  "first_seen": "2026-12-18T15:00:00Z",
+  "last_updated": "2026-12-19T15:00:00Z",
+  "peak_score": 1.207667,
+  "best_rank": 29,
+  "last_seen": "2026-12-19T15:51:22.639952Z"
+ },
+ {
   "id": "6e2189de4b3e3205e234df9df6250795cae5924f",
   "article_ids": [
    "6e2189de4b3e3205e234df9df6250795cae5924f"
@@ -1563,136 +2103,6 @@
   "last_updated": "2026-12-19T10:39:00Z",
   "peak_score": 1.148159,
   "best_rank": 23,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "128e15a0da7a3c2b5378892e719a2ec69257adf3",
-  "article_ids": [
-   "128e15a0da7a3c2b5378892e719a2ec69257adf3"
-  ],
-  "lead_article_id": "128e15a0da7a3c2b5378892e719a2ec69257adf3",
-  "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-  "headline": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-  "rewritten": false,
-  "description": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-  "outlets": [
-   "Wired"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.10585,
-  "first_seen": "2026-12-19T10:00:00Z",
-  "last_updated": "2026-12-19T10:00:00Z",
-  "peak_score": 1.10585,
-  "best_rank": 24,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "6707a864ed8cfa144e1d7742e8f4834df3d021fa",
-  "article_ids": [
-   "6707a864ed8cfa144e1d7742e8f4834df3d021fa"
-  ],
-  "lead_article_id": "6707a864ed8cfa144e1d7742e8f4834df3d021fa",
-  "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-  "headline": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-  "rewritten": false,
-  "description": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-  "outlets": [
-   "Wired"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.10585,
-  "first_seen": "2026-12-19T10:00:00Z",
-  "last_updated": "2026-12-19T10:00:00Z",
-  "peak_score": 1.10585,
-  "best_rank": 25,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "cebcd543758a1dcd609a2118b94be90a41a0083d",
-  "article_ids": [
-   "cebcd543758a1dcd609a2118b94be90a41a0083d"
-  ],
-  "lead_article_id": "cebcd543758a1dcd609a2118b94be90a41a0083d",
-  "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-  "source_name": "CNBC",
-  "first_reported_by": "CNBC",
-  "original_headline": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-  "headline": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-  "rewritten": false,
-  "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-  "outlets": [
-   "CNBC"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "gaming"
-  ],
-  "score": 1.091957,
-  "first_seen": "2026-12-19T09:46:52Z",
-  "last_updated": "2026-12-19T09:46:52Z",
-  "peak_score": 1.091957,
-  "best_rank": 26,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "57b1d0a4f67a756dcf24494f91a08d39f12f230e",
-  "article_ids": [
-   "57b1d0a4f67a756dcf24494f91a08d39f12f230e"
-  ],
-  "lead_article_id": "57b1d0a4f67a756dcf24494f91a08d39f12f230e",
-  "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "British space worms splash down to help long-term space missions",
-  "headline": "British space worms splash down to help long-term space missions",
-  "rewritten": false,
-  "description": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.063052,
-  "first_seen": "2026-12-19T09:19:00Z",
-  "last_updated": "2026-12-19T09:19:00Z",
-  "peak_score": 1.063052,
-  "best_rank": 27,
-  "last_seen": "2026-12-19T10:40:43.827862Z"
- },
- {
-  "id": "2b23c31d4276170ec252ef78bf98540718e6fe66",
-  "article_ids": [
-   "2b23c31d4276170ec252ef78bf98540718e6fe66"
-  ],
-  "lead_article_id": "2b23c31d4276170ec252ef78bf98540718e6fe66",
-  "url": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "This free grammar checker is like Grammarly without AI",
-  "headline": "This free grammar checker is like Grammarly without AI",
-  "rewritten": false,
-  "description": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose…",
-  "outlets": [
-   "Fast Company"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.03373,
-  "first_seen": "2026-12-19T10:00:00Z",
-  "last_updated": "2026-12-19T10:00:00Z",
-  "peak_score": 1.03373,
-  "best_rank": 30,
   "last_seen": "2026-12-19T10:40:43.827862Z"
  }
 ]
