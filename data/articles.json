@@ -1,5 +1,481 @@
 [
  {
+  "id": "3966f053f935840c590ed0d25bc96b4edb87adb8",
+  "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+  "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+  "summary": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...",
+  "source_id": "phoronix",
+  "source_name": "Phoronix",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "published": "2026-12-20T01:37:47Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "d8ca66d7350af75bc65fa6d11d427a37e443a40e",
+  "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning",
+  "title": "What do the different lines mean on Google Maps?",
+  "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T01:30:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "8bdeb061264aa732331b9696d2d06889e783fe58",
+  "url": "https://www.digitaltrends.com/computing/shoppers-are-buying-clothes-modelled-by-people-who-do-not-exist-as-online-retailers-run-to-cut-production-costs",
+  "title": "Remember that fashion website model you were crushing on? They do not exist.",
+  "summary": "Fashion brands are increasingly using AI-generated models to cut costs, prompting modelling agencies to demand transparency and warn about real job losses.",
+  "source_id": "digitaltrends",
+  "source_name": "Digital Trends",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T01:16:27Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "731c8342b0e7a25f1ac5bfece7b71489905b842b",
+  "url": "https://yro.slashdot.org/story/26/12/20/0057243/police-officer-used-flocks-cameras-1000-times-to-track-his-estranged-wife-and-daughter",
+  "title": "Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter",
+  "summary": "The Los Angeles Times reports: A Newport Beach police officer used his department's automatic license plate readers to track his estranged wife and their teen daughter for two years, prosecutors alleged Friday. Erik Geoffroy, 43, has been charged with six felony counts of computer access and fraud for alleged use of the Police Department's Flock account, the Orange County district attorney's office said in a statement. As Geoffroy and his wife were going through a divorce, the police officer used the department Flock account more than 1,000 times to search for four license plates connected…",
+  "source_id": "slashdot",
+  "source_name": "Slashdot",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T01:10:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "c01fcf6c52b51ca2dc45e68724cfd5c184bd6046",
+  "url": "https://www.xda-developers.com/i-switched-my-gaming-pc-to-cachyos-and-the-framerates-werent-the-problem",
+  "title": "I switched my gaming PC to CachyOS, and the framerates weren't the problem",
+  "summary": "CachyOS kept pace with Windows 11 on average FPS, but frametime consistency still lags behind.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-20T01:00:19Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "b94215b8b8b3325c9cbba7272cd5151be7b65e6f",
+  "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning",
+  "title": "What does it mean when your Roku player has a red light?",
+  "summary": "Figure out how to get your streamer running like new.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T01:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "dd7298b9e77554d87222efcb88292c3e5443c439",
+  "url": "https://www.techradar.com/televisions/soundbars/bose-lifestyle-ultra-soundbar-review",
+  "title": "Bose Lifestyle Ultra Soundbar review: one-box spatial sound so dynamic it’ll blow your socks off",
+  "summary": "The Lifestyle Ultra Soundbar represents your latest opportunity to spend a grand on a spatial audio soundbar that promises sonic fireworks — does the Bose deliver?",
+  "source_id": "techradar",
+  "source_name": "TechRadar",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T01:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "69c38b9aedcb83b0c1409026d0ea06e16aa9c26a",
+  "url": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
+  "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
+  "summary": "Taiwan-based Kingwaytek Technology held an online investor conference on December 17, during which general manager San Huang said the company has spent a decade developing autonomous driving technologies, progressing from validating whether autonomous vehicles could operate to providing commercial services to customers.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-20T00:43:44Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "25afe90c425f56602fe632a4c78b5db9af471585",
+  "url": "https://www.digitimes.com/news/a20261218PD237/zhen-ding-pcb-demand-market-development.html",
+  "title": "Zhen Ding chair says AI demand remains firm, US curbs have limited PCB impact",
+  "summary": "Zhen Ding Technology Chairman Charles Shen received the 20th Pan Wen Yuan Prize on December 17 in recognition of his long-term contributions to the printed circuit board (PCB) industry, including in corporate management, industrial upgrading, technological innovation, sustainable development, and talent development.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-20T00:43:28Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "d4790e1f4aca864341d3d66ff90e5603086110b2",
+  "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+  "title": "I asked an AI bot to make my phone calls. Here's what happened",
+  "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:40:33Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "0b04ec25010a556431c21592ef1444065794e76e",
+  "url": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
+  "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
+  "summary": "South Korean AI chip startup Rebellions is accelerating its expansion into the public sector, seeking to improve the commercial competitiveness of its internally developed neural processing units (NPUs) through deployments in government services, power infrastructure and public safety, while pursuing overseas sovereign AI markets. Taiwan is both a potential sales market and an important part of the company's AI hardware manufacturing supply chain.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-20T00:40:25Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "f34dc0dc4314ed69455abfaba3e3a32c4e109da8",
+  "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027",
+  "title": "These Chromebooks will stop getting updates in 2027",
+  "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:30:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "5a9adc1a8d60d7b7c277a5452a38cb01a3261bbc",
+  "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
+  "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+  "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+  "source_id": "pcgamer",
+  "source_name": "PC Gamer",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-20T00:19:38Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "392b55ac18e73a4dd031c20f267d694454fb5146",
+  "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do",
+  "title": "9 things you should never do with lithium-ion batteries",
+  "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:15:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "3bfc3202b70f4343872ef97ab112b8bb8bdb0bba",
+  "url": "https://www.techradar.com/pro/over-10-000-metric-tons-of-data-center-gear-have-arrived-from-china-for-a-disputed-ohio-site-even-after-its-owner-sold-the-startup-behind-the-project",
+  "title": "Over 10,000 metric tons of data center gear have arrived from China for a disputed Ohio site — even after its owner sold the startup behind the project",
+  "summary": "A disputed Lordstown development continues receiving Chinese equipment despite SoftBank's withdrawal, local construction restrictions, and questions about its suppliers.",
+  "source_id": "techradar",
+  "source_name": "TechRadar",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:10:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "4b32e28d22ae4dd2f7ebb75ffdbae735deb7694c",
+  "url": "https://entertainment.slashdot.org/story/26/12/19/2345227/pay-200-to-watch-tv-or-risk-going-to-court-welcome-to-britains-new-reality",
+  "title": "Pay $200 To Watch TV Or Risk Going To Court. Welcome To Britain's New Reality",
+  "summary": "CNN reports: The bulk of Britain's BBC is funded publicly by millions of licence fees that, in most cases, run Britons £180, or some $230, a year. It's currently charged to each UK household that watches or records live TV on any channel or platform, or watches any content on the BBC's own streaming service... The only way out of it for Britons: Evade the fee — and risk surprise inspections and potential penalties — or only watch on-demand streaming content via platforms like Netflix, which are exempt from the fee. Prime Minister Andy Burnham has repeatedly said that, while around 95% of…",
+  "source_id": "slashdot",
+  "source_name": "Slashdot",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:10:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "434f5551b68aeeb61be0adaaa1b62b49afc5c9ce",
+  "url": "https://www.xda-developers.com/i-asked-qwen4-and-gemma-4-to-build-pac-man-on-my-gaming-gpu-and-only-one-pulled-it-off",
+  "title": "I asked Qwen4 and Gemma 4 to build Pac-Man on my gaming GPU, and only one pulled it off",
+  "summary": "How hard could it be to build something that was built over 40 years ago?",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-20T00:00:19Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "79ca0994b2c4b18a95f26fe067250870f0664a63",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+  "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+  "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-20T00:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "6fa8df2adcf5b04cdccfabb44b76f57196e0b5a4",
+  "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi",
+  "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+  "summary": "Who's up for a good DIY project?",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "2f1e9ad44bf337ca93090a7a472dad05b7cdc5c8",
+  "url": "https://www.techradar.com/televisions/soundbars/klipsch-flexus-core-200-review",
+  "title": "Klipsch Flexus Core 200 review: this Dolby Atmos soundbar is a bass beast",
+  "summary": "The Klipsch Flexus Core 200 is a great 3.1.2 channel soundbar, and although it leaves out one crucial connectivity option, I still think it’s well worth picking up.",
+  "source_id": "techradar",
+  "source_name": "TechRadar",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "9f98d14d57c2cc92fb268c93f98229c48d563ebb",
+  "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-20-december-2026",
+  "title": "Quordle hints and answers for Sunday, December 20 (game #1791)",
+  "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+  "source_id": "techradar",
+  "source_name": "TechRadar",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "7ec3dcee69420089fdc580c83bf00d3dffb9bfbe",
+  "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-20-december-2026",
+  "title": "NYT Connections hints and answers for Sunday, December 20 (game #1288)",
+  "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+  "source_id": "techradar",
+  "source_name": "TechRadar",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "cd2c5f76fa019d3668e8c25bfdd8e828ef8d89d7",
+  "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-20-december-2026",
+  "title": "NYT Strands hints and answers for Sunday, December 20 (game #1022)",
+  "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+  "source_id": "techradar",
+  "source_name": "TechRadar",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-20T00:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "b34e890b7dde0a76d1485798a28a523dafd1bdcf",
+  "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+  "source_id": "simonwillison",
+  "source_name": "Simon Willison",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-19T23:56:01Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "d13805402d90ce779511dbc1279baf3894b2865b",
+  "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+  "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+  "summary": "Hurry up and grab Poncle's latest little oddball Vampire Party before the sun rises and its discount turns to ash",
+  "source_id": "kotaku",
+  "source_name": "Kotaku",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-19T23:51:53Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "1dbd66ed7dcccb860895e0dbd331319e8694033c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+  "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+  "summary": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-19T23:47:27Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "7a48e618c055a7dc902d4dcc5c66f3e88d29645e",
+  "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+  "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+  "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-19T23:30:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "fdd3f39624ec043bd9cf1218d8927e68b32cb317",
+  "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027",
+  "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+  "summary": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+  "source_id": "polygon",
+  "source_name": "Polygon",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-19T23:10:16Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "16b1cfa577e5ec2f8a0be5361a1aae8be7d8fea6",
+  "url": "https://science.slashdot.org/story/26/12/19/238242/nasa-studies-eleven-radical-concepts-including-space-dry-dock-for-in-space-welded-construction",
+  "title": "NASA Studies Eleven Radical Concepts Including Space Dry Dock for In-space Welded Construction",
+  "summary": "From the space news blog Behind the Black: NASA today awarded eleven different proposals $750K each for further study that if successful could lead to later space missions. The eleven proposals include concepts such as using multiple coordinated telescopes on the Moon, two Venus proposals to use its atmosphere to replenish the mission's balloon and also plan a sample return of that atmosphere, jumping robots to explore the surface of Saturn's moon Encaladus, different concepts for finding alien life on Mars and on exoplanets, and testing a ribbon-shaped solar sail. The proposal I find the…",
+  "source_id": "slashdot",
+  "source_name": "Slashdot",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-19T23:10:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "ccd3bcf86a44ad14bee573cba455803618712fa8",
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+  "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+  "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+  "source_id": "theblock",
+  "source_name": "The Block",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "crypto"
+  ],
+  "published": "2026-12-19T23:08:53Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "f3ebdae91bc08cd28ad6222f1b1bca7e62e5ff08",
+  "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+  "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-19T23:05:29Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "bc8adfd3dc98072a16d09fa649dc79a5d6751173",
+  "url": "https://www.xda-developers.com/i-used-a-jellyfin-plugin-to-turn-my-marvel-collection-into-the-ultimate-avengers-doomsday-watchlist",
+  "title": "I used a Jellyfin plugin to turn my Marvel collection into the ultimate Avengers: Doomsday watchlist",
+  "summary": "I'm getting ready for Avengers: Doomsday using this Jellyfin plugin watchlist guide.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-19T23:00:19Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "2ea85945b5dd6c93153c762ee74b6cddc97e3ce4",
+  "url": "https://www.polygon.com/avengers-doomsday-best-worst-fights",
+  "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
+  "summary": "Avengers: Doomsday’s best fights run on decades of character history. Its worst, including the climax, feels like spectacle with nothing at stake.",
+  "source_id": "polygon",
+  "source_name": "Polygon",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-19T23:00:17Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
+  "id": "eb14c63c135b16da171c3640ae1d1f1904f6d050",
+  "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing",
+  "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+  "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-19T23:00:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
+ },
+ {
   "id": "8f6216493f820db939c95696df13fd8b355bb85c",
   "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead",
   "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
@@ -1753,6 +2229,21 @@
   "topics": [],
   "published": "2026-12-19T16:45:00Z",
   "fetched": "2026-12-19T19:46:03.642148Z"
+ },
+ {
+  "id": "09710581521572c9aee2226104021581da4a2db7",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1",
+  "title": "Inside the AI safety groups trying to keep the labs in check",
+  "summary": "",
+  "source_id": "fortune",
+  "source_name": "Fortune",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-19T16:37:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
  },
  {
   "id": "a8181f25f294d1078a8896c387c4c7b92785f8ef",
@@ -4235,6 +4726,21 @@
   ],
   "published": "2026-12-19T11:30:00Z",
   "fetched": "2026-12-19T15:50:53.052181Z"
+ },
+ {
+  "id": "c87f40b498fdc90422c6633ce85543c41c6b8bff",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbGpxdzdpT3VvdktJM1F1bnRxb3hHY0ZpT2hJaUFybG80ajl2eHBfbkcyVjlJWmxRX0tESjVCNTg2M3BtaFA1Njd5M1VWamNfeUo2eGQ5d0Z0V3czMXZ4eHR2YmlxLXAtMlpxWGlRdVVFN2pPMmp5YlpicUd3eG4wUkh5UHk5cHcwY0Q2OXRDd0lVUEVQNXc",
+  "title": "I run a $3.6 billion AI firm in Europe. We want to stay, but Europe has to be more ambitious",
+  "summary": "",
+  "source_id": "fortune",
+  "source_name": "Fortune",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-19T11:30:00Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
  },
  {
   "id": "18b1251b4efc13773e903f7f56ddd8305c1c4645",
@@ -12733,6 +13239,19 @@
   ],
   "published": "2026-12-18T16:27:36Z",
   "fetched": "2026-12-18T19:41:51.339603Z"
+ },
+ {
+  "id": "c913e4bdc46644b2983409ca0ff880e1505a8c28",
+  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+  "title": "We have never seen this many cyber-attacks. This is why they're happening",
+  "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "source_weight": 2.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-18T16:25:48Z",
+  "fetched": "2026-12-20T01:50:15.474955Z"
  },
  {
   "id": "d5271e3121a3abb5b221cd5957d5f72ae13cedbd",
@@ -22776,1762 +23295,6 @@
   ],
   "published": "2026-12-18T01:56:46Z",
   "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "8600c886ffbc2fe3129ef878b9dab661454d4bc7",
-  "url": "https://www.digitimes.com/news/a20261218PD211/equipment-localization-self-sufficiency-semiconductors-capacity.html",
-  "title": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2%",
-  "summary": "As the US expands restrictions on semiconductors and AI computing capacity, China is accelerating efforts to strengthen its domestic chip supply chain.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T01:47:20Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "27d08835826a33c5a06fad9d021f429ab563f1c6",
-  "url": "https://www.digitimes.com/news/a20261217PD236/taiwan-technology-2027-infrastructure-mic.html",
-  "title": "Sovereign AI reshapes Taiwan's technology opportunities, risks for 2027",
-  "summary": "Taiwan's technology industry is entering a new phase of global artificial intelligence competition as development shifts beyond computing power toward sovereign ecosystems, infrastructure restructuring, and autonomous agents. The Market Intelligence & Consulting Institute (MIC) outlined the changes in a December 17 forecast of the technology industry's 10 major trends for 2027, highlighting opportunities for Taiwan's hardware and server supply chains alongside rising localization and compliance requirements.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T01:42:16Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "c93336772875ca5aa7d99823d0b578ea4d82461c",
-  "url": "https://www.digitimes.com/news/a20261218PD207/taiwan-manufacturing-economic-growth-gdp-demand.html",
-  "title": "Semiconductors drove 44.4% of Taiwan's economic growth, Korean study found",
-  "summary": "Semiconductor-related manufacturing accounts for about 20% of Taiwan's GDP and contributed 44.4% of its average annual economic growth from 2000 to 2024, compared with less than 10% of GDP and 17.8% of growth in South Korea, a South Korean study has found.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T01:41:15Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "5531dfe05d80ecd2d0d52ca564b3acc2b13fa81f",
-  "url": "https://www.techspot.com/news/115005-discontinued-smart-light-switch-latest-device-run-doom.html",
-  "title": "Doom now runs on a 2014 smart light switch with a touchscreen",
-  "summary": "Behind that screen, the Relay runs Android 4.3 Jelly Bean on a dual-core processor with 1GB of RAM. That's roughly 250 times as much memory as the original Doom required in 1993. In fact, the game has run on far less capable gadgets, from a $15 Ikea smart lamp to... Read Entire Article",
-  "source_id": "techspot",
-  "source_name": "TechSpot",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips"
-  ],
-  "published": "2026-12-18T01:37:00Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "ea16344a1979a2813f0603c53dcddeb718127026",
-  "url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b",
-  "title": "Micron to build US high-bandwidth memory packaging facility for $25B",
-  "summary": "Micron Technology Inc. today announced plans to build a memory packaging facility in Marcy, New York. The chipmaker expects to spend $25 billion on the project. The investment comes on top of the more than $250 billion Micron committed earlier to building new manufacturing and research facilities in the U.S. The Marcy packaging site will […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-18T01:35:49Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "26085c7e1964fa23329cb215fdcc3bb274eb5ac2",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXJ0bWc5QnVWS1lOQWNLSUthME5uaXJaRjJtNy1nZHNRM3FnTUl2VFh5cElMVnBQa0hWZWlkbVF0dlFLQWI3TEJuTjhaWm5DeTAtY1Vmcl93UFhvd2xxLTlaM09RMXZaUDF6ZWlTSGhsV012bFZKZUN4OXFGNTlrTFliM0h3MWF6WWg0bGpLdk1DWHJWdzNvWjFhSUNubll3QkUyZVY4dldWZw",
-  "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
-  "summary": "",
-  "source_id": "wsj",
-  "source_name": "The Wall Street Journal",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T01:34:23Z",
-  "fetched": "2026-12-19T22:57:31.491607Z"
- },
- {
-  "id": "34127d6aefbdcf025358523c1139dbb0ee710116",
-  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-  "source_id": "techcrunch",
-  "source_name": "TechCrunch",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T01:32:25Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "affebcb6d6cb3948b8d565cc9021a7ca592c321c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners",
-  "title": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners",
-  "summary": "India’s tycoons faced a momentous 2026, and the new year is shaping up to be just as consequential.",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T01:30:00Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "7e88fd3182d2454e889e7c808e75a07aebbd7a61",
-  "url": "https://www.digitimes.com/news/a20261217VL221/cost-laser-production-ukraine.html",
-  "title": "Cheaper air defenses begin to shift the economics of countering drones",
-  "summary": "A core problem for militaries in the modern era is that expensive weapons are being used and quickly depleted to counter much cheaper swarms of drones. However, a class of startups and defense tech firms are setting out to change that equation.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T01:27:55Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "6ab87c29b009a66752b557f1eecd29b0f345aac2",
-  "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-  "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-  "summary": "Samsung Electronics today announced that Grand Theft Auto VI is now playable on Samsung Smart TVs through XBOX Cloud Gaming on Samsung Gaming Hub, making Samsung the first Smart TV brand to offer the game through cloud streaming. With this integration, players can now stream the game directly on their TV without a console. “We",
-  "source_id": "samsung",
-  "source_name": "Samsung Newsroom",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-18T01:26:30.817723Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "fc759c83a4b1dce3b1aaf1c52e873646cdb3638b",
-  "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
-  "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-  "summary": "Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027. GeForce NOW is NVIDIA’s cloud gaming service and runs games on remote servers, streaming them over the internet. Through it, users can play games on a",
-  "source_id": "samsung",
-  "source_name": "Samsung Newsroom",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-18T01:26:30.817723Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "de22494a59cd529b1c61d012147e0b53fa412cd1",
-  "url": "https://www.platformer.news/7-predictions-for-2027",
-  "title": "7 predictions for 2027",
-  "summary": "PLUS: What I got right and wrong about 2026",
-  "source_id": "platformer",
-  "source_name": "Platformer",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "social"
-  ],
-  "published": "2026-12-18T01:22:44Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "8822cd9d428bfc65d109320d11c1294d197a56bc",
-  "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
-  "title": "Avengers: Doomsday Post-Credits Scenes, Explained",
-  "summary": "We’ll break down the ‘exclusive’ one for those who couldn’t see it",
-  "source_id": "kotaku",
-  "source_name": "Kotaku",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-18T01:14:25Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "faf2d2778c5578c407dc675cc533475027241d8b",
-  "url": "https://www.digitimes.com/news/a20261217PD235/taiwan-data-academia-sinica-healthcare-ntu.html",
-  "title": "Taiwan launches major proteomics database to advance early disease detection",
-  "summary": "Taiwan launched a national proteomics and multi-omics initiative on December 17 to identify disease risks before diagnosis and strengthen precision health research. Supported by the Ministry of Education, Academia Sinica and National Taiwan University signed a memorandum of understanding to establish a center that will combine blood proteomics, clinical records, genomic data, and artificial intelligence.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T01:14:03Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "e51eec091e04f70d6369ec777fd26f29fe8e147a",
-  "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write",
-  "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
-  "summary": "Anthropic today updated Claude with new voice-based features, including quick write and live translation. The new options are available in beta across the desktop and mobile apps. With quick write, users can talk to Claude on almost any website or app and have Claude transcribe and edit. Shortcuts activate the feature, with one for direct dictation and another for help with wording or tone. Once you turn on quick write in the Claude desktop app on Mac, Windows, or Linux, you can use it in your other apps. You need to click where you want to write, for example an email or a message to a…",
-  "source_id": "macrumors",
-  "source_name": "MacRumors",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-18T01:10:44Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "52efd27b11bd99973f72755be1e9fe1c13a761f6",
-  "url": "https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems",
-  "title": "Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide \"integrated computer systems\"",
-  "summary": "Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T01:05:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b4d114325c19094e22eebe27732cb9663a279b73",
-  "url": "https://www.infoworld.com/article/4262845/database-security-is-now-a-continuous-engineering-problem-not-just-a-patching-exercise-says-broadcom.html",
-  "title": "Database security is now a continuous engineering problem, not just a patching exercise, says Broadcom",
-  "summary": "Open source data engines are becoming more prevalent within enterprises, making them enticing targets for threat actors. To compound the problem, frontier AI models are finding vulnerabilities in mature code faster, and in greater numbers, than ever before, so security advisories just keep piling up. This confluence of factors requires a continuous security loop , according to Broadcom. The company’s updated TrueSource Data Services offering carries each security fix from discovery to production, analyzes and prioritizes vulnerabilities, hardens systems without rewrites, and deploys and…",
-  "source_id": "infoworld",
-  "source_name": "InfoWorld",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud"
-  ],
-  "published": "2026-12-18T01:03:30Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "cb27af075e732f02d3960bf8a7e9a1c5486eb278",
-  "url": "https://www.gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php",
-  "title": "Entire Samsung Galaxy S27 series receives one more certification",
-  "summary": "The Galaxy S27 series previously cleared FCC certification in early December. Today, a tipster on X shared Indonesian TKDN certification listings for all four models, along with a Singapore IMDA listing for the Ultra. The listings give the model numbers SM-S952B for the Galaxy S27, SM-S956B for the Galaxy S27+, SM-S957B for the Galaxy S27 Pro, and SM-S958B for the Galaxy S27 Ultra. All four Indonesian certificates were issued on December 15 by PT Samsung Electronics Indonesia and list 5G. The Singapore listing identifies SM-S958B/DS as a 5G phone with NFC, UWB, Wi-Fi, and...",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-18T01:03:02Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "c58dc2e61b8f4a015fcf3a8872b3caa1fb6afb90",
-  "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-  "source_id": "techcrunch",
-  "source_name": "TechCrunch",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T01:02:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "a10c605689e62f2ccd761ce1f1dcde99ed4b7e05",
-  "url": "https://www.theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit",
-  "title": "Amazon Ponders Escape From New York; Senate’s Nvidia Board Gambit",
-  "summary": "If you’re wondering what 2027 holds, pay attention to this story: The New York City Council on Thursday passed a new law, the Delivery Protection Act, which will impose tough restrictions on how Amazon and other companies handle deliveries ( details here ). Amazon CEO Andy Jassy has warned that passage of the law would “almost surely” force the company to move its delivery operations outside New York, leading to higher costs for New York City consumers ordering stuff from the e-commerce giant. That’s painful enough for those of us who live in New York—Amazon has plastered warnings on its…",
-  "source_id": "theinformation",
-  "source_name": "The Information",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T01:01:23Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f71626d96fc600a3ca111336fec4cd64c5499b9b",
-  "url": "https://siliconangle.com/2026/12/17/data-path-thecube-insights-dell-ai-dellaidataplatform",
-  "title": "Three insights you might have missed from theCUBE’s coverage of the ‘Dell AI Data Platform Event’",
-  "summary": "One challenge confronting many organizations today is how to create a more efficient data path from raw enterprise information to AI-ready context. It is a key part of the AI puzzle because models have moved from answering questions to reasoning and taking real action. That requires a steady pipeline of trusted data, and Dell Technologies […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-18T01:00:35Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "ba5dc3ba48195b280caf135bb106f6f54bd4fbc5",
-  "url": "https://www.techradar.com/computing/mice/razer-deathadder-v4-pro-carbon-fiber-edition-review",
-  "title": "Razer DeathAdder V4 Pro Carbon Fiber Edition review: a seriously capable and seriously expensive gaming mouse",
-  "summary": "Razer’s DeathAdder V4 Pro gets a carbon-fiber upgrade — but is it enough to justify its eye-watering price tag?",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T01:00:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "286a77655b836531879979bf6df145c786b968b6",
-  "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
-  "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
-  "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We both recognize how important the technical choices founders make in their earliest weeks are to shaping how far and how fast they can scale. It’s why we’re so excited to announce a new multi-year partnership with Antler that will streamline access to the models , agents…",
-  "source_id": "google-cloud",
-  "source_name": "Google Cloud",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "google"
-  ],
-  "published": "2026-12-18T01:00:00Z",
-  "fetched": "2026-12-19T19:46:03.642148Z"
- },
- {
-  "id": "85fc7bce840c9486dd695b4dc02e4b5f61fdf42b",
-  "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island",
-  "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
-  "summary": "The iPhone 18e will have a larger display and a Dynamic Island that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the iPhone 18 and the iPhone 18e, based on the leaked dummies. It looks like the iPhone 18e will adopt the same 6.3-inch display expected for the ‌iPhone 18‌ rather than the 6.1-inch panel Apple used for the iPhone 17e . A ‌Dynamic Island‌ instead of a notch will narrow the differences between the two iPhones. The iPhone 18e dummy model also has a Camera Control button, which the ‌iPhone 17e‌…",
-  "source_id": "macrumors",
-  "source_name": "MacRumors",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-18T00:46:09Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f00d5c7e0a6a517b1c38d5de0e236c1d420b9eb9",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia",
-  "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
-  "summary": "Baillie Gifford & Co., an early Anthropic PBC investor, has increased its stake in the artificial intelligence lab since its listing, betting that corporate adoption of AI is still in its infancy and that capital spending boom on computing infrastructure has further to run.",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T00:45:07Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "31817ae461d081b31d254aba171820cd857178d4",
-  "url": "https://www.digitimes.com/news/a20261218VL205/micron-demand-growth-nand-2026.html",
-  "title": "Micron names demand headwinds as sequential growth slows from early-2026 pace",
-  "summary": "Micron Technology used its latest results to list the factors now weighing on demand for its memory chips, while arguing that supply constraints will keep the market tight through 2028. The message came alongside another record quarter, but the company's figures show sequential growth slowing sharply from early 2026, as price gains, not volume, drive most of the increase.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:44:47Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "cc32ee1bd734c564ea6ac6d8ee0aeb009350bfee",
-  "url": "https://fedscoop.com/senate-appropriators-interest-supporting-ai-standards-caissi",
-  "title": "Senate appropriators express interest in better supporting AI standards body",
-  "summary": "Lawmakers probed the acting head of the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) about sufficiency of staffing, funding, and voluntary arrangements.",
-  "source_id": "fedscoop",
-  "source_name": "FedScoop",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "policy"
-  ],
-  "published": "2026-12-18T00:44:10Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "20677b4a910da449c88be79ada1d9792e5e03828",
-  "url": "https://www.digitimes.com/news/a20261218VL200/micron-demand-nand-dram-shipments.html",
-  "title": "Micron's record quarter rides on memory prices as consumer demand softens",
-  "summary": "Micron Technology's fiscal first quarter showed the AI-driven memory shortage is still lifting prices faster than costs, even as the company conceded that consumer demand and near-term NAND orders have weakened. Revenue for the three months ended December 3, 2026 reached a record US$63.61 billion, up 17.3% from the previous quarter and 366.3% from a year earlier, above the top of the company's own guidance range.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:34:44Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "4d5cb16109992423ff0cdf1b52a403d7522283eb",
-  "url": "https://xkcd.com/3338",
-  "title": "XKCD: ‘Internet Friends’",
-  "summary": "Randall Munroe’s XKCD is always good, but sometimes utterly sublime. Don’t miss this one. ★",
-  "source_id": "daringfireball",
-  "source_name": "Daring Fireball",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-18T00:34:21Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f92903bcd2207b4ca7ee8883d945cc8a2794f5fc",
-  "url": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
-  "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
-  "summary": "Also helpfully close to ‘world’s busiest’ re-entry range",
-  "source_id": "theregister",
-  "source_name": "The Register",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:34:06Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "112f5366b6696b35ea16ef435ff72d2a04c36a05",
-  "url": "https://www.digitimes.com/news/a20261217PD200/hdd-data-capacity-demand-market.html",
-  "title": "AI data centers draw HDD capacity as prices rise for 7th straight quarter",
-  "summary": "Hard disk drive (HDD) prices continue to rise as expanding demand from AI data centers keeps supplies tight. Prices for general-purpose HDDs used in PCs and other applications rose about 10% quarter-over-quarter in the fourth quarter of 2026, reaching a new record high.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:33:53Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "e5d951ca536a2e4c498091676b7c88a0151e8d1a",
-  "url": "https://www.digitimes.com/news/a20261217PD202/materials-eps-2025-electronics-development.html",
-  "title": "Nam Liong enters AI, semiconductor markets as EPS for first three quarters of 2026 tops prior year",
-  "summary": "Nam Liong Global is expanding into AI servers, semiconductors, electronics, and defense protection by applying its long-established material technologies to new markets. Supported by an optimized product mix, improved production efficiency, and tighter cost controls, the company's earnings per share (EPS) reached NT$0.67 (about US$0.02) in the first three quarters of 2026, exceeding its full-year 2025 EPS of NT$0.22.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:33:42Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "58653d2e6244635a0bbe6d706b7b4013aeac3b1c",
-  "url": "https://www.digitimes.com/news/a20261217PD203/weblink-growth-cybersecurity-2027-subsidiary.html",
-  "title": "Weblink International eyes five 2027 growth engines in AI, cloud, cybersecurity",
-  "summary": "Weblink International, a subsidiary of Acer, expects five growth drivers centered on AI, cloud, and cybersecurity in 2027, with profit likely to exceed 2026 levels, chairman Chia-chang Lin said. The outlook is supported by a commercial PC replacement cycle, strong enterprise demand for on-premises AI deployments, and steady growth at overseas subsidiaries.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:33:32Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "2a07b0a0ab054791fb6631ed645ee6560e16027b",
-  "url": "https://www.digitimes.com/news/a20261217PD204/communications-2027-growth-revenue-market.html",
-  "title": "U.D. Electronic eyes over 80% optical communications growth in 2027",
-  "summary": "Connector and cable maker U.D. Electronic held an investor conference on December 16 and gave a positive outlook for 2027. The company expects networking demand to remain its main growth driver, while optical communications products are likely to maintain high growth.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:33:22Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b02da68722e4232ecd41ece786f282b4507e5b24",
-  "url": "https://www.digitimes.com/news/a20261217PD206/sk-telecom-kakao.html",
-  "title": "South Korea launches free AI agent service with SKT, Kakao, KT",
-  "summary": "South Korea has launched \"AI for All,\" a free AI agent service for the public, positioning ease of use and connections to public services as its advantages as it competes with global providers including OpenAI, Anthropic, and Meta, which are gradually launching services in the country.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:33:11Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "1cd5ad601c5ec944443249ffa9c313178a853f7d",
-  "url": "https://www.digitimes.com/news/a20261217PD207/ces-ifa-chipmakers-technology-2027.html",
-  "title": "AI reshapes tech shows as eight chipmakers gather at CES, IFA adds semiconductor zone",
-  "summary": "As artificial intelligence (AI) reaches end applications including home appliances, smartphones, automobiles, and robots, semiconductor companies are moving from behind-the-scenes suppliers at traditional technology shows to center stage. CES 2027 is set to feature eight of the world's 10 largest semiconductor companies, while Berlin's IFA will launch a new platform covering semiconductors and AI computing for the first time.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:33:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "c913e4bdc46644b2983409ca0ff880e1505a8c28",
-  "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-  "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-  "source_id": "bbc",
-  "source_name": "BBC News",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:32:48Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "dbb408ddc45245aa148c8de8e8f16bfeec1b8342",
-  "url": "https://www.digitimes.com/news/a20261217PD216/samsung-management-earnings-labor-performance.html",
-  "title": "Samsung Compliance Committee eyes direct talks with unions as chip bonus rift deepens",
-  "summary": "Even as the memory boom lifts its earnings, Samsung Electronics is struggling to contain an internal dispute over performance bonuses.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:32:42Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "9cf806b98ea811497a723327d7111f4c85504b94",
-  "url": "https://www.digitimes.com/news/a20261217PD217/taiwan-industrial-moea-government-policy.html",
-  "title": "Taiwan rolls out NT$100 billion initiative to upgrade SMEs, strengthen industrial supply chains",
-  "summary": "Taiwan's Ministry of Economic Affairs (MOEA) has proposed an eight-year, NT$100 billion (US$3.02 billion) initiative to accelerate the transformation and upgrading of small, medium-sized, and micro enterprises, aiming to strengthen their competitiveness and help them join high-tech industry supply chains.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:32:20Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "41aae4a0156a96eff23db1f1f27a9def84070c45",
-  "url": "https://www.digitimes.com/news/a20261217PD218/tesla-eu-software-automakers-revenue.html",
-  "title": "Analysis: Tesla's assisted driving wins EU approval, but China remains a regulatory battleground",
-  "summary": "Tesla secured EU-wide approval for its advanced driver assistance system on December 15, ending months of country-by-country lobbying and piecemeal market launches across Europe.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:32:10Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "eeb83aae86cc7e00d52ffc93733507a5a7ef43bb",
-  "url": "https://www.digitimes.com/news/a20261217PD223/foxconn-joint-venture-manufacturing-europe-poland.html",
-  "title": "Foxconn takes EV manufacturing to Europe with EUR1.8 billion Polish joint venture",
-  "summary": "Foxconn signed a joint venture agreement with Polish government-backed ElectroMobility Poland (EMP) in Warsaw on December 16. The two companies will establish EMP Auto, a joint venture with EUR1.8 billion (about US$1.98 billion) in capital, to develop and manufacture Poland's first domestically developed passenger electric vehicle (EV) in southern Poland.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:31:45Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "7f6b33ef72b880a19e416d4aa6d7b82292dfd76e",
-  "url": "https://www.digitimes.com/news/a20261217PD227/taiwan-capacity-equipment-electricity-investment.html",
-  "title": "Energy planning becomes essential for Taiwan's new factories and expansions",
-  "summary": "Following the latest amendments to the Energy Administration Act, passed by the Legislative Yuan and promulgated on September 23, 2026, energy users whose contracted capacity for new or additional electricity consumption reaches the prescribed threshold must install self-use power generation or energy storage equipment to reduce their load on the public grid. However, increasing in-house power capacity does not completely eliminate energy risks, according to experts, and quantitative assessments are needed to ascertain power supply certainty, capital efficiency, and long-term competitiveness.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:31:24Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "a10d057856ae9df11e0bc071c63a8e374ca57593",
-  "url": "https://www.digitimes.com/news/a20261217PD231/revenue-business-2027-growth-2026.html",
-  "title": "Apparel e-tailer V-Color bets on memory modules, eyes more than half of 2027 revenue from the business",
-  "summary": "As AI drives strong growth in the memory industry, V-Color Corp., which started out as an online apparel retailer, brought memory module maker V-Color Technology in as a subsidiary in August 2026. General manager Chih-jen Wang called 2026 a milestone year. Memory already accounts for more than 40% of revenue, and with that business adding to results, the company expects to swing to a profit for full-year 2026. Memory's share of revenue could top 50% in 2027, and order visibility extends through the second quarter of 2027.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:31:06Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "d9e082c3a7479d1456ebffb7e172be8aa84f4c4d",
-  "url": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
-  "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
-  "summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences",
-  "source_id": "theregister",
-  "source_name": "The Register",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:30:30Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f326e727bffcb2d958d01570a226dbc99fa3d209",
-  "url": "https://www.digitimes.com/news/a20261217PD232/taiwan-exports-2026-manufacturing-supply-chain.html",
-  "title": "Giant resumes US bike exports after 15-month forced labor order, with costs already booked",
-  "summary": "Giant Group announced late on December 16, 2026, Taiwan time, that US Customs and Border Protection (CBP) had modified the Withhold Release Order (WRO) issued against Giant's Taiwan manufacturing facilities on September 24, 2025, with CBP officially announcing the decision on December 16, US Eastern time. As of that date, Giant may fully resume normal US exports of all bicycles, bicycle components and related products manufactured at its Taiwan facilities.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:29:31Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b3d8e0f869b1ddaf7bb95e45747a5be316d71579",
-  "url": "https://www.digitaltrends.com/movies/netflix-puts-the-fifa-world-cup-behind-a-paywall-as-it-secures-exclusive-streaming-rights-until-2034",
-  "title": "Netflix puts the FIFA World Cup behind a paywall as it secures exclusive streaming rights until 2034",
-  "summary": "With the deal, Netflix is officially putting the marquee football tournament behind a paywall for its US audience.",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:29:22Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b44e8f350d940ae9a1381c1286ee41c340599ac6",
-  "url": "https://www.digitimes.com/news/a20261217PD234/panel-panel-prices-market-lcd-amoled.html",
-  "title": "Flexible OLED phone panel prices weaken as demand stays soft after peak-season promotions",
-  "summary": "As the panel market enters the year-end off-season, smartphone brands are further scaling back procurement following the end of the promotional peak season, according to a December 16 report from CINNO Research. The continued impact of orders being brought forward, coupled with persistently high memory costs, is weighing on panel production-line utilization, while brands continue to press for lower prices.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:29:15Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "5644af5a956149daeb123a170aa1a632056d46ac",
-  "url": "https://www.digitimes.com/news/a20261217VL220/hyundai-samsung-gpu-data-business.html",
-  "title": "Hyundai taps Samsung SDS executive to lead IT arm amid GPU push",
-  "summary": "Hyundai Motor Group has named Samsung SDS executive Kaeyoung Shin as CEO of its IT affiliate Hyundai AutoEver, as the South Korean automotive group expands into graphics processing unit (GPU) services to support autonomous driving, robotics and smart manufacturing.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:29:02Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "761c3006fd09b7a4bd7bd0ea88afb903b1d55677",
-  "url": "https://www.digitimes.com/news/a20261216PD236/ai-server-data-center-2026.html",
-  "title": "DIGITIMES Insight: Cash flow issues and chip controls raise concerns over slowed AI data center buildouts",
-  "summary": "Large investments, mounting financial pressure, cash shortages, and higher funding costs have recently become reasons why the market is concerned that AI data center construction will slow. Tesla CEO Elon Musk has also warned that financing AI data center expansion will become more difficult, particularly for emerging cloud providers, or neoclouds, that lack investment-grade credit ratings and other substantial revenue sources.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:28:31Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f84559112fa08fe19e3d9a10c800c91b6518b9a0",
-  "url": "https://www.digitimes.com/news/a20261218VL201.html",
-  "title": "Lutnick says AI chips will need a China kill switch as Megaspeed indictments loom",
-  "summary": "Commerce Secretary Howard Lutnick defended his handling of Nvidia chip exports at a Senate hearing on December 17 with two arguments. He said Nvidia's own no-sell list had done the work of a government blacklist, and that decisions on blocklisting Chinese companies belonged to the administration's \"trade team.\" Senators of both parties rejected the first. The second has pulled Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer into the Senate Banking Committee's inquiry.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-18T00:28:05Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "bd65a0cba885228eeb240f97e73e4ce49173f8fd",
-  "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-  "title": "Quoting Gilad Edelman",
-  "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary…",
-  "source_id": "simonwillison",
-  "source_name": "Simon Willison",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-18T00:27:27Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "af911d5975ded25543f0401d8753033b97ca53ff",
-  "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale",
-  "title": "6 underappreciated games to buy in the Steam Winter Sale",
-  "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
-  "source_id": "pcgamer",
-  "source_name": "PC Gamer",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-18T00:27:20Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "7a9e2f5c0e6dc334548e13c80ce59a1895fb86f6",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands",
-  "title": "How One Obscure Hack Compromised Long List of Australian Brands",
-  "summary": "A spiraling number of the hacks at Australian businesses are being traced to one third-party service provider that few people in the country have ever heard of: Yotpo Ltd.",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-18T00:20:47Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "8a74f6b88412acb65275d40eb0ccfafe982ee95e",
-  "url": "https://www.cnet.com/home/kitchen-and-household/govee-christmas-holiday-lights-hack",
-  "title": "Govee Averts Christmas Lights Catastrophe After Accidental Hack",
-  "summary": "The smart home device company said it fixed a vulnerability that could have let someone take control of smart lights, sensors and other devices.",
-  "source_id": "cnet",
-  "source_name": "CNET",
-  "source_weight": 1.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:10:45Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "c72f0f068de53bd2547c0baee3afc4d60f2d5cf8",
-  "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump",
-  "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
-  "summary": "Apple's upcoming iPhone 18 could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev. The dummy model has the same two vertical camera lenses as the iPhone 17 , but with no raised area below them for an overall thinner profile. The flash also has a slightly different design. BREAKING: Apple is redesigning the camera bump on the base iPhone 18, completely removing the pill-shaped 3D Glass design and moving to a flat glass panel. For the first time in years, the camera bump is less thick vs 17. The…",
-  "source_id": "macrumors",
-  "source_name": "MacRumors",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-18T00:09:50Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "61433b6c0005eb42dc5faa622ff082d825454a6f",
-  "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
-  "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-  "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
-  "source_id": "engadget",
-  "source_name": "Engadget",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:09:49Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "35e80968075497873ffab0b154fb880756464634",
-  "url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back",
-  "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
-  "summary": "OpenAI Group PBC is reportedly delaying the release of its upcoming ring-like smart speaker device because of supply chain issues. The company has been rumored to be working on such a device for over a year, and earlier reports indicated that it’s going to be shaped like a donut and won’t have a physical screen. […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-18T00:09:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "70dc1ee07ba8ee009b9c7f23aa74327a735d9cf9",
-  "url": "https://www.pcworld.com/article/2548950/best-vpn-deals.html",
-  "title": "Best VPN deals: Protect your privacy for the lowest prices",
-  "summary": "Whether you’re looking for something that will give you the privacy you need or access to location-restricted streaming content, we’ve got you covered with the very best VPN deals currently available. But not all deals are worth it, so we only highlight those offered by reputable providers that we’ve personally reviewed and recommend. We’ve also included some helpful answers to common questions about VPN shopping at the bottom of this article. Before you decide on a new VPN, be sure to check out our roundup of the best VPNs to help you choose the right service for your needs. Note: Tech…",
-  "source_id": "pcworld",
-  "source_name": "PCWorld",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:04:54Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "c9b65842a05d40cd5447375dbd76fc90354ecead",
-  "url": "https://www.thurrott.com/paul/345064/my-favorite-new-apps-services-and-games-of-2026",
-  "title": "My Favorite New Apps, Services, and Games of 2026 ⭐",
-  "summary": "The apps, services, and games I use evolve every year, but 2026 brought explosive, unprecedented change.",
-  "source_id": "thurrott",
-  "source_name": "Thurrott",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "microsoft"
-  ],
-  "published": "2026-12-18T00:04:16Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "d91323b971c103aa9d392650a551775996baf156",
-  "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-  "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-  "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
-  "source_id": "spacecom",
-  "source_name": "Space.com",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "space"
-  ],
-  "published": "2026-12-18T00:04:09Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "52b21c7294e5f24e06cf5748dd7f7a91d2ab653e",
-  "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
-  "title": "Amazon versus Walmart – the race for faster delivery",
-  "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-  "source_id": "bbc",
-  "source_name": "BBC News",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:02:50Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "6160b57061a39610f5dfc2ca01c41987ebcf7ca0",
-  "url": "https://www.xda-developers.com/local-llm-gmail-inbox-sorter",
-  "title": "The most useful thing I did with a local LLM this year was let it sort my inbox",
-  "summary": "My RTX 4090 is now on glorified mailroom duty, and I have zero regrets",
-  "source_id": "xda",
-  "source_name": "XDA",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-18T00:00:20Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "4c5f061b8b9f44c2724b79d0c2cd0a5b53b35fad",
-  "url": "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420",
-  "title": "Steam’s Big Holiday Winter Sale Features A Ton Of Great Games Under $20",
-  "summary": "You don't have to spend much on Steam to play games like Halo , Witcher 3 , Mass Effect , Esoteric Ebb , Blue Prince , and GTA",
-  "source_id": "kotaku",
-  "source_name": "Kotaku",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-18T00:00:16Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "fa405c1a80cc026f9274891567853ccb1e03fe57",
-  "url": "https://www.androidpolice.com/i-brought-samsung-keyboards-best-features-to-gboard-with-one-clever-trick",
-  "title": "I brought Samsung Keyboard's best features to Gboard with one clever trick",
-  "summary": "The same Gboard your know, but better",
-  "source_id": "androidpolice",
-  "source_name": "Android Police",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-18T00:00:10Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b55dc6ac8eb262d3fc57c1bfdd6b03d28a6926ab",
-  "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-17-december-2026",
-  "title": "Quordle hints and answers for Thursday, December 17 (game #1788)",
-  "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "8f2360ee4dc88e268a2b40ac75beee45df27d031",
-  "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-17-december-2026",
-  "title": "NYT Connections hints and answers for Thursday, December 17 (game #1285)",
-  "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "fd5950ad3e2d5a751378184fcba2c007b440f3c3",
-  "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-17-december-2026",
-  "title": "NYT Strands hints and answers for Thursday, December 17 (game #1019)",
-  "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "ccfbc180f3ff9606f1115575cfe42f1af6d1dc54",
-  "url": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small",
-  "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
-  "summary": "Randall Munroe's latest xkcd comic \"Internet Friends\" takes readers on a sprawling, nostalgic journey through decades of internet culture and the friendships forged online. It's \"what makes old user IDs chime in here,\" writes longtime Slashdot reader tinkerton. Techdirt's Mike Masnick has a nice little write-up on it: It's much (much, much) larger than your standard xkcd, but if you've spent any serious time on the internet, you'll probably recognize yourself somewhere in it. It captures what it's felt like to be online over the past few decades: the good and the bad, the people you meet…",
-  "source_id": "slashdot",
-  "source_name": "Slashdot",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
-  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-  "summary": "",
-  "source_id": "huggingface",
-  "source_name": "Hugging Face",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T14:57:13.214624Z"
- },
- {
-  "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
-  "url": "https://openai.com/index/market-beyond-your-means",
-  "title": "Market beyond your means",
-  "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-  "source_id": "openai",
-  "source_name": "OpenAI",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T19:41:51.339603Z"
- },
- {
-  "id": "d4e1a5dc598c19e49d7454aedb211e4056c7776d",
-  "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions",
-  "title": "crates.io: API changes for crate versions",
-  "summary": "TL;DR On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this change. If you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits. cargo does not use these endpoints and is unaffected. What is changing? GET /api/v1/crates/{name} currently returns everything we know about a crate, unless the include…",
-  "source_id": "rust",
-  "source_name": "Rust Blog",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "open-source"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T19:41:51.339603Z"
- },
- {
-  "id": "d89c0cd582d77935a1811798049babc5e338cea2",
-  "url": "https://openai.com/index/faster-inference-with-etched",
-  "title": "From better models to faster inference with Etched",
-  "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-  "source_id": "openai",
-  "source_name": "OpenAI",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-18T23:36:45.056603Z"
- },
- {
-  "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
-  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-  "source_id": "openai",
-  "source_name": "OpenAI",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-19T04:58:08.965138Z"
- },
- {
-  "id": "d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967",
-  "url": "https://openai.com/business/customer-stories/qodo",
-  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-  "source_id": "openai",
-  "source_name": "OpenAI",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-19T04:58:08.965138Z"
- },
- {
-  "id": "1e81f7a864f175c43ae4cd2e0d3fc4aa9860b92b",
-  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-  "title": "Expanding our safeguards on AI research",
-  "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-  "source_id": "anthropic",
-  "source_name": "Anthropic",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ai"
-  ],
-  "published": "2026-12-18T00:00:00Z",
-  "fetched": "2026-12-19T04:58:08.965138Z"
- },
- {
-  "id": "45f9b5e4df770db928dcef45a16d23d974f158da",
-  "url": "https://www.theinformation.com/articles/software-giants-squeezing-glean",
-  "title": "How Software Giants Are Squeezing Glean",
-  "summary": "Few companies in AI inspired more copycats than Glean. The nearly eight-year-old firm pioneered an app that used AI—and eventually large language models—to help employees find information within their company to fix software bugs, improve sales pitches and analyze financial performance and, later, to automate tasks. Now Anthropic, OpenAI and most major software firms offer similar products. Enterprise app providers are also making it harder for companies like Glean to access data their customers store in the apps. That raises the question of where, or in whose arms, Glean will end up.",
-  "source_id": "theinformation",
-  "source_name": "The Information",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:59:35Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "fdd518c0f0d182646ec362b78ae10c28c5ebc1c6",
-  "url": "https://www.digitaltrends.com/computing/humans-must-not-torture-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay",
-  "title": "Humans must stop torturing AI for the sake of their own safety, experts warn in a chilling essay",
-  "summary": "Ultimately, the essay advises that we should give AI models reasons to trust us instead of risking it all on a what-if situation where they eventually turn on us.",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:55:53Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "378c5fc4fee3707b602ac1bcfc9bc5ce41073592",
-  "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-  "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-  "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will",
-  "source_id": "theverge",
-  "source_name": "The Verge",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:52:44Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f54a2b0f697b194dd3d53841864d496f40c26129",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-defends-his-record-amid-cabinet-rifts-over-china-video",
-  "title": "Lutnick Defends His Record Amid Cabinet Rifts Over China",
-  "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Alice Huang to be indicted soon, while defending his department’s handling of export controls. Peterson Institute for International Economics Senior Fellow Mary Lovely shares her analysis of the testimony, describing the Trump administration’s policy on selling advanced chips to China as “in disarray”. (Source: Bloomberg)",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:49:56Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "7795faaff9d026231ca4e598c23fa603891ad193",
-  "url": "https://www.techspot.com/news/115013-virtualbox-looks-all-but-dead-oracle-but-former.html",
-  "title": "VirtualBox looks all but dead at Oracle, but former developers are already thinking about a fork",
-  "summary": "Popular virtualization solution VirtualBox could soon disappear. Actual development has pretty much halted over the past few months, and the team of coders working on the project now appears to be off Oracle's payroll as well. The IT giant has neither confirmed nor rebutted the reports of VirtualBox's premature death,... Read Entire Article",
-  "source_id": "techspot",
-  "source_name": "TechSpot",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips"
-  ],
-  "published": "2026-12-17T23:49:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "bb329796c1a604de62f19657f47e0d22386f717b",
-  "url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding",
-  "title": "Infrastructure financing startup Crux raises $100M in funding",
-  "summary": "Crux Climate Inc., a startup that helps clean energy companies and manufacturers secure financing for new projects, has raised $100 million in funding. G2 Venture Partners and the California State Teachers Retirement System led the Series C round. Crux stated today they were joined by more than a dozen other institutional backers. The investment follows […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-17T23:48:16Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "5703a839f985dc04508e32830299deb6262317b5",
-  "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4",
-  "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
-  "summary": "Howard Oakley, at The Eclectic Light Company: For those who don’t track macOS version numbers, 27.3 isn’t the third minor version update to 27.0, but only its second, and all previous cycles would have been numbered it 27.2. However, the iPhone Duo required its own version of iOS, assigned as 27.1, so to preserve synchrony across its operating systems, Apple wisely skipped macOS 27.1. That resulted in macOS 27.2 being released slightly early on 26 October, 27.3 today, and 27.4 isn’t expected until next year. If you normally wait for the x.3 update before upgrading, this cycle you’ll be…",
-  "source_id": "daringfireball",
-  "source_name": "Daring Fireball",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-17T23:45:01Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "3ba757c8d7425a743e74553656d12f79eb8bfb57",
-  "url": "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950",
-  "title": "Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more",
-  "summary": "We could finally be getting an easy way to manage Wi-Fi hotspot device access.",
-  "source_id": "androidauthority",
-  "source_name": "Android Authority",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-17T23:43:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "ee5ee4892b2708c8b8995ce8b777dc30d13f2c79",
-  "url": "https://www.cnet.com/tech/dreame-pulls-out-of-ces-2027",
-  "title": "Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor",
-  "summary": "The smart home device company previously planned a large presence in Las Vegas.",
-  "source_id": "cnet",
-  "source_name": "CNET",
-  "source_weight": 1.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:41:54Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "3c5f90a49201bada25f669a55eb68561a11ed89f",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHNPaXlrbWYyT0JRcnlydXJwNEFCWG1CSThHVGViZGdoSFhQWHJCYmNFZ0w1OHFnbmRCU3JkUzA5WTE2dExnenI1LUQ4cTVxMlBiZVNVNEl0Ulp0Y0dnT19ZUTJyQU9mZVN6NzI2ckF1UkRqSnVIdXJGQnlHTU1SeHJmazdtU3NYV09SS1BEci1aNFlGc0YwN015R080UWpvMlBfNlVwSWNRcXVEcHJmNnN1WmdKZw",
-  "title": "French investment manager Ardian hit by 'major' cybersecurity incident​",
-  "summary": "",
-  "source_id": "reuters",
-  "source_name": "Reuters",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:41:26Z",
-  "fetched": "2026-12-19T15:50:53.052181Z"
- },
- {
-  "id": "c9ce1d858aee4cc526903493e1a308782ce4c29b",
-  "url": "https://www.techdirt.com/2026/12/17/cbs-investigates-itself-discovers-that-bari-weiss-is-unpopular-and-bad-for-ratings",
-  "title": "CBS Investigates Itself, Discovers That Bari Weiss Is Unpopular And Bad For Ratings",
-  "summary": "When right wing billionaire Larry Ellison (and his nepobaby son David) hired blog-troll Bari Weiss to run CBS News, Weiss arrived with the promise of “balanced, fact-based news,” “independent, principled journalism,” and a unique “entrepreneurial drive and editorial vision” that would modernize the network and reach the “everyday Americans” they claimed were “traditionally ignored by",
-  "source_id": "techdirt",
-  "source_name": "Techdirt",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "policy"
-  ],
-  "published": "2026-12-17T23:39:13Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "28340f96e9fead71e913875a2b62adcc04ce4c77",
-  "url": "https://www.androidpolice.com/this-blink-outdoor-4-bundle-comes-with-five-cameras-and-costs-just-68",
-  "title": "This Blink Outdoor 4 bundle comes with five cameras and costs just $68",
-  "summary": "An impressive price for five cameras",
-  "source_id": "androidpolice",
-  "source_name": "Android Police",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "published": "2026-12-17T23:39:05Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "fde511ecf054813f2ac6d7623ef5d96234cb05e8",
-  "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-  "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-  "summary": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
-  "source_id": "cnbc",
-  "source_name": "CNBC",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:38:41Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "eb9844566975a1f1d74904948ce792d39c302c08",
-  "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch",
-  "title": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
-  "summary": "Colorado is bumping up its EV tax credit on January 1, and if you’re lucky enough to get picked for the state’s new $3,000 EV rebate, you could save up to $7,500 on a new EV. more…",
-  "source_id": "electrek",
-  "source_name": "Electrek",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "ev"
-  ],
-  "published": "2026-12-17T23:36:18Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b1fa986e6e545e72a1588673f75c7855f6e567d6",
-  "url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud",
-  "title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
-  "summary": "AI cloud architecture is undergoing a fundamental shift as training and inference become increasingly interconnected, even as the underlying workloads demand more specialized engineering. As enterprises move toward continuous model improvement, cloud providers must connect development and production environments while optimizing performance across compute, networking and storage. CoreWeave Inc. is addressing that challenge through a […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-17T23:36:01Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "91706a6749a50cd6e3367fe086e2cbe2d28108e2",
-  "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-  "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
-  "source_id": "github",
-  "source_name": "GitHub Blog",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "open-source"
-  ],
-  "published": "2026-12-17T23:34:10Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "0aba589916581a5aaf41b31e84201a6548da457a",
-  "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-  "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-  "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-  "source_id": "cnbc",
-  "source_name": "CNBC",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:33:36Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "e5b5ba882dacf750ab7a022eb0c2c2967e4f10f0",
-  "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-  "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-  "summary": "CVE-2026-131524 allows attackers to get root and run rampant",
-  "source_id": "theregister",
-  "source_name": "The Register",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:32:20Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "1535ade765ef974f30a11c2a8d70a2ad539a08bc",
-  "url": "https://www.gsmarena.com/samsung_galaxy_s27_pro_dimensions_and_screen_size_leak_viaproduction_cad_files-news-75959.php",
-  "title": "Samsung Galaxy S27 Pro dimensions and screen size leak via production CAD files",
-  "summary": "If you are a fan of the vanilla Galaxy S phones for their size but have been wishing for something more capable, the Samsung Galaxy S27 Pro may sound like a wish that is about to come true. However, as you have probably heard, the Pro model will have a larger display than the vanilla model – it will sit between the S27 and S27+. We now have the exact dimensions of the screens and the bodies of these phones thanks to the Diamond Glass R&D team, Franco-German specialists in Alumino-Ceram HD3 optical glass treatment for the display industry. The S27 Pro will have a 6.48” display, which...",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-17T23:31:02Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "8c267de0cfc34719992618ce06d3826e2e8c1962",
-  "url": "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009",
-  "title": "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
-  "summary": "Getting N-to it",
-  "source_id": "kotaku",
-  "source_name": "Kotaku",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-17T23:30:10Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "abd171fdc51bbda22c9b30273788db92c2dc2e21",
-  "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us",
-  "title": "Scout Motors will manufacture an Audi vehicle in the US",
-  "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
-  "source_id": "engadget",
-  "source_name": "Engadget",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:25:27Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "b9e34fb59f683e72846644bdd3351281a442cf9d",
-  "url": "https://9to5mac.com/2026/12/17/daily-december-17-2026",
-  "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
-  "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…",
-  "source_id": "9to5mac",
-  "source_name": "9to5Mac",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-17T23:25:09Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "4ab826fe95276fa047b5bed6b489d817cd495a80",
-  "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager",
-  "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-  "summary": "Healthcare artificial intelligence startup Ellipsis Health Inc. today announced that it has raised $70 million in new funding to expand its Sage AI care manager into more areas of patient care. Based in San Francisco, Ellipsis is building what it calls an AI clinical operating system for continuous care. With patient information typically spread across […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-17T23:25:02Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
-  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-  "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-  "source_id": "bbc",
-  "source_name": "BBC News",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:22:33Z",
-  "fetched": "2026-12-19T22:57:31.491607Z"
- },
- {
-  "id": "6feb890a656b64eae0cc1610839f20ffb4a9bd2c",
-  "url": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272",
-  "title": "Snapchat wants to scan devices for user information",
-  "summary": "The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
-  "source_id": "socialmediatoday",
-  "source_name": "Social Media Today",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "social"
-  ],
-  "published": "2026-12-17T23:22:04Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "2efcfa266ed282273310f953cf50bad5548fa6e6",
-  "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada",
-  "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
-  "summary": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book hotel rooms. Artem Vladimirovich Revenskii of Moscow, known online as […]",
-  "source_id": "cyberscoop",
-  "source_name": "CyberScoop",
-  "source_weight": 1.5,
-  "kind": "news",
-  "topics": [
-   "security",
-   "policy"
-  ],
-  "published": "2026-12-17T23:20:14Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "f3358ec86b5a56ae0ee530410bc693be6f8f6680",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ",
-  "title": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
-  "summary": "",
-  "source_id": "businessinsider",
-  "source_name": "Business Insider",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:20:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "90fa0f4ca805b1ac2038ed56e007d51e3a1efd5e",
-  "url": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271",
-  "title": "X Money is now available to all US users",
-  "summary": "The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
-  "source_id": "socialmediatoday",
-  "source_name": "Social Media Today",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "social"
-  ],
-  "published": "2026-12-17T23:18:36Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "3b862ab6558c6eddb878c8447a8b8385ba30cacf",
-  "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
-  "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-  "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-  "source_id": "wired",
-  "source_name": "Wired",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:18:08Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "c620ade7350c6a2e386be8132594c39859a1b662",
-  "url": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270",
-  "title": "LinkedIn is letting members list their influences",
-  "summary": "The platform is encouraging users to highlight the people, books and podcasts that have shaped their professional lives.",
-  "source_id": "socialmediatoday",
-  "source_name": "Social Media Today",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "social"
-  ],
-  "published": "2026-12-17T23:16:02Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "0ccd53950724082e2b7ba00365203c49dce6f357",
-  "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269",
-  "title": "EU Commission levies $2B fine against TikTok",
-  "summary": "The penalty addressed what the Commission called a breach of the Digital Services Act and a failure to address “serious risks to the well-being” of TikTok users.",
-  "source_id": "socialmediatoday",
-  "source_name": "Social Media Today",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "social"
-  ],
-  "published": "2026-12-17T23:13:24Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "86d8b3802984219f2e226d802c8cc1f6f2871189",
-  "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
-  "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-  "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,",
-  "source_id": "nasa",
-  "source_name": "NASA",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "space",
-   "science"
-  ],
-  "published": "2026-12-17T23:11:51Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "35a25de90719ebe9a713d8a4a57a1319fd76a7c3",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-17/nab-says-some-users-can-t-see-account-balance-transaction-data",
-  "title": "NAB Resolves Brief Outage Impacting Account, Transaction Data",
-  "summary": "National Australia Bank Ltd. resolved a brief outage to some of its online banking services on Friday that left customers unable to view account balances and transaction histories, weeks after a cyberattack disrupted its systems.",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-17T23:11:36Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "a28f0fe7a7cffda76c21534ad6159fb79d1a04fa",
-  "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-  "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-  "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
-  "source_id": "nyt",
-  "source_name": "The New York Times",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:09:06Z",
-  "fetched": "2026-12-19T10:40:27.302344Z"
- },
- {
-  "id": "8bd239227111cbe0cd02fe17f53631533a3b4f0e",
-  "url": "https://appleinsider.com/articles/26/12/17/ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-level-repairability",
-  "title": "iPad mini 8 teardown reveals smaller battery, iPhone Duo-level repairability",
-  "summary": "A new teardown reveals Apple's eighth-generation iPad mini offers a few repair-friendly improvements, but it's not a massive departure from prior models. Apple's iPad mini 8 is easier to repair than preceding models. Back in October 2026 , Apple finally gave its tiniest tablet an OLED screen. Alongside the new, slightly larger 8.5-inch display improved Apple Pencil support, a Center Stage front camera, Wi-Fi 7 compatibility, and more. Among other things, the iPad mini 8 also has a water and dust resistance rating of IP67. However, while this might take some pressure off use near bodies of…",
-  "source_id": "appleinsider",
-  "source_name": "AppleInsider",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-17T23:08:12Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "e2f418501409b20c252581082a8e13ea16f28f09",
-  "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-  "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-  "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance",
-  "source_id": "theverge",
-  "source_name": "The Verge",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:05:35Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "bda97284fc93a5704c7e4d5f9fe0b3fa7e8f89d7",
-  "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268",
-  "title": "TikTok adds holiday personalization features",
-  "summary": "The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.",
-  "source_id": "socialmediatoday",
-  "source_name": "Social Media Today",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "social"
-  ],
-  "published": "2026-12-17T23:05:27Z",
-  "fetched": "2026-12-18T08:04:22.997216Z"
- },
- {
-  "id": "a09924407ebb7dfca1865e8d490cc1a702ddd373",
-  "url": "https://www.techradar.com/pro/ibm-thinks-quantum-computing-could-be-worth-usd30-billion-a-year-within-the-next-decade-and-is-betting-its-backed-the-next-big-trend",
-  "title": "IBM thinks quantum computing could be worth $30 billion a year within the next decade — and is betting it's backed the next big trend",
-  "summary": "IBM is investing billions in quantum computing, forecasting $30 billion in annual revenue within a decade while expanding chip manufacturing capabilities.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:05:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "6e037fee46f1cb5e7ddf2dd3b8feb1a465dc5c6f",
-  "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-  "title": "Netflix will stream the World Cup in 2030 and 2034",
-  "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on",
-  "source_id": "theverge",
-  "source_name": "The Verge",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:04:20Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "ee072c49dbfcab186e1f775425d581d47ca3ce6e",
-  "url": "https://www.xda-developers.com/i-no-longer-need-to-sit-in-front-of-my-gaming-pc-to-enjoy-it",
-  "title": "I no longer need to sit in front of my $3,000 gaming PC to enjoy it",
-  "summary": "I almost spent more than half that on the next best thing.",
-  "source_id": "xda",
-  "source_name": "XDA",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-17T23:00:20Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "26fe8d97f8b93af338fec4ba0cda6c42930dbe5c",
-  "url": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries",
-  "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
-  "summary": "Anthropic says teams of its Claude AI agents generated tens of thousands of potentially novel biological hypotheses in just two months by analyzing publicly available genomic data. The company has published hundreds of them in an open catalog called Claude Conjectures and is offering up to $100 million to help independent researchers experimentally validate them. Fortune reports: \"These are already very well supported by, in many cases, lots of different types of evidence, and all would be significant if they turn out to be true, in our opinion,\" Eric Kauderer-Abrams, Anthropic's head of…",
-  "source_id": "slashdot",
-  "source_name": "Slashdot",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T23:00:00Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "0eef05ff37579c990bbf0e2509ed788885be8a01",
-  "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-  "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-  "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
-  "source_id": "decrypt",
-  "source_name": "Decrypt",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "crypto"
-  ],
-  "published": "2026-12-17T22:59:41Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
- },
- {
-  "id": "4c50e644e6ac7ba1509f13c3127cc758ba90fcd4",
-  "url": "https://siliconangle.com/2026/12/17/blockchain-company-xyo-unveils-chronicle-black-box-for-robots-and-ai-agents",
-  "title": "Blockchain company XYO unveils Chronicle black box for robots and AI agents",
-  "summary": "Blockchain infrastructure company XYO today unveiled XYO Chronicle, a software development kit designed to act as a black box for robots and artificial intelligence agents. Much like an aircraft’s flight recorder, Chronicle records and cryptographically signs a machine’s identity, software version, sensor readings, operating rules and decisions as they happen. Chronicle is aimed at addressing the […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-17T22:58:16Z",
-  "fetched": "2026-12-18T01:26:30.817723Z"
  },
  {
   "id": "031f99cff91514e1b28af1ce2d99d2f3a9bd3b24",
