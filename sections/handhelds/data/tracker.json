@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-20T01:24:48Z",
+ "updated": "2026-12-20T07:03:54Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -46,7 +46,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -91,7 +91,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -136,7 +136,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   }
  },
  "firmware": {
@@ -167,7 +167,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "bazzite": {
    "releases": [
@@ -212,7 +212,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "rocknix": {
    "releases": [
@@ -313,7 +313,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "knulli": {
    "releases": [
@@ -374,7 +374,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "onion": {
    "releases": [
@@ -499,7 +499,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "spruce": {
    "releases": [
@@ -624,7 +624,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "minui": {
    "releases": [
@@ -749,7 +749,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "nextui": {
    "releases": [
@@ -874,7 +874,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "crossmix": {
    "releases": [
@@ -911,39 +911,39 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-20T01:24:48Z"
+   "checked": "2026-12-20T07:03:54Z"
   }
  },
  "games": {
   "730": {
    "name": "Counter-Strike: Global Offensive",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "570": {
    "name": "Dota 2",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "578080": {
    "name": "PUBG: BATTLEGROUNDS",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "2694490": {
    "name": "Path of Exile 2",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "4262460": {
    "name": "ROB RUN",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1172470": {
    "name": "Apex Legends",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1030300": {
    "name": "Hollow Knight: Silksong",
@@ -953,42 +953,42 @@
   "440": {
    "name": "Team Fortress 2",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "431960": {
    "name": "Wallpaper Engine",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "3240220": {
    "name": "Grand Theft Auto V Enhanced",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "230410": {
    "name": "Warframe",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "236390": {
    "name": "War Thunder",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "359550": {
    "name": "Tom Clancy's Rainbow Six Siege",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "2767030": {
    "name": "Marvel Rivals",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1174180": {
    "name": "Red Dead Redemption 2",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1091500": {
    "name": "Cyberpunk 2077",
@@ -998,47 +998,47 @@
   "413150": {
    "name": "Stardew Valley",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "4115450": {
    "name": "Phantom Blade Zero",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "438100": {
    "name": "VRChat",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "381210": {
    "name": "Dead by Daylight",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1203220": {
    "name": "NARAKA: BLADEPOINT",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1623730": {
    "name": "Palworld",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "108600": {
    "name": "Project Zomboid",
    "deck": 3,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "221100": {
    "name": "DayZ",
    "deck": 1,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "553850": {
    "name": "HELLDIVERS 2",
    "deck": 2,
-   "checked": "2026-12-13T05:46:57Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1086940": {
    "name": "Baldur's Gate 3",
@@ -1048,7 +1048,7 @@
   "227300": {
    "name": "Euro Truck Simulator 2",
    "deck": 3,
-   "checked": "2026-12-13T05:49:53Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1426210": {
    "name": "It Takes Two",
@@ -1083,7 +1083,7 @@
   "550": {
    "name": "Left 4 Dead 2",
    "deck": 3,
-   "checked": "2026-12-13T05:49:53Z"
+   "checked": "2026-12-20T07:03:54Z"
   },
   "1222670": {
    "name": "The Sims 4",
@@ -2121,67 +2121,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 1,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 3,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-20T01:24:48Z",
+   "checked": "2026-12-20T07:03:54Z",
    "items": 4,
    "error": ""
   },
@@ -2193,8 +2193,8 @@
   },
   "deck": {
    "ok": true,
-   "checked": "2026-12-19T15:36:11Z",
-   "items": 2,
+   "checked": "2026-12-20T07:03:54Z",
+   "items": 25,
    "error": ""
   },
   "wikidata": {
