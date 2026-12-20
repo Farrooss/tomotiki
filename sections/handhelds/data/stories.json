@@ -15,7 +15,9 @@
    "de08a36665b59ac84d5091f9606a77a7c1ebb240",
    "19e9aef302e6a0b75e4470f972422df240efb6ea",
    "052c7385eb38cfddf39eb139e74015d0f57535d7",
-   "810ea2030a5bcc56a14b5b7d3e552116a36e4609"
+   "810ea2030a5bcc56a14b5b7d3e552116a36e4609",
+   "2db07c8c41fe1c9f8861af9b2481a7f66825329c",
+   "ce2d3f8798a0cb0918fab887af38294a2bcd1a09"
   ],
   "lead_article_id": "d730f21b8037184b309b75f960feb3b040cb89ed",
   "url": "https://retrohandhelds.gg/retroids-not-done-yet-heres-our-first-look-at-the-retroid-pocket-flip-3",
@@ -37,9 +39,9 @@
   "topics": [
    "android"
   ],
-  "score": 2.206941,
+  "score": 2.030184,
   "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-19T12:45:43Z",
+  "last_updated": "2026-12-20T00:56:15Z",
   "pulse": [
    0,
    0,
@@ -47,7 +49,7 @@
    0,
    0,
    0,
-   0,
+   1,
    0
   ]
  },
@@ -76,7 +78,7 @@
   "topics": [
    "android"
   ],
-  "score": 2.027129,
+  "score": 1.864774,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-19T16:00:00Z",
   "pulse": [
@@ -112,9 +114,43 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.135785,
+  "score": 1.044819,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-19T14:15:09Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "91b43d77c56b8a9e39c4a7a562ac8be7d55ae8e0",
+  "article_ids": [
+   "91b43d77c56b8a9e39c4a7a562ac8be7d55ae8e0"
+  ],
+  "lead_article_id": "91b43d77c56b8a9e39c4a7a562ac8be7d55ae8e0",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0U5VVRpaElxZndZZVIzZEhBSU5FSGpxTDZ0dW1MbTl4MmltSVJaVkRUNnpXTC03Q0pzckotM05nOTRTNVpkVXpRUUQwOFE5Y3d3WllwT2RTV1FKdGFMLUFVM2x0eklFRHBDWmlRQ1E3OG9YR1lUX3RZR0EtbWhfYW81bzRQYXp4TlV1RXltZ3M",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "I installed RetroArch on my old TV, and it runs games I never expected it to handle",
+  "headline": "I installed RetroArch on my old TV, and it runs games I never expected it to handle",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.886154,
+  "first_seen": "2026-12-19T23:00:14Z",
+  "last_updated": "2026-12-19T23:00:14Z",
   "pulse": [
    0,
    0,
@@ -146,7 +182,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.765066,
+  "score": 0.697204,
   "first_seen": "2026-12-19T13:15:00Z",
   "last_updated": "2026-12-19T13:15:00Z",
   "pulse": [
@@ -158,6 +194,48 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "a21356325bf0c044ca221f4a941e70872e02ab54",
+  "article_ids": [
+   "a21356325bf0c044ca221f4a941e70872e02ab54",
+   "dfc9cd0d999b2d4de169400e3b844867a2260bb8",
+   "7da181a943eea764f74420bf77c5cfeab9ff14b4",
+   "d0016bf43e167df288d54c195f0eab2ed4730b5e",
+   "e1b17a5c4997a717e7dca7bfcc0d211c3c5bf0a4",
+   "a54063c3ca9894b7f3d08f5bfcae9166c0e88407",
+   "fae772883a2385f411c2911e25352dcc3df4fa97"
+  ],
+  "lead_article_id": "7da181a943eea764f74420bf77c5cfeab9ff14b4",
+  "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
+  "headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
+  "rewritten": false,
+  "description": "Anbernic has finally revealed RG 47G1 pricing and availability, with its Snapdragon G1 Gen 2 vertical handheld launching December 19 from $139.99.",
+  "outlets": [
+   "Retro Handhelds",
+   "Notebookcheck",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.66478,
+  "first_seen": "2026-12-17T15:53:00Z",
+  "last_updated": "2026-12-20T01:16:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
   ]
  },
  {
@@ -180,7 +258,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.741863,
+  "score": 0.577508,
   "first_seen": "2026-12-19T09:43:00Z",
   "last_updated": "2026-12-19T09:43:00Z",
   "pulse": [
@@ -212,7 +290,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.738988,
+  "score": 0.57527,
   "first_seen": "2026-12-19T08:27:21Z",
   "last_updated": "2026-12-19T08:27:21Z",
   "pulse": [
@@ -246,7 +324,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.73759,
+  "score": 0.574181,
   "first_seen": "2026-12-19T09:39:00Z",
   "last_updated": "2026-12-19T09:39:00Z",
   "pulse": [
@@ -280,7 +358,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.437929,
+  "score": 0.340909,
   "first_seen": "2026-12-19T05:35:04Z",
   "last_updated": "2026-12-19T05:35:04Z",
   "pulse": [
@@ -314,7 +392,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.322246,
+  "score": 0.250855,
   "first_seen": "2026-12-19T02:02:39Z",
   "last_updated": "2026-12-19T02:02:39Z",
   "pulse": [
@@ -351,7 +429,7 @@
    "linux",
    "emulation"
   ],
-  "score": 0.293068,
+  "score": 0.228141,
   "first_seen": "2026-12-18T14:37:08Z",
   "last_updated": "2026-12-18T14:37:08Z",
   "pulse": [
@@ -388,7 +466,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.224262,
+  "score": 0.174578,
   "first_seen": "2026-12-15T08:00:55Z",
   "last_updated": "2026-12-18T17:43:02Z",
   "pulse": [
@@ -424,7 +502,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.213114,
+  "score": 0.1659,
   "first_seen": "2026-12-18T12:15:00Z",
   "last_updated": "2026-12-18T12:15:21Z",
   "pulse": [
@@ -456,7 +534,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.211364,
+  "score": 0.164537,
   "first_seen": "2026-12-18T19:13:31Z",
   "last_updated": "2026-12-18T19:13:31Z",
   "pulse": [
@@ -490,49 +568,9 @@
   "topics": [
    "linux"
   ],
-  "score": 0.182855,
+  "score": 0.142344,
   "first_seen": "2026-12-18T19:30:16Z",
   "last_updated": "2026-12-18T19:30:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a21356325bf0c044ca221f4a941e70872e02ab54",
-  "article_ids": [
-   "a21356325bf0c044ca221f4a941e70872e02ab54",
-   "dfc9cd0d999b2d4de169400e3b844867a2260bb8",
-   "7da181a943eea764f74420bf77c5cfeab9ff14b4",
-   "d0016bf43e167df288d54c195f0eab2ed4730b5e",
-   "e1b17a5c4997a717e7dca7bfcc0d211c3c5bf0a4"
-  ],
-  "lead_article_id": "7da181a943eea764f74420bf77c5cfeab9ff14b4",
-  "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-  "headline": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-  "rewritten": false,
-  "description": "Anbernic has finally revealed RG 47G1 pricing and availability, with its Snapdragon G1 Gen 2 vertical handheld launching December 19 from $139.99.",
-  "outlets": [
-   "Retro Handhelds",
-   "Notebookcheck",
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.165457,
-  "first_seen": "2026-12-17T15:53:00Z",
-  "last_updated": "2026-12-18T09:00:00Z",
   "pulse": [
    0,
    0,
@@ -564,7 +602,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.162853,
+  "score": 0.126774,
   "first_seen": "2026-12-18T15:00:00Z",
   "last_updated": "2026-12-18T15:00:00Z",
   "pulse": [
@@ -596,7 +634,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.158634,
+  "score": 0.123489,
   "first_seen": "2026-12-18T15:54:47Z",
   "last_updated": "2026-12-18T15:54:47Z",
   "pulse": [
@@ -628,7 +666,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.148646,
+  "score": 0.115714,
   "first_seen": "2026-12-18T15:09:45Z",
   "last_updated": "2026-12-18T15:09:45Z",
   "pulse": [
@@ -662,7 +700,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.143542,
+  "score": 0.111741,
   "first_seen": "2026-12-18T16:07:07Z",
   "last_updated": "2026-12-18T16:07:07Z",
   "pulse": [
@@ -696,7 +734,7 @@
   "topics": [
    "tinkering"
   ],
-  "score": 0.142258,
+  "score": 0.110742,
   "first_seen": "2026-12-18T14:39:20Z",
   "last_updated": "2026-12-18T14:39:20Z",
   "pulse": [
@@ -730,7 +768,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.123757,
+  "score": 0.096339,
   "first_seen": "2026-12-18T13:02:51Z",
   "last_updated": "2026-12-18T13:02:51Z",
   "pulse": [
@@ -764,7 +802,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.104957,
+  "score": 0.081704,
   "first_seen": "2026-12-18T11:08:45Z",
   "last_updated": "2026-12-18T11:08:45Z",
   "pulse": [
@@ -798,7 +836,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.100051,
+  "score": 0.077886,
   "first_seen": "2026-12-18T11:57:10Z",
   "last_updated": "2026-12-18T11:57:10Z",
   "pulse": [
@@ -832,7 +870,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.075575,
+  "score": 0.058832,
   "first_seen": "2026-12-18T09:18:24Z",
   "last_updated": "2026-12-18T09:18:24Z",
   "pulse": [
@@ -867,7 +905,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.071597,
+  "score": 0.055735,
   "first_seen": "2026-12-18T09:18:24Z",
   "last_updated": "2026-12-18T09:18:24Z",
   "pulse": [
@@ -902,7 +940,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.050551,
+  "score": 0.039352,
   "first_seen": "2026-12-17T09:50:46Z",
   "last_updated": "2026-12-18T14:04:30Z",
   "pulse": [
@@ -939,7 +977,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.037114,
+  "score": 0.028892,
   "first_seen": "2026-12-12T11:43:58Z",
   "last_updated": "2026-12-18T21:17:19Z",
   "pulse": [
@@ -975,7 +1013,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.03644,
+  "score": 0.028367,
   "first_seen": "2026-12-17T12:39:27Z",
   "last_updated": "2026-12-17T15:22:53Z",
   "pulse": [
@@ -1007,7 +1045,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.035519,
+  "score": 0.02765,
   "first_seen": "2026-12-18T00:00:00Z",
   "last_updated": "2026-12-18T00:00:00Z",
   "pulse": [
@@ -1040,7 +1078,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.032456,
+  "score": 0.025266,
   "first_seen": "2026-12-14T19:25:00Z",
   "last_updated": "2026-12-17T23:14:00Z",
   "pulse": [
@@ -1076,7 +1114,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.030168,
+  "score": 0.023484,
   "first_seen": "2026-12-17T08:36:00Z",
   "last_updated": "2026-12-17T14:23:55Z",
   "pulse": [
@@ -1113,7 +1151,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.028207,
+  "score": 0.021958,
   "first_seen": "2026-12-16T16:52:28Z",
   "last_updated": "2026-12-17T15:06:00Z",
   "pulse": [
@@ -1147,7 +1185,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.022818,
+  "score": 0.017763,
   "first_seen": "2026-12-14T23:07:00Z",
   "last_updated": "2026-12-17T17:32:00Z",
   "pulse": [
@@ -1179,7 +1217,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022171,
+  "score": 0.017259,
   "first_seen": "2026-12-17T15:59:08Z",
   "last_updated": "2026-12-17T15:59:08Z",
   "pulse": [
@@ -1216,7 +1254,7 @@
    "steam-deck",
    "tinkering"
   ],
-  "score": 0.018643,
+  "score": 0.014513,
   "first_seen": "2026-12-16T13:15:51Z",
   "last_updated": "2026-12-17T10:10:00Z",
   "pulse": [
@@ -1250,7 +1288,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.0179,
+  "score": 0.013934,
   "first_seen": "2026-12-17T16:05:28Z",
   "last_updated": "2026-12-17T16:05:28Z",
   "pulse": [
@@ -1282,7 +1320,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010951,
+  "score": 0.008525,
   "first_seen": "2026-12-17T10:25:13Z",
   "last_updated": "2026-12-17T10:25:13Z",
   "pulse": [
@@ -1314,7 +1352,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008553,
+  "score": 0.006658,
   "first_seen": "2026-12-17T03:53:32Z",
   "last_updated": "2026-12-17T03:53:32Z",
   "pulse": [
@@ -1348,9 +1386,43 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.008535,
+  "score": 0.006644,
   "first_seen": "2026-12-17T08:45:31Z",
   "last_updated": "2026-12-17T08:45:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3085cdfa1be0e642f506b774a7cf3090aa41f1ad",
+  "article_ids": [
+   "3085cdfa1be0e642f506b774a7cf3090aa41f1ad"
+  ],
+  "lead_article_id": "3085cdfa1be0e642f506b774a7cf3090aa41f1ad",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGQ2c09ISlRZSXIxM0kwVUh4UVM1UkZzM19kZmJCWkdjdGN0R1RpRGM3LWRVRl9FZ2dWRzZZNXdrRHJjQXd4TkliVXBVSEdpVHhHeDJpMEczdjBrOEhPazF3akttMjRTOGNtY3RGNlNQQzdlMjZYeTdaZl81X3cwQ1pQUE9QUUlsOWpz",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "gopher64 N64 emulator gets v1.1.42 Android release",
+  "headline": "gopher64 N64 emulator gets v1.1.42 Android release",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.006567,
+  "first_seen": "2026-12-17T08:00:00Z",
+  "last_updated": "2026-12-17T08:00:00Z",
   "pulse": [
    0,
    0,
@@ -1382,7 +1454,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008436,
+  "score": 0.006567,
   "first_seen": "2026-12-17T08:00:00Z",
   "last_updated": "2026-12-17T08:00:00Z",
   "pulse": [
@@ -1417,7 +1489,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.008436,
+  "score": 0.006567,
   "first_seen": "2026-12-17T08:00:00Z",
   "last_updated": "2026-12-17T08:00:00Z",
   "pulse": [
@@ -1451,7 +1523,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008436,
+  "score": 0.006567,
   "first_seen": "2026-12-17T08:00:00Z",
   "last_updated": "2026-12-17T08:00:00Z",
   "pulse": [
@@ -1485,7 +1557,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008436,
+  "score": 0.006567,
   "first_seen": "2026-12-17T08:00:00Z",
   "last_updated": "2026-12-17T08:00:00Z",
   "pulse": [
@@ -1519,7 +1591,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008436,
+  "score": 0.006567,
   "first_seen": "2026-12-17T08:00:00Z",
   "last_updated": "2026-12-17T08:00:00Z",
   "pulse": [
@@ -1553,7 +1625,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.008165,
+  "score": 0.006356,
   "first_seen": "2026-12-17T03:21:23Z",
   "last_updated": "2026-12-17T03:21:23Z",
   "pulse": [
@@ -1589,7 +1661,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.005886,
+  "score": 0.004582,
   "first_seen": "2026-12-15T08:00:00Z",
   "last_updated": "2026-12-16T18:24:14Z",
   "pulse": [
@@ -1623,7 +1695,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.005096,
+  "score": 0.003967,
   "first_seen": "2026-12-17T02:10:59Z",
   "last_updated": "2026-12-17T02:10:59Z",
   "pulse": [
@@ -1657,7 +1729,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.004968,
+  "score": 0.003867,
   "first_seen": "2026-12-14T10:34:00Z",
   "last_updated": "2026-12-17T01:53:21Z",
   "pulse": [
@@ -1689,7 +1761,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00493,
+  "score": 0.003838,
   "first_seen": "2026-12-16T23:51:00Z",
   "last_updated": "2026-12-16T23:51:00Z",
   "pulse": [
@@ -1724,7 +1796,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.004162,
+  "score": 0.00324,
   "first_seen": "2026-12-11T14:31:31Z",
   "last_updated": "2026-12-17T05:08:47Z",
   "pulse": [
@@ -1758,7 +1830,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.003829,
+  "score": 0.002981,
   "first_seen": "2026-12-16T22:53:00Z",
   "last_updated": "2026-12-16T22:53:00Z",
   "pulse": [
@@ -1790,7 +1862,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003749,
+  "score": 0.002919,
   "first_seen": "2026-12-16T20:41:22Z",
   "last_updated": "2026-12-16T20:41:22Z",
   "pulse": [
@@ -1824,7 +1896,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003254,
+  "score": 0.002533,
   "first_seen": "2026-12-16T19:03:21Z",
   "last_updated": "2026-12-16T19:03:21Z",
   "pulse": [
@@ -1858,7 +1930,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.002164,
+  "score": 0.001685,
   "first_seen": "2026-12-13T00:00:00Z",
   "last_updated": "2026-12-16T13:07:56Z",
   "pulse": [
@@ -1890,7 +1962,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002108,
+  "score": 0.001641,
   "first_seen": "2026-12-16T15:24:03Z",
   "last_updated": "2026-12-16T15:24:03Z",
   "pulse": [
@@ -1927,7 +1999,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.001453,
+  "score": 0.001131,
   "first_seen": "2026-12-08T08:13:00Z",
   "last_updated": "2026-12-16T16:51:10Z",
   "pulse": [
@@ -1964,7 +2036,7 @@
    "reviews",
    "emulation"
   ],
-  "score": 0.001326,
+  "score": 0.001032,
   "first_seen": "2026-12-16T10:00:30Z",
   "last_updated": "2026-12-16T10:04:21Z",
   "pulse": [
@@ -1998,7 +2070,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.00131,
+  "score": 0.00102,
   "first_seen": "2026-12-16T09:54:34Z",
   "last_updated": "2026-12-16T09:54:34Z",
   "pulse": [
@@ -2032,43 +2104,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001146,
+  "score": 0.000892,
   "first_seen": "2026-12-16T07:00:20Z",
   "last_updated": "2026-12-16T07:00:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "488a1312f302931028a069dfa31b2d5644c432f3",
-  "article_ids": [
-   "488a1312f302931028a069dfa31b2d5644c432f3"
-  ],
-  "lead_article_id": "488a1312f302931028a069dfa31b2d5644c432f3",
-  "url": "https://www.notebookcheck.net/THOR-004-brings-a-landscape-display-and-16-hour-battery-to-a-budget-thermal-cam.1480166.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "THOR 004 brings a landscape display and 16-hour battery to a budget thermal cam",
-  "headline": "THOR 004 brings a landscape display and 16-hour battery to a budget thermal cam",
-  "rewritten": false,
-  "description": "Newly launched for $199, the Thermal Master THOR 004 Leak Master targets budget-conscious contractors by packing a rugged handheld experience and a wide landscape display into a sub-$200 thermal imager.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 0.000661,
-  "first_seen": "2026-12-16T00:39:00Z",
-  "last_updated": "2026-12-16T00:39:00Z",
   "pulse": [
    0,
    0,
