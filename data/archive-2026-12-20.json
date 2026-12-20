@@ -32,49 +32,89 @@
    "microsoft",
    "gaming"
   ],
-  "score": 3.481923,
+  "score": 1.704743,
   "first_seen": "2026-12-19T04:52:21Z",
   "last_updated": "2026-12-19T22:50:57Z",
   "peak_score": 3.481923,
   "best_rank": 1,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
   "article_ids": [
+   "c6b72aad3176f521952d1b8ddaf1056bee1f1bbd",
+   "dd29116e9cf3b93bc1b9fbd4378bce34494493e4",
    "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
    "3ca9dd03dba43ae36171972f12dd90a234484b69",
-   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1",
-   "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
    "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd",
    "a0810aa18a74df2c7cdf1e705a3597a885c71d03"
   ],
-  "lead_article_id": "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c",
-  "source_name": "Business Insider",
-  "first_reported_by": "XDA",
-  "original_headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
-  "headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+  "lead_article_id": "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd",
+  "url": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
+  "source_name": "The Information",
+  "first_reported_by": "New Scientist",
+  "original_headline": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+  "headline": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
   "rewritten": false,
-  "description": "",
+  "description": "Anthropic is further limiting Claude’s ability to help users research how to train their own large language models.",
   "outlets": [
-   "Business Insider",
    "TechCrunch",
    "The Information",
+   "New Scientist",
+   "TechRadar",
    "The Decoder",
    "XDA"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "ai",
    "science"
   ],
-  "score": 3.193521,
+  "score": 1.00144,
   "first_seen": "2026-12-16T08:35:09Z",
   "last_updated": "2026-12-19T20:05:57Z",
   "peak_score": 3.193521,
   "best_rank": 2,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+  "article_ids": [
+   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
+   "0c10f50768ccccc2056255b6c046c8deb35167ac",
+   "3d0a38651d9986f50a6d1f7525c25530b357b83e",
+   "aafdc45f96b0522fa38d8548e0a081e8a35d3b59",
+   "b33fe5b455918788570b6c990b0f6b336ba41ea9"
+  ],
+  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+  "rewritten": false,
+  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
+  "outlets": [
+   "Associated Press",
+   "The Guardian",
+   "Mashable",
+   "TechRadar",
+   "The Decoder",
+   "Slashdot"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "google",
+   "science"
+  ],
+  "score": 2.389939,
+  "first_seen": "2026-12-18T19:37:05Z",
+  "last_updated": "2026-12-20T05:35:00Z",
+  "peak_score": 2.389939,
+  "best_rank": 1,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
@@ -115,49 +155,12 @@
    "security",
    "microsoft"
   ],
-  "score": 2.385201,
+  "score": 0.840267,
   "first_seen": "2026-12-18T10:56:09Z",
   "last_updated": "2026-12-19T20:00:00Z",
   "peak_score": 2.385201,
   "best_rank": 3,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
-  "article_ids": [
-   "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-   "c5f566d57d676848efa685bb87a1749af1ed2f4c",
-   "0c10f50768ccccc2056255b6c046c8deb35167ac",
-   "3d0a38651d9986f50a6d1f7525c25530b357b83e",
-   "aafdc45f96b0522fa38d8548e0a081e8a35d3b59"
-  ],
-  "lead_article_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
-  "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-  "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-  "rewritten": false,
-  "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
-  "outlets": [
-   "Associated Press",
-   "The Guardian",
-   "Mashable",
-   "TechRadar",
-   "The Decoder"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "ai",
-   "google",
-   "science"
-  ],
-  "score": 2.256429,
-  "first_seen": "2026-12-18T19:37:05Z",
-  "last_updated": "2026-12-19T20:30:00Z",
-  "peak_score": 2.256429,
-  "best_rank": 4,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "3aea1c76104f04b8ace3aa89921403f5fce02967",
@@ -212,36 +215,41 @@
  {
   "id": "cbb2d6f6097c678be3d81810f012999130a1ea9f",
   "article_ids": [
+   "d475f3bedc4e41b4fbc941ce3643862fcaa237b7",
+   "213b4a13e08bc90cea0ed9d6697b400cda30b468",
+   "2fe628f83eba969fa66464b849053e1454add39a",
    "cbb2d6f6097c678be3d81810f012999130a1ea9f",
    "e8604875345befdc956fe2e3c5847eb15737b74a",
    "51ca8739f8bad0b33f9d1829eaba9a2210f7413a",
    "c4e3213a8c94e7e92b9eb5e9d071714652c420a9"
   ],
-  "lead_article_id": "cbb2d6f6097c678be3d81810f012999130a1ea9f",
-  "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free",
-  "source_name": "Digital Trends",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free",
-  "headline": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free",
+  "lead_article_id": "2fe628f83eba969fa66464b849053e1454add39a",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source_name": "The Verge",
+  "first_reported_by": "Android Authority",
+  "original_headline": "ChatGPT’s Skydive voice control is now on Windows",
+  "headline": "ChatGPT’s Skydive voice control is now on Windows",
   "rewritten": false,
-  "description": "So far, Skydive has been exclusive to Mac, but that finally changes. Moreover, ChatGPT Plus subscribers are getting a limited-time access to it, as well.",
+  "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
   "outlets": [
+   "The Verge",
+   "Android Authority",
    "Digital Trends",
    "Neowin",
    "The Decoder",
    "XDA"
   ],
-  "outlet_count": 4,
+  "outlet_count": 6,
   "topics": [
    "ai",
    "microsoft"
   ],
-  "score": 1.860548,
+  "score": 0.825542,
   "first_seen": "2026-12-17T12:02:01Z",
   "last_updated": "2026-12-19T21:00:19Z",
   "peak_score": 1.860548,
   "best_rank": 6,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
@@ -278,12 +286,12 @@
    "google",
    "ev"
   ],
-  "score": 1.85022,
+  "score": 0.855159,
   "first_seen": "2026-12-18T11:22:26Z",
   "last_updated": "2026-12-19T22:21:02Z",
   "peak_score": 1.85022,
   "best_rank": 7,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "72633335aa92b0427528513cdef9d0edb65e1517",
@@ -313,12 +321,41 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.842036,
+  "score": 1.014122,
   "first_seen": "2026-12-18T18:36:00Z",
   "last_updated": "2026-12-19T23:51:53Z",
   "peak_score": 1.842036,
   "best_rank": 8,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "3966f053f935840c590ed0d25bc96b4edb87adb8",
+  "article_ids": [
+   "3966f053f935840c590ed0d25bc96b4edb87adb8",
+   "954b8ed5acf6dacfe09e5bf5888130634c1379d7"
+  ],
+  "lead_article_id": "3966f053f935840c590ed0d25bc96b4edb87adb8",
+  "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+  "source_name": "Phoronix",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+  "headline": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+  "rewritten": false,
+  "description": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very…",
+  "outlets": [
+   "Phoronix",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source"
+  ],
+  "score": 1.677586,
+  "first_seen": "2026-12-20T01:37:47Z",
+  "last_updated": "2026-12-20T07:41:31Z",
+  "peak_score": 1.677586,
+  "best_rank": 3,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "eec795efd12e5a4b2f31fd1b503dc3bf025668fa",
@@ -340,12 +377,12 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.586198,
+  "score": 1.027694,
   "first_seen": "2026-12-19T14:00:38Z",
   "last_updated": "2026-12-20T01:16:27Z",
   "peak_score": 1.586198,
   "best_rank": 9,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
@@ -480,6 +517,67 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "cf9bcbae3ad2cbb00cfc1078a6baad9b2f09eac6",
+  "article_ids": [
+   "cf9bcbae3ad2cbb00cfc1078a6baad9b2f09eac6",
+   "bb56518554f42f5cb1c5cc2f3557f210fab465f8",
+   "282956d092089d24c75a3ab976216c8fb1b58f6f"
+  ],
+  "lead_article_id": "cf9bcbae3ad2cbb00cfc1078a6baad9b2f09eac6",
+  "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "How the cyber hackers stole Australian Christmas",
+  "headline": "How the cyber hackers stole Australian Christmas",
+  "rewritten": false,
+  "description": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security"
+  ],
+  "score": 1.337946,
+  "first_seen": "2026-12-18T21:00:09Z",
+  "last_updated": "2026-12-20T02:27:23Z",
+  "peak_score": 1.337946,
+  "best_rank": 4,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "f39a6f50abdab72ba28ebe3bebc87ed4697d05ac",
+  "article_ids": [
+   "f39a6f50abdab72ba28ebe3bebc87ed4697d05ac",
+   "5dd2e52dd3546c66f830dc854eee51531619959c"
+  ],
+  "lead_article_id": "5dd2e52dd3546c66f830dc854eee51531619959c",
+  "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
+  "source_name": "Financial Times",
+  "first_reported_by": "Axios",
+  "original_headline": "India’s data centre backlash",
+  "headline": "India’s data centre backlash",
+  "rewritten": false,
+  "description": "Shortages of water underline anxiety about the build-out of AI infrastructure",
+  "outlets": [
+   "Financial Times",
+   "Axios"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "cloud"
+  ],
+  "score": 1.216674,
+  "first_seen": "2026-12-18T17:03:06Z",
+  "last_updated": "2026-12-20T05:00:02Z",
+  "peak_score": 1.216674,
+  "best_rank": 5,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
   "id": "79ca0994b2c4b18a95f26fe067250870f0664a63",
   "article_ids": [
    "79ca0994b2c4b18a95f26fe067250870f0664a63"
@@ -581,12 +679,12 @@
   "topics": [
    "google"
   ],
-  "score": 1.127486,
+  "score": 0.749804,
   "first_seen": "2026-12-20T01:30:00Z",
   "last_updated": "2026-12-20T01:30:00Z",
   "peak_score": 1.127486,
   "best_rank": 17,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "b94215b8b8b3325c9cbba7272cd5151be7b65e6f",
@@ -612,6 +710,114 @@
   "peak_score": 1.095389,
   "best_rank": 18,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "ed815d82b5ba0204e0aac8f066c0729ffc91397d",
+  "article_ids": [
+   "ed815d82b5ba0204e0aac8f066c0729ffc91397d"
+  ],
+  "lead_article_id": "ed815d82b5ba0204e0aac8f066c0729ffc91397d",
+  "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+  "headline": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+  "rewritten": false,
+  "description": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.095369,
+  "first_seen": "2026-12-20T05:00:11Z",
+  "last_updated": "2026-12-20T05:00:11Z",
+  "peak_score": 1.095369,
+  "best_rank": 6,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "62a6d0ddf1dd91ae1d4fd5b819a2b639774dfacf",
+  "article_ids": [
+   "62a6d0ddf1dd91ae1d4fd5b819a2b639774dfacf"
+  ],
+  "lead_article_id": "62a6d0ddf1dd91ae1d4fd5b819a2b639774dfacf",
+  "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Europe warned of threat to tax revenues from AI revolution",
+  "headline": "Europe warned of threat to tax revenues from AI revolution",
+  "rewritten": false,
+  "description": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.095211,
+  "first_seen": "2026-12-20T05:00:02Z",
+  "last_updated": "2026-12-20T05:00:02Z",
+  "peak_score": 1.095211,
+  "best_rank": 7,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "6bfa0ad45196a2d0e4873ed6b9419522803d83d4",
+  "article_ids": [
+   "6bfa0ad45196a2d0e4873ed6b9419522803d83d4"
+  ],
+  "lead_article_id": "6bfa0ad45196a2d0e4873ed6b9419522803d83d4",
+  "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Only one-third of English schools have meaningful AI policies",
+  "headline": "Only one-third of English schools have meaningful AI policies",
+  "rewritten": false,
+  "description": "Educators call for greater insights and guidance on use of the technology by students",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.095211,
+  "first_seen": "2026-12-20T05:00:02Z",
+  "last_updated": "2026-12-20T05:00:02Z",
+  "peak_score": 1.095211,
+  "best_rank": 8,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "7311d8be6845e78df63b3612b1d915046096a82a",
+  "article_ids": [
+   "7311d8be6845e78df63b3612b1d915046096a82a"
+  ],
+  "lead_article_id": "7311d8be6845e78df63b3612b1d915046096a82a",
+  "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Year in a word: P(doom)",
+  "headline": "Year in a word: P(doom)",
+  "rewritten": false,
+  "description": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.095211,
+  "first_seen": "2026-12-20T05:00:02Z",
+  "last_updated": "2026-12-20T05:00:02Z",
+  "peak_score": 1.095211,
+  "best_rank": 9,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "79824bef8ce4414307b8834940b633ae3bdb1248",
@@ -674,6 +880,37 @@
   "peak_score": 1.082891,
   "best_rank": 20,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "cc3ab6b9652703d77533c3b09e62819538947457",
+  "article_ids": [
+   "cc3ab6b9652703d77533c3b09e62819538947457",
+   "cff9efefcae7c9239c5ae0417164bc6c9ef65f27"
+  ],
+  "lead_article_id": "cc3ab6b9652703d77533c3b09e62819538947457",
+  "url": "https://mashable.com/tech/android-qualcomm-snapdragon-chips-more-expensive-2027",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027",
+  "headline": "Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027",
+  "rewritten": false,
+  "description": "Smartphones uniformly got more expensive in 2026, and that trend might continue (at least for Android devices) in 2027.",
+  "outlets": [
+   "Digital Trends",
+   "Mashable"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "google",
+   "mobile",
+   "chips"
+  ],
+  "score": 1.075991,
+  "first_seen": "2026-12-18T20:11:46Z",
+  "last_updated": "2026-12-20T07:04:05Z",
+  "peak_score": 1.075991,
+  "best_rank": 10,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "f34dc0dc4314ed69455abfaba3e3a32c4e109da8",
@@ -868,31 +1105,33 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
-  "id": "3966f053f935840c590ed0d25bc96b4edb87adb8",
+  "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
   "article_ids": [
-   "3966f053f935840c590ed0d25bc96b4edb87adb8"
+   "c26507d2b348439307cd174d2b7934af4fb77ee8",
+   "f6a1be29c79569268d7f3e6f0b733b65e6ac77ca"
   ],
-  "lead_article_id": "3966f053f935840c590ed0d25bc96b4edb87adb8",
-  "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
-  "headline": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+  "lead_article_id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
+  "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+  "headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
   "rewritten": false,
-  "description": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very…",
+  "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
   "outlets": [
-   "Phoronix"
+   "Ars Technica",
+   "Space.com"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [
-   "open-source"
+   "space"
   ],
-  "score": 0.987796,
-  "first_seen": "2026-12-20T01:37:47Z",
-  "last_updated": "2026-12-20T01:37:47Z",
-  "peak_score": 0.987796,
-  "best_rank": 28,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "score": 0.996013,
+  "first_seen": "2026-12-18T21:06:44Z",
+  "last_updated": "2026-12-20T05:00:00Z",
+  "peak_score": 0.996013,
+  "best_rank": 14,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
   "id": "9465fc4f3ffa6fb89c79bd8c328caea3a2d6623c",
@@ -956,5 +1195,328 @@
   "peak_score": 0.980223,
   "best_rank": 30,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "f2910557cac4ff7ca1cf4bd6c95b8cbb829daa2f",
+  "article_ids": [
+   "f2910557cac4ff7ca1cf4bd6c95b8cbb829daa2f"
+  ],
+  "lead_article_id": "f2910557cac4ff7ca1cf4bd6c95b8cbb829daa2f",
+  "url": "https://www.techradar.com/home/vacuums/roborock-f25-ace-pro-review",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
+  "headline": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
+  "rewritten": false,
+  "description": "The F25 Ace Pro by Roborock is a wet-and-dry floor cleaner with powerful suction, motorized wheels and an innovative foaming spray that breaks down tough stains and leaves floors spotless.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.94561,
+  "first_seen": "2026-12-20T07:00:00Z",
+  "last_updated": "2026-12-20T07:00:00Z",
+  "peak_score": 0.94561,
+  "best_rank": 15,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "4b27a928a9358365b7b0c408b502c4909e95b06b",
+  "article_ids": [
+   "4b27a928a9358365b7b0c408b502c4909e95b06b"
+  ],
+  "lead_article_id": "4b27a928a9358365b7b0c408b502c4909e95b06b",
+  "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Xiaomi Redmi Note 18 series leaks in full",
+  "headline": "Xiaomi Redmi Note 18 series leaks in full",
+  "rewritten": false,
+  "description": "Just a few days ahead of the official launch in China on December 22, the Xiaomi Redmi Note 18 series just leaked in full.",
+  "outlets": [
+   "GSMArena"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 0.869664,
+  "first_seen": "2026-12-20T05:33:02Z",
+  "last_updated": "2026-12-20T05:33:02Z",
+  "peak_score": 0.869664,
+  "best_rank": 16,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
+  "article_ids": [
+   "d909fed9bfdbda1174ee0278b7f639d1a4b1c908"
+  ],
+  "lead_article_id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+  "headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+  "rewritten": false,
+  "description": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar.",
+  "outlets": [
+   "South China Morning Post"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 0.86318,
+  "first_seen": "2026-12-20T03:00:05Z",
+  "last_updated": "2026-12-20T03:00:05Z",
+  "peak_score": 0.86318,
+  "best_rank": 17,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "308a2934b2faeda6a89590defe508c8be4c7bde8",
+  "article_ids": [
+   "308a2934b2faeda6a89590defe508c8be4c7bde8"
+  ],
+  "lead_article_id": "308a2934b2faeda6a89590defe508c8be4c7bde8",
+  "url": "https://mashable.com/tech/dec-20-microsoft-office-professional-2021-for-windows-lifetime-license",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "Today’s the last day to own MS Office 2021 Pro for just $29.97",
+  "headline": "Today’s the last day to own MS Office 2021 Pro for just $29.97",
+  "rewritten": false,
+  "description": "Get Microsoft Office Professional 2021 for Windows for $29.97 (reg. $219.99) with code GIFT30 through Dec. 20.",
+  "outlets": [
+   "Mashable"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.842443,
+  "first_seen": "2026-12-20T05:00:00Z",
+  "last_updated": "2026-12-20T05:00:00Z",
+  "peak_score": 0.842443,
+  "best_rank": 19,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "978cbdc2950ec955a14b2d4ce2f0cf27f075ed64",
+  "article_ids": [
+   "978cbdc2950ec955a14b2d4ce2f0cf27f075ed64"
+  ],
+  "lead_article_id": "978cbdc2950ec955a14b2d4ce2f0cf27f075ed64",
+  "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning",
+  "source_name": "MarkTechPost",
+  "first_reported_by": "MarkTechPost",
+  "original_headline": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+  "headline": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+  "rewritten": false,
+  "description": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
+  "outlets": [
+   "MarkTechPost"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 0.840001,
+  "first_seen": "2026-12-20T06:17:58Z",
+  "last_updated": "2026-12-20T06:17:58Z",
+  "peak_score": 0.840001,
+  "best_rank": 21,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "d5843cbdd2c5e810a1084ba5dfdf9ee55528401f",
+  "article_ids": [
+   "d5843cbdd2c5e810a1084ba5dfdf9ee55528401f"
+  ],
+  "lead_article_id": "d5843cbdd2c5e810a1084ba5dfdf9ee55528401f",
+  "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end",
+  "source_name": "Electrek",
+  "first_reported_by": "Electrek",
+  "original_headline": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+  "headline": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+  "rewritten": false,
+  "description": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered…",
+  "outlets": [
+   "Electrek"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.836234,
+  "first_seen": "2026-12-20T04:52:19Z",
+  "last_updated": "2026-12-20T04:52:19Z",
+  "peak_score": 0.836234,
+  "best_rank": 22,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "945aabf7080f3d525b690e55059bbe5a38cff80d",
+  "article_ids": [
+   "945aabf7080f3d525b690e55059bbe5a38cff80d"
+  ],
+  "lead_article_id": "945aabf7080f3d525b690e55059bbe5a38cff80d",
+  "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival",
+  "source_name": "Electrek",
+  "first_reported_by": "Electrek",
+  "original_headline": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+  "headline": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+  "rewritten": false,
+  "description": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined…",
+  "outlets": [
+   "Electrek"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.785409,
+  "first_seen": "2026-12-20T03:47:11Z",
+  "last_updated": "2026-12-20T03:47:11Z",
+  "peak_score": 0.785409,
+  "best_rank": 24,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "171142182befa70eaf28036a66e4d01dffe57e16",
+  "article_ids": [
+   "171142182befa70eaf28036a66e4d01dffe57e16"
+  ],
+  "lead_article_id": "171142182befa70eaf28036a66e4d01dffe57e16",
+  "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+  "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+  "rewritten": false,
+  "description": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.761643,
+  "first_seen": "2026-12-20T03:15:16Z",
+  "last_updated": "2026-12-20T03:15:16Z",
+  "peak_score": 0.761643,
+  "best_rank": 25,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "27b0fd3eec6a1f826a11944ea0114517b829f9bc",
+  "article_ids": [
+   "27b0fd3eec6a1f826a11944ea0114517b829f9bc"
+  ],
+  "lead_article_id": "27b0fd3eec6a1f826a11944ea0114517b829f9bc",
+  "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off",
+  "source_name": "Teslarati",
+  "first_reported_by": "Teslarati",
+  "original_headline": "Tesla app gives Cybercab owners a Banish style drop off",
+  "headline": "Tesla app gives Cybercab owners a Banish style drop off",
+  "rewritten": false,
+  "description": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow.",
+  "outlets": [
+   "Teslarati"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "ev"
+  ],
+  "score": 0.756432,
+  "first_seen": "2026-12-20T04:29:07Z",
+  "last_updated": "2026-12-20T04:29:07Z",
+  "peak_score": 0.756432,
+  "best_rank": 26,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "0932502f2d652ac29917c915d85ea2338b0c60cf",
+  "article_ids": [
+   "0932502f2d652ac29917c915d85ea2338b0c60cf"
+  ],
+  "lead_article_id": "0932502f2d652ac29917c915d85ea2338b0c60cf",
+  "url": "https://www.polygon.com/best-biographies-page-turners",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "10 Greatest Biographies That Read Like Page-Turning Novels",
+  "headline": "10 Greatest Biographies That Read Like Page-Turning Novels",
+  "rewritten": false,
+  "description": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.751459,
+  "first_seen": "2026-12-20T03:01:17Z",
+  "last_updated": "2026-12-20T03:01:17Z",
+  "peak_score": 0.751459,
+  "best_rank": 27,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "4bfff67380290f0d43e6de985175d37fbce3c4d5",
+  "article_ids": [
+   "4bfff67380290f0d43e6de985175d37fbce3c4d5"
+  ],
+  "lead_article_id": "4bfff67380290f0d43e6de985175d37fbce3c4d5",
+  "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+  "headline": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+  "rewritten": false,
+  "description": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.718896,
+  "first_seen": "2026-12-20T02:15:16Z",
+  "last_updated": "2026-12-20T02:15:16Z",
+  "peak_score": 0.718896,
+  "best_rank": 29,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "099964aac1401586f9d93a2576b77fe0415378c3",
+  "article_ids": [
+   "099964aac1401586f9d93a2576b77fe0415378c3"
+  ],
+  "lead_article_id": "099964aac1401586f9d93a2576b77fe0415378c3",
+  "url": "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages",
+  "source_name": "Slashdot",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Microsoft Tops List of 2026's Biggest Outages",
+  "headline": "Microsoft Tops List of 2026's Biggest Outages",
+  "rewritten": false,
+  "description": "SFGate reports: A new report on the worst tech outages of 2026 published Dec. 9 by Ookla, the parent company behind outage-tracking website Downdetector, shows that Microsoft had the most single-day outage reports in…",
+  "outlets": [
+   "Slashdot"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft",
+   "cloud"
+  ],
+  "score": 0.711153,
+  "first_seen": "2026-12-20T03:25:00Z",
+  "last_updated": "2026-12-20T03:25:00Z",
+  "peak_score": 0.711153,
+  "best_rank": 30,
+  "last_seen": "2026-12-20T07:58:08.574220Z"
  }
 ]
