@@ -1,5 +1,42 @@
 [
  {
+  "id": "4125fbeece7cfec562a04eb09ffb123716b59c8e",
+  "article_ids": [
+   "4125fbeece7cfec562a04eb09ffb123716b59c8e",
+   "3d29bd7a551d9d38f9f882f0be304c090d72568f",
+   "7f56327c2b6b3cbd6ef6bde6eaa49ad8816e23a2",
+   "8a5c28870afea679468e834964660f8c1ea93649",
+   "4c2dbfcacf0b45b9c672865749eb3e38b572bfbd"
+  ],
+  "lead_article_id": "4125fbeece7cfec562a04eb09ffb123716b59c8e",
+  "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "Senate passes chip export control bill in wake of Nvidia controversy",
+  "headline": "Senate passes chip export control bill in wake of Nvidia controversy",
+  "rewritten": false,
+  "description": "Senators from both parties urged the House to pass similar legislation to the measure, which seeks to prevent China and other countries of concern from obtaining advanced chips.",
+  "outlets": [
+   "The Washington Post",
+   "CNBC",
+   "South China Morning Post",
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips",
+   "policy",
+   "ai"
+  ],
+  "score": 5.040891,
+  "first_seen": "2026-12-20T17:05:00Z",
+  "last_updated": "2026-12-20T19:06:43Z",
+  "peak_score": 5.040891,
+  "best_rank": 1,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
   "article_ids": [
    "f3e3df20c91de284fd4a939c2a42afe9229366ac",
@@ -8,7 +45,8 @@
    "cc1fb3f0f996ed7eb62478837a839f603bf69d65",
    "a0d4560699832900d770d3aa32f2285ba797c303",
    "d4df4becaf58e20a1b82e3c8523c2c69d96515e0",
-   "8f6216493f820db939c95696df13fd8b355bb85c"
+   "8f6216493f820db939c95696df13fd8b355bb85c",
+   "7a0d581f9757d680c9eec18f34f9b7a95f8f913d"
   ],
   "lead_article_id": "f3e3df20c91de284fd4a939c2a42afe9229366ac",
   "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
@@ -25,57 +63,90 @@
    "Neowin",
    "PC Gamer",
    "Polygon",
-   "Windows Central"
+   "Windows Central",
+   "Slashdot"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "microsoft",
    "gaming"
   ],
-  "score": 1.704743,
+  "score": 2.064108,
   "first_seen": "2026-12-19T04:52:21Z",
-  "last_updated": "2026-12-19T22:50:57Z",
+  "last_updated": "2026-12-20T16:34:00Z",
   "peak_score": 3.481923,
   "best_rank": 1,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
   "article_ids": [
-   "c6b72aad3176f521952d1b8ddaf1056bee1f1bbd",
-   "dd29116e9cf3b93bc1b9fbd4378bce34494493e4",
    "6a3311b92417e9592c0da3aa1d75d16b06f39e5c",
    "3ca9dd03dba43ae36171972f12dd90a234484b69",
-   "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd",
-   "a0810aa18a74df2c7cdf1e705a3597a885c71d03"
+   "8410e5ce182fe4b31e717ba4ed477cb00ccbaeb1",
+   "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
+   "a0810aa18a74df2c7cdf1e705a3597a885c71d03",
+   "f5132f0c2179e28ba666ea9b516572416812effa",
+   "eeec5d9c8556114986e06b3689e7b7a5015e8d7b"
   ],
-  "lead_article_id": "91deb66a335d5ab2b6fe24f5e0a5a9d5c11acbcd",
-  "url": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
-  "source_name": "The Information",
-  "first_reported_by": "New Scientist",
-  "original_headline": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
-  "headline": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+  "lead_article_id": "9facc6cc96d3d81c1a7a7dfa18b5a3181687356b",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c",
+  "source_name": "Business Insider",
+  "first_reported_by": "XDA",
+  "original_headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+  "headline": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
   "rewritten": false,
-  "description": "Anthropic is further limiting Claude’s ability to help users research how to train their own large language models.",
+  "description": "",
   "outlets": [
+   "Business Insider",
+   "CNBC",
    "TechCrunch",
-   "The Information",
-   "New Scientist",
-   "TechRadar",
    "The Decoder",
+   "The Next Web",
    "XDA"
   ],
   "outlet_count": 6,
   "topics": [
-   "ai",
-   "science"
+   "ai"
   ],
-  "score": 1.00144,
+  "score": 2.833646,
   "first_seen": "2026-12-16T08:35:09Z",
-  "last_updated": "2026-12-19T20:05:57Z",
+  "last_updated": "2026-12-20T18:19:02Z",
   "peak_score": 3.193521,
   "best_rank": 2,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "1f683835a8c82ec921777869bec770eda36bbe64",
+  "article_ids": [
+   "1f683835a8c82ec921777869bec770eda36bbe64",
+   "a02d19fee1f5f5419dfdaccfcff8ed36fc8aa200",
+   "ca4e49265755abc04bf3de5345a9799226b5bc25"
+  ],
+  "lead_article_id": "ca4e49265755abc04bf3de5345a9799226b5bc25",
+  "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Mashable",
+  "original_headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "rewritten": false,
+  "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+  "outlets": [
+   "TechCrunch",
+   "Kotaku",
+   "Mashable"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 2.616392,
+  "first_seen": "2026-12-20T15:00:21Z",
+  "last_updated": "2026-12-20T17:26:34Z",
+  "peak_score": 2.616392,
+  "best_rank": 3,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
@@ -101,12 +172,12 @@
   "topics": [
    "ai"
   ],
-  "score": 2.427609,
+  "score": 1.582205,
   "first_seen": "2026-12-20T03:00:05Z",
   "last_updated": "2026-12-20T11:59:15Z",
   "peak_score": 2.427609,
   "best_rank": 1,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
@@ -194,6 +265,39 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
+  "id": "a3f8acc598e5fc9442d257608211cb83f5bbcac4",
+  "article_ids": [
+   "a3f8acc598e5fc9442d257608211cb83f5bbcac4",
+   "d498af97db634a8049524d7297193b2b2eaa6914",
+   "fcab040c061dc73d5d34145eebb3060ae342885a"
+  ],
+  "lead_article_id": "a3f8acc598e5fc9442d257608211cb83f5bbcac4",
+  "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
+  "source_name": "The Decoder",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+  "headline": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+  "rewritten": false,
+  "description": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system.",
+  "outlets": [
+   "AppleInsider",
+   "Neowin",
+   "The Decoder"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "social",
+   "chips"
+  ],
+  "score": 2.321595,
+  "first_seen": "2026-12-20T13:38:00Z",
+  "last_updated": "2026-12-20T15:48:55Z",
+  "peak_score": 2.321595,
+  "best_rank": 4,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "3aea1c76104f04b8ace3aa89921403f5fce02967",
   "article_ids": [
    "3aea1c76104f04b8ace3aa89921403f5fce02967",
@@ -244,8 +348,39 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "9b26e0db57448aeef75db1a228516d860753ac55",
+  "article_ids": [
+   "9b26e0db57448aeef75db1a228516d860753ac55",
+   "f07da37934214783a54fb374c0dc136448b06366"
+  ],
+  "lead_article_id": "9b26e0db57448aeef75db1a228516d860753ac55",
+  "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+  "source_name": "The Record",
+  "first_reported_by": "The Record",
+  "original_headline": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+  "headline": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+  "rewritten": false,
+  "description": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+  "outlets": [
+   "The Record",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "policy"
+  ],
+  "score": 1.870637,
+  "first_seen": "2026-12-20T16:22:00Z",
+  "last_updated": "2026-12-20T18:35:08Z",
+  "peak_score": 1.870637,
+  "best_rank": 6,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "cbb2d6f6097c678be3d81810f012999130a1ea9f",
   "article_ids": [
+   "2fe628f83eba969fa66464b849053e1454add39a",
    "cbb2d6f6097c678be3d81810f012999130a1ea9f",
    "e8604875345befdc956fe2e3c5847eb15737b74a",
    "51ca8739f8bad0b33f9d1829eaba9a2210f7413a",
@@ -253,32 +388,33 @@
    "ae81368e4be4d7119a15eaf80d61d2d0045be79b",
    "717f0c7e87ddc6db3a951bfc3da9b7e14301e1c0"
   ],
-  "lead_article_id": "717f0c7e87ddc6db3a951bfc3da9b7e14301e1c0",
-  "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
-  "source_name": "Fast Company",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
-  "headline": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+  "lead_article_id": "2fe628f83eba969fa66464b849053e1454add39a",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "ChatGPT’s Skydive voice control is now on Windows",
+  "headline": "ChatGPT’s Skydive voice control is now on Windows",
   "rewritten": false,
-  "description": "OpenAI’s Skydive, its voice-activated control system for computers, garnered a mixed reaction when it was unveiled last week .",
+  "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
   "outlets": [
+   "The Verge",
    "Fast Company",
    "Digital Trends",
    "Neowin",
    "The Decoder",
    "XDA"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "ai",
    "microsoft"
   ],
-  "score": 1.782723,
+  "score": 1.105534,
   "first_seen": "2026-12-17T12:02:01Z",
   "last_updated": "2026-12-20T11:00:00Z",
   "peak_score": 1.860548,
   "best_rank": 2,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
@@ -358,6 +494,97 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
+  "id": "716d259831b2a6b00838365290e75f8ffab7bca7",
+  "article_ids": [
+   "716d259831b2a6b00838365290e75f8ffab7bca7",
+   "2353f164962cf12ccd1dd6a544c9c87f90a26985"
+  ],
+  "lead_article_id": "716d259831b2a6b00838365290e75f8ffab7bca7",
+  "url": "https://www.agentauth.com/",
+  "source_name": "Daring Fireball",
+  "first_reported_by": "Daring Fireball",
+  "original_headline": "WorkOS: Give AI Agents Their Own Identity",
+  "headline": "WorkOS: Give AI Agents Their Own Identity",
+  "rewritten": false,
+  "description": "My thanks to WorkOS for sponsoring DF last week. The web has a new kind of user: AI agents. Is your auth ready?",
+  "outlets": [
+   "Daring Fireball",
+   "The New Stack"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.781851,
+  "first_seen": "2026-12-20T16:30:06Z",
+  "last_updated": "2026-12-20T18:00:00Z",
+  "peak_score": 1.781851,
+  "best_rank": 7,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "28368d0c31ffc6c6c15263450e73cbcae84fb61b",
+  "article_ids": [
+   "28368d0c31ffc6c6c15263450e73cbcae84fb61b",
+   "271735b717afd7b14ead2b6b12f86a3b818f768f"
+  ],
+  "lead_article_id": "271735b717afd7b14ead2b6b12f86a3b818f768f",
+  "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Next Web",
+  "original_headline": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
+  "headline": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
+  "rewritten": false,
+  "description": "He led the company’s efforts to understand what AI is really doing. Then he resigned with a warning.",
+  "outlets": [
+   "The Washington Post",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 1.761054,
+  "first_seen": "2026-12-20T14:11:55Z",
+  "last_updated": "2026-12-20T16:00:29Z",
+  "peak_score": 1.761054,
+  "best_rank": 8,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+  "article_ids": [
+   "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+   "060962e8d15619f8c7ab138e07f0712a4fd89ffa",
+   "e05b682211e7676988f6f460368b9214dca9b6f8"
+  ],
+  "lead_article_id": "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+  "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Megabonk Creator Finally Reveals Their Secret Identity",
+  "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
+  "rewritten": false,
+  "description": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+  "outlets": [
+   "Eurogamer",
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "social",
+   "gaming"
+  ],
+  "score": 1.739349,
+  "first_seen": "2026-12-19T19:41:29Z",
+  "last_updated": "2026-12-20T15:22:40Z",
+  "peak_score": 1.739349,
+  "best_rank": 5,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "3966f053f935840c590ed0d25bc96b4edb87adb8",
   "article_ids": [
    "3966f053f935840c590ed0d25bc96b4edb87adb8",
@@ -385,6 +612,35 @@
   "peak_score": 1.677586,
   "best_rank": 3,
   "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "6f38c96f1a9d119911ba53e43c74eefd3905459f",
+  "article_ids": [
+   "6f38c96f1a9d119911ba53e43c74eefd3905459f",
+   "8619b8e1c2e3b97d340759325ba5e647b43e30fa"
+  ],
+  "lead_article_id": "6f38c96f1a9d119911ba53e43c74eefd3905459f",
+  "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+  "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+  "rewritten": false,
+  "description": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+  "outlets": [
+   "Financial Times",
+   "The Decoder"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.637389,
+  "first_seen": "2026-12-20T11:00:01Z",
+  "last_updated": "2026-12-20T16:03:37Z",
+  "peak_score": 1.637389,
+  "best_rank": 10,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "eec795efd12e5a4b2f31fd1b503dc3bf025668fa",
@@ -436,12 +692,12 @@
    "open-source",
    "chips"
   ],
-  "score": 1.447953,
+  "score": 1.09398,
   "first_seen": "2026-12-19T20:35:02Z",
   "last_updated": "2026-12-20T13:30:00Z",
   "peak_score": 1.447953,
   "best_rank": 3,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
@@ -475,6 +731,35 @@
   "peak_score": 1.435498,
   "best_rank": 10,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "25e6447f4266b4de04b1d8d51e1d911ae27fbdfc",
+  "article_ids": [
+   "25e6447f4266b4de04b1d8d51e1d911ae27fbdfc",
+   "9f0125fd9bb5208c04038fd2e4b11310a45b89f7"
+  ],
+  "lead_article_id": "25e6447f4266b4de04b1d8d51e1d911ae27fbdfc",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "China’s Wang Warns Against Unchecked AI Development, Competition",
+  "headline": "China’s Wang Warns Against Unchecked AI Development, Competition",
+  "rewritten": false,
+  "description": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.410678,
+  "first_seen": "2026-12-19T11:03:54Z",
+  "last_updated": "2026-12-20T18:00:01Z",
+  "peak_score": 1.410678,
+  "best_rank": 12,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "7f0ea9a6d2eca2b50f4ac42546cac07a929a2790",
@@ -637,33 +922,62 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
-  "id": "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+  "id": "1dbd66ed7dcccb860895e0dbd331319e8694033c",
   "article_ids": [
-   "2f3763915c0db52dbb1b31c79edd76fb977e4199",
-   "060962e8d15619f8c7ab138e07f0712a4fd89ffa"
+   "1dbd66ed7dcccb860895e0dbd331319e8694033c",
+   "cb633ff5b9cf617d2df961e04cfef16f49cbd374"
   ],
-  "lead_article_id": "2f3763915c0db52dbb1b31c79edd76fb977e4199",
-  "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Megabonk Creator Finally Reveals Their Secret Identity",
-  "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
+  "lead_article_id": "1dbd66ed7dcccb860895e0dbd331319e8694033c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+  "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
   "rewritten": false,
-  "description": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+  "description": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
   "outlets": [
-   "PC Gamer",
-   "Polygon"
+   "Bloomberg",
+   "The Next Web"
   ],
   "outlet_count": 2,
   "topics": [
-   "social"
+   "security"
   ],
-  "score": 1.244855,
-  "first_seen": "2026-12-19T19:41:29Z",
-  "last_updated": "2026-12-20T12:41:58Z",
-  "peak_score": 1.244855,
-  "best_rank": 5,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
+  "score": 1.320003,
+  "first_seen": "2026-12-19T23:47:27Z",
+  "last_updated": "2026-12-20T17:24:10Z",
+  "peak_score": 1.320003,
+  "best_rank": 13,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "731c8342b0e7a25f1ac5bfece7b71489905b842b",
+  "article_ids": [
+   "731c8342b0e7a25f1ac5bfece7b71489905b842b",
+   "d573e174ffca22327a14a743d9902b4166412e3a"
+  ],
+  "lead_article_id": "d573e174ffca22327a14a743d9902b4166412e3a",
+  "url": "https://www.techspot.com/news/115040-flock-delete-search-logs-helped-expose-police-officers.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Flock will delete search logs that helped expose police officers abusing license plate cameras",
+  "headline": "Flock will delete search logs that helped expose police officers abusing license plate cameras",
+  "rewritten": false,
+  "description": "Flock's more than 130,000 roadside cameras capture license plates and map vehicle movements into a database that law enforcement agencies nationwide can search.",
+  "outlets": [
+   "TechSpot",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.236009,
+  "first_seen": "2026-12-20T01:10:00Z",
+  "last_updated": "2026-12-20T17:39:00Z",
+  "peak_score": 1.236009,
+  "best_rank": 14,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "f39a6f50abdab72ba28ebe3bebc87ed4697d05ac",
@@ -696,6 +1010,39 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
+  "id": "09001d9677189f6e765331ea638b25b08feddd0c",
+  "article_ids": [
+   "4366cff2bb141180352938d5d4a545e136bfcd3d",
+   "a4a6296f87959a66564b6932942745f1422d941c",
+   "09001d9677189f6e765331ea638b25b08feddd0c"
+  ],
+  "lead_article_id": "4366cff2bb141180352938d5d4a545e136bfcd3d",
+  "url": "https://www.xda-developers.com/i-gave-qwen4-and-gpt-6-luna-the-same-task-and-the-model-running-on-my-gpu-came-ridiculously-close",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "I gave Qwen4 and GPT-6 Luna the same task, and OpenAI should be worried about the model on my GPU",
+  "headline": "I gave Qwen4 and GPT-6 Luna the same task, and OpenAI should be worried about the model on my GPU",
+  "rewritten": false,
+  "description": "Qwen4 is redefining the capabilties of open-weight models, and I'm here for it",
+  "outlets": [
+   "Digital Trends",
+   "The Decoder",
+   "XDA"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "chips",
+   "science"
+  ],
+  "score": 1.205067,
+  "first_seen": "2026-12-19T17:30:20Z",
+  "last_updated": "2026-12-20T13:58:05Z",
+  "peak_score": 1.205067,
+  "best_rank": 15,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "f55a64e07261b48cc894d9437b60cdbd985cbf89",
   "article_ids": [
    "f55a64e07261b48cc894d9437b60cdbd985cbf89"
@@ -719,6 +1066,36 @@
   "peak_score": 1.19625,
   "best_rank": 6,
   "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "322db84f4958cfb9c605258bf15879230df4fe24",
+  "article_ids": [
+   "322db84f4958cfb9c605258bf15879230df4fe24",
+   "1727d6959c3b1de9a49ed6f04c997193136183bd"
+  ],
+  "lead_article_id": "1727d6959c3b1de9a49ed6f04c997193136183bd",
+  "url": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security",
+  "source_name": "Engadget",
+  "first_reported_by": "Android Authority",
+  "original_headline": "4 warning signs a Play Store app could threaten your security",
+  "headline": "4 warning signs a Play Store app could threaten your security",
+  "rewritten": false,
+  "description": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.",
+  "outlets": [
+   "Engadget",
+   "Android Authority"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "security"
+  ],
+  "score": 1.178643,
+  "first_seen": "2026-12-19T11:00:01Z",
+  "last_updated": "2026-12-20T17:15:00Z",
+  "peak_score": 1.178643,
+  "best_rank": 16,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "79ca0994b2c4b18a95f26fe067250870f0664a63",
@@ -781,31 +1158,34 @@
   "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
-  "id": "1dbd66ed7dcccb860895e0dbd331319e8694033c",
+  "id": "b564e445adac9b8b80017411a1720d48795be878",
   "article_ids": [
-   "1dbd66ed7dcccb860895e0dbd331319e8694033c"
+   "b564e445adac9b8b80017411a1720d48795be878",
+   "0b3a2477670e768a0606482b47f2ec390db9b884"
   ],
-  "lead_article_id": "1dbd66ed7dcccb860895e0dbd331319e8694033c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
-  "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+  "lead_article_id": "0b3a2477670e768a0606482b47f2ec390db9b884",
+  "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-12-13",
+  "source_name": "GeekWire",
+  "first_reported_by": "Techdirt",
+  "original_headline": "Week in Review: Most popular stories on GeekWire for the week of Dec. 13, 2026",
+  "headline": "Week in Review: Most popular stories on GeekWire for the week of Dec. 13, 2026",
   "rewritten": false,
-  "description": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+  "description": "See the technology stories that people were reading on GeekWire for the week of Dec. 13, 2026.",
   "outlets": [
-   "Bloomberg"
+   "GeekWire",
+   "Techdirt"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [
-   "security"
+   "policy",
+   "business"
   ],
-  "score": 1.154731,
-  "first_seen": "2026-12-19T23:47:27Z",
-  "last_updated": "2026-12-19T23:47:27Z",
-  "peak_score": 1.154731,
-  "best_rank": 15,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
+  "score": 1.151002,
+  "first_seen": "2026-12-19T20:00:00Z",
+  "last_updated": "2026-12-20T16:00:02Z",
+  "peak_score": 1.151002,
+  "best_rank": 17,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "d4790e1f4aca864341d3d66ff90e5603086110b2",
@@ -863,6 +1243,93 @@
   "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
+  "id": "dd9c06c6e3cc5565fd0087c6275e8e0aaf7a20f1",
+  "article_ids": [
+   "dd9c06c6e3cc5565fd0087c6275e8e0aaf7a20f1",
+   "e237582255269a605a098ad90b11253c554b4868"
+  ],
+  "lead_article_id": "dd9c06c6e3cc5565fd0087c6275e8e0aaf7a20f1",
+  "url": "https://www.thurrott.com/mobile/ios/345118/just-duo-it-iphone-duo-at-two-weeks",
+  "source_name": "Thurrott",
+  "first_reported_by": "Thurrott",
+  "original_headline": "Just Duo It: iPhone Duo At Two Weeks ⭐",
+  "headline": "Just Duo It: iPhone Duo At Two Weeks ⭐",
+  "rewritten": false,
+  "description": "After two weeks with the iPhone Duo, I've a few more thoughts, most of which are unexpectedly positive or at least neutral.",
+  "outlets": [
+   "9to5Mac",
+   "Thurrott"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.136971,
+  "first_seen": "2026-12-19T18:53:20Z",
+  "last_updated": "2026-12-20T17:17:42Z",
+  "peak_score": 1.136971,
+  "best_rank": 18,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "7559e333d6f3412b3a3f5b9d0a437605b3e32e7d",
+  "article_ids": [
+   "7559e333d6f3412b3a3f5b9d0a437605b3e32e7d",
+   "722b21cd11206fe643279b576552f3bc1f1794f7"
+  ],
+  "lead_article_id": "7559e333d6f3412b3a3f5b9d0a437605b3e32e7d",
+  "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+  "source_name": "Decrypt",
+  "first_reported_by": "Decrypt",
+  "original_headline": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+  "headline": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+  "rewritten": false,
+  "description": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+  "outlets": [
+   "Decrypt",
+   "The Block"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "crypto",
+   "science"
+  ],
+  "score": 1.135967,
+  "first_seen": "2026-12-19T15:01:03Z",
+  "last_updated": "2026-12-20T18:12:08Z",
+  "peak_score": 1.135967,
+  "best_rank": 19,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "91637e82c3d66a4e39b673a2b83bb6376fbaf9ef",
+  "article_ids": [
+   "91637e82c3d66a4e39b673a2b83bb6376fbaf9ef"
+  ],
+  "lead_article_id": "91637e82c3d66a4e39b673a2b83bb6376fbaf9ef",
+  "url": "https://www.engadget.com/2345364/hide-notification-previews-on-mac",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "How to hide your notification previews on Mac",
+  "headline": "How to hide your notification previews on Mac",
+  "rewritten": false,
+  "description": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.132432,
+  "first_seen": "2026-12-20T19:00:00Z",
+  "last_updated": "2026-12-20T19:00:00Z",
+  "peak_score": 1.132432,
+  "best_rank": 20,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "8ad645996c64366bedd1fc815e90f09213358347",
   "article_ids": [
    "8ad645996c64366bedd1fc815e90f09213358347"
@@ -888,6 +1355,33 @@
   "peak_score": 1.130842,
   "best_rank": 10,
   "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "9dfc7c521719e8a59f90e537db3187c27f81ed7f",
+  "article_ids": [
+   "9dfc7c521719e8a59f90e537db3187c27f81ed7f"
+  ],
+  "lead_article_id": "9dfc7c521719e8a59f90e537db3187c27f81ed7f",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXVjUFo2Rzc1czMzMWpoSGtCWjVyOUxZSGhQalprU19CT2RBWkNGd09OOU1TTEVBeWNtR1pMSDhtMmNsR3ZuWHZ5NGdSdkEySzhlTG53UnNRZVB3YkE4RFhkX3Nack1QZGkzTnVxcVV5cjBuVTUyVllkYWlKcmNpTGlrckFkcHY5dzBzUWsxc2plWDA",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Violent Demonstrations Signal Fresh Risks for Israel",
+  "headline": "Violent Demonstrations Signal Fresh Risks for Israel",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.128461,
+  "first_seen": "2026-12-20T16:49:00Z",
+  "last_updated": "2026-12-20T16:49:00Z",
+  "peak_score": 1.128461,
+  "best_rank": 21,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "d8ca66d7350af75bc65fa6d11d427a37e443a40e",
@@ -944,6 +1438,33 @@
   "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
+  "id": "f9a7f0d5082ad8c543a46c2a0d45e83410355950",
+  "article_ids": [
+   "f9a7f0d5082ad8c543a46c2a0d45e83410355950"
+  ],
+  "lead_article_id": "f9a7f0d5082ad8c543a46c2a0d45e83410355950",
+  "url": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "This common mistake could be eating gigabytes of your MacBook's storage",
+  "headline": "This common mistake could be eating gigabytes of your MacBook's storage",
+  "rewritten": false,
+  "description": "Clear up some space by checking a storage category you might've overlooked.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.116196,
+  "first_seen": "2026-12-20T18:45:00Z",
+  "last_updated": "2026-12-20T18:45:00Z",
+  "peak_score": 1.116196,
+  "best_rank": 22,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "99669a86c99fd97e83a594d7742b761340f2e09b",
   "article_ids": [
    "99669a86c99fd97e83a594d7742b761340f2e09b",
@@ -998,6 +1519,58 @@
   "peak_score": 1.106768,
   "best_rank": 13,
   "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "24ab1cceff7088b36a22c7aa6f173f6a8d663532",
+  "article_ids": [
+   "24ab1cceff7088b36a22c7aa6f173f6a8d663532"
+  ],
+  "lead_article_id": "24ab1cceff7088b36a22c7aa6f173f6a8d663532",
+  "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "The underrated pleasures of an internet radio",
+  "headline": "The underrated pleasures of an internet radio",
+  "rewritten": false,
+  "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+  "outlets": [
+   "TechCrunch"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.104438,
+  "first_seen": "2026-12-20T18:34:00Z",
+  "last_updated": "2026-12-20T18:34:00Z",
+  "peak_score": 1.104438,
+  "best_rank": 24,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
+  "id": "a07be6dc52350d3c353b96e98b1ada7e03665f70",
+  "article_ids": [
+   "a07be6dc52350d3c353b96e98b1ada7e03665f70"
+  ],
+  "lead_article_id": "a07be6dc52350d3c353b96e98b1ada7e03665f70",
+  "url": "https://www.engadget.com/2337875/car-cord-clutter-management-tips",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "3 ways to reduce cord clutter in your car",
+  "headline": "3 ways to reduce cord clutter in your car",
+  "rewritten": false,
+  "description": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.100193,
+  "first_seen": "2026-12-20T18:30:00Z",
+  "last_updated": "2026-12-20T18:30:00Z",
+  "peak_score": 1.100193,
+  "best_rank": 25,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
  },
  {
   "id": "b94215b8b8b3325c9cbba7272cd5151be7b65e6f",
@@ -1188,6 +1761,35 @@
   "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
+  "id": "8d7697861a87d4fa9cff3153c4c87027f01b876f",
+  "article_ids": [
+   "8d7697861a87d4fa9cff3153c4c87027f01b876f",
+   "bee3d1890e73c4ebe11dd20c3b26abd9cec928e4"
+  ],
+  "lead_article_id": "8d7697861a87d4fa9cff3153c4c87027f01b876f",
+  "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory",
+  "source_name": "The Decoder",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+  "headline": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+  "rewritten": false,
+  "description": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card.",
+  "outlets": [
+   "The Decoder",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "social"
+  ],
+  "score": 1.084348,
+  "first_seen": "2026-12-19T10:00:53Z",
+  "last_updated": "2026-12-20T18:09:20Z",
+  "peak_score": 1.084348,
+  "best_rank": 27,
+  "last_seen": "2026-12-20T19:16:07.616594Z"
+ },
+ {
   "id": "5bd98a0705816ddc57e9670fd8adc8c943199ce1",
   "article_ids": [
    "5bd98a0705816ddc57e9670fd8adc8c943199ce1",
@@ -1249,547 +1851,5 @@
   "peak_score": 1.075991,
   "best_rank": 10,
   "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "c9662022dd5b1353d2dc9a520da02c3b6750f5b5",
-  "article_ids": [
-   "c9662022dd5b1353d2dc9a520da02c3b6750f5b5"
-  ],
-  "lead_article_id": "c9662022dd5b1353d2dc9a520da02c3b6750f5b5",
-  "url": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "What is the meaning of a blue dot next to an Android text message?",
-  "headline": "What is the meaning of a blue dot next to an Android text message?",
-  "rewritten": false,
-  "description": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.075261,
-  "first_seen": "2026-12-20T13:15:00Z",
-  "last_updated": "2026-12-20T13:15:00Z",
-  "peak_score": 1.075261,
-  "best_rank": 15,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "ca6e037af7f214e650d4c11859057b2b583927f3",
-  "article_ids": [
-   "ca6e037af7f214e650d4c11859057b2b583927f3"
-  ],
-  "lead_article_id": "ca6e037af7f214e650d4c11859057b2b583927f3",
-  "url": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Why are long-lasting electronics rarely sold these days?",
-  "headline": "Why are long-lasting electronics rarely sold these days?",
-  "rewritten": false,
-  "description": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.075261,
-  "first_seen": "2026-12-20T13:15:00Z",
-  "last_updated": "2026-12-20T13:15:00Z",
-  "peak_score": 1.075261,
-  "best_rank": 16,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "6f38c96f1a9d119911ba53e43c74eefd3905459f",
-  "article_ids": [
-   "6f38c96f1a9d119911ba53e43c74eefd3905459f"
-  ],
-  "lead_article_id": "6f38c96f1a9d119911ba53e43c74eefd3905459f",
-  "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-  "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-  "rewritten": false,
-  "description": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.06739,
-  "first_seen": "2026-12-20T11:00:01Z",
-  "last_updated": "2026-12-20T11:00:01Z",
-  "peak_score": 1.06739,
-  "best_rank": 17,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "0472c5380cdf67028228d76e3b4237da115a6397",
-  "article_ids": [
-   "0472c5380cdf67028228d76e3b4237da115a6397"
-  ],
-  "lead_article_id": "0472c5380cdf67028228d76e3b4237da115a6397",
-  "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "How long can organisations keep your data, and should you be concerned?",
-  "headline": "How long can organisations keep your data, and should you be concerned?",
-  "rewritten": false,
-  "description": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.065687,
-  "first_seen": "2026-12-20T12:00:05Z",
-  "last_updated": "2026-12-20T12:00:05Z",
-  "peak_score": 1.065687,
-  "best_rank": 18,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "f34dc0dc4314ed69455abfaba3e3a32c4e109da8",
-  "article_ids": [
-   "f34dc0dc4314ed69455abfaba3e3a32c4e109da8"
-  ],
-  "lead_article_id": "f34dc0dc4314ed69455abfaba3e3a32c4e109da8",
-  "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "These Chromebooks will stop getting updates in 2027",
-  "headline": "These Chromebooks will stop getting updates in 2027",
-  "rewritten": false,
-  "description": "You can keep using your Chromebook, but there are some things to consider as updates end.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.064205,
-  "first_seen": "2026-12-20T00:30:00Z",
-  "last_updated": "2026-12-20T00:30:00Z",
-  "peak_score": 1.064205,
-  "best_rank": 21,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "b676e89ec31daddd349ba15349ada6b2ecfe22d6",
-  "article_ids": [
-   "b676e89ec31daddd349ba15349ada6b2ecfe22d6"
-  ],
-  "lead_article_id": "b676e89ec31daddd349ba15349ada6b2ecfe22d6",
-  "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-  "source_name": "The Verge",
-  "first_reported_by": "The Verge",
-  "original_headline": "The US is supercharging car dependency",
-  "headline": "The US is supercharging car dependency",
-  "rewritten": false,
-  "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins.",
-  "outlets": [
-   "The Verge"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.059845,
-  "first_seen": "2026-12-20T13:00:00Z",
-  "last_updated": "2026-12-20T13:00:00Z",
-  "peak_score": 1.059845,
-  "best_rank": 20,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "8fe4104e19fdd69f198f14eacb91101bac9b8685",
-  "article_ids": [
-   "8fe4104e19fdd69f198f14eacb91101bac9b8685",
-   "770704a65e1f2b8c34447124b166c7a58d15e4fc"
-  ],
-  "lead_article_id": "8fe4104e19fdd69f198f14eacb91101bac9b8685",
-  "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-  "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-  "rewritten": false,
-  "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
-  "outlets": [
-   "BleepingComputer",
-   "Neowin"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "security"
-  ],
-  "score": 1.054762,
-  "first_seen": "2026-12-19T15:17:34Z",
-  "last_updated": "2026-12-20T09:56:01Z",
-  "peak_score": 1.054762,
-  "best_rank": 21,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "9a9f10e717d99d9c9dd7c5f9c937feb135e54e69",
-  "article_ids": [
-   "9a9f10e717d99d9c9dd7c5f9c937feb135e54e69",
-   "d1917af8c6f49f75293c418b3db18020aa075e36"
-  ],
-  "lead_article_id": "9a9f10e717d99d9c9dd7c5f9c937feb135e54e69",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Trump’s Asia Policy Raises Risks for US Allies",
-  "headline": "Trump’s Asia Policy Raises Risks for US Allies",
-  "rewritten": false,
-  "description": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry…",
-  "outlets": [
-   "Bloomberg",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "policy",
-   "chips"
-  ],
-  "score": 1.054426,
-  "first_seen": "2026-12-19T13:12:02Z",
-  "last_updated": "2026-12-20T09:27:56Z",
-  "peak_score": 1.054426,
-  "best_rank": 22,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "dc135c1fcdd62da928e39dc6dd714c6b4eb39b96",
-  "article_ids": [
-   "dc135c1fcdd62da928e39dc6dd714c6b4eb39b96"
-  ],
-  "lead_article_id": "dc135c1fcdd62da928e39dc6dd714c6b4eb39b96",
-  "url": "https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Redditor says a stranger keeps hijacking their 3D printer",
-  "headline": "Redditor says a stranger keeps hijacking their 3D printer",
-  "rewritten": false,
-  "description": "A Redditor with a rogue Creality K2 Combo asked for tech help yesterday on r/Creality, claiming a mysterious outsider was hijacking their machine.",
-  "outlets": [
-   "Tom's Hardware"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.049636,
-  "first_seen": "2026-12-20T14:00:00Z",
-  "last_updated": "2026-12-20T14:00:00Z",
-  "peak_score": 1.049636,
-  "best_rank": 23,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "392b55ac18e73a4dd031c20f267d694454fb5146",
-  "article_ids": [
-   "392b55ac18e73a4dd031c20f267d694454fb5146"
-  ],
-  "lead_article_id": "392b55ac18e73a4dd031c20f267d694454fb5146",
-  "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "9 things you should never do with lithium-ion batteries",
-  "headline": "9 things you should never do with lithium-ion batteries",
-  "rewritten": false,
-  "description": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 1.048948,
-  "first_seen": "2026-12-20T00:15:00Z",
-  "last_updated": "2026-12-20T00:15:00Z",
-  "peak_score": 1.048948,
-  "best_rank": 22,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "f3ebdae91bc08cd28ad6222f1b1bca7e62e5ff08",
-  "article_ids": [
-   "f3ebdae91bc08cd28ad6222f1b1bca7e62e5ff08"
-  ],
-  "lead_article_id": "f3ebdae91bc08cd28ad6222f1b1bca7e62e5ff08",
-  "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-  "source_name": "BBC News",
-  "first_reported_by": "BBC News",
-  "original_headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-  "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-  "rewritten": false,
-  "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-  "outlets": [
-   "BBC News"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.045027,
-  "first_seen": "2026-12-19T23:05:29Z",
-  "last_updated": "2026-12-19T23:05:29Z",
-  "peak_score": 1.045027,
-  "best_rank": 23,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "cab4486bf174a2ab83e275ca867fd26d3c172fa5",
-  "article_ids": [
-   "cab4486bf174a2ab83e275ca867fd26d3c172fa5"
-  ],
-  "lead_article_id": "cab4486bf174a2ab83e275ca867fd26d3c172fa5",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "Exclusive | How Artex Became the Open-Source Weapon for Global Hackers",
-  "headline": "Exclusive | How Artex Became the Open-Source Weapon for Global Hackers",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security",
-   "open-source"
-  ],
-  "score": 1.037886,
-  "first_seen": "2026-12-20T10:30:54Z",
-  "last_updated": "2026-12-20T10:30:54Z",
-  "peak_score": 1.037886,
-  "best_rank": 24,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "77c48b8231238ee84f04f91c443fe280017a22e8",
-  "article_ids": [
-   "77c48b8231238ee84f04f91c443fe280017a22e8"
-  ],
-  "lead_article_id": "77c48b8231238ee84f04f91c443fe280017a22e8",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYbFFOMDdaSFJVcFd0dEthM1dNZFMtVEtsc3NvUUVZN2N6VllLUDFVMnBzRHkzUzcxNzZvZ2pRb1BTZ3VqYjNqcFNQU1dsOENxRXBDekxKQjQ0aXZtYmQ1cGlkei1OZUo3NlM3Qk1IOHpFa3BUWEU0Z1FYNnp6dw",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
-  "headline": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.036987,
-  "first_seen": "2026-12-20T10:30:00Z",
-  "last_updated": "2026-12-20T10:30:00Z",
-  "peak_score": 1.036987,
-  "best_rank": 25,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "6fa8df2adcf5b04cdccfabb44b76f57196e0b5a4",
-  "article_ids": [
-   "6fa8df2adcf5b04cdccfabb44b76f57196e0b5a4"
-  ],
-  "lead_article_id": "6fa8df2adcf5b04cdccfabb44b76f57196e0b5a4",
-  "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "You can turn your old DVD player into a media center using Raspberry Pi",
-  "headline": "You can turn your old DVD player into a media center using Raspberry Pi",
-  "rewritten": false,
-  "description": "Who's up for a good DIY project?",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.033909,
-  "first_seen": "2026-12-20T00:00:00Z",
-  "last_updated": "2026-12-20T00:00:00Z",
-  "peak_score": 1.033909,
-  "best_rank": 24,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "eb1c9e42cf1e79880677d31f7a3a1898c8e7d092",
-  "article_ids": [
-   "eb1c9e42cf1e79880677d31f7a3a1898c8e7d092",
-   "21e05d0cdd70f7d62e79f43865271f5efddd86bd"
-  ],
-  "lead_article_id": "eb1c9e42cf1e79880677d31f7a3a1898c8e7d092",
-  "url": "https://www.techspot.com/news/115035-sony-patent-describes-ps6-take-dlss-ray-reconstruction.html",
-  "source_name": "TechSpot",
-  "first_reported_by": "TechSpot",
-  "original_headline": "Sony patent describes the PS6's take on DLSS Ray Reconstruction",
-  "headline": "Sony patent describes the PS6's take on DLSS Ray Reconstruction",
-  "rewritten": false,
-  "description": "A recently filed US patent from Sony describes rendering technology in which a cloud-based AI trains another AI to denoise video game graphics at runtime.",
-  "outlets": [
-   "Mashable",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "gaming"
-  ],
-  "score": 1.033112,
-  "first_seen": "2026-12-19T12:47:00Z",
-  "last_updated": "2026-12-19T18:58:11Z",
-  "peak_score": 1.033112,
-  "best_rank": 25,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "9a35a4e897ceaac46a3a603583105b5f65a759ce",
-  "article_ids": [
-   "9a35a4e897ceaac46a3a603583105b5f65a759ce"
-  ],
-  "lead_article_id": "9a35a4e897ceaac46a3a603583105b5f65a759ce",
-  "url": "https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Drones achieved 12-hour flight time using ground-based 225W laser power",
-  "headline": "Drones achieved 12-hour flight time using ground-based 225W laser power",
-  "rewritten": false,
-  "description": "Japanese startup SolaNika has claimed a 'world record' flight endurance feat, with its electric drones remaining airborne for 12 hours straight using laser beam power.",
-  "outlets": [
-   "Tom's Hardware"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.029619,
-  "first_seen": "2026-12-20T13:40:00Z",
-  "last_updated": "2026-12-20T13:40:00Z",
-  "peak_score": 1.029619,
-  "best_rank": 26,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "ac4981a84cecc2d162986826fbf90db97baa52ea",
-  "article_ids": [
-   "ac4981a84cecc2d162986826fbf90db97baa52ea",
-   "75cc108f377ac04cbc537984a94f0753cccdbae9"
-  ],
-  "lead_article_id": "ac4981a84cecc2d162986826fbf90db97baa52ea",
-  "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-  "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-  "rewritten": false,
-  "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-  "outlets": [
-   "TechCrunch",
-   "Neowin"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "security",
-   "business",
-   "cloud"
-  ],
-  "score": 1.013695,
-  "first_seen": "2026-12-18T17:04:15Z",
-  "last_updated": "2026-12-19T22:50:01Z",
-  "peak_score": 1.013695,
-  "best_rank": 26,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "2d25a4c60aa764630658285cdf9fb64f79628d60",
-  "article_ids": [
-   "2d25a4c60aa764630658285cdf9fb64f79628d60"
-  ],
-  "lead_article_id": "2d25a4c60aa764630658285cdf9fb64f79628d60",
-  "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation",
-  "source_name": "The Washington Post",
-  "first_reported_by": "The Washington Post",
-  "original_headline": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
-  "headline": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
-  "rewritten": false,
-  "description": "Liberals, low-income people and women were among the most likely to be “very worried” about artificial intelligence causing a serious problem.",
-  "outlets": [
-   "The Washington Post"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.005793,
-  "first_seen": "2026-12-20T11:00:00Z",
-  "last_updated": "2026-12-20T11:00:00Z",
-  "peak_score": 1.005793,
-  "best_rank": 27,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "7bd352c1bdcf22bc931b97c9d55ec742cd48fb77",
-  "article_ids": [
-   "7bd352c1bdcf22bc931b97c9d55ec742cd48fb77"
-  ],
-  "lead_article_id": "7bd352c1bdcf22bc931b97c9d55ec742cd48fb77",
-  "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-  "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-  "rewritten": false,
-  "description": "Average global surface air temperature for an entire month was more than 2° Celsius.",
-  "outlets": [
-   "Ars Technica"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.005768,
-  "first_seen": "2026-12-20T12:05:36Z",
-  "last_updated": "2026-12-20T12:05:36Z",
-  "peak_score": 1.005768,
-  "best_rank": 28,
-  "last_seen": "2026-12-20T14:24:55.636777Z"
- },
- {
-  "id": "7a48e618c055a7dc902d4dcc5c66f3e88d29645e",
-  "article_ids": [
-   "7a48e618c055a7dc902d4dcc5c66f3e88d29645e"
-  ],
-  "lead_article_id": "7a48e618c055a7dc902d4dcc5c66f3e88d29645e",
-  "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "How big is Tesla's Supercharger network (and can any EV use it)?",
-  "headline": "How big is Tesla's Supercharger network (and can any EV use it)?",
-  "rewritten": false,
-  "description": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 1.004476,
-  "first_seen": "2026-12-19T23:30:00Z",
-  "last_updated": "2026-12-19T23:30:00Z",
-  "peak_score": 1.004476,
-  "best_rank": 27,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
  }
 ]
