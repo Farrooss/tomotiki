@@ -78,6 +78,37 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
+  "id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
+  "article_ids": [
+   "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
+   "75265be231d49ee155a6e6cda3a0ed7b2de4a6a9",
+   "c42d35410246bad74cda176b2faac3ccdc216c1a"
+  ],
+  "lead_article_id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+  "headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+  "rewritten": false,
+  "description": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar.",
+  "outlets": [
+   "South China Morning Post",
+   "The Verge",
+   "The Decoder"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.427609,
+  "first_seen": "2026-12-20T03:00:05Z",
+  "last_updated": "2026-12-20T11:59:15Z",
+  "peak_score": 2.427609,
+  "best_rank": 1,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "c5f566d57d676848efa685bb87a1749af1ed2f4c",
   "article_ids": [
    "1f345144a9e4abed9294fdf9de19c5c843dd4989",
@@ -109,12 +140,12 @@
    "google",
    "science"
   ],
-  "score": 2.389939,
+  "score": 1.187726,
   "first_seen": "2026-12-18T19:37:05Z",
   "last_updated": "2026-12-20T05:35:00Z",
   "peak_score": 2.389939,
   "best_rank": 1,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "bcdfdb363144c429d9cd781bc8a95d86db9a55f6",
@@ -215,41 +246,39 @@
  {
   "id": "cbb2d6f6097c678be3d81810f012999130a1ea9f",
   "article_ids": [
-   "d475f3bedc4e41b4fbc941ce3643862fcaa237b7",
-   "213b4a13e08bc90cea0ed9d6697b400cda30b468",
-   "2fe628f83eba969fa66464b849053e1454add39a",
    "cbb2d6f6097c678be3d81810f012999130a1ea9f",
    "e8604875345befdc956fe2e3c5847eb15737b74a",
    "51ca8739f8bad0b33f9d1829eaba9a2210f7413a",
-   "c4e3213a8c94e7e92b9eb5e9d071714652c420a9"
+   "c4e3213a8c94e7e92b9eb5e9d071714652c420a9",
+   "ae81368e4be4d7119a15eaf80d61d2d0045be79b",
+   "717f0c7e87ddc6db3a951bfc3da9b7e14301e1c0"
   ],
-  "lead_article_id": "2fe628f83eba969fa66464b849053e1454add39a",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "source_name": "The Verge",
-  "first_reported_by": "Android Authority",
-  "original_headline": "ChatGPT’s Skydive voice control is now on Windows",
-  "headline": "ChatGPT’s Skydive voice control is now on Windows",
+  "lead_article_id": "717f0c7e87ddc6db3a951bfc3da9b7e14301e1c0",
+  "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
+  "source_name": "Fast Company",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+  "headline": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
   "rewritten": false,
-  "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+  "description": "OpenAI’s Skydive, its voice-activated control system for computers, garnered a mixed reaction when it was unveiled last week .",
   "outlets": [
-   "The Verge",
-   "Android Authority",
+   "Fast Company",
    "Digital Trends",
    "Neowin",
    "The Decoder",
    "XDA"
   ],
-  "outlet_count": 6,
+  "outlet_count": 5,
   "topics": [
    "ai",
    "microsoft"
   ],
-  "score": 0.825542,
+  "score": 1.782723,
   "first_seen": "2026-12-17T12:02:01Z",
-  "last_updated": "2026-12-19T21:00:19Z",
+  "last_updated": "2026-12-20T11:00:00Z",
   "peak_score": 1.860548,
-  "best_rank": 6,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
+  "best_rank": 2,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "0efaa4ea3a2fc2007d826bc43252e0c13603b17d",
@@ -350,12 +379,12 @@
   "topics": [
    "open-source"
   ],
-  "score": 1.677586,
+  "score": 1.06367,
   "first_seen": "2026-12-20T01:37:47Z",
   "last_updated": "2026-12-20T07:41:31Z",
   "peak_score": 1.677586,
   "best_rank": 3,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "eec795efd12e5a4b2f31fd1b503dc3bf025668fa",
@@ -383,6 +412,36 @@
   "peak_score": 1.586198,
   "best_rank": 9,
   "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "7ed43d53d87c98c1b4c7b8b351b638e71e69b34a",
+  "article_ids": [
+   "7ed43d53d87c98c1b4c7b8b351b638e71e69b34a",
+   "2881b77988eb7a5a37fef22fcc6346a8cfb1fce1"
+  ],
+  "lead_article_id": "2881b77988eb7a5a37fef22fcc6346a8cfb1fce1",
+  "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+  "source_name": "The Register",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+  "headline": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+  "rewritten": false,
+  "description": "Sluggish builds or garbage-collected chaos",
+  "outlets": [
+   "The Register",
+   "Phoronix"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "score": 1.447953,
+  "first_seen": "2026-12-19T20:35:02Z",
+  "last_updated": "2026-12-20T13:30:00Z",
+  "peak_score": 1.447953,
+  "best_rank": 3,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "7b1451c8fae9aafa4fb1d8eb93c66241f1d5fd35",
@@ -517,6 +576,36 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "5a93a4e957c82a004bb90612914242a540234908",
+  "article_ids": [
+   "5a93a4e957c82a004bb90612914242a540234908",
+   "58dc13e8be4e789a8b045223e5325ac062ea5b04"
+  ],
+  "lead_article_id": "58dc13e8be4e789a8b045223e5325ac062ea5b04",
+  "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+  "source_name": "The Guardian",
+  "first_reported_by": "TechCrunch",
+  "original_headline": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+  "headline": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+  "rewritten": false,
+  "description": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop…",
+  "outlets": [
+   "The Guardian",
+   "TechCrunch"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 1.342804,
+  "first_seen": "2026-12-19T02:45:00Z",
+  "last_updated": "2026-12-20T14:00:07Z",
+  "peak_score": 1.342804,
+  "best_rank": 4,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "cf9bcbae3ad2cbb00cfc1078a6baad9b2f09eac6",
   "article_ids": [
    "cf9bcbae3ad2cbb00cfc1078a6baad9b2f09eac6",
@@ -546,6 +635,35 @@
   "peak_score": 1.337946,
   "best_rank": 4,
   "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+  "article_ids": [
+   "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+   "060962e8d15619f8c7ab138e07f0712a4fd89ffa"
+  ],
+  "lead_article_id": "2f3763915c0db52dbb1b31c79edd76fb977e4199",
+  "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Megabonk Creator Finally Reveals Their Secret Identity",
+  "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
+  "rewritten": false,
+  "description": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+  "outlets": [
+   "PC Gamer",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "social"
+  ],
+  "score": 1.244855,
+  "first_seen": "2026-12-19T19:41:29Z",
+  "last_updated": "2026-12-20T12:41:58Z",
+  "peak_score": 1.244855,
+  "best_rank": 5,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "f39a6f50abdab72ba28ebe3bebc87ed4697d05ac",
@@ -578,6 +696,31 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
+  "id": "f55a64e07261b48cc894d9437b60cdbd985cbf89",
+  "article_ids": [
+   "f55a64e07261b48cc894d9437b60cdbd985cbf89"
+  ],
+  "lead_article_id": "f55a64e07261b48cc894d9437b60cdbd985cbf89",
+  "url": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Stage Tour review – Guitar Hero revival hits a bum note",
+  "headline": "Stage Tour review – Guitar Hero revival hits a bum note",
+  "rewritten": false,
+  "description": "PlayStation 5, Xbox, PC, Switch 2; RedOctane I wanted to like this pop-rock rhythm game – but as I picked out a Duran Duran keyboard melody on the neck of my plastic guitar, I felt only disappointment Whatever possessed…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.19625,
+  "first_seen": "2026-12-20T14:00:08Z",
+  "last_updated": "2026-12-20T14:00:08Z",
+  "peak_score": 1.19625,
+  "best_rank": 6,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "79ca0994b2c4b18a95f26fe067250870f0664a63",
   "article_ids": [
    "79ca0994b2c4b18a95f26fe067250870f0664a63"
@@ -603,6 +746,39 @@
   "peak_score": 1.168767,
   "best_rank": 14,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "bb4735b68a2d505423de135ec847104003432232",
+  "article_ids": [
+   "bb4735b68a2d505423de135ec847104003432232",
+   "411b6e67f705580cc2d07a84a809f131114b5be6",
+   "0ee5ed2155c8dfd9e0189f6d5a4cd7561b6d2bc9"
+  ],
+  "lead_article_id": "bb4735b68a2d505423de135ec847104003432232",
+  "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+  "headline": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+  "rewritten": false,
+  "description": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start.",
+  "outlets": [
+   "9to5Mac",
+   "PCWorld",
+   "Polygon"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile",
+   "gaming"
+  ],
+  "score": 1.15635,
+  "first_seen": "2026-12-19T04:00:00Z",
+  "last_updated": "2026-12-20T10:00:16Z",
+  "peak_score": 1.15635,
+  "best_rank": 8,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "1dbd66ed7dcccb860895e0dbd331319e8694033c",
@@ -660,6 +836,60 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "082322cb240ae0c98a4791c531ed1f697148ecd1",
+  "article_ids": [
+   "082322cb240ae0c98a4791c531ed1f697148ecd1"
+  ],
+  "lead_article_id": "082322cb240ae0c98a4791c531ed1f697148ecd1",
+  "url": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Change these Outlook settings to make it more like Gmail",
+  "headline": "Change these Outlook settings to make it more like Gmail",
+  "rewritten": false,
+  "description": "There are many new ways you can modify your Microsoft Outlook interface to make it look and feel like a personal Gmail account.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.139199,
+  "first_seen": "2026-12-20T14:15:00Z",
+  "last_updated": "2026-12-20T14:15:00Z",
+  "peak_score": 1.139199,
+  "best_rank": 9,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "8ad645996c64366bedd1fc815e90f09213358347",
+  "article_ids": [
+   "8ad645996c64366bedd1fc815e90f09213358347"
+  ],
+  "lead_article_id": "8ad645996c64366bedd1fc815e90f09213358347",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Walmart Heiress Speaks Out About Her Fears for Humanity",
+  "headline": "Walmart Heiress Speaks Out About Her Fears for Humanity",
+  "rewritten": false,
+  "description": "Christy Walton, an heiress to the fortune left by the founder of Walmart Inc., says she’s alarmed at the rate of spending on artificial intelligence and warns that the technology will ultimately harm humanity and the…",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.130842,
+  "first_seen": "2026-12-20T12:00:00Z",
+  "last_updated": "2026-12-20T12:00:00Z",
+  "peak_score": 1.130842,
+  "best_rank": 10,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "d8ca66d7350af75bc65fa6d11d427a37e443a40e",
   "article_ids": [
    "d8ca66d7350af75bc65fa6d11d427a37e443a40e"
@@ -685,6 +915,89 @@
   "peak_score": 1.127486,
   "best_rank": 17,
   "last_seen": "2026-12-20T07:58:08.574220Z"
+ },
+ {
+  "id": "3b9e9b38e26d752ee516acbd9da47c658ba39500",
+  "article_ids": [
+   "3b9e9b38e26d752ee516acbd9da47c658ba39500"
+  ],
+  "lead_article_id": "3b9e9b38e26d752ee516acbd9da47c658ba39500",
+  "url": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "5 helpful MacBook Pro features you've probably never heard of",
+  "headline": "5 helpful MacBook Pro features you've probably never heard of",
+  "rewritten": false,
+  "description": "How old were you when you found out that highlighting a file in Finder and hitting spacebar lets you see it without actually opening it?",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.122866,
+  "first_seen": "2026-12-20T14:00:00Z",
+  "last_updated": "2026-12-20T14:00:00Z",
+  "peak_score": 1.122866,
+  "best_rank": 11,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "99669a86c99fd97e83a594d7742b761340f2e09b",
+  "article_ids": [
+   "99669a86c99fd97e83a594d7742b761340f2e09b",
+   "994c83d0b62bca1f8640b66f153c42282f2bcfe6"
+  ],
+  "lead_article_id": "99669a86c99fd97e83a594d7742b761340f2e09b",
+  "url": "https://www.techdirt.com/2026/12/18/epic-bosses-are-out-here-fighting-the-internet-over-its-fortnite-ai-slopskins",
+  "source_name": "Techdirt",
+  "first_reported_by": "Techdirt",
+  "original_headline": "Epic Bosses Are Out Here Fighting The Internet Over Its Fortnite AI Slopskins",
+  "headline": "Epic Bosses Are Out Here Fighting The Internet Over Its Fortnite AI Slopskins",
+  "rewritten": false,
+  "description": "As I’ve said before, if there is an avatar for the people strongly against the use of AI in video games, it’s Tim Sweeney.",
+  "outlets": [
+   "Eurogamer",
+   "Techdirt"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.107064,
+  "first_seen": "2026-12-19T03:39:00Z",
+  "last_updated": "2026-12-20T13:56:10Z",
+  "peak_score": 1.107064,
+  "best_rank": 12,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "ab0ea460ee3713d0b03ebaa765351d36e195e44b",
+  "article_ids": [
+   "ab0ea460ee3713d0b03ebaa765351d36e195e44b"
+  ],
+  "lead_article_id": "ab0ea460ee3713d0b03ebaa765351d36e195e44b",
+  "url": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "You can easily set your Apple TV to automatically update",
+  "headline": "You can easily set your Apple TV to automatically update",
+  "rewritten": false,
+  "description": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between. Here's how to get these automatically when they come out.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.106768,
+  "first_seen": "2026-12-20T13:45:00Z",
+  "last_updated": "2026-12-20T13:45:00Z",
+  "peak_score": 1.106768,
+  "best_rank": 13,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "b94215b8b8b3325c9cbba7272cd5151be7b65e6f",
@@ -850,6 +1163,31 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "94f4c440f0a49a4d1df66e76712ce15a50082930",
+  "article_ids": [
+   "94f4c440f0a49a4d1df66e76712ce15a50082930"
+  ],
+  "lead_article_id": "94f4c440f0a49a4d1df66e76712ce15a50082930",
+  "url": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "9 cool Googlebook tricks new owners should know",
+  "headline": "9 cool Googlebook tricks new owners should know",
+  "rewritten": false,
+  "description": "Here are the basics to get the most out of your new Googlebook.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.090901,
+  "first_seen": "2026-12-20T13:30:00Z",
+  "last_updated": "2026-12-20T13:30:00Z",
+  "peak_score": 1.090901,
+  "best_rank": 14,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "5bd98a0705816ddc57e9670fd8adc8c943199ce1",
   "article_ids": [
    "5bd98a0705816ddc57e9670fd8adc8c943199ce1",
@@ -913,6 +1251,111 @@
   "last_seen": "2026-12-20T07:58:08.574220Z"
  },
  {
+  "id": "c9662022dd5b1353d2dc9a520da02c3b6750f5b5",
+  "article_ids": [
+   "c9662022dd5b1353d2dc9a520da02c3b6750f5b5"
+  ],
+  "lead_article_id": "c9662022dd5b1353d2dc9a520da02c3b6750f5b5",
+  "url": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "What is the meaning of a blue dot next to an Android text message?",
+  "headline": "What is the meaning of a blue dot next to an Android text message?",
+  "rewritten": false,
+  "description": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.075261,
+  "first_seen": "2026-12-20T13:15:00Z",
+  "last_updated": "2026-12-20T13:15:00Z",
+  "peak_score": 1.075261,
+  "best_rank": 15,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "ca6e037af7f214e650d4c11859057b2b583927f3",
+  "article_ids": [
+   "ca6e037af7f214e650d4c11859057b2b583927f3"
+  ],
+  "lead_article_id": "ca6e037af7f214e650d4c11859057b2b583927f3",
+  "url": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Why are long-lasting electronics rarely sold these days?",
+  "headline": "Why are long-lasting electronics rarely sold these days?",
+  "rewritten": false,
+  "description": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.075261,
+  "first_seen": "2026-12-20T13:15:00Z",
+  "last_updated": "2026-12-20T13:15:00Z",
+  "peak_score": 1.075261,
+  "best_rank": 16,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "6f38c96f1a9d119911ba53e43c74eefd3905459f",
+  "article_ids": [
+   "6f38c96f1a9d119911ba53e43c74eefd3905459f"
+  ],
+  "lead_article_id": "6f38c96f1a9d119911ba53e43c74eefd3905459f",
+  "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+  "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+  "rewritten": false,
+  "description": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.06739,
+  "first_seen": "2026-12-20T11:00:01Z",
+  "last_updated": "2026-12-20T11:00:01Z",
+  "peak_score": 1.06739,
+  "best_rank": 17,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "0472c5380cdf67028228d76e3b4237da115a6397",
+  "article_ids": [
+   "0472c5380cdf67028228d76e3b4237da115a6397"
+  ],
+  "lead_article_id": "0472c5380cdf67028228d76e3b4237da115a6397",
+  "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "How long can organisations keep your data, and should you be concerned?",
+  "headline": "How long can organisations keep your data, and should you be concerned?",
+  "rewritten": false,
+  "description": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.065687,
+  "first_seen": "2026-12-20T12:00:05Z",
+  "last_updated": "2026-12-20T12:00:05Z",
+  "peak_score": 1.065687,
+  "best_rank": 18,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "f34dc0dc4314ed69455abfaba3e3a32c4e109da8",
   "article_ids": [
    "f34dc0dc4314ed69455abfaba3e3a32c4e109da8"
@@ -936,6 +1379,117 @@
   "peak_score": 1.064205,
   "best_rank": 21,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "b676e89ec31daddd349ba15349ada6b2ecfe22d6",
+  "article_ids": [
+   "b676e89ec31daddd349ba15349ada6b2ecfe22d6"
+  ],
+  "lead_article_id": "b676e89ec31daddd349ba15349ada6b2ecfe22d6",
+  "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "The US is supercharging car dependency",
+  "headline": "The US is supercharging car dependency",
+  "rewritten": false,
+  "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins.",
+  "outlets": [
+   "The Verge"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.059845,
+  "first_seen": "2026-12-20T13:00:00Z",
+  "last_updated": "2026-12-20T13:00:00Z",
+  "peak_score": 1.059845,
+  "best_rank": 20,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "8fe4104e19fdd69f198f14eacb91101bac9b8685",
+  "article_ids": [
+   "8fe4104e19fdd69f198f14eacb91101bac9b8685",
+   "770704a65e1f2b8c34447124b166c7a58d15e4fc"
+  ],
+  "lead_article_id": "8fe4104e19fdd69f198f14eacb91101bac9b8685",
+  "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "rewritten": false,
+  "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 1.054762,
+  "first_seen": "2026-12-19T15:17:34Z",
+  "last_updated": "2026-12-20T09:56:01Z",
+  "peak_score": 1.054762,
+  "best_rank": 21,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "9a9f10e717d99d9c9dd7c5f9c937feb135e54e69",
+  "article_ids": [
+   "9a9f10e717d99d9c9dd7c5f9c937feb135e54e69",
+   "d1917af8c6f49f75293c418b3db18020aa075e36"
+  ],
+  "lead_article_id": "9a9f10e717d99d9c9dd7c5f9c937feb135e54e69",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Trump’s Asia Policy Raises Risks for US Allies",
+  "headline": "Trump’s Asia Policy Raises Risks for US Allies",
+  "rewritten": false,
+  "description": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry…",
+  "outlets": [
+   "Bloomberg",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "policy",
+   "chips"
+  ],
+  "score": 1.054426,
+  "first_seen": "2026-12-19T13:12:02Z",
+  "last_updated": "2026-12-20T09:27:56Z",
+  "peak_score": 1.054426,
+  "best_rank": 22,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "dc135c1fcdd62da928e39dc6dd714c6b4eb39b96",
+  "article_ids": [
+   "dc135c1fcdd62da928e39dc6dd714c6b4eb39b96"
+  ],
+  "lead_article_id": "dc135c1fcdd62da928e39dc6dd714c6b4eb39b96",
+  "url": "https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Redditor says a stranger keeps hijacking their 3D printer",
+  "headline": "Redditor says a stranger keeps hijacking their 3D printer",
+  "rewritten": false,
+  "description": "A Redditor with a rogue Creality K2 Combo asked for tech help yesterday on r/Creality, claiming a mysterious outsider was hijacking their machine.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.049636,
+  "first_seen": "2026-12-20T14:00:00Z",
+  "last_updated": "2026-12-20T14:00:00Z",
+  "peak_score": 1.049636,
+  "best_rank": 23,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "392b55ac18e73a4dd031c20f267d694454fb5146",
@@ -990,6 +1544,61 @@
   "peak_score": 1.045027,
   "best_rank": 23,
   "last_seen": "2026-12-20T01:50:37.359757Z"
+ },
+ {
+  "id": "cab4486bf174a2ab83e275ca867fd26d3c172fa5",
+  "article_ids": [
+   "cab4486bf174a2ab83e275ca867fd26d3c172fa5"
+  ],
+  "lead_article_id": "cab4486bf174a2ab83e275ca867fd26d3c172fa5",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Exclusive | How Artex Became the Open-Source Weapon for Global Hackers",
+  "headline": "Exclusive | How Artex Became the Open-Source Weapon for Global Hackers",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security",
+   "open-source"
+  ],
+  "score": 1.037886,
+  "first_seen": "2026-12-20T10:30:54Z",
+  "last_updated": "2026-12-20T10:30:54Z",
+  "peak_score": 1.037886,
+  "best_rank": 24,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "77c48b8231238ee84f04f91c443fe280017a22e8",
+  "article_ids": [
+   "77c48b8231238ee84f04f91c443fe280017a22e8"
+  ],
+  "lead_article_id": "77c48b8231238ee84f04f91c443fe280017a22e8",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYbFFOMDdaSFJVcFd0dEthM1dNZFMtVEtsc3NvUUVZN2N6VllLUDFVMnBzRHkzUzcxNzZvZ2pRb1BTZ3VqYjNqcFNQU1dsOENxRXBDekxKQjQ0aXZtYmQ1cGlkei1OZUo3NlM3Qk1IOHpFa3BUWEU0Z1FYNnp6dw",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
+  "headline": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.036987,
+  "first_seen": "2026-12-20T10:30:00Z",
+  "last_updated": "2026-12-20T10:30:00Z",
+  "peak_score": 1.036987,
+  "best_rank": 25,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
  },
  {
   "id": "6fa8df2adcf5b04cdccfabb44b76f57196e0b5a4",
@@ -1047,6 +1656,33 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "9a35a4e897ceaac46a3a603583105b5f65a759ce",
+  "article_ids": [
+   "9a35a4e897ceaac46a3a603583105b5f65a759ce"
+  ],
+  "lead_article_id": "9a35a4e897ceaac46a3a603583105b5f65a759ce",
+  "url": "https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Drones achieved 12-hour flight time using ground-based 225W laser power",
+  "headline": "Drones achieved 12-hour flight time using ground-based 225W laser power",
+  "rewritten": false,
+  "description": "Japanese startup SolaNika has claimed a 'world record' flight endurance feat, with its electric drones remaining airborne for 12 hours straight using laser beam power.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.029619,
+  "first_seen": "2026-12-20T13:40:00Z",
+  "last_updated": "2026-12-20T13:40:00Z",
+  "peak_score": 1.029619,
+  "best_rank": 26,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "ac4981a84cecc2d162986826fbf90db97baa52ea",
   "article_ids": [
    "ac4981a84cecc2d162986826fbf90db97baa52ea",
@@ -1078,6 +1714,58 @@
   "last_seen": "2026-12-20T01:50:37.359757Z"
  },
  {
+  "id": "2d25a4c60aa764630658285cdf9fb64f79628d60",
+  "article_ids": [
+   "2d25a4c60aa764630658285cdf9fb64f79628d60"
+  ],
+  "lead_article_id": "2d25a4c60aa764630658285cdf9fb64f79628d60",
+  "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
+  "headline": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
+  "rewritten": false,
+  "description": "Liberals, low-income people and women were among the most likely to be “very worried” about artificial intelligence causing a serious problem.",
+  "outlets": [
+   "The Washington Post"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.005793,
+  "first_seen": "2026-12-20T11:00:00Z",
+  "last_updated": "2026-12-20T11:00:00Z",
+  "peak_score": 1.005793,
+  "best_rank": 27,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
+  "id": "7bd352c1bdcf22bc931b97c9d55ec742cd48fb77",
+  "article_ids": [
+   "7bd352c1bdcf22bc931b97c9d55ec742cd48fb77"
+  ],
+  "lead_article_id": "7bd352c1bdcf22bc931b97c9d55ec742cd48fb77",
+  "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+  "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+  "rewritten": false,
+  "description": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+  "outlets": [
+   "Ars Technica"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.005768,
+  "first_seen": "2026-12-20T12:05:36Z",
+  "last_updated": "2026-12-20T12:05:36Z",
+  "peak_score": 1.005768,
+  "best_rank": 28,
+  "last_seen": "2026-12-20T14:24:55.636777Z"
+ },
+ {
   "id": "7a48e618c055a7dc902d4dcc5c66f3e88d29645e",
   "article_ids": [
    "7a48e618c055a7dc902d4dcc5c66f3e88d29645e"
@@ -1103,420 +1791,5 @@
   "peak_score": 1.004476,
   "best_rank": 27,
   "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
-  "article_ids": [
-   "c26507d2b348439307cd174d2b7934af4fb77ee8",
-   "f6a1be29c79569268d7f3e6f0b733b65e6ac77ca"
-  ],
-  "lead_article_id": "c26507d2b348439307cd174d2b7934af4fb77ee8",
-  "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-  "headline": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-  "rewritten": false,
-  "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-  "outlets": [
-   "Ars Technica",
-   "Space.com"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "space"
-  ],
-  "score": 0.996013,
-  "first_seen": "2026-12-18T21:06:44Z",
-  "last_updated": "2026-12-20T05:00:00Z",
-  "peak_score": 0.996013,
-  "best_rank": 14,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "9465fc4f3ffa6fb89c79bd8c328caea3a2d6623c",
-  "article_ids": [
-   "9465fc4f3ffa6fb89c79bd8c328caea3a2d6623c",
-   "03c6573bfc50819454d9adfc0e65cf2575b0b5c4",
-   "56888821cd4f9d777866179fef09f4384ed2acfc"
-  ],
-  "lead_article_id": "9465fc4f3ffa6fb89c79bd8c328caea3a2d6623c",
-  "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Chatbots Are Your Frontline and Your Biggest Risk",
-  "headline": "Chatbots Are Your Frontline and Your Biggest Risk",
-  "rewritten": false,
-  "description": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users.",
-  "outlets": [
-   "BleepingComputer",
-   "Fast Company",
-   "Digital Trends"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.98267,
-  "first_seen": "2026-12-18T15:00:10Z",
-  "last_updated": "2026-12-19T18:01:58Z",
-  "peak_score": 0.98267,
-  "best_rank": 29,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "7aa8f2228cb7987a793e1c5f6a5416117abc2cfc",
-  "article_ids": [
-   "7624aa623a6f6d9fc36c58508bcd2d5a3cc5d998",
-   "7aa8f2228cb7987a793e1c5f6a5416117abc2cfc",
-   "f72fb20a3e3b9ac52aa3d0f2b2ee94480d87ad76"
-  ],
-  "lead_article_id": "7624aa623a6f6d9fc36c58508bcd2d5a3cc5d998",
-  "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-  "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-  "rewritten": false,
-  "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
-  "outlets": [
-   "BleepingComputer",
-   "9to5Mac"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security",
-   "open-source"
-  ],
-  "score": 0.980223,
-  "first_seen": "2026-12-19T15:26:32Z",
-  "last_updated": "2026-12-19T17:55:45Z",
-  "peak_score": 0.980223,
-  "best_rank": 30,
-  "last_seen": "2026-12-20T01:50:37.359757Z"
- },
- {
-  "id": "f2910557cac4ff7ca1cf4bd6c95b8cbb829daa2f",
-  "article_ids": [
-   "f2910557cac4ff7ca1cf4bd6c95b8cbb829daa2f"
-  ],
-  "lead_article_id": "f2910557cac4ff7ca1cf4bd6c95b8cbb829daa2f",
-  "url": "https://www.techradar.com/home/vacuums/roborock-f25-ace-pro-review",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
-  "headline": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
-  "rewritten": false,
-  "description": "The F25 Ace Pro by Roborock is a wet-and-dry floor cleaner with powerful suction, motorized wheels and an innovative foaming spray that breaks down tough stains and leaves floors spotless.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.94561,
-  "first_seen": "2026-12-20T07:00:00Z",
-  "last_updated": "2026-12-20T07:00:00Z",
-  "peak_score": 0.94561,
-  "best_rank": 15,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "4b27a928a9358365b7b0c408b502c4909e95b06b",
-  "article_ids": [
-   "4b27a928a9358365b7b0c408b502c4909e95b06b"
-  ],
-  "lead_article_id": "4b27a928a9358365b7b0c408b502c4909e95b06b",
-  "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Xiaomi Redmi Note 18 series leaks in full",
-  "headline": "Xiaomi Redmi Note 18 series leaks in full",
-  "rewritten": false,
-  "description": "Just a few days ahead of the official launch in China on December 22, the Xiaomi Redmi Note 18 series just leaked in full.",
-  "outlets": [
-   "GSMArena"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.869664,
-  "first_seen": "2026-12-20T05:33:02Z",
-  "last_updated": "2026-12-20T05:33:02Z",
-  "peak_score": 0.869664,
-  "best_rank": 16,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
-  "article_ids": [
-   "d909fed9bfdbda1174ee0278b7f639d1a4b1c908"
-  ],
-  "lead_article_id": "d909fed9bfdbda1174ee0278b7f639d1a4b1c908",
-  "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "South China Morning Post",
-  "original_headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
-  "headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
-  "rewritten": false,
-  "description": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar.",
-  "outlets": [
-   "South China Morning Post"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.86318,
-  "first_seen": "2026-12-20T03:00:05Z",
-  "last_updated": "2026-12-20T03:00:05Z",
-  "peak_score": 0.86318,
-  "best_rank": 17,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "308a2934b2faeda6a89590defe508c8be4c7bde8",
-  "article_ids": [
-   "308a2934b2faeda6a89590defe508c8be4c7bde8"
-  ],
-  "lead_article_id": "308a2934b2faeda6a89590defe508c8be4c7bde8",
-  "url": "https://mashable.com/tech/dec-20-microsoft-office-professional-2021-for-windows-lifetime-license",
-  "source_name": "Mashable",
-  "first_reported_by": "Mashable",
-  "original_headline": "Today’s the last day to own MS Office 2021 Pro for just $29.97",
-  "headline": "Today’s the last day to own MS Office 2021 Pro for just $29.97",
-  "rewritten": false,
-  "description": "Get Microsoft Office Professional 2021 for Windows for $29.97 (reg. $219.99) with code GIFT30 through Dec. 20.",
-  "outlets": [
-   "Mashable"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.842443,
-  "first_seen": "2026-12-20T05:00:00Z",
-  "last_updated": "2026-12-20T05:00:00Z",
-  "peak_score": 0.842443,
-  "best_rank": 19,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "978cbdc2950ec955a14b2d4ce2f0cf27f075ed64",
-  "article_ids": [
-   "978cbdc2950ec955a14b2d4ce2f0cf27f075ed64"
-  ],
-  "lead_article_id": "978cbdc2950ec955a14b2d4ce2f0cf27f075ed64",
-  "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning",
-  "source_name": "MarkTechPost",
-  "first_reported_by": "MarkTechPost",
-  "original_headline": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-  "headline": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-  "rewritten": false,
-  "description": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
-  "outlets": [
-   "MarkTechPost"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "google"
-  ],
-  "score": 0.840001,
-  "first_seen": "2026-12-20T06:17:58Z",
-  "last_updated": "2026-12-20T06:17:58Z",
-  "peak_score": 0.840001,
-  "best_rank": 21,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "d5843cbdd2c5e810a1084ba5dfdf9ee55528401f",
-  "article_ids": [
-   "d5843cbdd2c5e810a1084ba5dfdf9ee55528401f"
-  ],
-  "lead_article_id": "d5843cbdd2c5e810a1084ba5dfdf9ee55528401f",
-  "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end",
-  "source_name": "Electrek",
-  "first_reported_by": "Electrek",
-  "original_headline": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
-  "headline": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
-  "rewritten": false,
-  "description": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered…",
-  "outlets": [
-   "Electrek"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.836234,
-  "first_seen": "2026-12-20T04:52:19Z",
-  "last_updated": "2026-12-20T04:52:19Z",
-  "peak_score": 0.836234,
-  "best_rank": 22,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "945aabf7080f3d525b690e55059bbe5a38cff80d",
-  "article_ids": [
-   "945aabf7080f3d525b690e55059bbe5a38cff80d"
-  ],
-  "lead_article_id": "945aabf7080f3d525b690e55059bbe5a38cff80d",
-  "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival",
-  "source_name": "Electrek",
-  "first_reported_by": "Electrek",
-  "original_headline": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-  "headline": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-  "rewritten": false,
-  "description": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined…",
-  "outlets": [
-   "Electrek"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.785409,
-  "first_seen": "2026-12-20T03:47:11Z",
-  "last_updated": "2026-12-20T03:47:11Z",
-  "peak_score": 0.785409,
-  "best_rank": 24,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "171142182befa70eaf28036a66e4d01dffe57e16",
-  "article_ids": [
-   "171142182befa70eaf28036a66e4d01dffe57e16"
-  ],
-  "lead_article_id": "171142182befa70eaf28036a66e4d01dffe57e16",
-  "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
-  "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
-  "rewritten": false,
-  "description": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.761643,
-  "first_seen": "2026-12-20T03:15:16Z",
-  "last_updated": "2026-12-20T03:15:16Z",
-  "peak_score": 0.761643,
-  "best_rank": 25,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "27b0fd3eec6a1f826a11944ea0114517b829f9bc",
-  "article_ids": [
-   "27b0fd3eec6a1f826a11944ea0114517b829f9bc"
-  ],
-  "lead_article_id": "27b0fd3eec6a1f826a11944ea0114517b829f9bc",
-  "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off",
-  "source_name": "Teslarati",
-  "first_reported_by": "Teslarati",
-  "original_headline": "Tesla app gives Cybercab owners a Banish style drop off",
-  "headline": "Tesla app gives Cybercab owners a Banish style drop off",
-  "rewritten": false,
-  "description": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow.",
-  "outlets": [
-   "Teslarati"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security",
-   "ev"
-  ],
-  "score": 0.756432,
-  "first_seen": "2026-12-20T04:29:07Z",
-  "last_updated": "2026-12-20T04:29:07Z",
-  "peak_score": 0.756432,
-  "best_rank": 26,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "0932502f2d652ac29917c915d85ea2338b0c60cf",
-  "article_ids": [
-   "0932502f2d652ac29917c915d85ea2338b0c60cf"
-  ],
-  "lead_article_id": "0932502f2d652ac29917c915d85ea2338b0c60cf",
-  "url": "https://www.polygon.com/best-biographies-page-turners",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "10 Greatest Biographies That Read Like Page-Turning Novels",
-  "headline": "10 Greatest Biographies That Read Like Page-Turning Novels",
-  "rewritten": false,
-  "description": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.751459,
-  "first_seen": "2026-12-20T03:01:17Z",
-  "last_updated": "2026-12-20T03:01:17Z",
-  "peak_score": 0.751459,
-  "best_rank": 27,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "4bfff67380290f0d43e6de985175d37fbce3c4d5",
-  "article_ids": [
-   "4bfff67380290f0d43e6de985175d37fbce3c4d5"
-  ],
-  "lead_article_id": "4bfff67380290f0d43e6de985175d37fbce3c4d5",
-  "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
-  "headline": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
-  "rewritten": false,
-  "description": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.718896,
-  "first_seen": "2026-12-20T02:15:16Z",
-  "last_updated": "2026-12-20T02:15:16Z",
-  "peak_score": 0.718896,
-  "best_rank": 29,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
- },
- {
-  "id": "099964aac1401586f9d93a2576b77fe0415378c3",
-  "article_ids": [
-   "099964aac1401586f9d93a2576b77fe0415378c3"
-  ],
-  "lead_article_id": "099964aac1401586f9d93a2576b77fe0415378c3",
-  "url": "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages",
-  "source_name": "Slashdot",
-  "first_reported_by": "Slashdot",
-  "original_headline": "Microsoft Tops List of 2026's Biggest Outages",
-  "headline": "Microsoft Tops List of 2026's Biggest Outages",
-  "rewritten": false,
-  "description": "SFGate reports: A new report on the worst tech outages of 2026 published Dec. 9 by Ookla, the parent company behind outage-tracking website Downdetector, shows that Microsoft had the most single-day outage reports in…",
-  "outlets": [
-   "Slashdot"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft",
-   "cloud"
-  ],
-  "score": 0.711153,
-  "first_seen": "2026-12-20T03:25:00Z",
-  "last_updated": "2026-12-20T03:25:00Z",
-  "peak_score": 0.711153,
-  "best_rank": 30,
-  "last_seen": "2026-12-20T07:58:08.574220Z"
  }
 ]
