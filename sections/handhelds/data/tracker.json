@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-22T09:30:47Z",
+ "updated": "2026-12-22T17:12:46Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -54,7 +54,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -107,7 +107,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -160,7 +160,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   }
  },
  "firmware": {
@@ -199,7 +199,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "bazzite": {
    "releases": [
@@ -252,7 +252,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "rocknix": {
    "releases": [
@@ -353,7 +353,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "knulli": {
    "releases": [
@@ -414,7 +414,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "onion": {
    "releases": [
@@ -539,7 +539,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "spruce": {
    "releases": [
@@ -664,7 +664,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "minui": {
    "releases": [
@@ -789,7 +789,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "nextui": {
    "releases": [
@@ -914,7 +914,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "crossmix": {
    "releases": [
@@ -951,7 +951,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-22T17:12:46Z"
   }
  },
  "games": {
@@ -1243,7 +1243,7 @@
   "107410": {
    "name": "Arma 3",
    "deck": 2,
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "3164500": {
    "name": "Schedule I",
@@ -1253,7 +1253,7 @@
   "238960": {
    "name": "Path of Exile",
    "deck": 2,
-   "checked": "2026-12-13T05:52:20Z"
+   "checked": "2026-12-22T17:12:46Z"
   },
   "1049590": {
    "name": "Eternal Return",
@@ -1524,6 +1524,31 @@
    "name": "Grand Theft Auto IV: The Complete Edition",
    "deck": 2,
    "checked": "2026-12-22T09:30:47Z"
+  },
+  "1222140": {
+   "name": "Detroit: Become Human",
+   "deck": 3,
+   "checked": "2026-12-22T17:12:46Z"
+  },
+  "1286830": {
+   "name": "STAR WARS: The Old Republic",
+   "deck": 2,
+   "checked": "2026-12-22T17:12:46Z"
+  },
+  "1903340": {
+   "name": "Clair Obscur: Expedition 33",
+   "deck": 3,
+   "checked": "2026-12-22T17:12:46Z"
+  },
+  "1568590": {
+   "name": "Goose Goose Duck",
+   "deck": 3,
+   "checked": "2026-12-22T17:12:46Z"
+  },
+  "1145360": {
+   "name": "Hades",
+   "deck": 3,
+   "checked": "2026-12-22T17:12:46Z"
   }
  },
  "games_meta": {
@@ -2242,67 +2267,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 2,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 4,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
+   "checked": "2026-12-22T17:12:46Z",
    "items": 4,
    "error": ""
   },
@@ -2314,8 +2339,8 @@
   },
   "deck": {
    "ok": true,
-   "checked": "2026-12-22T09:30:47Z",
-   "items": 25,
+   "checked": "2026-12-22T17:12:46Z",
+   "items": 7,
    "error": ""
   },
   "wikidata": {
