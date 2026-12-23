@@ -4,7 +4,9 @@
   "article_ids": [
    "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
    "052c7385eb38cfddf39eb139e74015d0f57535d7",
-   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa"
+   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
+   "79310f73f22efa96f284b37c54b9d05e10147a22",
+   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901"
   ],
   "lead_article_id": "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZFNURV8xUkI4eUkwMzZpcThteTV4ZjR2N2xTY2dVc2dWUlJnNm15MjBtVmpzeHk5aWZFUlZOVUNJbkxrc0pLTE11Mng5emhON1hNU2JfY3h5UVVJWTNEVTZYYlRNaWRoV3ZGc2o4bFVwZ0tVeXhvMmZ1X0F3aW1CQ0xvYmEwQmE0bVZoeENJSFR5RmZoS3h3NHlMQWxScHdMVnA4Rm1fV1hzeG5RYTdONXdwSlZ4Z3JGeGlmanpIX3pMblV3ZVBJUWVuU3I4M2wzU2NHajNtX1BwdVlZcHFjVW5ZVDQtY3pYWHg5MHhyY2RNRVE1MDZMb3BpV19aZXpqUi1nSA",
@@ -21,12 +23,41 @@
   "topics": [
    "android"
   ],
-  "score": 0.717159,
+  "score": 0.615597,
   "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-23T10:00:00Z",
+  "last_updated": "2026-12-23T22:54:24Z",
   "peak_score": 2.242136,
   "best_rank": 1,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "795a17b4d0d310d24badbf07e71a78f5b019498b",
+  "article_ids": [
+   "795a17b4d0d310d24badbf07e71a78f5b019498b",
+   "2187aff79f32d2d8fbe63c438733533a95cd73a6"
+  ],
+  "lead_article_id": "2187aff79f32d2d8fbe63c438733533a95cd73a6",
+  "url": "https://liliputing.com/steamos-gains-nvidia-support-lilygo-launches-a-blackberry-like-handheld-with-lora-and-an-e-ink-display-liliputing-news-roundup",
+  "source_name": "Liliputing",
+  "first_reported_by": "CNX Software",
+  "original_headline": "SteamOS gains NVIDIA support, LILYGO launches a BlackBerry-like handheld with LoRa and an E Ink display: Liliputing News Roundup",
+  "headline": "SteamOS gains NVIDIA support, LILYGO launches a BlackBerry-like handheld with LoRa and an E Ink display: Liliputing News Roundup",
+  "rewritten": false,
+  "description": "This ESP32-S3 powered handheld has a QWERTY keyboard, a 3.1 inch E Ink display and support for 4G LTE, LoRa, and WiFi 4 and Bluetooth 5.0.",
+  "outlets": [
+   "Liliputing",
+   "CNX Software"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.9893,
+  "first_seen": "2026-12-23T14:15:28Z",
+  "last_updated": "2026-12-23T19:55:27Z",
+  "peak_score": 1.9893,
+  "best_rank": 1,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
@@ -50,12 +81,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.941997,
+  "score": 1.666976,
   "first_seen": "2026-12-23T09:17:57Z",
   "last_updated": "2026-12-23T13:15:55Z",
   "peak_score": 1.941997,
   "best_rank": 1,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "f1bb1129405e1d4cf0f72c3e99a200b95f2f1bf6",
@@ -79,12 +110,41 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.941826,
+  "score": 1.666829,
   "first_seen": "2026-12-23T10:05:00Z",
   "last_updated": "2026-12-23T15:52:53Z",
   "peak_score": 1.941826,
   "best_rank": 2,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "9f376bf9021342ce42c4663f1005153dfd6d931c",
+  "article_ids": [
+   "5a83521dfe3241a46710aee0d056ffbde19fd0be",
+   "9f376bf9021342ce42c4663f1005153dfd6d931c"
+  ],
+  "lead_article_id": "5a83521dfe3241a46710aee0d056ffbde19fd0be",
+  "url": "https://retrohandhelds.gg/anbernic-rg-dds-setup-guide",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "Anbernic RG DDS Setup Guide",
+  "headline": "Anbernic RG DDS Setup Guide",
+  "rewritten": false,
+  "description": "Our Anbernic RG DDS guide covers everything from first boot to advanced emulator settings, apps, drivers, launchers, and system tweaks. The post Anbernic RG DDS Setup Guide first appeared on Retro Handhelds .",
+  "outlets": [
+   "Retro Handhelds",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "linux"
+  ],
+  "score": 1.927543,
+  "first_seen": "2026-12-23T17:00:00Z",
+  "last_updated": "2026-12-23T17:00:00Z",
+  "peak_score": 1.927543,
+  "best_rank": 2,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "0ca846daea5899f91c03f6ea598010a701865b94",
@@ -108,12 +168,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.786394,
+  "score": 0.497374,
   "first_seen": "2026-12-22T23:00:20Z",
   "last_updated": "2026-12-22T23:00:20Z",
   "peak_score": 1.854741,
   "best_rank": 1,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "023fc6848ab9f6c77c03da2e863b2a6ae0c428bc",
@@ -137,12 +197,40 @@
   "topics": [
    "emulation"
   ],
-  "score": 1.679059,
+  "score": 1.391121,
   "first_seen": "2026-12-23T10:52:00Z",
   "last_updated": "2026-12-23T10:52:41Z",
   "peak_score": 1.679059,
   "best_rank": 3,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "580d76cae3cc38b35f6dc830a78aa0e6007c1ecf",
+  "article_ids": [
+   "580d76cae3cc38b35f6dc830a78aa0e6007c1ecf",
+   "c3dd4e1daef040383dbddb9d9ccdfd0c0926265a",
+   "66564dfa061e2ecd6610217ebde36091addcf556"
+  ],
+  "lead_article_id": "66564dfa061e2ecd6610217ebde36091addcf556",
+  "url": "https://retrohandhelds.gg/modretro-is-making-2027-the-year-of-native-resolution-gba-and-more",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Dodo",
+  "original_headline": "ModRetro is Making 2027 The Year of Native Resolution GBA and More",
+  "headline": "ModRetro is Making 2027 The Year of Native Resolution GBA and More",
+  "rewritten": false,
+  "description": "ModRetro is ending their year with some Beta Announcements and a Two Year Celebration. But the most interesting part is what's coming next...",
+  "outlets": [
+   "Retro Handhelds",
+   "Retro Dodo"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.574649,
+  "first_seen": "2026-12-22T10:08:53Z",
+  "last_updated": "2026-12-23T17:17:23Z",
+  "peak_score": 1.574649,
+  "best_rank": 5,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "a4bc02047043b8dddae9e12721335be123ec556c",
@@ -167,12 +255,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.97399,
+  "score": 0.836056,
   "first_seen": "2026-12-22T16:01:00Z",
   "last_updated": "2026-12-23T12:00:00Z",
   "peak_score": 1.515731,
   "best_rank": 3,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "8296419768df0c04f28bcafe822c64a3bccaefce",
@@ -196,12 +284,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.396341,
+  "score": 0.250675,
   "first_seen": "2026-12-22T08:42:15Z",
   "last_updated": "2026-12-22T14:31:06Z",
   "peak_score": 1.493731,
   "best_rank": 4,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
@@ -223,12 +311,12 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.365552,
+  "score": 0.231202,
   "first_seen": "2026-12-22T10:42:54Z",
   "last_updated": "2026-12-22T13:00:01Z",
   "peak_score": 1.377694,
   "best_rank": 5,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "90ee3b81ccb0620129f247ffbce53ba4a9c6434f",
@@ -250,12 +338,64 @@
   "topics": [
    "android"
   ],
-  "score": 0.569761,
+  "score": 0.360359,
   "first_seen": "2026-12-23T00:02:09Z",
   "last_updated": "2026-12-23T00:02:09Z",
   "peak_score": 1.266166,
   "best_rank": 6,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "d6eb888ed71be02b2d9fbf6de9daff7ca314e380",
+  "article_ids": [
+   "d6eb888ed71be02b2d9fbf6de9daff7ca314e380"
+  ],
+  "lead_article_id": "d6eb888ed71be02b2d9fbf6de9daff7ca314e380",
+  "url": "https://retrohandhelds.gg/blaze-drops-one-more-update-for-the-super-pocket-before-2027",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "Blaze Drops One More Update for the Super Pocket Before 2027",
+  "headline": "Blaze Drops One More Update for the Super Pocket Before 2027",
+  "rewritten": false,
+  "description": "HyperMegaTech is here for one more software update before the new year. So if you have a Super Pocket, be sure to add in that 1.5.0 update.",
+  "outlets": [
+   "Retro Handhelds"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.204497,
+  "first_seen": "2026-12-23T18:54:26Z",
+  "last_updated": "2026-12-23T18:54:26Z",
+  "peak_score": 1.204497,
+  "best_rank": 7,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "07cc82952c90209acf1d560412836573573571db",
+  "article_ids": [
+   "07cc82952c90209acf1d560412836573573571db"
+  ],
+  "lead_article_id": "07cc82952c90209acf1d560412836573573571db",
+  "url": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Aether wants to bring Android apps to Macs without relying on emulators",
+  "headline": "Aether wants to bring Android apps to Macs without relying on emulators",
+  "rewritten": false,
+  "description": "The experimental project starts with basic apps, but aims to support more complex ones.",
+  "outlets": [
+   "Android Authority"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 1.096157,
+  "first_seen": "2026-12-23T22:35:31Z",
+  "last_updated": "2026-12-23T22:35:31Z",
+  "peak_score": 1.096157,
+  "best_rank": 8,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
@@ -277,64 +417,67 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.862436,
+  "score": 0.641133,
   "first_seen": "2026-12-23T09:00:05Z",
   "last_updated": "2026-12-23T09:00:05Z",
   "peak_score": 1.066432,
   "best_rank": 5,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
-  "id": "795a17b4d0d310d24badbf07e71a78f5b019498b",
+  "id": "1f8fa282ae2e650c686a20a45d6f6fbf38c26ce8",
   "article_ids": [
-   "795a17b4d0d310d24badbf07e71a78f5b019498b"
+   "1f8fa282ae2e650c686a20a45d6f6fbf38c26ce8"
   ],
-  "lead_article_id": "795a17b4d0d310d24badbf07e71a78f5b019498b",
-  "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support",
-  "source_name": "CNX Software",
-  "first_reported_by": "CNX Software",
-  "original_headline": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
-  "headline": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
+  "lead_article_id": "1f8fa282ae2e650c686a20a45d6f6fbf38c26ce8",
+  "url": "https://retrohandhelds.gg/easysmx-x20-pro-review",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "EasySMX X20 Pro Review: A DIY Dock?",
+  "headline": "EasySMX X20 Pro Review: A DIY Dock?",
   "rewritten": false,
-  "description": "The LILYGO T-Deck Max is an ESP32-S3-based LoRa messenger with a 3.1-inch front-lit e-paper touchscreen, a BlackBerry-like QWERTY keyboard, and an SX1262 LoRa transceiver.",
+  "description": "EasySMX is back with its latest controller: the X20 Pro. With an all-in-one dock solution and some cool updates alongside its tiny screen. Is it worth $80? The post EasySMX X20 Pro Review: A DIY Dock?",
   "outlets": [
-   "CNX Software"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.003823,
-  "first_seen": "2026-12-23T14:15:28Z",
-  "last_updated": "2026-12-23T14:15:28Z",
-  "peak_score": 1.003823,
-  "best_rank": 4,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
- },
- {
-  "id": "9f376bf9021342ce42c4663f1005153dfd6d931c",
-  "article_ids": [
-   "9f376bf9021342ce42c4663f1005153dfd6d931c"
-  ],
-  "lead_article_id": "9f376bf9021342ce42c4663f1005153dfd6d931c",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8td3A2eHR0Tlk4TndxYnY4MUU5Z3JRNklxTmlwYVhjNXJJT25JNVV2cmpieHczeVY1M0VCa2E0MDZXX1p0Y2JsMndJaGsxRjRoZFJiemJNNE95cXRPTjEtZVowU3g",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic RG DDS Setup Guide",
-  "headline": "Anbernic RG DDS Setup Guide",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
+   "Retro Handhelds"
   ],
   "outlet_count": 1,
   "topics": [
-   "linux"
+   "tinkering",
+   "reviews"
   ],
-  "score": 0.917538,
-  "first_seen": "2026-12-23T17:00:00Z",
-  "last_updated": "2026-12-23T17:00:00Z",
-  "peak_score": 0.917538,
-  "best_rank": 6,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "score": 1.045334,
+  "first_seen": "2026-12-23T14:00:00Z",
+  "last_updated": "2026-12-23T14:00:00Z",
+  "peak_score": 1.045334,
+  "best_rank": 9,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "8cc0225e6ce974ced173428ef03d9cd7d8af7409",
+  "article_ids": [
+   "8cc0225e6ce974ced173428ef03d9cd7d8af7409"
+  ],
+  "lead_article_id": "8cc0225e6ce974ced173428ef03d9cd7d8af7409",
+  "url": "https://steamdeckhq.com/news/jsaux-making-steam-machine-faceplate-to-charge-steam-controller",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "JSAUX Is Making A Steam Machine Faceplate That Will Charge Your Steam Controller",
+  "headline": "JSAUX Is Making A Steam Machine Faceplate That Will Charge Your Steam Controller",
+  "rewritten": false,
+  "description": "JSAUX is creating a Steam Machine faceplate that will hold and charge your Steam Controller.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.981702,
+  "first_seen": "2026-12-23T18:46:25Z",
+  "last_updated": "2026-12-23T18:46:25Z",
+  "peak_score": 0.981702,
+  "best_rank": 10,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "f95ab2ac7b9dd45bda622e622dc575978170adf3",
@@ -356,12 +499,39 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.274015,
+  "score": 0.173307,
   "first_seen": "2026-12-22T17:54:11Z",
   "last_updated": "2026-12-22T17:54:11Z",
   "peak_score": 0.867796,
   "best_rank": 7,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
+ },
+ {
+  "id": "190d865a15b413b483fe1487d5eed16f212b05fa",
+  "article_ids": [
+   "190d865a15b413b483fe1487d5eed16f212b05fa"
+  ],
+  "lead_article_id": "190d865a15b413b483fe1487d5eed16f212b05fa",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnFyZVZFaWRlcE4wOTI2bS1CSzRHcXFyR0Fqa1loeTdvUGRtREFnUlo1dmRHUDlSYjBhbi13LVJGZERvYk0xVkQ4OVVOZFBXSWZQRmJHUllTY0thX2FqWVJyLWUzaHpnYktaM0xBOHBFTzBXczhTS3FlVlRCZXp6Tl9XUFpKSmxNUzRfVkQyRF8xLUhIT2JmcEpySnJnTFJ1eE13dXZRUQ",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket's new handheld is shown off in all its glory",
+  "headline": "Retroid Pocket's new handheld is shown off in all its glory",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.826384,
+  "first_seen": "2026-12-23T18:39:52Z",
+  "last_updated": "2026-12-23T18:39:52Z",
+  "peak_score": 0.826384,
+  "best_rank": 12,
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "1775534780f8f88d409e96d8a63daa0d95f1f4c4",
@@ -383,17 +553,16 @@
   "topics": [
    "tinkering"
   ],
-  "score": 0.812162,
+  "score": 0.677643,
   "first_seen": "2026-12-23T11:00:00Z",
   "last_updated": "2026-12-23T11:00:00Z",
   "peak_score": 0.812162,
   "best_rank": 8,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "38359e2dc60cecd9ccd8e5ff4cda90c8ec8683f8",
   "article_ids": [
-   "2db07c8c41fe1c9f8861af9b2481a7f66825329c",
    "ce2d3f8798a0cb0918fab887af38294a2bcd1a09",
    "c453eee1d4b8c54b4a534468a28b8421e4a92a7e",
    "7ecfea82906145d7564575015da962a192c6cc3d",
@@ -424,12 +593,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.796841,
+  "score": 0.506985,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-22T18:44:44Z",
   "peak_score": 0.796841,
   "best_rank": 9,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "76a423d57314ae6201fd6ab0d4c79e01fce8f4bc",
@@ -451,12 +620,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.295518,
+  "score": 0.186907,
   "first_seen": "2026-12-22T20:43:35Z",
   "last_updated": "2026-12-22T20:43:35Z",
   "peak_score": 0.795063,
   "best_rank": 8,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "c922a04360268c4fe90924f01b8770bddc11c134",
@@ -478,38 +647,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.74861,
+  "score": 0.58802,
   "first_seen": "2026-12-23T09:57:17Z",
   "last_updated": "2026-12-23T09:57:17Z",
   "peak_score": 0.74861,
   "best_rank": 11,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
- },
- {
-  "id": "580d76cae3cc38b35f6dc830a78aa0e6007c1ecf",
-  "article_ids": [
-   "580d76cae3cc38b35f6dc830a78aa0e6007c1ecf",
-   "c3dd4e1daef040383dbddb9d9ccdfd0c0926265a"
-  ],
-  "lead_article_id": "580d76cae3cc38b35f6dc830a78aa0e6007c1ecf",
-  "url": "https://retrododo.com/the-modretro-chromatic-gets-save-states-checkpoints-and-rewind-features",
-  "source_name": "Retro Dodo",
-  "first_reported_by": "Retro Dodo",
-  "original_headline": "The ModRetro Chromatic Gets Save States, Checkpoints and Rewind Features",
-  "headline": "The ModRetro Chromatic Gets Save States, Checkpoints and Rewind Features",
-  "rewritten": false,
-  "description": "Christmas has come early for owners of the ModRetro Chromatic, because they have just announced via social media a huge new Beta update that adds a bunch of highly anticipated features to the handheld, features many of…",
-  "outlets": [
-   "Retro Dodo"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.159402,
-  "first_seen": "2026-12-22T10:08:53Z",
-  "last_updated": "2026-12-22T10:34:39Z",
-  "peak_score": 0.600754,
-  "best_rank": 9,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "f0c40c686b358ec92356f8d5adb1bf8971ea350e",
@@ -529,12 +672,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.155995,
+  "score": 0.098663,
   "first_seen": "2026-12-22T10:11:06Z",
   "last_updated": "2026-12-22T10:11:06Z",
   "peak_score": 0.587914,
   "best_rank": 10,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "47421bd36dc0af398efd210eb2518040f8f1c004",
@@ -556,12 +699,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.140173,
+  "score": 0.088656,
   "first_seen": "2026-12-22T10:10:00Z",
   "last_updated": "2026-12-22T10:10:00Z",
   "peak_score": 0.528283,
   "best_rank": 11,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "1bbb27d6066f106d5ded2c5fdabc36695d11de95",
@@ -583,12 +726,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.128725,
+  "score": 0.081415,
   "first_seen": "2026-12-22T09:11:00Z",
   "last_updated": "2026-12-22T09:11:00Z",
   "peak_score": 0.485138,
   "best_rank": 12,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "7c72f5e48ec2a3abaf48dc1612107f2bfa4ac18b",
@@ -610,12 +753,12 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.119879,
+  "score": 0.07582,
   "first_seen": "2026-12-22T08:21:42Z",
   "last_updated": "2026-12-22T08:21:42Z",
   "peak_score": 0.451801,
   "best_rank": 13,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
@@ -638,12 +781,12 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.094217,
+  "score": 0.05959,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-22T08:09:25Z",
   "peak_score": 0.355086,
   "best_rank": 14,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "ca2c266c46ba5cad822fe2ab807d73110fc42110",
@@ -665,12 +808,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.080979,
+  "score": 0.051217,
   "first_seen": "2026-12-22T06:24:34Z",
   "last_updated": "2026-12-22T06:24:34Z",
   "peak_score": 0.305195,
   "best_rank": 15,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "5290897d832da3b8f02c0d2448129c34f05c4c44",
@@ -729,7 +872,6 @@
  {
   "id": "84d2d8b964ffa7ae9b0bc13d86f2bf0123bb3146",
   "article_ids": [
-   "4ddbd0194abefc02e0c892bac593a76f77ca937e",
    "a54063c3ca9894b7f3d08f5bfcae9166c0e88407",
    "fae772883a2385f411c2911e25352dcc3df4fa97",
    "0634ca7db0582ac31dfaacb687ee21f25b6af57c",
@@ -739,6 +881,7 @@
    "84d2d8b964ffa7ae9b0bc13d86f2bf0123bb3146",
    "354f3663daa8ab1fc7bb844578846223499e210f",
    "8f3a1f6b0d00c1f776c03cdfc5569746bf634187",
+   "5290897d832da3b8f02c0d2448129c34f05c4c44",
    "66ec7a20742ead6e3156300fb15ee9205016c553",
    "4e0863b45b4a88453546539c7e5f9a4fcd103407",
    "ea76ecdc0a24a25b1700f96fbad5bceffddac12b"
@@ -753,18 +896,19 @@
   "description": "Anbernic has released its first vertical handheld powered by a Qualcomm Snapdragon chipset. Also featuring a 120 Hz display, the RG 47G1 comes in a choice of three colours, two memory options and is discounted from its…",
   "outlets": [
    "Notebookcheck",
+   "Google News (Android handhelds)",
    "Google News (Linux handhelds)"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
    "linux"
   ],
-  "score": 0.051,
+  "score": 0.100695,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-22T11:09:38Z",
   "peak_score": 0.192209,
   "best_rank": 18,
-  "last_seen": "2026-12-23T18:12:16.444270Z"
+  "last_seen": "2026-12-23T23:29:31.628442Z"
  },
  {
   "id": "4ceac193736ad7c49be83124852ea88e1478f8c3",
