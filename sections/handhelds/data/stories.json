@@ -24,7 +24,7 @@
   "topics": [
    "android"
   ],
-  "score": 2.550749,
+  "score": 2.242136,
   "first_seen": "2026-12-22T02:40:05Z",
   "last_updated": "2026-12-22T18:44:44Z",
   "pulse": [
@@ -39,64 +39,30 @@
   ]
  },
  {
-  "id": "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
+  "id": "0ca846daea5899f91c03f6ea598010a701865b94",
   "article_ids": [
-   "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
-   "d280eac1bf7eda5ff00b39f6f98a489dffb11095"
+   "0ca846daea5899f91c03f6ea598010a701865b94",
+   "80e105e0e56050e02d49aa808a4fd4e0e3fa0bc6"
   ],
-  "lead_article_id": "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
-  "url": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
-  "headline": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
+  "lead_article_id": "0ca846daea5899f91c03f6ea598010a701865b94",
+  "url": "https://www.xda-developers.com/retro-emulation-beats-steam-library-every-time-modern-games-reason-why",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "Retro emulation beats my Steam library every time, and modern games are the reason why",
+  "headline": "Retro emulation beats my Steam library every time, and modern games are the reason why",
   "rewritten": false,
-  "description": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it. Read the full article on GamingOnLinux .",
+  "description": "There may be a lot to love in modern games, but retro gaming is what I keep coming back to time and time again, and I have no regrets.",
   "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 1.748191,
-  "first_seen": "2026-12-22T10:42:54Z",
-  "last_updated": "2026-12-22T13:00:01Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8296419768df0c04f28bcafe822c64a3bccaefce",
-  "article_ids": [
-   "8296419768df0c04f28bcafe822c64a3bccaefce",
-   "241db6b152f19109c3003ccdbcd6da727207fdef"
-  ],
-  "lead_article_id": "8296419768df0c04f28bcafe822c64a3bccaefce",
-  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
-  "headline": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
-  "rewritten": false,
-  "description": "Valve just released SteamOS 3.9.10 as a Stable update, along with bringing SteamOS 3.10.3 Beta to be ready for some more testing. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
+   "XDA",
+   "Google News (emulation)"
   ],
   "outlet_count": 2,
   "topics": [
-   "steam-deck"
+   "emulation"
   ],
-  "score": 1.736308,
-  "first_seen": "2026-12-22T08:42:15Z",
-  "last_updated": "2026-12-22T14:31:06Z",
+  "score": 1.854741,
+  "first_seen": "2026-12-22T23:00:20Z",
+  "last_updated": "2026-12-22T23:00:20Z",
   "pulse": [
    0,
    0,
@@ -130,9 +96,113 @@
   "topics": [
    "android"
   ],
-  "score": 1.72436,
+  "score": 1.515731,
   "first_seen": "2026-12-22T16:01:00Z",
   "last_updated": "2026-12-22T16:01:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8296419768df0c04f28bcafe822c64a3bccaefce",
+  "article_ids": [
+   "8296419768df0c04f28bcafe822c64a3bccaefce",
+   "241db6b152f19109c3003ccdbcd6da727207fdef"
+  ],
+  "lead_article_id": "8296419768df0c04f28bcafe822c64a3bccaefce",
+  "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
+  "headline": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
+  "rewritten": false,
+  "description": "Valve just released SteamOS 3.9.10 as a Stable update, along with bringing SteamOS 3.10.3 Beta to be ready for some more testing. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.493731,
+  "first_seen": "2026-12-22T08:42:15Z",
+  "last_updated": "2026-12-22T14:31:06Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
+  "article_ids": [
+   "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
+   "d280eac1bf7eda5ff00b39f6f98a489dffb11095"
+  ],
+  "lead_article_id": "cd3d93aaafa4e1d8e1b8c62be936917cfc7a3066",
+  "url": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
+  "headline": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
+  "rewritten": false,
+  "description": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.377694,
+  "first_seen": "2026-12-22T10:42:54Z",
+  "last_updated": "2026-12-22T13:00:01Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "90ee3b81ccb0620129f247ffbce53ba4a9c6434f",
+  "article_ids": [
+   "90ee3b81ccb0620129f247ffbce53ba4a9c6434f"
+  ],
+  "lead_article_id": "90ee3b81ccb0620129f247ffbce53ba4a9c6434f",
+  "url": "https://retrohandhelds.gg/mangmi-pocket-max-update-adds-virtual-memory-and-fixes-controller-issues",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "MANGMI Pocket Max Update Adds Virtual Memory and Fixes Controller Issues",
+  "headline": "MANGMI Pocket Max Update Adds Virtual Memory and Fixes Controller Issues",
+  "rewritten": false,
+  "description": "MANGMI’s latest Pocket Max update focuses on quality-of-life improvements, with virtual memory, controller fixes, and better multitasking support.",
+  "outlets": [
+   "Retro Handhelds"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 1.266166,
+  "first_seen": "2026-12-23T00:02:09Z",
+  "last_updated": "2026-12-23T00:02:09Z",
   "pulse": [
    0,
    0,
@@ -164,7 +234,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.987241,
+  "score": 0.867796,
   "first_seen": "2026-12-22T17:54:11Z",
   "last_updated": "2026-12-22T17:54:11Z",
   "pulse": [
@@ -198,12 +268,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.904497,
+  "score": 0.795063,
   "first_seen": "2026-12-22T20:43:35Z",
   "last_updated": "2026-12-22T20:43:35Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -231,7 +301,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87682,
+  "score": 0.600754,
   "first_seen": "2026-12-22T10:08:53Z",
   "last_updated": "2026-12-22T10:34:39Z",
   "pulse": [
@@ -263,7 +333,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.865628,
+  "score": 0.587914,
   "first_seen": "2026-12-22T10:11:06Z",
   "last_updated": "2026-12-22T10:11:06Z",
   "pulse": [
@@ -297,7 +367,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.777829,
+  "score": 0.528283,
   "first_seen": "2026-12-22T10:10:00Z",
   "last_updated": "2026-12-22T10:10:00Z",
   "pulse": [
@@ -331,7 +401,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.714303,
+  "score": 0.485138,
   "first_seen": "2026-12-22T09:11:00Z",
   "last_updated": "2026-12-22T09:11:00Z",
   "pulse": [
@@ -365,7 +435,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.665218,
+  "score": 0.451801,
   "first_seen": "2026-12-22T08:21:42Z",
   "last_updated": "2026-12-22T08:21:42Z",
   "pulse": [
@@ -400,7 +470,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.522818,
+  "score": 0.355086,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-22T08:09:25Z",
   "pulse": [
@@ -434,7 +504,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.44936,
+  "score": 0.305195,
   "first_seen": "2026-12-22T06:24:34Z",
   "last_updated": "2026-12-22T06:24:34Z",
   "pulse": [
@@ -469,9 +539,42 @@
    "android",
    "linux"
   ],
-  "score": 0.400117,
+  "score": 0.27175,
   "first_seen": "2026-12-22T04:26:45Z",
   "last_updated": "2026-12-22T04:26:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f61742479d354762673a47490fdcec7fd16d6b06",
+  "article_ids": [
+   "f61742479d354762673a47490fdcec7fd16d6b06",
+   "9557e3ea2d86258fb5e2be7cb0988a11c79c0fee"
+  ],
+  "lead_article_id": "f61742479d354762673a47490fdcec7fd16d6b06",
+  "url": "https://steamdeckhq.com/news/mako-frame-generation-update-lsfg-4-support",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "MAKO Frame Generation Plugin Gets Update With LSFG 4 Support",
+  "headline": "MAKO Frame Generation Plugin Gets Update With LSFG 4 Support",
+  "rewritten": false,
+  "description": "A new update for the MAKO frame generation plugin was updated, bringing support for the brand new Lossless Scaling Frame Generation model: LSFG 4.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.193511,
+  "first_seen": "2026-12-20T13:56:40Z",
+  "last_updated": "2026-12-22T16:25:59Z",
   "pulse": [
    0,
    0,
@@ -516,7 +619,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.271244,
+  "score": 0.192209,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-22T11:09:38Z",
   "pulse": [
@@ -548,7 +651,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.263198,
+  "score": 0.178758,
   "first_seen": "2026-12-21T19:20:39Z",
   "last_updated": "2026-12-21T19:20:39Z",
   "pulse": [
@@ -582,42 +685,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.239342,
+  "score": 0.162555,
   "first_seen": "2026-12-21T20:33:49Z",
   "last_updated": "2026-12-21T20:33:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f61742479d354762673a47490fdcec7fd16d6b06",
-  "article_ids": [
-   "f61742479d354762673a47490fdcec7fd16d6b06",
-   "9557e3ea2d86258fb5e2be7cb0988a11c79c0fee"
-  ],
-  "lead_article_id": "f61742479d354762673a47490fdcec7fd16d6b06",
-  "url": "https://steamdeckhq.com/news/mako-frame-generation-update-lsfg-4-support",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "MAKO Frame Generation Plugin Gets Update With LSFG 4 Support",
-  "headline": "MAKO Frame Generation Plugin Gets Update With LSFG 4 Support",
-  "rewritten": false,
-  "description": "A new update for the MAKO frame generation plugin was updated, bringing support for the brand new Lossless Scaling Frame Generation model: LSFG 4.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.220146,
-  "first_seen": "2026-12-20T13:56:40Z",
-  "last_updated": "2026-12-22T16:25:59Z",
   "pulse": [
    0,
    0,
@@ -651,7 +721,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.195846,
+  "score": 0.133014,
   "first_seen": "2026-12-21T11:11:00Z",
   "last_updated": "2026-12-21T11:11:00Z",
   "pulse": [
@@ -683,7 +753,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.17409,
+  "score": 0.118238,
   "first_seen": "2026-12-21T16:53:23Z",
   "last_updated": "2026-12-21T16:53:23Z",
   "pulse": [
@@ -715,7 +785,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.136316,
+  "score": 0.092582,
   "first_seen": "2026-12-21T14:04:00Z",
   "last_updated": "2026-12-21T14:04:00Z",
   "pulse": [
@@ -762,7 +832,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.134698,
+  "score": 0.091484,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-22T02:40:05Z",
   "pulse": [
@@ -796,7 +866,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.124399,
+  "score": 0.084489,
   "first_seen": "2026-12-21T13:00:39Z",
   "last_updated": "2026-12-21T13:00:39Z",
   "pulse": [
@@ -828,7 +898,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.110723,
+  "score": 0.0752,
   "first_seen": "2026-12-21T11:40:00Z",
   "last_updated": "2026-12-21T11:40:00Z",
   "pulse": [
@@ -860,7 +930,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.101286,
+  "score": 0.068791,
   "first_seen": "2026-12-21T09:25:21Z",
   "last_updated": "2026-12-21T09:25:21Z",
   "pulse": [
@@ -895,7 +965,7 @@
    "chips",
    "reviews"
   ],
-  "score": 0.0798,
+  "score": 0.054198,
   "first_seen": "2026-12-21T09:14:46Z",
   "last_updated": "2026-12-21T09:14:46Z",
   "pulse": [
@@ -930,7 +1000,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.078383,
+  "score": 0.053236,
   "first_seen": "2026-12-21T09:37:53Z",
   "last_updated": "2026-12-21T09:37:53Z",
   "pulse": [
@@ -964,7 +1034,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.044236,
+  "score": 0.030044,
   "first_seen": "2026-12-12T11:43:58Z",
   "last_updated": "2026-12-21T03:01:44Z",
   "pulse": [
@@ -996,7 +1066,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042813,
+  "score": 0.029077,
   "first_seen": "2026-12-20T22:23:02Z",
   "last_updated": "2026-12-20T22:23:02Z",
   "pulse": [
@@ -1034,7 +1104,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.033112,
+  "score": 0.022489,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-21T00:00:00Z",
   "pulse": [
@@ -1068,7 +1138,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.026659,
+  "score": 0.018106,
   "first_seen": "2026-12-19T08:27:21Z",
   "last_updated": "2026-12-20T14:51:00Z",
   "pulse": [
@@ -1100,7 +1170,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014264,
+  "score": 0.009688,
   "first_seen": "2026-12-20T12:00:53Z",
   "last_updated": "2026-12-20T12:00:53Z",
   "pulse": [
@@ -1134,7 +1204,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.014155,
+  "score": 0.009614,
   "first_seen": "2026-12-20T13:52:39Z",
   "last_updated": "2026-12-20T13:52:39Z",
   "pulse": [
@@ -1169,7 +1239,7 @@
    "android",
    "pc-handhelds"
   ],
-  "score": 0.01414,
+  "score": 0.009604,
   "first_seen": "2026-12-20T13:51:56Z",
   "last_updated": "2026-12-20T13:51:56Z",
   "pulse": [
@@ -1203,7 +1273,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.01203,
+  "score": 0.00817,
   "first_seen": "2026-12-20T12:00:00Z",
   "last_updated": "2026-12-20T12:00:00Z",
   "pulse": [
@@ -1235,7 +1305,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008477,
+  "score": 0.005758,
   "first_seen": "2026-12-20T06:00:33Z",
   "last_updated": "2026-12-20T06:00:33Z",
   "pulse": [
@@ -1270,7 +1340,7 @@
    "linux",
    "emulation"
   ],
-  "score": 0.008041,
+  "score": 0.005461,
   "first_seen": "2026-12-18T14:37:08Z",
   "last_updated": "2026-12-20T07:21:00Z",
   "pulse": [
@@ -1304,7 +1374,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003902,
+  "score": 0.00265,
   "first_seen": "2026-12-19T23:00:14Z",
   "last_updated": "2026-12-19T23:00:14Z",
   "pulse": [
@@ -1338,7 +1408,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.001764,
+  "score": 0.001198,
   "first_seen": "2026-12-19T13:15:00Z",
   "last_updated": "2026-12-19T13:15:00Z",
   "pulse": [
@@ -1372,7 +1442,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.001461,
+  "score": 0.000992,
   "first_seen": "2026-12-19T09:43:00Z",
   "last_updated": "2026-12-19T09:43:00Z",
   "pulse": [
@@ -1406,7 +1476,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001453,
+  "score": 0.000987,
   "first_seen": "2026-12-19T09:39:00Z",
   "last_updated": "2026-12-19T09:39:00Z",
   "pulse": [
@@ -1440,43 +1510,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.000863,
+  "score": 0.000586,
   "first_seen": "2026-12-19T05:35:04Z",
   "last_updated": "2026-12-19T05:35:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fec47401659dd8b5e688acd1149e5ff1e771f022",
-  "article_ids": [
-   "fec47401659dd8b5e688acd1149e5ff1e771f022"
-  ],
-  "lead_article_id": "fec47401659dd8b5e688acd1149e5ff1e771f022",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92YTZWakJ2Q0ZfUllJWjJGWF9CLUtWVkhpTXFNbVZlLWdQbHRXREZVXzI5SFBVY1c1b2RwbHZTXy1zUW42dHYydGQ4emJNWlUtSTZmT1ZhMTRSeXZqUjdhRTExM2p4YjJTeFdNWTFHVnVEMHZuaEpF",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "BARKLEY PC V2 Cyberdeck Packs Dual Screens Keyboard and Game Emulation into Mint Tin",
-  "headline": "BARKLEY PC V2 Cyberdeck Packs Dual Screens Keyboard and Game Emulation into Mint Tin",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.000635,
-  "first_seen": "2026-12-19T02:02:39Z",
-  "last_updated": "2026-12-19T02:02:39Z",
   "pulse": [
    0,
    0,
