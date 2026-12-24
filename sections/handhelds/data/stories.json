@@ -1,43 +1,5 @@
 [
  {
-  "id": "5e2333326b7d774d82a7860baf1a961c66e50956",
-  "article_ids": [
-   "5e2333326b7d774d82a7860baf1a961c66e50956",
-   "ceb31846eb71c318bf5a1d8648bfd6f6a8c7c4c5",
-   "04e81e2a261f3fe998b0d9f2f6bb4b83ce7e4fe8"
-  ],
-  "lead_article_id": "5e2333326b7d774d82a7860baf1a961c66e50956",
-  "url": "https://retrohandhelds.gg/anbernic-rg-dds-storage-controversy-might-be-part-of-a-bigger-problem",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "Anbernic RG DDS Storage Controversy Might Be Part of a Bigger Problem",
-  "headline": "Anbernic RG DDS Storage Controversy Might Be Part of a Bigger Problem",
-  "rewritten": false,
-  "description": "Anbernic RG DDS owners have discovered suspicious storage wear, but further testing suggests the issue may extend beyond Anbernic.",
-  "outlets": [
-   "Retro Handhelds",
-   "Notebookcheck",
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "linux"
-  ],
-  "score": 2.407602,
-  "first_seen": "2026-12-24T06:20:44Z",
-  "last_updated": "2026-12-24T07:39:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
   "id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
   "article_ids": [
    "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
@@ -59,7 +21,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 2.1289,
+  "score": 1.867995,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-24T16:10:53Z",
   "pulse": [
@@ -96,7 +58,7 @@
    "android",
    "linux"
   ],
-  "score": 2.073428,
+  "score": 1.819321,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
   "pulse": [
@@ -111,9 +73,47 @@
   ]
  },
  {
-  "id": "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
+  "id": "5e2333326b7d774d82a7860baf1a961c66e50956",
   "article_ids": [
-   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
+   "5e2333326b7d774d82a7860baf1a961c66e50956",
+   "ceb31846eb71c318bf5a1d8648bfd6f6a8c7c4c5",
+   "04e81e2a261f3fe998b0d9f2f6bb4b83ce7e4fe8"
+  ],
+  "lead_article_id": "5e2333326b7d774d82a7860baf1a961c66e50956",
+  "url": "https://retrohandhelds.gg/anbernic-rg-dds-storage-controversy-might-be-part-of-a-bigger-problem",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "Anbernic RG DDS Storage Controversy Might Be Part of a Bigger Problem",
+  "headline": "Anbernic RG DDS Storage Controversy Might Be Part of a Bigger Problem",
+  "rewritten": false,
+  "description": "Anbernic RG DDS owners have discovered suspicious storage wear, but further testing suggests the issue may extend beyond Anbernic.",
+  "outlets": [
+   "Retro Handhelds",
+   "Notebookcheck",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "linux"
+  ],
+  "score": 1.666186,
+  "first_seen": "2026-12-24T06:20:44Z",
+  "last_updated": "2026-12-24T07:39:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "190d865a15b413b483fe1487d5eed16f212b05fa",
+  "article_ids": [
+   "190d865a15b413b483fe1487d5eed16f212b05fa",
    "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
    "3d7a62934118122dc6c95f526e4775a6bdb688c2",
    "8e180e8e989f21bd23d797a63cd1024174e7154d",
@@ -135,9 +135,145 @@
   "topics": [
    "android"
   ],
-  "score": 1.733024,
+  "score": 1.467194,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-24T16:08:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
+  "article_ids": [
+   "9ca659511a9b8506930cc6728cbeefe99314daa4",
+   "26008fcdb04005e47e31799e26d3a7f219aeb49c"
+  ],
+  "lead_article_id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
+  "url": "https://www.androidauthority.com/armsx2-ps2-emulator-copy-game-to-ram-3749532",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
+  "headline": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
+  "rewritten": false,
+  "description": "This should be great if your PS2 game library is stored on your device's microSD card.",
+  "outlets": [
+   "Android Authority",
+   "Google News (emulation)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "emulation"
+  ],
+  "score": 1.245257,
+  "first_seen": "2026-12-23T09:00:05Z",
+  "last_updated": "2026-12-24T21:01:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d183002f7d0cdaaa5780a3315ec0aceaed8b84bd",
+  "article_ids": [
+   "d183002f7d0cdaaa5780a3315ec0aceaed8b84bd"
+  ],
+  "lead_article_id": "d183002f7d0cdaaa5780a3315ec0aceaed8b84bd",
+  "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+  "headline": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+  "rewritten": false,
+  "description": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 1.121397,
+  "first_seen": "2026-12-24T20:00:00Z",
+  "last_updated": "2026-12-24T20:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3a4daf403ee1655fea27881c588ea8ecb66600c6",
+  "article_ids": [
+   "3a4daf403ee1655fea27881c588ea8ecb66600c6"
+  ],
+  "lead_article_id": "3a4daf403ee1655fea27881c588ea8ecb66600c6",
+  "url": "https://www.xda-developers.com/my-ps-vita-is-now-pocket-sized-linux-pc-and-its-delightfully-weird",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "My PS Vita is now a pocket-sized Linux PC, and it's delightfully weird",
+  "headline": "My PS Vita is now a pocket-sized Linux PC, and it's delightfully weird",
+  "rewritten": false,
+  "description": "A retired handheld becomes a pocket Linux box",
+  "outlets": [
+   "XDA"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.100779,
+  "first_seen": "2026-12-24T23:00:20Z",
+  "last_updated": "2026-12-24T23:00:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0b29e42014b777e565930aab3037278c890d1a41",
+  "article_ids": [
+   "0b29e42014b777e565930aab3037278c890d1a41"
+  ],
+  "lead_article_id": "0b29e42014b777e565930aab3037278c890d1a41",
+  "url": "https://www.notebookcheck.net/Unofficial-Killzone-2-port-now-runs-natively-on-Steam-Deck-and-reduces-stutter-even-PS3-has.1488061.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Unofficial Killzone 2 port now runs natively on Steam Deck and reduces stutter even PS3 has",
+  "headline": "Unofficial Killzone 2 port now runs natively on Steam Deck and reduces stutter even PS3 has",
+  "rewritten": false,
+  "description": "Killzone 2 port K2XPC 1.1.0 adds a native Steam Deck version that runs at 30 to 60 fps in most places, according to its developer.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.989058,
+  "first_seen": "2026-12-24T19:18:00Z",
+  "last_updated": "2026-12-24T19:18:00Z",
   "pulse": [
    0,
    0,
@@ -169,7 +305,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 1.039827,
+  "score": 0.912392,
   "first_seen": "2026-12-24T16:30:23Z",
   "last_updated": "2026-12-24T16:30:23Z",
   "pulse": [
@@ -203,9 +339,79 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.015703,
+  "score": 0.891224,
   "first_seen": "2026-12-24T15:41:37Z",
   "last_updated": "2026-12-24T15:41:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1e470ce28996177eaa496bbc3a657699ceeb144a",
+  "article_ids": [
+   "1e470ce28996177eaa496bbc3a657699ceeb144a"
+  ],
+  "lead_article_id": "1e470ce28996177eaa496bbc3a657699ceeb144a",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWlSYlhJbWhUSmJOZXY3ZnA2QXJwOUpoZ1ZLMDA3WFVYSFB5Q1B1Wm5uSWtsZTZ5azhEX1F2Z1BZUkpPaWJtR0JrcktMUE5DTmNxeGdyWmZ1b1JhN1h2RldjcXoxd2kyQWdkajd2dFpkQjNqUHhKTXkwV2JTVElpQzFnN1FkVDBQX1YydVFUSzM4Q1NROGFmSVlFZTZQcnhvbWY5QzhPUWd1MlhpcVRJWHhB",
+  "source_name": "Google News (Linux handhelds)",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic and Mangmi handhelds ship with up to 60% flash wear, hinting at reused chips",
+  "headline": "Anbernic and Mangmi handhelds ship with up to 60% flash wear, hinting at reused chips",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android",
+   "linux"
+  ],
+  "score": 0.858802,
+  "first_seen": "2026-12-24T20:15:53Z",
+  "last_updated": "2026-12-24T20:15:53Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5babbd57fdcb919eb308dd9a6d19b4772eed6f72",
+  "article_ids": [
+   "5babbd57fdcb919eb308dd9a6d19b4772eed6f72"
+  ],
+  "lead_article_id": "5babbd57fdcb919eb308dd9a6d19b4772eed6f72",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE9UUmVPd2FTQkNqNUFsUktZcDNJYmh4UUtpU2pYMmN5MnN0WV95TkJCOFpUbXNrMHJyaUtzMk1XMGRUazVoTmlpN2tLRkpSaEZWeThiX01hTTIxMzJwbF91SG5lTDM5VlFnUEJja2hDdWtPS21ITW84SWlPajBkVGZlZU4zNE5VNEVMWXEtMXI3SEg0c09QR3lBOG5CRHhhLUNQQ2dONkxneWpKTHRFdnZiNzRlYi04NHNrVUtR",
+  "source_name": "Google News (Linux handhelds)",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic and Mangmi face concerns over used UFS chips",
+  "headline": "Anbernic and Mangmi face concerns over used UFS chips",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android",
+   "linux"
+  ],
+  "score": 0.854582,
+  "first_seen": "2026-12-24T20:05:39Z",
+  "last_updated": "2026-12-24T20:05:39Z",
   "pulse": [
    0,
    0,
@@ -235,7 +441,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.939509,
+  "score": 0.824368,
   "first_seen": "2026-12-24T12:59:37Z",
   "last_updated": "2026-12-24T12:59:37Z",
   "pulse": [
@@ -269,7 +475,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.886884,
+  "score": 0.778193,
   "first_seen": "2026-12-24T16:51:07Z",
   "last_updated": "2026-12-24T16:51:07Z",
   "pulse": [
@@ -301,7 +507,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.869801,
+  "score": 0.763203,
   "first_seen": "2026-12-24T14:24:09Z",
   "last_updated": "2026-12-24T14:24:09Z",
   "pulse": [
@@ -336,7 +542,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.860355,
+  "score": 0.754916,
   "first_seen": "2026-12-24T14:01:28Z",
   "last_updated": "2026-12-24T14:01:28Z",
   "pulse": [
@@ -371,7 +577,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.703327,
+  "score": 0.617132,
   "first_seen": "2026-12-24T08:49:22Z",
   "last_updated": "2026-12-24T15:35:00Z",
   "pulse": [
@@ -405,7 +611,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.59511,
+  "score": 0.40203,
   "first_seen": "2026-12-24T05:50:03Z",
   "last_updated": "2026-12-24T05:50:03Z",
   "pulse": [
@@ -441,9 +647,58 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.585348,
+  "score": 0.395436,
   "first_seen": "2026-12-23T14:15:28Z",
   "last_updated": "2026-12-23T19:55:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "38359e2dc60cecd9ccd8e5ff4cda90c8ec8683f8",
+  "article_ids": [
+   "e2fd2762c75672515821b75c2f0c801f19ec017b",
+   "199174de201abfe1f35af8aa6730c47a45d54cbd",
+   "38359e2dc60cecd9ccd8e5ff4cda90c8ec8683f8",
+   "4c416eb9a6268a9f543124055258508c0676656e",
+   "77d1d304975b727368d999a3844d7ccd9169331a",
+   "9280ae2e23719f48a464c1b6181f66847a8a85b0",
+   "f3383ce689d2e0893a5c3e80b592d23f00223070",
+   "d1d24969b4d4be1e14a0af15445af54ad28056f6",
+   "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
+   "052c7385eb38cfddf39eb139e74015d0f57535d7",
+   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
+   "79310f73f22efa96f284b37c54b9d05e10147a22",
+   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901"
+  ],
+  "lead_article_id": "4c416eb9a6268a9f543124055258508c0676656e",
+  "url": "https://retrohandhelds.gg/christmas-comes-early-retroid-shows-off-the-pocket-flip-3-in-four-colors",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Christmas Comes Early: Retroid Shows Off the Pocket Flip 3 in Four Colors",
+  "headline": "Christmas Comes Early: Retroid Shows Off the Pocket Flip 3 in Four Colors",
+  "rewritten": false,
+  "description": "New Pocket Flip 3 images give us our best look yet at Retroid’s next clamshell, including four colors, M1/M2 buttons, and a curious loading screen.",
+  "outlets": [
+   "Retro Handhelds",
+   "Android Authority",
+   "Notebookcheck",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "android"
+  ],
+  "score": 0.334193,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-23T22:54:24Z",
   "pulse": [
    0,
    0,
@@ -477,58 +732,9 @@
   "topics": [
    "linux"
   ],
-  "score": 0.47903,
+  "score": 0.323612,
   "first_seen": "2026-12-23T17:00:00Z",
   "last_updated": "2026-12-23T17:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "38359e2dc60cecd9ccd8e5ff4cda90c8ec8683f8",
-  "article_ids": [
-   "7ecfea82906145d7564575015da962a192c6cc3d",
-   "e2fd2762c75672515821b75c2f0c801f19ec017b",
-   "199174de201abfe1f35af8aa6730c47a45d54cbd",
-   "38359e2dc60cecd9ccd8e5ff4cda90c8ec8683f8",
-   "4c416eb9a6268a9f543124055258508c0676656e",
-   "77d1d304975b727368d999a3844d7ccd9169331a",
-   "9280ae2e23719f48a464c1b6181f66847a8a85b0",
-   "f3383ce689d2e0893a5c3e80b592d23f00223070",
-   "d1d24969b4d4be1e14a0af15445af54ad28056f6",
-   "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
-   "052c7385eb38cfddf39eb139e74015d0f57535d7",
-   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
-   "79310f73f22efa96f284b37c54b9d05e10147a22"
-  ],
-  "lead_article_id": "4c416eb9a6268a9f543124055258508c0676656e",
-  "url": "https://retrohandhelds.gg/christmas-comes-early-retroid-shows-off-the-pocket-flip-3-in-four-colors",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Christmas Comes Early: Retroid Shows Off the Pocket Flip 3 in Four Colors",
-  "headline": "Christmas Comes Early: Retroid Shows Off the Pocket Flip 3 in Four Colors",
-  "rewritten": false,
-  "description": "New Pocket Flip 3 images give us our best look yet at Retroid’s next clamshell, including four colors, M1/M2 buttons, and a curious loading screen.",
-  "outlets": [
-   "Retro Handhelds",
-   "Android Authority",
-   "Notebookcheck",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "android"
-  ],
-  "score": 0.447248,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-23T21:30:00Z",
   "pulse": [
    0,
    0,
@@ -561,7 +767,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.397934,
+  "score": 0.268827,
   "first_seen": "2026-12-22T10:08:53Z",
   "last_updated": "2026-12-23T17:17:23Z",
   "pulse": [
@@ -597,7 +803,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.388319,
+  "score": 0.262331,
   "first_seen": "2026-12-23T10:05:00Z",
   "last_updated": "2026-12-23T15:52:53Z",
   "pulse": [
@@ -631,77 +837,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.376279,
+  "score": 0.254198,
   "first_seen": "2026-12-23T22:35:31Z",
   "last_updated": "2026-12-23T22:35:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d6eb888ed71be02b2d9fbf6de9daff7ca314e380",
-  "article_ids": [
-   "d6eb888ed71be02b2d9fbf6de9daff7ca314e380"
-  ],
-  "lead_article_id": "d6eb888ed71be02b2d9fbf6de9daff7ca314e380",
-  "url": "https://retrohandhelds.gg/blaze-drops-one-more-update-for-the-super-pocket-before-2027",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "Blaze Drops One More Update for the Super Pocket Before 2027",
-  "headline": "Blaze Drops One More Update for the Super Pocket Before 2027",
-  "rewritten": false,
-  "description": "HyperMegaTech is here for one more software update before the new year. So if you have a Super Pocket, be sure to add in that 1.5.0 update.",
-  "outlets": [
-   "Retro Handhelds"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.334202,
-  "first_seen": "2026-12-23T18:54:26Z",
-  "last_updated": "2026-12-23T18:54:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
-  "article_ids": [
-   "aa9f2ca4b5092b69b598ae049c85dac55d500714",
-   "a5f522a54aeebfb5fbfb0d4d872977d256f95db0"
-  ],
-  "lead_article_id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
-  "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
-  "headline": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
-  "rewritten": false,
-  "description": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.333887,
-  "first_seen": "2026-12-23T09:17:57Z",
-  "last_updated": "2026-12-23T13:15:55Z",
   "pulse": [
    0,
    0,
@@ -738,9 +876,77 @@
    "linux",
    "android"
   ],
-  "score": 0.314757,
+  "score": 0.250444,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-24T10:03:56Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6eb888ed71be02b2d9fbf6de9daff7ca314e380",
+  "article_ids": [
+   "d6eb888ed71be02b2d9fbf6de9daff7ca314e380"
+  ],
+  "lead_article_id": "d6eb888ed71be02b2d9fbf6de9daff7ca314e380",
+  "url": "https://retrohandhelds.gg/blaze-drops-one-more-update-for-the-super-pocket-before-2027",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "Blaze Drops One More Update for the Super Pocket Before 2027",
+  "headline": "Blaze Drops One More Update for the Super Pocket Before 2027",
+  "rewritten": false,
+  "description": "HyperMegaTech is here for one more software update before the new year. So if you have a Super Pocket, be sure to add in that 1.5.0 update.",
+  "outlets": [
+   "Retro Handhelds"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.225772,
+  "first_seen": "2026-12-23T18:54:26Z",
+  "last_updated": "2026-12-23T18:54:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
+  "article_ids": [
+   "aa9f2ca4b5092b69b598ae049c85dac55d500714",
+   "a5f522a54aeebfb5fbfb0d4d872977d256f95db0"
+  ],
+  "lead_article_id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
+  "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "GamingOnLinux",
+  "original_headline": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
+  "headline": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
+  "rewritten": false,
+  "description": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.225559,
+  "first_seen": "2026-12-23T09:17:57Z",
+  "last_updated": "2026-12-23T13:15:55Z",
   "pulse": [
    0,
    0,
@@ -772,7 +978,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.270291,
+  "score": 0.182597,
   "first_seen": "2026-12-23T18:46:25Z",
   "last_updated": "2026-12-23T18:46:25Z",
   "pulse": [
@@ -808,43 +1014,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.251496,
+  "score": 0.1699,
   "first_seen": "2026-12-23T10:52:00Z",
   "last_updated": "2026-12-23T10:52:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "190d865a15b413b483fe1487d5eed16f212b05fa",
-  "article_ids": [
-   "190d865a15b413b483fe1487d5eed16f212b05fa"
-  ],
-  "lead_article_id": "190d865a15b413b483fe1487d5eed16f212b05fa",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnFyZVZFaWRlcE4wOTI2bS1CSzRHcXFyR0Fqa1loeTdvUGRtREFnUlo1dmRHUDlSYjBhbi13LVJGZERvYk0xVkQ4OVVOZFBXSWZQRmJHUllTY0thX2FqWVJyLWUzaHpnYktaM0xBOHBFTzBXczhTS3FlVlRCZXp6Tl9XUFpKSmxNUzRfVkQyRF8xLUhIT2JmcEpySnJnTFJ1eE13dXZRUQ",
-  "source_name": "Google News (Android handhelds)",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket's new handheld is shown off in all its glory",
-  "headline": "Retroid Pocket's new handheld is shown off in all its glory",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "android"
-  ],
-  "score": 0.226097,
-  "first_seen": "2026-12-23T18:39:52Z",
-  "last_updated": "2026-12-23T18:39:52Z",
   "pulse": [
    0,
    0,
@@ -877,7 +1049,7 @@
    "tinkering",
    "reviews"
   ],
-  "score": 0.218452,
+  "score": 0.147577,
   "first_seen": "2026-12-23T14:00:00Z",
   "last_updated": "2026-12-23T14:00:00Z",
   "pulse": [
@@ -914,7 +1086,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.155656,
+  "score": 0.105154,
   "first_seen": "2026-12-22T16:01:00Z",
   "last_updated": "2026-12-23T12:00:00Z",
   "pulse": [
@@ -948,43 +1120,9 @@
   "topics": [
    "tinkering"
   ],
-  "score": 0.122509,
+  "score": 0.082762,
   "first_seen": "2026-12-23T11:00:00Z",
   "last_updated": "2026-12-23T11:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
-  "article_ids": [
-   "9ca659511a9b8506930cc6728cbeefe99314daa4"
-  ],
-  "lead_article_id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
-  "url": "https://www.androidauthority.com/armsx2-ps2-emulator-copy-game-to-ram-3749532",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
-  "headline": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
-  "rewritten": false,
-  "description": "This should be great if your PS2 game library is stored on your device's microSD card.",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.115908,
-  "first_seen": "2026-12-23T09:00:05Z",
-  "last_updated": "2026-12-23T09:00:05Z",
   "pulse": [
    0,
    0,
@@ -1016,7 +1154,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.106306,
+  "score": 0.071816,
   "first_seen": "2026-12-23T09:57:17Z",
   "last_updated": "2026-12-23T09:57:17Z",
   "pulse": [
@@ -1052,7 +1190,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.089919,
+  "score": 0.060745,
   "first_seen": "2026-12-22T23:00:20Z",
   "last_updated": "2026-12-22T23:00:20Z",
   "pulse": [
@@ -1086,7 +1224,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.065148,
+  "score": 0.044011,
   "first_seen": "2026-12-23T00:02:09Z",
   "last_updated": "2026-12-23T00:02:09Z",
   "pulse": [
@@ -1122,7 +1260,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.045319,
+  "score": 0.030615,
   "first_seen": "2026-12-22T08:42:15Z",
   "last_updated": "2026-12-22T14:31:06Z",
   "pulse": [
@@ -1156,7 +1294,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.041798,
+  "score": 0.028237,
   "first_seen": "2026-12-22T10:42:54Z",
   "last_updated": "2026-12-22T13:00:01Z",
   "pulse": [
@@ -1192,7 +1330,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.039635,
+  "score": 0.026776,
   "first_seen": "2026-12-17T18:25:00Z",
   "last_updated": "2026-12-22T17:54:11Z",
   "pulse": [
@@ -1226,7 +1364,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.03379,
+  "score": 0.022827,
   "first_seen": "2026-12-22T20:43:35Z",
   "last_updated": "2026-12-22T20:43:35Z",
   "pulse": [
@@ -1258,7 +1396,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027585,
+  "score": 0.018635,
   "first_seen": "2026-12-20T13:56:40Z",
   "last_updated": "2026-12-22T16:25:59Z",
   "pulse": [
@@ -1290,7 +1428,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017837,
+  "score": 0.01205,
   "first_seen": "2026-12-22T10:11:06Z",
   "last_updated": "2026-12-22T10:11:06Z",
   "pulse": [
@@ -1324,7 +1462,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.016028,
+  "score": 0.010828,
   "first_seen": "2026-12-22T10:10:00Z",
   "last_updated": "2026-12-22T10:10:00Z",
   "pulse": [
@@ -1358,7 +1496,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.014719,
+  "score": 0.009943,
   "first_seen": "2026-12-22T09:11:00Z",
   "last_updated": "2026-12-22T09:11:00Z",
   "pulse": [
@@ -1392,7 +1530,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.013707,
+  "score": 0.00926,
   "first_seen": "2026-12-22T08:21:42Z",
   "last_updated": "2026-12-22T08:21:42Z",
   "pulse": [
@@ -1427,7 +1565,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.010773,
+  "score": 0.007278,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-22T08:09:25Z",
   "pulse": [
@@ -1461,7 +1599,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.009259,
+  "score": 0.006255,
   "first_seen": "2026-12-22T06:24:34Z",
   "last_updated": "2026-12-22T06:24:34Z",
   "pulse": [
@@ -1493,7 +1631,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005423,
+  "score": 0.003664,
   "first_seen": "2026-12-21T19:20:39Z",
   "last_updated": "2026-12-21T19:20:39Z",
   "pulse": [
@@ -1532,7 +1670,7 @@
    "android",
    "chips"
   ],
-  "score": 0.005305,
+  "score": 0.003584,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-22T10:44:57Z",
   "pulse": [
@@ -1566,7 +1704,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.004932,
+  "score": 0.003332,
   "first_seen": "2026-12-21T20:33:49Z",
   "last_updated": "2026-12-21T20:33:49Z",
   "pulse": [
@@ -1602,7 +1740,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.004036,
+  "score": 0.002726,
   "first_seen": "2026-12-21T11:11:00Z",
   "last_updated": "2026-12-21T11:11:00Z",
   "pulse": [
@@ -1634,7 +1772,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003587,
+  "score": 0.002423,
   "first_seen": "2026-12-21T16:53:23Z",
   "last_updated": "2026-12-21T16:53:23Z",
   "pulse": [
@@ -1666,7 +1804,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002809,
+  "score": 0.001898,
   "first_seen": "2026-12-21T14:04:00Z",
   "last_updated": "2026-12-21T14:04:00Z",
   "pulse": [
@@ -1700,7 +1838,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.002563,
+  "score": 0.001732,
   "first_seen": "2026-12-21T13:00:39Z",
   "last_updated": "2026-12-21T13:00:39Z",
   "pulse": [
@@ -1732,7 +1870,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002282,
+  "score": 0.001541,
   "first_seen": "2026-12-21T11:40:00Z",
   "last_updated": "2026-12-21T11:40:00Z",
   "pulse": [
@@ -1764,7 +1902,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002087,
+  "score": 0.00141,
   "first_seen": "2026-12-21T09:25:21Z",
   "last_updated": "2026-12-21T09:25:21Z",
   "pulse": [
@@ -1799,7 +1937,7 @@
    "chips",
    "reviews"
   ],
-  "score": 0.001644,
+  "score": 0.001111,
   "first_seen": "2026-12-21T09:14:46Z",
   "last_updated": "2026-12-21T09:14:46Z",
   "pulse": [
@@ -1834,7 +1972,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.001615,
+  "score": 0.001091,
   "first_seen": "2026-12-21T09:37:53Z",
   "last_updated": "2026-12-21T09:37:53Z",
   "pulse": [
@@ -1868,7 +2006,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001402,
+  "score": 0.000947,
   "first_seen": "2026-12-21T08:00:00Z",
   "last_updated": "2026-12-21T08:00:00Z",
   "pulse": [
@@ -1902,41 +2040,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.000912,
+  "score": 0.000616,
   "first_seen": "2026-12-12T11:43:58Z",
   "last_updated": "2026-12-21T03:01:44Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "18e1ecb22c799f1bf3a4054085eb77fdaf26c540",
-  "article_ids": [
-   "18e1ecb22c799f1bf3a4054085eb77fdaf26c540"
-  ],
-  "lead_article_id": "18e1ecb22c799f1bf3a4054085eb77fdaf26c540",
-  "url": "https://retrohandhelds.gg/2026-was-crazy-here-are-three-things-i-want-from-handhelds-in-2027",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "2026 Was Crazy, Here Are Three Things I Want From Handhelds in 2027",
-  "headline": "2026 Was Crazy, Here Are Three Things I Want From Handhelds in 2027",
-  "rewritten": false,
-  "description": "Handhelds had a wild 2026, but there’s still plenty to improve. Here’s what I want manufacturers and developers to focus on in 2027.",
-  "outlets": [
-   "Retro Handhelds"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000882,
-  "first_seen": "2026-12-20T22:23:02Z",
-  "last_updated": "2026-12-20T22:23:02Z",
   "pulse": [
    0,
    0,
