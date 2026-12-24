@@ -9,7 +9,10 @@
    "c777b28070ed5bad54a4bdf4b7d5c0295dacbc3f",
    "6a914940719876bbe8e213ab2a0382f1a56590bb",
    "4d08baad4b5946bb55b8db944915954565d86771",
-   "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf"
+   "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf",
+   "f9723d4f526d407557e62d620e04327028d7f517",
+   "902cf9cabdafb04fedc785c1cf5fb78129a65fb4",
+   "5f9b16aaab6a714bd9fbef8d4ce779e12e33a4a5"
   ],
   "lead_article_id": "5189437c64f36a5630f78e704e35617b4c58efa6",
   "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
@@ -26,30 +29,28 @@
    "The Washington Post",
    "Ars Technica",
    "CNBC",
+   "Engadget",
    "The Information",
-   "The Verge"
+   "The Verge",
+   "The Record",
+   "SiliconANGLE"
   ],
-  "outlet_count": 8,
+  "outlet_count": 11,
   "topics": [
    "space"
   ],
-  "score": 7.282399,
+  "score": 6.951485,
   "first_seen": "2026-12-23T18:40:11Z",
-  "last_updated": "2026-12-23T23:54:02Z",
+  "last_updated": "2026-12-24T07:53:55Z",
   "peak_score": 7.282399,
   "best_rank": 1,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "b2423dcf1f66dcac303d11a71171d98941f3636c",
   "article_ids": [
    "b2423dcf1f66dcac303d11a71171d98941f3636c",
-   "31fb71e7e0f7e8d27b9073b7554ef27eecfabd15",
    "e31852d10bf7c3d35cc945f1df709bebbee6aee6",
-   "a2629c19bb6f43d2fd05c8d557fce3eab767db20",
-   "91fbd9640d78f9b03df590d038d9224d2f02f39c",
-   "9db8da8ad3c73f319361f7d75bb466e1ed109745",
-   "420b795d969633a28871888f4d3ce0538fff8616",
    "ae7930a4d807bd4e51dbcf4dd7ed32f1e0902d04",
    "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
    "3ea609d7d691fbc75df8699f31e2475435697482",
@@ -66,28 +67,70 @@
   "description": "",
   "outlets": [
    "Reuters",
-   "BBC News",
    "The Guardian",
-   "Fortune",
    "The Verge",
    "Computerworld",
-   "DigiTimes",
-   "Digital Trends",
    "TechSpot",
-   "The Decoder",
    "The New Stack",
    "Slashdot"
   ],
-  "outlet_count": 12,
+  "outlet_count": 7,
   "topics": [
    "ai"
   ],
-  "score": 6.149054,
+  "score": 1.626681,
   "first_seen": "2026-12-21T00:00:00Z",
   "last_updated": "2026-12-24T00:27:06Z",
   "peak_score": 6.149054,
   "best_rank": 2,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "bc8dfeff6b1b91914afc9c7fc6a24bcceeaf5225",
+  "article_ids": [
+   "bc8dfeff6b1b91914afc9c7fc6a24bcceeaf5225",
+   "67037c22851a73c50e99d65f97097a1833c1f852",
+   "29571920c5d7fa176c2792b0a3620b8bc19e9f0e",
+   "032de40742d1f1b2b235b1eb5e5adea9469a92da",
+   "07edd9d68938f076d0498b742573be6980900359",
+   "e966c93f3ec5b0904f64703a0a8d9dcd259a12e6",
+   "d18c6fcf6d650a0cbb279419350ece2fc0733c18",
+   "01bbcf162a1ae631830bd5ec3d1eba7a277c5592",
+   "0eae2ff7e112fab578e40150027b9f5fac161693",
+   "0a81f0b88feba9d352958b73da98a7af5afa4310",
+   "83d658d125af91469304cec0b6a56c2251345749",
+   "336fe040c2f67f488ae48d3808dd74ef4d663bcb"
+  ],
+  "lead_article_id": "d18c6fcf6d650a0cbb279419350ece2fc0733c18",
+  "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+  "source_name": "TechCrunch",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Tesla delivers its first Cybercab to a private customer",
+  "headline": "Tesla delivers its first Cybercab to a private customer",
+  "rewritten": false,
+  "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
+  "outlets": [
+   "Engadget",
+   "TechCrunch",
+   "The Verge",
+   "Digital Trends",
+   "Electrek",
+   "InsideEVs",
+   "TechRadar",
+   "The Next Web",
+   "Teslarati"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "security",
+   "ev"
+  ],
+  "score": 4.450811,
+  "first_seen": "2026-12-22T23:00:00Z",
+  "last_updated": "2026-12-24T09:29:46Z",
+  "peak_score": 4.450811,
+  "best_rank": 2,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "4fce16d0038c604b5f33cf8bf010e1c20d64668a",
@@ -95,7 +138,8 @@
    "4fce16d0038c604b5f33cf8bf010e1c20d64668a",
    "ca9268352f104a0f163a7bfeeb709da09ce48f2c",
    "66870aeeecd4b720be2830fe94b66bf27d4d00d9",
-   "eb30dddbab5cf00b6e898f93f115be611d68d70d"
+   "eb30dddbab5cf00b6e898f93f115be611d68d70d",
+   "e2744f00ac3be1e050af4e6638c687f4cc658271"
   ],
   "lead_article_id": "4fce16d0038c604b5f33cf8bf010e1c20d64668a",
   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
@@ -117,54 +161,12 @@
    "chips",
    "business"
   ],
-  "score": 4.335357,
+  "score": 2.40152,
   "first_seen": "2026-12-23T22:57:34Z",
-  "last_updated": "2026-12-24T01:26:00Z",
+  "last_updated": "2026-12-24T02:51:57Z",
   "peak_score": 4.335357,
   "best_rank": 3,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
- },
- {
-  "id": "bc8dfeff6b1b91914afc9c7fc6a24bcceeaf5225",
-  "article_ids": [
-   "bc8dfeff6b1b91914afc9c7fc6a24bcceeaf5225",
-   "67037c22851a73c50e99d65f97097a1833c1f852",
-   "29571920c5d7fa176c2792b0a3620b8bc19e9f0e",
-   "032de40742d1f1b2b235b1eb5e5adea9469a92da",
-   "07edd9d68938f076d0498b742573be6980900359",
-   "e966c93f3ec5b0904f64703a0a8d9dcd259a12e6",
-   "d18c6fcf6d650a0cbb279419350ece2fc0733c18",
-   "01bbcf162a1ae631830bd5ec3d1eba7a277c5592",
-   "0eae2ff7e112fab578e40150027b9f5fac161693"
-  ],
-  "lead_article_id": "d18c6fcf6d650a0cbb279419350ece2fc0733c18",
-  "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Tesla delivers its first Cybercab to a private customer",
-  "headline": "Tesla delivers its first Cybercab to a private customer",
-  "rewritten": false,
-  "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
-  "outlets": [
-   "TechCrunch",
-   "The Verge",
-   "Electrek",
-   "InsideEVs",
-   "TechRadar",
-   "The Next Web",
-   "Teslarati"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "security",
-   "ev"
-  ],
-  "score": 3.967066,
-  "first_seen": "2026-12-22T23:00:00Z",
-  "last_updated": "2026-12-23T23:04:06Z",
-  "peak_score": 3.967066,
-  "best_rank": 4,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "893a39c53155f39d780e41d188fc164642e11753",
@@ -173,7 +175,8 @@
    "c5422d67a938a2f0f2db76b156ac683cf3c6f278",
    "c9da1c837a764faa65e5300ba421cc81e1c1b441",
    "c74a4e65cf9039f7a9302256c161f67051ce5f88",
-   "4eb4e4fdb201a70b720001a4a96a2032f8270a18"
+   "4eb4e4fdb201a70b720001a4a96a2032f8270a18",
+   "692c418e457c47dae7025618912a6e469d52d8e1"
   ],
   "lead_article_id": "c5422d67a938a2f0f2db76b156ac683cf3c6f278",
   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
@@ -187,21 +190,22 @@
    "TechCrunch",
    "The Information",
    "CyberScoop",
+   "SecurityWeek",
    "SiliconANGLE",
    "The Next Web"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "security",
    "business",
    "ai"
   ],
-  "score": 3.908807,
+  "score": 3.44564,
   "first_seen": "2026-12-23T16:55:31Z",
-  "last_updated": "2026-12-24T01:27:59Z",
+  "last_updated": "2026-12-24T08:59:53Z",
   "peak_score": 3.908807,
-  "best_rank": 5,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "best_rank": 3,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "e87fcd12b0a6ecad088cad1b3fdbe61485d8b018",
@@ -209,36 +213,34 @@
    "e87fcd12b0a6ecad088cad1b3fdbe61485d8b018",
    "c4b1671f7df4fda9b52b065dff8e98c996e0b964",
    "c5d3ce6850688a2d498c2d6ad48a1fc1a7856f25",
-   "74bb5ff0e019d184e9c45c2ac79ff5ae36e18903",
    "b10ffee452d790759786d93615dec9e92ea35afd",
    "882a0ae435bb6c4bb0cf00633c4b7aa469825b38"
   ],
-  "lead_article_id": "74bb5ff0e019d184e9c45c2ac79ff5ae36e18903",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs",
-  "source_name": "Bloomberg",
+  "lead_article_id": "e87fcd12b0a6ecad088cad1b3fdbe61485d8b018",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN016Z2xfYzE4TGtUTjl0OVRiTDNTWVRPTXEyUFp0UDFhR0RtdllfUWlVVGM0U0hvVElIUk5hbjBxMVV0ZEVyY0xUeUFrOHljSG9zVVBIVUhMb0FvSW0zZ3U4Y0dQNkVfdUhnWjJyRFhKRDR2c2hhVUE4dzBRVTNfU2JBQk8zaGdqU0hQZVhIR0ZZdXlZVG9QSlFLb25WcENKOGpfRkJ6UDJnVkZN",
+  "source_name": "Semafor",
   "first_reported_by": "Semafor",
-  "original_headline": "China Threatens to Retaliate Against US Over Latest Tech Curbs",
-  "headline": "China Threatens to Retaliate Against US Over Latest Tech Curbs",
+  "original_headline": "Trump’s skepticism of new chip curbs drives fear he may veto bills",
+  "headline": "Trump’s skepticism of new chip curbs drives fear he may veto bills",
   "rewritten": false,
-  "description": "China threatened to retaliate against the US over legislation tightening export controls over semiconductors, raising the prospect of a new round of trade tensions despite the Trump administration’s assurances that…",
+  "description": "",
   "outlets": [
-   "Bloomberg",
    "Ars Technica",
    "Axios",
    "Semafor",
    "DigiTimes"
   ],
-  "outlet_count": 5,
+  "outlet_count": 4,
   "topics": [
    "chips",
    "policy"
   ],
-  "score": 3.823371,
+  "score": 1.243018,
   "first_seen": "2026-12-23T11:40:00Z",
   "last_updated": "2026-12-24T01:30:15Z",
   "peak_score": 3.823371,
   "best_rank": 6,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "41bdf147202ec167fa4d71590442c30a1ccab699",
@@ -275,12 +277,12 @@
   "topics": [
    "ai"
   ],
-  "score": 3.746796,
+  "score": 1.596014,
   "first_seen": "2026-12-22T18:00:02Z",
   "last_updated": "2026-12-24T00:35:31Z",
   "peak_score": 3.746796,
   "best_rank": 7,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
@@ -288,7 +290,8 @@
    "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
    "fa035a94507ef2b4014b226d899c5fefb4fc0706",
    "5f817d635ee2d7d05d23365470b2ade25294faf6",
-   "204b58f47b3384c250af0db1b28b83da94f9cedc"
+   "204b58f47b3384c250af0db1b28b83da94f9cedc",
+   "5c932f931aa1d7f4aeaba1980d22bb7bd510d4f1"
   ],
   "lead_article_id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
   "url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
@@ -302,54 +305,104 @@
    "TechCrunch",
    "The Information",
    "Mashable",
-   "SiliconANGLE"
+   "SiliconANGLE",
+   "The Decoder"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "ai",
-   "policy",
-   "business"
+   "policy"
   ],
-  "score": 3.597349,
+  "score": 3.29759,
   "first_seen": "2026-12-23T22:15:49Z",
-  "last_updated": "2026-12-24T01:38:15Z",
+  "last_updated": "2026-12-24T09:55:58Z",
   "peak_score": 3.597349,
-  "best_rank": 8,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "best_rank": 4,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
   "article_ids": [
+   "873f889431348e70f9269815bf07934e6ba685d1",
+   "ac45de002d34a04b57dfe3d065dd13e4b55e1721",
+   "e49b0de7c737ae0140f5c140f29092ada0632fa2",
+   "27b0b0f9d89371d40005aac63d18a8a5376ec691",
+   "0af6fde59d3d3478420e50e361b8ef70288db4b8",
+   "31fb71e7e0f7e8d27b9073b7554ef27eecfabd15",
+   "a2629c19bb6f43d2fd05c8d557fce3eab767db20",
+   "91fbd9640d78f9b03df590d038d9224d2f02f39c",
+   "61346d50e6c01210bb16e84b3e9863c837bf7c07",
+   "9db8da8ad3c73f319361f7d75bb466e1ed109745",
    "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
    "ed787b9694994ef7daf1839a2fbd30ab3dcb6ab8",
    "94082b49f3537a62ca22c8d35ed45b13b20aebab",
    "c1a7c572eb0fd9ab25e61dd4a048bf73246df065"
   ],
-  "lead_article_id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
-  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-  "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "lead_article_id": "e49b0de7c737ae0140f5c140f29092ada0632fa2",
+  "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
+  "source_name": "Financial Times",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+  "headline": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
   "rewritten": false,
-  "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+  "description": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
   "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "BBC News",
    "TechCrunch",
+   "The Information",
+   "Tom's Hardware",
+   "DigiTimes",
+   "Digital Trends",
+   "Schneier on Security",
    "SiliconANGLE",
    "TechRadar",
    "The Decoder"
   ],
-  "outlet_count": 4,
+  "outlet_count": 12,
   "topics": [
-   "ai",
-   "chips"
+   "ai"
   ],
-  "score": 3.168388,
-  "first_seen": "2026-12-21T12:12:00Z",
+  "score": 2.032353,
+  "first_seen": "2026-12-21T00:00:00Z",
   "last_updated": "2026-12-24T00:05:00Z",
   "peak_score": 3.168388,
   "best_rank": 9,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "769f9501753936647ee157ad79b5c8bdce0acc07",
+  "article_ids": [
+   "769f9501753936647ee157ad79b5c8bdce0acc07",
+   "4e7aa8566c15f34c490fd7fa1640b018311a8656",
+   "f27663f3e3dfe3d58c0fe187e2588373a3023f34"
+  ],
+  "lead_article_id": "f27663f3e3dfe3d58c0fe187e2588373a3023f34",
+  "url": "https://www.washingtonpost.com/technology/2026/12/24/theyre-top-ai-researchers-their-favorite-ai-no-longer-wants-help",
+  "source_name": "The Washington Post",
+  "first_reported_by": "SecurityWeek",
+  "original_headline": "They’re top AI researchers. Their favorite AI no longer wants to help.",
+  "headline": "They’re top AI researchers. Their favorite AI no longer wants to help.",
+  "rewritten": false,
+  "description": "Anthropic added restrictions on how helpful its chatbot Claude will be to users working on AI research, triggering backlash from researchers and entrepreneurs.",
+  "outlets": [
+   "The Washington Post",
+   "South China Morning Post",
+   "SecurityWeek"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "open-source",
+   "science"
+  ],
+  "score": 2.983798,
+  "first_seen": "2026-12-24T06:29:15Z",
+  "last_updated": "2026-12-24T10:00:00Z",
+  "peak_score": 2.983798,
+  "best_rank": 5,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "024d4da340e884c2ae9ad98327b7884415d878ae",
@@ -387,6 +440,37 @@
   "peak_score": 2.793807,
   "best_rank": 10,
   "last_seen": "2026-12-24T02:28:30.313189Z"
+ },
+ {
+  "id": "14a91e6ce027fec7302414141141e85eec9d89ff",
+  "article_ids": [
+   "14a91e6ce027fec7302414141141e85eec9d89ff",
+   "13730a269f0af4005face6f93a9822141be01507",
+   "4a05c64866a6a40722548fc3159776b33bced226"
+  ],
+  "lead_article_id": "13730a269f0af4005face6f93a9822141be01507",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+  "source_name": "Bloomberg",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+  "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+  "rewritten": false,
+  "description": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
+  "outlets": [
+   "Bloomberg",
+   "Reuters",
+   "DigiTimes"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips"
+  ],
+  "score": 2.723747,
+  "first_seen": "2026-12-24T01:42:46Z",
+  "last_updated": "2026-12-24T07:34:11Z",
+  "peak_score": 2.723747,
+  "best_rank": 6,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "2b2da81bf3494622afc27e7b5300d667477f6a8f",
@@ -452,92 +536,143 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "2d6054e136f87a2c8ec6125264ee4cd5e6e3e810",
+  "id": "0304d6de34caa957145404997c95d8ebd08314b0",
   "article_ids": [
-   "cdf16b51bf20d1feccdef1f4210de7d2b72d7408",
-   "a35687d836bf03161e62c0d8031f9c41ba8656fb",
-   "85b70399341f61e326ea5d70b796972f8f2bda7d",
-   "274ebfd4784e41e293374d6df453abc1e22b3d46",
-   "6b070c7524a2651eb6ae2d360613496db01f7895",
-   "3c56938a48b990046ac7d90c269da6d13d142e46",
-   "198ac5bae98894d1f35f25bb0c41654f89f51d33",
-   "5b4ec38e65fc42443eb8fe427e12aec90b072723",
-   "92c60d0fb3d7ff0527010606b8000e82370142b6",
-   "2375d2d3b394d728390c1844925d723e7524c1a3",
-   "cff2499c2a47ff2440981a3d61cdcc897b24a021",
-   "06c31de96586a1806b3b71d907f0f1e1e248bdd7",
-   "7dbdb40777887ef3753330ddf1a75f4167c5c8c7",
-   "039643f4570a5263aa5a0feeec18b3a49e0bafcc",
-   "b5a012eae0471c23f73c4dd677be368b116294db",
-   "73954d67249156ae329b2b722b9f314e4e1c2f7e",
-   "2d6054e136f87a2c8ec6125264ee4cd5e6e3e810",
-   "2db50c5510ce973bdab19b98abbfbc0a1154f243",
-   "08ea7ecc2f5dbc51ba68ad381d0ad7e8c7790f84"
+   "2ba8183262aa30741ed780c7234a9fee729645f5",
+   "08ea7ecc2f5dbc51ba68ad381d0ad7e8c7790f84",
+   "bbb4c4828c38c8039a11efc16f337bfcdf95e9d3",
+   "a4b9fe733dc4a7daec16378171649f8349b097c0",
+   "0304d6de34caa957145404997c95d8ebd08314b0"
   ],
-  "lead_article_id": "85b70399341f61e326ea5d70b796972f8f2bda7d",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
-  "source_name": "Bloomberg",
-  "first_reported_by": "CNBC",
-  "original_headline": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
-  "headline": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
+  "lead_article_id": "a4b9fe733dc4a7daec16378171649f8349b097c0",
+  "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef",
+  "source_name": "Financial Times",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Is this the end for Nvidia in China?",
+  "headline": "Is this the end for Nvidia in China?",
   "rewritten": false,
-  "description": "US equity futures fall as the prospect of tighter restrictions on chip exports to China fuels a global selloff in semiconductor stocks.",
+  "description": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
   "outlets": [
-   "Bloomberg",
+   "Financial Times",
    "CNBC",
-   "Politico",
-   "The Register",
    "Tom's Hardware",
-   "DigiTimes",
-   "Mashable",
-   "TechSpot",
-   "The Next Web",
-   "Slashdot"
+   "DigiTimes"
   ],
-  "outlet_count": 10,
+  "outlet_count": 4,
   "topics": [
    "chips",
-   "policy",
    "ai"
   ],
-  "score": 2.285921,
+  "score": 1.591943,
   "first_seen": "2026-12-19T08:44:06Z",
-  "last_updated": "2026-12-23T22:12:49Z",
+  "last_updated": "2026-12-24T01:18:16Z",
   "peak_score": 2.285921,
   "best_rank": 13,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
-  "id": "43037e8d6383abf5bed3612b567a290190fdb06e",
+  "id": "a900512fed26ee1476507940fd607070ae8c9166",
   "article_ids": [
+   "a900512fed26ee1476507940fd607070ae8c9166",
+   "009ad596f9ff2a14e817cb4e197ead86dcf7c52c"
+  ],
+  "lead_article_id": "a900512fed26ee1476507940fd607070ae8c9166",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+  "headline": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+  "rewritten": false,
+  "description": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "chips",
+   "security"
+  ],
+  "score": 2.241351,
+  "first_seen": "2026-12-24T04:43:27Z",
+  "last_updated": "2026-12-24T10:01:13Z",
+  "peak_score": 2.241351,
+  "best_rank": 8,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "17a9d8ccbeb59d740b036f0354eb8cec6baf3d91",
+  "article_ids": [
+   "17a9d8ccbeb59d740b036f0354eb8cec6baf3d91",
+   "dc9a66eb2c5455a761bc05bf148c9c15e0d7f473",
+   "1336c149c55f684fb0fcdaca623329e01cd68fa8",
+   "8302cda73c6aa100c8d1fe651229f55ebbc62d5e",
+   "2aaf1912be4437604ef4dd76b5a6a4659ad6f8aa"
+  ],
+  "lead_article_id": "8302cda73c6aa100c8d1fe651229f55ebbc62d5e",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-china-trade-truce-faces-chip-export-control-pushback-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "US-China Trade Truce Faces Chip Export Control Pushback",
+  "headline": "US-China Trade Truce Faces Chip Export Control Pushback",
+  "rewritten": false,
+  "description": "A proposed six-month extension of the US-China trade truce faces a potential collision with tougher US chip export controls.",
+  "outlets": [
+   "Bloomberg",
+   "DigiTimes",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "business",
+   "chips",
+   "cloud"
+  ],
+  "score": 2.197138,
+  "first_seen": "2026-12-24T02:25:13Z",
+  "last_updated": "2026-12-24T07:47:07Z",
+  "peak_score": 2.197138,
+  "best_rank": 9,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "9713887b49a6cf06d5c63dc777282d2f05ca9a2d",
+  "article_ids": [
+   "9713887b49a6cf06d5c63dc777282d2f05ca9a2d",
+   "681227875bb12901ce31495b2379f227ea232931",
+   "e02cf3738b62868d25036aaba62f788caabe80e0",
    "43037e8d6383abf5bed3612b567a290190fdb06e",
    "f1d159df16e2826af3eae35e9853a08a5cd6c809",
    "a8c2f68b3f9ea223644686b97d6ad2a1ddb0f36b"
   ],
-  "lead_article_id": "43037e8d6383abf5bed3612b567a290190fdb06e",
-  "url": "https://sixcolors.com/post/2026/12/my-favorite-and-least-favorite-iphone-duo-accessories-so-far",
-  "source_name": "Six Colors",
-  "first_reported_by": "Six Colors",
-  "original_headline": "My favorite and least favorite iPhone Duo accessories so far",
-  "headline": "My favorite and least favorite iPhone Duo accessories so far",
+  "lead_article_id": "9713887b49a6cf06d5c63dc777282d2f05ca9a2d",
+  "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
+  "headline": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
   "rewritten": false,
-  "description": "The iPhone Duo is weird. It’s shaped weird, and it bends. As a result, all traditional iPhone accessory designs don’t work right on the Duo.…",
+  "description": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo , according to the Chinese leaker known as \" Fixed Focus Digital .\" In a new post on Weibo , Fixed Focus Digital said the rear camera…",
   "outlets": [
+   "9to5Mac",
+   "AppleInsider",
    "Digital Trends",
    "GSMArena",
+   "MacRumors",
    "Six Colors"
   ],
-  "outlet_count": 3,
+  "outlet_count": 6,
   "topics": [
    "apple",
    "mobile"
   ],
-  "score": 2.196203,
-  "first_seen": "2026-12-23T18:56:50Z",
+  "score": 1.228421,
+  "first_seen": "2026-12-22T09:50:02Z",
   "last_updated": "2026-12-23T22:17:02Z",
   "peak_score": 2.196203,
   "best_rank": 14,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "1b2d4a69e9353c47d2239610ce52e1f0220e7fc1",
@@ -701,37 +836,58 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "5cfe0d23cbb11cb0dbf6e3f4d948ca62a31f38ff",
+  "id": "1486249af494d8beae7fcbdcdd74cf2cce60adfd",
   "article_ids": [
-   "5cfe0d23cbb11cb0dbf6e3f4d948ca62a31f38ff",
-   "6ed059de5ea0dea263a15faccb4ef4549778ce75",
+   "ae48ee7f5f379cc7a902fee609711cd29d104910",
+   "ef92165359425e7f604c62a27e396d85b42e7a48",
+   "5f1ba9b524921ec06568999cdb7e4287c05eba71",
+   "42b3d48f07f3a48e6a543c9f261dc931a565702f",
+   "3faead46e22918c0d0aacb06288f96765beff9a1",
+   "3310989b3808947fef175403a03e561145c86031",
+   "574296909e6171f3fae5babe082b557e5df76c89",
+   "e11e3c1513baf73ea5c33d4872f94d461337c8c7",
+   "3751954a4430b8c784b49611f5a4cea3d8a6ed1b",
+   "23cb270e89bb94fe94ec9450647ac3a348a98bb1",
+   "e297e46f920a4a8227ebb5773c12c1f5ff72b977",
+   "f013102734aa560c4b7ee6d4da7620b2308f928a",
+   "1486249af494d8beae7fcbdcdd74cf2cce60adfd",
+   "512fb54ecdf22c93d44dd8069bd9463edd56c9f2",
    "a9facec3dfcd15ef101f37da64781b62ad45fd3d",
-   "5650a2532223f96696980b82ccc204f81b2b3a6c"
+   "5650a2532223f96696980b82ccc204f81b2b3a6c",
+   "75d9712cc16fd54041aa3c25eeb167ef493f1dff"
   ],
-  "lead_article_id": "5650a2532223f96696980b82ccc204f81b2b3a6c",
-  "url": "https://www.theinformation.com/briefings/spacex-catches-ship-booster-first",
-  "source_name": "The Information",
-  "first_reported_by": "NASASpaceflight",
-  "original_headline": "SpaceX Catches Ship and Booster in A First",
-  "headline": "SpaceX Catches Ship and Booster in A First",
+  "lead_article_id": "3faead46e22918c0d0aacb06288f96765beff9a1",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-22/spacex-recovers-entire-starship-rocket-after-test-for-first-time",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Space.com",
+  "original_headline": "SpaceX Recovers Entire Starship Rocket in Milestone Mission",
+  "headline": "SpaceX Recovers Entire Starship Rocket in Milestone Mission",
   "rewritten": false,
-  "description": "SpaceX on Tuesday caught the upper stage of its Starship rocket, a day after catching the booster, the first time Elon Musk’s company has recovered both.",
+  "description": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission.",
   "outlets": [
+   "Bloomberg",
+   "The Washington Post",
+   "Ars Technica",
+   "CNBC",
+   "Engadget",
+   "TechCrunch",
    "The Information",
+   "The Register",
    "NASASpaceflight",
    "Space.com",
-   "TechSpot"
+   "TechSpot",
+   "Slashdot"
   ],
-  "outlet_count": 4,
+  "outlet_count": 13,
   "topics": [
    "space"
   ],
-  "score": 2.026715,
-  "first_seen": "2026-12-22T22:59:33Z",
-  "last_updated": "2026-12-23T20:44:05Z",
+  "score": 1.555445,
+  "first_seen": "2026-12-22T03:30:00Z",
+  "last_updated": "2026-12-23T22:36:15Z",
   "peak_score": 2.026715,
   "best_rank": 19,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "e03e984b84785f8a3f2c5cc5ef7dfa3c494bcca3",
@@ -772,37 +928,105 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "f71309e40ad618b6206dca26832ec1f2002368cb",
+  "id": "a8a6ef62a60cf9e95434ad8f2464338afc4e042f",
   "article_ids": [
-   "f71309e40ad618b6206dca26832ec1f2002368cb",
-   "a7524814d28b6aa703aa85bd8a9b96812cfa0864",
-   "e51ae63ec44ed4e7e7123d0d27484da27bb2bf62"
+   "a8a6ef62a60cf9e95434ad8f2464338afc4e042f",
+   "6affd419b675b6bc7cd576e71d0ac072bd7beb91",
+   "e51ae63ec44ed4e7e7123d0d27484da27bb2bf62",
+   "6e6d2ee5b50908a96b77b0f73dab776e5df4b5a8"
   ],
-  "lead_article_id": "a7524814d28b6aa703aa85bd8a9b96812cfa0864",
-  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-  "source_name": "TechCrunch",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-  "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "lead_article_id": "a8a6ef62a60cf9e95434ad8f2464338afc4e042f",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+  "headline": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
   "rewritten": false,
-  "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+  "description": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial…",
   "outlets": [
-   "TechCrunch",
+   "CNBC",
+   "South China Morning Post",
    "DigiTimes",
-   "SiliconANGLE"
+   "SecurityWeek"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 1.958447,
+  "first_seen": "2026-12-21T22:07:05Z",
+  "last_updated": "2026-12-24T06:00:02Z",
+  "peak_score": 1.958447,
+  "best_rank": 11,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "82fbe1ff0cc8b1f11ccbbd7c33c9ce303b618480",
+  "article_ids": [
+   "82fbe1ff0cc8b1f11ccbbd7c33c9ce303b618480",
+   "a19878df73cfb2183c828b0f8897e0c901deb7be",
+   "f8fa9840399a58270fffe585f6460bdcbb3d0d44",
+   "5277b5f8b6fd2b2ea36e3e8457c6199d4b7e07f9"
+  ],
+  "lead_article_id": "f8fa9840399a58270fffe585f6460bdcbb3d0d44",
+  "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28",
+  "source_name": "Financial Times",
+  "first_reported_by": "Decrypt",
+  "original_headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+  "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+  "rewritten": false,
+  "description": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+  "outlets": [
+   "Financial Times",
+   "CNBC",
+   "The Information",
+   "Decrypt"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "crypto",
+   "policy",
+   "business"
+  ],
+  "score": 1.888596,
+  "first_seen": "2026-12-23T11:38:12Z",
+  "last_updated": "2026-12-24T03:39:16Z",
+  "peak_score": 1.888596,
+  "best_rank": 12,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "b456025ce591a397ded8cc017f749f1314ae8b98",
+  "article_ids": [
+   "b456025ce591a397ded8cc017f749f1314ae8b98",
+   "d039856467a89e52eff5a818aad2872a6547ad8c",
+   "75b1c46dde359d4a407d0a211c51858561ed7ccb",
+   "66e77337ef754eea3124d3bc4bcd9fa0ed259ba2"
+  ],
+  "lead_article_id": "d039856467a89e52eff5a818aad2872a6547ad8c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+  "source_name": "Bloomberg",
+  "first_reported_by": "CNBC",
+  "original_headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+  "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+  "rewritten": false,
+  "description": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
+  "outlets": [
+   "Bloomberg",
+   "CNBC",
+   "Digital Trends"
   ],
   "outlet_count": 3,
   "topics": [
-   "security",
-   "ai",
-   "cloud"
+   "ai"
   ],
-  "score": 1.792509,
-  "first_seen": "2026-12-21T22:07:05Z",
-  "last_updated": "2026-12-24T01:20:12Z",
-  "peak_score": 1.792509,
-  "best_rank": 21,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "score": 1.858841,
+  "first_seen": "2026-12-23T04:45:19Z",
+  "last_updated": "2026-12-24T08:56:56Z",
+  "peak_score": 1.858841,
+  "best_rank": 13,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "35c7dc311abf0ec13aa1a9259f97aeaf8f48ee1d",
@@ -906,37 +1130,33 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "82fbe1ff0cc8b1f11ccbbd7c33c9ce303b618480",
+  "id": "012f3a793c5d668f57782b6aaded857519bc617f",
   "article_ids": [
-   "82fbe1ff0cc8b1f11ccbbd7c33c9ce303b618480",
-   "a19878df73cfb2183c828b0f8897e0c901deb7be",
-   "f8fa9840399a58270fffe585f6460bdcbb3d0d44"
+   "012f3a793c5d668f57782b6aaded857519bc617f",
+   "68a889451eeae8eb2ad9e4480bbc44a8a5de6f8c"
   ],
-  "lead_article_id": "f8fa9840399a58270fffe585f6460bdcbb3d0d44",
-  "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28",
-  "source_name": "Financial Times",
-  "first_reported_by": "Decrypt",
-  "original_headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-  "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+  "lead_article_id": "012f3a793c5d668f57782b6aaded857519bc617f",
+  "url": "https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "OpenAI brings sound generation to ChatGPT and Codex for all paid users",
+  "headline": "OpenAI brings sound generation to ChatGPT and Codex for all paid users",
   "rewritten": false,
-  "description": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+  "description": "OpenAI is expanding its multimodal toolkit with a new text-to-audio model rolling out globally across both ChatGPT and Codex.",
   "outlets": [
-   "Financial Times",
-   "CNBC",
-   "Decrypt"
+   "Neowin",
+   "The Decoder"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
-   "crypto",
-   "policy",
-   "business"
+   "ai"
   ],
-  "score": 1.676445,
-  "first_seen": "2026-12-23T11:38:12Z",
-  "last_updated": "2026-12-23T19:28:30Z",
-  "peak_score": 1.676445,
-  "best_rank": 25,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
+  "score": 1.731198,
+  "first_seen": "2026-12-24T06:22:01Z",
+  "last_updated": "2026-12-24T08:50:06Z",
+  "peak_score": 1.731198,
+  "best_rank": 14,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
   "id": "7fd4e74d4f00d0ef0984c87496b96251f6c09189",
@@ -1097,6 +1317,35 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
+  "id": "8cbb848fe04c6fc55c8f31c01b760ebf486f1825",
+  "article_ids": [
+   "8cbb848fe04c6fc55c8f31c01b760ebf486f1825",
+   "8ff39c2f90787de597cade857830ce423c9d81e7"
+  ],
+  "lead_article_id": "8cbb848fe04c6fc55c8f31c01b760ebf486f1825",
+  "url": "https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "How to get your 2026 Apple Music Replay playlist",
+  "headline": "How to get your 2026 Apple Music Replay playlist",
+  "rewritten": false,
+  "description": "It's not just Spotify that has a year-end wrap-up feature — Apple Music does too, and it's year round! Here's how to get your Apple Music Replay playlist, today.",
+  "outlets": [
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.634123,
+  "first_seen": "2026-12-24T03:54:59Z",
+  "last_updated": "2026-12-24T09:00:11Z",
+  "peak_score": 1.634123,
+  "best_rank": 15,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
   "id": "1f67bca651cf9f4e278d170f8a62d14dcbb2d390",
   "article_ids": [
    "1f67bca651cf9f4e278d170f8a62d14dcbb2d390",
@@ -1129,5 +1378,265 @@
   "peak_score": 1.596292,
   "best_rank": 30,
   "last_seen": "2026-12-24T02:28:30.313189Z"
+ },
+ {
+  "id": "4662bd70e15191c0c29a70e59fe51896d190b804",
+  "article_ids": [
+   "4662bd70e15191c0c29a70e59fe51896d190b804",
+   "8695fe737934976ebc9c1903f86702be2020b339"
+  ],
+  "lead_article_id": "8695fe737934976ebc9c1903f86702be2020b339",
+  "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+  "source_name": "CNBC",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+  "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+  "rewritten": false,
+  "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+  "outlets": [
+   "CNBC",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.498077,
+  "first_seen": "2026-12-23T23:59:12Z",
+  "last_updated": "2026-12-24T06:41:17Z",
+  "peak_score": 1.498077,
+  "best_rank": 20,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "280c9be8135b12c91d2df4245796ac06b5d18fd4",
+  "article_ids": [
+   "280c9be8135b12c91d2df4245796ac06b5d18fd4",
+   "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5"
+  ],
+  "lead_article_id": "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "MongoDB warns of critical flaw enabling admin password resets",
+  "headline": "MongoDB warns of critical flaw enabling admin password resets",
+  "rewritten": false,
+  "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+  "outlets": [
+   "BleepingComputer",
+   "The Hacker News"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 1.409432,
+  "first_seen": "2026-12-23T16:09:00Z",
+  "last_updated": "2026-12-24T09:49:51Z",
+  "peak_score": 1.409432,
+  "best_rank": 21,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "e12fef7a3ab5d2d4273bf34c38141e3f4ee95e40",
+  "article_ids": [
+   "e12fef7a3ab5d2d4273bf34c38141e3f4ee95e40",
+   "b306af2c99d9a1866e73a755325a23178271a914"
+  ],
+  "lead_article_id": "b306af2c99d9a1866e73a755325a23178271a914",
+  "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4",
+  "source_name": "Financial Times",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Trump family crypto ventures hard hit in digital assets slump",
+  "headline": "Trump family crypto ventures hard hit in digital assets slump",
+  "rewritten": false,
+  "description": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+  "outlets": [
+   "Financial Times",
+   "Ars Technica"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "policy",
+   "crypto"
+  ],
+  "score": 1.357965,
+  "first_seen": "2026-12-23T15:30:14Z",
+  "last_updated": "2026-12-24T05:00:18Z",
+  "peak_score": 1.357965,
+  "best_rank": 22,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "cd81c1703ecc6923e905ea2544a6965008af818e",
+  "article_ids": [
+   "cd81c1703ecc6923e905ea2544a6965008af818e",
+   "8d15edfc5ca01065f60b1d5945a2996cb33e88db"
+  ],
+  "lead_article_id": "cd81c1703ecc6923e905ea2544a6965008af818e",
+  "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "China’s robot takeover",
+  "headline": "China’s robot takeover",
+  "rewritten": false,
+  "description": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+  "outlets": [
+   "Financial Times",
+   "South China Morning Post"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business"
+  ],
+  "score": 1.339633,
+  "first_seen": "2026-12-24T01:00:07Z",
+  "last_updated": "2026-12-24T03:00:16Z",
+  "peak_score": 1.339633,
+  "best_rank": 23,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "6f591143194da17336410811e1a2e8f0c6483b09",
+  "article_ids": [
+   "6f591143194da17336410811e1a2e8f0c6483b09",
+   "305c88e71fe9b37c48a969cae0a6d12d714c69d4"
+  ],
+  "lead_article_id": "6f591143194da17336410811e1a2e8f0c6483b09",
+  "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report",
+  "source_name": "9to5Google",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
+  "headline": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
+  "rewritten": false,
+  "description": "According to a new leak, Oppo’s Find N7 foldable will be launching globally early next year with its new design in tow. more…",
+  "outlets": [
+   "9to5Google",
+   "GSMArena"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "apple",
+   "ev"
+  ],
+  "score": 1.335791,
+  "first_seen": "2026-12-23T17:15:00Z",
+  "last_updated": "2026-12-24T09:25:02Z",
+  "peak_score": 1.335791,
+  "best_rank": 24,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "710f718bcf8859a0d38460b45b68ca286473ebb0",
+  "article_ids": [
+   "710f718bcf8859a0d38460b45b68ca286473ebb0"
+  ],
+  "lead_article_id": "710f718bcf8859a0d38460b45b68ca286473ebb0",
+  "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "Have You Found These Features in Your Phone’s Web Browser?",
+  "headline": "Have You Found These Features in Your Phone’s Web Browser?",
+  "rewritten": false,
+  "description": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+  "outlets": [
+   "The New York Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.292176,
+  "first_seen": "2026-12-24T10:02:21Z",
+  "last_updated": "2026-12-24T10:02:21Z",
+  "peak_score": 1.292176,
+  "best_rank": 25,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "ac5cff71c212bc3235c9fb70d1d8f4a15a8cc608",
+  "article_ids": [
+   "ac5cff71c212bc3235c9fb70d1d8f4a15a8cc608"
+  ],
+  "lead_article_id": "ac5cff71c212bc3235c9fb70d1d8f4a15a8cc608",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-24/how-pablo-torre-transformed-sports-media-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "How Pablo Torre Transformed Sports Media",
+  "headline": "How Pablo Torre Transformed Sports Media",
+  "rewritten": false,
+  "description": "In the last three years, Pablo Torre's video podcast Pablo Torre Finds Out has done a lot to change the way sports journalism is done.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.224574,
+  "first_seen": "2026-12-24T09:06:32Z",
+  "last_updated": "2026-12-24T09:06:32Z",
+  "peak_score": 1.224574,
+  "best_rank": 28,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "c7da0fab6bcbd6b21bef2303feeae5aadea22d2b",
+  "article_ids": [
+   "c7da0fab6bcbd6b21bef2303feeae5aadea22d2b"
+  ],
+  "lead_article_id": "c7da0fab6bcbd6b21bef2303feeae5aadea22d2b",
+  "url": "https://www.washingtonpost.com/technology/2026/12/24/liberal-coalition-pledges-make-2028-candidates-commit-ai-regulation",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "A liberal coalition pledges to make 2028 candidates commit to AI regulation",
+  "headline": "A liberal coalition pledges to make 2028 candidates commit to AI regulation",
+  "rewritten": false,
+  "description": "Unions and a conservation group are among the organizations that will press political contenders to back AI restrictions.",
+  "outlets": [
+   "The Washington Post"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.214876,
+  "first_seen": "2026-12-24T10:00:00Z",
+  "last_updated": "2026-12-24T10:00:00Z",
+  "peak_score": 1.214876,
+  "best_rank": 29,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
+ },
+ {
+  "id": "46cea37337d38c0c20dfd95beb81c56017504461",
+  "article_ids": [
+   "46cea37337d38c0c20dfd95beb81c56017504461",
+   "e16888764614bf3950632d82eaa7babd9bba942e"
+  ],
+  "lead_article_id": "46cea37337d38c0c20dfd95beb81c56017504461",
+  "url": "https://www.androidauthority.com/samsung-galaxy-s23-fe-one-ui-9-beta-builds-3749611",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "New Galaxy S23 FE One UI 9 beta builds suggest Android 17 is still on course (Update: It’s live)",
+  "headline": "New Galaxy S23 FE One UI 9 beta builds suggest Android 17 is still on course (Update: It’s live)",
+  "rewritten": false,
+  "description": "Samsung still owes Galaxy S23 FE owners one major OS upgrade.",
+  "outlets": [
+   "Android Authority",
+   "GSMArena"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "score": 1.176186,
+  "first_seen": "2026-12-23T11:42:44Z",
+  "last_updated": "2026-12-24T08:22:02Z",
+  "peak_score": 1.176186,
+  "best_rank": 30,
+  "last_seen": "2026-12-24T10:08:45.904908Z"
  }
 ]
