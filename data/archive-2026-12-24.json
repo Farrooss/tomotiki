@@ -12,7 +12,8 @@
    "4d3e17ecbcd2b4482ded41326755c94de63e8717",
    "4034c8ffd6e06c5193aa21d1a8ef0d0577859611",
    "5c32cc1d2f9b706b9eafe840c6169d414972edfa",
-   "5178bce831ac9e0cbeb756594c3e96766ae97750"
+   "5178bce831ac9e0cbeb756594c3e96766ae97750",
+   "cf41ae4b719403dc398e62266c4143f600fe2eb2"
   ],
   "lead_article_id": "ab77e730db1ec0b98fa6ee462390819fcb7f2c8f",
   "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
@@ -29,23 +30,24 @@
    "The Guardian",
    "Engadget",
    "TechCrunch",
+   "The Register",
    "The Verge",
    "9to5Mac",
    "MacRumors",
    "Neowin",
    "PC Gamer"
   ],
-  "outlet_count": 11,
+  "outlet_count": 12,
   "topics": [
    "policy",
    "social"
   ],
-  "score": 10.172453,
+  "score": 8.543756,
   "first_seen": "2026-12-24T12:03:43Z",
-  "last_updated": "2026-12-24T17:36:37Z",
+  "last_updated": "2026-12-24T19:46:48Z",
   "peak_score": 10.172453,
   "best_rank": 1,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "5189437c64f36a5630f78e704e35617b4c58efa6",
@@ -134,6 +136,91 @@
   "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
+  "id": "d039856467a89e52eff5a818aad2872a6547ad8c",
+  "article_ids": [
+   "d039856467a89e52eff5a818aad2872a6547ad8c",
+   "75b1c46dde359d4a407d0a211c51858561ed7ccb",
+   "66e77337ef754eea3124d3bc4bcd9fa0ed259ba2",
+   "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
+   "1eec8e9c0ca763c27681e8f908de12cf79f1de09",
+   "9fc027467d47a177cf11913b364a752645ab0116",
+   "ee381639083ec03f6034c93459fe0e6f7dbc44df",
+   "95c68ee5701809132329ce9f8c6303a56ba57a44"
+  ],
+  "lead_article_id": "d039856467a89e52eff5a818aad2872a6547ad8c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+  "headline": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+  "rewritten": false,
+  "description": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "Business Insider",
+   "TechCrunch",
+   "The Verge",
+   "Digital Trends",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "ai"
+  ],
+  "score": 5.176275,
+  "first_seen": "2026-12-23T04:45:19Z",
+  "last_updated": "2026-12-24T22:32:42Z",
+  "peak_score": 5.176275,
+  "best_rank": 2,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
+  "id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
+  "article_ids": [
+   "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
+   "fa035a94507ef2b4014b226d899c5fefb4fc0706",
+   "5f817d635ee2d7d05d23365470b2ade25294faf6",
+   "204b58f47b3384c250af0db1b28b83da94f9cedc",
+   "5c932f931aa1d7f4aeaba1980d22bb7bd510d4f1",
+   "e553bec52437a097df7a4307d57b61f440f1d295",
+   "61e2b01f68be90f930a36dee83307eb603252e90",
+   "fc4a0077f4bfb006f1676b9ec8f9d83bce9a4e8e",
+   "c60e22c320a450d4e80c618c3aa87f73ea21a83e",
+   "d75f3fb9c52b54619c6fc0f0d16b8513adf067c8"
+  ],
+  "lead_article_id": "fc4a0077f4bfb006f1676b9ec8f9d83bce9a4e8e",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE",
+  "source_name": "Associated Press",
+  "first_reported_by": "The Information",
+  "original_headline": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+  "headline": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Associated Press",
+   "The Guardian",
+   "Business Insider",
+   "TechCrunch",
+   "The Information",
+   "Mashable",
+   "SiliconANGLE",
+   "TechRadar",
+   "The Decoder"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 5.053021,
+  "first_seen": "2026-12-23T22:15:49Z",
+  "last_updated": "2026-12-24T19:05:00Z",
+  "peak_score": 5.053021,
+  "best_rank": 3,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
   "id": "bc8dfeff6b1b91914afc9c7fc6a24bcceeaf5225",
   "article_ids": [
    "bc8dfeff6b1b91914afc9c7fc6a24bcceeaf5225",
@@ -187,7 +274,8 @@
    "ca9268352f104a0f163a7bfeeb709da09ce48f2c",
    "66870aeeecd4b720be2830fe94b66bf27d4d00d9",
    "eb30dddbab5cf00b6e898f93f115be611d68d70d",
-   "e2744f00ac3be1e050af4e6638c687f4cc658271"
+   "e2744f00ac3be1e050af4e6638c687f4cc658271",
+   "0c94d35af6d56af7810f577abcf6a29d413935dd"
   ],
   "lead_article_id": "4fce16d0038c604b5f33cf8bf010e1c20d64668a",
   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
@@ -201,20 +289,21 @@
    "Bloomberg",
    "Reuters",
    "The Wall Street Journal",
+   "The Register",
    "DigiTimes"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "ai",
    "chips",
    "business"
   ],
-  "score": 2.40152,
+  "score": 2.238693,
   "first_seen": "2026-12-23T22:57:34Z",
-  "last_updated": "2026-12-24T02:51:57Z",
+  "last_updated": "2026-12-24T18:28:16Z",
   "peak_score": 4.335357,
   "best_rank": 3,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "893a39c53155f39d780e41d188fc164642e11753",
@@ -267,17 +356,20 @@
    "b10ffee452d790759786d93615dec9e92ea35afd",
    "882a0ae435bb6c4bb0cf00633c4b7aa469825b38",
    "c6d27ec1f4da6204389a416515bbdffc277f0b32",
-   "a7d085f418cea366b9f3cac305a946346d7d9755"
+   "a7d085f418cea366b9f3cac305a946346d7d9755",
+   "072806197a33da93bf96f04704c4a1955909e52a",
+   "d666dbd89ab4ba8715d7ed0b30e617f397da4dde"
   ],
-  "lead_article_id": "e87fcd12b0a6ecad088cad1b3fdbe61485d8b018",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN016Z2xfYzE4TGtUTjl0OVRiTDNTWVRPTXEyUFp0UDFhR0RtdllfUWlVVGM0U0hvVElIUk5hbjBxMVV0ZEVyY0xUeUFrOHljSG9zVVBIVUhMb0FvSW0zZ3U4Y0dQNkVfdUhnWjJyRFhKRDR2c2hhVUE4dzBRVTNfU2JBQk8zaGdqU0hQZVhIR0ZZdXlZVG9QSlFLb25WcENKOGpfRkJ6UDJnVkZN",
-  "source_name": "Semafor",
+  "lead_article_id": "d666dbd89ab4ba8715d7ed0b30e617f397da4dde",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw",
+  "source_name": "Associated Press",
   "first_reported_by": "Semafor",
-  "original_headline": "Trump’s skepticism of new chip curbs drives fear he may veto bills",
-  "headline": "Trump’s skepticism of new chip curbs drives fear he may veto bills",
+  "original_headline": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
+  "headline": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
   "rewritten": false,
   "description": "",
   "outlets": [
+   "Associated Press",
    "Ars Technica",
    "Axios",
    "Semafor",
@@ -285,17 +377,17 @@
    "TechSpot",
    "Slashdot"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "chips",
    "policy"
   ],
-  "score": 2.04074,
+  "score": 2.638372,
   "first_seen": "2026-12-19T08:44:06Z",
-  "last_updated": "2026-12-24T11:56:00Z",
+  "last_updated": "2026-12-24T21:12:00Z",
   "peak_score": 3.823371,
-  "best_rank": 6,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "best_rank": 5,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "41bdf147202ec167fa4d71590442c30a1ccab699",
@@ -340,43 +432,6 @@
   "last_seen": "2026-12-24T10:08:45.904908Z"
  },
  {
-  "id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
-  "article_ids": [
-   "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
-   "fa035a94507ef2b4014b226d899c5fefb4fc0706",
-   "5f817d635ee2d7d05d23365470b2ade25294faf6",
-   "204b58f47b3384c250af0db1b28b83da94f9cedc",
-   "5c932f931aa1d7f4aeaba1980d22bb7bd510d4f1",
-   "e553bec52437a097df7a4307d57b61f440f1d295"
-  ],
-  "lead_article_id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
-  "url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
-  "headline": "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
-  "rewritten": false,
-  "description": "A week after meeting with lawmakers in Washington, D.C., OpenAI CEO Sam Altman on Wednesday laid out his proposal for a new federal agency designed to regulate AI.",
-  "outlets": [
-   "TechCrunch",
-   "The Information",
-   "Mashable",
-   "SiliconANGLE",
-   "The Decoder"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "ai",
-   "policy"
-  ],
-  "score": 2.134348,
-  "first_seen": "2026-12-23T22:15:49Z",
-  "last_updated": "2026-12-24T15:01:39Z",
-  "peak_score": 3.597349,
-  "best_rank": 4,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
- },
- {
   "id": "a900512fed26ee1476507940fd607070ae8c9166",
   "article_ids": [
    "a900512fed26ee1476507940fd607070ae8c9166",
@@ -404,63 +459,101 @@
    "chips",
    "security"
   ],
-  "score": 3.182315,
+  "score": 2.223284,
   "first_seen": "2026-12-24T04:43:27Z",
   "last_updated": "2026-12-24T16:13:19Z",
   "peak_score": 3.182315,
   "best_rank": 2,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
   "article_ids": [
-   "873f889431348e70f9269815bf07934e6ba685d1",
-   "ac45de002d34a04b57dfe3d065dd13e4b55e1721",
-   "e49b0de7c737ae0140f5c140f29092ada0632fa2",
-   "27b0b0f9d89371d40005aac63d18a8a5376ec691",
-   "0af6fde59d3d3478420e50e361b8ef70288db4b8",
    "31fb71e7e0f7e8d27b9073b7554ef27eecfabd15",
+   "e31852d10bf7c3d35cc945f1df709bebbee6aee6",
    "a2629c19bb6f43d2fd05c8d557fce3eab767db20",
    "91fbd9640d78f9b03df590d038d9224d2f02f39c",
    "61346d50e6c01210bb16e84b3e9863c837bf7c07",
    "9db8da8ad3c73f319361f7d75bb466e1ed109745",
+   "ae7930a4d807bd4e51dbcf4dd7ed32f1e0902d04",
+   "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+   "3ea609d7d691fbc75df8699f31e2475435697482",
+   "7fbc0523e828a69081cb0442c3b98463435db84d",
    "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
+   "81ab2af2103da5703bfdb96c9b16cdb404c7c7cf",
    "ed787b9694994ef7daf1839a2fbd30ab3dcb6ab8",
    "94082b49f3537a62ca22c8d35ed45b13b20aebab",
-   "c1a7c572eb0fd9ab25e61dd4a048bf73246df065"
+   "b30b28f7f0111def79ed3f432b1e85e9de7df118",
+   "769f9501753936647ee157ad79b5c8bdce0acc07",
+   "6ef33df76d899f03c66024c56096abf2ac7b44fe",
+   "f27663f3e3dfe3d58c0fe187e2588373a3023f34"
   ],
-  "lead_article_id": "e49b0de7c737ae0140f5c140f29092ada0632fa2",
-  "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
-  "source_name": "Financial Times",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-  "headline": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+  "lead_article_id": "e31852d10bf7c3d35cc945f1df709bebbee6aee6",
+  "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+  "source_name": "The Guardian",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+  "headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
   "rewritten": false,
-  "description": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+  "description": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought…",
   "outlets": [
-   "Bloomberg",
-   "Financial Times",
    "BBC News",
+   "The Guardian",
+   "The Washington Post",
    "TechCrunch",
-   "The Information",
-   "Tom's Hardware",
+   "The Verge",
+   "MIT Technology Review",
+   "Computerworld",
    "DigiTimes",
    "Digital Trends",
    "Schneier on Security",
-   "SiliconANGLE",
-   "TechRadar",
-   "The Decoder"
+   "SecurityWeek",
+   "SiliconANGLE"
   ],
-  "outlet_count": 12,
+  "outlet_count": 17,
   "topics": [
    "ai"
   ],
-  "score": 2.032353,
+  "score": 1.824371,
   "first_seen": "2026-12-21T00:00:00Z",
-  "last_updated": "2026-12-24T00:05:00Z",
+  "last_updated": "2026-12-24T10:00:00Z",
   "peak_score": 3.168388,
   "best_rank": 9,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
+  "id": "d168ce5050c743915e8cfa0a9d8280d119169a66",
+  "article_ids": [
+   "d168ce5050c743915e8cfa0a9d8280d119169a66",
+   "ebb75d44fa760a2f1b285be8a2729bd5aa4b96d7",
+   "b929d781ac10d293393f015c3f105163e19988e5",
+   "ff45ca3fb407be39720166e7d43d5b6935e18a45"
+  ],
+  "lead_article_id": "ebb75d44fa760a2f1b285be8a2729bd5aa4b96d7",
+  "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+  "source_name": "The Record",
+  "first_reported_by": "Nextgov/FCW",
+  "original_headline": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+  "headline": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+  "rewritten": false,
+  "description": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+  "outlets": [
+   "CyberScoop",
+   "The Record",
+   "Nextgov/FCW",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 3.096834,
+  "first_seen": "2026-12-24T15:00:00Z",
+  "last_updated": "2026-12-24T22:20:19Z",
+  "peak_score": 3.096834,
+  "best_rank": 4,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "380b317eaf5559ca6f24f4aafb92ea60ff9c1e2c",
@@ -490,12 +583,12 @@
    "cloud",
    "business"
   ],
-  "score": 3.010655,
+  "score": 2.242351,
   "first_seen": "2026-12-24T06:32:03Z",
   "last_updated": "2026-12-24T16:48:25Z",
   "peak_score": 3.010655,
   "best_rank": 3,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "4e7aa8566c15f34c490fd7fa1640b018311a8656",
@@ -526,38 +619,6 @@
   "first_seen": "2026-12-24T06:29:15Z",
   "last_updated": "2026-12-24T10:00:00Z",
   "peak_score": 2.983798,
-  "best_rank": 5,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
- },
- {
-  "id": "d168ce5050c743915e8cfa0a9d8280d119169a66",
-  "article_ids": [
-   "d168ce5050c743915e8cfa0a9d8280d119169a66",
-   "ebb75d44fa760a2f1b285be8a2729bd5aa4b96d7",
-   "b929d781ac10d293393f015c3f105163e19988e5"
-  ],
-  "lead_article_id": "ebb75d44fa760a2f1b285be8a2729bd5aa4b96d7",
-  "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-  "source_name": "The Record",
-  "first_reported_by": "Nextgov/FCW",
-  "original_headline": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-  "headline": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-  "rewritten": false,
-  "description": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-  "outlets": [
-   "CyberScoop",
-   "The Record",
-   "Nextgov/FCW"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "score": 2.848765,
-  "first_seen": "2026-12-24T15:00:00Z",
-  "last_updated": "2026-12-24T17:36:29Z",
-  "peak_score": 2.848765,
   "best_rank": 5,
   "last_seen": "2026-12-24T17:40:40.291095Z"
  },
@@ -624,12 +685,12 @@
   "topics": [
    "chips"
   ],
-  "score": 2.712528,
+  "score": 2.020305,
   "first_seen": "2026-12-24T01:42:46Z",
   "last_updated": "2026-12-24T16:46:47Z",
   "peak_score": 2.723747,
   "best_rank": 6,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "290c2135e55b460cc39b736785e798b643bcd068",
@@ -658,12 +719,12 @@
    "ai",
    "cloud"
   ],
-  "score": 2.693178,
+  "score": 1.961772,
   "first_seen": "2026-12-23T13:00:07Z",
   "last_updated": "2026-12-24T16:35:00Z",
   "peak_score": 2.693178,
   "best_rank": 7,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "e5428efaa32ff5ab6bef0a712ef01174b5ef316e",
@@ -693,12 +754,12 @@
    "social",
    "ai"
   ],
-  "score": 2.605199,
+  "score": 1.935634,
   "first_seen": "2026-12-23T08:21:46Z",
   "last_updated": "2026-12-24T16:45:17Z",
   "peak_score": 2.605199,
   "best_rank": 9,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "d86c91d4910bab0e53ddb4a51ead1aa5d1741a4a",
@@ -726,12 +787,43 @@
   "topics": [
    "ai"
   ],
-  "score": 2.486798,
+  "score": 1.852179,
   "first_seen": "2026-12-23T11:00:00Z",
   "last_updated": "2026-12-24T17:11:31Z",
   "peak_score": 2.486798,
   "best_rank": 10,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
+  "id": "885084acc776573e7f7ef17377724e364d6e20b4",
+  "article_ids": [
+   "885084acc776573e7f7ef17377724e364d6e20b4",
+   "5b6234e62a3ed345a891a603ce10fd5b9cb0f95e",
+   "4c7a7193ff87db80d7fb18cb22d8d474661f712c"
+  ],
+  "lead_article_id": "885084acc776573e7f7ef17377724e364d6e20b4",
+  "url": "https://appleinsider.com/articles/26/12/24/for-all-mankind-spin-off-among-shows-cancelled-by-apple-tv",
+  "source_name": "AppleInsider",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "'For All Mankind' spin-off among shows cancelled by Apple TV",
+  "headline": "'For All Mankind' spin-off among shows cancelled by Apple TV",
+  "rewritten": false,
+  "description": "Apple TV will look very different in 2027 as three high-profile shows are ending and four have now been quietly cancelled. \"Star City\" will not get a second season - image credit: Apple TV.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple"
+  ],
+  "score": 2.436221,
+  "first_seen": "2026-12-24T18:32:39Z",
+  "last_updated": "2026-12-24T19:29:29Z",
+  "peak_score": 2.436221,
+  "best_rank": 6,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "2b2da81bf3494622afc27e7b5300d667477f6a8f",
@@ -766,23 +858,23 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "401c5330f83ccf5bde2c1191186980b6f667d5ff",
+  "id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
   "article_ids": [
-   "401c5330f83ccf5bde2c1191186980b6f667d5ff",
    "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
+   "47edcb05fd5eb986104651ab8a289cb3831b8e63",
    "d6fee5417e80cc4b4b167861a1148b19c92e223f"
   ],
   "lead_article_id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
   "source_name": "The Verge",
-  "first_reported_by": "TechRadar",
+  "first_reported_by": "The Verge",
   "original_headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
   "rewritten": false,
   "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
   "outlets": [
+   "404 Media",
    "The Verge",
-   "TechRadar",
    "The Next Web"
   ],
   "outlet_count": 3,
@@ -790,46 +882,43 @@
    "ai",
    "social"
   ],
-  "score": 2.416649,
-  "first_seen": "2026-12-24T11:25:00Z",
+  "score": 1.528059,
+  "first_seen": "2026-12-23T12:00:01Z",
   "last_updated": "2026-12-24T14:33:37Z",
   "peak_score": 2.416649,
   "best_rank": 11,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
-  "id": "b456025ce591a397ded8cc017f749f1314ae8b98",
+  "id": "3bebf0ce1bdd7b81df9c6801267fea025a7946dd",
   "article_ids": [
-   "b456025ce591a397ded8cc017f749f1314ae8b98",
-   "75b1c46dde359d4a407d0a211c51858561ed7ccb",
-   "66e77337ef754eea3124d3bc4bcd9fa0ed259ba2",
-   "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
-   "1eec8e9c0ca763c27681e8f908de12cf79f1de09"
+   "3bebf0ce1bdd7b81df9c6801267fea025a7946dd",
+   "d07bc18b456121911e66fd21183e43ed48958060",
+   "08d8da5bcb18e277012a8d5997f4f412ca72a285"
   ],
-  "lead_article_id": "b456025ce591a397ded8cc017f749f1314ae8b98",
-  "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-  "source_name": "CNBC",
-  "first_reported_by": "CNBC",
-  "original_headline": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-  "headline": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+  "lead_article_id": "3bebf0ce1bdd7b81df9c6801267fea025a7946dd",
+  "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+  "headline": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
   "rewritten": false,
-  "description": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+  "description": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
   "outlets": [
-   "Business Insider",
-   "CNBC",
-   "The Verge",
-   "Digital Trends"
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
   ],
-  "outlet_count": 4,
+  "outlet_count": 3,
   "topics": [
-   "ai"
+   "apple"
   ],
-  "score": 2.359845,
-  "first_seen": "2026-12-23T04:45:19Z",
-  "last_updated": "2026-12-24T14:17:00Z",
-  "peak_score": 2.359845,
-  "best_rank": 12,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "score": 2.338047,
+  "first_seen": "2026-12-24T18:08:37Z",
+  "last_updated": "2026-12-24T18:51:53Z",
+  "peak_score": 2.338047,
+  "best_rank": 7,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "1877fd11c9caa56b1270b215f5aa81eeee75f08d",
@@ -863,39 +952,38 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "0304d6de34caa957145404997c95d8ebd08314b0",
+  "id": "2ba8183262aa30741ed780c7234a9fee729645f5",
   "article_ids": [
    "2ba8183262aa30741ed780c7234a9fee729645f5",
-   "08ea7ecc2f5dbc51ba68ad381d0ad7e8c7790f84",
-   "bbb4c4828c38c8039a11efc16f337bfcdf95e9d3",
-   "a4b9fe733dc4a7daec16378171649f8349b097c0",
-   "0304d6de34caa957145404997c95d8ebd08314b0"
+   "76014aa0f4a70426a106853b732543975c49f9a8",
+   "474c496e7f0efe5f7e79f18e39c4be626565dbec",
+   "8309cc0a99becaa4e552b9c400d0d3ed78656fde"
   ],
-  "lead_article_id": "a4b9fe733dc4a7daec16378171649f8349b097c0",
-  "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef",
-  "source_name": "Financial Times",
+  "lead_article_id": "2ba8183262aa30741ed780c7234a9fee729645f5",
+  "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+  "source_name": "Tom's Hardware",
   "first_reported_by": "Tom's Hardware",
-  "original_headline": "Is this the end for Nvidia in China?",
-  "headline": "Is this the end for Nvidia in China?",
+  "original_headline": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+  "headline": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
   "rewritten": false,
-  "description": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+  "description": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing…",
   "outlets": [
-   "Financial Times",
-   "CNBC",
    "Tom's Hardware",
-   "DigiTimes"
+   "DigiTimes",
+   "TechSpot"
   ],
-  "outlet_count": 4,
+  "outlet_count": 3,
   "topics": [
    "chips",
-   "ai"
+   "ai",
+   "cloud"
   ],
-  "score": 1.591943,
+  "score": 1.728586,
   "first_seen": "2026-12-19T08:44:06Z",
-  "last_updated": "2026-12-24T01:18:16Z",
+  "last_updated": "2026-12-24T21:30:00Z",
   "peak_score": 2.285921,
   "best_rank": 13,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "17a9d8ccbeb59d740b036f0354eb8cec6baf3d91",
@@ -1052,12 +1140,12 @@
    "open-source",
    "chips"
   ],
-  "score": 2.141338,
+  "score": 1.467632,
   "first_seen": "2026-12-24T00:00:00Z",
   "last_updated": "2026-12-24T16:03:22Z",
   "peak_score": 2.141338,
   "best_rank": 14,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "4ccb4f90f9527e98972c573d04d13332a4f13a40",
@@ -1163,6 +1251,72 @@
   "peak_score": 2.05593,
   "best_rank": 18,
   "last_seen": "2026-12-24T17:40:40.291095Z"
+ },
+ {
+  "id": "f43c06916cb51c9b04d99409ad9d857e3e1861f3",
+  "article_ids": [
+   "a8fa35acdfd3d26509e49555fe5228be593a575c",
+   "f43c06916cb51c9b04d99409ad9d857e3e1861f3",
+   "401c5330f83ccf5bde2c1191186980b6f667d5ff",
+   "f8a0279ae05972734d09a3da738da765932d27b3"
+  ],
+  "lead_article_id": "a8fa35acdfd3d26509e49555fe5228be593a575c",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONVAzVE9rbXE4TGlWUHhlLXZwa0p5dUlTVDJQQjB5WDV1ME9vVjNEVlU3QzZ2ZWRJY2lVM09yc2FTd21CRkFVSmdIb1hFNG5Fcm1KaGRqZndveUJMQmZiS3NmQk41STRwQXpMenpFOUttVzJWWElCUWlZdzRTbE1YZjVpaHVIRkFTd1AwaDhOYTA",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "AI Is Killing Jobs, Just Not in the Way We Expected",
+  "headline": "AI Is Killing Jobs, Just Not in the Way We Expected",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Financial Times",
+   "The Wall Street Journal",
+   "Fortune",
+   "TechRadar"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 2.051181,
+  "first_seen": "2026-12-22T13:30:00Z",
+  "last_updated": "2026-12-24T17:30:00Z",
+  "peak_score": 2.051181,
+  "best_rank": 11,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
+  "id": "cf9dff5054970cdc54a68612aa39613ef168f011",
+  "article_ids": [
+   "cf9dff5054970cdc54a68612aa39613ef168f011",
+   "405c87e592dde52a5336444c9013abef88c1c65f",
+   "a6231a97974caba9a7d194e113e62f953266d4eb"
+  ],
+  "lead_article_id": "a6231a97974caba9a7d194e113e62f953266d4eb",
+  "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Information",
+  "original_headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+  "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+  "rewritten": false,
+  "description": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive…",
+  "outlets": [
+   "The Guardian",
+   "The Information"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "chips",
+   "policy"
+  ],
+  "score": 2.029549,
+  "first_seen": "2026-12-24T18:07:13Z",
+  "last_updated": "2026-12-24T21:41:34Z",
+  "peak_score": 2.029549,
+  "best_rank": 12,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "1486249af494d8beae7fcbdcdd74cf2cce60adfd",
@@ -1419,6 +1573,35 @@
   "last_seen": "2026-12-24T17:40:40.291095Z"
  },
  {
+  "id": "8449cb591dc15e8bc22f9f0437e6bac55ed92a06",
+  "article_ids": [
+   "8449cb591dc15e8bc22f9f0437e6bac55ed92a06",
+   "554133670653ef8bdae8a322b6e6a1bbaa01acc4"
+  ],
+  "lead_article_id": "8449cb591dc15e8bc22f9f0437e6bac55ed92a06",
+  "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "headline": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "rewritten": false,
+  "description": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk started work Thursday morning to remove a pump module that helps keep the ISS from overheating.",
+  "outlets": [
+   "The Washington Post",
+   "Space.com"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "space"
+  ],
+  "score": 1.795291,
+  "first_seen": "2026-12-24T19:00:00Z",
+  "last_updated": "2026-12-24T19:08:06Z",
+  "peak_score": 1.795291,
+  "best_rank": 18,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
   "id": "35c7dc311abf0ec13aa1a9259f97aeaf8f48ee1d",
   "article_ids": [
    "35c7dc311abf0ec13aa1a9259f97aeaf8f48ee1d",
@@ -1549,36 +1732,6 @@
   "last_seen": "2026-12-24T02:28:30.313189Z"
  },
  {
-  "id": "f43c06916cb51c9b04d99409ad9d857e3e1861f3",
-  "article_ids": [
-   "f43c06916cb51c9b04d99409ad9d857e3e1861f3",
-   "f8a0279ae05972734d09a3da738da765932d27b3"
-  ],
-  "lead_article_id": "f43c06916cb51c9b04d99409ad9d857e3e1861f3",
-  "url": "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Year in a word: Lower-value human capital",
-  "headline": "Year in a word: Lower-value human capital",
-  "rewritten": false,
-  "description": "That’s the robots coming for our jobs",
-  "outlets": [
-   "Financial Times",
-   "Fortune"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 1.763742,
-  "first_seen": "2026-12-24T05:00:17Z",
-  "last_updated": "2026-12-24T17:30:00Z",
-  "peak_score": 1.763742,
-  "best_rank": 21,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
- },
- {
   "id": "586c8440e917f1dff41b2d538a5072950a321998",
   "article_ids": [
    "586c8440e917f1dff41b2d538a5072950a321998",
@@ -1697,6 +1850,108 @@
   "peak_score": 1.728692,
   "best_rank": 25,
   "last_seen": "2026-12-24T17:40:40.291095Z"
+ },
+ {
+  "id": "f7a469d3b20253a96bc3b7f998ebdbe6fa284de4",
+  "article_ids": [
+   "f7a469d3b20253a96bc3b7f998ebdbe6fa284de4",
+   "3113ae8ae5b3416caace405d931feba4363a115c",
+   "a0d97e1cf48353d58a3a6bed13abe59e8e6daa54"
+  ],
+  "lead_article_id": "f7a469d3b20253a96bc3b7f998ebdbe6fa284de4",
+  "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+  "headline": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+  "rewritten": false,
+  "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
+  "outlets": [
+   "BleepingComputer",
+   "PCWorld",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security"
+  ],
+  "score": 1.718549,
+  "first_seen": "2026-12-23T17:40:49Z",
+  "last_updated": "2026-12-24T20:19:12Z",
+  "peak_score": 1.718549,
+  "best_rank": 20,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
+  "id": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
+  "article_ids": [
+   "aa0877e7a484b9ac6aa5210d489c24755b100cf4",
+   "44a4f4ceb42479cd7437ca9872f9413a93f451d4",
+   "482719583b9bc74aaaf7826aa459c979a680f127",
+   "55c079534c1f0f730401f656b92092ba1c39957e",
+   "012f3a793c5d668f57782b6aaded857519bc617f",
+   "9b52d1561a1f1920c98a87acde366b033c7b8fea",
+   "030bc2c4c896d30146a7feaf83f55d5008fbc2b1"
+  ],
+  "lead_article_id": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Neowin",
+  "original_headline": "Popular to-do app Things now works with ChatGPT and Claude",
+  "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+  "rewritten": false,
+  "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "outlets": [
+   "TechCrunch",
+   "9to5Mac",
+   "Android Police",
+   "AppleInsider",
+   "MacRumors",
+   "Neowin"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "apple",
+   "chips"
+  ],
+  "score": 1.701937,
+  "first_seen": "2026-12-23T05:22:01Z",
+  "last_updated": "2026-12-24T15:00:00Z",
+  "peak_score": 1.701937,
+  "best_rank": 21,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
+ },
+ {
+  "id": "45729f4c442a27b8f558ecbbbe5140141857afa4",
+  "article_ids": [
+   "45729f4c442a27b8f558ecbbbe5140141857afa4",
+   "eeb7ce7819b65602a70e12a70406d77fb069a6b9"
+  ],
+  "lead_article_id": "45729f4c442a27b8f558ecbbbe5140141857afa4",
+  "url": "https://www.windowscentral.com/gaming/xbox/this-open-source-project-turns-an-xbox-series-x-s-console-into-a-local-ai-server-with-fascinating-results",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "The xllama project turns an Xbox Series X|S console into a local AI server",
+  "headline": "The xllama project turns an Xbox Series X|S console into a local AI server",
+  "rewritten": false,
+  "description": "Your Xbox console likely isn't the first thing you'd look to if you wanted to experiment with local AI, but xllama proves it's possible.",
+  "outlets": [
+   "Windows Central",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "microsoft",
+   "gaming"
+  ],
+  "score": 1.691006,
+  "first_seen": "2026-12-24T16:42:42Z",
+  "last_updated": "2026-12-24T22:32:27Z",
+  "peak_score": 1.691006,
+  "best_rank": 22,
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  },
  {
   "id": "7fd4e74d4f00d0ef0984c87496b96251f6c09189",
@@ -1884,244 +2139,33 @@
   "last_seen": "2026-12-24T17:40:40.291095Z"
  },
  {
-  "id": "14cd8195212258b3e6c02f49de8143ea2a285b8f",
+  "id": "1e09b717478d01a76f7fa852170c17a0e001cc93",
   "article_ids": [
-   "14cd8195212258b3e6c02f49de8143ea2a285b8f",
-   "066dc950ada1aeb8d973b584203b2fb5115f05a4"
+   "1e09b717478d01a76f7fa852170c17a0e001cc93",
+   "5399b0fc0a43ed483f844f1a27744e47e828b1a1"
   ],
-  "lead_article_id": "14cd8195212258b3e6c02f49de8143ea2a285b8f",
-  "url": "https://www.techspot.com/news/115100-developer-gets-macos-running-natively-android-tablet-complete.html",
-  "source_name": "TechSpot",
-  "first_reported_by": "TechSpot",
-  "original_headline": "Oppo Pad Mini: Dev gets macOS running natively on an Android tablet",
-  "headline": "Oppo Pad Mini: Dev gets macOS running natively on an Android tablet",
+  "lead_article_id": "1e09b717478d01a76f7fa852170c17a0e001cc93",
+  "url": "https://www.techradar.com/home/smart-home/ive-spent-a-month-trying-apples-homeview-and-its-had-a-surprising-effect-on-how-i-use-my-iphone",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "I’ve spent a month trying Apple’s HomeView, and it’s had a surprising effect on how I use my iPhone",
+  "headline": "I’ve spent a month trying Apple’s HomeView, and it’s had a surprising effect on how I use my iPhone",
   "rewritten": false,
-  "description": "The port comes from a developer called GuangYiDing, who posted the first version on GitHub on December 16. There's no emulator or virtual machine involved, since macOS boots natively on the tablet's Snapdragon 8 Gen 5…",
+  "description": "Despite its quirks, I love Apple’s HomeView smart display, but its biggest strengths are more to do with my iPhone",
   "outlets": [
-   "AppleInsider",
-   "TechSpot"
+   "9to5Mac",
+   "TechRadar"
   ],
   "outlet_count": 2,
   "topics": [
    "apple",
-   "mobile",
-   "google"
+   "mobile"
   ],
-  "score": 1.636676,
-  "first_seen": "2026-12-24T13:09:00Z",
-  "last_updated": "2026-12-24T15:11:53Z",
-  "peak_score": 1.636676,
-  "best_rank": 28,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
- },
- {
-  "id": "8cbb848fe04c6fc55c8f31c01b760ebf486f1825",
-  "article_ids": [
-   "8cbb848fe04c6fc55c8f31c01b760ebf486f1825",
-   "8ff39c2f90787de597cade857830ce423c9d81e7"
-  ],
-  "lead_article_id": "8cbb848fe04c6fc55c8f31c01b760ebf486f1825",
-  "url": "https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist",
-  "source_name": "AppleInsider",
-  "first_reported_by": "AppleInsider",
-  "original_headline": "How to get your 2026 Apple Music Replay playlist",
-  "headline": "How to get your 2026 Apple Music Replay playlist",
-  "rewritten": false,
-  "description": "It's not just Spotify that has a year-end wrap-up feature — Apple Music does too, and it's year round! Here's how to get your Apple Music Replay playlist, today.",
-  "outlets": [
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.634123,
-  "first_seen": "2026-12-24T03:54:59Z",
-  "last_updated": "2026-12-24T09:00:11Z",
-  "peak_score": 1.634123,
-  "best_rank": 15,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
- },
- {
-  "id": "64444d0416ec490faf43f4d5ec586104a8408c34",
-  "article_ids": [
-   "64444d0416ec490faf43f4d5ec586104a8408c34",
-   "31ae7d911db71720fbc202130f4f5434bf45b95b"
-  ],
-  "lead_article_id": "31ae7d911db71720fbc202130f4f5434bf45b95b",
-  "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Neowin",
-  "original_headline": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
-  "headline": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
-  "rewritten": false,
-  "description": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
-  "outlets": [
-   "Tom's Hardware",
-   "Neowin"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "microsoft",
-   "chips"
-  ],
-  "score": 1.630808,
-  "first_seen": "2026-12-24T09:12:01Z",
-  "last_updated": "2026-12-24T16:43:48Z",
-  "peak_score": 1.630808,
-  "best_rank": 29,
-  "last_seen": "2026-12-24T17:40:40.291095Z"
- },
- {
-  "id": "1f67bca651cf9f4e278d170f8a62d14dcbb2d390",
-  "article_ids": [
-   "1f67bca651cf9f4e278d170f8a62d14dcbb2d390",
-   "52c2994112619d2b5305e23971f6aed5761fda6c",
-   "f0e1866da24b6e3b9f3dce2c8a4a26c350b6a79e",
-   "95eab91e87a2f63ea40bba3594f5a05ed6fe2108"
-  ],
-  "lead_article_id": "95eab91e87a2f63ea40bba3594f5a05ed6fe2108",
-  "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-  "source_name": "CNBC",
-  "first_reported_by": "Decrypt",
-  "original_headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-  "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-  "rewritten": false,
-  "description": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-  "outlets": [
-   "CNBC",
-   "Decrypt",
-   "The Block"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "crypto",
-   "security",
-   "business"
-  ],
-  "score": 1.596292,
-  "first_seen": "2026-12-22T19:01:02Z",
-  "last_updated": "2026-12-23T21:02:02Z",
-  "peak_score": 1.596292,
-  "best_rank": 30,
-  "last_seen": "2026-12-24T02:28:30.313189Z"
- },
- {
-  "id": "4662bd70e15191c0c29a70e59fe51896d190b804",
-  "article_ids": [
-   "4662bd70e15191c0c29a70e59fe51896d190b804",
-   "8695fe737934976ebc9c1903f86702be2020b339"
-  ],
-  "lead_article_id": "8695fe737934976ebc9c1903f86702be2020b339",
-  "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-  "source_name": "CNBC",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-  "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-  "rewritten": false,
-  "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-  "outlets": [
-   "CNBC",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.498077,
-  "first_seen": "2026-12-23T23:59:12Z",
-  "last_updated": "2026-12-24T06:41:17Z",
-  "peak_score": 1.498077,
-  "best_rank": 20,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
- },
- {
-  "id": "280c9be8135b12c91d2df4245796ac06b5d18fd4",
-  "article_ids": [
-   "280c9be8135b12c91d2df4245796ac06b5d18fd4",
-   "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5"
-  ],
-  "lead_article_id": "0203818af4f5d262cb4343a1f6f3a2a3ceffb1b5",
-  "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "MongoDB warns of critical flaw enabling admin password resets",
-  "headline": "MongoDB warns of critical flaw enabling admin password resets",
-  "rewritten": false,
-  "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
-  "outlets": [
-   "BleepingComputer",
-   "The Hacker News"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "security"
-  ],
-  "score": 1.409432,
-  "first_seen": "2026-12-23T16:09:00Z",
-  "last_updated": "2026-12-24T09:49:51Z",
-  "peak_score": 1.409432,
-  "best_rank": 21,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
- },
- {
-  "id": "e12fef7a3ab5d2d4273bf34c38141e3f4ee95e40",
-  "article_ids": [
-   "e12fef7a3ab5d2d4273bf34c38141e3f4ee95e40",
-   "b306af2c99d9a1866e73a755325a23178271a914"
-  ],
-  "lead_article_id": "b306af2c99d9a1866e73a755325a23178271a914",
-  "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4",
-  "source_name": "Financial Times",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "Trump family crypto ventures hard hit in digital assets slump",
-  "headline": "Trump family crypto ventures hard hit in digital assets slump",
-  "rewritten": false,
-  "description": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
-  "outlets": [
-   "Financial Times",
-   "Ars Technica"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "policy",
-   "crypto"
-  ],
-  "score": 1.357965,
-  "first_seen": "2026-12-23T15:30:14Z",
-  "last_updated": "2026-12-24T05:00:18Z",
-  "peak_score": 1.357965,
-  "best_rank": 22,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
- },
- {
-  "id": "cd81c1703ecc6923e905ea2544a6965008af818e",
-  "article_ids": [
-   "cd81c1703ecc6923e905ea2544a6965008af818e",
-   "8d15edfc5ca01065f60b1d5945a2996cb33e88db"
-  ],
-  "lead_article_id": "cd81c1703ecc6923e905ea2544a6965008af818e",
-  "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "China’s robot takeover",
-  "headline": "China’s robot takeover",
-  "rewritten": false,
-  "description": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
-  "outlets": [
-   "Financial Times",
-   "South China Morning Post"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business"
-  ],
-  "score": 1.339633,
-  "first_seen": "2026-12-24T01:00:07Z",
-  "last_updated": "2026-12-24T03:00:16Z",
-  "peak_score": 1.339633,
+  "score": 1.643058,
+  "first_seen": "2026-12-24T16:27:09Z",
+  "last_updated": "2026-12-24T21:52:13Z",
+  "peak_score": 1.643058,
   "best_rank": 23,
-  "last_seen": "2026-12-24T10:08:45.904908Z"
+  "last_seen": "2026-12-24T22:46:40.674594Z"
  }
 ]
