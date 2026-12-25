@@ -1,5 +1,31 @@
 [
  {
+  "id": "99d53d2722ea456b520d5207037b7bac736078d1",
+  "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612",
+  "title": "Dolphin Progress Report: Release 2612",
+  "summary": "As we go through this holiday season, the Dolphin Team has just the present to lift your spirits. Regardless of whether you've been naughty or nice, these improvements are available to everyone. By now, we've made quite the fuss about shader generation/compilation stutter, but some of the remaining hitches in Dolphin are on the other side of emulation: the JIT. This time around, a lot of optimization has been done to CPU emulation to make sure users get a faster, smoother experience without drops in performance that take you out of the experience. To explain these details we go incredibly…",
+  "source_id": "dolphin-blog",
+  "source_name": "Dolphin Emulator",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-25T03:21:05Z",
+  "fetched": "2026-12-25T06:55:37.778006Z"
+ },
+ {
+  "id": "ffc30b504d036e16f66a414f220aa44e67c2ae41",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1TDlfTTI0QUNDZno5YW9TNWxISVZyQ3pWSDVvVDBOQzBjbXBNN0dWcFdqdTVhSUtwVVZRX0R4YlRDRVMySUZNMUtWTWNZcGxSejgtbHVUUzZSUUc5X0xkWnFwOWdxdDl3aF9MLVpR",
+  "title": "Some New Anbernic and Mangmi Handhelds Report Up to 60% of Storage Life Already Used",
+  "summary": "",
+  "source_id": "gn-linux-handhelds",
+  "source_name": "Google News (Linux handhelds)",
+  "source_weight": 0.8,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-24T23:13:24Z",
+  "fetched": "2026-12-25T06:55:37.778006Z"
+ },
+ {
   "id": "3a4daf403ee1655fea27881c588ea8ecb66600c6",
   "url": "https://www.xda-developers.com/my-ps-vita-is-now-pocket-sized-linux-pc-and-its-delightfully-weird",
   "title": "My PS Vita is now a pocket-sized Linux PC, and it's delightfully weird",
@@ -63,6 +89,19 @@
   "topics": [],
   "published": "2026-12-24T20:00:00Z",
   "fetched": "2026-12-24T23:45:30.113505Z"
+ },
+ {
+  "id": "23e86e9afd2d7949633eea7cb09bfba27a78eaa3",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45cTZVb08zbWlHdzEtU3h3c0R5UXlTT0tyOW1OcWQzTFNVRElyeTZBZUxRd3FWSkhjSk4xQU01QjR6SWhKUDZackZjTUJRb0JsdUdXSG9wTF9fM1d4",
+  "title": "GPD Win 5 Victory bogdy 1080p FSR",
+  "summary": "",
+  "source_id": "gn-pc-handhelds",
+  "source_name": "Google News (niche PC handhelds)",
+  "source_weight": 0.6,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-24T19:39:06Z",
+  "fetched": "2026-12-25T06:55:37.778006Z"
  },
  {
   "id": "60cfa5562e1693c28e0d1126d336c8e096a6881c",
@@ -884,6 +923,19 @@
   "fetched": "2026-12-22T17:12:40.787756Z"
  },
  {
+  "id": "f868db68f0ea32449298b004d098bea2eb222ff2",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lakE1cVZsWWRjeHBYa1pBbXJYZy1vWnB3Q3Rlb283eEhhUmpjSzFwS0RoTHB3ZW5UQVFV",
+  "title": "saturNES: Vibe-coded NES emulator for the Sega Saturn.",
+  "summary": "",
+  "source_id": "gn-emulation",
+  "source_name": "Google News (emulation)",
+  "source_weight": 0.8,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-22T11:18:03Z",
+  "fetched": "2026-12-25T06:55:37.778006Z"
+ },
+ {
   "id": "ea76ecdc0a24a25b1700f96fbad5bceffddac12b",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmR6emN6RG1LTTYwdXpiUzBTYkJOVkZWMGRHbTFmNlFwUnZ5bXc3TjZDLTRJc3Q3akFxa1c0aGhKUk1kaFFNd0JmVnE4X3VlbXhvMFduMnlIWWxqQ2hCcC02ZkpRQVRDTElqMzJvdTJOZmgzWVdIZjNrZUlhRTFYRXFpZ29wMy16MUZEdVdzcHctTnc",
   "title": "Anbernic RG 47G1: A Vertical Retro Handheld With a Snapdragon Heart",
@@ -1105,6 +1157,19 @@
   "fetched": "2026-12-22T17:12:40.787756Z"
  },
  {
+  "id": "589ff4462bbe15b35bc63598fab236e6f0e8688d",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xajNBamdBWjBuLUFOSWllMUN6YjA1ZHdsdFdoYlNXTXRyWnVDWnBQNU1PNmFJd0RfUGVuX1JxRHNFbTB3amRtT0ZQcDZQRkx1NnZoeS1aVk1nNXloT1RtSDkyOE92WkhpNl9jcDdQSmQ4dzdx",
+  "title": "Best retro handheld emulator consoles: Anbernic, Ayn, Miyoo & more",
+  "summary": "",
+  "source_id": "gn-linux-handhelds",
+  "source_name": "Google News (Linux handhelds)",
+  "source_weight": 0.8,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-21T20:39:08Z",
+  "fetched": "2026-12-25T06:55:37.778006Z"
+ },
+ {
   "id": "9bc07bad1f037b8f40383cd7dd059784a785c651",
   "url": "https://steamdeckhq.com/news/skyrim-lost-steam-deck-verified-badge-again",
   "title": "Skyrim Has Lost Its Steam Deck Verified Badge Again",
@@ -1285,84 +1350,6 @@
   "topics": [],
   "published": "2026-12-21T08:00:00Z",
   "fetched": "2026-12-23T18:12:11.040146Z"
- },
- {
-  "id": "e2fd2762c75672515821b75c2f0c801f19ec017b",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRTVjb1diSzY5NWpsQUJJbFZabE1nRm8tNGtvV3FSTldIbl81dTM2Mm8tRUFTalJyeVZFaW01ckVLanhlbHFQM3BBNVBNZHVlSEVVSWN1N0ExQUVpdzJEakZUcXlkR1JkMjYwNWlIY0hpQllUUFExM3kyUFhhdlhFTEhSeGRIQkVnbURQODcxX3pwS3lURWlLLVpR0gGiAUFVX3lxTE56c3p3cWRONUNYbXl6NTdJeE05OTNpaUpEdDZRbkF3dGlQYXA4SXNHYUtTbk5Na1R2NU4xYWkzQ3k3MTlSdWFCZGFvVXAwS1lMZVVXY2JqWWlyWkRsZWNic1ZoWXljMF9uZ3hucXEzOWJTSEQ3WEFsdFp0LXR3VXZkQkNEUXdPdjBPQ0xaeDF0Q0NIQlNCaXRyQnZ3RDB6cXVaZw",
-  "title": "Retroid teases its new foldable handheld console, Pocket Flip 3",
-  "summary": "",
-  "source_id": "gn-android-handhelds",
-  "source_name": "Google News (Android handhelds)",
-  "source_weight": 0.8,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-21T06:00:00Z",
-  "fetched": "2026-12-22T22:25:30.010672Z"
- },
- {
-  "id": "8f3a1f6b0d00c1f776c03cdfc5569746bf634187",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84SWFyQ29XMHpNQkxxQVdldFo2RUNEQWV4SFVoX24wZjhRTklBbVBrV1pxQ2tybDZfdF9xU1haZFd3Q29MVzF2RXBwUzBTSTFLNWo2LTc4X29YNUtWSndiOFIxM0h6QmNyRGlQc0JxWUItTVZCOUN1VQ",
-  "title": "Anbernic RG 47G1 Launches With Snapdragon Power and a 120Hz 4:3 Screen",
-  "summary": "",
-  "source_id": "gn-linux-handhelds",
-  "source_name": "Google News (Linux handhelds)",
-  "source_weight": 0.8,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-21T05:06:02Z",
-  "fetched": "2026-12-21T11:09:57.247232Z"
- },
- {
-  "id": "44e5be0a2a32360a780360d52a3ff9ba2410a07f",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeG9VUkJaM1V1ajkydmZWN1FZZlNKT201U3Zoal9MeGVGNmxGNGhyWEpNaWtYcmk3d1ItN0tUaHlTY1lIdkRSRGF3bzFIcGVTR2Z6RF9aOFVzVDF1Z3hMdk1KU3BZS2t4UjRBMkhqVTYza3c5YzdKelQtX0tiUVdmbzNCenhNV3JRZnU3czZPak1CUzlkT0NRWg",
-  "title": "Modder runs a PS2 emulator inside GTA VI on a jailbroken PS5 Pro",
-  "summary": "",
-  "source_id": "gn-emulation",
-  "source_name": "Google News (emulation)",
-  "source_weight": 0.8,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-21T03:01:44Z",
-  "fetched": "2026-12-21T11:09:57.247232Z"
- },
- {
-  "id": "354f3663daa8ab1fc7bb844578846223499e210f",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aM3MwYlM0cTNVdzlTNE02S2NzY3VreGVFa3F6eERocC1QRWRXRTlzcHhQZWwyU2Z3YUtUckFhaWtfTmFkMVRYMWN4bXZ2ampyeHZYY2x6dm1uTG8xSl9rTG5INERUaUFyV2NXLTA0UnhBNzdsYXJuelh2bw",
-  "title": "Anbernic launches the RG 47G1",
-  "summary": "",
-  "source_id": "gn-linux-handhelds",
-  "source_name": "Google News (Linux handhelds)",
-  "source_weight": 0.8,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-21T01:29:26Z",
-  "fetched": "2026-12-21T11:09:57.247232Z"
- },
- {
-  "id": "84d2d8b964ffa7ae9b0bc13d86f2bf0123bb3146",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTZCMGdoRWZMajhRSngzY3YtNng0WEt0Vzh1S01OQ2k1elJjTDJPX0twSDY0V3RKMEtqZXkxdTl0eEhISEE5d25pdEcxV1J5UXFnUXp0VHY2Sm85ZVFjTzNsZm9ydmZpRWY2eWQxTnVGcVFRSkNqS1AySWFESU1rek1vT3hRQ2F5LTFnVzZhU2pnMnhPcXFiRnpoc1pONUczQl8w",
-  "title": "Anbernic launches RG 47G1 vertical gaming handheld with Snapdragon G1 Gen 2 & 120Hz display",
-  "summary": "",
-  "source_id": "gn-linux-handhelds",
-  "source_name": "Google News (Linux handhelds)",
-  "source_weight": 0.8,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-21T00:34:16Z",
-  "fetched": "2026-12-21T11:09:57.247232Z"
- },
- {
-  "id": "b7d42cc0c212ee5964476664fed25b1062df7430",
-  "url": "https://boilingsteam.com/steam-deck-sales-have-collapsed-4-fold-in-2026-what-happened",
-  "title": "Final Count: Steam Deck Sales Have Collapsed 4-Fold in 2026: A Complete Disaster",
-  "summary": "Remember back in July 2026? We made the headlines by explaining that the Steam Deck sales had dropped by 80%, using the Steam weekly sales ranking to estimate how drastic its sales drop was. Well since we are now in December it’s time for an update, and let me tell you it does not look good. This year has been a train wreck for the Steam Deck in terms of sales. But pictures are worth a thousands of words, so let’s start with an updated chart showing how the trend has progressed throught 2026. Our chart is now even better since we have captured not just the top 20 range, but the whole top 100…",
-  "source_id": "boiling-steam",
-  "source_name": "Boiling Steam",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-21T00:00:00Z",
-  "fetched": "2026-12-21T20:26:28.789534Z"
  },
  {
   "id": "5f589e12d136690b25d82d043b4bf12ca98066f9",
