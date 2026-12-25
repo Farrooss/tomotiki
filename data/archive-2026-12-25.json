@@ -2,8 +2,6 @@
  {
   "id": "cdf1ecf7eafb14c02085ff3bdbe6caeaaa1ca1df",
   "article_ids": [
-   "6ec7e19a83115e147beec16607100b2e6ebb6374",
-   "6385000ee66532619edabcc3a82b50148241b2df",
    "cdf1ecf7eafb14c02085ff3bdbe6caeaaa1ca1df",
    "ee648ce0942bf243fd2296d0a804ed2e52eb19e6",
    "86afa24d31a827241ef71702708f173ed57f7f2b",
@@ -16,12 +14,13 @@
    "5c32cc1d2f9b706b9eafe840c6169d414972edfa",
    "5178bce831ac9e0cbeb756594c3e96766ae97750",
    "cf41ae4b719403dc398e62266c4143f600fe2eb2",
-   "7ef8764471833039223b03fa8ca398b3135a140d"
+   "7ef8764471833039223b03fa8ca398b3135a140d",
+   "206f623fc355416750d44f9672f986d34d93d691"
   ],
   "lead_article_id": "ab77e730db1ec0b98fa6ee462390819fcb7f2c8f",
   "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
   "source_name": "Bloomberg",
-  "first_reported_by": "The Verge",
+  "first_reported_by": "MacRumors",
   "original_headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
   "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
   "rewritten": false,
@@ -40,17 +39,17 @@
    "MacRumors",
    "Neowin"
   ],
-  "outlet_count": 13,
+  "outlet_count": 14,
   "topics": [
-   "social",
-   "policy"
+   "policy",
+   "social"
   ],
-  "score": 2.807168,
+  "score": 4.069708,
   "first_seen": "2026-12-23T12:30:00Z",
-  "last_updated": "2026-12-24T23:51:27Z",
+  "last_updated": "2026-12-25T14:43:05Z",
   "peak_score": 7.151468,
   "best_rank": 1,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "d039856467a89e52eff5a818aad2872a6547ad8c",
@@ -97,12 +96,10 @@
   "article_ids": [
    "cf9dff5054970cdc54a68612aa39613ef168f011",
    "405c87e592dde52a5336444c9013abef88c1c65f",
-   "072806197a33da93bf96f04704c4a1955909e52a",
-   "d666dbd89ab4ba8715d7ed0b30e617f397da4dde",
    "a6231a97974caba9a7d194e113e62f953266d4eb",
    "05fb648b14acda577cab9d5fec5c2ab188ca98b5",
-   "dd51623474a008349bec06a2547da69f174576dc",
-   "e56fb8dd5e71882ff0d542e0c4ad9d0727597ecb"
+   "e56fb8dd5e71882ff0d542e0c4ad9d0727597ecb",
+   "54b5490e5ea22f6052dc24959b9244578b8f9c02"
   ],
   "lead_article_id": "05fb648b14acda577cab9d5fec5c2ab188ca98b5",
   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
@@ -114,25 +111,23 @@
   "description": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
   "outlets": [
    "Financial Times",
-   "Associated Press",
    "The Guardian",
-   "Axios",
-   "Semafor",
    "The Information",
+   "Tom's Hardware",
    "SiliconANGLE"
   ],
-  "outlet_count": 7,
+  "outlet_count": 5,
   "topics": [
    "chips",
    "policy",
    "ai"
   ],
-  "score": 2.265649,
+  "score": 2.260447,
   "first_seen": "2026-12-19T08:44:06Z",
-  "last_updated": "2026-12-24T23:42:30Z",
+  "last_updated": "2026-12-25T12:37:27Z",
   "peak_score": 3.397748,
   "best_rank": 2,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
@@ -178,6 +173,43 @@
   "peak_score": 3.166658,
   "best_rank": 4,
   "last_seen": "2026-12-25T03:00:43.192646Z"
+ },
+ {
+  "id": "ed64ef5091a010d59ede4af51572604118b14f65",
+  "article_ids": [
+   "0346a92072d54ad7515ec5513ec4a8bc2dd1e4c3",
+   "ed64ef5091a010d59ede4af51572604118b14f65",
+   "72acd506bf36d9f210a4ae1637ed904f4102fdc9",
+   "e6998bf9b3b96fe8f8be090030c0705cb72b3750",
+   "b88a4b2eef908fd5417c8a520ecd51746c36c5e8",
+   "68425a5e2dcab8e930f24c28f666a11af2291a1d"
+  ],
+  "lead_article_id": "0346a92072d54ad7515ec5513ec4a8bc2dd1e4c3",
+  "url": "https://lwn.net/Articles/1116405",
+  "source_name": "LWN.net",
+  "first_reported_by": "LWN.net",
+  "original_headline": "Security updates for Thursday",
+  "headline": "Security updates for Thursday",
+  "rewritten": false,
+  "description": "Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.",
+  "outlets": [
+   "BleepingComputer",
+   "LWN.net",
+   "The Hacker News",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "open-source",
+   "google",
+   "security"
+  ],
+  "score": 2.569309,
+  "first_seen": "2026-12-24T14:03:54Z",
+  "last_updated": "2026-12-25T17:18:31Z",
+  "peak_score": 2.569309,
+  "best_rank": 2,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "4fce16d0038c604b5f33cf8bf010e1c20d64668a",
@@ -325,46 +357,133 @@
   "last_seen": "2026-12-25T10:18:14.171605Z"
  },
  {
-  "id": "e87fcd12b0a6ecad088cad1b3fdbe61485d8b018",
+  "id": "072806197a33da93bf96f04704c4a1955909e52a",
   "article_ids": [
-   "e87fcd12b0a6ecad088cad1b3fdbe61485d8b018",
-   "c4b1671f7df4fda9b52b065dff8e98c996e0b964",
-   "c5d3ce6850688a2d498c2d6ad48a1fc1a7856f25",
-   "2db50c5510ce973bdab19b98abbfbc0a1154f243",
-   "b10ffee452d790759786d93615dec9e92ea35afd",
-   "882a0ae435bb6c4bb0cf00633c4b7aa469825b38",
-   "c6d27ec1f4da6204389a416515bbdffc277f0b32",
    "072806197a33da93bf96f04704c4a1955909e52a",
-   "d666dbd89ab4ba8715d7ed0b30e617f397da4dde"
+   "d666dbd89ab4ba8715d7ed0b30e617f397da4dde",
+   "dd51623474a008349bec06a2547da69f174576dc",
+   "6b2f25790700802d1f3150514ec03031e21bcec4"
   ],
   "lead_article_id": "d666dbd89ab4ba8715d7ed0b30e617f397da4dde",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw",
   "source_name": "Associated Press",
-  "first_reported_by": "Semafor",
+  "first_reported_by": "Axios",
   "original_headline": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
   "headline": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
   "rewritten": false,
   "description": "",
   "outlets": [
    "Associated Press",
-   "Ars Technica",
+   "BBC News",
    "Axios",
-   "Semafor",
-   "DigiTimes",
-   "TechSpot",
-   "Slashdot"
+   "Semafor"
   ],
-  "outlet_count": 7,
+  "outlet_count": 4,
   "topics": [
    "chips",
    "policy"
   ],
-  "score": 2.065837,
+  "score": 2.052294,
   "first_seen": "2026-12-19T08:44:06Z",
-  "last_updated": "2026-12-24T21:12:00Z",
+  "last_updated": "2026-12-25T14:01:20Z",
   "peak_score": 2.065837,
-  "best_rank": 8,
-  "last_seen": "2026-12-25T03:00:43.192646Z"
+  "best_rank": 4,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "a5389621ee4d406b441e2bd4d2030509aae1fc0c",
+  "article_ids": [
+   "a5389621ee4d406b441e2bd4d2030509aae1fc0c",
+   "3a3726aa0aaef0d8da78cc39bd4a059f57a9ae18",
+   "8eeed2b30fd5c5ba67fbaef0079fa92ca5684d28",
+   "f47b6b852369f39bb2b490586bfa8596926b9f70"
+  ],
+  "lead_article_id": "a5389621ee4d406b441e2bd4d2030509aae1fc0c",
+  "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+  "headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+  "rewritten": false,
+  "description": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to…",
+  "outlets": [
+   "The Guardian",
+   "CNET",
+   "Neowin"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "science"
+  ],
+  "score": 2.050632,
+  "first_seen": "2026-12-24T17:00:28Z",
+  "last_updated": "2026-12-25T15:34:01Z",
+  "peak_score": 2.050632,
+  "best_rank": 5,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
+  "article_ids": [
+   "fe22329a900c5aad780ce33bb525d2036c2e6f91",
+   "53b067e05275be639f9cfbf522681fd23212c704"
+  ],
+  "lead_article_id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+  "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+  "rewritten": false,
+  "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also…",
+  "outlets": [
+   "The Guardian",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.948038,
+  "first_seen": "2026-12-25T15:10:36Z",
+  "last_updated": "2026-12-25T15:35:48Z",
+  "peak_score": 1.948038,
+  "best_rank": 6,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
+  "article_ids": [
+   "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
+   "14ac6ad654afc9f3ff7580f43a3ba63a3d9228f1",
+   "714c3ad60e81846da45710c75a5e5ce2b744117b"
+  ],
+  "lead_article_id": "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
+  "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+  "source_name": "The Information",
+  "first_reported_by": "The Information",
+  "original_headline": "ByteDance’s Former AI Head to Leave Company",
+  "headline": "ByteDance’s Former AI Head to Leave Company",
+  "rewritten": false,
+  "description": "The executive who ran ByteDance’s AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company, according to three people with knowledge of the matter.",
+  "outlets": [
+   "South China Morning Post",
+   "The Information",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "business",
+   "science"
+  ],
+  "score": 1.896641,
+  "first_seen": "2026-12-24T13:03:43Z",
+  "last_updated": "2026-12-25T16:27:35Z",
+  "peak_score": 1.896641,
+  "best_rank": 6,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "330502247fce1704582003a2fa4dcb5fd4b97ca7",
@@ -415,11 +534,42 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
+  "id": "fe9cc8a5677fa08ee8a57f2cd1f9fe11488b9f6f",
+  "article_ids": [
+   "fe9cc8a5677fa08ee8a57f2cd1f9fe11488b9f6f",
+   "63f1d092a70db3ff1022e361b0b1131883f50986"
+  ],
+  "lead_article_id": "63f1d092a70db3ff1022e361b0b1131883f50986",
+  "url": "https://lwn.net/Articles/1116502",
+  "source_name": "LWN.net",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Ruby 4.1 released",
+  "headline": "Ruby 4.1 released",
+  "rewritten": false,
+  "description": "As is customary, the Ruby project has made its annual Christmas release. Version 4.1.0 of Ruby is now available.",
+  "outlets": [
+   "LWN.net",
+   "Phoronix"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "score": 1.869091,
+  "first_seen": "2026-12-25T14:00:00Z",
+  "last_updated": "2026-12-25T17:25:31Z",
+  "peak_score": 1.869091,
+  "best_rank": 8,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
   "id": "586c8440e917f1dff41b2d538a5072950a321998",
   "article_ids": [
    "586c8440e917f1dff41b2d538a5072950a321998",
    "3d47c2339fb414b9ea0473498fdddaa49462ba8c",
-   "869a65917064789f5db663c346495f45b5bb74e9"
+   "869a65917064789f5db663c346495f45b5bb74e9",
+   "e93b01c67cabba545ba02de5f402733acc2fa2c6"
   ],
   "lead_article_id": "586c8440e917f1dff41b2d538a5072950a321998",
   "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
@@ -432,51 +582,83 @@
   "outlets": [
    "South China Morning Post",
    "IEEE Spectrum",
+   "TechSpot",
    "The Next Web"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
-   "science"
+   "science",
+   "chips"
   ],
-  "score": 1.840272,
+  "score": 1.761601,
   "first_seen": "2026-12-24T13:00:08Z",
-  "last_updated": "2026-12-24T23:36:04Z",
+  "last_updated": "2026-12-25T17:11:00Z",
   "peak_score": 1.840272,
   "best_rank": 10,
-  "last_seen": "2026-12-25T03:00:43.192646Z"
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
-  "id": "c010b442f1c1fef4fb359384df865d57055a9e7c",
+  "id": "d1d3a5d0ecee47e850bd2fa3ab1203a331981682",
   "article_ids": [
-   "c010b442f1c1fef4fb359384df865d57055a9e7c",
-   "85baa5d3459ad0df4f32075e6b4aacee5e512158",
-   "6cb9ba53ced8f54a1f2814626f253e69dafc0a7d"
+   "d1d3a5d0ecee47e850bd2fa3ab1203a331981682",
+   "6cb9ba53ced8f54a1f2814626f253e69dafc0a7d",
+   "eaf8907000c9eff67bb3bc4271558f9278366f21",
+   "834331d08608417d09884171a710a28981e88515"
   ],
-  "lead_article_id": "c010b442f1c1fef4fb359384df865d57055a9e7c",
-  "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
-  "headline": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
+  "lead_article_id": "d1d3a5d0ecee47e850bd2fa3ab1203a331981682",
+  "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+  "headline": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
   "rewritten": false,
-  "description": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18 while featuring a higher-capacity battery and a redesigned MagSafe system, according to the Chinese leaker known as \" Fixed Focus Digital .\" In…",
+  "description": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone .",
   "outlets": [
    "9to5Mac",
    "AppleInsider",
-   "MacRumors"
+   "GSMArena"
   ],
   "outlet_count": 3,
   "topics": [
    "apple",
-   "mobile",
-   "ev"
+   "mobile"
   ],
-  "score": 1.734906,
+  "score": 1.764268,
   "first_seen": "2026-12-24T11:02:31Z",
-  "last_updated": "2026-12-25T01:33:46Z",
-  "peak_score": 1.734906,
+  "last_updated": "2026-12-25T15:00:02Z",
+  "peak_score": 1.764268,
+  "best_rank": 9,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "04f4c30c24fad782075ec0036a9b3436766015ff",
+  "article_ids": [
+   "04f4c30c24fad782075ec0036a9b3436766015ff",
+   "a79cfb8a45804b8889ab07c42e7cb3952906f325"
+  ],
+  "lead_article_id": "04f4c30c24fad782075ec0036a9b3436766015ff",
+  "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory",
+  "source_name": "Video Games Chronicle",
+  "first_reported_by": "Video Games Chronicle",
+  "original_headline": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+  "headline": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+  "rewritten": false,
+  "description": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans",
+  "outlets": [
+   "Polygon",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "social"
+  ],
+  "score": 1.717546,
+  "first_seen": "2026-12-25T14:00:07Z",
+  "last_updated": "2026-12-25T16:00:17Z",
+  "peak_score": 1.717546,
   "best_rank": 11,
-  "last_seen": "2026-12-25T03:00:43.192646Z"
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "4b67880c534f914706cc071048e5152e655540c1",
@@ -509,6 +691,35 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
+  "id": "64e3a0663630155265185dcd48ed8c71ec02dfcd",
+  "article_ids": [
+   "64e3a0663630155265185dcd48ed8c71ec02dfcd",
+   "17b19d501912c5df06ec0bb02bab6e4d3aa1df99"
+  ],
+  "lead_article_id": "64e3a0663630155265185dcd48ed8c71ec02dfcd",
+  "url": "https://www.techradar.com/tech/nobody-asked-for-this-the-12-worst-tech-innovations-that-were-thrust-upon-us-in-2026-from-pervert-glasses-to-ai-toys-and-tvs-that-spy-on-us",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "The 12 worst tech ‘innovations’ of 2026, from pervert glasses to AI toys and spy TVs",
+  "headline": "The 12 worst tech ‘innovations’ of 2026, from pervert glasses to AI toys and spy TVs",
+  "rewritten": false,
+  "description": "2026 was a bumper year for dodgy tech products — here are 12 of the worst examples, as voted for by you.",
+  "outlets": [
+   "Digital Trends",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.673694,
+  "first_seen": "2026-12-25T13:00:00Z",
+  "last_updated": "2026-12-25T16:02:10Z",
+  "peak_score": 1.673694,
+  "best_rank": 12,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
   "id": "885084acc776573e7f7ef17377724e364d6e20b4",
   "article_ids": [
    "885084acc776573e7f7ef17377724e364d6e20b4",
@@ -538,6 +749,37 @@
   "peak_score": 1.600441,
   "best_rank": 13,
   "last_seen": "2026-12-25T03:00:43.192646Z"
+ },
+ {
+  "id": "2aaa2bdded972b98de7e1d59068e564a66c89588",
+  "article_ids": [
+   "2aaa2bdded972b98de7e1d59068e564a66c89588",
+   "c37323c11888558874d43d687db99947c0c86942",
+   "8672786d5557016347601e3d1a50023bc59e51a0"
+  ],
+  "lead_article_id": "c37323c11888558874d43d687db99947c0c86942",
+  "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+  "source_name": "Financial Times",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Small businesses fuel rise in AI slop on the high street",
+  "headline": "Small businesses fuel rise in AI slop on the high street",
+  "rewritten": false,
+  "description": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+  "outlets": [
+   "Financial Times",
+   "Business Insider",
+   "Slashdot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.548723,
+  "first_seen": "2026-12-24T22:00:00Z",
+  "last_updated": "2026-12-25T10:52:00Z",
+  "peak_score": 1.548723,
+  "best_rank": 7,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "f6323eec350de2d538286033742ab08f48b80d11",
@@ -632,35 +874,6 @@
   "last_seen": "2026-12-25T10:18:14.171605Z"
  },
  {
-  "id": "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
-  "article_ids": [
-   "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
-   "14ac6ad654afc9f3ff7580f43a3ba63a3d9228f1"
-  ],
-  "lead_article_id": "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
-  "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "ByteDance’s Former AI Head to Leave Company",
-  "headline": "ByteDance’s Former AI Head to Leave Company",
-  "rewritten": false,
-  "description": "The executive who ran ByteDance’s AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company, according to three people with knowledge of the matter.",
-  "outlets": [
-   "South China Morning Post",
-   "The Information"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.47531,
-  "first_seen": "2026-12-24T13:03:43Z",
-  "last_updated": "2026-12-25T10:07:21Z",
-  "peak_score": 1.47531,
-  "best_rank": 6,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
   "id": "8449cb591dc15e8bc22f9f0437e6bac55ed92a06",
   "article_ids": [
    "245c08aba31f6a78cf1e62fedd48a3449531b104",
@@ -727,33 +940,34 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
-  "id": "2aaa2bdded972b98de7e1d59068e564a66c89588",
+  "id": "a571ea30afe270340a0cbd72d7c7779fc957aa72",
   "article_ids": [
-   "2aaa2bdded972b98de7e1d59068e564a66c89588",
-   "c37323c11888558874d43d687db99947c0c86942"
+   "a571ea30afe270340a0cbd72d7c7779fc957aa72",
+   "188383b5f696ecaf8819e8cbb5fdb6aa584212df"
   ],
-  "lead_article_id": "c37323c11888558874d43d687db99947c0c86942",
-  "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
-  "source_name": "Financial Times",
-  "first_reported_by": "Slashdot",
-  "original_headline": "Small businesses fuel rise in AI slop on the high street",
-  "headline": "Small businesses fuel rise in AI slop on the high street",
+  "lead_article_id": "a571ea30afe270340a0cbd72d7c7779fc957aa72",
+  "url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
+  "headline": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
   "rewritten": false,
-  "description": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+  "description": "Apps can wait. These settings can't.",
   "outlets": [
-   "Financial Times",
-   "Slashdot"
+   "9to5Google",
+   "Android Authority"
   ],
   "outlet_count": 2,
   "topics": [
-   "ai"
+   "google",
+   "mobile"
   ],
-  "score": 1.411821,
-  "first_seen": "2026-12-24T22:00:00Z",
-  "last_updated": "2026-12-25T05:00:18Z",
-  "peak_score": 1.411821,
-  "best_rank": 7,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
+  "score": 1.428612,
+  "first_seen": "2026-12-25T10:00:45Z",
+  "last_updated": "2026-12-25T13:29:57Z",
+  "peak_score": 1.428612,
+  "best_rank": 14,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "f20411f31f5c04fb36b208d5168b1eebdcbe8767",
@@ -784,6 +998,38 @@
   "peak_score": 1.382262,
   "best_rank": 17,
   "last_seen": "2026-12-25T03:00:43.192646Z"
+ },
+ {
+  "id": "b1ca902f3a6cbd26c35ab589b2e3fb262c8bbe38",
+  "article_ids": [
+   "b1ca902f3a6cbd26c35ab589b2e3fb262c8bbe38",
+   "c56c5ab286a00876bcf95f4453ace37fb16767a1",
+   "0a3fa6b136f16a4d51908103b751e8599e29c351"
+  ],
+  "lead_article_id": "b1ca902f3a6cbd26c35ab589b2e3fb262c8bbe38",
+  "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+  "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+  "rewritten": false,
+  "description": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
+  "outlets": [
+   "BleepingComputer",
+   "The Hacker News",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "cloud",
+   "security"
+  ],
+  "score": 1.348276,
+  "first_seen": "2026-12-24T13:02:50Z",
+  "last_updated": "2026-12-25T16:07:42Z",
+  "peak_score": 1.348276,
+  "best_rank": 15,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "45729f4c442a27b8f558ecbbbe5140141857afa4",
@@ -909,6 +1155,72 @@
   "peak_score": 1.294229,
   "best_rank": 18,
   "last_seen": "2026-12-25T10:18:14.171605Z"
+ },
+ {
+  "id": "64444d0416ec490faf43f4d5ec586104a8408c34",
+  "article_ids": [
+   "64444d0416ec490faf43f4d5ec586104a8408c34",
+   "31ae7d911db71720fbc202130f4f5434bf45b95b",
+   "bf4023f97a5f144230626e5e6be8285bce1d3e62"
+  ],
+  "lead_article_id": "31ae7d911db71720fbc202130f4f5434bf45b95b",
+  "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Neowin",
+  "original_headline": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+  "headline": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+  "rewritten": false,
+  "description": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
+  "outlets": [
+   "Tom's Hardware",
+   "Neowin",
+   "TechSpot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "microsoft",
+   "chips",
+   "cloud"
+  ],
+  "score": 1.291857,
+  "first_seen": "2026-12-24T09:12:01Z",
+  "last_updated": "2026-12-25T15:32:00Z",
+  "peak_score": 1.291857,
+  "best_rank": 16,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "79c39c973169e3b094fc9a0dc81bcfbc9e49a9f3",
+  "article_ids": [
+   "79c39c973169e3b094fc9a0dc81bcfbc9e49a9f3",
+   "6bab177159c0d3c2262141e0aafada2db390331a",
+   "24a194771aa11698e1e59df664602baa494b17a2"
+  ],
+  "lead_article_id": "79c39c973169e3b094fc9a0dc81bcfbc9e49a9f3",
+  "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+  "headline": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+  "rewritten": false,
+  "description": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+  "outlets": [
+   "Engadget",
+   "TechCrunch",
+   "Digital Trends"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "business",
+   "gaming",
+   "policy"
+  ],
+  "score": 1.290906,
+  "first_seen": "2026-12-23T00:00:00Z",
+  "last_updated": "2026-12-25T14:36:31Z",
+  "peak_score": 1.290906,
+  "best_rank": 17,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "1e09b717478d01a76f7fa852170c17a0e001cc93",
@@ -1054,6 +1366,33 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
+  "id": "f1cbf5340612bd39fcd8fc1cc2adba31ca1bcddb",
+  "article_ids": [
+   "f1cbf5340612bd39fcd8fc1cc2adba31ca1bcddb"
+  ],
+  "lead_article_id": "f1cbf5340612bd39fcd8fc1cc2adba31ca1bcddb",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWxVdk1Qc1U3c0owdVFVU0xRNl9oZnZQTXczenhldVEtNXFDYy1ER3dUd1dmZEZBT0x3aFljdFpEYnNrX0oxdUtvRVlWZy1JSnR4ZDM3T1FOd212RVVPS1lvN2tmbWxTV2VTNUVWTDBPc05fbERBVXNpUk9Wa1hzVVpyNjlkbWFqd1NEbjlBY1I5T1BJY3FNQU13",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Every Business in America Wants to Know: Are You a Superuser?",
+  "headline": "Every Business in America Wants to Know: Are You a Superuser?",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.253037,
+  "first_seen": "2026-12-25T17:01:52Z",
+  "last_updated": "2026-12-25T17:01:52Z",
+  "peak_score": 1.253037,
+  "best_rank": 18,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
   "id": "280c9be8135b12c91d2df4245796ac06b5d18fd4",
   "article_ids": [
    "280c9be8135b12c91d2df4245796ac06b5d18fd4",
@@ -1196,6 +1535,63 @@
   "last_seen": "2026-12-25T10:18:14.171605Z"
  },
  {
+  "id": "fafa2fb747a05eef8d549f78cf20e0ded9b5d9f4",
+  "article_ids": [
+   "fafa2fb747a05eef8d549f78cf20e0ded9b5d9f4",
+   "0e0fce3135ef097e25db1da61cb6e5aed0a0d2f2"
+  ],
+  "lead_article_id": "fafa2fb747a05eef8d549f78cf20e0ded9b5d9f4",
+  "url": "https://www.xda-developers.com/ugreen-dxp6800-ultra-the-best-6-bay-nas-ive-used-yet",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "I've used every UGREEN NAS, and the DXP6800 Ultra is the one enthusiasts should buy",
+  "headline": "I've used every UGREEN NAS, and the DXP6800 Ultra is the one enthusiasts should buy",
+  "rewritten": false,
+  "description": "With powerful hardware and class-leading connectivity, the DXP6800 Ultra is a terrific NAS upgrade.",
+  "outlets": [
+   "PC Gamer",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "gaming"
+  ],
+  "score": 1.186141,
+  "first_seen": "2026-12-24T19:30:21Z",
+  "last_updated": "2026-12-25T16:00:00Z",
+  "peak_score": 1.186141,
+  "best_rank": 19,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
+  "article_ids": [
+   "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
+   "fa98a91a274b1d3094a6468fb891e6a31ba9a257"
+  ],
+  "lead_article_id": "fa98a91a274b1d3094a6468fb891e6a31ba9a257",
+  "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles",
+  "source_name": "Engadget",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "X's free users can now post long-form articles",
+  "headline": "X's free users can now post long-form articles",
+  "rewritten": false,
+  "description": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
+  "outlets": [
+   "Engadget",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.177798,
+  "first_seen": "2026-12-25T04:59:11Z",
+  "last_updated": "2026-12-25T11:02:53Z",
+  "peak_score": 1.177798,
+  "best_rank": 20,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
   "id": "cc5d29ea77b8724c9a45c2be01fc2efd7560477f",
   "article_ids": [
    "8c199f247f37ffecf2f5d4d99951cb7428b415ea",
@@ -1230,6 +1626,37 @@
   "peak_score": 1.158117,
   "best_rank": 14,
   "last_seen": "2026-12-25T10:18:14.171605Z"
+ },
+ {
+  "id": "ba70c8fdc8462c345236fc6564281d2215bedf7c",
+  "article_ids": [
+   "ba70c8fdc8462c345236fc6564281d2215bedf7c",
+   "38a3dc8f4745b0b7287dc8a5bb1f0cd8cd9e36d0",
+   "f6df893f3a84affd6cbb1775f320e52919ebe947"
+  ],
+  "lead_article_id": "ba70c8fdc8462c345236fc6564281d2215bedf7c",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMLU9iek5UYjhfRkZ5Z0RoTTY0VDcxWHF5eWxGRFc0WXQtd25aTU4zNExfc01DQ1N4ZGgwaW9adXQwOENldGluN19lVXV4UGthS1MxbE44TU1HMWNvSjh3S3hJTEZiTkhiUmFPQlFlOTNrX0xC",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "AI’s Year of Uncertain Funding",
+  "headline": "AI’s Year of Uncertain Funding",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.149544,
+  "first_seen": "2026-12-24T12:31:12Z",
+  "last_updated": "2026-12-25T16:00:00Z",
+  "peak_score": 1.149544,
+  "best_rank": 21,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "8929484731748a53a7d653f985cbce8a7973d4c5",
@@ -1295,6 +1722,33 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
+  "id": "8552b0879574b9ad81f3edccfcacb7f38e70bc6a",
+  "article_ids": [
+   "8552b0879574b9ad81f3edccfcacb7f38e70bc6a"
+  ],
+  "lead_article_id": "8552b0879574b9ad81f3edccfcacb7f38e70bc6a",
+  "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for",
+  "source_name": "404 Media",
+  "first_reported_by": "404 Media",
+  "original_headline": "Christmas Open Thread: What Is Your Family Using AI For?",
+  "headline": "Christmas Open Thread: What Is Your Family Using AI For?",
+  "rewritten": false,
+  "description": "Let us know about your holiday conversations about AI!",
+  "outlets": [
+   "404 Media"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.132728,
+  "first_seen": "2026-12-25T17:24:22Z",
+  "last_updated": "2026-12-25T17:24:22Z",
+  "peak_score": 1.132728,
+  "best_rank": 22,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
   "id": "28b2434bd2f927d7e83d304120ecf7ca48060e72",
   "article_ids": [
    "28b2434bd2f927d7e83d304120ecf7ca48060e72"
@@ -1320,6 +1774,95 @@
   "peak_score": 1.1301,
   "best_rank": 16,
   "last_seen": "2026-12-25T10:18:14.171605Z"
+ },
+ {
+  "id": "d027dd4e72f5eb7831893635ab6598c1e8e62b02",
+  "article_ids": [
+   "d027dd4e72f5eb7831893635ab6598c1e8e62b02",
+   "457baf9071af0d539b1af118a9d009c4f42c9253"
+  ],
+  "lead_article_id": "d027dd4e72f5eb7831893635ab6598c1e8e62b02",
+  "url": "https://www.digitaltrends.com/computing/nvidias-app-has-a-bizarre-screenshot-bug-and-your-ssd-might-be-paying-for-it",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Nvidia’s app has a bizarre screenshot bug, and your SSD might be paying for it",
+  "headline": "Nvidia’s app has a bizarre screenshot bug, and your SSD might be paying for it",
+  "rewritten": false,
+  "description": "Reported Nvidia overlay screenshot bug causes heavy disk writes; see SSD wear estimate, log check and workarounds.",
+  "outlets": [
+   "Digital Trends",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.122939,
+  "first_seen": "2026-12-25T00:30:00Z",
+  "last_updated": "2026-12-25T12:44:00Z",
+  "peak_score": 1.122939,
+  "best_rank": 23,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "e5323f70664021c84f5f44ed22b03cb5da4776fd",
+  "article_ids": [
+   "e5323f70664021c84f5f44ed22b03cb5da4776fd",
+   "756daf402ef9b1c3f05aa4549ccf24d78a8656f5"
+  ],
+  "lead_article_id": "e5323f70664021c84f5f44ed22b03cb5da4776fd",
+  "url": "https://www.androidpolice.com/i-used-youtubes-new-premium-queue-on-google-tv-for-a-full-evening",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "I used YouTube's new Premium queue on Google TV for an evening; here's how it compares with autoplay",
+  "headline": "I used YouTube's new Premium queue on Google TV for an evening; here's how it compares with autoplay",
+  "rewritten": false,
+  "description": "They are designed to serve different purposes",
+  "outlets": [
+   "Android Police",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.115311,
+  "first_seen": "2026-12-24T12:00:10Z",
+  "last_updated": "2026-12-25T16:30:22Z",
+  "peak_score": 1.115311,
+  "best_rank": 24,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
+ },
+ {
+  "id": "0d6151af54e2bebe65bfbd45b71b2974f64d037b",
+  "article_ids": [
+   "0d6151af54e2bebe65bfbd45b71b2974f64d037b",
+   "d5444169b69de5770936e1b09c666669b2b2ba41"
+  ],
+  "lead_article_id": "0d6151af54e2bebe65bfbd45b71b2974f64d037b",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjZ1X1RDNWpCQTBQcGQ3ZTk0b0hzN2lCRm5Sa2ZrRjRwdWVNN25zRWxjMmhudWQ5MmgtRlcwVk1Xek1tVGtUVVJVTWRVYUpJVFdKLXpncXlwN0dTemVLbUpTUGFOOHVhQzh1YXZVUWxucnZuMThLa3I4M0JRV3RyYlVnWWczOXFJS29xazJZMzdhekRLalFtN3ZTZUEtNjM4Vmk0VGJEdjlOY0NCMDhjMlhOalFKb09IM0MxV2xZN2g5M1YtN1kxQQ",
+  "source_name": "Business Insider",
+  "first_reported_by": "Business Insider",
+  "original_headline": "Read the conversations between hackers and AI agents as they execute cyberattacks",
+  "headline": "Read the conversations between hackers and AI agents as they execute cyberattacks",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Business Insider",
+   "CNBC"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.112686,
+  "first_seen": "2026-12-24T17:26:29Z",
+  "last_updated": "2026-12-25T12:00:01Z",
+  "peak_score": 1.112686,
+  "best_rank": 25,
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "2c55ec1f529eeb30a6267ee9a7c2192198caf9e5",
@@ -1353,386 +1896,33 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
-  "id": "acc79b3b5fa3c5b51a9d4d6d80b47d60b8371dc8",
+  "id": "6b1ebe156cb624ff4ad7f50a3a0a4c69a74d350d",
   "article_ids": [
-   "7e71860e847467c1197627707020807184061f3a",
-   "acc79b3b5fa3c5b51a9d4d6d80b47d60b8371dc8"
+   "6b1ebe156cb624ff4ad7f50a3a0a4c69a74d350d",
+   "c1e0846fdd9462d261c2fd27a04981933a24812a"
   ],
-  "lead_article_id": "7e71860e847467c1197627707020807184061f3a",
-  "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update",
-  "source_name": "9to5Google",
-  "first_reported_by": "9to5Google",
-  "original_headline": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-  "headline": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+  "lead_article_id": "c1e0846fdd9462d261c2fd27a04981933a24812a",
+  "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechRadar",
+  "original_headline": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+  "headline": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
   "rewritten": false,
-  "description": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…",
+  "description": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.",
   "outlets": [
-   "9to5Google",
-   "Android Authority"
+   "Tom's Hardware",
+   "TechRadar"
   ],
   "outlet_count": 2,
   "topics": [
    "mobile",
-   "google"
+   "chips"
   ],
-  "score": 1.096376,
-  "first_seen": "2026-12-24T17:40:00Z",
-  "last_updated": "2026-12-24T19:54:09Z",
-  "peak_score": 1.096376,
-  "best_rank": 29,
-  "last_seen": "2026-12-25T03:00:43.192646Z"
- },
- {
-  "id": "380b317eaf5559ca6f24f4aafb92ea60ff9c1e2c",
-  "article_ids": [
-   "380b317eaf5559ca6f24f4aafb92ea60ff9c1e2c",
-   "eb8cd1c2242f4fa39eaf01e5b02d45b8b4832ed1",
-   "7c991b5d2316956b3b527dde5d528b9e56a4b66b",
-   "3d3be45aacca66c9a4a0512691e38b06443f0d61"
-  ],
-  "lead_article_id": "3d3be45aacca66c9a4a0512691e38b06443f0d61",
-  "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-  "source_name": "The Register",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "Apply mitigations now for this unpatched Windows SMB bug",
-  "headline": "Apply mitigations now for this unpatched Windows SMB bug",
-  "rewritten": false,
-  "description": "Publicly disclosed, but no known exploitation - yet",
-  "outlets": [
-   "The Register",
-   "BleepingComputer",
-   "Neowin",
-   "The Hacker News"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "microsoft",
-   "cloud",
-   "business"
-  ],
-  "score": 1.080298,
-  "first_seen": "2026-12-24T06:32:03Z",
-  "last_updated": "2026-12-24T16:48:25Z",
-  "peak_score": 1.080298,
-  "best_rank": 30,
-  "last_seen": "2026-12-25T03:00:43.192646Z"
- },
- {
-  "id": "d8a6bef1c6fd6262566b1fc0b2bdd6a774c8e9b1",
-  "article_ids": [
-   "d8a6bef1c6fd6262566b1fc0b2bdd6a774c8e9b1",
-   "d991b0997a344cf28fe307fc8a7412fe11e17ee0"
-  ],
-  "lead_article_id": "d8a6bef1c6fd6262566b1fc0b2bdd6a774c8e9b1",
-  "url": "https://mashable.com/tech/spotify-down-issue-outage-fix",
-  "source_name": "Mashable",
-  "first_reported_by": "Mashable",
-  "original_headline": "Spotify sees users reporting issues, offers fix",
-  "headline": "Spotify sees users reporting issues, offers fix",
-  "rewritten": false,
-  "description": "If your Spotify isn't working properly, try this.",
-  "outlets": [
-   "Digital Trends",
-   "Mashable"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 1.065487,
-  "first_seen": "2026-12-24T13:27:44Z",
-  "last_updated": "2026-12-25T05:40:27Z",
-  "peak_score": 1.065487,
-  "best_rank": 17,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "0bea43407c7111817c92eee3254215c23debc784",
-  "article_ids": [
-   "0bea43407c7111817c92eee3254215c23debc784"
-  ],
-  "lead_article_id": "0bea43407c7111817c92eee3254215c23debc784",
-  "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-  "source_name": "The Register",
-  "first_reported_by": "The Register",
-  "original_headline": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-  "headline": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-  "rewritten": false,
-  "description": "God rest ye merry gentlemen. Until 3am",
-  "outlets": [
-   "The Register"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.037305,
-  "first_seen": "2026-12-25T08:31:00Z",
-  "last_updated": "2026-12-25T08:31:00Z",
-  "peak_score": 1.037305,
-  "best_rank": 19,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "a571ea30afe270340a0cbd72d7c7779fc957aa72",
-  "article_ids": [
-   "a571ea30afe270340a0cbd72d7c7779fc957aa72"
-  ],
-  "lead_article_id": "a571ea30afe270340a0cbd72d7c7779fc957aa72",
-  "url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
-  "headline": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
-  "rewritten": false,
-  "description": "Apps can wait. These settings can't.",
-  "outlets": [
-   "Android Authority"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 0.983406,
-  "first_seen": "2026-12-25T10:00:45Z",
-  "last_updated": "2026-12-25T10:00:45Z",
-  "peak_score": 0.983406,
-  "best_rank": 20,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "b1e522d2f60bd9ff5aaaf50325f032298ca8fe2e",
-  "article_ids": [
-   "b1e522d2f60bd9ff5aaaf50325f032298ca8fe2e"
-  ],
-  "lead_article_id": "b1e522d2f60bd9ff5aaaf50325f032298ca8fe2e",
-  "url": "https://mashable.com/roundup/best-open-earbuds-tested-2026",
-  "source_name": "Mashable",
-  "first_reported_by": "Mashable",
-  "original_headline": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
-  "headline": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
-  "rewritten": false,
-  "description": "We put the best open-ear headphones and earbuds to the test. Compare the popular Bose Ultra Open with Shokz OpenFit Pro, Sony LinkBuds Clip, CMF by Nothing Clip Pro, and more.",
-  "outlets": [
-   "Mashable"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.983311,
-  "first_seen": "2026-12-25T10:00:39Z",
-  "last_updated": "2026-12-25T10:00:39Z",
-  "peak_score": 0.983311,
-  "best_rank": 21,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "f35b14988ea5ae595ba90890c310aabe27f32bab",
-  "article_ids": [
-   "f35b14988ea5ae595ba90890c310aabe27f32bab"
-  ],
-  "lead_article_id": "f35b14988ea5ae595ba90890c310aabe27f32bab",
-  "url": "https://www.neowin.net/news/windows-11-27h2-legacy-bios-block-may-already-have-an-unofficial-fix",
-  "source_name": "Neowin",
-  "first_reported_by": "Neowin",
-  "original_headline": "Windows 11 27H2 legacy BIOS block may already have an unofficial fix",
-  "headline": "Windows 11 27H2 legacy BIOS block may already have an unofficial fix",
-  "rewritten": false,
-  "description": "Windows 11 27H2's legacy BIOS roadblock may have an unofficial workaround already in the form of a recently released utility.",
-  "outlets": [
-   "Neowin"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.982712,
-  "first_seen": "2026-12-25T10:00:01Z",
-  "last_updated": "2026-12-25T10:00:01Z",
-  "peak_score": 0.982712,
-  "best_rank": 22,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "9506362967bd626627b3432baa040aadf454741f",
-  "article_ids": [
-   "9506362967bd626627b3432baa040aadf454741f"
-  ],
-  "lead_article_id": "9506362967bd626627b3432baa040aadf454741f",
-  "url": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
-  "headline": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
-  "rewritten": false,
-  "description": "Ocarina of Time proved there's still a need for classic 3D Legend of Zelda, and Onimusha: Way of the Sword proved Capcom should return to the series",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.982696,
-  "first_seen": "2026-12-25T10:00:00Z",
-  "last_updated": "2026-12-25T10:00:00Z",
-  "peak_score": 0.982696,
-  "best_rank": 23,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "e60d41fdda8cf01fda55645523ab92c82974d5f0",
-  "article_ids": [
-   "e60d41fdda8cf01fda55645523ab92c82974d5f0"
-  ],
-  "lead_article_id": "e60d41fdda8cf01fda55645523ab92c82974d5f0",
-  "url": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-  "headline": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-  "rewritten": false,
-  "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.982696,
-  "first_seen": "2026-12-25T10:00:00Z",
-  "last_updated": "2026-12-25T10:00:00Z",
-  "peak_score": 0.982696,
-  "best_rank": 24,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "6821fee5fd54f6414c6fb4ff9218d3291bd126fb",
-  "article_ids": [
-   "6821fee5fd54f6414c6fb4ff9218d3291bd126fb"
-  ],
-  "lead_article_id": "6821fee5fd54f6414c6fb4ff9218d3291bd126fb",
-  "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-  "headline": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "crypto"
-  ],
-  "score": 0.962071,
-  "first_seen": "2026-12-25T09:37:58Z",
-  "last_updated": "2026-12-25T09:37:58Z",
-  "peak_score": 0.962071,
-  "best_rank": 25,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "0995d19493c47c89a03a91a5e536132ecea0d10b",
-  "article_ids": [
-   "0995d19493c47c89a03a91a5e536132ecea0d10b"
-  ],
-  "lead_article_id": "0995d19493c47c89a03a91a5e536132ecea0d10b",
-  "url": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Can the Bible teach AI right from wrong?",
-  "headline": "Can the Bible teach AI right from wrong?",
-  "rewritten": false,
-  "description": "Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.957324,
-  "first_seen": "2026-12-25T05:00:18Z",
-  "last_updated": "2026-12-25T05:00:18Z",
-  "peak_score": 0.957324,
+  "score": 1.099313,
+  "first_seen": "2026-12-24T11:46:23Z",
+  "last_updated": "2026-12-25T15:00:00Z",
+  "peak_score": 1.099313,
   "best_rank": 26,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "f3f703be8340c859369ad1cb624af2ade07416d5",
-  "article_ids": [
-   "f3f703be8340c859369ad1cb624af2ade07416d5"
-  ],
-  "lead_article_id": "f3f703be8340c859369ad1cb624af2ade07416d5",
-  "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Most Britons uncomfortable over use of smart glasses, poll finds",
-  "headline": "Most Britons uncomfortable over use of smart glasses, poll finds",
-  "rewritten": false,
-  "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.956149,
-  "first_seen": "2026-12-25T06:00:45Z",
-  "last_updated": "2026-12-25T06:00:45Z",
-  "peak_score": 0.956149,
-  "best_rank": 27,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "7a112f15905c09e32f0b72f49fed119f504e4d2a",
-  "article_ids": [
-   "7a112f15905c09e32f0b72f49fed119f504e4d2a"
-  ],
-  "lead_article_id": "7a112f15905c09e32f0b72f49fed119f504e4d2a",
-  "url": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
-  "headline": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
-  "rewritten": false,
-  "description": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales.",
-  "outlets": [
-   "GSMArena"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 0.937446,
-  "first_seen": "2026-12-25T09:11:02Z",
-  "last_updated": "2026-12-25T09:11:02Z",
-  "peak_score": 0.937446,
-  "best_rank": 28,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "27a868eced8824baccb91f5d4efd172dd8a1e5e8",
-  "article_ids": [
-   "27a868eced8824baccb91f5d4efd172dd8a1e5e8"
-  ],
-  "lead_article_id": "27a868eced8824baccb91f5d4efd172dd8a1e5e8",
-  "url": "https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
-  "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
-  "rewritten": false,
-  "description": "Sci-fi miniseries that accomplish a lot within 12 or less episodes.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.931374,
-  "first_seen": "2026-12-25T09:04:17Z",
-  "last_updated": "2026-12-25T09:04:17Z",
-  "peak_score": 0.931374,
-  "best_rank": 30,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
+  "last_seen": "2026-12-25T17:40:15.862492Z"
  }
 ]
