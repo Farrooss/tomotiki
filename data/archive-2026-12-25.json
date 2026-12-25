@@ -44,12 +44,12 @@
    "policy",
    "social"
   ],
-  "score": 4.069708,
+  "score": 2.389779,
   "first_seen": "2026-12-23T12:30:00Z",
   "last_updated": "2026-12-25T14:43:05Z",
   "peak_score": 7.151468,
   "best_rank": 1,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "d039856467a89e52eff5a818aad2872a6547ad8c",
@@ -122,12 +122,45 @@
    "policy",
    "ai"
   ],
-  "score": 2.260447,
+  "score": 1.042161,
   "first_seen": "2026-12-19T08:44:06Z",
   "last_updated": "2026-12-25T12:37:27Z",
   "peak_score": 3.397748,
   "best_rank": 2,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
+  "id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
+  "article_ids": [
+   "fe22329a900c5aad780ce33bb525d2036c2e6f91",
+   "53b067e05275be639f9cfbf522681fd23212c704",
+   "f55a00b6c71061805a3191b7d6f454255cf9a696",
+   "361c84de52b61b3fb3b726a6fccfcd44243daaa0"
+  ],
+  "lead_article_id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+  "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+  "rewritten": false,
+  "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also…",
+  "outlets": [
+   "The Guardian",
+   "Digital Trends",
+   "Mashable",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.203445,
+  "first_seen": "2026-12-25T15:10:36Z",
+  "last_updated": "2026-12-25T21:17:31Z",
+  "peak_score": 3.203445,
+  "best_rank": 1,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "ebdeb83f951194a447f3fd46b646d8abf818c2e0",
@@ -204,12 +237,12 @@
    "google",
    "security"
   ],
-  "score": 2.569309,
+  "score": 1.913113,
   "first_seen": "2026-12-24T14:03:54Z",
   "last_updated": "2026-12-25T17:18:31Z",
   "peak_score": 2.569309,
   "best_rank": 2,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "4fce16d0038c604b5f33cf8bf010e1c20d64668a",
@@ -322,6 +355,73 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
+  "id": "51ff8c4107c245efe334048aa188477ee8bb4c8d",
+  "article_ids": [
+   "51ff8c4107c245efe334048aa188477ee8bb4c8d",
+   "89c144aa7398d08ff8bfa2e53ecda0d845bcbab2",
+   "490117fb952e7f3fc5cae874f9fe61a21128168a"
+  ],
+  "lead_article_id": "490117fb952e7f3fc5cae874f9fe61a21128168a",
+  "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
+  "source_name": "The Information",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Coinbase Confirms Hack of Corporate Funds",
+  "headline": "Coinbase Confirms Hack of Corporate Funds",
+  "rewritten": false,
+  "description": "Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.",
+  "outlets": [
+   "The Information",
+   "CoinDesk",
+   "The Hacker News"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "crypto",
+   "business"
+  ],
+  "score": 2.29977,
+  "first_seen": "2026-12-25T14:24:30Z",
+  "last_updated": "2026-12-25T19:31:19Z",
+  "peak_score": 2.29977,
+  "best_rank": 3,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
+  "id": "2aaa2bdded972b98de7e1d59068e564a66c89588",
+  "article_ids": [
+   "2aaa2bdded972b98de7e1d59068e564a66c89588",
+   "c37323c11888558874d43d687db99947c0c86942",
+   "8672786d5557016347601e3d1a50023bc59e51a0",
+   "1581c2f817df76e6cab2845d2efcd4b2dc2d84e4",
+   "3faeedb6f5a1725ef94d7c69514caa241a933980"
+  ],
+  "lead_article_id": "c37323c11888558874d43d687db99947c0c86942",
+  "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+  "source_name": "Financial Times",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Small businesses fuel rise in AI slop on the high street",
+  "headline": "Small businesses fuel rise in AI slop on the high street",
+  "rewritten": false,
+  "description": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+  "outlets": [
+   "Financial Times",
+   "Business Insider",
+   "Digital Trends",
+   "Slashdot"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.138874,
+  "first_seen": "2026-12-24T09:01:49Z",
+  "last_updated": "2026-12-25T20:26:19Z",
+  "peak_score": 2.138874,
+  "best_rank": 4,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
   "id": "a900512fed26ee1476507940fd607070ae8c9166",
   "article_ids": [
    "a900512fed26ee1476507940fd607070ae8c9166",
@@ -362,7 +462,8 @@
    "072806197a33da93bf96f04704c4a1955909e52a",
    "d666dbd89ab4ba8715d7ed0b30e617f397da4dde",
    "dd51623474a008349bec06a2547da69f174576dc",
-   "6b2f25790700802d1f3150514ec03031e21bcec4"
+   "6b2f25790700802d1f3150514ec03031e21bcec4",
+   "1fd57f3c7ebacdecad615e1ce2246f72078861fe"
   ],
   "lead_article_id": "d666dbd89ab4ba8715d7ed0b30e617f397da4dde",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw",
@@ -383,12 +484,12 @@
    "chips",
    "policy"
   ],
-  "score": 2.052294,
+  "score": 1.528142,
   "first_seen": "2026-12-19T08:44:06Z",
-  "last_updated": "2026-12-25T14:01:20Z",
+  "last_updated": "2026-12-25T21:52:36Z",
   "peak_score": 2.065837,
   "best_rank": 4,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "a5389621ee4d406b441e2bd4d2030509aae1fc0c",
@@ -416,41 +517,12 @@
    "ai",
    "science"
   ],
-  "score": 2.050632,
+  "score": 1.328227,
   "first_seen": "2026-12-24T17:00:28Z",
   "last_updated": "2026-12-25T15:34:01Z",
   "peak_score": 2.050632,
   "best_rank": 5,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
- },
- {
-  "id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
-  "article_ids": [
-   "fe22329a900c5aad780ce33bb525d2036c2e6f91",
-   "53b067e05275be639f9cfbf522681fd23212c704"
-  ],
-  "lead_article_id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
-  "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-  "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-  "rewritten": false,
-  "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also…",
-  "outlets": [
-   "The Guardian",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.948038,
-  "first_seen": "2026-12-25T15:10:36Z",
-  "last_updated": "2026-12-25T15:35:48Z",
-  "peak_score": 1.948038,
-  "best_rank": 6,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "ffb82fbf6e2ba775ea7f521d837e564609d16bc3",
@@ -478,12 +550,12 @@
    "business",
    "science"
   ],
-  "score": 1.896641,
+  "score": 1.361952,
   "first_seen": "2026-12-24T13:03:43Z",
   "last_updated": "2026-12-25T16:27:35Z",
   "peak_score": 1.896641,
   "best_rank": 6,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "330502247fce1704582003a2fa4dcb5fd4b97ca7",
@@ -556,12 +628,12 @@
    "open-source",
    "chips"
   ],
-  "score": 1.869091,
+  "score": 1.39173,
   "first_seen": "2026-12-25T14:00:00Z",
   "last_updated": "2026-12-25T17:25:31Z",
   "peak_score": 1.869091,
   "best_rank": 8,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "586c8440e917f1dff41b2d538a5072950a321998",
@@ -590,12 +662,70 @@
    "science",
    "chips"
   ],
-  "score": 1.761601,
+  "score": 1.311692,
   "first_seen": "2026-12-24T13:00:08Z",
   "last_updated": "2026-12-25T17:11:00Z",
   "peak_score": 1.840272,
   "best_rank": 10,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
+  "id": "fa7d2668945967ff79e118c634c665b3252330af",
+  "article_ids": [
+   "fa7d2668945967ff79e118c634c665b3252330af",
+   "4361974b69d5b83285145a5c587856a9919961a9"
+  ],
+  "lead_article_id": "fa7d2668945967ff79e118c634c665b3252330af",
+  "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Here's how much AppleCare cost in 2020 vs. 2026",
+  "headline": "Here's how much AppleCare cost in 2020 vs. 2026",
+  "rewritten": false,
+  "description": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+  "outlets": [
+   "Engadget",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.775947,
+  "first_seen": "2026-12-25T17:45:00Z",
+  "last_updated": "2026-12-25T21:14:49Z",
+  "peak_score": 1.775947,
+  "best_rank": 6,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
+  "id": "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
+  "article_ids": [
+   "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
+   "fa98a91a274b1d3094a6468fb891e6a31ba9a257",
+   "6f10fa1187155c45732d7bcb23826c72f7eb605f"
+  ],
+  "lead_article_id": "fa98a91a274b1d3094a6468fb891e6a31ba9a257",
+  "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles",
+  "source_name": "Engadget",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "X's free users can now post long-form articles",
+  "headline": "X's free users can now post long-form articles",
+  "rewritten": false,
+  "description": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
+  "outlets": [
+   "Engadget",
+   "Digital Trends",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 1.77322,
+  "first_seen": "2026-12-25T04:59:11Z",
+  "last_updated": "2026-12-25T19:34:15Z",
+  "peak_score": 1.77322,
+  "best_rank": 7,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "d1d3a5d0ecee47e850bd2fa3ab1203a331981682",
@@ -623,12 +753,12 @@
    "apple",
    "mobile"
   ],
-  "score": 1.764268,
+  "score": 1.070367,
   "first_seen": "2026-12-24T11:02:31Z",
   "last_updated": "2026-12-25T15:00:02Z",
   "peak_score": 1.764268,
   "best_rank": 9,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "04f4c30c24fad782075ec0036a9b3436766015ff",
@@ -653,12 +783,12 @@
    "gaming",
    "social"
   ],
-  "score": 1.717546,
+  "score": 1.170192,
   "first_seen": "2026-12-25T14:00:07Z",
   "last_updated": "2026-12-25T16:00:17Z",
   "peak_score": 1.717546,
   "best_rank": 11,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "4b67880c534f914706cc071048e5152e655540c1",
@@ -712,12 +842,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.673694,
+  "score": 1.144457,
   "first_seen": "2026-12-25T13:00:00Z",
   "last_updated": "2026-12-25T16:02:10Z",
   "peak_score": 1.673694,
   "best_rank": 12,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "885084acc776573e7f7ef17377724e364d6e20b4",
@@ -749,37 +879,6 @@
   "peak_score": 1.600441,
   "best_rank": 13,
   "last_seen": "2026-12-25T03:00:43.192646Z"
- },
- {
-  "id": "2aaa2bdded972b98de7e1d59068e564a66c89588",
-  "article_ids": [
-   "2aaa2bdded972b98de7e1d59068e564a66c89588",
-   "c37323c11888558874d43d687db99947c0c86942",
-   "8672786d5557016347601e3d1a50023bc59e51a0"
-  ],
-  "lead_article_id": "c37323c11888558874d43d687db99947c0c86942",
-  "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
-  "source_name": "Financial Times",
-  "first_reported_by": "Slashdot",
-  "original_headline": "Small businesses fuel rise in AI slop on the high street",
-  "headline": "Small businesses fuel rise in AI slop on the high street",
-  "rewritten": false,
-  "description": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
-  "outlets": [
-   "Financial Times",
-   "Business Insider",
-   "Slashdot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.548723,
-  "first_seen": "2026-12-24T22:00:00Z",
-  "last_updated": "2026-12-25T10:52:00Z",
-  "peak_score": 1.548723,
-  "best_rank": 7,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
   "id": "f6323eec350de2d538286033742ab08f48b80d11",
@@ -970,6 +1069,36 @@
   "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
+  "id": "88156349021bcbc235cdb1e2eef7b36972789dc1",
+  "article_ids": [
+   "88156349021bcbc235cdb1e2eef7b36972789dc1",
+   "734126e5734888df4a573b850b09a018d82f1fef"
+  ],
+  "lead_article_id": "88156349021bcbc235cdb1e2eef7b36972789dc1",
+  "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+  "source_name": "Decrypt",
+  "first_reported_by": "Decrypt",
+  "original_headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+  "headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+  "rewritten": false,
+  "description": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+  "outlets": [
+   "Decrypt",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.407946,
+  "first_seen": "2026-12-25T16:01:04Z",
+  "last_updated": "2026-12-25T17:21:00Z",
+  "peak_score": 1.407946,
+  "best_rank": 9,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
   "id": "f20411f31f5c04fb36b208d5168b1eebdcbe8767",
   "article_ids": [
    "f20411f31f5c04fb36b208d5168b1eebdcbe8767",
@@ -998,6 +1127,35 @@
   "peak_score": 1.382262,
   "best_rank": 17,
   "last_seen": "2026-12-25T03:00:43.192646Z"
+ },
+ {
+  "id": "d0261063ae0d7c74567872d4424d88564100e13f",
+  "article_ids": [
+   "d0261063ae0d7c74567872d4424d88564100e13f",
+   "4fe711840ce62a9f8c402167b7e258332fa713af"
+  ],
+  "lead_article_id": "d0261063ae0d7c74567872d4424d88564100e13f",
+  "url": "https://www.pcworld.com/article/419905/how-to-set-up-new-computer.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "How to set up your new computer the right way",
+  "headline": "How to set up your new computer the right way",
+  "rewritten": false,
+  "description": "So you’ve got a new computer. Awesome! That humble metal box is the key to a wide world of potential. It can help you with everything from juggling your finances to keeping in touch with your family to blowing off some…",
+  "outlets": [
+   "Neowin",
+   "PCWorld"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 1.366623,
+  "first_seen": "2026-12-25T13:00:00Z",
+  "last_updated": "2026-12-25T18:52:02Z",
+  "peak_score": 1.366623,
+  "best_rank": 11,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "b1ca902f3a6cbd26c35ab589b2e3fb262c8bbe38",
@@ -1123,38 +1281,69 @@
   "last_seen": "2026-12-25T10:18:14.171605Z"
  },
  {
+  "id": "22813edf006ec6ebf291ec39968581472d90160b",
+  "article_ids": [
+   "22813edf006ec6ebf291ec39968581472d90160b",
+   "deb73b4bdd07212b2a99110d5c50420695df2ba5",
+   "da8e035b7e79e62aa94f483f58c795a3546a09cd"
+  ],
+  "lead_article_id": "22813edf006ec6ebf291ec39968581472d90160b",
+  "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Walmart to Complete Apple Pay Rollout by Early 2027",
+  "headline": "Walmart to Complete Apple Pay Rollout by Early 2027",
+  "rewritten": false,
+  "description": "After years of holding out, Walmart finally began accepting tap-to-pay options like Apple Pay and Google Pay in some of its Walmart and Sam's Club stores in August.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.316171,
+  "first_seen": "2026-12-24T14:59:53Z",
+  "last_updated": "2026-12-25T22:28:40Z",
+  "peak_score": 1.316171,
+  "best_rank": 14,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
   "id": "4e7aa8566c15f34c490fd7fa1640b018311a8656",
   "article_ids": [
+   "769f9501753936647ee157ad79b5c8bdce0acc07",
    "4e7aa8566c15f34c490fd7fa1640b018311a8656",
-   "6ef33df76d899f03c66024c56096abf2ac7b44fe",
-   "f27663f3e3dfe3d58c0fe187e2588373a3023f34",
-   "b85c24fd27768b61ce07a60c6a348855c4af7d47"
+   "b85c24fd27768b61ce07a60c6a348855c4af7d47",
+   "46fc8a59163a8a14ec777e2609bcc789cf350106"
   ],
-  "lead_article_id": "f27663f3e3dfe3d58c0fe187e2588373a3023f34",
-  "url": "https://www.washingtonpost.com/technology/2026/12/24/theyre-top-ai-researchers-their-favorite-ai-no-longer-wants-help",
-  "source_name": "The Washington Post",
-  "first_reported_by": "South China Morning Post",
-  "original_headline": "They’re top AI researchers. Their favorite AI no longer wants to help.",
-  "headline": "They’re top AI researchers. Their favorite AI no longer wants to help.",
+  "lead_article_id": "4e7aa8566c15f34c490fd7fa1640b018311a8656",
+  "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "SecurityWeek",
+  "original_headline": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+  "headline": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
   "rewritten": false,
-  "description": "Anthropic added restrictions on how helpful its chatbot Claude will be to users working on AI research, triggering backlash from researchers and entrepreneurs.",
+  "description": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude developer over…",
   "outlets": [
-   "The Washington Post",
    "South China Morning Post",
-   "MIT Technology Review",
-   "SiliconANGLE"
+   "SecurityWeek",
+   "SiliconANGLE",
+   "The Next Web"
   ],
   "outlet_count": 4,
   "topics": [
    "ai",
-   "science"
+   "open-source"
   ],
-  "score": 1.058645,
+  "score": 1.234819,
   "first_seen": "2026-12-21T00:00:00Z",
-  "last_updated": "2026-12-25T01:47:39Z",
+  "last_updated": "2026-12-25T17:10:52Z",
   "peak_score": 1.294229,
-  "best_rank": 18,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
+  "best_rank": 17,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
  },
  {
   "id": "64444d0416ec490faf43f4d5ec586104a8408c34",
@@ -1425,6 +1614,33 @@
   "last_seen": "2026-12-25T03:00:43.192646Z"
  },
  {
+  "id": "b1e522d2f60bd9ff5aaaf50325f032298ca8fe2e",
+  "article_ids": [
+   "b1e522d2f60bd9ff5aaaf50325f032298ca8fe2e",
+   "a72841039a194d1a0a250eb7e9a486182544c3fe"
+  ],
+  "lead_article_id": "b1e522d2f60bd9ff5aaaf50325f032298ca8fe2e",
+  "url": "https://mashable.com/roundup/best-open-earbuds-tested-2026",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
+  "headline": "The 7 best open earbuds stay put, sound great, and keep us aware of the world",
+  "rewritten": false,
+  "description": "We put the best open-ear headphones and earbuds to the test. Compare the popular Bose Ultra Open with Shokz OpenFit Pro, Sony LinkBuds Clip, CMF by Nothing Clip Pro, and more.",
+  "outlets": [
+   "Digital Trends",
+   "Mashable"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.248331,
+  "first_seen": "2026-12-25T10:00:39Z",
+  "last_updated": "2026-12-25T18:14:46Z",
+  "peak_score": 1.248331,
+  "best_rank": 16,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
   "id": "f7a469d3b20253a96bc3b7f998ebdbe6fa284de4",
   "article_ids": [
    "f7a469d3b20253a96bc3b7f998ebdbe6fa284de4",
@@ -1535,6 +1751,38 @@
   "last_seen": "2026-12-25T10:18:14.171605Z"
  },
  {
+  "id": "a293e85f65157340f907f79a39c8a847b1f5f53c",
+  "article_ids": [
+   "3cfea2010de6396ca834918db915216943581542",
+   "a293e85f65157340f907f79a39c8a847b1f5f53c",
+   "0092847b3ada824c20aae97f3532d8190b540d25"
+  ],
+  "lead_article_id": "3cfea2010de6396ca834918db915216943581542",
+  "url": "https://www.xda-developers.com/free-open-source-video-audio-tools-caught-up-cancelled-paid-editing-plan",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "Free open-source video and audio tools have caught up so much that I cancelled my paid editing plan and kept editing locally",
+  "headline": "Free open-source video and audio tools have caught up so much that I cancelled my paid editing plan and kept editing locally",
+  "rewritten": false,
+  "description": "No more need for a subscription",
+  "outlets": [
+   "Android Police",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "ai",
+   "microsoft"
+  ],
+  "score": 1.202612,
+  "first_seen": "2026-12-24T22:30:20Z",
+  "last_updated": "2026-12-25T22:00:10Z",
+  "peak_score": 1.202612,
+  "best_rank": 18,
+  "last_seen": "2026-12-25T22:46:30.010800Z"
+ },
+ {
   "id": "fafa2fb747a05eef8d549f78cf20e0ded9b5d9f4",
   "article_ids": [
    "fafa2fb747a05eef8d549f78cf20e0ded9b5d9f4",
@@ -1562,33 +1810,6 @@
   "last_updated": "2026-12-25T16:00:00Z",
   "peak_score": 1.186141,
   "best_rank": 19,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
- },
- {
-  "id": "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
-  "article_ids": [
-   "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
-   "fa98a91a274b1d3094a6468fb891e6a31ba9a257"
-  ],
-  "lead_article_id": "fa98a91a274b1d3094a6468fb891e6a31ba9a257",
-  "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles",
-  "source_name": "Engadget",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "X's free users can now post long-form articles",
-  "headline": "X's free users can now post long-form articles",
-  "rewritten": false,
-  "description": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
-  "outlets": [
-   "Engadget",
-   "Digital Trends"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 1.177798,
-  "first_seen": "2026-12-25T04:59:11Z",
-  "last_updated": "2026-12-25T11:02:53Z",
-  "peak_score": 1.177798,
-  "best_rank": 20,
   "last_seen": "2026-12-25T17:40:15.862492Z"
  },
  {
@@ -1720,209 +1941,5 @@
   "peak_score": 1.134414,
   "best_rank": 27,
   "last_seen": "2026-12-25T03:00:43.192646Z"
- },
- {
-  "id": "8552b0879574b9ad81f3edccfcacb7f38e70bc6a",
-  "article_ids": [
-   "8552b0879574b9ad81f3edccfcacb7f38e70bc6a"
-  ],
-  "lead_article_id": "8552b0879574b9ad81f3edccfcacb7f38e70bc6a",
-  "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for",
-  "source_name": "404 Media",
-  "first_reported_by": "404 Media",
-  "original_headline": "Christmas Open Thread: What Is Your Family Using AI For?",
-  "headline": "Christmas Open Thread: What Is Your Family Using AI For?",
-  "rewritten": false,
-  "description": "Let us know about your holiday conversations about AI!",
-  "outlets": [
-   "404 Media"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.132728,
-  "first_seen": "2026-12-25T17:24:22Z",
-  "last_updated": "2026-12-25T17:24:22Z",
-  "peak_score": 1.132728,
-  "best_rank": 22,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
- },
- {
-  "id": "28b2434bd2f927d7e83d304120ecf7ca48060e72",
-  "article_ids": [
-   "28b2434bd2f927d7e83d304120ecf7ca48060e72"
-  ],
-  "lead_article_id": "28b2434bd2f927d7e83d304120ecf7ca48060e72",
-  "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "This Is What a Quantum Guitar Sounds Like",
-  "headline": "This Is What a Quantum Guitar Sounds Like",
-  "rewritten": false,
-  "description": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-  "outlets": [
-   "Wired"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "science"
-  ],
-  "score": 1.1301,
-  "first_seen": "2026-12-25T10:00:00Z",
-  "last_updated": "2026-12-25T10:00:00Z",
-  "peak_score": 1.1301,
-  "best_rank": 16,
-  "last_seen": "2026-12-25T10:18:14.171605Z"
- },
- {
-  "id": "d027dd4e72f5eb7831893635ab6598c1e8e62b02",
-  "article_ids": [
-   "d027dd4e72f5eb7831893635ab6598c1e8e62b02",
-   "457baf9071af0d539b1af118a9d009c4f42c9253"
-  ],
-  "lead_article_id": "d027dd4e72f5eb7831893635ab6598c1e8e62b02",
-  "url": "https://www.digitaltrends.com/computing/nvidias-app-has-a-bizarre-screenshot-bug-and-your-ssd-might-be-paying-for-it",
-  "source_name": "Digital Trends",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "Nvidia’s app has a bizarre screenshot bug, and your SSD might be paying for it",
-  "headline": "Nvidia’s app has a bizarre screenshot bug, and your SSD might be paying for it",
-  "rewritten": false,
-  "description": "Reported Nvidia overlay screenshot bug causes heavy disk writes; see SSD wear estimate, log check and workarounds.",
-  "outlets": [
-   "Digital Trends",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips"
-  ],
-  "score": 1.122939,
-  "first_seen": "2026-12-25T00:30:00Z",
-  "last_updated": "2026-12-25T12:44:00Z",
-  "peak_score": 1.122939,
-  "best_rank": 23,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
- },
- {
-  "id": "e5323f70664021c84f5f44ed22b03cb5da4776fd",
-  "article_ids": [
-   "e5323f70664021c84f5f44ed22b03cb5da4776fd",
-   "756daf402ef9b1c3f05aa4549ccf24d78a8656f5"
-  ],
-  "lead_article_id": "e5323f70664021c84f5f44ed22b03cb5da4776fd",
-  "url": "https://www.androidpolice.com/i-used-youtubes-new-premium-queue-on-google-tv-for-a-full-evening",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "I used YouTube's new Premium queue on Google TV for an evening; here's how it compares with autoplay",
-  "headline": "I used YouTube's new Premium queue on Google TV for an evening; here's how it compares with autoplay",
-  "rewritten": false,
-  "description": "They are designed to serve different purposes",
-  "outlets": [
-   "Android Police",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.115311,
-  "first_seen": "2026-12-24T12:00:10Z",
-  "last_updated": "2026-12-25T16:30:22Z",
-  "peak_score": 1.115311,
-  "best_rank": 24,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
- },
- {
-  "id": "0d6151af54e2bebe65bfbd45b71b2974f64d037b",
-  "article_ids": [
-   "0d6151af54e2bebe65bfbd45b71b2974f64d037b",
-   "d5444169b69de5770936e1b09c666669b2b2ba41"
-  ],
-  "lead_article_id": "0d6151af54e2bebe65bfbd45b71b2974f64d037b",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjZ1X1RDNWpCQTBQcGQ3ZTk0b0hzN2lCRm5Sa2ZrRjRwdWVNN25zRWxjMmhudWQ5MmgtRlcwVk1Xek1tVGtUVVJVTWRVYUpJVFdKLXpncXlwN0dTemVLbUpTUGFOOHVhQzh1YXZVUWxucnZuMThLa3I4M0JRV3RyYlVnWWczOXFJS29xazJZMzdhekRLalFtN3ZTZUEtNjM4Vmk0VGJEdjlOY0NCMDhjMlhOalFKb09IM0MxV2xZN2g5M1YtN1kxQQ",
-  "source_name": "Business Insider",
-  "first_reported_by": "Business Insider",
-  "original_headline": "Read the conversations between hackers and AI agents as they execute cyberattacks",
-  "headline": "Read the conversations between hackers and AI agents as they execute cyberattacks",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Business Insider",
-   "CNBC"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 1.112686,
-  "first_seen": "2026-12-24T17:26:29Z",
-  "last_updated": "2026-12-25T12:00:01Z",
-  "peak_score": 1.112686,
-  "best_rank": 25,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
- },
- {
-  "id": "2c55ec1f529eeb30a6267ee9a7c2192198caf9e5",
-  "article_ids": [
-   "2c55ec1f529eeb30a6267ee9a7c2192198caf9e5",
-   "1409c53f0b3772011dc4b3350a05d8aee5d33b5a"
-  ],
-  "lead_article_id": "1409c53f0b3772011dc4b3350a05d8aee5d33b5a",
-  "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
-  "headline": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
-  "rewritten": false,
-  "description": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
-  "outlets": [
-   "Tom's Hardware",
-   "DigiTimes"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "chips",
-   "business",
-   "ai"
-  ],
-  "score": 1.103197,
-  "first_seen": "2026-12-24T08:35:00Z",
-  "last_updated": "2026-12-24T21:00:00Z",
-  "peak_score": 1.103197,
-  "best_rank": 28,
-  "last_seen": "2026-12-25T03:00:43.192646Z"
- },
- {
-  "id": "6b1ebe156cb624ff4ad7f50a3a0a4c69a74d350d",
-  "article_ids": [
-   "6b1ebe156cb624ff4ad7f50a3a0a4c69a74d350d",
-   "c1e0846fdd9462d261c2fd27a04981933a24812a"
-  ],
-  "lead_article_id": "c1e0846fdd9462d261c2fd27a04981933a24812a",
-  "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "TechRadar",
-  "original_headline": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-  "headline": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-  "rewritten": false,
-  "description": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "mobile",
-   "chips"
-  ],
-  "score": 1.099313,
-  "first_seen": "2026-12-24T11:46:23Z",
-  "last_updated": "2026-12-25T15:00:00Z",
-  "peak_score": 1.099313,
-  "best_rank": 26,
-  "last_seen": "2026-12-25T17:40:15.862492Z"
  }
 ]
