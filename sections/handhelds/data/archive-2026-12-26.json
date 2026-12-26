@@ -24,12 +24,12 @@
   "topics": [
    "android"
   ],
-  "score": 2.218927,
+  "score": 2.000918,
   "first_seen": "2026-12-25T20:22:15Z",
   "last_updated": "2026-12-26T14:49:28Z",
   "peak_score": 2.218927,
   "best_rank": 1,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
@@ -53,12 +53,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.727845,
+  "score": 1.558084,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-26T13:44:06Z",
   "peak_score": 1.969528,
   "best_rank": 1,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
@@ -67,7 +67,8 @@
    "9e4d40b3417ac92aea5bd0b5870000f970120ade",
    "31c0352908d5dfe10a2b8158a9afb1bd69239e9c",
    "34b546054bc0c16e641f769320918d6db3303457",
-   "082b4b9f8dd0e10d3c857fd4b101e3fe24c18682"
+   "082b4b9f8dd0e10d3c857fd4b101e3fe24c18682",
+   "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093"
   ],
   "lead_article_id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
   "url": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
@@ -86,12 +87,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.354728,
+  "score": 0.445602,
   "first_seen": "2026-12-25T09:46:00Z",
-  "last_updated": "2026-12-25T12:17:49Z",
+  "last_updated": "2026-12-25T21:37:00Z",
   "peak_score": 1.791363,
   "best_rank": 1,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "3d3a2ba125d82880d13fec6f15e3c2ca338d2322",
@@ -117,12 +118,64 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.885839,
+  "score": 0.798805,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "peak_score": 1.519792,
   "best_rank": 1,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
+ },
+ {
+  "id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
+  "article_ids": [
+   "eabc68ba878ebc8b563156e0ef832e51b55c8b3b"
+  ],
+  "lead_article_id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
+  "url": "https://www.notebookcheck.net/First-Witcher-game-runs-on-Android-phones-in-an-unofficial-port-reaching-about-40-fps-on-a-Pixel-6.1488914.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "First Witcher game runs on Android phones in an unofficial port, reaching about 40 fps on a Pixel 6",
+  "headline": "First Witcher game runs on Android phones in an unofficial port, reaching about 40 fps on a Pixel 6",
+  "rewritten": false,
+  "description": "The first beta runs The Witcher: Enhanced Edition without an emulator and with touch controls. You need your own PC copy, and early users reported missing sounds and, on one Snapdragon phone, characters without bodies.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.121494,
+  "first_seen": "2026-12-26T23:53:18Z",
+  "last_updated": "2026-12-26T23:53:18Z",
+  "peak_score": 1.121494,
+  "best_rank": 3,
+  "last_seen": "2026-12-26T23:59:49.170439Z"
+ },
+ {
+  "id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
+  "article_ids": [
+   "ebc51915122ca78bbd6cd103594e2c5214bbc922"
+  ],
+  "lead_article_id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
+  "url": "https://www.notebookcheck.net/PS3-classic-LittleBigPlanet-gets-early-Android-fan-port-that-runs-at-up-to-30-fps-without-an-emulator.1488913.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "PS3 classic LittleBigPlanet gets early Android fan port that runs at up to 30 fps without an emulator",
+  "headline": "PS3 classic LittleBigPlanet gets early Android fan port that runs at up to 30 fps without an emulator",
+  "rewritten": false,
+  "description": "LBP Recomp is a first test version, and only the opening of the game is known to work so far. Two other fan ports bring the PSP and PS Vita versions to Android, and the Vita port also includes online play, which has…",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 1.120595,
+  "first_seen": "2026-12-26T23:51:38Z",
+  "last_updated": "2026-12-26T23:51:38Z",
+  "peak_score": 1.120595,
+  "best_rank": 4,
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
@@ -142,12 +195,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.93608,
+  "score": 0.84411,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "peak_score": 1.067014,
   "best_rank": 3,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "9a2fb367c6ed34803b37fee1adb63a2be734b81f",
@@ -167,12 +220,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.882259,
+  "score": 0.795578,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-26T12:00:00Z",
   "peak_score": 1.005666,
   "best_rank": 5,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
@@ -192,12 +245,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.857212,
+  "score": 0.729875,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "peak_score": 0.977115,
   "best_rank": 6,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "1090c9780b0e7e2b0dbfb9dac3f24d33281925f7",
@@ -220,12 +273,12 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.821989,
+  "score": 0.64355,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "peak_score": 0.936966,
   "best_rank": 7,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "be7ed2e6863d833df262f6c1a79c5abc1250a856",
@@ -245,12 +298,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.906063,
+  "score": 0.817043,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "peak_score": 0.906063,
   "best_rank": 4,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "190d865a15b413b483fe1487d5eed16f212b05fa",
@@ -304,12 +357,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.492082,
+  "score": 0.443735,
   "first_seen": "2026-12-25T15:47:05Z",
   "last_updated": "2026-12-26T17:12:29Z",
   "peak_score": 0.844243,
   "best_rank": 4,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "19c0e08b9a1e4a48e1623de8997058e37936506d",
@@ -331,12 +384,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.836256,
+  "score": 0.754094,
   "first_seen": "2026-12-26T16:00:00Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "peak_score": 0.836256,
   "best_rank": 8,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "b58c69e2c025d0fca2c1960481101941eed3ebb2",
@@ -356,12 +409,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.176126,
+  "score": 0.129146,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "peak_score": 0.825649,
   "best_rank": 5,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
@@ -381,12 +434,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.190277,
+  "score": 0.139523,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-25T17:15:54Z",
   "peak_score": 0.783216,
   "best_rank": 4,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "5334452461a8dd27f5253400b7c14087a31800ea",
@@ -408,12 +461,12 @@
   "topics": [
    "linux"
   ],
-  "score": 0.184136,
+  "score": 0.13502,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-25T17:28:42Z",
   "peak_score": 0.748654,
   "best_rank": 6,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "80fce92b5d2fb7871cbdf1d2909d07f911208e3b",
@@ -435,12 +488,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.17666,
+  "score": 0.129538,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "peak_score": 0.738383,
   "best_rank": 7,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "9bccfb1476fa8b426047c0eef21ffa266e93a031",
@@ -460,12 +513,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.17666,
+  "score": 0.129538,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "peak_score": 0.738383,
   "best_rank": 8,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "0208acf2913c4f13fe5d1f4ce6996bd118b522bc",
@@ -485,12 +538,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.128349,
+  "score": 0.094114,
   "first_seen": "2026-12-25T11:21:41Z",
   "last_updated": "2026-12-25T11:21:41Z",
   "peak_score": 0.64816,
   "best_rank": 11,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
@@ -528,12 +581,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.494563,
+  "score": 0.362644,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-26T00:22:25Z",
   "peak_score": 0.525633,
   "best_rank": 9,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "3a4daf403ee1655fea27881c588ea8ecb66600c6",
@@ -556,12 +609,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.104652,
+  "score": 0.076737,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
   "peak_score": 0.520005,
   "best_rank": 13,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
@@ -587,12 +640,12 @@
    "emulation",
    "android"
   ],
-  "score": 0.514344,
+  "score": 0.46381,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "peak_score": 0.514344,
   "best_rank": 10,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "5babbd57fdcb919eb308dd9a6d19b4772eed6f72",
@@ -617,12 +670,12 @@
    "android",
    "linux"
   ],
-  "score": 0.231225,
+  "score": 0.169549,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
   "peak_score": 0.403702,
   "best_rank": 12,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "23e86e9afd2d7949633eea7cb09bfba27a78eaa3",
@@ -645,12 +698,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.057903,
+  "score": 0.042458,
   "first_seen": "2026-12-24T19:39:06Z",
   "last_updated": "2026-12-25T09:17:56Z",
   "peak_score": 0.292406,
   "best_rank": 15,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "b7acf57e781f12658f83a17960217c92b07ca25c",
@@ -675,12 +728,12 @@
    "android",
    "linux"
   ],
-  "score": 0.04651,
+  "score": 0.034104,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
   "peak_score": 0.234874,
   "best_rank": 17,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
@@ -704,12 +757,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.044404,
+  "score": 0.03256,
   "first_seen": "2026-12-23T09:00:05Z",
   "last_updated": "2026-12-24T21:01:43Z",
   "peak_score": 0.22424,
   "best_rank": 18,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "64b62e2b2c8c66410ab1c9089a829ffca047353d",
@@ -732,12 +785,12 @@
    "steam-deck",
    "reviews"
   ],
-  "score": 0.042631,
+  "score": 0.03126,
   "first_seen": "2026-12-25T00:00:00Z",
   "last_updated": "2026-12-25T00:00:00Z",
   "peak_score": 0.215285,
   "best_rank": 19,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "d183002f7d0cdaaa5780a3315ec0aceaed8b84bd",
@@ -759,12 +812,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.037681,
+  "score": 0.02763,
   "first_seen": "2026-12-24T20:00:00Z",
   "last_updated": "2026-12-24T20:00:00Z",
   "peak_score": 0.190287,
   "best_rank": 20,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "5e2333326b7d774d82a7860baf1a961c66e50956",
@@ -790,12 +843,12 @@
   "topics": [
    "linux"
   ],
-  "score": 0.034782,
+  "score": 0.025504,
   "first_seen": "2026-12-24T06:20:44Z",
   "last_updated": "2026-12-24T07:39:00Z",
   "peak_score": 0.175649,
   "best_rank": 21,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "0b29e42014b777e565930aab3037278c890d1a41",
@@ -845,12 +898,12 @@
    "android",
    "linux"
   ],
-  "score": 0.037864,
+  "score": 0.027764,
   "first_seen": "2026-12-24T16:51:07Z",
   "last_updated": "2026-12-24T23:13:24Z",
   "peak_score": 0.159073,
   "best_rank": 23,
-  "last_seen": "2026-12-26T20:24:59.102215Z"
+  "last_seen": "2026-12-26T23:59:49.170439Z"
  },
  {
   "id": "1e470ce28996177eaa496bbc3a657699ceeb144a",

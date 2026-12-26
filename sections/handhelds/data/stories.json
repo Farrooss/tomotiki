@@ -24,7 +24,7 @@
   "topics": [
    "android"
   ],
-  "score": 2.218927,
+  "score": 2.000918,
   "first_seen": "2026-12-25T20:22:15Z",
   "last_updated": "2026-12-26T14:49:28Z",
   "pulse": [
@@ -60,7 +60,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.727845,
+  "score": 1.558084,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-26T13:44:06Z",
   "pulse": [
@@ -72,6 +72,72 @@
    0,
    0,
    0
+  ]
+ },
+ {
+  "id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
+  "article_ids": [
+   "eabc68ba878ebc8b563156e0ef832e51b55c8b3b"
+  ],
+  "lead_article_id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
+  "url": "https://www.notebookcheck.net/First-Witcher-game-runs-on-Android-phones-in-an-unofficial-port-reaching-about-40-fps-on-a-Pixel-6.1488914.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "First Witcher game runs on Android phones in an unofficial port, reaching about 40 fps on a Pixel 6",
+  "headline": "First Witcher game runs on Android phones in an unofficial port, reaching about 40 fps on a Pixel 6",
+  "rewritten": false,
+  "description": "The first beta runs The Witcher: Enhanced Edition without an emulator and with touch controls. You need your own PC copy, and early users reported missing sounds and, on one Snapdragon phone, characters without bodies.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.121494,
+  "first_seen": "2026-12-26T23:53:18Z",
+  "last_updated": "2026-12-26T23:53:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
+  "article_ids": [
+   "ebc51915122ca78bbd6cd103594e2c5214bbc922"
+  ],
+  "lead_article_id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
+  "url": "https://www.notebookcheck.net/PS3-classic-LittleBigPlanet-gets-early-Android-fan-port-that-runs-at-up-to-30-fps-without-an-emulator.1488913.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "PS3 classic LittleBigPlanet gets early Android fan port that runs at up to 30 fps without an emulator",
+  "headline": "PS3 classic LittleBigPlanet gets early Android fan port that runs at up to 30 fps without an emulator",
+  "rewritten": false,
+  "description": "LBP Recomp is a first test version, and only the opening of the game is known to work so far. Two other fan ports bring the PSP and PS Vita versions to Android, and the Vita port also includes online play, which has…",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 1.120595,
+  "first_seen": "2026-12-26T23:51:38Z",
+  "last_updated": "2026-12-26T23:51:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  {
@@ -92,7 +158,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.93608,
+  "score": 0.84411,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "pulse": [
@@ -124,7 +190,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.906063,
+  "score": 0.817043,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "pulse": [
@@ -162,7 +228,7 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.885839,
+  "score": 0.798805,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "pulse": [
@@ -194,41 +260,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.882259,
+  "score": 0.795578,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-26T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
-  "article_ids": [
-   "94edbc2b6024b82869ccbf5147b1062bae993c9e"
-  ],
-  "lead_article_id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
-  "url": "https://www.androidpolice.com/ran-ios-27-on-galaxy-5-android-features-pulled-me-back",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "I ran iOS 27 on Android, and 5 features pulled me back",
-  "headline": "I ran iOS 27 on Android, and 5 features pulled me back",
-  "rewritten": false,
-  "description": "I ran iOS 27 on my Galaxy with iDroid, an Android app that doesn't use an emulator. These five everyday Android features pulled me right back.",
-  "outlets": [
-   "Android Police"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.857212,
-  "first_seen": "2026-12-26T11:00:10Z",
-  "last_updated": "2026-12-26T11:00:10Z",
   "pulse": [
    0,
    0,
@@ -260,9 +294,41 @@
   "topics": [
    "android"
   ],
-  "score": 0.836256,
+  "score": 0.754094,
   "first_seen": "2026-12-26T16:00:00Z",
   "last_updated": "2026-12-26T16:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
+  "article_ids": [
+   "94edbc2b6024b82869ccbf5147b1062bae993c9e"
+  ],
+  "lead_article_id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
+  "url": "https://www.androidpolice.com/ran-ios-27-on-galaxy-5-android-features-pulled-me-back",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "I ran iOS 27 on Android, and 5 features pulled me back",
+  "headline": "I ran iOS 27 on Android, and 5 features pulled me back",
+  "rewritten": false,
+  "description": "I ran iOS 27 on my Galaxy with iDroid, an Android app that doesn't use an emulator. These five everyday Android features pulled me right back.",
+  "outlets": [
+   "Android Police"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.729875,
+  "first_seen": "2026-12-26T11:00:10Z",
+  "last_updated": "2026-12-26T11:00:10Z",
   "pulse": [
    0,
    0,
@@ -295,7 +361,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.821989,
+  "score": 0.64355,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "pulse": [
@@ -333,9 +399,85 @@
    "emulation",
    "android"
   ],
-  "score": 0.514344,
+  "score": 0.46381,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
+  "article_ids": [
+   "4c40ba823d39d829412f5eb36b779f57d5653d25",
+   "9e4d40b3417ac92aea5bd0b5870000f970120ade",
+   "31c0352908d5dfe10a2b8158a9afb1bd69239e9c",
+   "34b546054bc0c16e641f769320918d6db3303457",
+   "082b4b9f8dd0e10d3c857fd4b101e3fe24c18682",
+   "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093"
+  ],
+  "lead_article_id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
+  "url": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
+  "headline": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
+  "rewritten": false,
+  "description": "The OneXPlayer 3 is set to get the EVA limited edition, just like some of its predecessors. It will be a special version of the 3-in-1 Windows tablet, featuring a purple and green color theme.",
+  "outlets": [
+   "Notebookcheck",
+   "VideoCardz",
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.445602,
+  "first_seen": "2026-12-25T09:46:00Z",
+  "last_updated": "2026-12-25T21:37:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
+  "article_ids": [
+   "415dc6b27cebc21ccfa2aada51106e934cbe9256",
+   "072285adbe003b6ede6c64e5168fefc5ed548a39"
+  ],
+  "lead_article_id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
+  "url": "https://steamdeckhq.com/news/the-best-steam-deck-games-to-play-on-christmas-recommended-by-the-community",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
+  "headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
+  "rewritten": false,
+  "description": "Here are some great games to play with family and friends on the Steam Deck for Christmas, all recommended by you guys.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.443735,
+  "first_seen": "2026-12-25T15:47:05Z",
+  "last_updated": "2026-12-26T17:12:29Z",
   "pulse": [
    0,
    0,
@@ -383,84 +525,9 @@
   "topics": [
    "android"
   ],
-  "score": 0.494563,
+  "score": 0.362644,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-26T00:22:25Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
-  "article_ids": [
-   "415dc6b27cebc21ccfa2aada51106e934cbe9256",
-   "072285adbe003b6ede6c64e5168fefc5ed548a39"
-  ],
-  "lead_article_id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
-  "url": "https://steamdeckhq.com/news/the-best-steam-deck-games-to-play-on-christmas-recommended-by-the-community",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
-  "headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
-  "rewritten": false,
-  "description": "Here are some great games to play with family and friends on the Steam Deck for Christmas, all recommended by you guys.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.492082,
-  "first_seen": "2026-12-25T15:47:05Z",
-  "last_updated": "2026-12-26T17:12:29Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
-  "article_ids": [
-   "4c40ba823d39d829412f5eb36b779f57d5653d25",
-   "9e4d40b3417ac92aea5bd0b5870000f970120ade",
-   "31c0352908d5dfe10a2b8158a9afb1bd69239e9c",
-   "34b546054bc0c16e641f769320918d6db3303457",
-   "082b4b9f8dd0e10d3c857fd4b101e3fe24c18682"
-  ],
-  "lead_article_id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
-  "url": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
-  "headline": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
-  "rewritten": false,
-  "description": "The OneXPlayer 3 is set to get the EVA limited edition, just like some of its predecessors. It will be a special version of the 3-in-1 Windows tablet, featuring a purple and green color theme.",
-  "outlets": [
-   "Notebookcheck",
-   "VideoCardz",
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.354728,
-  "first_seen": "2026-12-25T09:46:00Z",
-  "last_updated": "2026-12-25T12:17:49Z",
   "pulse": [
    0,
    0,
@@ -495,7 +562,7 @@
    "android",
    "linux"
   ],
-  "score": 0.231225,
+  "score": 0.169549,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
   "pulse": [
@@ -527,7 +594,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.190277,
+  "score": 0.139523,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-25T17:15:54Z",
   "pulse": [
@@ -561,7 +628,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.184136,
+  "score": 0.13502,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-25T17:28:42Z",
   "pulse": [
@@ -595,7 +662,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.17666,
+  "score": 0.129538,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -627,7 +694,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.17666,
+  "score": 0.129538,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -659,7 +726,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.176126,
+  "score": 0.129146,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "pulse": [
@@ -691,7 +758,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.128349,
+  "score": 0.094114,
   "first_seen": "2026-12-25T11:21:41Z",
   "last_updated": "2026-12-25T11:21:41Z",
   "pulse": [
@@ -726,7 +793,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.104652,
+  "score": 0.076737,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
   "pulse": [
@@ -761,7 +828,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.057903,
+  "score": 0.042458,
   "first_seen": "2026-12-24T19:39:06Z",
   "last_updated": "2026-12-25T09:17:56Z",
   "pulse": [
@@ -798,7 +865,7 @@
    "android",
    "linux"
   ],
-  "score": 0.04651,
+  "score": 0.034104,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
   "pulse": [
@@ -834,7 +901,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.044404,
+  "score": 0.03256,
   "first_seen": "2026-12-23T09:00:05Z",
   "last_updated": "2026-12-24T21:01:43Z",
   "pulse": [
@@ -869,7 +936,7 @@
    "steam-deck",
    "reviews"
   ],
-  "score": 0.042631,
+  "score": 0.03126,
   "first_seen": "2026-12-25T00:00:00Z",
   "last_updated": "2026-12-25T00:00:00Z",
   "pulse": [
@@ -904,7 +971,7 @@
    "android",
    "linux"
   ],
-  "score": 0.037864,
+  "score": 0.027764,
   "first_seen": "2026-12-24T16:51:07Z",
   "last_updated": "2026-12-24T23:13:24Z",
   "pulse": [
@@ -938,7 +1005,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.037681,
+  "score": 0.02763,
   "first_seen": "2026-12-24T20:00:00Z",
   "last_updated": "2026-12-24T20:00:00Z",
   "pulse": [
@@ -976,7 +1043,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.034782,
+  "score": 0.025504,
   "first_seen": "2026-12-24T06:20:44Z",
   "last_updated": "2026-12-24T07:39:00Z",
   "pulse": [
@@ -1010,7 +1077,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.031917,
+  "score": 0.023404,
   "first_seen": "2026-12-24T19:18:00Z",
   "last_updated": "2026-12-24T19:18:00Z",
   "pulse": [
@@ -1045,7 +1112,7 @@
    "android",
    "linux"
   ],
-  "score": 0.029302,
+  "score": 0.021486,
   "first_seen": "2026-12-24T20:15:53Z",
   "last_updated": "2026-12-24T20:15:53Z",
   "pulse": [
@@ -1079,7 +1146,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.025056,
+  "score": 0.018372,
   "first_seen": "2026-12-24T16:30:23Z",
   "last_updated": "2026-12-24T16:30:23Z",
   "pulse": [
@@ -1113,7 +1180,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.023352,
+  "score": 0.017123,
   "first_seen": "2026-12-24T15:41:37Z",
   "last_updated": "2026-12-24T15:41:37Z",
   "pulse": [
@@ -1145,7 +1212,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01856,
+  "score": 0.01361,
   "first_seen": "2026-12-24T14:24:09Z",
   "last_updated": "2026-12-24T14:24:09Z",
   "pulse": [
@@ -1177,7 +1244,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018481,
+  "score": 0.013551,
   "first_seen": "2026-12-24T12:59:37Z",
   "last_updated": "2026-12-24T12:59:37Z",
   "pulse": [
@@ -1212,7 +1279,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.017962,
+  "score": 0.013171,
   "first_seen": "2026-12-24T14:01:28Z",
   "last_updated": "2026-12-24T14:01:28Z",
   "pulse": [
@@ -1247,7 +1314,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.017921,
+  "score": 0.013141,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-24T16:51:07Z",
   "pulse": [
@@ -1282,7 +1349,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.016067,
+  "score": 0.011782,
   "first_seen": "2026-12-24T08:49:22Z",
   "last_updated": "2026-12-24T15:35:00Z",
   "pulse": [
@@ -1317,7 +1384,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.015076,
+  "score": 0.011055,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-24T13:13:08Z",
   "pulse": [
@@ -1351,7 +1418,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008393,
+  "score": 0.006154,
   "first_seen": "2026-12-24T05:50:03Z",
   "last_updated": "2026-12-24T05:50:03Z",
   "pulse": [
@@ -1387,7 +1454,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.008255,
+  "score": 0.006053,
   "first_seen": "2026-12-23T14:15:28Z",
   "last_updated": "2026-12-23T19:55:27Z",
   "pulse": [
@@ -1423,7 +1490,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.006756,
+  "score": 0.004954,
   "first_seen": "2026-12-23T17:00:00Z",
   "last_updated": "2026-12-23T17:00:00Z",
   "pulse": [
@@ -1459,7 +1526,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.005476,
+  "score": 0.004016,
   "first_seen": "2026-12-23T10:05:00Z",
   "last_updated": "2026-12-23T15:52:53Z",
   "pulse": [
@@ -1493,7 +1560,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.005306,
+  "score": 0.003891,
   "first_seen": "2026-12-23T22:35:31Z",
   "last_updated": "2026-12-23T22:35:31Z",
   "pulse": [
@@ -1525,7 +1592,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004713,
+  "score": 0.003456,
   "first_seen": "2026-12-23T18:54:26Z",
   "last_updated": "2026-12-23T18:54:26Z",
   "pulse": [
@@ -1561,7 +1628,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.004709,
+  "score": 0.003453,
   "first_seen": "2026-12-23T09:17:57Z",
   "last_updated": "2026-12-23T13:15:55Z",
   "pulse": [
@@ -1593,7 +1660,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004097,
+  "score": 0.003004,
   "first_seen": "2026-12-22T10:08:53Z",
   "last_updated": "2026-12-23T17:17:23Z",
   "pulse": [
@@ -1627,7 +1694,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003812,
+  "score": 0.002795,
   "first_seen": "2026-12-23T18:46:25Z",
   "last_updated": "2026-12-23T18:46:25Z",
   "pulse": [
@@ -1663,7 +1730,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003547,
+  "score": 0.002601,
   "first_seen": "2026-12-23T10:52:00Z",
   "last_updated": "2026-12-23T10:52:41Z",
   "pulse": [
@@ -1698,7 +1765,7 @@
    "tinkering",
    "reviews"
   ],
-  "score": 0.003081,
+  "score": 0.002259,
   "first_seen": "2026-12-23T14:00:00Z",
   "last_updated": "2026-12-23T14:00:00Z",
   "pulse": [
@@ -1732,7 +1799,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.00179,
+  "score": 0.001312,
   "first_seen": "2026-12-22T16:01:00Z",
   "last_updated": "2026-12-23T12:00:00Z",
   "pulse": [
@@ -1766,7 +1833,7 @@
   "topics": [
    "tinkering"
   ],
-  "score": 0.001728,
+  "score": 0.001267,
   "first_seen": "2026-12-23T11:00:00Z",
   "last_updated": "2026-12-23T11:00:00Z",
   "pulse": [
@@ -1800,45 +1867,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001499,
+  "score": 0.001099,
   "first_seen": "2026-12-23T09:57:17Z",
   "last_updated": "2026-12-23T09:57:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0ca846daea5899f91c03f6ea598010a701865b94",
-  "article_ids": [
-   "0ca846daea5899f91c03f6ea598010a701865b94",
-   "80e105e0e56050e02d49aa808a4fd4e0e3fa0bc6"
-  ],
-  "lead_article_id": "0ca846daea5899f91c03f6ea598010a701865b94",
-  "url": "https://www.xda-developers.com/retro-emulation-beats-steam-library-every-time-modern-games-reason-why",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "Retro emulation beats my Steam library every time, and modern games are the reason why",
-  "headline": "Retro emulation beats my Steam library every time, and modern games are the reason why",
-  "rewritten": false,
-  "description": "There may be a lot to love in modern games, but retro gaming is what I keep coming back to time and time again, and I have no regrets.",
-  "outlets": [
-   "XDA",
-   "Google News (emulation)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.001268,
-  "first_seen": "2026-12-21T20:39:08Z",
-  "last_updated": "2026-12-22T23:00:20Z",
   "pulse": [
    0,
    0,
@@ -1870,43 +1901,9 @@
   "topics": [
    "android"
   ],
-  "score": 0.000919,
+  "score": 0.000674,
   "first_seen": "2026-12-23T00:02:09Z",
   "last_updated": "2026-12-23T00:02:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "76a423d57314ae6201fd6ab0d4c79e01fce8f4bc",
-  "article_ids": [
-   "76a423d57314ae6201fd6ab0d4c79e01fce8f4bc"
-  ],
-  "lead_article_id": "76a423d57314ae6201fd6ab0d4c79e01fce8f4bc",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXpuX2o0Z2x0Y19UQVUxbjRSVTlCRkwxUnE5bHRad193dElzdnBFVFh0S2xRME5vRVB1NF9idzNwSFFNYy1hcUJxV2oyTmRleTR3d2JGRFBQM2l1Um53MG5WUVVHOUpBeFhLbGhCeXV3eE9qUm1ad0Y1NjI0SEJCVXBwQ3ZSdlV2SWNj",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "GameNative Brings PC Gaming to iPad Without Jailbreak",
-  "headline": "GameNative Brings PC Gaming to iPad Without Jailbreak",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.000477,
-  "first_seen": "2026-12-22T20:43:35Z",
-  "last_updated": "2026-12-22T20:43:35Z",
   "pulse": [
    0,
    0,
