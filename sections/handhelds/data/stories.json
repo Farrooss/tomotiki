@@ -1,5 +1,44 @@
 [
  {
+  "id": "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
+  "article_ids": [
+   "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
+   "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
+   "a034077a5e0c844fbc242f50f594a09a54fe8f98",
+   "138db468da54f200a44779c22107cb4c5ebbf915"
+  ],
+  "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
+  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
+  "headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
+  "rewritten": false,
+  "description": "Retroid delivers a Christmas surprise, confirming that Pocket Flip 3 pre-orders open December 28 with prices ranging from $279 to $359.",
+  "outlets": [
+   "Retro Handhelds",
+   "Retro Dodo",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "android"
+  ],
+  "score": 2.218927,
+  "first_seen": "2026-12-25T20:22:15Z",
+  "last_updated": "2026-12-26T14:49:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
   "article_ids": [
    "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
@@ -21,7 +60,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.969528,
+  "score": 1.727845,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-26T13:44:06Z",
   "pulse": [
@@ -29,43 +68,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
-  "article_ids": [
-   "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
-   "a034077a5e0c844fbc242f50f594a09a54fe8f98",
-   "138db468da54f200a44779c22107cb4c5ebbf915"
-  ],
-  "lead_article_id": "a034077a5e0c844fbc242f50f594a09a54fe8f98",
-  "url": "https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date",
-  "source_name": "Retro Dodo",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date",
-  "headline": "Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date",
-  "rewritten": false,
-  "description": "I'll be honest, I was surprised to see Retroid announce this device so swiftly after their Pocket Duo started landing in customers' hands, not because I think Duo fans would have wanted this but because I believe it's a…",
-  "outlets": [
-   "Retro Dodo",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "android"
-  ],
-  "score": 1.746649,
-  "first_seen": "2026-12-25T20:22:15Z",
-  "last_updated": "2026-12-26T14:49:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   2,
    0,
    0,
    0,
@@ -90,11 +92,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.067014,
+  "score": 0.93608,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "pulse": [
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "be7ed2e6863d833df262f6c1a79c5abc1250a856",
+  "article_ids": [
+   "be7ed2e6863d833df262f6c1a79c5abc1250a856"
+  ],
+  "lead_article_id": "be7ed2e6863d833df262f6c1a79c5abc1250a856",
+  "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/your-gaming-handheld-pc-makes-a-great-local-ai-box",
+  "source_name": "Windows Central",
+  "first_reported_by": "Windows Central",
+  "original_headline": "A handheld really can be a do-it-all PC, even when it comes to local AI",
+  "headline": "A handheld really can be a do-it-all PC, even when it comes to local AI",
+  "rewritten": false,
+  "description": "Seeing someone running a fairly hefty local AI model on a Lenovo Legion Go S is a reminder that your handheld gaming PC can be for so much more than games.",
+  "outlets": [
+   "Windows Central"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.906063,
+  "first_seen": "2026-12-26T17:00:00Z",
+  "last_updated": "2026-12-26T17:00:00Z",
+  "pulse": [
+   0,
    0,
    0,
    0,
@@ -128,12 +162,12 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 1.009746,
+  "score": 0.885839,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -160,7 +194,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.005666,
+  "score": 0.882259,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-26T12:00:00Z",
   "pulse": [
@@ -192,9 +226,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.977115,
+  "score": 0.857212,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "19c0e08b9a1e4a48e1623de8997058e37936506d",
+  "article_ids": [
+   "19c0e08b9a1e4a48e1623de8997058e37936506d"
+  ],
+  "lead_article_id": "19c0e08b9a1e4a48e1623de8997058e37936506d",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlkZGtIY2N2c3hCR3VsZTBfTkJxcXpQb21LLVNMeGo4dFdXMTFNNHBwM1Z6MHozVEF0WHp3eWJHS0doRGROalZuQ3FsWldUZGJwVWJPWXFlOGVFWjEzLXZLVXlTZ0prdnVWQ000cm9MeGJoMXVCdWpFbUw1ZERNaWRGODRFRzFXckVQYXlLUjhCTGJKYUVaQUlLbnhUdUx3S3VCS2xaVzNKSVBq",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retro Handhelds Weekly: Retroid, GammaOS, and WatermelonU Deliver Some Holiday Cheer",
+  "headline": "Retro Handhelds Weekly: Retroid, GammaOS, and WatermelonU Deliver Some Holiday Cheer",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.836256,
+  "first_seen": "2026-12-26T16:00:00Z",
+  "last_updated": "2026-12-26T16:00:00Z",
   "pulse": [
    0,
    0,
@@ -227,9 +295,132 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.936966,
+  "score": 0.821989,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
+  "article_ids": [
+   "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
+   "df0b780385e5626906da075dccb216722e3c8f71",
+   "f95fa2ad3dc682c6e14a95581b1eef35f7760f13"
+  ],
+  "lead_article_id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
+  "url": "https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost",
+  "headline": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost",
+  "rewritten": false,
+  "description": "WatermelonU brings new life to Wii U emulation on Android, with a handheld-focused interface and numerous game compatibility improvements.",
+  "outlets": [
+   "Retro Handhelds",
+   "Google News (emulation)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "emulation",
+   "android"
+  ],
+  "score": 0.514344,
+  "first_seen": "2026-12-24T16:10:53Z",
+  "last_updated": "2026-12-26T16:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
+  "article_ids": [
+   "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
+   "052c7385eb38cfddf39eb139e74015d0f57535d7",
+   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
+   "190d865a15b413b483fe1487d5eed16f212b05fa",
+   "79310f73f22efa96f284b37c54b9d05e10147a22",
+   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
+   "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
+   "3d7a62934118122dc6c95f526e4775a6bdb688c2",
+   "8e180e8e989f21bd23d797a63cd1024174e7154d",
+   "5e1a06537d998aa47aaf3b190ae3906b68789a44",
+   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
+   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
+   "605ed3940f40db87690ba2e9bd39979b4016b383",
+   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
+   "fa32ca3db6fd1a122489cb65b1475d6fecb19866"
+  ],
+  "lead_article_id": "3d7a62934118122dc6c95f526e4775a6bdb688c2",
+  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
+  "headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
+  "rewritten": false,
+  "description": "Retroid has revealed three key Pocket Flip 3 specs, giving us a better idea of how its upcoming clamshell stacks up against the competition.",
+  "outlets": [
+   "Retro Handhelds",
+   "Notebookcheck",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "android"
+  ],
+  "score": 0.494563,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-26T00:22:25Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
+  "article_ids": [
+   "415dc6b27cebc21ccfa2aada51106e934cbe9256",
+   "072285adbe003b6ede6c64e5168fefc5ed548a39"
+  ],
+  "lead_article_id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
+  "url": "https://steamdeckhq.com/news/the-best-steam-deck-games-to-play-on-christmas-recommended-by-the-community",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
+  "headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
+  "rewritten": false,
+  "description": "Here are some great games to play with family and friends on the Steam Deck for Christmas, all recommended by you guys.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.492082,
+  "first_seen": "2026-12-25T15:47:05Z",
+  "last_updated": "2026-12-26T17:12:29Z",
   "pulse": [
    0,
    0,
@@ -267,157 +458,9 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.525373,
+  "score": 0.354728,
   "first_seen": "2026-12-25T09:46:00Z",
   "last_updated": "2026-12-25T12:17:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
-  "article_ids": [
-   "f3383ce689d2e0893a5c3e80b592d23f00223070",
-   "d1d24969b4d4be1e14a0af15445af54ad28056f6",
-   "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
-   "052c7385eb38cfddf39eb139e74015d0f57535d7",
-   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
-   "79310f73f22efa96f284b37c54b9d05e10147a22",
-   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
-   "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
-   "3d7a62934118122dc6c95f526e4775a6bdb688c2",
-   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
-   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
-   "605ed3940f40db87690ba2e9bd39979b4016b383"
-  ],
-  "lead_article_id": "3d7a62934118122dc6c95f526e4775a6bdb688c2",
-  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
-  "headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
-  "rewritten": false,
-  "description": "Retroid has revealed three key Pocket Flip 3 specs, giving us a better idea of how its upcoming clamshell stacks up against the competition.",
-  "outlets": [
-   "Retro Handhelds",
-   "Android Authority",
-   "Notebookcheck",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "android"
-  ],
-  "score": 0.353108,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-25T10:53:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
-  "article_ids": [
-   "7f8fa107405ce0251638f10db26534739c24ffe9"
-  ],
-  "lead_article_id": "7f8fa107405ce0251638f10db26534739c24ffe9",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUZMOW1jbk5SeVNnbmMzTWhLS3BHNVRFRVlfVy1kR0dLWEpVZmxZZGVMUTdXSUg5UzhIc0EybDJfdVo5TWdTeXdyRVJhWFB6eXNzTWFVaUc2ODJ6OVJtdDB1bVJGNXJ6dDVKSmRYeS1RX3RVZnd3NmJkTFVQbTBRRjVSSml4VXYtTlNlb1FIZDRCU2RNaTBTNTNaSklWMzFLd3BQV0RFcEhOTlhISDQtcGpjc3dYdkRLUWdldQ",
-  "source_name": "VideoCardz",
-  "first_reported_by": "VideoCardz",
-  "original_headline": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
-  "headline": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "VideoCardz"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.281812,
-  "first_seen": "2026-12-25T17:15:54Z",
-  "last_updated": "2026-12-25T17:15:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
-  "article_ids": [
-   "415dc6b27cebc21ccfa2aada51106e934cbe9256"
-  ],
-  "lead_article_id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
-  "url": "https://steamdeckhq.com/news/the-best-steam-deck-games-to-play-on-christmas-recommended-by-the-community",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
-  "headline": "The Best Steam Deck Games To Play on Christmas – Recommended By The Community",
-  "rewritten": false,
-  "description": "Here are some great games to play with family and friends on the Steam Deck for Christmas, all recommended by you guys.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.278876,
-  "first_seen": "2026-12-25T15:47:05Z",
-  "last_updated": "2026-12-25T15:47:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5334452461a8dd27f5253400b7c14087a31800ea",
-  "article_ids": [
-   "5334452461a8dd27f5253400b7c14087a31800ea"
-  ],
-  "lead_article_id": "5334452461a8dd27f5253400b7c14087a31800ea",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MSU1nMjJPTjYxTGNiZGpLekpEUHoxWVBQNDJwbGRGVFJ5cW1EZGh0ZEJTdks0WlpZLXRJakl4cjBXVUt5",
-  "source_name": "Google News (Linux handhelds)",
-  "first_reported_by": "Google News (Linux handhelds)",
-  "original_headline": "Anbernic owners report storage-wear estimates up to 60%. That needs explaining.",
-  "headline": "Anbernic owners report storage-wear estimates up to 60%. That needs explaining.",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Linux handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "linux"
-  ],
-  "score": 0.272716,
-  "first_seen": "2026-12-25T17:28:42Z",
-  "last_updated": "2026-12-25T17:28:42Z",
   "pulse": [
    0,
    0,
@@ -452,9 +495,75 @@
    "android",
    "linux"
   ],
-  "score": 0.268219,
+  "score": 0.231225,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
+  "article_ids": [
+   "7f8fa107405ce0251638f10db26534739c24ffe9"
+  ],
+  "lead_article_id": "7f8fa107405ce0251638f10db26534739c24ffe9",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUZMOW1jbk5SeVNnbmMzTWhLS3BHNVRFRVlfVy1kR0dLWEpVZmxZZGVMUTdXSUg5UzhIc0EybDJfdVo5TWdTeXdyRVJhWFB6eXNzTWFVaUc2ODJ6OVJtdDB1bVJGNXJ6dDVKSmRYeS1RX3RVZnd3NmJkTFVQbTBRRjVSSml4VXYtTlNlb1FIZDRCU2RNaTBTNTNaSklWMzFLd3BQV0RFcEhOTlhISDQtcGpjc3dYdkRLUWdldQ",
+  "source_name": "VideoCardz",
+  "first_reported_by": "VideoCardz",
+  "original_headline": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
+  "headline": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "VideoCardz"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.190277,
+  "first_seen": "2026-12-25T17:15:54Z",
+  "last_updated": "2026-12-25T17:15:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5334452461a8dd27f5253400b7c14087a31800ea",
+  "article_ids": [
+   "5334452461a8dd27f5253400b7c14087a31800ea"
+  ],
+  "lead_article_id": "5334452461a8dd27f5253400b7c14087a31800ea",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MSU1nMjJPTjYxTGNiZGpLekpEUHoxWVBQNDJwbGRGVFJ5cW1EZGh0ZEJTdks0WlpZLXRJakl4cjBXVUt5",
+  "source_name": "Google News (Linux handhelds)",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "Anbernic owners report storage-wear estimates up to 60%. That needs explaining.",
+  "headline": "Anbernic owners report storage-wear estimates up to 60%. That needs explaining.",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "linux"
+  ],
+  "score": 0.184136,
+  "first_seen": "2026-12-25T17:28:42Z",
+  "last_updated": "2026-12-25T17:28:42Z",
   "pulse": [
    0,
    0,
@@ -486,7 +595,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.261644,
+  "score": 0.17666,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -518,7 +627,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.261644,
+  "score": 0.17666,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -550,7 +659,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.260852,
+  "score": 0.176126,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "pulse": [
@@ -582,7 +691,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.190093,
+  "score": 0.128349,
   "first_seen": "2026-12-25T11:21:41Z",
   "last_updated": "2026-12-25T11:21:41Z",
   "pulse": [
@@ -617,47 +726,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.154996,
+  "score": 0.104652,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "190d865a15b413b483fe1487d5eed16f212b05fa",
-  "article_ids": [
-   "190d865a15b413b483fe1487d5eed16f212b05fa",
-   "8e180e8e989f21bd23d797a63cd1024174e7154d",
-   "5e1a06537d998aa47aaf3b190ae3906b68789a44",
-   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
-   "fa32ca3db6fd1a122489cb65b1475d6fecb19866"
-  ],
-  "lead_article_id": "190d865a15b413b483fe1487d5eed16f212b05fa",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnFyZVZFaWRlcE4wOTI2bS1CSzRHcXFyR0Fqa1loeTdvUGRtREFnUlo1dmRHUDlSYjBhbi13LVJGZERvYk0xVkQ4OVVOZFBXSWZQRmJHUllTY0thX2FqWVJyLWUzaHpnYktaM0xBOHBFTzBXczhTS3FlVlRCZXp6Tl9XUFpKSmxNUzRfVkQyRF8xLUhIT2JmcEpySnJnTFJ1eE13dXZRUQ",
-  "source_name": "Google News (Android handhelds)",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket's new handheld is shown off in all its glory",
-  "headline": "Retroid Pocket's new handheld is shown off in all its glory",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "android"
-  ],
-  "score": 0.105075,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-26T00:22:25Z",
   "pulse": [
    0,
    0,
@@ -690,45 +761,9 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.085757,
+  "score": 0.057903,
   "first_seen": "2026-12-24T19:39:06Z",
   "last_updated": "2026-12-25T09:17:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
-  "article_ids": [
-   "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
-   "df0b780385e5626906da075dccb216722e3c8f71"
-  ],
-  "lead_article_id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
-  "url": "https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost",
-  "headline": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost",
-  "rewritten": false,
-  "description": "WatermelonU brings new life to Wii U emulation on Android, with a handheld-focused interface and numerous game compatibility improvements.",
-  "outlets": [
-   "Retro Handhelds",
-   "Google News (emulation)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.074562,
-  "first_seen": "2026-12-24T16:10:53Z",
-  "last_updated": "2026-12-24T16:10:53Z",
   "pulse": [
    0,
    0,
@@ -763,7 +798,7 @@
    "android",
    "linux"
   ],
-  "score": 0.068884,
+  "score": 0.04651,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
   "pulse": [
@@ -799,7 +834,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.065765,
+  "score": 0.044404,
   "first_seen": "2026-12-23T09:00:05Z",
   "last_updated": "2026-12-24T21:01:43Z",
   "pulse": [
@@ -834,7 +869,7 @@
    "steam-deck",
    "reviews"
   ],
-  "score": 0.063139,
+  "score": 0.042631,
   "first_seen": "2026-12-25T00:00:00Z",
   "last_updated": "2026-12-25T00:00:00Z",
   "pulse": [
@@ -869,7 +904,7 @@
    "android",
    "linux"
   ],
-  "score": 0.056079,
+  "score": 0.037864,
   "first_seen": "2026-12-24T16:51:07Z",
   "last_updated": "2026-12-24T23:13:24Z",
   "pulse": [
@@ -903,7 +938,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.055808,
+  "score": 0.037681,
   "first_seen": "2026-12-24T20:00:00Z",
   "last_updated": "2026-12-24T20:00:00Z",
   "pulse": [
@@ -941,7 +976,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.051515,
+  "score": 0.034782,
   "first_seen": "2026-12-24T06:20:44Z",
   "last_updated": "2026-12-24T07:39:00Z",
   "pulse": [
@@ -975,7 +1010,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.047271,
+  "score": 0.031917,
   "first_seen": "2026-12-24T19:18:00Z",
   "last_updated": "2026-12-24T19:18:00Z",
   "pulse": [
@@ -1010,7 +1045,7 @@
    "android",
    "linux"
   ],
-  "score": 0.043398,
+  "score": 0.029302,
   "first_seen": "2026-12-24T20:15:53Z",
   "last_updated": "2026-12-24T20:15:53Z",
   "pulse": [
@@ -1044,7 +1079,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.037109,
+  "score": 0.025056,
   "first_seen": "2026-12-24T16:30:23Z",
   "last_updated": "2026-12-24T16:30:23Z",
   "pulse": [
@@ -1078,7 +1113,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.034585,
+  "score": 0.023352,
   "first_seen": "2026-12-24T15:41:37Z",
   "last_updated": "2026-12-24T15:41:37Z",
   "pulse": [
@@ -1110,7 +1145,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027489,
+  "score": 0.01856,
   "first_seen": "2026-12-24T14:24:09Z",
   "last_updated": "2026-12-24T14:24:09Z",
   "pulse": [
@@ -1142,7 +1177,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027371,
+  "score": 0.018481,
   "first_seen": "2026-12-24T12:59:37Z",
   "last_updated": "2026-12-24T12:59:37Z",
   "pulse": [
@@ -1177,7 +1212,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.026603,
+  "score": 0.017962,
   "first_seen": "2026-12-24T14:01:28Z",
   "last_updated": "2026-12-24T14:01:28Z",
   "pulse": [
@@ -1212,7 +1247,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.026542,
+  "score": 0.017921,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-24T16:51:07Z",
   "pulse": [
@@ -1247,7 +1282,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.023797,
+  "score": 0.016067,
   "first_seen": "2026-12-24T08:49:22Z",
   "last_updated": "2026-12-24T15:35:00Z",
   "pulse": [
@@ -1282,7 +1317,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.022329,
+  "score": 0.015076,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-24T13:13:08Z",
   "pulse": [
@@ -1316,7 +1351,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.01243,
+  "score": 0.008393,
   "first_seen": "2026-12-24T05:50:03Z",
   "last_updated": "2026-12-24T05:50:03Z",
   "pulse": [
@@ -1352,7 +1387,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.012226,
+  "score": 0.008255,
   "first_seen": "2026-12-23T14:15:28Z",
   "last_updated": "2026-12-23T19:55:27Z",
   "pulse": [
@@ -1388,7 +1423,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.010005,
+  "score": 0.006756,
   "first_seen": "2026-12-23T17:00:00Z",
   "last_updated": "2026-12-23T17:00:00Z",
   "pulse": [
@@ -1424,7 +1459,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.008111,
+  "score": 0.005476,
   "first_seen": "2026-12-23T10:05:00Z",
   "last_updated": "2026-12-23T15:52:53Z",
   "pulse": [
@@ -1458,7 +1493,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.007859,
+  "score": 0.005306,
   "first_seen": "2026-12-23T22:35:31Z",
   "last_updated": "2026-12-23T22:35:31Z",
   "pulse": [
@@ -1490,7 +1525,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00698,
+  "score": 0.004713,
   "first_seen": "2026-12-23T18:54:26Z",
   "last_updated": "2026-12-23T18:54:26Z",
   "pulse": [
@@ -1526,7 +1561,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.006974,
+  "score": 0.004709,
   "first_seen": "2026-12-23T09:17:57Z",
   "last_updated": "2026-12-23T13:15:55Z",
   "pulse": [
@@ -1558,7 +1593,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006068,
+  "score": 0.004097,
   "first_seen": "2026-12-22T10:08:53Z",
   "last_updated": "2026-12-23T17:17:23Z",
   "pulse": [
@@ -1592,7 +1627,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.005645,
+  "score": 0.003812,
   "first_seen": "2026-12-23T18:46:25Z",
   "last_updated": "2026-12-23T18:46:25Z",
   "pulse": [
@@ -1628,7 +1663,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.005253,
+  "score": 0.003547,
   "first_seen": "2026-12-23T10:52:00Z",
   "last_updated": "2026-12-23T10:52:41Z",
   "pulse": [
@@ -1663,7 +1698,7 @@
    "tinkering",
    "reviews"
   ],
-  "score": 0.004563,
+  "score": 0.003081,
   "first_seen": "2026-12-23T14:00:00Z",
   "last_updated": "2026-12-23T14:00:00Z",
   "pulse": [
@@ -1678,29 +1713,26 @@
   ]
  },
  {
-  "id": "a4bc02047043b8dddae9e12721335be123ec556c",
+  "id": "a6e6e7d7cac3ea3957260bd238cb197028dbc1a0",
   "article_ids": [
-   "a4bc02047043b8dddae9e12721335be123ec556c",
-   "b764366739d1cf3dc6a9d5af4c2230beb536b193",
    "a6e6e7d7cac3ea3957260bd238cb197028dbc1a0"
   ],
-  "lead_article_id": "a4bc02047043b8dddae9e12721335be123ec556c",
-  "url": "https://www.notebookcheck.net/Retroid-Pocket-Nova-finally-lands-on-Amazon-but-with-a-higher-price-tag.1486296.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Retroid Pocket Nova finally lands on Amazon, but with a higher price tag",
-  "headline": "Retroid Pocket Nova finally lands on Amazon, but with a higher price tag",
+  "lead_article_id": "a6e6e7d7cac3ea3957260bd238cb197028dbc1a0",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUdTNpQjJ3WXNVVUVZRGZNa242VC1GYjJOTUFiam90dThOc3Q2QnVvUm16SGRrTm5CN1BJSDJFTFF4Uk5xcmRPQ2tDbzdlN1h6QVFxZnMyZ09TX0o2TEh1cmpHVmZFT2prUkpPNHV0SXJrQQ",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid’s Pocket Nova Is Finally Easier to Buy",
+  "headline": "Retroid’s Pocket Nova Is Finally Easier to Buy",
   "rewritten": false,
-  "description": "Retroid has begun selling the Pocket Nova on Amazon through its official storefront. However, the 4:3 handheld, which launched in the middle of the year, is available in a single configuration, and it costs more than on…",
+  "description": "",
   "outlets": [
-   "Notebookcheck",
    "Google News (Android handhelds)"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
    "android"
   ],
-  "score": 0.003251,
+  "score": 0.00179,
   "first_seen": "2026-12-22T16:01:00Z",
   "last_updated": "2026-12-23T12:00:00Z",
   "pulse": [
@@ -1734,7 +1766,7 @@
   "topics": [
    "tinkering"
   ],
-  "score": 0.002559,
+  "score": 0.001728,
   "first_seen": "2026-12-23T11:00:00Z",
   "last_updated": "2026-12-23T11:00:00Z",
   "pulse": [
@@ -1768,7 +1800,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.00222,
+  "score": 0.001499,
   "first_seen": "2026-12-23T09:57:17Z",
   "last_updated": "2026-12-23T09:57:17Z",
   "pulse": [
@@ -1804,7 +1836,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001878,
+  "score": 0.001268,
   "first_seen": "2026-12-21T20:39:08Z",
   "last_updated": "2026-12-22T23:00:20Z",
   "pulse": [
@@ -1838,7 +1870,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.001361,
+  "score": 0.000919,
   "first_seen": "2026-12-23T00:02:09Z",
   "last_updated": "2026-12-23T00:02:09Z",
   "pulse": [
@@ -1872,75 +1904,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.000706,
+  "score": 0.000477,
   "first_seen": "2026-12-22T20:43:35Z",
   "last_updated": "2026-12-22T20:43:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f95ab2ac7b9dd45bda622e622dc575978170adf3",
-  "article_ids": [
-   "f95ab2ac7b9dd45bda622e622dc575978170adf3"
-  ],
-  "lead_article_id": "f95ab2ac7b9dd45bda622e622dc575978170adf3",
-  "url": "https://steamdeckhq.com/news/steam-deck-sales-low-in-2026",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "Analysis of Steam Deck Sales in 2026 Paints a Very Grim Picture",
-  "headline": "Analysis of Steam Deck Sales in 2026 Paints a Very Grim Picture",
-  "rewritten": false,
-  "description": "2026 has not been kind to the Steam Deck, as analysis of this year's sales from Boiling Steam show staggering downward trends.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.000654,
-  "first_seen": "2026-12-17T18:25:00Z",
-  "last_updated": "2026-12-22T17:54:11Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9557e3ea2d86258fb5e2be7cb0988a11c79c0fee",
-  "article_ids": [
-   "9557e3ea2d86258fb5e2be7cb0988a11c79c0fee"
-  ],
-  "lead_article_id": "9557e3ea2d86258fb5e2be7cb0988a11c79c0fee",
-  "url": "https://steamdeckhq.com/news/lsfg-vk-officially-adds-support-for-lsfg-4-0",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "LSFG-VK Officially Adds Support For The New LSFG 4.0 Model",
-  "headline": "LSFG-VK Officially Adds Support For The New LSFG 4.0 Model",
-  "rewritten": false,
-  "description": "LSFG-VK has gotten an update that adds support for the new LSFG 4 frame generation model and HDR support.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000576,
-  "first_seen": "2026-12-20T13:56:40Z",
-  "last_updated": "2026-12-22T16:25:59Z",
   "pulse": [
    0,
    0,
