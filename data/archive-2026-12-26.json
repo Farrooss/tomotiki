@@ -1,5 +1,41 @@
 [
  {
+  "id": "a84a4b7937fca033df86d0ac3209227928e767e9",
+  "article_ids": [
+   "a84a4b7937fca033df86d0ac3209227928e767e9",
+   "409121e6eebcbb9df944ee5a06643c0516c93941",
+   "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0",
+   "9fc027467d47a177cf11913b364a752645ab0116",
+   "8ea224018d40931d596e6a792425fa0401eb89cc"
+  ],
+  "lead_article_id": "9fc027467d47a177cf11913b364a752645ab0116",
+  "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "TechRadar",
+  "original_headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+  "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+  "rewritten": false,
+  "description": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+  "outlets": [
+   "The New York Times",
+   "The Information",
+   "TechRadar",
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "score": 3.961978,
+  "first_seen": "2026-12-26T12:30:00Z",
+  "last_updated": "2026-12-26T19:49:00Z",
+  "peak_score": 3.961978,
+  "best_rank": 1,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
   "id": "fe22329a900c5aad780ce33bb525d2036c2e6f91",
   "article_ids": [
    "fe22329a900c5aad780ce33bb525d2036c2e6f91",
@@ -29,45 +65,12 @@
   "topics": [
    "ai"
   ],
-  "score": 2.305254,
+  "score": 1.714802,
   "first_seen": "2026-12-25T15:10:36Z",
   "last_updated": "2026-12-26T14:31:00Z",
   "peak_score": 3.178187,
   "best_rank": 1,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
- },
- {
-  "id": "a84a4b7937fca033df86d0ac3209227928e767e9",
-  "article_ids": [
-   "a84a4b7937fca033df86d0ac3209227928e767e9",
-   "409121e6eebcbb9df944ee5a06643c0516c93941",
-   "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0"
-  ],
-  "lead_article_id": "409121e6eebcbb9df944ee5a06643c0516c93941",
-  "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
-  "source_name": "The Information",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
-  "headline": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
-  "rewritten": false,
-  "description": "Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday.",
-  "outlets": [
-   "The Information",
-   "TechRadar",
-   "The Next Web"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "social",
-   "business"
-  ],
-  "score": 2.768131,
-  "first_seen": "2026-12-26T12:30:00Z",
-  "last_updated": "2026-12-26T15:25:39Z",
-  "peak_score": 2.768131,
-  "best_rank": 1,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "c9983b71baa2d478f47b51a5cd8a4b870ea42856",
@@ -93,12 +96,12 @@
   "topics": [
    "microsoft"
   ],
-  "score": 2.495376,
+  "score": 1.920578,
   "first_seen": "2026-12-26T08:18:01Z",
   "last_updated": "2026-12-26T15:15:00Z",
   "peak_score": 2.495376,
   "best_rank": 2,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "e2475d43832b8f003114b1fc72ad1368f68af982",
@@ -124,12 +127,83 @@
   "topics": [
    "ai"
   ],
-  "score": 2.328462,
+  "score": 1.792112,
   "first_seen": "2026-12-26T09:00:00Z",
   "last_updated": "2026-12-26T15:01:03Z",
   "peak_score": 2.328462,
   "best_rank": 3,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "51ff8c4107c245efe334048aa188477ee8bb4c8d",
+  "article_ids": [
+   "51ff8c4107c245efe334048aa188477ee8bb4c8d",
+   "89c144aa7398d08ff8bfa2e53ecda0d845bcbab2",
+   "490117fb952e7f3fc5cae874f9fe61a21128168a",
+   "12b161a32d72862d0d95fef18008d9b587f213cb",
+   "41a75fb43d1a0c97a333597ab865820bc5d2d2f9"
+  ],
+  "lead_article_id": "490117fb952e7f3fc5cae874f9fe61a21128168a",
+  "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
+  "source_name": "The Information",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "Coinbase Confirms Hack of Corporate Funds",
+  "headline": "Coinbase Confirms Hack of Corporate Funds",
+  "rewritten": false,
+  "description": "Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.",
+  "outlets": [
+   "The Information",
+   "BleepingComputer",
+   "CoinDesk",
+   "The Block",
+   "The Hacker News"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security",
+   "crypto",
+   "business"
+  ],
+  "score": 2.297372,
+  "first_seen": "2026-12-25T14:24:30Z",
+  "last_updated": "2026-12-26T18:12:39Z",
+  "peak_score": 2.297372,
+  "best_rank": 2,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "6551f04a5d988ac771f5255d4cb6b5195198afa0",
+  "article_ids": [
+   "8eeed2b30fd5c5ba67fbaef0079fa92ca5684d28",
+   "f47b6b852369f39bb2b490586bfa8596926b9f70",
+   "6551f04a5d988ac771f5255d4cb6b5195198afa0",
+   "fc0b80cb7d7c5bdac453db6c76f8c4d8465eabf0"
+  ],
+  "lead_article_id": "fc0b80cb7d7c5bdac453db6c76f8c4d8465eabf0",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+  "source_name": "TechCrunch",
+  "first_reported_by": "CNET",
+  "original_headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "rewritten": false,
+  "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "outlets": [
+   "TechCrunch",
+   "CNET",
+   "Neowin",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "science"
+  ],
+  "score": 2.027251,
+  "first_seen": "2026-12-25T14:00:28Z",
+  "last_updated": "2026-12-26T18:25:12Z",
+  "peak_score": 2.027251,
+  "best_rank": 3,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "4516e9bb1c03a7377f63531d19c84cd50e683022",
@@ -153,12 +227,12 @@
   "topics": [
    "mobile"
   ],
-  "score": 2.005081,
+  "score": 1.543221,
   "first_seen": "2026-12-26T13:00:13Z",
   "last_updated": "2026-12-26T15:45:00Z",
   "peak_score": 2.005081,
   "best_rank": 5,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "1c4948af9d47deb1aa7031eb92766b4c441e74a8",
@@ -182,12 +256,41 @@
   "topics": [
    "business"
   ],
-  "score": 1.992773,
+  "score": 1.533748,
   "first_seen": "2026-12-26T12:17:06Z",
   "last_updated": "2026-12-26T15:35:00Z",
   "peak_score": 1.992773,
   "best_rank": 6,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "cf801acb72aeb46faa8e55f0a7406b07779266aa",
+  "article_ids": [
+   "cf801acb72aeb46faa8e55f0a7406b07779266aa",
+   "a8fa35acdfd3d26509e49555fe5228be593a575c"
+  ],
+  "lead_article_id": "a8fa35acdfd3d26509e49555fe5228be593a575c",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONVAzVE9rbXE4TGlWUHhlLXZwa0p5dUlTVDJQQjB5WDV1ME9vVjNEVlU3QzZ2ZWRJY2lVM09yc2FTd21CRkFVSmdIb1hFNG5Fcm1KaGRqZndveUJMQmZiS3NmQk41STRwQXpMenpFOUttVzJWWElCUWlZdzRTbE1YZjVpaHVIRkFTd1AwaDhOYTA",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "Axios",
+  "original_headline": "AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23",
+  "headline": "AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "Axios"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.961343,
+  "first_seen": "2026-12-26T11:57:37Z",
+  "last_updated": "2026-12-26T20:25:48Z",
+  "peak_score": 1.961343,
+  "best_rank": 4,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "3a61693128e1cbdc10499f03c09bd61c70c57a56",
@@ -215,47 +318,12 @@
    "mobile",
    "apple"
   ],
-  "score": 1.944468,
+  "score": 1.496569,
   "first_seen": "2026-12-25T03:13:44Z",
   "last_updated": "2026-12-26T14:55:11Z",
   "peak_score": 1.944468,
   "best_rank": 7,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
- },
- {
-  "id": "51ff8c4107c245efe334048aa188477ee8bb4c8d",
-  "article_ids": [
-   "51ff8c4107c245efe334048aa188477ee8bb4c8d",
-   "89c144aa7398d08ff8bfa2e53ecda0d845bcbab2",
-   "490117fb952e7f3fc5cae874f9fe61a21128168a",
-   "12b161a32d72862d0d95fef18008d9b587f213cb"
-  ],
-  "lead_article_id": "490117fb952e7f3fc5cae874f9fe61a21128168a",
-  "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
-  "source_name": "The Information",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Coinbase Confirms Hack of Corporate Funds",
-  "headline": "Coinbase Confirms Hack of Corporate Funds",
-  "rewritten": false,
-  "description": "Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.",
-  "outlets": [
-   "The Information",
-   "BleepingComputer",
-   "CoinDesk",
-   "The Hacker News"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "security",
-   "crypto",
-   "business"
-  ],
-  "score": 1.866891,
-  "first_seen": "2026-12-25T14:24:30Z",
-  "last_updated": "2026-12-26T15:32:34Z",
-  "peak_score": 1.866891,
-  "best_rank": 5,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "e9c0c200525beeee4759e9bb7f325caf3a411d6e",
@@ -281,12 +349,12 @@
    "ev",
    "policy"
   ],
-  "score": 1.849859,
+  "score": 1.423753,
   "first_seen": "2026-12-26T14:00:00Z",
   "last_updated": "2026-12-26T15:48:32Z",
   "peak_score": 1.849859,
   "best_rank": 9,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "facd5734f39d830aed8c523d06500f59dd351f1d",
@@ -310,12 +378,45 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.849064,
+  "score": 1.423141,
   "first_seen": "2026-12-26T14:30:54Z",
   "last_updated": "2026-12-26T15:19:01Z",
   "peak_score": 1.849064,
   "best_rank": 10,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "734126e5734888df4a573b850b09a018d82f1fef",
+  "article_ids": [
+   "734126e5734888df4a573b850b09a018d82f1fef",
+   "22de3aca461d521c01c3c37d9668ae5d32ec66e8",
+   "f28eec3a84b2e89e2781cb97e75a9fb70157530a"
+  ],
+  "lead_article_id": "734126e5734888df4a573b850b09a018d82f1fef",
+  "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+  "headline": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+  "rewritten": false,
+  "description": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as…",
+  "outlets": [
+   "DigiTimes",
+   "SiliconANGLE",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "security",
+   "open-source"
+  ],
+  "score": 1.787842,
+  "first_seen": "2026-12-25T17:21:00Z",
+  "last_updated": "2026-12-26T17:29:10Z",
+  "peak_score": 1.787842,
+  "best_rank": 7,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "c160a64b505c7ac1893ff3f7e1391574b0c01aed",
@@ -382,7 +483,8 @@
   "id": "8a7a56f4d288fc8b00499512ab1d6e74959dfa31",
   "article_ids": [
    "8a7a56f4d288fc8b00499512ab1d6e74959dfa31",
-   "40675ed60b2aec469cdaa0307e73894c8328b38c"
+   "40675ed60b2aec469cdaa0307e73894c8328b38c",
+   "6b5d75439ca3f7f3095cd4cf07b6229bb40db61d"
   ],
   "lead_article_id": "8a7a56f4d288fc8b00499512ab1d6e74959dfa31",
   "url": "https://www.androidpolice.com/google-lens-does-the-work-of-5-apps-and-its-free-with-no-sign-up",
@@ -399,14 +501,44 @@
   "outlet_count": 2,
   "topics": [
    "google",
-   "open-source"
+   "open-source",
+   "ai"
   ],
-  "score": 1.737438,
+  "score": 1.337227,
   "first_seen": "2026-12-26T12:00:10Z",
-  "last_updated": "2026-12-26T15:30:20Z",
+  "last_updated": "2026-12-26T20:15:10Z",
   "peak_score": 1.737438,
   "best_rank": 11,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "63550ea2019454392567b3bfdc586cad3442d6a5",
+  "article_ids": [
+   "63550ea2019454392567b3bfdc586cad3442d6a5",
+   "fefea86adbc2c6069ac3afc8bd2725201a0e7537"
+  ],
+  "lead_article_id": "63550ea2019454392567b3bfdc586cad3442d6a5",
+  "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+  "headline": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+  "rewritten": false,
+  "description": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans",
+  "outlets": [
+   "Kotaku",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.678037,
+  "first_seen": "2026-12-26T17:00:56Z",
+  "last_updated": "2026-12-26T18:29:55Z",
+  "peak_score": 1.678037,
+  "best_rank": 9,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "072806197a33da93bf96f04704c4a1955909e52a",
@@ -444,6 +576,96 @@
   "peak_score": 1.672657,
   "best_rank": 2,
   "last_seen": "2026-12-26T02:55:43.324474Z"
+ },
+ {
+  "id": "cc404809e544f72e96485f0c894908fc237d4a49",
+  "article_ids": [
+   "cc404809e544f72e96485f0c894908fc237d4a49",
+   "5372862b9a58f02dbb0780ad5c32c48dca961503"
+  ],
+  "lead_article_id": "cc404809e544f72e96485f0c894908fc237d4a49",
+  "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+  "headline": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+  "rewritten": false,
+  "description": "2026 is winding down, with this week in the Apple world seeing another look at the recent iOS 27.3 update and a fresh round of 27.3.1 security updates while Apple's iconic AirPods marked a milestone.",
+  "outlets": [
+   "Digital Trends",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.631098,
+  "first_seen": "2026-12-26T14:00:13Z",
+  "last_updated": "2026-12-26T20:02:13Z",
+  "peak_score": 1.631098,
+  "best_rank": 10,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "27b9a9b319bfd4be284c7aaf51452930da2319ba",
+  "article_ids": [
+   "27b9a9b319bfd4be284c7aaf51452930da2319ba",
+   "b3a7ea0263766b4b2587638e9f3982dfc7cb0f2e"
+  ],
+  "lead_article_id": "27b9a9b319bfd4be284c7aaf51452930da2319ba",
+  "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+  "headline": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+  "rewritten": false,
+  "description": "Rise of the Machine.",
+  "outlets": [
+   "PC Gamer",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "mobile"
+  ],
+  "score": 1.62924,
+  "first_seen": "2026-12-26T14:00:00Z",
+  "last_updated": "2026-12-26T20:00:21Z",
+  "peak_score": 1.62924,
+  "best_rank": 11,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "240461171079bc4b4742845f588bd09de901bab8",
+  "article_ids": [
+   "240461171079bc4b4742845f588bd09de901bab8",
+   "e298ed032d4d57487e1dfba2fcbbd14b94110ec9"
+  ],
+  "lead_article_id": "e298ed032d4d57487e1dfba2fcbbd14b94110ec9",
+  "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "rewritten": false,
+  "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+  "outlets": [
+   "BleepingComputer",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.616843,
+  "first_seen": "2026-12-26T16:07:31Z",
+  "last_updated": "2026-12-26T16:49:38Z",
+  "peak_score": 1.616843,
+  "best_rank": 12,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "ba70c8fdc8462c345236fc6564281d2215bedf7c",
@@ -534,12 +756,12 @@
   "topics": [
    "security"
   ],
-  "score": 1.578729,
+  "score": 1.168575,
   "first_seen": "2026-12-26T05:00:10Z",
   "last_updated": "2026-12-26T14:28:26Z",
   "peak_score": 1.578729,
   "best_rank": 8,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "9f8dc1b12a8cea02c6ccc01e5fb0e7ec92686d2e",
@@ -563,12 +785,44 @@
   "topics": [
    "ai"
   ],
-  "score": 1.570045,
+  "score": 1.208393,
   "first_seen": "2026-12-26T03:58:43Z",
   "last_updated": "2026-12-26T15:02:44Z",
   "peak_score": 1.570045,
   "best_rank": 12,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "3222eedde280cd8b086e3c614d1c83455ea02ff4",
+  "article_ids": [
+   "46fc8a59163a8a14ec777e2609bcc789cf350106",
+   "3222eedde280cd8b086e3c614d1c83455ea02ff4",
+   "dd8a7e0f914109ec6fdb07a8da44cb2d6efc3537",
+   "62186e649009e25d80c5badfb3da301650acc089"
+  ],
+  "lead_article_id": "46fc8a59163a8a14ec777e2609bcc789cf350106",
+  "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+  "source_name": "The Next Web",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed",
+  "headline": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed",
+  "rewritten": false,
+  "description": "Open-source developers have fixed 21,337 problems that Anthropic’s AI found in their code over two months. The free tool, OSS Scanner, has sent 85,077 reports since October, and 594 projects have signed up.",
+  "outlets": [
+   "Simon Willison",
+   "The Decoder",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.517964,
+  "first_seen": "2026-12-24T14:00:56Z",
+  "last_updated": "2026-12-26T19:10:36Z",
+  "peak_score": 1.517964,
+  "best_rank": 15,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "c19c8191276f9658ff9e177a5e2a693dd2bdf456",
@@ -592,12 +846,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.398659,
+  "score": 1.063779,
   "first_seen": "2026-12-26T00:15:05Z",
   "last_updated": "2026-12-26T14:42:32Z",
   "peak_score": 1.398659,
   "best_rank": 10,
-  "last_seen": "2026-12-26T16:16:57.015781Z"
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "fa7d2668945967ff79e118c634c665b3252330af",
@@ -805,6 +1059,35 @@
   "last_seen": "2026-12-26T02:55:43.324474Z"
  },
  {
+  "id": "44d9bea17277d41fc239b52c1b753bf40d34edda",
+  "article_ids": [
+   "44d9bea17277d41fc239b52c1b753bf40d34edda",
+   "73c904ad3766dd1d995521a3b7e7068d60f08a76"
+  ],
+  "lead_article_id": "44d9bea17277d41fc239b52c1b753bf40d34edda",
+  "url": "https://www.washingtonpost.com/technology/2026/12/25/best-web-browser-your-needs",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "The pros and cons of the four most popular web browsers",
+  "headline": "The pros and cons of the four most popular web browsers",
+  "rewritten": false,
+  "description": "Taking another look at the most popular browser options — Chrome, Edge, Safari and Firefox — might reveal useful features you’ve been missing.",
+  "outlets": [
+   "The Washington Post",
+   "Engadget"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.21481,
+  "first_seen": "2026-12-25T10:00:00Z",
+  "last_updated": "2026-12-26T19:15:00Z",
+  "peak_score": 1.21481,
+  "best_rank": 20,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
   "id": "092e970d1321802758ccd1843b528498038b4732",
   "article_ids": [
    "092e970d1321802758ccd1843b528498038b4732"
@@ -857,6 +1140,65 @@
   "peak_score": 1.199435,
   "best_rank": 20,
   "last_seen": "2026-12-26T16:16:57.015781Z"
+ },
+ {
+  "id": "5512263f1eb7bc3cfe5b3ded87d4248376d5f6c7",
+  "article_ids": [
+   "5512263f1eb7bc3cfe5b3ded87d4248376d5f6c7",
+   "0f8dd2a2d11dbd540885baeed0e64bd75872cb0a"
+  ],
+  "lead_article_id": "0f8dd2a2d11dbd540885baeed0e64bd75872cb0a",
+  "url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto",
+  "source_name": "Engadget",
+  "first_reported_by": "9to5Google",
+  "original_headline": "6 apps we wish we could use with Android Auto",
+  "headline": "6 apps we wish we could use with Android Auto",
+  "rewritten": false,
+  "description": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
+  "outlets": [
+   "Engadget",
+   "9to5Google"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.186713,
+  "first_seen": "2026-12-25T16:30:00Z",
+  "last_updated": "2026-12-26T18:15:00Z",
+  "peak_score": 1.186713,
+  "best_rank": 22,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "90da9cebf1c7fbfa2b897480fa1bf6e94c7992e8",
+  "article_ids": [
+   "90da9cebf1c7fbfa2b897480fa1bf6e94c7992e8",
+   "25f395cf47d65c0a6a4a5a6c2e681935c4f48154"
+  ],
+  "lead_article_id": "90da9cebf1c7fbfa2b897480fa1bf6e94c7992e8",
+  "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "source_name": "The Hacker News",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "headline": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "rewritten": false,
+  "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.",
+  "outlets": [
+   "The Hacker News",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 1.171404,
+  "first_seen": "2026-12-24T20:19:12Z",
+  "last_updated": "2026-12-26T15:17:34Z",
+  "peak_score": 1.171404,
+  "best_rank": 23,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "8552b0879574b9ad81f3edccfcacb7f38e70bc6a",
@@ -967,6 +1309,31 @@
   "last_seen": "2026-12-26T16:16:57.015781Z"
  },
  {
+  "id": "22225d928dee68d2bb0030b1a48f49b37938f01c",
+  "article_ids": [
+   "22225d928dee68d2bb0030b1a48f49b37938f01c"
+  ],
+  "lead_article_id": "22225d928dee68d2bb0030b1a48f49b37938f01c",
+  "url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "What is the most powerful handheld PC in 2026?",
+  "headline": "What is the most powerful handheld PC in 2026?",
+  "rewritten": false,
+  "description": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.145911,
+  "first_seen": "2026-12-26T20:45:00Z",
+  "last_updated": "2026-12-26T20:45:00Z",
+  "peak_score": 1.145911,
+  "best_rank": 25,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
   "id": "c60a91566066bb38b214916e1a7edadce279bd86",
   "article_ids": [
    "c60a91566066bb38b214916e1a7edadce279bd86"
@@ -1073,6 +1440,33 @@
   "last_seen": "2026-12-26T09:45:51.464823Z"
  },
  {
+  "id": "7ad476acca935c75e1bf6a529b0eb1426794e8d8",
+  "article_ids": [
+   "7ad476acca935c75e1bf6a529b0eb1426794e8d8"
+  ],
+  "lead_article_id": "7ad476acca935c75e1bf6a529b0eb1426794e8d8",
+  "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "These older iPad models are less likely to update in 2027",
+  "headline": "These older iPad models are less likely to update in 2027",
+  "rewritten": false,
+  "description": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.113289,
+  "first_seen": "2026-12-26T20:15:00Z",
+  "last_updated": "2026-12-26T20:15:00Z",
+  "peak_score": 1.113289,
+  "best_rank": 26,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
   "id": "052a2f33638f22927bf5597923af529703badf19",
   "article_ids": [
    "052a2f33638f22927bf5597923af529703badf19"
@@ -1123,6 +1517,33 @@
   "peak_score": 1.099396,
   "best_rank": 26,
   "last_seen": "2026-12-26T16:16:57.015781Z"
+ },
+ {
+  "id": "2cc6f3216ed2e20deedeed1faed1fdf3618a866d",
+  "article_ids": [
+   "2cc6f3216ed2e20deedeed1faed1fdf3618a866d"
+  ],
+  "lead_article_id": "2cc6f3216ed2e20deedeed1faed1fdf3618a866d",
+  "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Microsoft Edge has a built-in feature that can read your articles out loud",
+  "headline": "Microsoft Edge has a built-in feature that can read your articles out loud",
+  "rewritten": false,
+  "description": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 1.097328,
+  "first_seen": "2026-12-26T20:00:00Z",
+  "last_updated": "2026-12-26T20:00:00Z",
+  "peak_score": 1.097328,
+  "best_rank": 27,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
  },
  {
   "id": "fce8ff370f94e3ff437074a78bf969c6ca008cfa",
@@ -1237,6 +1658,56 @@
   "last_seen": "2026-12-26T16:16:57.015781Z"
  },
  {
+  "id": "b73c60d0e9ef6e5324436c561b9706da3d6c0aa4",
+  "article_ids": [
+   "b73c60d0e9ef6e5324436c561b9706da3d6c0aa4"
+  ],
+  "lead_article_id": "b73c60d0e9ef6e5324436c561b9706da3d6c0aa4",
+  "url": "https://www.engadget.com/2352662/roku-new-features-october-2026",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Your Roku got some nifty new features in October 2026",
+  "headline": "Your Roku got some nifty new features in October 2026",
+  "rewritten": false,
+  "description": "The update started rolling out widely this fall.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.066089,
+  "first_seen": "2026-12-26T19:30:00Z",
+  "last_updated": "2026-12-26T19:30:00Z",
+  "peak_score": 1.066089,
+  "best_rank": 28,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
+  "id": "6a95d537830125a9f30c4a2a769ecab3fc5c2028",
+  "article_ids": [
+   "6a95d537830125a9f30c4a2a769ecab3fc5c2028"
+  ],
+  "lead_article_id": "6a95d537830125a9f30c4a2a769ecab3fc5c2028",
+  "url": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "How Brick is supposed to help stop you from doomscrolling",
+  "headline": "How Brick is supposed to help stop you from doomscrolling",
+  "rewritten": false,
+  "description": "For when those screen time apps just aren't cutting it.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.050805,
+  "first_seen": "2026-12-26T19:15:00Z",
+  "last_updated": "2026-12-26T19:15:00Z",
+  "peak_score": 1.050805,
+  "best_rank": 30,
+  "last_seen": "2026-12-26T20:48:49.864425Z"
+ },
+ {
   "id": "22813edf006ec6ebf291ec39968581472d90160b",
   "article_ids": [
    "22813edf006ec6ebf291ec39968581472d90160b",
@@ -1332,448 +1803,6 @@
   "last_updated": "2026-12-25T17:18:31Z",
   "peak_score": 0.990699,
   "best_rank": 13,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "778537d55180feb703554ff410580cd168ece2ba",
-  "article_ids": [
-   "778537d55180feb703554ff410580cd168ece2ba"
-  ],
-  "lead_article_id": "778537d55180feb703554ff410580cd168ece2ba",
-  "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Amazon falls further behind Starlink in satellite internet race",
-  "headline": "Amazon falls further behind Starlink in satellite internet race",
-  "rewritten": false,
-  "description": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "space"
-  ],
-  "score": 0.98746,
-  "first_seen": "2026-12-26T05:00:10Z",
-  "last_updated": "2026-12-26T05:00:10Z",
-  "peak_score": 0.98746,
-  "best_rank": 9,
-  "last_seen": "2026-12-26T09:45:51.464823Z"
- },
- {
-  "id": "069edade21e2a9287e3c47c77c9a2b9fb266369a",
-  "article_ids": [
-   "069edade21e2a9287e3c47c77c9a2b9fb266369a"
-  ],
-  "lead_article_id": "069edade21e2a9287e3c47c77c9a2b9fb266369a",
-  "url": "https://www.xda-developers.com/h264-was-too-slow-for-the-esp32-s3-so-someone-used-claude-to-make-a-better-codec",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "H.264 was too slow for the ESP32-S3, so someone used Claude to make a better codec",
-  "headline": "H.264 was too slow for the ESP32-S3, so someone used Claude to make a better codec",
-  "rewritten": false,
-  "description": "You can download it for yourself.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.985958,
-  "first_seen": "2026-12-26T02:40:59Z",
-  "last_updated": "2026-12-26T02:40:59Z",
-  "peak_score": 0.985958,
-  "best_rank": 14,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "4a5e1e625a774d761b552402416751252647cd93",
-  "article_ids": [
-   "4a5e1e625a774d761b552402416751252647cd93",
-   "0e8db987396c5cba4cf764e1d2c2a8b03f7f1ed9",
-   "4c39582a3b9e1afe34230f71eae6ef47cb82879b",
-   "f2be6be602841208a1026fbb9209fe23658d7aa1"
-  ],
-  "lead_article_id": "4a5e1e625a774d761b552402416751252647cd93",
-  "url": "https://www.cnet.com/tech/gaming/the-hardest-nyt-connections-puzzles-of-2026-stumped-us-all",
-  "source_name": "CNET",
-  "first_reported_by": "CNET",
-  "original_headline": "The Hardest NYT Connections Puzzles of 2026 Stumped Us All",
-  "headline": "The Hardest NYT Connections Puzzles of 2026 Stumped Us All",
-  "rewritten": false,
-  "description": "Let’s see how you fared against the nastiest grids of 2026 — and which categories always broke your streak.",
-  "outlets": [
-   "CNET",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.971775,
-  "first_seen": "2026-12-24T14:00:03Z",
-  "last_updated": "2026-12-26T01:19:57Z",
-  "peak_score": 0.971775,
-  "best_rank": 15,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "ff344138fe942a143aa0cf094a4c708e05ff21cc",
-  "article_ids": [
-   "ff344138fe942a143aa0cf094a4c708e05ff21cc"
-  ],
-  "lead_article_id": "ff344138fe942a143aa0cf094a4c708e05ff21cc",
-  "url": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Brandon Sanderson’s 10 Best Books, Ranked",
-  "headline": "Brandon Sanderson’s 10 Best Books, Ranked",
-  "rewritten": false,
-  "description": "From sprawling Cosmere epics to high-flying young adult sci-fi, here are the highest-rated Brandon Sanderson novels according to Goodreads readers.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.961743,
-  "first_seen": "2026-12-26T09:05:17Z",
-  "last_updated": "2026-12-26T09:05:17Z",
-  "peak_score": 0.961743,
-  "best_rank": 10,
-  "last_seen": "2026-12-26T09:45:51.464823Z"
- },
- {
-  "id": "9511fc155b2f2668ffb538f2c8abf64895918953",
-  "article_ids": [
-   "9511fc155b2f2668ffb538f2c8abf64895918953"
-  ],
-  "lead_article_id": "9511fc155b2f2668ffb538f2c8abf64895918953",
-  "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "A look back at the European unicorns of 2026",
-  "headline": "A look back at the European unicorns of 2026",
-  "rewritten": false,
-  "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-  "outlets": [
-   "TechCrunch"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.957146,
-  "first_seen": "2026-12-25T23:45:00Z",
-  "last_updated": "2026-12-25T23:45:00Z",
-  "peak_score": 0.957146,
-  "best_rank": 16,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "53e178f4acaf3d8d1adca3ac5082327acae55e0d",
-  "article_ids": [
-   "53e178f4acaf3d8d1adca3ac5082327acae55e0d"
-  ],
-  "lead_article_id": "53e178f4acaf3d8d1adca3ac5082327acae55e0d",
-  "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "How to Collect Christmas Photos From iPhone and Android Users",
-  "headline": "How to Collect Christmas Photos From iPhone and Android Users",
-  "rewritten": false,
-  "description": "If your family's Christmas photos are spread across several iPhones and Android phones, iOS 27 lets you collect them in a single album.",
-  "outlets": [
-   "MacRumors"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "google",
-   "mobile"
-  ],
-  "score": 0.957063,
-  "first_seen": "2026-12-26T09:00:13Z",
-  "last_updated": "2026-12-26T09:00:13Z",
-  "peak_score": 0.957063,
-  "best_rank": 11,
-  "last_seen": "2026-12-26T09:45:51.464823Z"
- },
- {
-  "id": "464de0117c51f14a462248d7978f002cb83117af",
-  "article_ids": [
-   "464de0117c51f14a462248d7978f002cb83117af"
-  ],
-  "lead_article_id": "464de0117c51f14a462248d7978f002cb83117af",
-  "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "iQOO 16R shows up in a carrier listing with a huge battery",
-  "headline": "iQOO 16R shows up in a carrier listing with a huge battery",
-  "rewritten": false,
-  "description": "According to a tipster on X, the iQOO 16R has surfaced in a China Telecom listing, along with the official images you can see below, with a January 13 launch date attached.",
-  "outlets": [
-   "GSMArena"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile",
-   "ev"
-  ],
-  "score": 0.950586,
-  "first_seen": "2026-12-26T02:03:02Z",
-  "last_updated": "2026-12-26T02:03:02Z",
-  "peak_score": 0.950586,
-  "best_rank": 17,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "bb47022a91150ff60d93318341a51ef4dee9c6b5",
-  "article_ids": [
-   "bb47022a91150ff60d93318341a51ef4dee9c6b5"
-  ],
-  "lead_article_id": "bb47022a91150ff60d93318341a51ef4dee9c6b5",
-  "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-  "source_name": "CoinDesk",
-  "first_reported_by": "CoinDesk",
-  "original_headline": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-  "headline": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "CoinDesk"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "crypto"
-  ],
-  "score": 0.947814,
-  "first_seen": "2026-12-26T02:00:00Z",
-  "last_updated": "2026-12-26T02:00:00Z",
-  "peak_score": 0.947814,
-  "best_rank": 18,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "3cfea2010de6396ca834918db915216943581542",
-  "article_ids": [
-   "3cfea2010de6396ca834918db915216943581542",
-   "0092847b3ada824c20aae97f3532d8190b540d25"
-  ],
-  "lead_article_id": "3cfea2010de6396ca834918db915216943581542",
-  "url": "https://www.xda-developers.com/free-open-source-video-audio-tools-caught-up-cancelled-paid-editing-plan",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "Free open-source video and audio tools have caught up so much that I cancelled my paid editing plan and kept editing locally",
-  "headline": "Free open-source video and audio tools have caught up so much that I cancelled my paid editing plan and kept editing locally",
-  "rewritten": false,
-  "description": "No more need for a subscription",
-  "outlets": [
-   "Android Police",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "open-source"
-  ],
-  "score": 0.946045,
-  "first_seen": "2026-12-24T22:30:20Z",
-  "last_updated": "2026-12-25T22:00:10Z",
-  "peak_score": 0.946045,
-  "best_rank": 19,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "2c5889342068e7442923d6c37dd2909de0e5c93d",
-  "article_ids": [
-   "2c5889342068e7442923d6c37dd2909de0e5c93d"
-  ],
-  "lead_article_id": "2c5889342068e7442923d6c37dd2909de0e5c93d",
-  "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
-  "headline": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
-  "rewritten": false,
-  "description": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
-  "outlets": [
-   "Phoronix"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "open-source"
-  ],
-  "score": 0.928487,
-  "first_seen": "2026-12-26T01:38:36Z",
-  "last_updated": "2026-12-26T01:38:36Z",
-  "peak_score": 0.928487,
-  "best_rank": 20,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "76afde68d86b5f8fa9ff0104330a0e54e9634c15",
-  "article_ids": [
-   "76afde68d86b5f8fa9ff0104330a0e54e9634c15"
-  ],
-  "lead_article_id": "76afde68d86b5f8fa9ff0104330a0e54e9634c15",
-  "url": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
-  "headline": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
-  "rewritten": false,
-  "description": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.925527,
-  "first_seen": "2026-12-26T01:35:17Z",
-  "last_updated": "2026-12-26T01:35:17Z",
-  "peak_score": 0.925527,
-  "best_rank": 21,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "be7053da33df3161cd645c11459c14c59e99ea19",
-  "article_ids": [
-   "be7053da33df3161cd645c11459c14c59e99ea19"
-  ],
-  "lead_article_id": "be7053da33df3161cd645c11459c14c59e99ea19",
-  "url": "https://www.xda-developers.com/micro-theft-esp32-is-the-perfect-game-for-tinkerers-who-have-gta-6-fomo",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "Micro Theft ESP32 is the perfect game for tinkerers who have GTA 6 FOMO",
-  "headline": "Micro Theft ESP32 is the perfect game for tinkerers who have GTA 6 FOMO",
-  "rewritten": false,
-  "description": "It runs off a 240x240 screen.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.924162,
-  "first_seen": "2026-12-26T01:33:45Z",
-  "last_updated": "2026-12-26T01:33:45Z",
-  "peak_score": 0.924162,
-  "best_rank": 22,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "ccbd58a97878f89833919dc2b3c234ea41981d8e",
-  "article_ids": [
-   "ccbd58a97878f89833919dc2b3c234ea41981d8e",
-   "4b7df81691a2146d91c9b06c3cc9feae31c6e615"
-  ],
-  "lead_article_id": "ccbd58a97878f89833919dc2b3c234ea41981d8e",
-  "url": "https://www.techradar.com/seasonal-sales/the-garmin-boxing-day-deals-are-strong-at-amazon-au-save-up-to-46-percent-on-watches-dash-cams-and-gps-units",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "The Garmin Boxing Day deals are strong at Amazon AU — save up to 46% on watches, dash cams and GPS units",
-  "headline": "The Garmin Boxing Day deals are strong at Amazon AU — save up to 46% on watches, dash cams and GPS units",
-  "rewritten": false,
-  "description": "If you’re looking to upgrade your smartwatch or your car accessories like dash cams and standalone GPS units heading into the new year, these Garmin deals might be right up your alley, with prices starting at AU$146.",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 0.908431,
-  "first_seen": "2026-12-26T01:15:55Z",
-  "last_updated": "2026-12-26T01:56:27Z",
-  "peak_score": 0.908431,
-  "best_rank": 23,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "f469859287e9c8a44beb2ffab659d50a20c98c58",
-  "article_ids": [
-   "f469859287e9c8a44beb2ffab659d50a20c98c58"
-  ],
-  "lead_article_id": "f469859287e9c8a44beb2ffab659d50a20c98c58",
-  "url": "https://www.pcworld.com/article/3314350/curiosity-stream-costs-less-than-six-months-of-netflix-and-you-pay-just-once.html",
-  "source_name": "PCWorld",
-  "first_reported_by": "PCWorld",
-  "original_headline": "Curiosity Stream costs less than six months of Netflix, and you pay just once",
-  "headline": "Curiosity Stream costs less than six months of Netflix, and you pay just once",
-  "rewritten": false,
-  "description": "TL;DR: Curiosity Stream is a documentary streaming service , and a lifetime subscription for new users is on sale for $109.97 (reg. $399.99).",
-  "outlets": [
-   "PCWorld"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.903768,
-  "first_seen": "2026-12-26T08:00:42Z",
-  "last_updated": "2026-12-26T08:00:42Z",
-  "peak_score": 0.903768,
-  "best_rank": 13,
-  "last_seen": "2026-12-26T09:45:51.464823Z"
- },
- {
-  "id": "a9362c952e1e3523a8e22b5644b86c61e58733cb",
-  "article_ids": [
-   "a9362c952e1e3523a8e22b5644b86c61e58733cb"
-  ],
-  "lead_article_id": "a9362c952e1e3523a8e22b5644b86c61e58733cb",
-  "url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
-  "headline": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
-  "rewritten": false,
-  "description": "University of California researchers developed a language model that uses over 96% less energy during testing while achieving accuracy close to conventional alternatives",
-  "outlets": [
-   "TechRadar"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "cloud",
-   "ev"
-  ],
-  "score": 0.898934,
-  "first_seen": "2026-12-26T01:05:00Z",
-  "last_updated": "2026-12-26T01:05:00Z",
-  "peak_score": 0.898934,
-  "best_rank": 24,
-  "last_seen": "2026-12-26T02:55:43.324474Z"
- },
- {
-  "id": "8beb0f48fce66bc80fe2d9db1f6670f7539bd2d5",
-  "article_ids": [
-   "8beb0f48fce66bc80fe2d9db1f6670f7539bd2d5"
-  ],
-  "lead_article_id": "8beb0f48fce66bc80fe2d9db1f6670f7539bd2d5",
-  "url": "https://www.xda-developers.com/the-windows-run-dialog-is-30-years-old-and-its-still-faster-than-the-start-menu-for-almost-everything-i-do",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "The Windows Run dialog is 30 years old, and it's still faster than the Start menu for almost everything I do",
-  "headline": "The Windows Run dialog is 30 years old, and it's still faster than the Start menu for almost everything I do",
-  "rewritten": false,
-  "description": "Windows Run dialog beats Start for the things I open most, and it's been doing it for 30 years",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 0.895767,
-  "first_seen": "2026-12-26T01:01:20Z",
-  "last_updated": "2026-12-26T01:01:20Z",
-  "peak_score": 0.895767,
-  "best_rank": 25,
   "last_seen": "2026-12-26T02:55:43.324474Z"
  }
 ]
