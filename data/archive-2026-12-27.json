@@ -1,5 +1,77 @@
 [
  {
+  "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
+  "article_ids": [
+   "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
+   "64de5fdda5f8f773b1493c74b3974f7d2fded99f",
+   "22f3acf175fb44c939100543a4dbf89483eee202",
+   "e5adf5e4c447849facddb1040a9ca2a97e181b55",
+   "ee7dbe58634772cf6e0ee03156928675e77843f2"
+  ],
+  "lead_article_id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Google DeepMind",
+  "original_headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "rewritten": false,
+  "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "outlets": [
+   "TechCrunch",
+   "9to5Google",
+   "Google DeepMind",
+   "Neowin",
+   "The Decoder"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "google",
+   "security"
+  ],
+  "score": 4.664126,
+  "first_seen": "2026-12-27T14:50:31Z",
+  "last_updated": "2026-12-27T19:32:22Z",
+  "peak_score": 4.664126,
+  "best_rank": 1,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "21751fcae7072ee370f769769932645568e660bc",
+  "article_ids": [
+   "21751fcae7072ee370f769769932645568e660bc",
+   "661275fa8e037c77f4472ca5eb5ab82432eea9c2",
+   "bc5745a1f958e3186ba988fabfc0526b89c7880d",
+   "a3b736a3da3881d5d2fda10e174cf1210c2203fa"
+  ],
+  "lead_article_id": "bc5745a1f958e3186ba988fabfc0526b89c7880d",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+  "headline": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+  "rewritten": false,
+  "description": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+  "outlets": [
+   "Tom's Hardware",
+   "DigiTimes",
+   "TechRadar",
+   "TechSpot"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "ai",
+   "business"
+  ],
+  "score": 2.351064,
+  "first_seen": "2026-12-27T00:20:00Z",
+  "last_updated": "2026-12-27T17:04:00Z",
+  "peak_score": 2.351064,
+  "best_rank": 1,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "734126e5734888df4a573b850b09a018d82f1fef",
   "article_ids": [
    "734126e5734888df4a573b850b09a018d82f1fef",
@@ -62,12 +134,12 @@
    "crypto",
    "ai"
   ],
-  "score": 2.137414,
+  "score": 1.380306,
   "first_seen": "2026-12-26T19:09:56Z",
   "last_updated": "2026-12-27T12:27:44Z",
   "peak_score": 2.137414,
   "best_rank": 1,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "a84a4b7937fca033df86d0ac3209227928e767e9",
@@ -104,37 +176,64 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
-  "id": "21751fcae7072ee370f769769932645568e660bc",
+  "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
   "article_ids": [
-   "21751fcae7072ee370f769769932645568e660bc",
-   "661275fa8e037c77f4472ca5eb5ab82432eea9c2",
-   "bc5745a1f958e3186ba988fabfc0526b89c7880d"
+   "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+   "fd570beb6c838ea239653577fbe618f0ac1d6a14"
   ],
-  "lead_article_id": "bc5745a1f958e3186ba988fabfc0526b89c7880d",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
-  "headline": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+  "lead_article_id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
+  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+  "source_name": "TechCrunch",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
   "rewritten": false,
-  "description": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+  "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
   "outlets": [
-   "Tom's Hardware",
-   "DigiTimes",
-   "TechRadar"
+   "TechCrunch",
+   "BleepingComputer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 1.909613,
+  "first_seen": "2026-12-27T16:40:59Z",
+  "last_updated": "2026-12-27T17:18:49Z",
+  "peak_score": 1.909613,
+  "best_rank": 3,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "cbf7c0925168820c60d6fa897e17d5cb4f44e69b",
+  "article_ids": [
+   "cbf7c0925168820c60d6fa897e17d5cb4f44e69b",
+   "a96ba470199bba8127044645fbae3777d8993aa5",
+   "6f46d6998f04db5579006ed70180f118e07e5d25"
+  ],
+  "lead_article_id": "6f46d6998f04db5579006ed70180f118e07e5d25",
+  "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Rogers warns of data breach impacting internet and TV customers",
+  "headline": "Rogers warns of data breach impacting internet and TV customers",
+  "rewritten": false,
+  "description": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin",
+   "The Next Web"
   ],
   "outlet_count": 3,
   "topics": [
-   "chips",
-   "business",
-   "ai"
+   "security"
   ],
-  "score": 2.009669,
-  "first_seen": "2026-12-27T00:20:00Z",
-  "last_updated": "2026-12-27T14:00:00Z",
-  "peak_score": 2.009669,
-  "best_rank": 1,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "score": 1.86515,
+  "first_seen": "2026-12-26T18:12:15Z",
+  "last_updated": "2026-12-27T15:37:46Z",
+  "peak_score": 1.86515,
+  "best_rank": 4,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "443d0a7076bbe48da4824481e339dbbc691fe1f7",
@@ -159,12 +258,74 @@
    "open-source",
    "chips"
   ],
-  "score": 1.809243,
+  "score": 1.34148,
   "first_seen": "2026-12-27T11:23:00Z",
   "last_updated": "2026-12-27T14:00:20Z",
   "peak_score": 1.809243,
   "best_rank": 3,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "466602fc284197e15ce1d77a4d43bc34dae2021d",
+  "article_ids": [
+   "466602fc284197e15ce1d77a4d43bc34dae2021d",
+   "9a0d3a2d8060ce18630f005260546b2beac2abff",
+   "e850f2c230237abcbe801698bbd48be265d9f540"
+  ],
+  "lead_article_id": "466602fc284197e15ce1d77a4d43bc34dae2021d",
+  "url": "https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
+  "headline": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
+  "rewritten": false,
+  "description": "Samsung Electronics has sharply reduced orders for smartphone organic light-emitting diode (OLED) panels from China's TCL CSOT, a move that could leave Samsung Display accounting for up to 90% of Galaxy A5 series panel…",
+  "outlets": [
+   "DigiTimes",
+   "Digital Trends",
+   "Neowin"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "business",
+   "microsoft"
+  ],
+  "score": 1.807446,
+  "first_seen": "2026-12-27T03:13:26Z",
+  "last_updated": "2026-12-27T15:30:00Z",
+  "peak_score": 1.807446,
+  "best_rank": 5,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "f23bc190b6b94bb27606c506188bdb668947ec79",
+  "article_ids": [
+   "f23bc190b6b94bb27606c506188bdb668947ec79",
+   "7275d1d0bcde564c392b76f7e5ab031d2d3f5168"
+  ],
+  "lead_article_id": "f23bc190b6b94bb27606c506188bdb668947ec79",
+  "url": "https://sixcolors.com/link/2026/12/wading-through-2026s-tech-giant-ai-pitches",
+  "source_name": "Six Colors",
+  "first_reported_by": "Six Colors",
+  "original_headline": "Wading through 2026’s tech giant AI pitches ↦",
+  "headline": "Wading through 2026’s tech giant AI pitches ↦",
+  "rewritten": false,
+  "description": "Nick Heer tries to digest this year’s consumer AI marketing pitch from tech giants: I watched all of them from this year’s infomercials… I looked for any demo that was intended to reflect the way these companies…",
+  "outlets": [
+   "Six Colors",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.766328,
+  "first_seen": "2026-12-27T15:54:44Z",
+  "last_updated": "2026-12-27T18:58:03Z",
+  "peak_score": 1.766328,
+  "best_rank": 6,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "51ff8c4107c245efe334048aa188477ee8bb4c8d",
@@ -204,6 +365,35 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "b27326b327a246a61e30a25ff197e0eaf0838ed7",
+  "article_ids": [
+   "b27326b327a246a61e30a25ff197e0eaf0838ed7",
+   "c50cbeca9d129355518046d8eecdc50be9a6a9fe"
+  ],
+  "lead_article_id": "b27326b327a246a61e30a25ff197e0eaf0838ed7",
+  "url": "https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
+  "headline": "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
+  "rewritten": false,
+  "description": "Will someone on tech support please help the ‘Say So’ songstress log back in?",
+  "outlets": [
+   "Kotaku",
+   "PC Gamer"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.74834,
+  "first_seen": "2026-12-27T16:34:04Z",
+  "last_updated": "2026-12-27T18:03:36Z",
+  "peak_score": 1.74834,
+  "best_rank": 7,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "0988beb00cf70a4a5a4d7f80fc87de4960ad08ff",
   "article_ids": [
    "0988beb00cf70a4a5a4d7f80fc87de4960ad08ff",
@@ -234,6 +424,67 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
+  "id": "9cac7313627d42322d4429114c74692a23d3c347",
+  "article_ids": [
+   "9cac7313627d42322d4429114c74692a23d3c347",
+   "b0bb14f85142b09fb8636538ce76a5e9a1c3d9ae"
+  ],
+  "lead_article_id": "9cac7313627d42322d4429114c74692a23d3c347",
+  "url": "https://www.techradar.com/audio/wireless-headphones/some-of-the-best-headphones-ive-ever-heard-are-enjoying-a-rare-discount-in-the-boxing-day-sales",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Some of my favorite headphones are enjoying a rare Boxing Day sales reduction",
+  "headline": "Some of my favorite headphones are enjoying a rare Boxing Day sales reduction",
+  "rewritten": false,
+  "description": "The Sennheiser HDB 630, fantastic wireless headphones for audiophiles, are £30 off at John Lewis.",
+  "outlets": [
+   "TechRadar",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.699544,
+  "first_seen": "2026-12-27T13:29:58Z",
+  "last_updated": "2026-12-27T19:38:20Z",
+  "peak_score": 1.699544,
+  "best_rank": 8,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "ca385ce3a136de1df2eeae72bcce1f1f76178727",
+  "article_ids": [
+   "6795f32abb823211930e6678b53f8fbadde0531c",
+   "ca385ce3a136de1df2eeae72bcce1f1f76178727",
+   "93e52070990ba348193914f8d912a8b38b162293"
+  ],
+  "lead_article_id": "ca385ce3a136de1df2eeae72bcce1f1f76178727",
+  "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Guardian",
+  "original_headline": "EU refuses to surrender frontier AI race to US and China",
+  "headline": "EU refuses to surrender frontier AI race to US and China",
+  "rewritten": false,
+  "description": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
+  "outlets": [
+   "Financial Times",
+   "The Guardian",
+   "Mashable"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.621885,
+  "first_seen": "2026-12-26T08:08:11Z",
+  "last_updated": "2026-12-27T17:57:58Z",
+  "peak_score": 1.621885,
+  "best_rank": 6,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "5253f9ab6ff4df71966074675f666006827f9b12",
   "article_ids": [
    "5253f9ab6ff4df71966074675f666006827f9b12",
@@ -256,12 +507,12 @@
    "policy",
    "space"
   ],
-  "score": 1.60037,
+  "score": 1.177004,
   "first_seen": "2026-12-27T08:23:11Z",
   "last_updated": "2026-12-27T13:35:16Z",
   "peak_score": 1.60037,
   "best_rank": 4,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "42baee6998b10a129062a55882b28f9ada411486",
@@ -357,10 +608,41 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "ef0038b11e36b91ad764d42ba1868ecc3d2c6532",
+  "article_ids": [
+   "ef0038b11e36b91ad764d42ba1868ecc3d2c6532",
+   "6b07aafceffb475574ac1f31e7d569a8a3612763"
+  ],
+  "lead_article_id": "ef0038b11e36b91ad764d42ba1868ecc3d2c6532",
+  "url": "https://www.techradar.com/transport/self-driving-vehicles/musk-says-200-mpge-might-be-possible-for-the-tesla-cybercab-as-the-first-deliveries-start-reaching-drivers",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Musk says 200 MPGe ‘might be possible’ for the Tesla Cybercab",
+  "headline": "Musk says 200 MPGe ‘might be possible’ for the Tesla Cybercab",
+  "rewritten": false,
+  "description": "The Tesla Cybercab is already the most efficient car on the road, but Elon Musk wants to push it further.",
+  "outlets": [
+   "TechRadar",
+   "Teslarati"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "ev"
+  ],
+  "score": 1.573421,
+  "first_seen": "2026-12-27T13:30:00Z",
+  "last_updated": "2026-12-27T18:39:05Z",
+  "peak_score": 1.573421,
+  "best_rank": 10,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "23ef6229014456c350004482f18ecf94b9f3a81b",
   "article_ids": [
    "23ef6229014456c350004482f18ecf94b9f3a81b",
-   "5c2979f3f43aaf168fe31e2afa398034c1105e1a"
+   "5c2979f3f43aaf168fe31e2afa398034c1105e1a",
+   "645efdd6186bdea444de4bde5a0400136b89cfc2"
   ],
   "lead_article_id": "23ef6229014456c350004482f18ecf94b9f3a81b",
   "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
@@ -376,14 +658,74 @@
   ],
   "outlet_count": 2,
   "topics": [
-   "apple"
+   "apple",
+   "mobile"
   ],
-  "score": 1.53638,
+  "score": 1.139163,
   "first_seen": "2026-12-27T04:47:59Z",
-  "last_updated": "2026-12-27T13:51:24Z",
+  "last_updated": "2026-12-27T15:30:32Z",
   "peak_score": 1.53638,
   "best_rank": 6,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
+  "article_ids": [
+   "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
+   "cc0a3e19648e4646f49facf5a50ef63f53850630"
+  ],
+  "lead_article_id": "cc0a3e19648e4646f49facf5a50ef63f53850630",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Japan’s word of the year is slang for someone who lost their job because of AI",
+  "headline": "Japan’s word of the year is slang for someone who lost their job because of AI",
+  "rewritten": false,
+  "description": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.498676,
+  "first_seen": "2026-12-27T11:30:00Z",
+  "last_updated": "2026-12-27T16:05:00Z",
+  "peak_score": 1.498676,
+  "best_rank": 11,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "6d85be1d10985c04223f5bcab1563b5734b5a514",
+  "article_ids": [
+   "6d85be1d10985c04223f5bcab1563b5734b5a514",
+   "6195f4f5dcba8f7efe6d4a4e415b354a615a5685"
+  ],
+  "lead_article_id": "6195f4f5dcba8f7efe6d4a4e415b354a615a5685",
+  "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Neowin",
+  "original_headline": "Popular torrent site EZTV hijacked with Windows malware",
+  "headline": "Popular torrent site EZTV hijacked with Windows malware",
+  "rewritten": false,
+  "description": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable.",
+  "outlets": [
+   "Tom's Hardware",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "microsoft"
+  ],
+  "score": 1.440158,
+  "first_seen": "2026-12-27T09:22:01Z",
+  "last_updated": "2026-12-27T16:21:19Z",
+  "peak_score": 1.440158,
+  "best_rank": 12,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "d3d59bb5fffb94d3fc9799ea0b2a6b3978cb7b37",
@@ -568,6 +910,33 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "ca7d87aafe86317d8edf6678a50ad3680c66af64",
+  "article_ids": [
+   "ca7d87aafe86317d8edf6678a50ad3680c66af64"
+  ],
+  "lead_article_id": "ca7d87aafe86317d8edf6678a50ad3680c66af64",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmN2TWl1NU9IVElVS2xKMGJMMFg4R0ZRUnl3SjZBNGpFRFh0MHFsNHg4X1NxM1hsWTFrQjNiR182cmc2TFdQQTBkR0pzdXBMYUs0WDEwdzU0aWxqTVU0NXVsU25jRFBGR1RyMldBcU9lSEVPT0pSZ0tsMlpDUUxEWTVqN0NVNkxmN3UxeVB2c3dPTGw0YkE",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+  "headline": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.217715,
+  "first_seen": "2026-12-27T18:31:34Z",
+  "last_updated": "2026-12-27T18:31:34Z",
+  "peak_score": 1.217715,
+  "best_rank": 15,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "8f9cd8adbece1a9023ed5ab4b3774e90acf3d1de",
   "article_ids": [
    "8f9cd8adbece1a9023ed5ab4b3774e90acf3d1de",
@@ -628,31 +997,63 @@
   "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
+  "id": "0f56e219b860712f589ee53968462ee3f9b079f6",
+  "article_ids": [
+   "0f56e219b860712f589ee53968462ee3f9b079f6",
+   "df693e95da5682ba9ba7ac5556205ad021aa323b"
+  ],
+  "lead_article_id": "0f56e219b860712f589ee53968462ee3f9b079f6",
+  "url": "https://www.xda-developers.com/this-raspberry-pi-desk-companion-uses-esp32-dials-for-a-sleek-experience",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "This Raspberry Pi desk companion uses ESP32 dials for a sleek experience",
+  "headline": "This Raspberry Pi desk companion uses ESP32 dials for a sleek experience",
+  "rewritten": false,
+  "description": "I'm a little jealous.",
+  "outlets": [
+   "PC Gamer",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "gaming"
+  ],
+  "score": 1.194555,
+  "first_seen": "2026-12-27T03:08:04Z",
+  "last_updated": "2026-12-27T16:00:00Z",
+  "peak_score": 1.194555,
+  "best_rank": 16,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
   "article_ids": [
+   "d3d59bb5fffb94d3fc9799ea0b2a6b3978cb7b37",
    "f2bf01a0093677ad72dc4a49feadcb6c5281f577"
   ],
   "lead_article_id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
   "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
+  "first_reported_by": "TechRadar",
   "original_headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
   "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
   "rewritten": false,
   "description": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by…",
   "outlets": [
-   "The Guardian"
+   "The Guardian",
+   "TechRadar"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [
    "ai"
   ],
-  "score": 1.192557,
-  "first_seen": "2026-12-27T14:00:53Z",
+  "score": 1.187463,
+  "first_seen": "2026-12-25T05:00:18Z",
   "last_updated": "2026-12-27T14:00:53Z",
   "peak_score": 1.192557,
   "best_rank": 10,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "bb764423df9944c1fb48479cc72950b8bd4210c6",
@@ -771,6 +1172,36 @@
   "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
+  "id": "1361355d7e64efd01793f98871d1fa9a80cf5dd7",
+  "article_ids": [
+   "1361355d7e64efd01793f98871d1fa9a80cf5dd7",
+   "85552ffaf0c14487aef04b4fc09a446c416e14b9"
+  ],
+  "lead_article_id": "1361355d7e64efd01793f98871d1fa9a80cf5dd7",
+  "url": "https://sixcolors.com/link/2026/12/software-reaches-the-end-of-an-era",
+  "source_name": "Six Colors",
+  "first_reported_by": "Six Colors",
+  "original_headline": "Software reaches the ‘End of an Era’ ↦",
+  "headline": "Software reaches the ‘End of an Era’ ↦",
+  "rewritten": false,
+  "description": "Developer Steve Troughton-Smith has spent the last year immersed in AI-driven coding, and he has a verdict: Everything is about to change: The bottom is about to fall out of the software industry, big-time. …",
+  "outlets": [
+   "Six Colors",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "ai"
+  ],
+  "score": 1.161654,
+  "first_seen": "2026-12-26T20:29:02Z",
+  "last_updated": "2026-12-27T17:49:24Z",
+  "peak_score": 1.161654,
+  "best_rank": 19,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "d982538a21e3a6b2840f142262c428b5caa63234",
   "article_ids": [
    "d982538a21e3a6b2840f142262c428b5caa63234"
@@ -795,34 +1226,6 @@
   "last_updated": "2026-12-27T05:00:20Z",
   "peak_score": 1.152646,
   "best_rank": 5,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "ca385ce3a136de1df2eeae72bcce1f1f76178727",
-  "article_ids": [
-   "ca385ce3a136de1df2eeae72bcce1f1f76178727"
-  ],
-  "lead_article_id": "ca385ce3a136de1df2eeae72bcce1f1f76178727",
-  "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "EU refuses to surrender frontier AI race to US and China",
-  "headline": "EU refuses to surrender frontier AI race to US and China",
-  "rewritten": false,
-  "description": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "policy"
-  ],
-  "score": 1.15248,
-  "first_seen": "2026-12-27T05:00:11Z",
-  "last_updated": "2026-12-27T05:00:11Z",
-  "peak_score": 1.15248,
-  "best_rank": 6,
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
@@ -880,6 +1283,33 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "0de022f2ff76c7abeeef0e27597fa7c8fe64957f",
+  "article_ids": [
+   "0de022f2ff76c7abeeef0e27597fa7c8fe64957f"
+  ],
+  "lead_article_id": "0de022f2ff76c7abeeef0e27597fa7c8fe64957f",
+  "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "How long can you expect your EV charger to actually last?",
+  "headline": "How long can you expect your EV charger to actually last?",
+  "rewritten": false,
+  "description": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 1.139544,
+  "first_seen": "2026-12-27T19:30:00Z",
+  "last_updated": "2026-12-27T19:30:00Z",
+  "peak_score": 1.139544,
+  "best_rank": 20,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "35981368a6ebf894bb889fed0fb607938b0084a6",
   "article_ids": [
    "35981368a6ebf894bb889fed0fb607938b0084a6"
@@ -930,6 +1360,90 @@
   "peak_score": 1.125235,
   "best_rank": 11,
   "last_seen": "2026-12-27T00:37:41.480777Z"
+ },
+ {
+  "id": "e9d1b5edc2871884c1b54bb3ca832292444e24bf",
+  "article_ids": [
+   "e9d1b5edc2871884c1b54bb3ca832292444e24bf"
+  ],
+  "lead_article_id": "e9d1b5edc2871884c1b54bb3ca832292444e24bf",
+  "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+  "headline": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+  "rewritten": false,
+  "description": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming",
+   "microsoft"
+  ],
+  "score": 1.123206,
+  "first_seen": "2026-12-27T19:15:00Z",
+  "last_updated": "2026-12-27T19:15:00Z",
+  "peak_score": 1.123206,
+  "best_rank": 22,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "fdf88662ede200f5be3d1137a4a6f1e6525b8f6f",
+  "article_ids": [
+   "fdf88662ede200f5be3d1137a4a6f1e6525b8f6f"
+  ],
+  "lead_article_id": "fdf88662ede200f5be3d1137a4a6f1e6525b8f6f",
+  "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "3 tips to make your SSD perform better and extend its lifespan",
+  "headline": "3 tips to make your SSD perform better and extend its lifespan",
+  "rewritten": false,
+  "description": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.123206,
+  "first_seen": "2026-12-27T19:15:00Z",
+  "last_updated": "2026-12-27T19:15:00Z",
+  "peak_score": 1.123206,
+  "best_rank": 23,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "51bb3996384744656b4d1dc1e6722682fefb85b8",
+  "article_ids": [
+   "51bb3996384744656b4d1dc1e6722682fefb85b8",
+   "997ed496fc37ac1b14b5eaa1374adcd83fdbdde5",
+   "006b84ec9539841802e71c3f710723ebfea2c396"
+  ],
+  "lead_article_id": "51bb3996384744656b4d1dc1e6722682fefb85b8",
+  "url": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "I am switching from OneNote to Obsidian just because of this free third-party plugin",
+  "headline": "I am switching from OneNote to Obsidian just because of this free third-party plugin",
+  "rewritten": false,
+  "description": "One plugin tipped the scales",
+  "outlets": [
+   "Android Police",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "ai"
+  ],
+  "score": 1.121931,
+  "first_seen": "2026-12-26T13:16:21Z",
+  "last_updated": "2026-12-27T18:45:10Z",
+  "peak_score": 1.121931,
+  "best_rank": 24,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
@@ -984,6 +1498,33 @@
   "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
+  "id": "1aaf3cbed4e52da9119581afc3a18a7e15ab1e9d",
+  "article_ids": [
+   "1aaf3cbed4e52da9119581afc3a18a7e15ab1e9d"
+  ],
+  "lead_article_id": "1aaf3cbed4e52da9119581afc3a18a7e15ab1e9d",
+  "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "AI debt insurance cost surges to record level",
+  "headline": "AI debt insurance cost surges to record level",
+  "rewritten": false,
+  "description": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+  "outlets": [
+   "Financial Times"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.114967,
+  "first_seen": "2026-12-27T17:00:00Z",
+  "last_updated": "2026-12-27T17:00:00Z",
+  "peak_score": 1.114967,
+  "best_rank": 25,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "da23246be29c7b4089269b3adf5a59853ada26cb",
   "article_ids": [
    "da23246be29c7b4089269b3adf5a59853ada26cb"
@@ -1009,6 +1550,31 @@
   "peak_score": 1.113899,
   "best_rank": 19,
   "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "a707044a22d6f1a441b34128d47ac2d67e8047c3",
+  "article_ids": [
+   "a707044a22d6f1a441b34128d47ac2d67e8047c3"
+  ],
+  "lead_article_id": "a707044a22d6f1a441b34128d47ac2d67e8047c3",
+  "url": "https://www.washingtonpost.com/technology/2026/12/27/some-best-ways-save-streaming-tv",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "6 options to save you money on streaming TV",
+  "headline": "6 options to save you money on streaming TV",
+  "rewritten": false,
+  "description": "Streaming has only gotten more expensive, as many services have hiked prices significantly in recent years, but there are some ways to keep costs down.",
+  "outlets": [
+   "The Washington Post"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.113116,
+  "first_seen": "2026-12-27T18:00:00Z",
+  "last_updated": "2026-12-27T18:00:00Z",
+  "peak_score": 1.113116,
+  "best_rank": 26,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "71916f8c94f12743e282d00d5ade555b19be5d24",
@@ -1066,6 +1632,64 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "25ea6781277ec7d6bac00654f6e24bc4b8124e3f",
+  "article_ids": [
+   "25ea6781277ec7d6bac00654f6e24bc4b8124e3f",
+   "3e214258fcf9194396a82964fcf595814d339bb1",
+   "3785960a338c152b8f4759a90bb01d0842ef1f43"
+  ],
+  "lead_article_id": "25ea6781277ec7d6bac00654f6e24bc4b8124e3f",
+  "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+  "headline": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+  "rewritten": false,
+  "description": "Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.",
+  "outlets": [
+   "Polygon",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "business"
+  ],
+  "score": 1.107547,
+  "first_seen": "2026-12-26T17:00:17Z",
+  "last_updated": "2026-12-27T19:03:00Z",
+  "peak_score": 1.107547,
+  "best_rank": 27,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
+  "id": "ebae6c10aa1a7f60e87e235ed2fa7e31e9045b72",
+  "article_ids": [
+   "ebae6c10aa1a7f60e87e235ed2fa7e31e9045b72"
+  ],
+  "lead_article_id": "ebae6c10aa1a7f60e87e235ed2fa7e31e9045b72",
+  "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "This annoying MacBook Pro desktop feature has an easy fix",
+  "headline": "This annoying MacBook Pro desktop feature has an easy fix",
+  "rewritten": false,
+  "description": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.107103,
+  "first_seen": "2026-12-27T19:00:00Z",
+  "last_updated": "2026-12-27T19:00:00Z",
+  "peak_score": 1.107103,
+  "best_rank": 28,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
+ },
+ {
   "id": "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93",
   "article_ids": [
    "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93"
@@ -1092,6 +1716,35 @@
   "peak_score": 1.102554,
   "best_rank": 21,
   "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "b91214d26c75be4674169d0534aeb760903f708e",
+  "article_ids": [
+   "b91214d26c75be4674169d0534aeb760903f708e",
+   "34893bc57c77991c5e6e9fe5c8360d8e289ccedf"
+  ],
+  "lead_article_id": "34893bc57c77991c5e6e9fe5c8360d8e289ccedf",
+  "url": "https://thenextweb.com/news/china-degree-programmes-cut-12200-universities-ai",
+  "source_name": "The Next Web",
+  "first_reported_by": "Slashdot",
+  "original_headline": "China cut or paused 12,200 degree programmes in 5 years, and added 10,200",
+  "headline": "China cut or paused 12,200 degree programmes in 5 years, and added 10,200",
+  "rewritten": false,
+  "description": "Chinese universities closed or suspended 12,200 undergraduate degree programmes between 2021 and 2025, according to the country’s education ministry.",
+  "outlets": [
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.097116,
+  "first_seen": "2026-12-27T00:52:00Z",
+  "last_updated": "2026-12-27T15:27:38Z",
+  "peak_score": 1.097116,
+  "best_rank": 29,
+  "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
   "id": "db07a8a9de41753ffd39b1e3ba4db253639586df",
@@ -1122,625 +1775,5 @@
   "peak_score": 1.095094,
   "best_rank": 22,
   "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "315aa8608f3dc9c85f1696e685ee239d8796f1aa",
-  "article_ids": [
-   "315aa8608f3dc9c85f1696e685ee239d8796f1aa"
-  ],
-  "lead_article_id": "315aa8608f3dc9c85f1696e685ee239d8796f1aa",
-  "url": "https://www.engadget.com/2353302/hidden-android-notification-history-feature",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "The hidden Android feature for when you're overwhelmed with notifications",
-  "headline": "The hidden Android feature for when you're overwhelmed with notifications",
-  "rewritten": false,
-  "description": "You don't have to cede your focus to the apps vying for your attention. Use this hidden feature to cut the noise without missing out on important messages.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.086747,
-  "first_seen": "2026-12-27T13:30:00Z",
-  "last_updated": "2026-12-27T13:30:00Z",
-  "peak_score": 1.086747,
-  "best_rank": 23,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "0c9faba16d08df130b8f0c226fd60704bfa2382d",
-  "article_ids": [
-   "0c9faba16d08df130b8f0c226fd60704bfa2382d"
-  ],
-  "lead_article_id": "0c9faba16d08df130b8f0c226fd60704bfa2382d",
-  "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "The QR code iPhone and Android feature most people probably overlook",
-  "headline": "The QR code iPhone and Android feature most people probably overlook",
-  "rewritten": false,
-  "description": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple",
-   "google",
-   "mobile"
-  ],
-  "score": 1.077529,
-  "first_seen": "2026-12-26T23:30:00Z",
-  "last_updated": "2026-12-26T23:30:00Z",
-  "peak_score": 1.077529,
-  "best_rank": 13,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "1581c2f817df76e6cab2845d2efcd4b2dc2d84e4",
-  "article_ids": [
-   "1581c2f817df76e6cab2845d2efcd4b2dc2d84e4",
-   "3faeedb6f5a1725ef94d7c69514caa241a933980",
-   "409121e6eebcbb9df944ee5a06643c0516c93941",
-   "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0"
-  ],
-  "lead_article_id": "1581c2f817df76e6cab2845d2efcd4b2dc2d84e4",
-  "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-  "headline": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-  "rewritten": false,
-  "description": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-  "outlets": [
-   "Financial Times",
-   "The Information",
-   "Digital Trends",
-   "The Next Web"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "social",
-   "business"
-  ],
-  "score": 1.075896,
-  "first_seen": "2026-12-25T11:00:08Z",
-  "last_updated": "2026-12-26T15:25:39Z",
-  "peak_score": 1.075896,
-  "best_rank": 14,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "8a7a56f4d288fc8b00499512ab1d6e74959dfa31",
-  "article_ids": [
-   "8a7a56f4d288fc8b00499512ab1d6e74959dfa31",
-   "40675ed60b2aec469cdaa0307e73894c8328b38c",
-   "6b5d75439ca3f7f3095cd4cf07b6229bb40db61d"
-  ],
-  "lead_article_id": "8a7a56f4d288fc8b00499512ab1d6e74959dfa31",
-  "url": "https://www.androidpolice.com/google-lens-does-the-work-of-5-apps-and-its-free-with-no-sign-up",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "Google Lens does the work of 5 apps, plus it's free with no sign-up",
-  "headline": "Google Lens does the work of 5 apps, plus it's free with no sign-up",
-  "rewritten": false,
-  "description": "I put Google Lens to the test and discovered I didn't need these 5 apps anymore",
-  "outlets": [
-   "Android Police",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "open-source",
-   "ai"
-  ],
-  "score": 1.072747,
-  "first_seen": "2026-12-26T12:00:10Z",
-  "last_updated": "2026-12-26T20:15:10Z",
-  "peak_score": 1.072747,
-  "best_rank": 15,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "85d965e5e58e7198e8c980c1216e27a106bca556",
-  "article_ids": [
-   "85d965e5e58e7198e8c980c1216e27a106bca556"
-  ],
-  "lead_article_id": "85d965e5e58e7198e8c980c1216e27a106bca556",
-  "url": "https://www.engadget.com/2352439/how-to-wall-mount-tv-without-wires-showing",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "How to wall mount a TV without any wires showing",
-  "headline": "How to wall mount a TV without any wires showing",
-  "rewritten": false,
-  "description": "Mounting a TV on the wall is easier with the right bracket, a strong friend and a cable plan. Here's our step-by-step guide to a cleaner setup.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.071167,
-  "first_seen": "2026-12-27T13:15:00Z",
-  "last_updated": "2026-12-27T13:15:00Z",
-  "peak_score": 1.071167,
-  "best_rank": 24,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "f2a2f657e7e04f46a608db638d8ad1caee2874ac",
-  "article_ids": [
-   "f2a2f657e7e04f46a608db638d8ad1caee2874ac"
-  ],
-  "lead_article_id": "f2a2f657e7e04f46a608db638d8ad1caee2874ac",
-  "url": "https://www.engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Keep getting emails after you've unsubscribed? Here's what to do",
-  "headline": "Keep getting emails after you've unsubscribed? Here's what to do",
-  "rewritten": false,
-  "description": "Marketing lists, scheduled blasts and shady senders all play a part in the extra mail. Get the background on each one, and how to tell them apart quickly.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.071167,
-  "first_seen": "2026-12-27T13:15:00Z",
-  "last_updated": "2026-12-27T13:15:00Z",
-  "peak_score": 1.071167,
-  "best_rank": 25,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "696ceda83cf365797384220151f67aca2a3b6114",
-  "article_ids": [
-   "696ceda83cf365797384220151f67aca2a3b6114"
-  ],
-  "lead_article_id": "696ceda83cf365797384220151f67aca2a3b6114",
-  "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
-  "headline": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
-  "rewritten": false,
-  "description": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
-  "outlets": [
-   "Tom's Hardware"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 1.065968,
-  "first_seen": "2026-12-27T14:20:00Z",
-  "last_updated": "2026-12-27T14:20:00Z",
-  "peak_score": 1.065968,
-  "best_rank": 26,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "c057347fb3b278d74a2d04d9d4aa2b169fe8ec92",
-  "article_ids": [
-   "c057347fb3b278d74a2d04d9d4aa2b169fe8ec92"
-  ],
-  "lead_article_id": "c057347fb3b278d74a2d04d9d4aa2b169fe8ec92",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
-  "headline": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
-  "rewritten": false,
-  "description": "South Korea’s Yonsei University said it asked Seoul police to investigate a data breach that exposed national ID and bank account numbers, and military service records.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 1.05946,
-  "first_seen": "2026-12-27T03:32:46Z",
-  "last_updated": "2026-12-27T03:32:46Z",
-  "peak_score": 1.05946,
-  "best_rank": 8,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "240461171079bc4b4742845f588bd09de901bab8",
-  "article_ids": [
-   "240461171079bc4b4742845f588bd09de901bab8",
-   "e298ed032d4d57487e1dfba2fcbbd14b94110ec9"
-  ],
-  "lead_article_id": "e298ed032d4d57487e1dfba2fcbbd14b94110ec9",
-  "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "The Next Web",
-  "original_headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-  "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-  "rewritten": false,
-  "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-  "outlets": [
-   "BleepingComputer",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 1.053579,
-  "first_seen": "2026-12-26T16:07:31Z",
-  "last_updated": "2026-12-26T16:49:38Z",
-  "peak_score": 1.053579,
-  "best_rank": 16,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "c9983b71baa2d478f47b51a5cd8a4b870ea42856",
-  "article_ids": [
-   "c9983b71baa2d478f47b51a5cd8a4b870ea42856",
-   "a92271990d6d8d883527a295eb9b3cdd63ecf3a7",
-   "905cf525ea1aeb4e22c69c43dbd41c610e589dcf"
-  ],
-  "lead_article_id": "905cf525ea1aeb4e22c69c43dbd41c610e589dcf",
-  "url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch",
-  "source_name": "Engadget",
-  "first_reported_by": "Neowin",
-  "original_headline": "The most helpful updates in Windows 11's December patch",
-  "headline": "The most helpful updates in Windows 11's December patch",
-  "rewritten": false,
-  "description": "Skipping the slow parts of your PC is the goal this time. Here's where the latest Windows 11 patch saves you clicks and seconds, and where it still falls short.",
-  "outlets": [
-   "Engadget",
-   "Neowin",
-   "TechRadar"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "microsoft"
-  ],
-  "score": 1.043037,
-  "first_seen": "2026-12-26T08:18:01Z",
-  "last_updated": "2026-12-26T15:15:00Z",
-  "peak_score": 1.043037,
-  "best_rank": 17,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "8a11965a8a45465c83b95da9cf9a400f8d091b8d",
-  "article_ids": [
-   "8a11965a8a45465c83b95da9cf9a400f8d091b8d",
-   "6179528e3ebfd59a4d96571f7231c2690fd95c07"
-  ],
-  "lead_article_id": "6179528e3ebfd59a4d96571f7231c2690fd95c07",
-  "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-  "source_name": "South China Morning Post",
-  "first_reported_by": "The Decoder",
-  "original_headline": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-  "headline": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-  "rewritten": false,
-  "description": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global…",
-  "outlets": [
-   "South China Morning Post",
-   "The Decoder"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.02575,
-  "first_seen": "2026-12-26T09:34:32Z",
-  "last_updated": "2026-12-27T08:59:17Z",
-  "peak_score": 1.02575,
-  "best_rank": 27,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "d74a504690ab4d7f32a78740ef47cb65df14eb5b",
-  "article_ids": [
-   "d74a504690ab4d7f32a78740ef47cb65df14eb5b"
-  ],
-  "lead_article_id": "d74a504690ab4d7f32a78740ef47cb65df14eb5b",
-  "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "3 things to consider when buying a new Samsung phone",
-  "headline": "3 things to consider when buying a new Samsung phone",
-  "rewritten": false,
-  "description": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile"
-  ],
-  "score": 1.017052,
-  "first_seen": "2026-12-26T22:30:00Z",
-  "last_updated": "2026-12-26T22:30:00Z",
-  "peak_score": 1.017052,
-  "best_rank": 18,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "11f3c56ff40614abdd656bae5a36d802b3133660",
-  "article_ids": [
-   "11f3c56ff40614abdd656bae5a36d802b3133660"
-  ],
-  "lead_article_id": "11f3c56ff40614abdd656bae5a36d802b3133660",
-  "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
-  "headline": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
-  "rewritten": false,
-  "description": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
-  "outlets": [
-   "Tom's Hardware"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips"
-  ],
-  "score": 0.998549,
-  "first_seen": "2026-12-27T13:12:08Z",
-  "last_updated": "2026-12-27T13:12:08Z",
-  "peak_score": 0.998549,
-  "best_rank": 28,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "13d97235e4463c2334e64d0405ff9ba14522e055",
-  "article_ids": [
-   "13d97235e4463c2334e64d0405ff9ba14522e055"
-  ],
-  "lead_article_id": "13d97235e4463c2334e64d0405ff9ba14522e055",
-  "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-  "source_name": "The Verge",
-  "first_reported_by": "The Verge",
-  "original_headline": "How China’s EVs became an existential threat to the US",
-  "headline": "How China’s EVs became an existential threat to the US",
-  "rewritten": false,
-  "description": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as…",
-  "outlets": [
-   "The Verge"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.996552,
-  "first_seen": "2026-12-27T12:00:00Z",
-  "last_updated": "2026-12-27T12:00:00Z",
-  "peak_score": 0.996552,
-  "best_rank": 29,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "7c4d0daf9f66635483d107a7f94c36bcfc31030e",
-  "article_ids": [
-   "7c4d0daf9f66635483d107a7f94c36bcfc31030e"
-  ],
-  "lead_article_id": "7c4d0daf9f66635483d107a7f94c36bcfc31030e",
-  "url": "https://www.wired.com/review/xgody-gimbal-n8-projector",
-  "source_name": "Wired",
-  "first_reported_by": "Wired",
-  "original_headline": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-  "headline": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-  "rewritten": false,
-  "description": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-  "outlets": [
-   "Wired"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.996552,
-  "first_seen": "2026-12-27T12:00:00Z",
-  "last_updated": "2026-12-27T12:00:00Z",
-  "peak_score": 0.996552,
-  "best_rank": 30,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "434e17bcd139cb924b640df1f1ec491c2acd0400",
-  "article_ids": [
-   "434e17bcd139cb924b640df1f1ec491c2acd0400"
-  ],
-  "lead_article_id": "434e17bcd139cb924b640df1f1ec491c2acd0400",
-  "url": "https://www.engadget.com/2352898/apple-product-customization-guide",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Apple will let you customize its products — here's how to do it",
-  "headline": "Apple will let you customize its products — here's how to do it",
-  "rewritten": false,
-  "description": "Which Apple items can you get engraved?",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.988098,
-  "first_seen": "2026-12-26T22:00:00Z",
-  "last_updated": "2026-12-26T22:00:00Z",
-  "peak_score": 0.988098,
-  "best_rank": 19,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "21039df96404f7f85527fd426a2218996970128c",
-  "article_ids": [
-   "21039df96404f7f85527fd426a2218996970128c"
-  ],
-  "lead_article_id": "21039df96404f7f85527fd426a2218996970128c",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
-  "headline": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
-  "rewritten": false,
-  "description": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, on sustained demand for artificial…",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 0.976436,
-  "first_seen": "2026-12-27T02:08:00Z",
-  "last_updated": "2026-12-27T02:08:00Z",
-  "peak_score": 0.976436,
-  "best_rank": 10,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "44d9bea17277d41fc239b52c1b753bf40d34edda",
-  "article_ids": [
-   "44d9bea17277d41fc239b52c1b753bf40d34edda",
-   "73c904ad3766dd1d995521a3b7e7068d60f08a76"
-  ],
-  "lead_article_id": "44d9bea17277d41fc239b52c1b753bf40d34edda",
-  "url": "https://www.washingtonpost.com/technology/2026/12/25/best-web-browser-your-needs",
-  "source_name": "The Washington Post",
-  "first_reported_by": "The Washington Post",
-  "original_headline": "The pros and cons of the four most popular web browsers",
-  "headline": "The pros and cons of the four most popular web browsers",
-  "rewritten": false,
-  "description": "Taking another look at the most popular browser options — Chrome, Edge, Safari and Firefox — might reveal useful features you’ve been missing.",
-  "outlets": [
-   "The Washington Post",
-   "Engadget"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.974541,
-  "first_seen": "2026-12-25T10:00:00Z",
-  "last_updated": "2026-12-26T19:15:00Z",
-  "peak_score": 0.974541,
-  "best_rank": 21,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "f8e8eb40143f9bad84acd42e3c1a819fd0f37c38",
-  "article_ids": [
-   "f8e8eb40143f9bad84acd42e3c1a819fd0f37c38"
-  ],
-  "lead_article_id": "f8e8eb40143f9bad84acd42e3c1a819fd0f37c38",
-  "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
-  "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
-  "rewritten": false,
-  "description": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 0.969101,
-  "first_seen": "2026-12-27T02:00:10Z",
-  "last_updated": "2026-12-27T02:00:10Z",
-  "peak_score": 0.969101,
-  "best_rank": 12,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "1f7380bb72bae88e888e71f6ca3571835e4bb966",
-  "article_ids": [
-   "1f7380bb72bae88e888e71f6ca3571835e4bb966"
-  ],
-  "lead_article_id": "1f7380bb72bae88e888e71f6ca3571835e4bb966",
-  "url": "https://www.androidpolice.com/gboard-beat-samsung-keyboard-on-my-galaxy-im-not-switching-back",
-  "source_name": "Android Police",
-  "first_reported_by": "Android Police",
-  "original_headline": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-  "headline": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-  "rewritten": false,
-  "description": "Five reasons Samsung Keyboard lost its spot on my Galaxy devices",
-  "outlets": [
-   "Android Police"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.964592,
-  "first_seen": "2026-12-27T00:00:10Z",
-  "last_updated": "2026-12-27T00:00:10Z",
-  "peak_score": 0.964592,
-  "best_rank": 22,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "122180999d1615ed679ad0dcdb3c6846c354e03c",
-  "article_ids": [
-   "122180999d1615ed679ad0dcdb3c6846c354e03c"
-  ],
-  "lead_article_id": "122180999d1615ed679ad0dcdb3c6846c354e03c",
-  "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "The reason why your PlayStation 5 has so many firmware updates",
-  "headline": "The reason why your PlayStation 5 has so many firmware updates",
-  "rewritten": false,
-  "description": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.959969,
-  "first_seen": "2026-12-26T21:30:00Z",
-  "last_updated": "2026-12-26T21:30:00Z",
-  "peak_score": 0.959969,
-  "best_rank": 23,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "e2475d43832b8f003114b1fc72ad1368f68af982",
-  "article_ids": [
-   "e2475d43832b8f003114b1fc72ad1368f68af982",
-   "220c57d9854c5958e56ce1094db663181f88ce69",
-   "0bca2d5df23aba61565263ce22516f5ab2d21bce"
-  ],
-  "lead_article_id": "e2475d43832b8f003114b1fc72ad1368f68af982",
-  "url": "https://www.fastcompany.com/91662768/top-10-ai-tech-books-of-2026",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "Top 10 AI & tech books of 2026",
-  "headline": "Top 10 AI & tech books of 2026",
-  "rewritten": false,
-  "description": "As artificial intelligence transforms how we work, learn, and connect, this year’s standout technology books ask important questions about the future we’re creating and our place within it.",
-  "outlets": [
-   "Fast Company",
-   "Decrypt",
-   "MarkTechPost"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.947475,
-  "first_seen": "2026-12-26T09:00:00Z",
-  "last_updated": "2026-12-26T15:01:03Z",
-  "peak_score": 0.947475,
-  "best_rank": 24,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
  }
 ]
