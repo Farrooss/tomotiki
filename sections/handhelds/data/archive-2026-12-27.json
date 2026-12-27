@@ -5,7 +5,9 @@
    "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
    "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
    "a034077a5e0c844fbc242f50f594a09a54fe8f98",
-   "138db468da54f200a44779c22107cb4c5ebbf915"
+   "138db468da54f200a44779c22107cb4c5ebbf915",
+   "253172cc998b55330b23af85460f23dfaf103a87",
+   "ae4ec75d1fa785054cb94221d90580f1940071d5"
   ],
   "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
   "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
@@ -18,18 +20,19 @@
   "outlets": [
    "Retro Handhelds",
    "Retro Dodo",
+   "Notebookcheck",
    "Google News (Android handhelds)"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
    "android"
   ],
-  "score": 1.341072,
+  "score": 2.271016,
   "first_seen": "2026-12-25T20:22:15Z",
-  "last_updated": "2026-12-26T14:49:28Z",
-  "peak_score": 1.341072,
+  "last_updated": "2026-12-27T07:28:00Z",
+  "peak_score": 2.271016,
   "best_rank": 1,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "42691741c6a94ccb7e64948029cd51b0312001fa",
@@ -49,12 +52,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.067377,
+  "score": 0.861074,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
   "peak_score": 1.067377,
   "best_rank": 2,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
@@ -78,12 +81,39 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.980582,
+  "score": 0.514817,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-26T13:44:06Z",
   "peak_score": 0.980582,
   "best_rank": 3,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
+ },
+ {
+  "id": "e80916df5068e229f4699ba14083649c5845f916",
+  "article_ids": [
+   "e80916df5068e229f4699ba14083649c5845f916"
+  ],
+  "lead_article_id": "e80916df5068e229f4699ba14083649c5845f916",
+  "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr",
+  "source_name": "Hackaday",
+  "first_reported_by": "Hackaday",
+  "original_headline": "Emulating the Fairchild F8 processor with an AVR",
+  "headline": "Emulating the Fairchild F8 processor with an AVR",
+  "rewritten": false,
+  "description": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, …",
+  "outlets": [
+   "Hackaday"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.980346,
+  "first_seen": "2026-12-27T09:10:16Z",
+  "last_updated": "2026-12-27T09:10:16Z",
+  "peak_score": 0.980346,
+  "best_rank": 2,
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
@@ -103,12 +133,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.929444,
+  "score": 0.666137,
   "first_seen": "2026-12-26T23:53:18Z",
   "last_updated": "2026-12-26T23:53:18Z",
   "peak_score": 0.929444,
   "best_rank": 4,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
@@ -130,12 +160,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.928699,
+  "score": 0.664535,
   "first_seen": "2026-12-26T23:51:38Z",
   "last_updated": "2026-12-26T23:51:38Z",
   "peak_score": 0.928699,
   "best_rank": 5,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
@@ -167,12 +197,39 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 0.847425,
+  "score": 0.570329,
   "first_seen": "2026-12-25T09:46:00Z",
   "last_updated": "2026-12-26T22:47:58Z",
   "peak_score": 0.847425,
   "best_rank": 6,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
+ },
+ {
+  "id": "346d58cb6445184541e7a8ce2744b6264e323199",
+  "article_ids": [
+   "346d58cb6445184541e7a8ce2744b6264e323199"
+  ],
+  "lead_article_id": "346d58cb6445184541e7a8ce2744b6264e323199",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXRyUmptdXA2MjJGMUw0aUNPcDR3VFVMa1ZwNndXQjlZcXoyNW9Hem9SenM5Y3lTYkYyZ1FmWEZseXVpSGFtZUMwWG9hQjF1bXFRSHNFT3hycWkzc3dOM1MtM3VaZnppVkR6MEl4U04tcThzcWRCak9uTjF2VE5qb1g2WjFFTUh3aC03eWFCbkYxTmNUTmhOejJGcW1lQ3l4S2JYbGxYdExJQS1uV0sxSS0wakRvb1FEdHRnMGI1dmtPdw",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "The PS5SX3 1.0 emulator runs physical PlayStation 3 discs on hacked PS5 consoles.",
+  "headline": "The PS5SX3 1.0 emulator runs physical PlayStation 3 discs on hacked PS5 consoles.",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.793659,
+  "first_seen": "2026-12-27T07:42:39Z",
+  "last_updated": "2026-12-27T07:42:39Z",
+  "peak_score": 0.793659,
+  "best_rank": 4,
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "be7ed2e6863d833df262f6c1a79c5abc1250a856",
@@ -192,12 +249,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.620931,
+  "score": 0.325995,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "peak_score": 0.620931,
   "best_rank": 7,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
@@ -217,12 +274,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.541005,
+  "score": 0.284034,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "peak_score": 0.541005,
   "best_rank": 8,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "19c0e08b9a1e4a48e1623de8997058e37936506d",
@@ -244,12 +301,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.540926,
+  "score": 0.283992,
   "first_seen": "2026-12-26T16:00:00Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "peak_score": 0.540926,
   "best_rank": 9,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "3d3a2ba125d82880d13fec6f15e3c2ca338d2322",
@@ -275,12 +332,12 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.516158,
+  "score": 0.270989,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "peak_score": 0.516158,
   "best_rank": 10,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "9a2fb367c6ed34803b37fee1adb63a2be734b81f",
@@ -300,12 +357,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.452952,
+  "score": 0.237805,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-26T12:00:00Z",
   "peak_score": 0.452952,
   "best_rank": 11,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
@@ -325,12 +382,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.415458,
+  "score": 0.21812,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "peak_score": 0.415458,
   "best_rank": 12,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "1090c9780b0e7e2b0dbfb9dac3f24d33281925f7",
@@ -353,12 +410,12 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.366321,
+  "score": 0.192322,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "peak_score": 0.366321,
   "best_rank": 13,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
@@ -381,12 +438,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.341304,
+  "score": 0.179189,
   "first_seen": "2026-12-25T15:47:05Z",
   "last_updated": "2026-12-26T17:12:29Z",
   "peak_score": 0.341304,
   "best_rank": 14,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "cf8d7f38d57ab35446de3e6c21e404e32d0256d3",
@@ -412,22 +469,19 @@
    "emulation",
    "android"
   ],
-  "score": 0.3327,
+  "score": 0.174671,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "peak_score": 0.3327,
   "best_rank": 15,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
   "article_ids": [
-   "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
-   "052c7385eb38cfddf39eb139e74015d0f57535d7",
-   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
-   "190d865a15b413b483fe1487d5eed16f212b05fa",
    "79310f73f22efa96f284b37c54b9d05e10147a22",
    "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
+   "af2db97ceacbe00818f6ff932c44eaf79ed1c894",
    "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
    "3d7a62934118122dc6c95f526e4775a6bdb688c2",
    "8e180e8e989f21bd23d797a63cd1024174e7154d",
@@ -455,12 +509,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.206424,
+  "score": 0.113667,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-26T00:22:25Z",
   "peak_score": 0.206424,
   "best_rank": 16,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "1e470ce28996177eaa496bbc3a657699ceeb144a",
@@ -484,12 +538,12 @@
    "android",
    "linux"
   ],
-  "score": 0.176719,
+  "score": 0.127265,
   "first_seen": "2026-12-24T20:15:53Z",
   "last_updated": "2026-12-26T23:58:17Z",
   "peak_score": 0.176719,
   "best_rank": 17,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "5babbd57fdcb919eb308dd9a6d19b4772eed6f72",
@@ -514,12 +568,12 @@
    "android",
    "linux"
   ],
-  "score": 0.09651,
+  "score": 0.050669,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
   "peak_score": 0.09651,
   "best_rank": 18,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
@@ -539,12 +593,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.079419,
+  "score": 0.041696,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-25T17:15:54Z",
   "peak_score": 0.079419,
   "best_rank": 19,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "5334452461a8dd27f5253400b7c14087a31800ea",
@@ -566,12 +620,12 @@
   "topics": [
    "linux"
   ],
-  "score": 0.076856,
+  "score": 0.04035,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-25T17:28:42Z",
   "peak_score": 0.076856,
   "best_rank": 20,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "80fce92b5d2fb7871cbdf1d2909d07f911208e3b",
@@ -593,12 +647,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.073736,
+  "score": 0.038712,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "peak_score": 0.073736,
   "best_rank": 21,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "9bccfb1476fa8b426047c0eef21ffa266e93a031",
@@ -618,12 +672,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.073736,
+  "score": 0.038712,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "peak_score": 0.073736,
   "best_rank": 22,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "b58c69e2c025d0fca2c1960481101941eed3ebb2",
@@ -643,12 +697,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.073512,
+  "score": 0.038595,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "peak_score": 0.073512,
   "best_rank": 23,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "0208acf2913c4f13fe5d1f4ce6996bd118b522bc",
@@ -668,12 +722,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053571,
+  "score": 0.028125,
   "first_seen": "2026-12-25T11:21:41Z",
   "last_updated": "2026-12-25T11:21:41Z",
   "peak_score": 0.053571,
   "best_rank": 24,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "3a4daf403ee1655fea27881c588ea8ecb66600c6",
@@ -696,12 +750,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.04368,
+  "score": 0.022933,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
   "peak_score": 0.04368,
   "best_rank": 25,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "23e86e9afd2d7949633eea7cb09bfba27a78eaa3",
@@ -724,12 +778,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.024168,
+  "score": 0.012688,
   "first_seen": "2026-12-24T19:39:06Z",
   "last_updated": "2026-12-25T09:17:56Z",
   "peak_score": 0.024168,
   "best_rank": 26,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "b7acf57e781f12658f83a17960217c92b07ca25c",
@@ -754,12 +808,12 @@
    "android",
    "linux"
   ],
-  "score": 0.019413,
+  "score": 0.010192,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
   "peak_score": 0.019413,
   "best_rank": 27,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
@@ -811,12 +865,12 @@
    "steam-deck",
    "reviews"
   ],
-  "score": 0.017794,
+  "score": 0.009342,
   "first_seen": "2026-12-25T00:00:00Z",
   "last_updated": "2026-12-25T00:00:00Z",
   "peak_score": 0.017794,
   "best_rank": 29,
-  "last_seen": "2026-12-27T06:30:02.213287Z"
+  "last_seen": "2026-12-27T13:56:14.882994Z"
  },
  {
   "id": "ffc30b504d036e16f66a414f220aa44e67c2ae41",

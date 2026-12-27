@@ -5,7 +5,9 @@
    "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
    "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
    "a034077a5e0c844fbc242f50f594a09a54fe8f98",
-   "138db468da54f200a44779c22107cb4c5ebbf915"
+   "138db468da54f200a44779c22107cb4c5ebbf915",
+   "253172cc998b55330b23af85460f23dfaf103a87",
+   "ae4ec75d1fa785054cb94221d90580f1940071d5"
   ],
   "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
   "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
@@ -18,15 +20,50 @@
   "outlets": [
    "Retro Handhelds",
    "Retro Dodo",
+   "Notebookcheck",
    "Google News (Android handhelds)"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
    "android"
   ],
-  "score": 1.341072,
+  "score": 2.271016,
   "first_seen": "2026-12-25T20:22:15Z",
-  "last_updated": "2026-12-26T14:49:28Z",
+  "last_updated": "2026-12-27T07:28:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e80916df5068e229f4699ba14083649c5845f916",
+  "article_ids": [
+   "e80916df5068e229f4699ba14083649c5845f916"
+  ],
+  "lead_article_id": "e80916df5068e229f4699ba14083649c5845f916",
+  "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr",
+  "source_name": "Hackaday",
+  "first_reported_by": "Hackaday",
+  "original_headline": "Emulating the Fairchild F8 processor with an AVR",
+  "headline": "Emulating the Fairchild F8 processor with an AVR",
+  "rewritten": false,
+  "description": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, …",
+  "outlets": [
+   "Hackaday"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.980346,
+  "first_seen": "2026-12-27T09:10:16Z",
+  "last_updated": "2026-12-27T09:10:16Z",
   "pulse": [
    0,
    0,
@@ -56,11 +93,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.067377,
+  "score": 0.861074,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -71,30 +108,28 @@
   ]
  },
  {
-  "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+  "id": "346d58cb6445184541e7a8ce2744b6264e323199",
   "article_ids": [
-   "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
-   "57a8d654508b19682ce0942325f7e06548c88d58"
+   "346d58cb6445184541e7a8ce2744b6264e323199"
   ],
-  "lead_article_id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
-  "url": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
-  "headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+  "lead_article_id": "346d58cb6445184541e7a8ce2744b6264e323199",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXRyUmptdXA2MjJGMUw0aUNPcDR3VFVMa1ZwNndXQjlZcXoyNW9Hem9SenM5Y3lTYkYyZ1FmWEZseXVpSGFtZUMwWG9hQjF1bXFRSHNFT3hycWkzc3dOM1MtM3VaZnppVkR6MEl4U04tcThzcWRCak9uTjF2VE5qb1g2WjFFTUh3aC03eWFCbkYxTmNUTmhOejJGcW1lQ3l4S2JYbGxYdExJQS1uV0sxSS0wakRvb1FEdHRnMGI1dmtPdw",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "The PS5SX3 1.0 emulator runs physical PlayStation 3 discs on hacked PS5 consoles.",
+  "headline": "The PS5SX3 1.0 emulator runs physical PlayStation 3 discs on hacked PS5 consoles.",
   "rewritten": false,
-  "description": "Valve has sold an estimated 270,000 Steam Deck units so far in 2026, down from about 1.13 million in 2025, according to Boiling Steam. The Linux gaming outlet points to supply shortages and May's price increase.",
+  "description": "",
   "outlets": [
-   "Notebookcheck",
-   "Wccftech"
+   "Google News (emulation)"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
-   "steam-deck"
+   "emulation"
   ],
-  "score": 0.980582,
-  "first_seen": "2026-12-26T12:49:00Z",
-  "last_updated": "2026-12-26T13:44:06Z",
+  "score": 0.793659,
+  "first_seen": "2026-12-27T07:42:39Z",
+  "last_updated": "2026-12-27T07:42:39Z",
   "pulse": [
    0,
    0,
@@ -124,7 +159,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.929444,
+  "score": 0.666137,
   "first_seen": "2026-12-26T23:53:18Z",
   "last_updated": "2026-12-26T23:53:18Z",
   "pulse": [
@@ -158,7 +193,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.928699,
+  "score": 0.664535,
   "first_seen": "2026-12-26T23:51:38Z",
   "last_updated": "2026-12-26T23:51:38Z",
   "pulse": [
@@ -202,9 +237,45 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 0.847425,
+  "score": 0.570329,
   "first_seen": "2026-12-25T09:46:00Z",
   "last_updated": "2026-12-26T22:47:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+  "article_ids": [
+   "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+   "57a8d654508b19682ce0942325f7e06548c88d58"
+  ],
+  "lead_article_id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+  "url": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+  "headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+  "rewritten": false,
+  "description": "Valve has sold an estimated 270,000 Steam Deck units so far in 2026, down from about 1.13 million in 2025, according to Boiling Steam. The Linux gaming outlet points to supply shortages and May's price increase.",
+  "outlets": [
+   "Notebookcheck",
+   "Wccftech"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.514817,
+  "first_seen": "2026-12-26T12:49:00Z",
+  "last_updated": "2026-12-26T13:44:06Z",
   "pulse": [
    0,
    0,
@@ -234,7 +305,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.620931,
+  "score": 0.325995,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "pulse": [
@@ -266,7 +337,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.541005,
+  "score": 0.284034,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "pulse": [
@@ -300,7 +371,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.540926,
+  "score": 0.283992,
   "first_seen": "2026-12-26T16:00:00Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "pulse": [
@@ -338,7 +409,7 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.516158,
+  "score": 0.270989,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "pulse": [
@@ -370,7 +441,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.452952,
+  "score": 0.237805,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-26T12:00:00Z",
   "pulse": [
@@ -402,7 +473,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.415458,
+  "score": 0.21812,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "pulse": [
@@ -437,7 +508,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.366321,
+  "score": 0.192322,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "pulse": [
@@ -472,7 +543,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.341304,
+  "score": 0.179189,
   "first_seen": "2026-12-25T15:47:05Z",
   "last_updated": "2026-12-26T17:12:29Z",
   "pulse": [
@@ -510,59 +581,9 @@
    "emulation",
    "android"
   ],
-  "score": 0.3327,
+  "score": 0.174671,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
-  "article_ids": [
-   "f780f2edc71be4b38f385e3b5d4b08a7d0bf8799",
-   "052c7385eb38cfddf39eb139e74015d0f57535d7",
-   "80408ce5bd91dd30fe0f20bbb88dcfbedbd358fa",
-   "190d865a15b413b483fe1487d5eed16f212b05fa",
-   "79310f73f22efa96f284b37c54b9d05e10147a22",
-   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
-   "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
-   "3d7a62934118122dc6c95f526e4775a6bdb688c2",
-   "8e180e8e989f21bd23d797a63cd1024174e7154d",
-   "5e1a06537d998aa47aaf3b190ae3906b68789a44",
-   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
-   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
-   "605ed3940f40db87690ba2e9bd39979b4016b383",
-   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
-   "fa32ca3db6fd1a122489cb65b1475d6fecb19866"
-  ],
-  "lead_article_id": "3d7a62934118122dc6c95f526e4775a6bdb688c2",
-  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
-  "headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
-  "rewritten": false,
-  "description": "Retroid has revealed three key Pocket Flip 3 specs, giving us a better idea of how its upcoming clamshell stacks up against the competition.",
-  "outlets": [
-   "Retro Handhelds",
-   "Notebookcheck",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "android"
-  ],
-  "score": 0.206424,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-26T00:22:25Z",
   "pulse": [
    0,
    0,
@@ -596,9 +617,56 @@
    "android",
    "linux"
   ],
-  "score": 0.176719,
+  "score": 0.127265,
   "first_seen": "2026-12-24T20:15:53Z",
   "last_updated": "2026-12-26T23:58:17Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
+  "article_ids": [
+   "79310f73f22efa96f284b37c54b9d05e10147a22",
+   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
+   "af2db97ceacbe00818f6ff932c44eaf79ed1c894",
+   "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
+   "3d7a62934118122dc6c95f526e4775a6bdb688c2",
+   "8e180e8e989f21bd23d797a63cd1024174e7154d",
+   "5e1a06537d998aa47aaf3b190ae3906b68789a44",
+   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
+   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
+   "605ed3940f40db87690ba2e9bd39979b4016b383",
+   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
+   "fa32ca3db6fd1a122489cb65b1475d6fecb19866"
+  ],
+  "lead_article_id": "3d7a62934118122dc6c95f526e4775a6bdb688c2",
+  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
+  "headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
+  "rewritten": false,
+  "description": "Retroid has revealed three key Pocket Flip 3 specs, giving us a better idea of how its upcoming clamshell stacks up against the competition.",
+  "outlets": [
+   "Retro Handhelds",
+   "Notebookcheck",
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "android"
+  ],
+  "score": 0.113667,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-26T00:22:25Z",
   "pulse": [
    0,
    0,
@@ -633,7 +701,7 @@
    "android",
    "linux"
   ],
-  "score": 0.09651,
+  "score": 0.050669,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
   "pulse": [
@@ -665,7 +733,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.079419,
+  "score": 0.041696,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-25T17:15:54Z",
   "pulse": [
@@ -699,7 +767,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.076856,
+  "score": 0.04035,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-25T17:28:42Z",
   "pulse": [
@@ -733,7 +801,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.073736,
+  "score": 0.038712,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -765,7 +833,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.073736,
+  "score": 0.038712,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -797,7 +865,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.073512,
+  "score": 0.038595,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "pulse": [
@@ -829,7 +897,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053571,
+  "score": 0.028125,
   "first_seen": "2026-12-25T11:21:41Z",
   "last_updated": "2026-12-25T11:21:41Z",
   "pulse": [
@@ -864,7 +932,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.04368,
+  "score": 0.022933,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
   "pulse": [
@@ -899,7 +967,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.024168,
+  "score": 0.012688,
   "first_seen": "2026-12-24T19:39:06Z",
   "last_updated": "2026-12-25T09:17:56Z",
   "pulse": [
@@ -936,45 +1004,9 @@
    "android",
    "linux"
   ],
-  "score": 0.019413,
+  "score": 0.010192,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
-  "article_ids": [
-   "9ca659511a9b8506930cc6728cbeefe99314daa4",
-   "26008fcdb04005e47e31799e26d3a7f219aeb49c"
-  ],
-  "lead_article_id": "9ca659511a9b8506930cc6728cbeefe99314daa4",
-  "url": "https://www.androidauthority.com/armsx2-ps2-emulator-copy-game-to-ram-3749532",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
-  "headline": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
-  "rewritten": false,
-  "description": "This should be great if your PS2 game library is stored on your device's microSD card.",
-  "outlets": [
-   "Android Authority",
-   "Google News (emulation)"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.018534,
-  "first_seen": "2026-12-23T09:00:05Z",
-  "last_updated": "2026-12-24T21:01:43Z",
   "pulse": [
    0,
    0,
@@ -1007,7 +1039,7 @@
    "steam-deck",
    "reviews"
   ],
-  "score": 0.017794,
+  "score": 0.009342,
   "first_seen": "2026-12-25T00:00:00Z",
   "last_updated": "2026-12-25T00:00:00Z",
   "pulse": [
@@ -1042,7 +1074,7 @@
    "android",
    "linux"
   ],
-  "score": 0.015804,
+  "score": 0.008297,
   "first_seen": "2026-12-24T16:51:07Z",
   "last_updated": "2026-12-24T23:13:24Z",
   "pulse": [
@@ -1076,7 +1108,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.015727,
+  "score": 0.008257,
   "first_seen": "2026-12-24T20:00:00Z",
   "last_updated": "2026-12-24T20:00:00Z",
   "pulse": [
@@ -1114,7 +1146,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.014518,
+  "score": 0.007622,
   "first_seen": "2026-12-24T06:20:44Z",
   "last_updated": "2026-12-24T07:39:00Z",
   "pulse": [
@@ -1148,9 +1180,43 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.013322,
+  "score": 0.006994,
   "first_seen": "2026-12-24T19:18:00Z",
   "last_updated": "2026-12-24T19:18:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "26008fcdb04005e47e31799e26d3a7f219aeb49c",
+  "article_ids": [
+   "26008fcdb04005e47e31799e26d3a7f219aeb49c"
+  ],
+  "lead_article_id": "26008fcdb04005e47e31799e26d3a7f219aeb49c",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVNnbHVJMXlYLVltZzlTYTRNTXV5bjFscHdQSWROMS1Yc1l5R0I2REFxMWcxUTI2QjAwaDlaUHlIVDc3OVpfbFhSZmJLMUFoN21kVDFTLVg5TWFUSmsybkxKTC1tLWxsSjRHWnBRRUxmMzJVR212QjVWTU9UNTQwZE9pN0IxZTFLLUxTV2lKbWZhTU5YMklGQWNZdWZ1STJMOEdpdldTdWp4YVNIb2FzNG54Zm5rR0FHM0g5dXlQZXMzMXRWVDlF",
+  "source_name": "Google News (emulation)",
+  "first_reported_by": "Google News (emulation)",
+  "original_headline": "The ARMSX2 3.0.5 Android emulator has improved PlayStation 2 game loading times on devices with 6GB of RAM.",
+  "headline": "The ARMSX2 3.0.5 Android emulator has improved PlayStation 2 game loading times on devices with 6GB of RAM.",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (emulation)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.00686,
+  "first_seen": "2026-12-23T09:00:05Z",
+  "last_updated": "2026-12-24T21:01:43Z",
   "pulse": [
    0,
    0,
@@ -1182,7 +1248,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.010458,
+  "score": 0.00549,
   "first_seen": "2026-12-24T16:30:23Z",
   "last_updated": "2026-12-24T16:30:23Z",
   "pulse": [
@@ -1216,7 +1282,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.009747,
+  "score": 0.005117,
   "first_seen": "2026-12-24T15:41:37Z",
   "last_updated": "2026-12-24T15:41:37Z",
   "pulse": [
@@ -1248,7 +1314,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007747,
+  "score": 0.004067,
   "first_seen": "2026-12-24T14:24:09Z",
   "last_updated": "2026-12-24T14:24:09Z",
   "pulse": [
@@ -1280,7 +1346,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007714,
+  "score": 0.00405,
   "first_seen": "2026-12-24T12:59:37Z",
   "last_updated": "2026-12-24T12:59:37Z",
   "pulse": [
@@ -1315,7 +1381,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.007497,
+  "score": 0.003936,
   "first_seen": "2026-12-24T14:01:28Z",
   "last_updated": "2026-12-24T14:01:28Z",
   "pulse": [
@@ -1350,7 +1416,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.00748,
+  "score": 0.003927,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-24T16:51:07Z",
   "pulse": [
@@ -1385,7 +1451,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.006706,
+  "score": 0.003521,
   "first_seen": "2026-12-24T08:49:22Z",
   "last_updated": "2026-12-24T15:35:00Z",
   "pulse": [
@@ -1420,7 +1486,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.006293,
+  "score": 0.003304,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-24T13:13:08Z",
   "pulse": [
@@ -1454,7 +1520,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003503,
+  "score": 0.001839,
   "first_seen": "2026-12-24T05:50:03Z",
   "last_updated": "2026-12-24T05:50:03Z",
   "pulse": [
@@ -1490,7 +1556,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003445,
+  "score": 0.001809,
   "first_seen": "2026-12-23T14:15:28Z",
   "last_updated": "2026-12-23T19:55:27Z",
   "pulse": [
@@ -1526,45 +1592,9 @@
   "topics": [
    "linux"
   ],
-  "score": 0.00282,
+  "score": 0.00148,
   "first_seen": "2026-12-23T17:00:00Z",
   "last_updated": "2026-12-23T17:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f1bb1129405e1d4cf0f72c3e99a200b95f2f1bf6",
-  "article_ids": [
-   "f1bb1129405e1d4cf0f72c3e99a200b95f2f1bf6",
-   "75a0f18ef7f2633e1d6588479731ecac5648d5ed"
-  ],
-  "lead_article_id": "f1bb1129405e1d4cf0f72c3e99a200b95f2f1bf6",
-  "url": "https://www.notebookcheck.net/007-First-Light-loses-Steam-Deck-Verified-status-during-Steam-sale.1486532.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "007 First Light loses Steam Deck Verified status during Steam sale",
-  "headline": "007 First Light loses Steam Deck Verified status during Steam sale",
-  "rewritten": false,
-  "description": "Valve has downgraded 007 First Light from Verified to Unsupported on Steam Deck over graphics performance. The James Bond game is still running on SteamOS.",
-  "outlets": [
-   "Notebookcheck",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.002286,
-  "first_seen": "2026-12-23T10:05:00Z",
-  "last_updated": "2026-12-23T15:52:53Z",
   "pulse": [
    0,
    0,
@@ -1596,7 +1626,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.002215,
+  "score": 0.001163,
   "first_seen": "2026-12-23T22:35:31Z",
   "last_updated": "2026-12-23T22:35:31Z",
   "pulse": [
@@ -1628,45 +1658,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001967,
+  "score": 0.001033,
   "first_seen": "2026-12-23T18:54:26Z",
   "last_updated": "2026-12-23T18:54:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
-  "article_ids": [
-   "aa9f2ca4b5092b69b598ae049c85dac55d500714",
-   "a5f522a54aeebfb5fbfb0d4d872977d256f95db0"
-  ],
-  "lead_article_id": "aa9f2ca4b5092b69b598ae049c85dac55d500714",
-  "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "GamingOnLinux",
-  "original_headline": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
-  "headline": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
-  "rewritten": false,
-  "description": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.001965,
-  "first_seen": "2026-12-23T09:17:57Z",
-  "last_updated": "2026-12-23T13:15:55Z",
   "pulse": [
    0,
    0,
@@ -1696,7 +1690,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00171,
+  "score": 0.000898,
   "first_seen": "2026-12-22T10:08:53Z",
   "last_updated": "2026-12-23T17:17:23Z",
   "pulse": [
@@ -1730,7 +1724,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.001591,
+  "score": 0.000835,
   "first_seen": "2026-12-23T18:46:25Z",
   "last_updated": "2026-12-23T18:46:25Z",
   "pulse": [
@@ -1745,30 +1739,28 @@
   ]
  },
  {
-  "id": "023fc6848ab9f6c77c03da2e863b2a6ae0c428bc",
+  "id": "190d865a15b413b483fe1487d5eed16f212b05fa",
   "article_ids": [
-   "023fc6848ab9f6c77c03da2e863b2a6ae0c428bc",
-   "b3c40ccb1c61f13cb3f6a880ba045758961ba680"
+   "190d865a15b413b483fe1487d5eed16f212b05fa"
   ],
-  "lead_article_id": "b3c40ccb1c61f13cb3f6a880ba045758961ba680",
-  "url": "https://www.androidauthority.com/md-companion-sega-genesis-emulator-dual-screen-3749581",
-  "source_name": "Android Authority",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "MD Companion is a new emulator that gives your Sega Genesis games the dual-screen treatment",
-  "headline": "MD Companion is a new emulator that gives your Sega Genesis games the dual-screen treatment",
+  "lead_article_id": "190d865a15b413b483fe1487d5eed16f212b05fa",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnFyZVZFaWRlcE4wOTI2bS1CSzRHcXFyR0Fqa1loeTdvUGRtREFnUlo1dmRHUDlSYjBhbi13LVJGZERvYk0xVkQ4OVVOZFBXSWZQRmJHUllTY0thX2FqWVJyLWUzaHpnYktaM0xBOHBFTzBXczhTS3FlVlRCZXp6Tl9XUFpKSmxNUzRfVkQyRF8xLUhIT2JmcEpySnJnTFJ1eE13dXZRUQ",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket's new handheld is shown off in all its glory",
+  "headline": "Retroid Pocket's new handheld is shown off in all its glory",
   "rewritten": false,
-  "description": "MD Companion is the Sega Genesis emulator to get if you have a dual-screen Android handheld.",
+  "description": "",
   "outlets": [
-   "Android Authority",
-   "Google News (emulation)"
+   "Google News (Android handhelds)"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
-   "emulation"
+   "android"
   ],
-  "score": 0.00148,
-  "first_seen": "2026-12-23T10:52:00Z",
-  "last_updated": "2026-12-23T10:52:41Z",
+  "score": 0.000699,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-23T18:39:52Z",
   "pulse": [
    0,
    0,
@@ -1801,7 +1793,7 @@
    "tinkering",
    "reviews"
   ],
-  "score": 0.001286,
+  "score": 0.000675,
   "first_seen": "2026-12-23T14:00:00Z",
   "last_updated": "2026-12-23T14:00:00Z",
   "pulse": [
@@ -1816,96 +1808,28 @@
   ]
  },
  {
-  "id": "a6e6e7d7cac3ea3957260bd238cb197028dbc1a0",
+  "id": "75a0f18ef7f2633e1d6588479731ecac5648d5ed",
   "article_ids": [
-   "a6e6e7d7cac3ea3957260bd238cb197028dbc1a0"
+   "75a0f18ef7f2633e1d6588479731ecac5648d5ed"
   ],
-  "lead_article_id": "a6e6e7d7cac3ea3957260bd238cb197028dbc1a0",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUdTNpQjJ3WXNVVUVZRGZNa242VC1GYjJOTUFiam90dThOc3Q2QnVvUm16SGRrTm5CN1BJSDJFTFF4Uk5xcmRPQ2tDbzdlN1h6QVFxZnMyZ09TX0o2TEh1cmpHVmZFT2prUkpPNHV0SXJrQQ",
-  "source_name": "Google News (Android handhelds)",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid’s Pocket Nova Is Finally Easier to Buy",
-  "headline": "Retroid’s Pocket Nova Is Finally Easier to Buy",
+  "lead_article_id": "75a0f18ef7f2633e1d6588479731ecac5648d5ed",
+  "url": "https://steamdeckhq.com/news/007-first-light-no-longer-steam-deck-verified",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "007 First Light is No Longer Steam Deck Verified",
+  "headline": "007 First Light is No Longer Steam Deck Verified",
   "rewritten": false,
-  "description": "",
+  "description": "007 First Light is no longer Steam Deck Verified after an update made performance worse.",
   "outlets": [
-   "Google News (Android handhelds)"
+   "Steam Deck HQ"
   ],
   "outlet_count": 1,
   "topics": [
-   "android"
+   "steam-deck"
   ],
-  "score": 0.000747,
-  "first_seen": "2026-12-22T16:01:00Z",
-  "last_updated": "2026-12-23T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1775534780f8f88d409e96d8a63daa0d95f1f4c4",
-  "article_ids": [
-   "1775534780f8f88d409e96d8a63daa0d95f1f4c4"
-  ],
-  "lead_article_id": "1775534780f8f88d409e96d8a63daa0d95f1f4c4",
-  "url": "https://www.windowscentral.com/gaming/xbox/xbox-series-s-transforms-into-a-modded-gaming-handheld",
-  "source_name": "Windows Central",
-  "first_reported_by": "Windows Central",
-  "original_headline": "Xbox Series S becomes a modded gaming handheld after seven-month rebuild",
-  "headline": "Xbox Series S becomes a modded gaming handheld after seven-month rebuild",
-  "rewritten": false,
-  "description": "Seven months of work turned an Xbox Series S into a handheld with an AMOLED screen and an hour of battery life. The built-in controls are the last piece left.",
-  "outlets": [
-   "Windows Central"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "tinkering"
-  ],
-  "score": 0.000721,
-  "first_seen": "2026-12-23T11:00:00Z",
-  "last_updated": "2026-12-23T11:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c922a04360268c4fe90924f01b8770bddc11c134",
-  "article_ids": [
-   "c922a04360268c4fe90924f01b8770bddc11c134"
-  ],
-  "lead_article_id": "c922a04360268c4fe90924f01b8770bddc11c134",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SejRSR3IzZ280RUFhTldNMWI5Vmh6QkhEVlpjaVdBTV9FU1JGb2VpQWE2eXNqLU1JQ2NpakZscXB4V1dKcDlOSEhuOFY1WWVpYWU0bWNPM0FfanF3SC03TzJaNlBCc0prWmVPbGkzRUJRQjA",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "Sony a6500: A Developer Put a Game Boy Color Emulator Inside the Camera",
-  "headline": "Sony a6500: A Developer Put a Game Boy Color Emulator Inside the Camera",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.000626,
-  "first_seen": "2026-12-23T09:57:17Z",
-  "last_updated": "2026-12-23T09:57:17Z",
+  "score": 0.00065,
+  "first_seen": "2026-12-23T10:05:00Z",
+  "last_updated": "2026-12-23T15:52:53Z",
   "pulse": [
    0,
    0,
