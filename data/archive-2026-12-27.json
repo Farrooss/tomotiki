@@ -1,12 +1,52 @@
 [
  {
+  "id": "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
+  "article_ids": [
+   "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
+   "20641d89fd4cbaa5cc368fa7fd1468f0aab522e6",
+   "b5d8479e70c963201fcf0d0566cbc4b66d7ea764",
+   "b31aec859919e3fe0777aeea750479d85f20a2b7",
+   "10510f02a6187d9916de9eec6e7d2c76ee752f8d",
+   "cfd7ae8a0e75a10087834c482faae724e499fc67"
+  ],
+  "lead_article_id": "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ",
+  "source_name": "Associated Press",
+  "first_reported_by": "Associated Press",
+  "original_headline": "Trump says he won’t sign chips export control bill but it will become law without him",
+  "headline": "Trump says he won’t sign chips export control bill but it will become law without him",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Associated Press",
+   "Axios",
+   "CNBC",
+   "Politico",
+   "The Information",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "policy",
+   "chips"
+  ],
+  "score": 5.936143,
+  "first_seen": "2026-12-27T16:29:10Z",
+  "last_updated": "2026-12-27T23:35:03Z",
+  "peak_score": 5.936143,
+  "best_rank": 1,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
   "article_ids": [
    "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
    "64de5fdda5f8f773b1493c74b3974f7d2fded99f",
    "22f3acf175fb44c939100543a4dbf89483eee202",
    "e5adf5e4c447849facddb1040a9ca2a97e181b55",
-   "ee7dbe58634772cf6e0ee03156928675e77843f2"
+   "ee7dbe58634772cf6e0ee03156928675e77843f2",
+   "0617c5690818c9c6e9937ae1b552b1d2d8bd79b1",
+   "bcd9e1504a3aa99c93b14f20d105d52a34d195d9"
   ],
   "lead_article_id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
@@ -18,23 +58,90 @@
   "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
   "outlets": [
    "TechCrunch",
+   "The Information",
    "9to5Google",
    "Google DeepMind",
    "Neowin",
+   "SiliconANGLE",
    "The Decoder"
   ],
-  "outlet_count": 5,
+  "outlet_count": 7,
   "topics": [
    "ai",
    "google",
    "security"
   ],
-  "score": 4.664126,
+  "score": 5.581212,
   "first_seen": "2026-12-27T14:50:31Z",
-  "last_updated": "2026-12-27T19:32:22Z",
-  "peak_score": 4.664126,
+  "last_updated": "2026-12-27T22:33:17Z",
+  "peak_score": 5.581212,
   "best_rank": 1,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
+  "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+  "article_ids": [
+   "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+   "fd570beb6c838ea239653577fbe618f0ac1d6a14",
+   "c7d010023c68fe4825eb4a968dcca80dad2bd960",
+   "37e240a9562e0f489461d2881fa3c6950a492de0"
+  ],
+  "lead_article_id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
+  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+  "source_name": "TechCrunch",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "rewritten": false,
+  "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "outlets": [
+   "TechCrunch",
+   "BleepingComputer",
+   "Digital Trends",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security"
+  ],
+  "score": 3.251077,
+  "first_seen": "2026-12-27T16:40:59Z",
+  "last_updated": "2026-12-27T22:28:20Z",
+  "peak_score": 3.251077,
+  "best_rank": 3,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
+  "id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
+  "article_ids": [
+   "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
+   "d8e8d9067c217c4cab39cd6807353d208349c8ab",
+   "e768ed6234f76352112f18e8ad417ff6e8fc995f"
+  ],
+  "lead_article_id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw",
+  "source_name": "Axios",
+  "first_reported_by": "Axios",
+  "original_headline": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+  "headline": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Axios",
+   "TechCrunch",
+   "Tom's Hardware"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 2.956495,
+  "first_seen": "2026-12-27T18:31:59Z",
+  "last_updated": "2026-12-27T23:20:28Z",
+  "peak_score": 2.956495,
+  "best_rank": 4,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "21751fcae7072ee370f769769932645568e660bc",
@@ -64,12 +171,12 @@
    "ai",
    "business"
   ],
-  "score": 2.351064,
+  "score": 1.71742,
   "first_seen": "2026-12-27T00:20:00Z",
   "last_updated": "2026-12-27T17:04:00Z",
   "peak_score": 2.351064,
   "best_rank": 1,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "734126e5734888df4a573b850b09a018d82f1fef",
@@ -176,33 +283,35 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
-  "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+  "id": "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
   "article_ids": [
-   "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
-   "fd570beb6c838ea239653577fbe618f0ac1d6a14"
+   "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
+   "cc0a3e19648e4646f49facf5a50ef63f53850630",
+   "b99155b1af50502a1b6df051521382fba2097df5"
   ],
-  "lead_article_id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
-  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-  "source_name": "TechCrunch",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
-  "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "lead_article_id": "cc0a3e19648e4646f49facf5a50ef63f53850630",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Japan’s word of the year is slang for someone who lost their job because of AI",
+  "headline": "Japan’s word of the year is slang for someone who lost their job because of AI",
   "rewritten": false,
-  "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "description": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
   "outlets": [
-   "TechCrunch",
-   "BleepingComputer"
+   "Tom's Hardware",
+   "Mashable",
+   "TechRadar"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
-   "security"
+   "ai"
   ],
-  "score": 1.909613,
-  "first_seen": "2026-12-27T16:40:59Z",
-  "last_updated": "2026-12-27T17:18:49Z",
-  "peak_score": 1.909613,
-  "best_rank": 3,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "score": 2.001037,
+  "first_seen": "2026-12-27T11:30:00Z",
+  "last_updated": "2026-12-27T20:15:03Z",
+  "peak_score": 2.001037,
+  "best_rank": 5,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "cbf7c0925168820c60d6fa897e17d5cb4f44e69b",
@@ -228,12 +337,12 @@
   "topics": [
    "security"
   ],
-  "score": 1.86515,
+  "score": 1.154033,
   "first_seen": "2026-12-26T18:12:15Z",
   "last_updated": "2026-12-27T15:37:46Z",
   "peak_score": 1.86515,
   "best_rank": 4,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "443d0a7076bbe48da4824481e339dbbc691fe1f7",
@@ -291,12 +400,12 @@
    "business",
    "microsoft"
   ],
-  "score": 1.807446,
+  "score": 1.10173,
   "first_seen": "2026-12-27T03:13:26Z",
   "last_updated": "2026-12-27T15:30:00Z",
   "peak_score": 1.807446,
   "best_rank": 5,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "f23bc190b6b94bb27606c506188bdb668947ec79",
@@ -320,12 +429,12 @@
   "topics": [
    "ai"
   ],
-  "score": 1.766328,
+  "score": 1.395098,
   "first_seen": "2026-12-27T15:54:44Z",
   "last_updated": "2026-12-27T18:58:03Z",
   "peak_score": 1.766328,
   "best_rank": 6,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "51ff8c4107c245efe334048aa188477ee8bb4c8d",
@@ -386,12 +495,45 @@
   "topics": [
    "gaming"
   ],
-  "score": 1.74834,
+  "score": 1.380891,
   "first_seen": "2026-12-27T16:34:04Z",
   "last_updated": "2026-12-27T18:03:36Z",
   "peak_score": 1.74834,
   "best_rank": 7,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
+  "id": "23ef6229014456c350004482f18ecf94b9f3a81b",
+  "article_ids": [
+   "23ef6229014456c350004482f18ecf94b9f3a81b",
+   "5c2979f3f43aaf168fe31e2afa398034c1105e1a",
+   "645efdd6186bdea444de4bde5a0400136b89cfc2",
+   "7d64514ece17ad839eb2291aae46ea018b3e7404"
+  ],
+  "lead_article_id": "23ef6229014456c350004482f18ecf94b9f3a81b",
+  "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+  "headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+  "rewritten": false,
+  "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50).",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.74133,
+  "first_seen": "2026-12-27T04:47:59Z",
+  "last_updated": "2026-12-27T20:45:25Z",
+  "peak_score": 1.74133,
+  "best_rank": 6,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "0988beb00cf70a4a5a4d7f80fc87de4960ad08ff",
@@ -445,12 +587,12 @@
   "topics": [
    "mobile"
   ],
-  "score": 1.699544,
+  "score": 1.34235,
   "first_seen": "2026-12-27T13:29:58Z",
   "last_updated": "2026-12-27T19:38:20Z",
   "peak_score": 1.699544,
   "best_rank": 8,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "ca385ce3a136de1df2eeae72bcce1f1f76178727",
@@ -477,12 +619,12 @@
    "ai",
    "policy"
   ],
-  "score": 1.621885,
+  "score": 1.281013,
   "first_seen": "2026-12-26T08:08:11Z",
   "last_updated": "2026-12-27T17:57:58Z",
   "peak_score": 1.621885,
   "best_rank": 6,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "5253f9ab6ff4df71966074675f666006827f9b12",
@@ -515,34 +657,34 @@
   "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
-  "id": "42baee6998b10a129062a55882b28f9ada411486",
+  "id": "d6490d1847c9f00fdb0abebafa8465748383dfcc",
   "article_ids": [
-   "42baee6998b10a129062a55882b28f9ada411486",
-   "d6490d1847c9f00fdb0abebafa8465748383dfcc"
+   "d6490d1847c9f00fdb0abebafa8465748383dfcc",
+   "eadcf3f54a866fb751baa383ca3908dd76f3ee5c"
   ],
-  "lead_article_id": "42baee6998b10a129062a55882b28f9ada411486",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
-  "headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+  "lead_article_id": "d6490d1847c9f00fdb0abebafa8465748383dfcc",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+  "headline": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
   "rewritten": false,
-  "description": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources.",
+  "description": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns…",
   "outlets": [
-   "Bloomberg",
-   "South China Morning Post"
+   "South China Morning Post",
+   "SiliconANGLE"
   ],
   "outlet_count": 2,
   "topics": [
-   "security",
-   "ai"
+   "ai",
+   "security"
   ],
-  "score": 1.58839,
+  "score": 1.500477,
   "first_seen": "2026-12-27T02:53:41Z",
-  "last_updated": "2026-12-27T10:39:55Z",
+  "last_updated": "2026-12-27T23:02:21Z",
   "peak_score": 1.58839,
   "best_rank": 5,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "6551f04a5d988ac771f5255d4cb6b5195198afa0",
@@ -630,72 +772,73 @@
    "security",
    "ev"
   ],
-  "score": 1.573421,
+  "score": 1.242735,
   "first_seen": "2026-12-27T13:30:00Z",
   "last_updated": "2026-12-27T18:39:05Z",
   "peak_score": 1.573421,
   "best_rank": 10,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
-  "id": "23ef6229014456c350004482f18ecf94b9f3a81b",
+  "id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
   "article_ids": [
-   "23ef6229014456c350004482f18ecf94b9f3a81b",
-   "5c2979f3f43aaf168fe31e2afa398034c1105e1a",
-   "645efdd6186bdea444de4bde5a0400136b89cfc2"
+   "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
+   "f08209ee87ee1055457cf3a11f6fd9c1804d4486",
+   "d6b9bd0eb6dde8f76c6297109fe39c675f82a2bf"
   ],
-  "lead_article_id": "23ef6229014456c350004482f18ecf94b9f3a81b",
-  "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-  "headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+  "lead_article_id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
+  "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Claude Or ChatGPT? Here's why you should actually use both",
+  "headline": "Claude Or ChatGPT? Here's why you should actually use both",
   "rewritten": false,
-  "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50).",
+  "description": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
   "outlets": [
-   "9to5Mac",
-   "AppleInsider"
+   "Engadget",
+   "Android Police"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 1.559457,
+  "first_seen": "2026-12-27T14:00:00Z",
+  "last_updated": "2026-12-27T22:00:10Z",
+  "peak_score": 1.559457,
+  "best_rank": 8,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
+  "id": "935af773fcc1cf78525edf868fd64220199e27bf",
+  "article_ids": [
+   "935af773fcc1cf78525edf868fd64220199e27bf",
+   "6419bb8bc1bceb4d1026c8b4327c70151b584c7a"
+  ],
+  "lead_article_id": "6419bb8bc1bceb4d1026c8b4327c70151b584c7a",
+  "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027",
+  "source_name": "Engadget",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Every new iPhone expected in 2027",
+  "headline": "Every new iPhone expected in 2027",
+  "rewritten": false,
+  "description": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+  "outlets": [
+   "Engadget",
+   "Digital Trends"
   ],
   "outlet_count": 2,
   "topics": [
    "apple",
    "mobile"
   ],
-  "score": 1.139163,
-  "first_seen": "2026-12-27T04:47:59Z",
-  "last_updated": "2026-12-27T15:30:32Z",
-  "peak_score": 1.53638,
-  "best_rank": 6,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
- },
- {
-  "id": "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
-  "article_ids": [
-   "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
-   "cc0a3e19648e4646f49facf5a50ef63f53850630"
-  ],
-  "lead_article_id": "cc0a3e19648e4646f49facf5a50ef63f53850630",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "TechRadar",
-  "original_headline": "Japan’s word of the year is slang for someone who lost their job because of AI",
-  "headline": "Japan’s word of the year is slang for someone who lost their job because of AI",
-  "rewritten": false,
-  "description": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.498676,
-  "first_seen": "2026-12-27T11:30:00Z",
-  "last_updated": "2026-12-27T16:05:00Z",
-  "peak_score": 1.498676,
-  "best_rank": 11,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
+  "score": 1.499827,
+  "first_seen": "2026-12-27T11:52:56Z",
+  "last_updated": "2026-12-27T21:15:00Z",
+  "peak_score": 1.499827,
+  "best_rank": 10,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "6d85be1d10985c04223f5bcab1563b5734b5a514",
@@ -728,6 +871,38 @@
   "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
+  "id": "514cfe9368492ebeb2c2190134fc9c46b7472711",
+  "article_ids": [
+   "514cfe9368492ebeb2c2190134fc9c46b7472711",
+   "30c9f839227644e3d90a38d51310c18672641698",
+   "7328311011e15b9de8e2832dbed588fccc0aedfb"
+  ],
+  "lead_article_id": "514cfe9368492ebeb2c2190134fc9c46b7472711",
+  "url": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "X's Articles feature for long-form content is now available to all users",
+  "headline": "X's Articles feature for long-form content is now available to all users",
+  "rewritten": false,
+  "description": "X, formerly called Twitter, introduced the Articles feature in 2024, allowing users to share long-form content.",
+  "outlets": [
+   "GSMArena",
+   "Mashable",
+   "Neowin"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "mobile",
+   "microsoft"
+  ],
+  "score": 1.429983,
+  "first_seen": "2026-12-26T11:01:03Z",
+  "last_updated": "2026-12-27T19:49:48Z",
+  "peak_score": 1.429983,
+  "best_rank": 11,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
   "id": "d3d59bb5fffb94d3fc9799ea0b2a6b3978cb7b37",
   "article_ids": [
    "d3d59bb5fffb94d3fc9799ea0b2a6b3978cb7b37",
@@ -756,6 +931,68 @@
   "peak_score": 1.426299,
   "best_rank": 2,
   "last_seen": "2026-12-27T07:05:21.725644Z"
+ },
+ {
+  "id": "8a11965a8a45465c83b95da9cf9a400f8d091b8d",
+  "article_ids": [
+   "8a11965a8a45465c83b95da9cf9a400f8d091b8d",
+   "6179528e3ebfd59a4d96571f7231c2690fd95c07",
+   "026035ee2265231652cc19d5ce1e4d6f7b9bb13f"
+  ],
+  "lead_article_id": "6179528e3ebfd59a4d96571f7231c2690fd95c07",
+  "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+  "headline": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+  "rewritten": false,
+  "description": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global…",
+  "outlets": [
+   "South China Morning Post",
+   "The Decoder",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "score": 1.414433,
+  "first_seen": "2026-12-24T14:00:56Z",
+  "last_updated": "2026-12-27T20:10:27Z",
+  "peak_score": 1.414433,
+  "best_rank": 12,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
+  "id": "f069709bcfe6b8523f44b08deb3bfefc07bde26c",
+  "article_ids": [
+   "f069709bcfe6b8523f44b08deb3bfefc07bde26c",
+   "776655276751e06279ff1a6b4a2444531db30c77"
+  ],
+  "lead_article_id": "f069709bcfe6b8523f44b08deb3bfefc07bde26c",
+  "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+  "headline": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+  "rewritten": false,
+  "description": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+  "outlets": [
+   "Tom's Hardware",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "policy"
+  ],
+  "score": 1.40478,
+  "first_seen": "2026-12-27T14:35:00Z",
+  "last_updated": "2026-12-27T20:36:00Z",
+  "peak_score": 1.40478,
+  "best_rank": 13,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "63550ea2019454392567b3bfdc586cad3442d6a5",
@@ -845,6 +1082,34 @@
   "peak_score": 1.224851,
   "best_rank": 7,
   "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "fc0968a853e147ab033e23a514d56364c1937450",
+  "article_ids": [
+   "fc0968a853e147ab033e23a514d56364c1937450"
+  ],
+  "lead_article_id": "fc0968a853e147ab033e23a514d56364c1937450",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+  "headline": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business",
+   "science"
+  ],
+  "score": 1.221419,
+  "first_seen": "2026-12-27T22:39:48Z",
+  "last_updated": "2026-12-27T22:39:48Z",
+  "peak_score": 1.221419,
+  "best_rank": 19,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
  },
  {
   "id": "45d6d7247049d6500c82e020b721977e75d06720",
@@ -1337,6 +1602,33 @@
   "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
+  "id": "10356838e77f8cf35dc6b3d6cd0d6dc49ab23bd0",
+  "article_ids": [
+   "10356838e77f8cf35dc6b3d6cd0d6dc49ab23bd0"
+  ],
+  "lead_article_id": "10356838e77f8cf35dc6b3d6cd0d6dc49ab23bd0",
+  "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "The pros and cons of using dual SIM instead of two separate phones",
+  "headline": "The pros and cons of using dual SIM instead of two separate phones",
+  "rewritten": false,
+  "description": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.133986,
+  "first_seen": "2026-12-27T23:30:00Z",
+  "last_updated": "2026-12-27T23:30:00Z",
+  "peak_score": 1.133986,
+  "best_rank": 21,
+  "last_seen": "2026-12-27T23:44:39.596724Z"
+ },
+ {
   "id": "bc7f98857d39e3a112a202ada7638fc6cbbaa686",
   "article_ids": [
    "bc7f98857d39e3a112a202ada7638fc6cbbaa686"
@@ -1446,33 +1738,6 @@
   "last_seen": "2026-12-27T19:39:37.437439Z"
  },
  {
-  "id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
-  "article_ids": [
-   "29adc4f5f1b64245e8fa028aa7fcbe3091899d78"
-  ],
-  "lead_article_id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
-  "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Claude Or ChatGPT? Here's why you should actually use both",
-  "headline": "Claude Or ChatGPT? Here's why you should actually use both",
-  "rewritten": false,
-  "description": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.118591,
-  "first_seen": "2026-12-27T14:00:00Z",
-  "last_updated": "2026-12-27T14:00:00Z",
-  "peak_score": 1.118591,
-  "best_rank": 17,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
   "id": "7c3859b2ebca341df79fa4958e71567ee92d7f2b",
   "article_ids": [
    "7c3859b2ebca341df79fa4958e71567ee92d7f2b"
@@ -1549,231 +1814,6 @@
   "last_updated": "2026-12-27T13:55:38Z",
   "peak_score": 1.113899,
   "best_rank": 19,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "a707044a22d6f1a441b34128d47ac2d67e8047c3",
-  "article_ids": [
-   "a707044a22d6f1a441b34128d47ac2d67e8047c3"
-  ],
-  "lead_article_id": "a707044a22d6f1a441b34128d47ac2d67e8047c3",
-  "url": "https://www.washingtonpost.com/technology/2026/12/27/some-best-ways-save-streaming-tv",
-  "source_name": "The Washington Post",
-  "first_reported_by": "The Washington Post",
-  "original_headline": "6 options to save you money on streaming TV",
-  "headline": "6 options to save you money on streaming TV",
-  "rewritten": false,
-  "description": "Streaming has only gotten more expensive, as many services have hiked prices significantly in recent years, but there are some ways to keep costs down.",
-  "outlets": [
-   "The Washington Post"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.113116,
-  "first_seen": "2026-12-27T18:00:00Z",
-  "last_updated": "2026-12-27T18:00:00Z",
-  "peak_score": 1.113116,
-  "best_rank": 26,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
- },
- {
-  "id": "71916f8c94f12743e282d00d5ade555b19be5d24",
-  "article_ids": [
-   "71916f8c94f12743e282d00d5ade555b19be5d24",
-   "554de8748f44ee53ac827b742c5930fc7c444258"
-  ],
-  "lead_article_id": "554de8748f44ee53ac827b742c5930fc7c444258",
-  "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "XDA",
-  "original_headline": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
-  "headline": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
-  "rewritten": false,
-  "description": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
-  "outlets": [
-   "Tom's Hardware",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "score": 1.11308,
-  "first_seen": "2026-12-26T12:00:20Z",
-  "last_updated": "2026-12-27T11:20:00Z",
-  "peak_score": 1.11308,
-  "best_rank": 20,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "5b9420fb9a15379900021369a41d0955f2e59d05",
-  "article_ids": [
-   "5b9420fb9a15379900021369a41d0955f2e59d05"
-  ],
-  "lead_article_id": "5b9420fb9a15379900021369a41d0955f2e59d05",
-  "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Is it safe to leave LED lights on 24/7?",
-  "headline": "Is it safe to leave LED lights on 24/7?",
-  "rewritten": false,
-  "description": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.109103,
-  "first_seen": "2026-12-27T00:00:00Z",
-  "last_updated": "2026-12-27T00:00:00Z",
-  "peak_score": 1.109103,
-  "best_rank": 12,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "25ea6781277ec7d6bac00654f6e24bc4b8124e3f",
-  "article_ids": [
-   "25ea6781277ec7d6bac00654f6e24bc4b8124e3f",
-   "3e214258fcf9194396a82964fcf595814d339bb1",
-   "3785960a338c152b8f4759a90bb01d0842ef1f43"
-  ],
-  "lead_article_id": "25ea6781277ec7d6bac00654f6e24bc4b8124e3f",
-  "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
-  "headline": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
-  "rewritten": false,
-  "description": "Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.",
-  "outlets": [
-   "Polygon",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming",
-   "business"
-  ],
-  "score": 1.107547,
-  "first_seen": "2026-12-26T17:00:17Z",
-  "last_updated": "2026-12-27T19:03:00Z",
-  "peak_score": 1.107547,
-  "best_rank": 27,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
- },
- {
-  "id": "ebae6c10aa1a7f60e87e235ed2fa7e31e9045b72",
-  "article_ids": [
-   "ebae6c10aa1a7f60e87e235ed2fa7e31e9045b72"
-  ],
-  "lead_article_id": "ebae6c10aa1a7f60e87e235ed2fa7e31e9045b72",
-  "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "This annoying MacBook Pro desktop feature has an easy fix",
-  "headline": "This annoying MacBook Pro desktop feature has an easy fix",
-  "rewritten": false,
-  "description": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.107103,
-  "first_seen": "2026-12-27T19:00:00Z",
-  "last_updated": "2026-12-27T19:00:00Z",
-  "peak_score": 1.107103,
-  "best_rank": 28,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
- },
- {
-  "id": "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93",
-  "article_ids": [
-   "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93"
-  ],
-  "lead_article_id": "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93",
-  "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Android XR is more than just headsets and glasses",
-  "headline": "Android XR is more than just headsets and glasses",
-  "rewritten": false,
-  "description": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.102554,
-  "first_seen": "2026-12-27T13:45:00Z",
-  "last_updated": "2026-12-27T13:45:00Z",
-  "peak_score": 1.102554,
-  "best_rank": 21,
-  "last_seen": "2026-12-27T14:28:53.229169Z"
- },
- {
-  "id": "b91214d26c75be4674169d0534aeb760903f708e",
-  "article_ids": [
-   "b91214d26c75be4674169d0534aeb760903f708e",
-   "34893bc57c77991c5e6e9fe5c8360d8e289ccedf"
-  ],
-  "lead_article_id": "34893bc57c77991c5e6e9fe5c8360d8e289ccedf",
-  "url": "https://thenextweb.com/news/china-degree-programmes-cut-12200-universities-ai",
-  "source_name": "The Next Web",
-  "first_reported_by": "Slashdot",
-  "original_headline": "China cut or paused 12,200 degree programmes in 5 years, and added 10,200",
-  "headline": "China cut or paused 12,200 degree programmes in 5 years, and added 10,200",
-  "rewritten": false,
-  "description": "Chinese universities closed or suspended 12,200 undergraduate degree programmes between 2021 and 2025, according to the country’s education ministry.",
-  "outlets": [
-   "The Next Web",
-   "Slashdot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.097116,
-  "first_seen": "2026-12-27T00:52:00Z",
-  "last_updated": "2026-12-27T15:27:38Z",
-  "peak_score": 1.097116,
-  "best_rank": 29,
-  "last_seen": "2026-12-27T19:39:37.437439Z"
- },
- {
-  "id": "db07a8a9de41753ffd39b1e3ba4db253639586df",
-  "article_ids": [
-   "db07a8a9de41753ffd39b1e3ba4db253639586df",
-   "836585604b10783b15edece217dc20af50a4b6cd"
-  ],
-  "lead_article_id": "db07a8a9de41753ffd39b1e3ba4db253639586df",
-  "url": "https://www.techspot.com/news/115115-quantum-computers-arent-there-but-whatsapp-already-getting.html",
-  "source_name": "TechSpot",
-  "first_reported_by": "TechSpot",
-  "original_headline": "Quantum computers aren't there yet, but WhatsApp is already getting protection against them",
-  "headline": "Quantum computers aren't there yet, but WhatsApp is already getting protection against them",
-  "rewritten": false,
-  "description": "That may sound early, but the messages people send today are part of the problem. Someone could copy encrypted chats now, hold on to them for years, and then unlock them once a powerful enough machine exists.",
-  "outlets": [
-   "Digital Trends",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "social",
-   "science"
-  ],
-  "score": 1.095094,
-  "first_seen": "2026-12-26T16:19:00Z",
-  "last_updated": "2026-12-27T10:58:57Z",
-  "peak_score": 1.095094,
-  "best_rank": 22,
   "last_seen": "2026-12-27T14:28:53.229169Z"
  }
 ]
