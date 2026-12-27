@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-26T23:59:49Z",
+ "updated": "2026-12-27T06:30:02Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -64,13 +64,17 @@
     [
      "2026-12-26",
      399.0
+    ],
+    [
+     "2026-12-27",
+     399.0
     ]
    ],
    "url": "https://store.steampowered.com/steamdeck",
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -133,13 +137,17 @@
     [
      "2026-12-26",
      789.0
+    ],
+    [
+     "2026-12-27",
+     789.0
     ]
    ],
    "url": "https://store.steampowered.com/steamdeck",
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -202,13 +210,17 @@
     [
      "2026-12-26",
      949.0
+    ],
+    [
+     "2026-12-27",
+     949.0
     ]
    ],
    "url": "https://store.steampowered.com/steamdeck",
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   }
  },
  "firmware": {
@@ -247,7 +259,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "bazzite": {
    "releases": [
@@ -300,7 +312,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "rocknix": {
    "releases": [
@@ -401,7 +413,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "knulli": {
    "releases": [
@@ -462,7 +474,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "onion": {
    "releases": [
@@ -587,7 +599,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "spruce": {
    "releases": [
@@ -712,7 +724,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "minui": {
    "releases": [
@@ -837,7 +849,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "nextui": {
    "releases": [
@@ -962,7 +974,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   },
   "crossmix": {
    "releases": [
@@ -999,7 +1011,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-26T23:59:49Z"
+   "checked": "2026-12-27T06:30:02Z"
   }
  },
  "games": {
@@ -2399,13 +2411,29 @@
    "maker": "ASUS",
    "url": "https://www.wikidata.org/wiki/Q134739803",
    "source": "Wikidata"
+  },
+  "Q143086792": {
+   "id": "Q143086792",
+   "name": "Thor",
+   "date": "2024-10-06",
+   "shown": "2024-10-06",
+   "precision": 11,
+   "maker": "",
+   "url": "https://www.wikidata.org/wiki/Q143086792",
+   "source": "Wikidata"
   }
  },
  "calendar_meta": {
-  "fetched": "2026-12-26T01:43:33Z",
+  "fetched": "2026-12-27T06:30:02Z",
   "query": "45e6f0202b"
  },
  "changes": [
+  {
+   "at": "2026-12-27T06:30:02Z",
+   "kind": "date",
+   "text": "Thor: release date 2024-10-06 added",
+   "url": "https://www.wikidata.org/wiki/Q143086792"
+  },
   {
    "at": "2026-12-22T02:23:24Z",
    "kind": "firmware",
@@ -2490,67 +2518,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 2,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 4,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-26T23:59:49Z",
+   "checked": "2026-12-27T06:30:02Z",
    "items": 4,
    "error": ""
   },
@@ -2568,8 +2596,8 @@
   },
   "wikidata": {
    "ok": true,
-   "checked": "2026-12-26T01:43:33Z",
-   "items": 2,
+   "checked": "2026-12-27T06:30:02Z",
+   "items": 3,
    "error": ""
   }
  }
