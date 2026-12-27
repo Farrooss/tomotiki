@@ -6,7 +6,8 @@
    "1cbd968129225eddf9c2f0bdeee528427b72cf65",
    "3e499b712e32346d4b13f7f32d8d7dd1d402e32c",
    "8649dc9633ca897dfc621e015fe64d540d85d91e",
-   "5324c5a05f63537bd1e825ccc8a72f10d4e145e7"
+   "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
+   "e3524abda3192c1e0e464656f19e9e394a52dcfd"
   ],
   "lead_article_id": "38888628ec33ae5abeb1a43a5ed3a9d668963649",
   "url": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united",
@@ -27,28 +28,25 @@
   "topics": [
    "transfers"
   ],
-  "score": 4.455098,
+  "score": 3.594079,
   "first_seen": "2026-12-26T17:51:09Z",
-  "last_updated": "2026-12-26T19:55:04Z",
+  "last_updated": "2026-12-27T08:06:16Z",
   "peak_score": 4.455098,
   "best_rank": 1,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
-  "id": "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
+  "id": "91332f1c47897089ae25a184c33908e6215649a6",
   "article_ids": [
-   "08d0c026bf10dde91daa8c53e286722981b980b0",
-   "7bffc1122c921a052379b92be7317ffc4569ae09",
+   "91332f1c47897089ae25a184c33908e6215649a6",
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+   "93c23a90c9fc647414625b82cb41004a89753254",
+   "468e23a5820bfd846b1a00c46b97aaf099e1eb91",
    "cc98e18fd9008904d3763e80e28508c42b64b4f7",
    "28b9e567d686be1681f96e816845f223d490bb2c",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
-   "08154f2c4d96821d33ebebe262b094d738aa9bb2",
-   "508b5e26e47e346959da42b0dabe55030a99e083",
-   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
    "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-   "e1bacb0d2eccb42c1b0d915d841a7bcbee75a65e",
-   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
-   "122a42df39a1bcc1147db7a9f3db4d3fa75fe838"
+   "e1bacb0d2eccb42c1b0d915d841a7bcbee75a65e"
   ],
   "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
   "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
@@ -59,25 +57,96 @@
   "rewritten": false,
   "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
   "outlets": [
-   "BBC Sport",
    "The Guardian",
+   "Club site",
    "MEN United",
-   "Sky Sports",
-   "The Independent",
    "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 7,
+  "outlet_count": 5,
   "topics": [
+   "injuries",
    "manager",
-   "transfers"
+   "matches"
   ],
-  "score": 3.926682,
+  "score": 1.052393,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-26T16:20:46Z",
-  "peak_score": 3.926682,
-  "best_rank": 2,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_updated": "2026-12-26T15:27:18Z",
+  "peak_score": 4.356669,
+  "best_rank": 1,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "66b4eb8ce32a12bd358c9c5cefeb36ee2b32d482",
+  "article_ids": [
+   "66b4eb8ce32a12bd358c9c5cefeb36ee2b32d482",
+   "2de07084cee24b0f0e0812da3bb7eb08a21c16ca",
+   "94f4871d34d34c6d9caa9a456372de5d49d25526",
+   "4cc0c61088760710c42b6f5bdfa83f2a981a9d1d",
+   "bfbcf754d04844abce2adcaf51cc1980d6c81857",
+   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433"
+  ],
+  "lead_article_id": "4cc0c61088760710c42b6f5bdfa83f2a981a9d1d",
+  "url": "https://www.skysports.com/football/news/11667/13627070/man-utd-vs-nottingham-forest-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Goal",
+  "original_headline": "How to watch Man Utd vs Nottingham Forest",
+  "headline": "How to watch Man Utd vs Nottingham Forest",
+  "rewritten": false,
+  "description": "Manchester United host Nottingham Forest at Old Trafford in a Super Sunday Premier League clash on December 27, live on Sky Sports .",
+  "outlets": [
+   "MEN United",
+   "Sky Sports",
+   "Goal"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "matches"
+  ],
+  "score": 2.783832,
+  "first_seen": "2026-12-23T04:21:47Z",
+  "last_updated": "2026-12-27T13:27:30Z",
+  "peak_score": 2.783832,
+  "best_rank": 3,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "article_ids": [
+   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+   "d5467f6950a38262f0866b085d897772d192ab90",
+   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+   "3e56166820af8b077ba3327a70acc2bf91d209d3",
+   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
+   "bdab8bca1f7f46ff59b992354c787cc5e399bdd9",
+   "bd536b405b21e46ae912e318cd3f60db150c9b08"
+  ],
+  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "rewritten": false,
+  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
+  "outlets": [
+   "The Guardian",
+   "MEN United",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "matches",
+   "injuries",
+   "manager"
+  ],
+  "score": 2.611632,
+  "first_seen": "2026-12-23T04:21:47Z",
+  "last_updated": "2026-12-27T10:15:36Z",
+  "peak_score": 2.611632,
+  "best_rank": 4,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "1c4648ee665cb20414e964cccbfe1aaa4815700f",
@@ -109,89 +178,49 @@
    "transfers",
    "matches"
   ],
-  "score": 2.239504,
+  "score": 1.204512,
   "first_seen": "2026-12-24T11:22:17Z",
   "last_updated": "2026-12-26T18:55:02Z",
   "peak_score": 2.239504,
   "best_rank": 3,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
-  "id": "ca8b19970f65038ad30f416ff6eea04e9970123f",
+  "id": "4275beb2be5f718a29baf7b375b58ebdad54698e",
   "article_ids": [
-   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-   "ca8b19970f65038ad30f416ff6eea04e9970123f",
-   "0ca69f3ce185bdb4be68447e5432e0d495044d98",
-   "66b4eb8ce32a12bd358c9c5cefeb36ee2b32d482",
-   "d5467f6950a38262f0866b085d897772d192ab90",
-   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
-   "2de07084cee24b0f0e0812da3bb7eb08a21c16ca",
-   "b9b98a048ada2b83ccc301b65958dc789c366bd1",
-   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-   "94f4871d34d34c6d9caa9a456372de5d49d25526",
-   "3e56166820af8b077ba3327a70acc2bf91d209d3",
-   "cdf7654d31d7336011457e4ea7b4d8c325922ef8"
-  ],
-  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "rewritten": false,
-  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
-  "outlets": [
-   "The Guardian",
-   "MEN United",
-   "The Telegraph",
-   "Goal"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "matches"
-  ],
-  "score": 2.185963,
-  "first_seen": "2026-12-23T04:21:47Z",
-  "last_updated": "2026-12-27T06:00:00Z",
-  "peak_score": 2.185963,
-  "best_rank": 4,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
- },
- {
-  "id": "caeab049c5c656c82083bac1de19996bc1e2284a",
-  "article_ids": [
-   "caeab049c5c656c82083bac1de19996bc1e2284a",
    "4275beb2be5f718a29baf7b375b58ebdad54698e"
   ],
-  "lead_article_id": "caeab049c5c656c82083bac1de19996bc1e2284a",
-  "url": "https://www.skysports.com/watch/video/13627473/manchester-united-is-this-the-one-player-man-utd-should-sign-in-january",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "Is this the one player Man Utd should sign in January?",
-  "headline": "Is this the one player Man Utd should sign in January?",
+  "lead_article_id": "4275beb2be5f718a29baf7b375b58ebdad54698e",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFpsT0NxWGtRemlMMnB6bDl2S2VLRm5zQ1VRcm45dHFZdWxMeHBCYl82T2d4SV9RRVRKRkhVNlZ0OVlfeTQ5U29KLVR6ZmNQZGhqWDJhUXI2X19jZ2NlRDlHY0NFZElvaVhXRlphRS1mZTdOaTJwa2s1U0ItSjZzR0w0aHNhcTR3amw5bkE0T1FOakd4UkxlMlRuNm02UFlWNV9iWWNNc0JNZw",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Amad verdict! Poch coy on winger's Man Utd future as January window looms",
+  "headline": "Amad verdict! Poch coy on winger's Man Utd future as January window looms",
   "rewritten": false,
-  "description": "Speaking on Saturday Social, Nieve Petruzziello picks one player Manchester United should sign in January.",
+  "description": "",
   "outlets": [
-   "Sky Sports",
    "Goal"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [
    "transfers"
   ],
-  "score": 1.865928,
+  "score": 0.876128,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T05:16:44Z",
   "peak_score": 1.865928,
   "best_rank": 5,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
   "article_ids": [
    "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
    "2147c41997eacf7ad576f42baef12368455d163f",
-   "05e872be57e72f5efab3e72867db438cb5a6f60a"
+   "05e872be57e72f5efab3e72867db438cb5a6f60a",
+   "fd59febe7ef221e3d9cdf4b1f9eab134dbed53e0",
+   "b14356b90c8e544500fe3f64e3e11b9892fef301",
+   "0fceefa32a143adc5af983a3c27692ab7985b3bd"
   ],
   "lead_article_id": "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-issue-statement-over-man-35105909",
@@ -211,54 +240,90 @@
    "fans",
    "matches"
   ],
-  "score": 1.654609,
+  "score": 1.709468,
   "first_seen": "2026-12-26T12:15:37Z",
-  "last_updated": "2026-12-26T14:13:02Z",
-  "peak_score": 1.654609,
-  "best_rank": 6,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_updated": "2026-12-27T13:45:17Z",
+  "peak_score": 1.709468,
+  "best_rank": 5,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "d076451570249eab683428a35a5b4277c494726f",
   "article_ids": [
+   "d04d19776cb9073b26578d8b1205fc0f44d57524",
+   "4dc481ca033ac2c74c84eb95d05c14558d8ea0dc",
    "55c557d8cfd5371e6232e6cf2b67360963ba7433",
+   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
+   "7bffc1122c921a052379b92be7317ffc4569ae09",
    "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
    "6076c6cdb89d4b55c4360972d3576d2c185fb588",
    "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
    "4db398119723c6ea8056bcb57a41d7bccac2d6ed",
    "d076451570249eab683428a35a5b4277c494726f",
    "5cce9fc6ea05acd17b4d5bb4aa1b1ac827365755",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
    "df01cb657434f3e527dd48da70bfa72f45d74478",
    "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+   "caeab049c5c656c82083bac1de19996bc1e2284a",
    "3509ecd16a045fa373305f1059f29a69623ab40c",
    "df574e90066d4bea1b2ff99dd54daeaf4b3b336e",
-   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
-   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77"
+   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+   "08154f2c4d96821d33ebebe262b094d738aa9bb2",
+   "508b5e26e47e346959da42b0dabe55030a99e083",
+   "122a42df39a1bcc1147db7a9f3db4d3fa75fe838"
   ],
-  "lead_article_id": "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-35083299",
-  "source_name": "MEN United",
+  "lead_article_id": "4dc481ca033ac2c74c84eb95d05c14558d8ea0dc",
+  "url": "https://www.skysports.com/watch/video/13627072/manchester-utd-latest-mauricio-pochettino-lays-out-plans-for-january-transfer-window",
+  "source_name": "Sky Sports",
   "first_reported_by": "Mirror Football",
-  "original_headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
-  "headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
+  "original_headline": "'We need to be active' - Pochettino lays out plans for January transfer window",
+  "headline": "'We need to be active' - Pochettino lays out plans for January transfer window",
   "rewritten": false,
-  "description": "Manchester United sit bottom of the Premier League table on Christmas Day and need a busy January transfer window to drag themselves out of trouble",
+  "description": "Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change a Old trafford? Danyal Khan catches up Mauricio Pochettino to discuss what 2027 could look like.",
   "outlets": [
    "MEN United",
+   "Sky Sports",
    "The Athletic",
+   "The Independent",
    "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 4,
+  "outlet_count": 6,
   "topics": [
-   "transfers"
+   "transfers",
+   "manager"
   ],
-  "score": 1.420831,
+  "score": 1.208197,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-26T14:16:33Z",
+  "last_updated": "2026-12-26T16:20:46Z",
   "peak_score": 1.420831,
   "best_rank": 7,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "210003f15ac1e2de8e53e525b786dda283533d13",
+  "article_ids": [
+   "210003f15ac1e2de8e53e525b786dda283533d13"
+  ],
+  "lead_article_id": "210003f15ac1e2de8e53e525b786dda283533d13",
+  "url": "https://www.skysports.com/watch/video/13627834/roy-keane-and-ian-wright-react-to-man-utd-arriving-four-hours-early-for-nottingham-forest-match-thats-a-long-time",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "'That's a LONG time!' - Keane and Wright react to Man Utd arriving four hours early",
+  "headline": "'That's a LONG time!' - Keane and Wright react to Man Utd arriving four hours early",
+  "rewritten": false,
+  "description": "Roy Keane and Ian Wright react to Manchester United players arriving four hours early for their Premier League match against Nottingham Forest to avoid disruption from any potential fan protests.",
+  "outlets": [
+   "Sky Sports"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.354532,
+  "first_seen": "2026-12-27T13:25:00Z",
+  "last_updated": "2026-12-27T13:25:00Z",
+  "peak_score": 1.354532,
+  "best_rank": 6,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "ab7b9a9a85d90493f86dd12ef0fcfd2400a6c2a4",
@@ -280,12 +345,12 @@
   "topics": [
    "manager"
   ],
-  "score": 1.324962,
+  "score": 1.068892,
   "first_seen": "2026-12-27T05:12:59Z",
   "last_updated": "2026-12-27T05:12:59Z",
   "peak_score": 1.324962,
   "best_rank": 8,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
@@ -308,12 +373,261 @@
   "topics": [
    "transfers"
   ],
-  "score": 1.324569,
+  "score": 1.068575,
   "first_seen": "2026-12-27T05:12:22Z",
   "last_updated": "2026-12-27T05:15:49Z",
   "peak_score": 1.324569,
   "best_rank": 9,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "095fe471425707155c9f01042f9b0c779b90f3b8",
+  "article_ids": [
+   "095fe471425707155c9f01042f9b0c779b90f3b8",
+   "7a74a2f2ddc41d1f7ba508b9604138e0ba1cfc5c",
+   "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2"
+  ],
+  "lead_article_id": "095fe471425707155c9f01042f9b0c779b90f3b8",
+  "url": "https://www.skysports.com/watch/video/13627265/man-utd-relegation-will-be-biggest-sports-shock-ever-says-paul-merson",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Merson: Man Utd relegation would be biggest shock ever!",
+  "headline": "Merson: Man Utd relegation would be biggest shock ever!",
+  "rewritten": false,
+  "description": "Paul Merson believes Manchester United getting relegated would be the biggest sports shock ever.",
+  "outlets": [
+   "Sky Sports",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ownership"
+  ],
+  "score": 1.28752,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-27T09:51:24Z",
+  "peak_score": 1.28752,
+  "best_rank": 7,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
+  "article_ids": [
+   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f"
+  ],
+  "lead_article_id": "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-live-transfer-toney-35105512",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Man United transfer news LIVE: Darwin Nunez bombshell move and Jean-Philippe Mateta's stance",
+  "headline": "Man United transfer news LIVE: Darwin Nunez bombshell move and Jean-Philippe Mateta's stance",
+  "rewritten": false,
+  "description": "Manchester United are expected to dip into the transfer window for new recruits this January",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 1.179056,
+  "first_seen": "2026-12-27T08:36:46Z",
+  "last_updated": "2026-12-27T08:36:46Z",
+  "peak_score": 1.179056,
+  "best_rank": 10,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "68b12e6c79397ba8523836adb3c90b8d7fa5d810",
+  "article_ids": [
+   "68b12e6c79397ba8523836adb3c90b8d7fa5d810"
+  ],
+  "lead_article_id": "68b12e6c79397ba8523836adb3c90b8d7fa5d810",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/major-changes-coming-trafford-2027-35071207",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "All the major changes coming to Trafford in 2027 and beyond",
+  "headline": "All the major changes coming to Trafford in 2027 and beyond",
+  "rewritten": false,
+  "description": "A 'once-in-a-generation' regeneration project, Man U's new stadium, 'one of the biggest' wellbeing resorts in the world and thousands upon thousands of new homes",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.137131,
+  "first_seen": "2026-12-27T07:21:33Z",
+  "last_updated": "2026-12-27T07:21:33Z",
+  "peak_score": 1.137131,
+  "best_rank": 11,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "c3ee673a450511542576b3d7e0c8488746537cae",
+  "article_ids": [
+   "c3ee673a450511542576b3d7e0c8488746537cae"
+  ],
+  "lead_article_id": "c3ee673a450511542576b3d7e0c8488746537cae",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLW9tVXdDS21hQmJfYm9scWhfVXlKbEN4MUFZQ2NBUkZMRGxzV3hnQ2hYUGlIdEdCUDRidnhia1JiYkVwS1V4QzFWb05BcWw4WG1XOFlwd1ljN0s0LWVwUFlwWG82SDVCeFR5SVBCSVNuaEhoS0J0V0lIWXdpTDMwNzZHOUFYd1VpODBLSXVSZy1HaHNfaHU2X0dOR0J0RGRtLXE5QTc3ZlVMN2FCQ0E",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Man Utd line up shock move for Juventus defender as Bianconeri open to January transfer for Mauricio Pochettino's basement-dwellers",
+  "headline": "Man Utd line up shock move for Juventus defender as Bianconeri open to January transfer for Mauricio Pochettino's basement-dwellers",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers",
+   "manager"
+  ],
+  "score": 1.085037,
+  "first_seen": "2026-12-27T12:41:01Z",
+  "last_updated": "2026-12-27T12:41:01Z",
+  "peak_score": 1.085037,
+  "best_rank": 12,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "3440c1c75f3ea5874831ee3e20f1b391e325e98b",
+  "article_ids": [
+   "3440c1c75f3ea5874831ee3e20f1b391e325e98b"
+  ],
+  "lead_article_id": "3440c1c75f3ea5874831ee3e20f1b391e325e98b",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkdlcFJRMTY5TUJiVzRkMmRLRURvUHhvRy1NVEhGa01FczBMcnVZZ0xoS3hSVXJlaG1zcGczR1FLb2c4cHBUWEp6VWVVcC1SbXRlX2czdVVNTXo0XzJWeEwxS29rYzdCN0FUS0lzQmp0QjFhdUdrMDZtSTlXVHg2aEkxSkdtRU1id0g3R3dqMV8teWM",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Bruno sets record straight after tough period",
+  "headline": "Bruno sets record straight after tough period",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.065399,
+  "first_seen": "2026-12-27T05:06:11Z",
+  "last_updated": "2026-12-27T05:06:11Z",
+  "peak_score": 1.065399,
+  "best_rank": 15,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "ca8b19970f65038ad30f416ff6eea04e9970123f",
+  "article_ids": [
+   "3b4b936df74bd0bda2f683197a1c64bc5ed962c1",
+   "ca8b19970f65038ad30f416ff6eea04e9970123f",
+   "0ca69f3ce185bdb4be68447e5432e0d495044d98",
+   "b9b98a048ada2b83ccc301b65958dc789c366bd1",
+   "12a2ded607f0ab0e715f074b443b10a82c946481",
+   "fe12d2efbf7f88aaf665a068697698aa2957dd78",
+   "74ef2961b4832cc9f5660e4bfd17d03abfa440c4"
+  ],
+  "lead_article_id": "b9b98a048ada2b83ccc301b65958dc789c366bd1",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDZQSDVnYzVyZjlEYU1vX2h2T3BQS3lhOVZvbGJObTAzOHBONS1iZzhCSUJkRkJ4MUFQZ296Q05JQXRvOXByZnBvbU55N1dfOGcwVXVrbldrZ1EzTmF6YVJGZXMyNC1wcWpSb1hlSWhnNkxmRXFtLVQ3NVU5QXNCcXhDWDhwMF9qTHZ4a0NqdWZwOU96bzQ3UGl4cTd2dGU5VmZ6cy1Kcw",
+  "source_name": "The Telegraph",
+  "first_reported_by": "Goal",
+  "original_headline": "Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match",
+  "headline": "Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Telegraph",
+   "Goal"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "matches"
+  ],
+  "score": 1.001038,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-27T13:46:02Z",
+  "peak_score": 1.001038,
+  "best_rank": 17,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "18e8e76c62b099189ebe7e071f797b4258fdc9d7",
+  "article_ids": [
+   "18e8e76c62b099189ebe7e071f797b4258fdc9d7"
+  ],
+  "lead_article_id": "18e8e76c62b099189ebe7e071f797b4258fdc9d7",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1pjbnZldUhYVUdRMG9UNm1hT1NxNkdjTEM5SmVmY2ptdzd2WFdER29uQ3RScUx2UmZnSTVBZ01JYmJoTnpqTkFKX0NNVGRLellUbXVWOG1rZkthamVMaXVVMDdMRUFwZnM5al9XQy02MU1ra1FHVGhIei1vSzFld1V0cl92SkFnQU4wVTV5VEtnbGtwOXVxNDhsVDJXUQ",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Wayne Rooney launches Manchester United-themed show with Disney+",
+  "headline": "Wayne Rooney launches Manchester United-themed show with Disney+",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.984541,
+  "first_seen": "2026-12-27T09:19:06Z",
+  "last_updated": "2026-12-27T09:19:06Z",
+  "peak_score": 0.984541,
+  "best_rank": 18,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "281fd78be57cbb1266eacd585a2e37209124f5b3",
+  "article_ids": [
+   "281fd78be57cbb1266eacd585a2e37209124f5b3"
+  ],
+  "lead_article_id": "281fd78be57cbb1266eacd585a2e37209124f5b3",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HVFdiblI3YWprQjVjS1N5VHNYd2ZiUzN0dnRRTXJGSFd4R3FOR01fdmVKMmFhajlWdEtlVVlWODJ4SEptUUdNUnp6Q09Zb25IWGdoWlEwUmJTYzBkb3J3WnBCTGx5SXdsRE9fa2hvY3Rqdw",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Pochettino's first programme notes",
+  "headline": "Pochettino's first programme notes",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "manager"
+  ],
+  "score": 0.983597,
+  "first_seen": "2026-12-23T13:09:06Z",
+  "last_updated": "2026-12-27T02:20:13Z",
+  "peak_score": 0.983597,
+  "best_rank": 19,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "b5a3e3c386d968a9d4521b50c4cc2a574cd3abfa",
+  "article_ids": [
+   "b5a3e3c386d968a9d4521b50c4cc2a574cd3abfa"
+  ],
+  "lead_article_id": "b5a3e3c386d968a9d4521b50c4cc2a574cd3abfa",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSzRPbklQaXJzWU0yOGZaZkZIcnVQQTRJa2JnNjVDLXNkWTRuUWRnNHdETXNPWHJRRFd1MHd0ZzZ5X1l1MUR3djk5RlVqV20zWncxT3U0azNfXzdKYXlEalRER29ZMTJnZVRBQVVBTWs1YXVhcmJUeDVSM2NHVl9ISUFRX0pYZ0ZjX0oxQ1FKMEY3TGRQXy14aHIzQWdLMXVqX0NfWkpkUk1zR1k2N3JDc2NDVUZ6RnhyNFdJZGo0RDhwdw",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Frank Lampard stunned as newly promoted Coventry City leave struggling Manchester United trailing in their Premier League wake",
+  "headline": "Frank Lampard stunned as newly promoted Coventry City leave struggling Manchester United trailing in their Premier League wake",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.967775,
+  "first_seen": "2026-12-27T08:43:25Z",
+  "last_updated": "2026-12-27T08:43:25Z",
+  "peak_score": 0.967775,
+  "best_rank": 20,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "6a8ff47b9f75a09ff10b2ff1446031b2abd9da7a",
@@ -333,12 +647,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.917083,
+  "score": 0.639945,
   "first_seen": "2026-12-26T23:25:29Z",
   "last_updated": "2026-12-26T23:25:29Z",
   "peak_score": 0.917083,
   "best_rank": 10,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "e92285bfe3916c806c1e97c437ca81c91c1140e9",
@@ -360,12 +674,12 @@
   "topics": [
    "matches"
   ],
-  "score": 0.833018,
+  "score": 0.437367,
   "first_seen": "2026-12-23T00:03:52Z",
   "last_updated": "2026-12-26T16:42:57Z",
   "peak_score": 0.833018,
   "best_rank": 11,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "9bdcd6f08f1c9d7027f74fa3088afb48e6364ce0",
@@ -387,12 +701,12 @@
   "topics": [
    "manager"
   ],
-  "score": 0.829218,
+  "score": 0.435371,
   "first_seen": "2026-12-26T16:39:47Z",
   "last_updated": "2026-12-26T16:39:47Z",
   "peak_score": 0.829218,
   "best_rank": 12,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
@@ -414,12 +728,12 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.825991,
+  "score": 0.433677,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
   "peak_score": 0.825991,
   "best_rank": 13,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "3cc976d693d9aa4fda5823f590e4469b666f652b",
@@ -441,12 +755,12 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.814051,
+  "score": 0.427408,
   "first_seen": "2026-12-26T16:27:00Z",
   "last_updated": "2026-12-26T16:27:00Z",
   "peak_score": 0.814051,
   "best_rank": 14,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "3692c69697e1cf26f9b7e7a6ce3283be2c0d2b35",
@@ -479,6 +793,7 @@
   "id": "edbdf39bb444b100d6063101b380474313f33f8d",
   "article_ids": [
    "edbdf39bb444b100d6063101b380474313f33f8d",
+   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
    "3601b05d9bce0453095fe23fec96c38e3222c0fd"
   ],
   "lead_article_id": "edbdf39bb444b100d6063101b380474313f33f8d",
@@ -490,21 +805,47 @@
   "rewritten": false,
   "description": "",
   "outlets": [
+   "MEN United",
    "The Times",
    "Goal"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
    "transfers",
    "injuries",
-   "matches"
+   "manager"
   ],
-  "score": 0.701329,
+  "score": 0.732981,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-26T15:11:30Z",
-  "peak_score": 0.701329,
+  "peak_score": 0.732981,
   "best_rank": 16,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
+ },
+ {
+  "id": "cea7fbe4c1d41998591801996f38e374e221b2d7",
+  "article_ids": [
+   "cea7fbe4c1d41998591801996f38e374e221b2d7"
+  ],
+  "lead_article_id": "cea7fbe4c1d41998591801996f38e374e221b2d7",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6TnBRa1RaUVcybjRDdW5temR2OXFnOW5rRHlaanBKb08xMFVqWGVjOTVnVkNTRkg2VUhMYndjVUtGcDczb3BJVHFhZFhLWVpZMmRDN1RrcGxYQ01KUk02c1JRMHN5WnBRLS1zSmhJdk0xWEE",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Lacey grateful for Bruno's mentoring",
+  "headline": "Lacey grateful for Bruno's mentoring",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.732486,
+  "first_seen": "2026-12-26T22:40:03Z",
+  "last_updated": "2026-12-26T22:40:03Z",
+  "peak_score": 0.732486,
+  "best_rank": 23,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "7f7614ac7c4fa8042c8f483d3b649423c5fffe2f",
@@ -533,6 +874,31 @@
   "peak_score": 0.695844,
   "best_rank": 17,
   "last_seen": "2026-12-27T06:30:02.775353Z"
+ },
+ {
+  "id": "bf627e7eb24b6f7c5ac6059a83c31ad9ab5a7203",
+  "article_ids": [
+   "bf627e7eb24b6f7c5ac6059a83c31ad9ab5a7203"
+  ],
+  "lead_article_id": "bf627e7eb24b6f7c5ac6059a83c31ad9ab5a7203",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0w5eHBzUDNFcldpLXp1bkRtQUprS0pZQjZVWW1yYXJzQjdzcF9RbmZFUEJqNHYyTldueEk3VkVsdkc4MThnZDhMd3ByN2o1eVFNeG9sSDFHTC1zRDdqQVJvbGtoZnV2SkNNMU5wVWpPSVdnd2Q5SnFBZ3dRVS11eGdn",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Mbeumo leads Cameroon into AFCON finals",
+  "headline": "Mbeumo leads Cameroon into AFCON finals",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.659582,
+  "first_seen": "2026-12-26T21:27:27Z",
+  "last_updated": "2026-12-26T21:27:27Z",
+  "peak_score": 0.659582,
+  "best_rank": 24,
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
@@ -564,30 +930,34 @@
  {
   "id": "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
   "article_ids": [
+   "dbce4f83cae39b0afe7ee882db8e9d0f34e730e8",
    "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
+   "1184daadc3b900104c6ce73cc21a8d6fba8d2cd7",
    "a11932c12e14f5c193ef40186a3d498f1a367feb"
   ],
   "lead_article_id": "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFlXRmVSTjlESURETkhUNWFaV21Ld3h5SWdCR0VkV2tGRTZkY3oxc2RMU3U2T1BmS3VEUC1ObWsxYlpnSXFaT2lyQ1Bfak9DVV9PUTVFTmY0STRLTG42ZDQzN3VNUS03Wm1vaVh1eHVHa1lRZGpUMXNYN09YamY0R0dRd1ZXM2hBU0FCSXpQVDY1ZGxGOFpVLVl1MlBXUnFrN1FRbFdnOTdpRUx4ZUNubHdHdFpCbW5UZ3lHUEhCYw",
   "source_name": "Goal",
-  "first_reported_by": "Goal",
+  "first_reported_by": "Mirror Football",
   "original_headline": "Spain striker on Manchester United interest: 'The Premier League is amazing!'",
   "headline": "Spain striker on Manchester United interest: 'The Premier League is amazing!'",
   "rewritten": false,
   "description": "",
   "outlets": [
-   "Goal"
+   "Goal",
+   "Mirror Football"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [
+   "transfers",
    "matches"
   ],
-  "score": 0.45293,
-  "first_seen": "2026-12-25T15:59:48Z",
+  "score": 0.460257,
+  "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-26T20:28:52Z",
-  "peak_score": 0.45293,
+  "peak_score": 0.460257,
   "best_rank": 19,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
+  "last_seen": "2026-12-27T13:56:12.871103Z"
  },
  {
   "id": "1184daadc3b900104c6ce73cc21a8d6fba8d2cd7",
@@ -642,49 +1012,6 @@
   "last_updated": "2026-12-26T11:25:03Z",
   "peak_score": 0.417076,
   "best_rank": 21,
-  "last_seen": "2026-12-27T06:30:02.775353Z"
- },
- {
-  "id": "c167148e8b3252be45b89e9d49811e7cf99be2cc",
-  "article_ids": [
-   "a6b7234f2c013f549f53d5147970400be62f92dd",
-   "e63f5606af95988d472d66f6ef84c4c7cbf05c30",
-   "b91fb6f7de26d3832aa5c14d2ada53d713368808",
-   "186d7e9787b851c9b3eb6a9f18647e9131deb51b",
-   "2d51dcc216ff46b5619449baf64c9e513e33b8cb",
-   "095fe471425707155c9f01042f9b0c779b90f3b8",
-   "7a74a2f2ddc41d1f7ba508b9604138e0ba1cfc5c",
-   "977e7bda8acef5b60787f1998e1384341871f992",
-   "c167148e8b3252be45b89e9d49811e7cf99be2cc",
-   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a",
-   "643aa2231d0885b23e7919aee711ebc6310253bb"
-  ],
-  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "rewritten": false,
-  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-  "outlets": [
-   "BBC Sport",
-   "The Guardian",
-   "MEN United",
-   "Sky Sports",
-   "The Athletic",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 7,
-  "topics": [
-   "ownership"
-  ],
-  "score": 0.414342,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-25T19:44:37Z",
-  "peak_score": 0.414342,
-  "best_rank": 22,
   "last_seen": "2026-12-27T06:30:02.775353Z"
  },
  {
