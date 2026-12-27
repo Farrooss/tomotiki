@@ -35,6 +35,41 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
+  "id": "a5a638c276e083b01151d5c5ec5b7089b3d26b5f",
+  "article_ids": [
+   "a5a638c276e083b01151d5c5ec5b7089b3d26b5f",
+   "91b43cc492d4ece7355bb4696693626b7070db29",
+   "b539695672d8fd11894e7d1be94d2f00eddaa225",
+   "e5de975959503288ac85f8d5679d4302298e016a"
+  ],
+  "lead_article_id": "b539695672d8fd11894e7d1be94d2f00eddaa225",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Block",
+  "original_headline": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+  "headline": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "TechCrunch",
+   "Digital Trends",
+   "The Block"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security",
+   "crypto",
+   "ai"
+  ],
+  "score": 2.137414,
+  "first_seen": "2026-12-26T19:09:56Z",
+  "last_updated": "2026-12-27T12:27:44Z",
+  "peak_score": 2.137414,
+  "best_rank": 1,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "a84a4b7937fca033df86d0ac3209227928e767e9",
   "article_ids": [
    "0fea10b9acc2b3a2c76e6dfcd142cd5f87b1ae18",
@@ -67,6 +102,69 @@
   "peak_score": 2.125674,
   "best_rank": 2,
   "last_seen": "2026-12-27T07:05:21.725644Z"
+ },
+ {
+  "id": "21751fcae7072ee370f769769932645568e660bc",
+  "article_ids": [
+   "21751fcae7072ee370f769769932645568e660bc",
+   "661275fa8e037c77f4472ca5eb5ab82432eea9c2",
+   "bc5745a1f958e3186ba988fabfc0526b89c7880d"
+  ],
+  "lead_article_id": "bc5745a1f958e3186ba988fabfc0526b89c7880d",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+  "headline": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+  "rewritten": false,
+  "description": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+  "outlets": [
+   "Tom's Hardware",
+   "DigiTimes",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "business",
+   "ai"
+  ],
+  "score": 2.009669,
+  "first_seen": "2026-12-27T00:20:00Z",
+  "last_updated": "2026-12-27T14:00:00Z",
+  "peak_score": 2.009669,
+  "best_rank": 1,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "443d0a7076bbe48da4824481e339dbbc691fe1f7",
+  "article_ids": [
+   "443d0a7076bbe48da4824481e339dbbc691fe1f7",
+   "a8abec4311aa338489307e9d04106a7f990ed89d"
+  ],
+  "lead_article_id": "443d0a7076bbe48da4824481e339dbbc691fe1f7",
+  "url": "https://www.techspot.com/news/115116-linux-gives-older-ryzen-chips-speed-boost-removing.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "TechSpot",
+  "original_headline": "Linux gives older Ryzen chips a speed boost by removing 67 lines of code",
+  "headline": "Linux gives older Ryzen chips a speed boost by removing 67 lines of code",
+  "rewritten": false,
+  "description": "Weirdly, the deleted code wasn't even doing anything on a regular system. It was a set of debugging checks that looked for memory entries sitting somewhere they shouldn't.",
+  "outlets": [
+   "TechSpot",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "score": 1.809243,
+  "first_seen": "2026-12-27T11:23:00Z",
+  "last_updated": "2026-12-27T14:00:20Z",
+  "peak_score": 1.809243,
+  "best_rank": 3,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
   "id": "51ff8c4107c245efe334048aa188477ee8bb4c8d",
@@ -136,35 +234,64 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
-  "id": "a5a638c276e083b01151d5c5ec5b7089b3d26b5f",
+  "id": "5253f9ab6ff4df71966074675f666006827f9b12",
   "article_ids": [
-   "a5a638c276e083b01151d5c5ec5b7089b3d26b5f",
-   "91b43cc492d4ece7355bb4696693626b7070db29"
+   "5253f9ab6ff4df71966074675f666006827f9b12",
+   "35b9b06b050f2aadde34c770275b18570343ad36"
   ],
-  "lead_article_id": "91b43cc492d4ece7355bb4696693626b7070db29",
-  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-  "source_name": "TechCrunch",
-  "first_reported_by": "The Block",
-  "original_headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-  "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "lead_article_id": "35b9b06b050f2aadde34c770275b18570343ad36",
+  "url": "https://thenextweb.com/news/trump-accounts-spacex-shares-1-million-claimed-one-day",
+  "source_name": "The Next Web",
+  "first_reported_by": "Teslarati",
+  "original_headline": "Parents claim 1 million Trump Accounts in a day after SpaceX gift",
+  "headline": "Parents claim 1 million Trump Accounts in a day after SpaceX gift",
   "rewritten": false,
-  "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "description": "Parents claimed a record one million Trump Accounts in a single day this week. The rush followed a gift of two SpaceX shares to every account that already had a parent behind it.",
   "outlets": [
-   "TechCrunch",
-   "The Block"
+   "The Next Web",
+   "Teslarati"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "policy",
+   "space"
+  ],
+  "score": 1.60037,
+  "first_seen": "2026-12-27T08:23:11Z",
+  "last_updated": "2026-12-27T13:35:16Z",
+  "peak_score": 1.60037,
+  "best_rank": 4,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "42baee6998b10a129062a55882b28f9ada411486",
+  "article_ids": [
+   "42baee6998b10a129062a55882b28f9ada411486",
+   "d6490d1847c9f00fdb0abebafa8465748383dfcc"
+  ],
+  "lead_article_id": "42baee6998b10a129062a55882b28f9ada411486",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+  "headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+  "rewritten": false,
+  "description": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources.",
+  "outlets": [
+   "Bloomberg",
+   "South China Morning Post"
   ],
   "outlet_count": 2,
   "topics": [
    "security",
-   "crypto",
-   "business"
+   "ai"
   ],
-  "score": 1.689916,
-  "first_seen": "2026-12-26T19:09:56Z",
-  "last_updated": "2026-12-26T21:30:32Z",
-  "peak_score": 1.689916,
+  "score": 1.58839,
+  "first_seen": "2026-12-27T02:53:41Z",
+  "last_updated": "2026-12-27T10:39:55Z",
+  "peak_score": 1.58839,
   "best_rank": 5,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
+  "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
   "id": "6551f04a5d988ac771f5255d4cb6b5195198afa0",
@@ -230,35 +357,33 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
-  "id": "21751fcae7072ee370f769769932645568e660bc",
+  "id": "23ef6229014456c350004482f18ecf94b9f3a81b",
   "article_ids": [
-   "21751fcae7072ee370f769769932645568e660bc",
-   "661275fa8e037c77f4472ca5eb5ab82432eea9c2"
+   "23ef6229014456c350004482f18ecf94b9f3a81b",
+   "5c2979f3f43aaf168fe31e2afa398034c1105e1a"
   ],
-  "lead_article_id": "21751fcae7072ee370f769769932645568e660bc",
-  "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-  "source_name": "TechRadar",
-  "first_reported_by": "TechRadar",
-  "original_headline": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-  "headline": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
+  "lead_article_id": "23ef6229014456c350004482f18ecf94b9f3a81b",
+  "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+  "headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
   "rewritten": false,
-  "description": "Jensen Huang promises stronger internal controls at Nvidia following personal controversies, leadership uncertainty and congressional investigations into suspected restricted semiconductor exports.",
+  "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50).",
   "outlets": [
-   "DigiTimes",
-   "TechRadar"
+   "9to5Mac",
+   "AppleInsider"
   ],
   "outlet_count": 2,
   "topics": [
-   "chips",
-   "business",
-   "ai"
+   "apple"
   ],
-  "score": 1.477414,
-  "first_seen": "2026-12-27T00:20:00Z",
-  "last_updated": "2026-12-27T03:14:08Z",
-  "peak_score": 1.477414,
-  "best_rank": 1,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
+  "score": 1.53638,
+  "first_seen": "2026-12-27T04:47:59Z",
+  "last_updated": "2026-12-27T13:51:24Z",
+  "peak_score": 1.53638,
+  "best_rank": 6,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
   "id": "d3d59bb5fffb94d3fc9799ea0b2a6b3978cb7b37",
@@ -351,6 +476,66 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
+  "id": "bbee2c1d4091c9d9e9277d8c01a5e085aa72e72e",
+  "article_ids": [
+   "bbee2c1d4091c9d9e9277d8c01a5e085aa72e72e",
+   "868ddc308d02161538ca205858c2e9db363895ef"
+  ],
+  "lead_article_id": "bbee2c1d4091c9d9e9277d8c01a5e085aa72e72e",
+  "url": "https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674",
+  "source_name": "Kotaku",
+  "first_reported_by": "Kotaku",
+  "original_headline": "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
+  "headline": "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
+  "rewritten": false,
+  "description": "The biggest showdown in the movie happens almost entirely offscreen",
+  "outlets": [
+   "Kotaku",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.224851,
+  "first_seen": "2026-12-26T18:00:26Z",
+  "last_updated": "2026-12-27T13:00:17Z",
+  "peak_score": 1.224851,
+  "best_rank": 7,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "45d6d7247049d6500c82e020b721977e75d06720",
+  "article_ids": [
+   "45d6d7247049d6500c82e020b721977e75d06720",
+   "97be9927284a2131b2f3270800fd4bd61da8da39"
+  ],
+  "lead_article_id": "45d6d7247049d6500c82e020b721977e75d06720",
+  "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+  "headline": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+  "rewritten": false,
+  "description": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging.",
+  "outlets": [
+   "9to5Mac",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ev",
+   "apple",
+   "mobile"
+  ],
+  "score": 1.221097,
+  "first_seen": "2026-12-27T02:12:34Z",
+  "last_updated": "2026-12-27T09:00:12Z",
+  "peak_score": 1.221097,
+  "best_rank": 8,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "3222eedde280cd8b086e3c614d1c83455ea02ff4",
   "article_ids": [
    "46fc8a59163a8a14ec777e2609bcc789cf350106",
@@ -413,6 +598,179 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
+  "id": "2092fb8ff2d6c8375a2dbcc224b646c21962c28a",
+  "article_ids": [
+   "2092fb8ff2d6c8375a2dbcc224b646c21962c28a",
+   "be646eaa2cf4de08d0b41f12380aee1fa2d15b56"
+  ],
+  "lead_article_id": "2092fb8ff2d6c8375a2dbcc224b646c21962c28a",
+  "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "You’ll Need to Update Your Phone More Often Now",
+  "headline": "You’ll Need to Update Your Phone More Often Now",
+  "rewritten": false,
+  "description": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "outlets": [
+   "Wired",
+   "9to5Google"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "score": 1.194645,
+  "first_seen": "2026-12-26T10:00:00Z",
+  "last_updated": "2026-12-27T14:00:00Z",
+  "peak_score": 1.194645,
+  "best_rank": 9,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
+  "article_ids": [
+   "f2bf01a0093677ad72dc4a49feadcb6c5281f577"
+  ],
+  "lead_article_id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "rewritten": false,
+  "description": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.192557,
+  "first_seen": "2026-12-27T14:00:53Z",
+  "last_updated": "2026-12-27T14:00:53Z",
+  "peak_score": 1.192557,
+  "best_rank": 10,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "bb764423df9944c1fb48479cc72950b8bd4210c6",
+  "article_ids": [
+   "bb764423df9944c1fb48479cc72950b8bd4210c6",
+   "c77dd231b87ca5c8dbc171d20b87810f81a80af2"
+  ],
+  "lead_article_id": "bb764423df9944c1fb48479cc72950b8bd4210c6",
+  "url": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "She sold her likeness to an AI firm — then watched her bot go viral",
+  "headline": "She sold her likeness to an AI firm — then watched her bot go viral",
+  "rewritten": false,
+  "description": "California dancer and actress Courtney Goffney on what it’s like to be the face of “Emma,” a viral AI avatar by Nuance Labs.",
+  "outlets": [
+   "The Washington Post",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.189473,
+  "first_seen": "2026-12-26T11:00:00Z",
+  "last_updated": "2026-12-27T13:23:22Z",
+  "peak_score": 1.189473,
+  "best_rank": 11,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "c60a91566066bb38b214916e1a7edadce279bd86",
+  "article_ids": [
+   "c60a91566066bb38b214916e1a7edadce279bd86",
+   "26649871f9767922b4bdee6c13a2bda06684684e"
+  ],
+  "lead_article_id": "c60a91566066bb38b214916e1a7edadce279bd86",
+  "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+  "headline": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+  "rewritten": false,
+  "description": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ● The best film and TV…",
+  "outlets": [
+   "The Guardian",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.182543,
+  "first_seen": "2026-12-26T15:00:25Z",
+  "last_updated": "2026-12-27T12:00:18Z",
+  "peak_score": 1.182543,
+  "best_rank": 12,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "b320d55ecba06cb952827c52934961f1049041f2",
+  "article_ids": [
+   "b320d55ecba06cb952827c52934961f1049041f2"
+  ],
+  "lead_article_id": "b320d55ecba06cb952827c52934961f1049041f2",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI",
+  "headline": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.166751,
+  "first_seen": "2026-12-27T12:36:26Z",
+  "last_updated": "2026-12-27T12:36:26Z",
+  "peak_score": 1.166751,
+  "best_rank": 13,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "a1087f1f00a69f0393ca72383e0332e9020fb13c",
+  "article_ids": [
+   "a1087f1f00a69f0393ca72383e0332e9020fb13c",
+   "006da735500a088c1e77b815530666f2fda0568b"
+  ],
+  "lead_article_id": "006da735500a088c1e77b815530666f2fda0568b",
+  "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+  "source_name": "Wired",
+  "first_reported_by": "Android Police",
+  "original_headline": "It’s Official. I’m a Widget Guy Now",
+  "headline": "It’s Official. I’m a Widget Guy Now",
+  "rewritten": false,
+  "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+  "outlets": [
+   "Wired",
+   "Android Police"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "google",
+   "mobile"
+  ],
+  "score": 1.16418,
+  "first_seen": "2026-12-26T14:30:10Z",
+  "last_updated": "2026-12-27T10:30:00Z",
+  "peak_score": 1.16418,
+  "best_rank": 14,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "d982538a21e3a6b2840f142262c428b5caa63234",
   "article_ids": [
    "d982538a21e3a6b2840f142262c428b5caa63234"
@@ -468,6 +826,33 @@
   "last_seen": "2026-12-27T07:05:21.725644Z"
  },
  {
+  "id": "ffb71331a181b5b5f82abe3ae7564beabfab9dbf",
+  "article_ids": [
+   "ffb71331a181b5b5f82abe3ae7564beabfab9dbf"
+  ],
+  "lead_article_id": "ffb71331a181b5b5f82abe3ae7564beabfab9dbf",
+  "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+  "headline": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+  "rewritten": false,
+  "description": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+  "outlets": [
+   "The Register"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 1.149154,
+  "first_seen": "2026-12-27T14:28:00Z",
+  "last_updated": "2026-12-27T14:28:00Z",
+  "peak_score": 1.149154,
+  "best_rank": 15,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "be1ac062d5544da895af5814835d35ad58690420",
   "article_ids": [
    "be1ac062d5544da895af5814835d35ad58690420"
@@ -495,6 +880,33 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "35981368a6ebf894bb889fed0fb607938b0084a6",
+  "article_ids": [
+   "35981368a6ebf894bb889fed0fb607938b0084a6"
+  ],
+  "lead_article_id": "35981368a6ebf894bb889fed0fb607938b0084a6",
+  "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+  "headline": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+  "rewritten": false,
+  "description": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+  "outlets": [
+   "CNBC"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.137797,
+  "first_seen": "2026-12-27T14:17:41Z",
+  "last_updated": "2026-12-27T14:17:41Z",
+  "peak_score": 1.137797,
+  "best_rank": 16,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "bc7f98857d39e3a112a202ada7638fc6cbbaa686",
   "article_ids": [
    "bc7f98857d39e3a112a202ada7638fc6cbbaa686"
@@ -520,6 +932,115 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
+  "article_ids": [
+   "29adc4f5f1b64245e8fa028aa7fcbe3091899d78"
+  ],
+  "lead_article_id": "29adc4f5f1b64245e8fa028aa7fcbe3091899d78",
+  "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Claude Or ChatGPT? Here's why you should actually use both",
+  "headline": "Claude Or ChatGPT? Here's why you should actually use both",
+  "rewritten": false,
+  "description": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.118591,
+  "first_seen": "2026-12-27T14:00:00Z",
+  "last_updated": "2026-12-27T14:00:00Z",
+  "peak_score": 1.118591,
+  "best_rank": 17,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "7c3859b2ebca341df79fa4958e71567ee92d7f2b",
+  "article_ids": [
+   "7c3859b2ebca341df79fa4958e71567ee92d7f2b"
+  ],
+  "lead_article_id": "7c3859b2ebca341df79fa4958e71567ee92d7f2b",
+  "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+  "headline": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+  "rewritten": false,
+  "description": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music.",
+  "outlets": [
+   "The Verge"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.118591,
+  "first_seen": "2026-12-27T14:00:00Z",
+  "last_updated": "2026-12-27T14:00:00Z",
+  "peak_score": 1.118591,
+  "best_rank": 18,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "da23246be29c7b4089269b3adf5a59853ada26cb",
+  "article_ids": [
+   "da23246be29c7b4089269b3adf5a59853ada26cb"
+  ],
+  "lead_article_id": "da23246be29c7b4089269b3adf5a59853ada26cb",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ",
+  "source_name": "Axios",
+  "first_reported_by": "Axios",
+  "original_headline": "AI is done waiting for your prompts, heralding a new era",
+  "headline": "AI is done waiting for your prompts, heralding a new era",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Axios"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.113899,
+  "first_seen": "2026-12-27T13:55:38Z",
+  "last_updated": "2026-12-27T13:55:38Z",
+  "peak_score": 1.113899,
+  "best_rank": 19,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "71916f8c94f12743e282d00d5ade555b19be5d24",
+  "article_ids": [
+   "71916f8c94f12743e282d00d5ade555b19be5d24",
+   "554de8748f44ee53ac827b742c5930fc7c444258"
+  ],
+  "lead_article_id": "554de8748f44ee53ac827b742c5930fc7c444258",
+  "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "XDA",
+  "original_headline": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+  "headline": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+  "rewritten": false,
+  "description": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
+  "outlets": [
+   "Tom's Hardware",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "score": 1.11308,
+  "first_seen": "2026-12-26T12:00:20Z",
+  "last_updated": "2026-12-27T11:20:00Z",
+  "peak_score": 1.11308,
+  "best_rank": 20,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "5b9420fb9a15379900021369a41d0955f2e59d05",
   "article_ids": [
    "5b9420fb9a15379900021369a41d0955f2e59d05"
@@ -543,6 +1064,92 @@
   "peak_score": 1.109103,
   "best_rank": 12,
   "last_seen": "2026-12-27T00:37:41.480777Z"
+ },
+ {
+  "id": "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93",
+  "article_ids": [
+   "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93"
+  ],
+  "lead_article_id": "0fd6b3eb63f6c7e38ae6491eb79890ed6124bb93",
+  "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Android XR is more than just headsets and glasses",
+  "headline": "Android XR is more than just headsets and glasses",
+  "rewritten": false,
+  "description": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.102554,
+  "first_seen": "2026-12-27T13:45:00Z",
+  "last_updated": "2026-12-27T13:45:00Z",
+  "peak_score": 1.102554,
+  "best_rank": 21,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "db07a8a9de41753ffd39b1e3ba4db253639586df",
+  "article_ids": [
+   "db07a8a9de41753ffd39b1e3ba4db253639586df",
+   "836585604b10783b15edece217dc20af50a4b6cd"
+  ],
+  "lead_article_id": "db07a8a9de41753ffd39b1e3ba4db253639586df",
+  "url": "https://www.techspot.com/news/115115-quantum-computers-arent-there-but-whatsapp-already-getting.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "TechSpot",
+  "original_headline": "Quantum computers aren't there yet, but WhatsApp is already getting protection against them",
+  "headline": "Quantum computers aren't there yet, but WhatsApp is already getting protection against them",
+  "rewritten": false,
+  "description": "That may sound early, but the messages people send today are part of the problem. Someone could copy encrypted chats now, hold on to them for years, and then unlock them once a powerful enough machine exists.",
+  "outlets": [
+   "Digital Trends",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "social",
+   "science"
+  ],
+  "score": 1.095094,
+  "first_seen": "2026-12-26T16:19:00Z",
+  "last_updated": "2026-12-27T10:58:57Z",
+  "peak_score": 1.095094,
+  "best_rank": 22,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "315aa8608f3dc9c85f1696e685ee239d8796f1aa",
+  "article_ids": [
+   "315aa8608f3dc9c85f1696e685ee239d8796f1aa"
+  ],
+  "lead_article_id": "315aa8608f3dc9c85f1696e685ee239d8796f1aa",
+  "url": "https://www.engadget.com/2353302/hidden-android-notification-history-feature",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "The hidden Android feature for when you're overwhelmed with notifications",
+  "headline": "The hidden Android feature for when you're overwhelmed with notifications",
+  "rewritten": false,
+  "description": "You don't have to cede your focus to the apps vying for your attention. Use this hidden feature to cut the noise without missing out on important messages.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.086747,
+  "first_seen": "2026-12-27T13:30:00Z",
+  "last_updated": "2026-12-27T13:30:00Z",
+  "peak_score": 1.086747,
+  "best_rank": 23,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
   "id": "0c9faba16d08df130b8f0c226fd60704bfa2382d",
@@ -641,6 +1248,83 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
+  "id": "85d965e5e58e7198e8c980c1216e27a106bca556",
+  "article_ids": [
+   "85d965e5e58e7198e8c980c1216e27a106bca556"
+  ],
+  "lead_article_id": "85d965e5e58e7198e8c980c1216e27a106bca556",
+  "url": "https://www.engadget.com/2352439/how-to-wall-mount-tv-without-wires-showing",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "How to wall mount a TV without any wires showing",
+  "headline": "How to wall mount a TV without any wires showing",
+  "rewritten": false,
+  "description": "Mounting a TV on the wall is easier with the right bracket, a strong friend and a cable plan. Here's our step-by-step guide to a cleaner setup.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.071167,
+  "first_seen": "2026-12-27T13:15:00Z",
+  "last_updated": "2026-12-27T13:15:00Z",
+  "peak_score": 1.071167,
+  "best_rank": 24,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "f2a2f657e7e04f46a608db638d8ad1caee2874ac",
+  "article_ids": [
+   "f2a2f657e7e04f46a608db638d8ad1caee2874ac"
+  ],
+  "lead_article_id": "f2a2f657e7e04f46a608db638d8ad1caee2874ac",
+  "url": "https://www.engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Keep getting emails after you've unsubscribed? Here's what to do",
+  "headline": "Keep getting emails after you've unsubscribed? Here's what to do",
+  "rewritten": false,
+  "description": "Marketing lists, scheduled blasts and shady senders all play a part in the extra mail. Get the background on each one, and how to tell them apart quickly.",
+  "outlets": [
+   "Engadget"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.071167,
+  "first_seen": "2026-12-27T13:15:00Z",
+  "last_updated": "2026-12-27T13:15:00Z",
+  "peak_score": 1.071167,
+  "best_rank": 25,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "696ceda83cf365797384220151f67aca2a3b6114",
+  "article_ids": [
+   "696ceda83cf365797384220151f67aca2a3b6114"
+  ],
+  "lead_article_id": "696ceda83cf365797384220151f67aca2a3b6114",
+  "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
+  "headline": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
+  "rewritten": false,
+  "description": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 1.065968,
+  "first_seen": "2026-12-27T14:20:00Z",
+  "last_updated": "2026-12-27T14:20:00Z",
+  "peak_score": 1.065968,
+  "best_rank": 26,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
   "id": "c057347fb3b278d74a2d04d9d4aa2b169fe8ec92",
   "article_ids": [
    "c057347fb3b278d74a2d04d9d4aa2b169fe8ec92"
@@ -729,31 +1413,33 @@
   "last_seen": "2026-12-27T00:37:41.480777Z"
  },
  {
-  "id": "42baee6998b10a129062a55882b28f9ada411486",
+  "id": "8a11965a8a45465c83b95da9cf9a400f8d091b8d",
   "article_ids": [
-   "42baee6998b10a129062a55882b28f9ada411486"
+   "8a11965a8a45465c83b95da9cf9a400f8d091b8d",
+   "6179528e3ebfd59a4d96571f7231c2690fd95c07"
   ],
-  "lead_article_id": "42baee6998b10a129062a55882b28f9ada411486",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
-  "headline": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+  "lead_article_id": "6179528e3ebfd59a4d96571f7231c2690fd95c07",
+  "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "The Decoder",
+  "original_headline": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+  "headline": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
   "rewritten": false,
-  "description": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources.",
+  "description": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global…",
   "outlets": [
-   "Bloomberg"
+   "South China Morning Post",
+   "The Decoder"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [
-   "security"
+   "ai"
   ],
-  "score": 1.020338,
-  "first_seen": "2026-12-27T02:53:41Z",
-  "last_updated": "2026-12-27T02:53:41Z",
-  "peak_score": 1.020338,
-  "best_rank": 9,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
+  "score": 1.02575,
+  "first_seen": "2026-12-26T09:34:32Z",
+  "last_updated": "2026-12-27T08:59:17Z",
+  "peak_score": 1.02575,
+  "best_rank": 27,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
   "id": "d74a504690ab4d7f32a78740ef47cb65df14eb5b",
@@ -781,6 +1467,85 @@
   "peak_score": 1.017052,
   "best_rank": 18,
   "last_seen": "2026-12-27T00:37:41.480777Z"
+ },
+ {
+  "id": "11f3c56ff40614abdd656bae5a36d802b3133660",
+  "article_ids": [
+   "11f3c56ff40614abdd656bae5a36d802b3133660"
+  ],
+  "lead_article_id": "11f3c56ff40614abdd656bae5a36d802b3133660",
+  "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
+  "headline": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
+  "rewritten": false,
+  "description": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips"
+  ],
+  "score": 0.998549,
+  "first_seen": "2026-12-27T13:12:08Z",
+  "last_updated": "2026-12-27T13:12:08Z",
+  "peak_score": 0.998549,
+  "best_rank": 28,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "13d97235e4463c2334e64d0405ff9ba14522e055",
+  "article_ids": [
+   "13d97235e4463c2334e64d0405ff9ba14522e055"
+  ],
+  "lead_article_id": "13d97235e4463c2334e64d0405ff9ba14522e055",
+  "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "How China’s EVs became an existential threat to the US",
+  "headline": "How China’s EVs became an existential threat to the US",
+  "rewritten": false,
+  "description": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as…",
+  "outlets": [
+   "The Verge"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.996552,
+  "first_seen": "2026-12-27T12:00:00Z",
+  "last_updated": "2026-12-27T12:00:00Z",
+  "peak_score": 0.996552,
+  "best_rank": 29,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
+ },
+ {
+  "id": "7c4d0daf9f66635483d107a7f94c36bcfc31030e",
+  "article_ids": [
+   "7c4d0daf9f66635483d107a7f94c36bcfc31030e"
+  ],
+  "lead_article_id": "7c4d0daf9f66635483d107a7f94c36bcfc31030e",
+  "url": "https://www.wired.com/review/xgody-gimbal-n8-projector",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+  "headline": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+  "rewritten": false,
+  "description": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.996552,
+  "first_seen": "2026-12-27T12:00:00Z",
+  "last_updated": "2026-12-27T12:00:00Z",
+  "peak_score": 0.996552,
+  "best_rank": 30,
+  "last_seen": "2026-12-27T14:28:53.229169Z"
  },
  {
   "id": "434e17bcd139cb924b640df1f1ec491c2acd0400",
@@ -977,626 +1742,5 @@
   "peak_score": 0.947475,
   "best_rank": 24,
   "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "90b79c7caa1e412bc0d0b5ee6eedb74ba3e1d3ac",
-  "article_ids": [
-   "90b79c7caa1e412bc0d0b5ee6eedb74ba3e1d3ac"
-  ],
-  "lead_article_id": "90b79c7caa1e412bc0d0b5ee6eedb74ba3e1d3ac",
-  "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "Here's how much SiriusXM cost in 2020 vs. 2026",
-  "headline": "Here's how much SiriusXM cost in 2020 vs. 2026",
-  "rewritten": false,
-  "description": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.946206,
-  "first_seen": "2026-12-26T21:15:00Z",
-  "last_updated": "2026-12-26T21:15:00Z",
-  "peak_score": 0.946206,
-  "best_rank": 25,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "94f529b6540785365dc9ef521c12f0372cec4715",
-  "article_ids": [
-   "94f529b6540785365dc9ef521c12f0372cec4715"
-  ],
-  "lead_article_id": "94f529b6540785365dc9ef521c12f0372cec4715",
-  "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "5 of the most valuable vintage gadgets ever sold",
-  "headline": "5 of the most valuable vintage gadgets ever sold",
-  "rewritten": false,
-  "description": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.946206,
-  "first_seen": "2026-12-26T21:15:00Z",
-  "last_updated": "2026-12-26T21:15:00Z",
-  "peak_score": 0.946206,
-  "best_rank": 26,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "ea88eb9f2a11cacfc0a7e8d599a82e90e28acbec",
-  "article_ids": [
-   "ea88eb9f2a11cacfc0a7e8d599a82e90e28acbec"
-  ],
-  "lead_article_id": "ea88eb9f2a11cacfc0a7e8d599a82e90e28acbec",
-  "url": "https://www.infoq.com/news/2026/12/claude-local-machine",
-  "source_name": "InfoQ",
-  "first_reported_by": "InfoQ",
-  "original_headline": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-  "headline": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-  "rewritten": false,
-  "description": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work.",
-  "outlets": [
-   "InfoQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.944513,
-  "first_seen": "2026-12-27T06:06:00Z",
-  "last_updated": "2026-12-27T06:06:00Z",
-  "peak_score": 0.944513,
-  "best_rank": 13,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "6aae1d3c783c3493e00e846f163f25f163810115",
-  "article_ids": [
-   "6aae1d3c783c3493e00e846f163f25f163810115",
-   "5428dd7b24d2fda83802a8648972ab4719c0612f"
-  ],
-  "lead_article_id": "5428dd7b24d2fda83802a8648972ab4719c0612f",
-  "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money",
-  "source_name": "Engadget",
-  "first_reported_by": "XDA",
-  "original_headline": "Don't waste your money by making the wrong PC upgrades",
-  "headline": "Don't waste your money by making the wrong PC upgrades",
-  "rewritten": false,
-  "description": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
-  "outlets": [
-   "Engadget",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.943574,
-  "first_seen": "2026-12-25T17:00:20Z",
-  "last_updated": "2026-12-27T01:30:00Z",
-  "peak_score": 0.943574,
-  "best_rank": 14,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "43d121d6b38fe89e6fdcbc43d49ea7eb74ac0425",
-  "article_ids": [
-   "43d121d6b38fe89e6fdcbc43d49ea7eb74ac0425"
-  ],
-  "lead_article_id": "43d121d6b38fe89e6fdcbc43d49ea7eb74ac0425",
-  "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "How Fitbits Have Changed From 2009 Vs 2026",
-  "headline": "How Fitbits Have Changed From 2009 Vs 2026",
-  "rewritten": false,
-  "description": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.93264,
-  "first_seen": "2026-12-26T21:00:00Z",
-  "last_updated": "2026-12-26T21:00:00Z",
-  "peak_score": 0.93264,
-  "best_rank": 27,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "0b45e3586a8813b6a1cfea7fdb7abf45da720ea3",
-  "article_ids": [
-   "0b45e3586a8813b6a1cfea7fdb7abf45da720ea3"
-  ],
-  "lead_article_id": "0b45e3586a8813b6a1cfea7fdb7abf45da720ea3",
-  "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-  "source_name": "TechCrunch",
-  "first_reported_by": "TechCrunch",
-  "original_headline": "It’s a tough time for influencers",
-  "headline": "It’s a tough time for influencers",
-  "rewritten": false,
-  "description": "There’s been a sharp downturn in the financial prospects for most influencers.",
-  "outlets": [
-   "TechCrunch"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "social"
-  ],
-  "score": 0.929622,
-  "first_seen": "2026-12-26T20:56:38Z",
-  "last_updated": "2026-12-26T20:56:38Z",
-  "peak_score": 0.929622,
-  "best_rank": 28,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "8c7e82f6ea129e833399fcc0967c5ad81a4c79a4",
-  "article_ids": [
-   "8c7e82f6ea129e833399fcc0967c5ad81a4c79a4",
-   "bbdb2cefd835fed445fcbd5cc07c5c9d689a7e73"
-  ],
-  "lead_article_id": "8c7e82f6ea129e833399fcc0967c5ad81a4c79a4",
-  "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud",
-  "source_name": "Google Cloud",
-  "first_reported_by": "Google Cloud",
-  "original_headline": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-  "headline": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google Cloud"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "cloud",
-   "google"
-  ],
-  "score": 0.924654,
-  "first_seen": "2026-12-27T07:04:54.574222Z",
-  "last_updated": "2026-12-27T07:04:54.574222Z",
-  "peak_score": 0.924654,
-  "best_rank": 15,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "7e29b15d9b806e4117aa7b63191a53841a06c27f",
-  "article_ids": [
-   "7e29b15d9b806e4117aa7b63191a53841a06c27f"
-  ],
-  "lead_article_id": "7e29b15d9b806e4117aa7b63191a53841a06c27f",
-  "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-  "source_name": "Phoronix",
-  "first_reported_by": "Phoronix",
-  "original_headline": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-  "headline": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-  "rewritten": false,
-  "description": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
-  "outlets": [
-   "Phoronix"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "microsoft",
-   "open-source"
-  ],
-  "score": 0.920087,
-  "first_seen": "2026-12-26T23:11:06Z",
-  "last_updated": "2026-12-26T23:11:06Z",
-  "peak_score": 0.920087,
-  "best_rank": 29,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "22225d928dee68d2bb0030b1a48f49b37938f01c",
-  "article_ids": [
-   "22225d928dee68d2bb0030b1a48f49b37938f01c"
-  ],
-  "lead_article_id": "22225d928dee68d2bb0030b1a48f49b37938f01c",
-  "url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "What is the most powerful handheld PC in 2026?",
-  "headline": "What is the most powerful handheld PC in 2026?",
-  "rewritten": false,
-  "description": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.919269,
-  "first_seen": "2026-12-26T20:45:00Z",
-  "last_updated": "2026-12-26T20:45:00Z",
-  "peak_score": 0.919269,
-  "best_rank": 30,
-  "last_seen": "2026-12-27T00:37:41.480777Z"
- },
- {
-  "id": "c1fd10a877f8f2aa11385acade98c6e444b60e50",
-  "article_ids": [
-   "c1fd10a877f8f2aa11385acade98c6e444b60e50"
-  ],
-  "lead_article_id": "c1fd10a877f8f2aa11385acade98c6e444b60e50",
-  "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
-  "headline": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
-  "rewritten": false,
-  "description": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far.",
-  "outlets": [
-   "GSMArena"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.914127,
-  "first_seen": "2026-12-27T05:32:02Z",
-  "last_updated": "2026-12-27T05:32:02Z",
-  "peak_score": 0.914127,
-  "best_rank": 16,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "d852e71804153e91b65172aabf4236af5fb0b058",
-  "article_ids": [
-   "d852e71804153e91b65172aabf4236af5fb0b058"
-  ],
-  "lead_article_id": "d852e71804153e91b65172aabf4236af5fb0b058",
-  "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools",
-  "source_name": "MarkTechPost",
-  "first_reported_by": "MarkTechPost",
-  "original_headline": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-  "headline": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-  "rewritten": false,
-  "description": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
-  "outlets": [
-   "MarkTechPost"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "microsoft"
-  ],
-  "score": 0.892648,
-  "first_seen": "2026-12-27T06:28:19Z",
-  "last_updated": "2026-12-27T06:28:19Z",
-  "peak_score": 0.892648,
-  "best_rank": 17,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "23ef6229014456c350004482f18ecf94b9f3a81b",
-  "article_ids": [
-   "23ef6229014456c350004482f18ecf94b9f3a81b"
-  ],
-  "lead_article_id": "23ef6229014456c350004482f18ecf94b9f3a81b",
-  "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-  "headline": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-  "rewritten": false,
-  "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50).",
-  "outlets": [
-   "9to5Mac"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "apple"
-  ],
-  "score": 0.876172,
-  "first_seen": "2026-12-27T04:47:59Z",
-  "last_updated": "2026-12-27T04:47:59Z",
-  "peak_score": 0.876172,
-  "best_rank": 18,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "3976ab1374260f422ce83d32301cae703f48ef75",
-  "article_ids": [
-   "3976ab1374260f422ce83d32301cae703f48ef75"
-  ],
-  "lead_article_id": "3976ab1374260f422ce83d32301cae703f48ef75",
-  "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel",
-  "source_name": "MarkTechPost",
-  "first_reported_by": "MarkTechPost",
-  "original_headline": "Meet Orion: A New Superhuman Optimization Software",
-  "headline": "Meet Orion: A New Superhuman Optimization Software",
-  "rewritten": false,
-  "description": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.",
-  "outlets": [
-   "MarkTechPost"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.855282,
-  "first_seen": "2026-12-27T05:43:54Z",
-  "last_updated": "2026-12-27T05:43:54Z",
-  "peak_score": 0.855282,
-  "best_rank": 19,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "5beb4cdb6c84ff645792dc720a83e0ed9dd79bf2",
-  "article_ids": [
-   "5beb4cdb6c84ff645792dc720a83e0ed9dd79bf2"
-  ],
-  "lead_article_id": "5beb4cdb6c84ff645792dc720a83e0ed9dd79bf2",
-  "url": "https://www.polygon.com/elite-movies-watch-netflix-weekend",
-  "source_name": "Polygon",
-  "first_reported_by": "Polygon",
-  "original_headline": "3 Elite Movies To Watch on Netflix This Weekend",
-  "headline": "3 Elite Movies To Watch on Netflix This Weekend",
-  "rewritten": false,
-  "description": "Check out these promising movie titles on the popular streaming service.",
-  "outlets": [
-   "Polygon"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "gaming"
-  ],
-  "score": 0.847386,
-  "first_seen": "2026-12-27T04:13:17Z",
-  "last_updated": "2026-12-27T04:13:17Z",
-  "peak_score": 0.847386,
-  "best_rank": 20,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "da9b79242c0969657a0ea3972be95d039e5ed94b",
-  "article_ids": [
-   "da9b79242c0969657a0ea3972be95d039e5ed94b"
-  ],
-  "lead_article_id": "da9b79242c0969657a0ea3972be95d039e5ed94b",
-  "url": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies",
-  "source_name": "Slashdot",
-  "first_reported_by": "Slashdot",
-  "original_headline": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
-  "headline": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
-  "rewritten": false,
-  "description": "Flock now has contracts with nearly 40% of America's law enforcement agencies, reports the Washington Post. And when a tech blog accused Flock in 2018 of working to \"privatize the surveillance state,\" Flock's CEO told…",
-  "outlets": [
-   "Slashdot"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.813599,
-  "first_seen": "2026-12-27T04:52:00Z",
-  "last_updated": "2026-12-27T04:52:00Z",
-  "peak_score": 0.813599,
-  "best_rank": 21,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "d65d2f0d725f682d3f573813eb6aa1e298b95b65",
-  "article_ids": [
-   "d65d2f0d725f682d3f573813eb6aa1e298b95b65"
-  ],
-  "lead_article_id": "d65d2f0d725f682d3f573813eb6aa1e298b95b65",
-  "url": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
-  "headline": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
-  "rewritten": false,
-  "description": "Yes, it's as cute as you're imagining.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.811681,
-  "first_seen": "2026-12-27T03:28:34Z",
-  "last_updated": "2026-12-27T03:28:34Z",
-  "peak_score": 0.811681,
-  "best_rank": 22,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "71f21a8571d7b8469ee15cfc257b6d2efa548711",
-  "article_ids": [
-   "71f21a8571d7b8469ee15cfc257b6d2efa548711"
-  ],
-  "lead_article_id": "71f21a8571d7b8469ee15cfc257b6d2efa548711",
-  "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone",
-  "source_name": "Engadget",
-  "first_reported_by": "Engadget",
-  "original_headline": "How to block apps from using mobile data on your Android phone",
-  "headline": "How to block apps from using mobile data on your Android phone",
-  "rewritten": false,
-  "description": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
-  "outlets": [
-   "Engadget"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 0.800825,
-  "first_seen": "2026-12-27T01:00:00Z",
-  "last_updated": "2026-12-27T01:00:00Z",
-  "peak_score": 0.800825,
-  "best_rank": 23,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "466602fc284197e15ce1d77a4d43bc34dae2021d",
-  "article_ids": [
-   "466602fc284197e15ce1d77a4d43bc34dae2021d"
-  ],
-  "lead_article_id": "466602fc284197e15ce1d77a4d43bc34dae2021d",
-  "url": "https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
-  "headline": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
-  "rewritten": false,
-  "description": "Samsung Electronics has sharply reduced orders for smartphone organic light-emitting diode (OLED) panels from China's TCL CSOT, a move that could leave Samsung Display accounting for up to 90% of Galaxy A5 series panel…",
-  "outlets": [
-   "DigiTimes"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "score": 0.799941,
-  "first_seen": "2026-12-27T03:13:26Z",
-  "last_updated": "2026-12-27T03:13:26Z",
-  "peak_score": 0.799941,
-  "best_rank": 24,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
-  "article_ids": [
-   "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0"
-  ],
-  "lead_article_id": "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
-  "url": "https://www.digitimes.com/news/a20261224PD229/investigation-2026.html?chid=10",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Singapore to charge Megaspeed over alleged criminal proceeds transfers",
-  "headline": "Singapore to charge Megaspeed over alleged criminal proceeds transfers",
-  "rewritten": false,
-  "description": "Singapore will formally charge Megaspeed on December 28 in a new investigation into the alleged conversion, transfer, or removal of criminal proceeds from the country.",
-  "outlets": [
-   "DigiTimes"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "score": 0.799338,
-  "first_seen": "2026-12-27T03:12:39Z",
-  "last_updated": "2026-12-27T03:12:39Z",
-  "peak_score": 0.799338,
-  "best_rank": 25,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "90e9855a8d9763f57a1d831f5d93a7651c56484c",
-  "article_ids": [
-   "90e9855a8d9763f57a1d831f5d93a7651c56484c"
-  ],
-  "lead_article_id": "90e9855a8d9763f57a1d831f5d93a7651c56484c",
-  "url": "https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28",
-  "headline": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28",
-  "rewritten": false,
-  "description": "Tesla Taiwan announced on December 24, 2026, that it will officially use \"Tesla Intelligent Assisted Driving\" as the system's name in Taiwan, following its renaming in Europe as Tesla Assisted Driving (TAD).",
-  "outlets": [
-   "DigiTimes"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 0.799159,
-  "first_seen": "2026-12-27T03:12:25Z",
-  "last_updated": "2026-12-27T03:12:25Z",
-  "peak_score": 0.799159,
-  "best_rank": 26,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "b9df83b133267910bb1e325e54969f50a3608033",
-  "article_ids": [
-   "b9df83b133267910bb1e325e54969f50a3608033"
-  ],
-  "lead_article_id": "b9df83b133267910bb1e325e54969f50a3608033",
-  "url": "https://www.digitimes.com/news/a20261224PD220/taiwan-2017-legal-development.html",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Interview: After ROV loss, legal battle, NIAR president Hung-Yin Tsai outlines Taiwan's marine tech, sovereign AI, robotics ambitions",
-  "headline": "Interview: After ROV loss, legal battle, NIAR president Hung-Yin Tsai outlines Taiwan's marine tech, sovereign AI, robotics ambitions",
-  "rewritten": false,
-  "description": "On the night of November 7, 2017, Air Force pilot Tzu-yu Ho went missing after his single-seat Mirage 2000-5 fighter jet crashed into the sea 90 nautical miles northeast of Keelung.",
-  "outlets": [
-   "DigiTimes"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 0.798569,
-  "first_seen": "2026-12-27T03:11:39Z",
-  "last_updated": "2026-12-27T03:11:39Z",
-  "peak_score": 0.798569,
-  "best_rank": 27,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "62af6bf365241fdd1f844b1fbda3238dfeeb7605",
-  "article_ids": [
-   "62af6bf365241fdd1f844b1fbda3238dfeeb7605"
-  ],
-  "lead_article_id": "62af6bf365241fdd1f844b1fbda3238dfeeb7605",
-  "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
-  "source_name": "DigiTimes",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
-  "headline": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
-  "rewritten": false,
-  "description": "The adoption of post-quantum cryptography (PQC) is accelerating, particularly in the European and US markets.",
-  "outlets": [
-   "DigiTimes"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "score": 0.798069,
-  "first_seen": "2026-12-27T03:11:00Z",
-  "last_updated": "2026-12-27T03:11:00Z",
-  "peak_score": 0.798069,
-  "best_rank": 28,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
- },
- {
-  "id": "0f56e219b860712f589ee53968462ee3f9b079f6",
-  "article_ids": [
-   "0f56e219b860712f589ee53968462ee3f9b079f6"
-  ],
-  "lead_article_id": "0f56e219b860712f589ee53968462ee3f9b079f6",
-  "url": "https://www.xda-developers.com/this-raspberry-pi-desk-companion-uses-esp32-dials-for-a-sleek-experience",
-  "source_name": "XDA",
-  "first_reported_by": "XDA",
-  "original_headline": "This Raspberry Pi desk companion uses ESP32 dials for a sleek experience",
-  "headline": "This Raspberry Pi desk companion uses ESP32 dials for a sleek experience",
-  "rewritten": false,
-  "description": "I'm a little jealous.",
-  "outlets": [
-   "XDA"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "mobile"
-  ],
-  "score": 0.795819,
-  "first_seen": "2026-12-27T03:08:04Z",
-  "last_updated": "2026-12-27T03:08:04Z",
-  "peak_score": 0.795819,
-  "best_rank": 30,
-  "last_seen": "2026-12-27T07:05:21.725644Z"
  }
 ]
