@@ -1,5 +1,645 @@
 [
  {
+  "id": "bbdb2cefd835fed445fcbd5cc07c5c9d689a7e73",
+  "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox",
+  "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+  "summary": "",
+  "source_id": "google-cloud",
+  "source_name": "Google Cloud",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "cloud",
+   "google"
+  ],
+  "published": "2026-12-27T07:04:54.574222Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "8c7e82f6ea129e833399fcc0967c5ad81a4c79a4",
+  "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud",
+  "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+  "summary": "",
+  "source_id": "google-cloud",
+  "source_name": "Google Cloud",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "cloud",
+   "google"
+  ],
+  "published": "2026-12-27T07:04:54.574222Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "d852e71804153e91b65172aabf4236af5fb0b058",
+  "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools",
+  "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+  "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
+  "source_id": "marktechpost",
+  "source_name": "MarkTechPost",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-27T06:28:19Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "ea88eb9f2a11cacfc0a7e8d599a82e90e28acbec",
+  "url": "https://www.infoq.com/news/2026/12/claude-local-machine",
+  "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+  "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk. By Olimpiu Pop",
+  "source_id": "infoq",
+  "source_name": "InfoQ",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "cloud"
+  ],
+  "published": "2026-12-27T06:06:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "dcf2a0496d6011c526f83925493cb20588483ac9",
+  "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027",
+  "title": "AI vs encryption – will our data be safe in 2027?",
+  "summary": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
+  "source_id": "newscientist",
+  "source_name": "New Scientist",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "science"
+  ],
+  "published": "2026-12-27T06:00:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "3976ab1374260f422ce83d32301cae703f48ef75",
+  "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel",
+  "title": "Meet Orion: A New Superhuman Optimization Software",
+  "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.",
+  "source_id": "marktechpost",
+  "source_name": "MarkTechPost",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "ai"
+  ],
+  "published": "2026-12-27T05:43:54Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "c1fd10a877f8f2aa11385acade98c6e444b60e50",
+  "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+  "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+  "summary": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far. The lineup is also expected to include the nova 17 and nova 17 SE, and today a tipster on Weibo has shared color details for all three, along with a notable battery claim for the SE. According to the tipster, the nova 17 SE will pack a 12,000 mAh battery. That is up from the 10,000 mAh figure previously rumored for it, and it would make it the largest cell Huawei has ever put in a phone, comfortably ahead of the Enjoy 100 Pro Max and its...",
+  "source_id": "gsmarena",
+  "source_name": "GSMArena",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-27T05:32:02Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "8c660623736637b15aadb36fd7c5ed1241220e64",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+  "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+  "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over",
+  "source_id": "nasa",
+  "source_name": "NASA",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [
+   "space",
+   "science"
+  ],
+  "published": "2026-12-27T05:05:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "d982538a21e3a6b2840f142262c428b5caa63234",
+  "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+  "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+  "summary": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
+  "source_id": "ft",
+  "source_name": "Financial Times",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T05:00:20Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "ca385ce3a136de1df2eeae72bcce1f1f76178727",
+  "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
+  "title": "EU refuses to surrender frontier AI race to US and China",
+  "summary": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
+  "source_id": "ft",
+  "source_name": "Financial Times",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T05:00:11Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "da9b79242c0969657a0ea3972be95d039e5ed94b",
+  "url": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies",
+  "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
+  "summary": "Flock now has contracts with nearly 40% of America's law enforcement agencies, reports the Washington Post. And when a tech blog accused Flock in 2018 of working to \"privatize the surveillance state,\" Flock's CEO told an audience he was so proud he'd had the headline framed. \"130,000 license-plate readers recording 20 billion scans a month,\" all installed in America \"in less than a decade.\" But it's also the result of \"a nationwide sales operation that worked with police departments to secure deals without public approval,\" the Post writes: With few rules requiring disclosure, residents and…",
+  "source_id": "slashdot",
+  "source_name": "Slashdot",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T04:52:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "23ef6229014456c350004482f18ecf94b9f3a81b",
+  "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
+  "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+  "summary": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…",
+  "source_id": "9to5mac",
+  "source_name": "9to5Mac",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-27T04:47:59Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "5beb4cdb6c84ff645792dc720a83e0ed9dd79bf2",
+  "url": "https://www.polygon.com/elite-movies-watch-netflix-weekend",
+  "title": "3 Elite Movies To Watch on Netflix This Weekend",
+  "summary": "Check out these promising movie titles on the popular streaming service.",
+  "source_id": "polygon",
+  "source_name": "Polygon",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-27T04:13:17Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "a000f4236f9c59173fe68f3feb52fc61c56dd5fd",
+  "url": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825",
+  "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
+  "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #825 on Sunday, Dec. 27, then all four answers.",
+  "source_id": "cnet",
+  "source_name": "CNET",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T03:32:52Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "c057347fb3b278d74a2d04d9d4aa2b169fe8ec92",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+  "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+  "summary": "South Korea’s Yonsei University said it asked Seoul police to investigate a data breach that exposed national ID and bank account numbers, and military service records.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T03:32:46Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "d65d2f0d725f682d3f573813eb6aa1e298b95b65",
+  "url": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing",
+  "title": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
+  "summary": "Yes, it's as cute as you're imagining.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-27T03:28:34Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "661275fa8e037c77f4472ca5eb5ab82432eea9c2",
+  "url": "https://www.digitimes.com/news/a20261209VL235/jensen-huang-nvidia-2026-2027-governance.html",
+  "title": "2026 review: Jensen Huang's crisis exposes AI industry's single-point-of-failure risk heading into 2027",
+  "summary": "Jensen Huang's 11-day exit from and return to Nvidia's top job in November was one of 2026's defining events for the AI industry. It turned the governance and export compliance of the company, seen as \"the central bank of AI\", into a matter for Congress, and showed how much of the industry's chip supply and financing rests on a single executive with no named successor.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:14:08Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "466602fc284197e15ce1d77a4d43bc34dae2021d",
+  "url": "https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html",
+  "title": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
+  "summary": "Samsung Electronics has sharply reduced orders for smartphone organic light-emitting diode (OLED) panels from China's TCL CSOT, a move that could leave Samsung Display accounting for up to 90% of Galaxy A5 series panel supplies in 2027, South Korean media outlet The Elec reported, citing industry sources.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:13:26Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "e3c9ecdee64fd6def4a9e55584d230a94b5a4744",
+  "url": "https://www.digitimes.com/news/a20261224VL208/nvidia-industrial-alliance-commercial-spacex.html",
+  "title": "Analysis: Musk can't quit Nvidia yet, but that cuts both ways",
+  "summary": "Rapid advancements in artificial intelligence (AI) have catalyzed technological growth across industries while giving rise to a complex network of industrial alliances. Yet the competing ambitions for technological autonomy among their participants have introduced increasingly contradictory interdependencies across the world's most critical semiconductor supply chains.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:12:55Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
+  "url": "https://www.digitimes.com/news/a20261224PD229/investigation-2026.html?chid=10",
+  "title": "Singapore to charge Megaspeed over alleged criminal proceeds transfers",
+  "summary": "Singapore will formally charge Megaspeed on December 28 in a new investigation into the alleged conversion, transfer, or removal of criminal proceeds from the country. The case involves two offenses under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, according to court documents cited by CNA.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:12:39Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "90e9855a8d9763f57a1d831f5d93a7651c56484c",
+  "url": "https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html",
+  "title": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28",
+  "summary": "Tesla Taiwan announced on December 24, 2026, that it will officially use \"Tesla Intelligent Assisted Driving\" as the system's name in Taiwan, following its renaming in Europe as Tesla Assisted Driving (TAD). The Ministry of Transportation and Communications approved TAD's testing plan the same day, with road tests set to begin on December 28 and expected to conclude in the first quarter of 2027 before the results are submitted to regulators for final review. The approval covers road testing only, and the system is not yet available to ordinary Tesla owners in Taiwan.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:12:25Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "b9df83b133267910bb1e325e54969f50a3608033",
+  "url": "https://www.digitimes.com/news/a20261224PD220/taiwan-2017-legal-development.html",
+  "title": "Interview: After ROV loss, legal battle, NIAR president Hung-Yin Tsai outlines Taiwan's marine tech, sovereign AI, robotics ambitions",
+  "summary": "On the night of November 7, 2017, Air Force pilot Tzu-yu Ho went missing after his single-seat Mirage 2000-5 fighter jet crashed into the sea 90 nautical miles northeast of Keelung. A deep-sea remotely operated vehicle (ROV) deployed by Taiwan's National Institutes of Applied Research (NIAR) eventually located the flight recorder, landing gear, rear section of the engine, and other wreckage, providing crucial evidence for the investigation into the accident.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:11:39Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "62af6bf365241fdd1f844b1fbda3238dfeeb7605",
+  "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
+  "title": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
+  "summary": "The adoption of post-quantum cryptography (PQC) is accelerating, particularly in the European and US markets.",
+  "source_id": "digitimes",
+  "source_name": "DigiTimes",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "published": "2026-12-27T03:11:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "0f56e219b860712f589ee53968462ee3f9b079f6",
+  "url": "https://www.xda-developers.com/this-raspberry-pi-desk-companion-uses-esp32-dials-for-a-sleek-experience",
+  "title": "This Raspberry Pi desk companion uses ESP32 dials for a sleek experience",
+  "summary": "I'm a little jealous.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-27T03:08:04Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "0c551daa91e67d854ff06ada46a81dd0747d2d43",
+  "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029",
+  "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
+  "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1029 on Sunday, Dec. 27.",
+  "source_id": "cnet",
+  "source_name": "CNET",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T02:57:33Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "42baee6998b10a129062a55882b28f9ada411486",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+  "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+  "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T02:53:41Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "1f33d24c96d3f731e77db255ca580e3221c00cac",
+  "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295",
+  "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
+  "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1295 on Sunday, Dec. 27, then all four answers.",
+  "source_id": "cnet",
+  "source_name": "CNET",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T02:47:21Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "9da2d0224d793a503258e743326ba2c0af09c7bc",
+  "url": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun",
+  "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
+  "summary": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
+  "source_id": "polygon",
+  "source_name": "Polygon",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-27T02:45:17Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+  "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+  "summary": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T02:16:55Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "b9be95fb802b1783abec2520176adef9e7362e67",
+  "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017",
+  "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017",
+  "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2017 on Sunday, Dec. 27, then the answer, plus yesterday’s word.",
+  "source_id": "cnet",
+  "source_name": "CNET",
+  "source_weight": 1.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T02:14:09Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "45d6d7247049d6500c82e020b721977e75d06720",
+  "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on",
+  "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+  "summary": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch. more…",
+  "source_id": "9to5mac",
+  "source_name": "9to5Mac",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "apple"
+  ],
+  "published": "2026-12-27T02:12:34Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "21039df96404f7f85527fd426a2218996970128c",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+  "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+  "summary": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, on sustained demand for artificial intelligence-related equipment.",
+  "source_id": "bloomberg",
+  "source_name": "Bloomberg",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T02:08:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "1a921f3e9ff2a185a4fd7e5e55d8af56ea2c7432",
+  "url": "https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
+  "title": "Huawei Watch 6 46mm review",
+  "summary": "Huawei's smartwatch collection is a bit crazy. No other brand has this diversity - Watch Ultimate, GT line, Fit, and also this - the numbered series. And yet, every series has an identity, and the Huawei Watch 6 is all about being special. It's a mix of qualities and styles: it's classy and stylish, but isn't classic in its design, with a unique case and a domed, convex sapphire glass face. It's fully featured, with both NFC payments, eSIM connectivity, and Huawei's all-encompassing fitness and health suite, including the latest X-Tap sensor for comprehensive health tracking. And, with a...",
+  "source_id": "gsmarena",
+  "source_name": "GSMArena",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-27T02:07:02Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "bc633c3de5d1963ee06f96976d4e86de3e0c16f9",
+  "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak",
+  "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+  "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…",
+  "source_id": "9to5google",
+  "source_name": "9to5Google",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "google"
+  ],
+  "published": "2026-12-27T02:05:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "f8e8eb40143f9bad84acd42e3c1a819fd0f37c38",
+  "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+  "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+  "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+  "source_id": "ft",
+  "source_name": "Financial Times",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-27T02:00:10Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "5313488bcba3d42ab5c77d6c4fe2fa059e736d34",
+  "url": "https://www.xda-developers.com/this-esp32-project-uses-two-boards-wi-fi-signals-as-an-invisible-tripwire",
+  "title": "This ESP32 project uses two boards’ Wi-Fi signals as an invisible tripwire",
+  "summary": "You can make your own, if you like.",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-27T01:58:12Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "5428dd7b24d2fda83802a8648972ab4719c0612f",
+  "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money",
+  "title": "Don't waste your money by making the wrong PC upgrades",
+  "summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T01:30:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "260d799f36179d6eb36aedf2b8453db1ffd33fc2",
+  "url": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+  "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+  "summary": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
+  "source_id": "phoronix",
+  "source_name": "Phoronix",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "published": "2026-12-27T01:28:20Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "cb25a79abc9345ea7f82e479c85d93c6f4fa2d8d",
+  "url": "https://www.xda-developers.com/your-windows-11-pc-probably-doesnt-need-more-ram-it-needs-less-windows",
+  "title": "Your Windows 11 PC probably doesn't need more RAM, it needs less Windows",
+  "summary": "Windows 11 might need a diet more than your PC needs RAM",
+  "source_id": "xda",
+  "source_name": "XDA",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "mobile"
+  ],
+  "published": "2026-12-27T01:01:20Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "64114ce3ae110db26a6e6fa8cbba9c3acb358dcf",
+  "url": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series",
+  "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
+  "summary": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
+  "source_id": "polygon",
+  "source_name": "Polygon",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "gaming"
+  ],
+  "published": "2026-12-27T01:01:17Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "71f21a8571d7b8469ee15cfc257b6d2efa548711",
+  "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone",
+  "title": "How to block apps from using mobile data on your Android phone",
+  "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+  "source_id": "engadget",
+  "source_name": "Engadget",
+  "source_weight": 2.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T01:00:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "b91214d26c75be4674169d0534aeb760903f708e",
+  "url": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai",
+  "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
+  "summary": "At thousands of universities throughout China, schools are eliminating entire fields of study as China's Education Ministry prioritizes \"national strategic priorities\" and \"the evolving needs of modern industries,\" reports CNN: More than 12,000 degrees have been axed over the past five years, the ministry says, with the vast majority in the arts and humanities, a stark illustration of how, as the world grapples with the onslaught of AI and new tech, few countries can move at scale like one-party China. Beijing is going all-in on AI, hoping it will help secure dominance in manufacturing, get…",
+  "source_id": "slashdot",
+  "source_name": "Slashdot",
+  "source_weight": 0.5,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T00:52:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
+  "id": "e135d3990d602e67d9a9ad2bfd3459d25f1962df",
+  "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better",
+  "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+  "summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence. By Bruno Couriol",
+  "source_id": "infoq",
+  "source_name": "InfoQ",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "cloud"
+  ],
+  "published": "2026-12-27T00:40:00Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
   "id": "be1ac062d5544da895af5814835d35ad58690420",
   "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk",
   "title": "Stop using your cheap smart plugs — they could be a security risk",
@@ -412,6 +1052,21 @@
   ],
   "published": "2026-12-26T21:45:50Z",
   "fetched": "2026-12-27T00:37:19.160605Z"
+ },
+ {
+  "id": "b539695672d8fd11894e7d1be94d2f00eddaa225",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT",
+  "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+  "summary": "",
+  "source_id": "wsj",
+  "source_name": "The Wall Street Journal",
+  "source_weight": 3.0,
+  "kind": "news",
+  "topics": [
+   "business"
+  ],
+  "published": "2026-12-26T21:31:24Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
  },
  {
   "id": "91b43cc492d4ece7355bb4696693626b7070db29",
@@ -5347,6 +6002,22 @@
   "fetched": "2026-12-26T02:55:30.495685Z"
  },
  {
+  "id": "7172435f566e029b33421ba4af11d32b95040911",
+  "url": "https://www.phoronix.com/news/Happy-Holidays-2026",
+  "title": "Happy Holidays 2026",
+  "summary": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+  "source_id": "phoronix",
+  "source_name": "Phoronix",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [
+   "open-source",
+   "chips"
+  ],
+  "published": "2026-12-26T02:00:01Z",
+  "fetched": "2026-12-27T07:04:54.574222Z"
+ },
+ {
   "id": "7fadf2b49a415587db69ed4d559ac6295e04e507",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcVFLbk9BVFpUaXVTZDRWT2R0QTFseEwzcGJ6NHJMeWJZQS1YdmRWYXB3OHdaVGRXMFVvVGhtSk1xZTlRNGJhYTMwX2ZkR1pqNktDQlZMV2MzRGxVQmxLYTRGUFhDLTNWbW82a0Ywbjh1ZDRwTVh1eF9kVEVUQQ",
   "title": "The Man Trying to Save AI Founders With Sword Fighting and a Real-Life ‘Truman Show’",
@@ -9775,783 +10446,6 @@
   ],
   "published": "2026-12-25T07:09:00Z",
   "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "6a6ed798076f6477ff3ed97c9c65749c16f08a29",
-  "url": "https://www.polygon.com/3-thriller-masterpieces-netflix-watch-december-2026",
-  "title": "3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces",
-  "summary": "Netflix has some great thrillers in store. This week, we recommend a Stephen King adaptation, a classic Christopher Nolan film, and more.",
-  "source_id": "polygon",
-  "source_name": "Polygon",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-25T07:00:17Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "6d156eaa102cd41f5f724ec2dd04a6fe4bae5baf",
-  "url": "https://www.phoronix.com/news/SVT-AV2-0.1",
-  "title": "SVT-AV2 v0.1 Tagged As First Official Release",
-  "summary": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
-  "source_id": "phoronix",
-  "source_name": "Phoronix",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "open-source",
-   "chips"
-  ],
-  "published": "2026-12-25T07:00:00Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "e8adb9b7fe1149240a4d417540e7733e3a6a00ab",
-  "url": "https://www.digitaltrends.com/movies/sleeve-app-can-make-your-apple-watch-feel-like-an-ipod-nano",
-  "title": "This $7.99 app turns an old Apple Watch into a Cover Flow iPod Nano",
-  "summary": "Sleeve is a tiny app that can make your unused Apple Watch into an iPod Nano 6, but with some catch.",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T06:54:44Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "7c882282404a7b93041816c0ea69572b056d8ee9",
-  "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-  "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-  "source_id": "thehackernews",
-  "source_name": "The Hacker News",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "security"
-  ],
-  "published": "2026-12-25T06:53:34Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "8c4a11d50670c8cd499b855ecea721c2bc5afe3f",
-  "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-  "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-  "summary": "",
-  "source_id": "coindesk",
-  "source_name": "CoinDesk",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "crypto"
-  ],
-  "published": "2026-12-25T06:45:19Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "e7099b0af27e2a294206b070d551352b5f9028bf",
-  "url": "https://www.digitaltrends.com/home-theater/youtube-music-gets-fullscreen-album-art-and-pinned-library-favorites",
-  "title": "YouTube Music gets full-screen album art and a much-needed Library upgrade",
-  "summary": "YouTube Music adds full-screen album art and lets you pin albums, artists, playlists, and podcasts to the top of your Library.",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T06:36:31Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "d6105dce4bdd9339da737294e9d41000d9b7155e",
-  "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-  "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-  "summary": "",
-  "source_id": "coindesk",
-  "source_name": "CoinDesk",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "crypto"
-  ],
-  "published": "2026-12-25T06:12:21Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "352d4106f9cba2b6adeb45a99fa7d7dc1b3d3f01",
-  "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-  "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-  "source_id": "thehackernews",
-  "source_name": "The Hacker News",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "security"
-  ],
-  "published": "2026-12-25T06:09:38Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "bdad80afecd08c9a259ce71310d3b956617a077f",
-  "url": "https://www.infoq.com/news/2026/12/java-parquet-writer",
-  "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-  "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
-  "source_id": "infoq",
-  "source_name": "InfoQ",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud"
-  ],
-  "published": "2026-12-25T06:06:00Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "5f471b9af4a5206791643eebd16aefddf0a3435e",
-  "url": "https://www.gsmarena.com/merry_christmas-news-76056.php",
-  "title": "Merry Christmas!",
-  "summary": "Christmas is here, and it's time to put the spec sheets aside. Let's take a break from the endless stream of product launches and tech news and enjoy a little holiday downtime. Whether you're spending the holidays with family and friends, counting down the moments until you unwrap that present under the tree, or simply enjoying some well-deserved rest, we hope your Christmas is filled with joy, laughter and good company. And, of course, a big thank you to all of you for being part of the GSMArena community. Your continued support means the world to us and inspires us to keep doing...",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-25T06:01:02Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "f3f703be8340c859369ad1cb624af2ade07416d5",
-  "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-  "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-  "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable.",
-  "source_id": "guardian",
-  "source_name": "The Guardian",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T06:00:45Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "56c2b23d54f7fd959e0e5ef4559d20926b691638",
-  "url": "https://www.techradar.com/entertainment/how-to-watch/missed-black-friday-get-up-to-30-days-apple-tv-for-free-this-christmas-and-new-year",
-  "title": "Missed Black Friday? Get up to 30 days Apple TV for free this Christmas and New Year",
-  "summary": "Get Apple TV for up to 30 days free, just in time for Hugh Laurie's new crime thriller and some major 2027 TV releases...",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T06:00:00Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "ed64ef5091a010d59ede4af51572604118b14f65",
-  "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-  "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-  "source_id": "thehackernews",
-  "source_name": "The Hacker News",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "security"
-  ],
-  "published": "2026-12-25T05:46:28Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "d991b0997a344cf28fe307fc8a7412fe11e17ee0",
-  "url": "https://www.digitaltrends.com/home-theater/spotify-is-building-a-cleanup-tool-for-forgotten-duplicate-and-empty-playlists",
-  "title": "Spotify is building a cleanup tool for forgotten, duplicate, and empty playlists",
-  "summary": "Spotify is building a tool that finds the playlists you abandoned years ago and lets you clear them out in one go.",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T05:40:27Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "cefdb0baf4f8edd3dc3acc18fa67fd99a7a02c64",
-  "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-  "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-  "summary": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 and other legislation, according to a hearing listing published by Singapore’s court system...",
-  "source_id": "scmp",
-  "source_name": "South China Morning Post",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T05:30:06Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "ecdd60f1d56f4651bdd989b11e0299f1f06b94ba",
-  "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
-  "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-  "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region",
-  "source_id": "nasa",
-  "source_name": "NASA",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "space",
-   "science"
-  ],
-  "published": "2026-12-25T05:05:00Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "0581f5f534d5e19b2f67f0b6c8bf7792066a6e23",
-  "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-  "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-  "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”.",
-  "source_id": "guardian",
-  "source_name": "The Guardian",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T05:00:45Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "3a3726aa0aaef0d8da78cc39bd4a059f57a9ae18",
-  "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-  "title": "Experience: I turned myself into a human chatbot",
-  "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my…",
-  "source_id": "guardian",
-  "source_name": "The Guardian",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T05:00:44Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "43dcf7c434f7809355697e268107c92d5198e71a",
-  "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
-  "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
-  "summary": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
-  "source_id": "ft",
-  "source_name": "Financial Times",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T05:00:18Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "c37323c11888558874d43d687db99947c0c86942",
-  "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
-  "title": "Small businesses fuel rise in AI slop on the high street",
-  "summary": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
-  "source_id": "ft",
-  "source_name": "Financial Times",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T05:00:18Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "0995d19493c47c89a03a91a5e536132ecea0d10b",
-  "url": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a",
-  "title": "Can the Bible teach AI right from wrong?",
-  "summary": "Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions",
-  "source_id": "ft",
-  "source_name": "Financial Times",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T05:00:18Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "7172435f566e029b33421ba4af11d32b95040911",
-  "url": "https://www.phoronix.com/news/Happy-Holidays-2026",
-  "title": "Happy Holidays 2026",
-  "summary": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
-  "source_id": "phoronix",
-  "source_name": "Phoronix",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "open-source",
-   "chips"
-  ],
-  "published": "2026-12-25T05:00:01Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "b29f424f7a3668fb4646a16b973d0cd707c602d2",
-  "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
-  "title": "Distrobox 2.0 Released Following Rewrite In Go",
-  "summary": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...",
-  "source_id": "phoronix",
-  "source_name": "Phoronix",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "open-source",
-   "chips"
-  ],
-  "published": "2026-12-25T05:00:00Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "ebe7b7824b5c9815e2945826119a418c73c1e444",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSENicFVuT0hHcTk4YkpyaW9Zb28xc1NGd3RhMnU4U3hMSUNPbVNkSHBaTEo4Z0dzZmFXMXdtX0YwNkxFcm9tRTQ3X19PazBCWG9XNG50YVVxQmZpTTlPYW5FWkJNVFNIYnBZRVNyMnczY3hsV3BrSElrcEtYTXlBS3BGMVMxWGlaYXRYQnU5ZUNVUHh4WnpwOFhjMGxCc2dkblNYMHV6eG0zdkpmVnc",
-  "title": "I quit my AI Ph.D. after recovering from cancer, and moved to Taiwan to learn Mandarin",
-  "summary": "",
-  "source_id": "businessinsider",
-  "source_name": "Business Insider",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T05:00:00Z",
-  "fetched": "2026-12-25T17:39:46.900212Z"
- },
- {
-  "id": "2f3eb8005ef3d14998ea7dc18c138fe24e7cf115",
-  "url": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles",
-  "title": "Got more to say than a post allows? X now lets anyone publish articles",
-  "summary": "X just opened long-form Articles to everyone, and I'm already worried about what that does to a feed built on short posts.",
-  "source_id": "digitaltrends",
-  "source_name": "Digital Trends",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T04:59:11Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "b539695672d8fd11894e7d1be94d2f00eddaa225",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT",
-  "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-  "summary": "",
-  "source_id": "wsj",
-  "source_name": "The Wall Street Journal",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T04:18:37Z",
-  "fetched": "2026-12-26T02:55:30.495685Z"
- },
- {
-  "id": "0aff5c617d57a0cffd8012d289f0f630f712ad29",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
-  "title": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
-  "summary": "The Chinese Communist Party’s flagship newspaper sought to rally public resolve against tougher US semiconductor restrictions, arguing that Washington’s efforts to contain Beijing would backfire by spurring domestic innovation while alienating allies.",
-  "source_id": "bloomberg",
-  "source_name": "Bloomberg",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T03:35:34Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "b5e5c035e91e3ebba7a21006f790f3ca579842aa",
-  "url": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
-  "title": "Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks",
-  "summary": "OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and the Realme 17 Ultra will be near-twins. A tipster on X today claims that the two phones differ in only a handful of places: the 16R gets a 9,000 mAh battery, a Plus Key, and a camera module design identical to the Turbo 7 Pro, while the 17 Ultra settles for 8,700 mAh, skips the Plus Key, and tweaks the camera module design slightly. Everything else is reportedly shared. Both phones are said to have a 6.78-inch flat OLED display with \"1.5K\" resolution and a 185Hz refresh...",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-25T03:31:02Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "49f500e04a1860598fcf25f13ffad8875e3c2e36",
-  "url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-  "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-  "summary": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech reckoning from China From EVs to robotics, China’s advancement in cutting-edge tech has seen it shake off the West’s long-standing belief in US exceptionalism. 2. With new GPU, Hygon takes on Nvidia in China’s bid to overcome US curbs Chinese chip designer Hygon...",
-  "source_id": "scmp",
-  "source_name": "South China Morning Post",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T03:20:07Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "3a61693128e1cbdc10499f03c09bd61c70c57a56",
-  "url": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera",
-  "title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
-  "summary": "Who needs a a turntable when AI can just read the grooves?",
-  "source_id": "xda",
-  "source_name": "XDA",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-25T03:13:44Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "bbdb2cefd835fed445fcbd5cc07c5c9d689a7e73",
-  "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox",
-  "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
-  "summary": "",
-  "source_id": "google-cloud",
-  "source_name": "Google Cloud",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "google"
-  ],
-  "published": "2026-12-25T03:00:25.344338Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "8c7e82f6ea129e833399fcc0967c5ad81a4c79a4",
-  "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud",
-  "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-  "summary": "",
-  "source_id": "google-cloud",
-  "source_name": "Google Cloud",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "google"
-  ],
-  "published": "2026-12-25T03:00:25.344338Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "4de107c2267e54937e0e71ccb564a7cd99fe08d3",
-  "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
-  "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
-  "summary": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass lay-offs, a person familiar with the matter told the South China Morning Post on Thursday. The comments come amid rumours on Chinese social media in recent weeks that Tencent recently laid off 40 per cent of its Hunyuan team members. Hunyuan has undergone a round of organisational restructuring, which involved changes to...",
-  "source_id": "scmp",
-  "source_name": "South China Morning Post",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T03:00:13Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "3c30596636884fdff4bfbd36561718a7e57c587d",
-  "url": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons",
-  "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
-  "summary": "An anonymous reader quotes a report from ProPublica: Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration. Trump's financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket. The…",
-  "source_id": "slashdot",
-  "source_name": "Slashdot",
-  "source_weight": 0.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T03:00:00Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "04cdafec32af86745b8d6f0d8a66a4e4704533ce",
-  "url": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
-  "title": "2026 review: How memory crunch is reshaping the phone market",
-  "summary": "Rising memory prices are squeezing smartphone makers and consumers at once. Memory prices in 2026 are five to six times their level at the end of the third quarter of 2025, according to DIGITIMES senior analyst Luke Lin, and global smartphone retail prices have risen about 20% since January. Brands are responding the same way: raising prices, cutting low-margin models and limiting production. Buyers are delaying upgrades, repairing old phones, or turning to used and previous-generation models.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-25T02:55:37Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "8d729722ad5fed2b64e7c43cfce7d8c3792ab056",
-  "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
-  "title": "TSMC widens foundry lead as AI boom lifts rivals",
-  "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending on artificial intelligence (AI) infrastructure surged.",
-  "source_id": "digitimes",
-  "source_name": "DigiTimes",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "published": "2026-12-25T02:55:19Z",
-  "fetched": "2026-12-25T10:17:51.477187Z"
- },
- {
-  "id": "b7bd3680260406c6ef609a2f415635ab12b90f10",
-  "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design",
-  "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-  "summary": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try and enhance their software with AI. The move comes as China seeks ways to accelerate progress in its chipmaking industry amid the threat of stiffer U.S. semiconductor export controls. MiniMax […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-25T02:35:08Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "528862f2a1f1920153f55da3686aef11ac1d8fde",
-  "url": "https://www.neowin.net/news/top-10-free-windows-apps-you-may-have-overlooked-in-2026",
-  "title": "Top 10 free Windows apps you may have overlooked in 2026",
-  "summary": "Every day, you can discover a Windows app that does something you didn't even know was possible. Here are our top 10 picks.",
-  "source_id": "neowin",
-  "source_name": "Neowin",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "microsoft"
-  ],
-  "published": "2026-12-25T02:22:01Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "7298482d51deaa602ce4637623a8882eced595c5",
-  "url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026",
-  "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
-  "summary": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
-  "source_id": "polygon",
-  "source_name": "Polygon",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-25T02:15:17Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "21bb99e036dbade4cd0ee8f39516e36c5cde8193",
-  "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-  "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-  "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
-  "source_id": "theblock",
-  "source_name": "The Block",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "crypto"
-  ],
-  "published": "2026-12-25T02:01:02Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "fa324ab68297008e0ebd0c946ab651cddef2d8e2",
-  "url": "https://www.polygon.com/prison-of-husks-fyi",
-  "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
-  "summary": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
-  "source_id": "polygon",
-  "source_name": "Polygon",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-25T02:00:17Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "ca7d87aafe86317d8edf6678a50ad3680c66af64",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmN2TWl1NU9IVElVS2xKMGJMMFg4R0ZRUnl3SjZBNGpFRFh0MHFsNHg4X1NxM1hsWTFrQjNiR182cmc2TFdQQTBkR0pzdXBMYUs0WDEwdzU0aWxqTVU0NXVsU25jRFBGR1RyMldBcU9lSEVPT0pSZ0tsMlpDUUxEWTVqN0NVNkxmN3UxeVB2c3dPTGw0YkE",
-  "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
-  "summary": "",
-  "source_id": "wsj",
-  "source_name": "The Wall Street Journal",
-  "source_weight": 3.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T02:00:00Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "7a84818ee4640eda3f9390276175b04a8e29f12c",
-  "url": "https://www.neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft",
-  "title": "Trucking firms targeted with Android spyware that can hijack calls to enable cargo theft",
-  "summary": "Threat actors are targeting trucking and logistics firms in Europe with Android spyware that can redirect incoming calls to enable theft. Here's how it works.",
-  "source_id": "neowin",
-  "source_name": "Neowin",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "microsoft"
-  ],
-  "published": "2026-12-25T01:52:01Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "b85c24fd27768b61ce07a60c6a348855c4af7d47",
-  "url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards",
-  "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
-  "summary": "Anthropic PBC has repeatedly cried foul at Chinese artificial intelligence firms for allegedly “distilling” its models to enhance their own, but now it’s getting a taste of its own medicine after being accused of aggressively scraping data from Chinese podcasters. The accusation comes from WavPub, which is one of the largest hosting and discovery platforms […]",
-  "source_id": "siliconangle",
-  "source_name": "SiliconANGLE",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "cloud",
-   "business"
-  ],
-  "published": "2026-12-25T01:47:39Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "6cb9ba53ced8f54a1f2814626f253e69dafc0a7d",
-  "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak",
-  "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-  "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful bass, room-filling sound, and up to 12 hours of battery life. It’s currently over 50% off. Shop now! more…",
-  "source_id": "9to5mac",
-  "source_name": "9to5Mac",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "apple"
-  ],
-  "published": "2026-12-25T01:33:46Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "fc4a0077f4bfb006f1676b9ec8f9d83bce9a4e8e",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE",
-  "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-  "summary": "",
-  "source_id": "ap",
-  "source_name": "Associated Press",
-  "source_weight": 2.5,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T01:30:00Z",
-  "fetched": "2026-12-26T20:48:24.120763Z"
- },
- {
-  "id": "cc5d29ea77b8724c9a45c2be01fc2efd7560477f",
-  "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
-  "title": "Your WhatsApp messages are getting protection against a future threat",
-  "summary": "WhatsApp has protected your messages with end-to-end encryption by default for years, meaning only the people in a conversation can read them. Now it is gradually adding post-quantum protection on Android, iOS, and the web, starting with one-to-one text chats and slowly reaching some group conversations too. Post-quantum encryption uses newer mathematical algorithms designed to withstand attacks from a sufficiently powerful quantum computer, since the classic public-key cryptography behind today's key exchange could eventually be broken by one. WhatsApp is combining both approaches in a...",
-  "source_id": "gsmarena",
-  "source_name": "GSMArena",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-25T01:21:02Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "21352f801a22e2fab64958329065544969ce877c",
-  "url": "https://9to5google.com/2026/12/24/new-google-messages-features",
-  "title": "What new Google Messages features are rolling out [December 2026]",
-  "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
-  "source_id": "9to5google",
-  "source_name": "9to5Google",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "google"
-  ],
-  "published": "2026-12-25T01:15:00Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "0d2ae0c7f63c36377eda0c3d7c296ec306a8be32",
-  "url": "https://www.xda-developers.com/windows-has-had-a-built-in-sandbox-for-risky-apps-for-years-and-most-people-never-turn-it-on",
-  "title": "Windows has had a built-in sandbox for risky apps for years, and most people never turn it on",
-  "summary": "Before you run that sketchy installer, use the Windows Sandbox you already have",
-  "source_id": "xda",
-  "source_name": "XDA",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-25T01:00:20Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "b182a121ebec0cc81233d17fb3748eaeb9891eb4",
-  "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools",
-  "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
-  "summary": "It’s time to leave Hogwarts behind",
-  "source_id": "polygon",
-  "source_name": "Polygon",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "gaming"
-  ],
-  "published": "2026-12-25T01:00:17Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "55d504604f6d103302dcb722615f40a00d0b6572",
-  "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-  "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-  "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-  "source_id": "cnbc",
-  "source_name": "CNBC",
-  "source_weight": 2.0,
-  "kind": "news",
-  "topics": [
-   "business"
-  ],
-  "published": "2026-12-25T01:00:01Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "f5d42eb65b09a95e4ff71f9471172f09e8c02e80",
-  "url": "https://www.xda-developers.com/linux-75-lays-the-groundwork-to-warn-you-when-your-usb-c-port-is-wet",
-  "title": "Linux 7.5 lays the groundwork to warn you when your USB-C port is wet",
-  "summary": "Plus, support for one chip, as a bonus.",
-  "source_id": "xda",
-  "source_name": "XDA",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [
-   "mobile"
-  ],
-  "published": "2026-12-25T00:50:14Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
- },
- {
-  "id": "55effcbff2076347d8a04871251b0efcf259df0e",
-  "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
-  "title": "More AI data center pollution concerns — report warns 130 American gas plants could rival entire 2024 emissions from Canada",
-  "summary": "America's AI expansion could drive 130 proposed gas power projects, potentially producing emissions comparable to Canada's annual greenhouse gas output.",
-  "source_id": "techradar",
-  "source_name": "TechRadar",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-25T00:40:00Z",
-  "fetched": "2026-12-25T03:00:25.344338Z"
  },
  {
   "id": "78a2b89d63a25ec3a852665a80c862245741c411",
