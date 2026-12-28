@@ -1,5 +1,68 @@
 [
  {
+  "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+  "article_ids": [
+   "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+   "57a8d654508b19682ce0942325f7e06548c88d58",
+   "42d7f3dc9085a49c1d423d46cf52c71a3ad83c7f",
+   "e60a527e5ef942730343f390d1e938be38f13d9b"
+  ],
+  "lead_article_id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+  "url": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+  "headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+  "rewritten": false,
+  "description": "Valve has sold an estimated 270,000 Steam Deck units so far in 2026, down from about 1.13 million in 2025, according to Boiling Steam. The Linux gaming outlet points to supply shortages and May's price increase.",
+  "outlets": [
+   "Notebookcheck",
+   "XDA",
+   "VideoCardz",
+   "Wccftech"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 2.132451,
+  "first_seen": "2026-12-26T12:49:00Z",
+  "last_updated": "2026-12-28T09:43:50Z",
+  "peak_score": 2.132451,
+  "best_rank": 1,
+  "last_seen": "2026-12-28T12:22:54.869908Z"
+ },
+ {
+  "id": "408e071b9c506d886cbfedf1d3b54be287ffc254",
+  "article_ids": [
+   "408e071b9c506d886cbfedf1d3b54be287ffc254",
+   "c380ec9123d864678b89d1dbf7aaaca1a1b7e70b"
+  ],
+  "lead_article_id": "c380ec9123d864678b89d1dbf7aaaca1a1b7e70b",
+  "url": "https://www.androidauthority.com/new-anbernic-mangmi-handhelds-heavy-storage-wear-3750131",
+  "source_name": "Android Authority",
+  "first_reported_by": "Google News (Linux handhelds)",
+  "original_headline": "ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds",
+  "headline": "ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds",
+  "rewritten": false,
+  "description": "This could result in dramatically shorter device lifespans if true.",
+  "outlets": [
+   "Android Authority",
+   "Google News (Linux handhelds)"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "android",
+   "linux"
+  ],
+  "score": 2.011339,
+  "first_seen": "2026-12-28T11:18:00Z",
+  "last_updated": "2026-12-28T11:18:15Z",
+  "peak_score": 2.011339,
+  "best_rank": 2,
+  "last_seen": "2026-12-28T12:22:54.869908Z"
+ },
+ {
   "id": "142b5a652a357f68fc8e34482c7ef220ee2a430d",
   "article_ids": [
    "142b5a652a357f68fc8e34482c7ef220ee2a430d",
@@ -21,35 +84,41 @@
   "topics": [
    "linux"
   ],
-  "score": 1.803838,
+  "score": 0.985948,
   "first_seen": "2026-12-27T18:28:48Z",
   "last_updated": "2026-12-27T18:28:48Z",
   "peak_score": 1.803838,
   "best_rank": 1,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
   "article_ids": [
+   "af2db97ceacbe00818f6ff932c44eaf79ed1c894",
+   "3d7a62934118122dc6c95f526e4775a6bdb688c2",
+   "8e180e8e989f21bd23d797a63cd1024174e7154d",
+   "5e1a06537d998aa47aaf3b190ae3906b68789a44",
+   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
+   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
+   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
    "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
    "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
+   "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
    "dc9a4acd0a9218ac4c0bce8e551f2fc1f69b44ee",
    "a034077a5e0c844fbc242f50f594a09a54fe8f98",
    "138db468da54f200a44779c22107cb4c5ebbf915",
    "253172cc998b55330b23af85460f23dfaf103a87",
    "ae4ec75d1fa785054cb94221d90580f1940071d5",
-   "1df6271112167b990428b25624f7530995a58fa2",
-   "b9a469e950376d00e260ecda9a3ea7fbeefab812",
-   "5ca57eb5f243c0eacef0d34f43fb1e3ff095c51b"
+   "9022a1b386c7f4978b589adc998907f64e78058a"
   ],
-  "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
-  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
+  "lead_article_id": "3d7a62934118122dc6c95f526e4775a6bdb688c2",
+  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor",
   "source_name": "Retro Handhelds",
-  "first_reported_by": "Retro Handhelds",
-  "original_headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
-  "headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
+  "headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
   "rewritten": false,
-  "description": "Retroid delivers a Christmas surprise, confirming that Pocket Flip 3 pre-orders open December 28 with prices ranging from $279 to $359.",
+  "description": "Retroid has revealed three key Pocket Flip 3 specs, giving us a better idea of how its upcoming clamshell stacks up against the competition.",
   "outlets": [
    "Retro Handhelds",
    "Retro Dodo",
@@ -60,43 +129,47 @@
   "topics": [
    "android"
   ],
-  "score": 1.545282,
-  "first_seen": "2026-12-25T20:22:15Z",
-  "last_updated": "2026-12-28T02:53:55Z",
+  "score": 0.319153,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-27T13:00:00Z",
   "peak_score": 1.545282,
   "best_rank": 2,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
-  "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
+  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
   "article_ids": [
-   "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
-   "57a8d654508b19682ce0942325f7e06548c88d58",
-   "42d7f3dc9085a49c1d423d46cf52c71a3ad83c7f"
+   "605ed3940f40db87690ba2e9bd39979b4016b383",
+   "1df6271112167b990428b25624f7530995a58fa2",
+   "b9a469e950376d00e260ecda9a3ea7fbeefab812",
+   "5ca57eb5f243c0eacef0d34f43fb1e3ff095c51b",
+   "426d7b4fdad120bdad650b2fd6f8c76641b3e818",
+   "4c5b0a2ca954b01b6550bae13ec702bb16c8df39",
+   "58d06f1db7a795bdda7d400ac19c0d73a2b7203b"
   ],
-  "lead_article_id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
-  "url": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
-  "headline": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+  "lead_article_id": "4c5b0a2ca954b01b6550bae13ec702bb16c8df39",
+  "url": "https://www.androidauthority.com/retroid-pocket-flip-3-price-specs-availability-3750043",
+  "source_name": "Android Authority",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid Pocket Flip 3 brings Snapdragon 8 Gen 2 power, $289 price tag, and it goes on sale today",
+  "headline": "Retroid Pocket Flip 3 brings Snapdragon 8 Gen 2 power, $289 price tag, and it goes on sale today",
   "rewritten": false,
-  "description": "Valve has sold an estimated 270,000 Steam Deck units so far in 2026, down from about 1.13 million in 2025, according to Boiling Steam. The Linux gaming outlet points to supply shortages and May's price increase.",
+  "description": "Looking for a quality clamshell handheld? Then you can buy the Retroid Pocket Flip 3 today.",
   "outlets": [
-   "Notebookcheck",
-   "VideoCardz",
-   "Wccftech"
+   "Android Authority",
+   "Google News (Android handhelds)"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
-   "steam-deck"
+   "android",
+   "chips"
   ],
-  "score": 1.418657,
-  "first_seen": "2026-12-26T12:49:00Z",
-  "last_updated": "2026-12-27T15:24:07Z",
-  "peak_score": 1.418657,
+  "score": 1.105715,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-28T10:33:52Z",
+  "peak_score": 1.105715,
   "best_rank": 3,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "facd01cf7e21f83fc5057e7ff7bb07c6bbceffc0",
@@ -118,12 +191,12 @@
   "topics": [
    "android"
   ],
-  "score": 1.052032,
+  "score": 0.559227,
   "first_seen": "2026-12-27T17:59:52Z",
   "last_updated": "2026-12-27T17:59:52Z",
   "peak_score": 1.052032,
   "best_rank": 4,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
@@ -145,12 +218,12 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.048004,
+  "score": 0.475817,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-27T15:00:00Z",
   "peak_score": 1.048004,
   "best_rank": 5,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "18c571557a7409a8aa5fcef450507a22b14beee5",
@@ -170,12 +243,39 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.032091,
+  "score": 0.78878,
   "first_seen": "2026-12-28T00:17:00Z",
   "last_updated": "2026-12-28T00:17:00Z",
   "peak_score": 1.032091,
   "best_rank": 6,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
+ },
+ {
+  "id": "52554eb457a7b34cba6c18311d00518dd781a6e8",
+  "article_ids": [
+   "52554eb457a7b34cba6c18311d00518dd781a6e8"
+  ],
+  "lead_article_id": "52554eb457a7b34cba6c18311d00518dd781a6e8",
+  "url": "https://www.notebookcheck.net/Chrono-Trigger-fan-port-brings-the-SNES-classic-to-PCs-Macs-and-phones-without-an-emulator.1489687.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Chrono Trigger fan port brings the SNES classic to PCs, Macs and phones without an emulator",
+  "headline": "Chrono Trigger fan port brings the SNES classic to PCs, Macs and phones without an emulator",
+  "rewritten": false,
+  "description": "The first release runs the 1995 role-playing game natively in widescreen, adds touch controls for phones and can include the movies of the PlayStation version.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.985065,
+  "first_seen": "2026-12-28T07:46:55Z",
+  "last_updated": "2026-12-28T07:46:55Z",
+  "peak_score": 0.985065,
+  "best_rank": 5,
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc",
@@ -195,12 +295,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.979807,
+  "score": 0.674876,
   "first_seen": "2026-12-27T22:29:00Z",
   "last_updated": "2026-12-27T22:29:00Z",
   "peak_score": 0.979807,
   "best_rank": 7,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "9a2fb367c6ed34803b37fee1adb63a2be734b81f",
@@ -222,12 +322,68 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.969912,
+  "score": 0.440362,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-27T14:00:00Z",
   "peak_score": 0.969912,
   "best_rank": 8,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
+ },
+ {
+  "id": "38e4615df145f7c206620f5787a94c73fbb80448",
+  "article_ids": [
+   "38e4615df145f7c206620f5787a94c73fbb80448"
+  ],
+  "lead_article_id": "38e4615df145f7c206620f5787a94c73fbb80448",
+  "url": "https://droix.net/blogs/epomaker-galaxy75-review",
+  "source_name": "DROIX",
+  "first_reported_by": "DROIX",
+  "original_headline": "EPOMAKER Galaxy75 Review – aluminium gasket-mount 75% with a creamy thock, tri-mode wireless and an 8,000mAh battery",
+  "headline": "EPOMAKER Galaxy75 Review – aluminium gasket-mount 75% with a creamy thock, tri-mode wireless and an 8,000mAh battery",
+  "rewritten": false,
+  "description": "The EPOMAKER Galaxy75 is a heavy aluminium 75% keyboard with a gasket mount, five-layer dampening, Creamy Jade linear switches and an 8,000mAh tri-mode battery.",
+  "outlets": [
+   "DROIX"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "chips",
+   "reviews"
+  ],
+  "score": 0.93354,
+  "first_seen": "2026-12-28T10:00:00Z",
+  "last_updated": "2026-12-28T10:00:00Z",
+  "peak_score": 0.93354,
+  "best_rank": 6,
+  "last_seen": "2026-12-28T12:22:54.869908Z"
+ },
+ {
+  "id": "4d6ceec98e67f443b2f0847021d1f265544eac2a",
+  "article_ids": [
+   "4d6ceec98e67f443b2f0847021d1f265544eac2a"
+  ],
+  "lead_article_id": "4d6ceec98e67f443b2f0847021d1f265544eac2a",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWpDLXFOenpTbmJTX19RdkpsNmlkaFNaMGEybmxVempTbmFqUktUTk5xaHdqNlBsa3B4ZmlYQzloYWl0LS1aUjl3bF9raVFaX2swQjhqanFReEdpeTgxWXFjb1RyVXF6dGh5TUJ2OHNPN1Q2SF9hdTFEUWhuMGZMUTVwV253NTBwNjVMSXdhTmNSOWhqaHdzQmhWQ0JlTV9SN21pTlFPODZBRHphck5ySVpfNWptUlRPQlYtaHFsZnZkNDNuNFVlWTZlaHdqYTjSAdQBQVVfeXFMTTZ4MGk5bUctcEU1bFM4ZHVvZWdYT0dSNGJ4cDdSbkNyNnZLeTBMTnU3VEFHaWhyVE04bU5zOHgzTGNoRFVka2Y0UFpVc3NXLVM1emxvd3dVeGVhZU0yakJTQ3MyVlMwMUtRX1F5ZnhEOUstU3puX3RWSzFCdGRUN1N4UWNTNUoxcXU4VWtOTEFzanNGVnVJQ2o0SFQzQUViM3E4bmNOVXhhbHlWaUVxbWhfTmJMVjkyWG5qNzNSbUxfS0VWR1hNNDJSRDZXYVcxRXllSUo",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Ayaneo Pocket PLAY gaming smartphone gets a new chip and an estimated pre-order launch date",
+  "headline": "Ayaneo Pocket PLAY gaming smartphone gets a new chip and an estimated pre-order launch date",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android",
+   "pc-handhelds"
+  ],
+  "score": 0.861616,
+  "first_seen": "2026-12-28T09:00:00Z",
+  "last_updated": "2026-12-28T09:00:00Z",
+  "peak_score": 0.861616,
+  "best_rank": 7,
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "df693e95da5682ba9ba7ac5556205ad021aa323b",
@@ -249,12 +405,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.812495,
+  "score": 0.384826,
   "first_seen": "2026-12-27T16:00:00Z",
   "last_updated": "2026-12-27T16:00:00Z",
   "peak_score": 0.812495,
   "best_rank": 9,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "ff8c51356d1aef225561550c671a5be29335c6eb",
@@ -276,12 +432,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.754193,
+  "score": 0.389543,
   "first_seen": "2026-12-27T17:30:00Z",
   "last_updated": "2026-12-27T17:30:00Z",
   "peak_score": 0.754193,
   "best_rank": 10,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "67e6a64d964656e6ec2343dae4fdf81577c3a339",
@@ -303,12 +459,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.738796,
+  "score": 0.33543,
   "first_seen": "2026-12-27T14:24:52Z",
   "last_updated": "2026-12-27T14:24:52Z",
   "peak_score": 0.738796,
   "best_rank": 11,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "ee06538e14b79a466446511dd3136eb92be5c52d",
@@ -330,12 +486,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.70094,
+  "score": 0.346499,
   "first_seen": "2026-12-27T16:44:26Z",
   "last_updated": "2026-12-27T16:44:26Z",
   "peak_score": 0.70094,
   "best_rank": 12,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "e80916df5068e229f4699ba14083649c5845f916",
@@ -357,12 +513,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.469056,
+  "score": 0.212962,
   "first_seen": "2026-12-27T09:10:16Z",
   "last_updated": "2026-12-27T09:10:16Z",
   "peak_score": 0.469056,
   "best_rank": 13,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
@@ -394,12 +550,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.46517,
+  "score": 0.262007,
   "first_seen": "2026-12-25T09:46:00Z",
   "last_updated": "2026-12-27T19:00:00Z",
   "peak_score": 0.46517,
   "best_rank": 14,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "e4b96783ac1a25b3b0f2c931b32ecfc46510837b",
@@ -422,12 +578,12 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 0.40737,
+  "score": 0.184955,
   "first_seen": "2026-12-27T10:07:09Z",
   "last_updated": "2026-12-27T10:07:09Z",
   "peak_score": 0.40737,
   "best_rank": 15,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "346d58cb6445184541e7a8ce2744b6264e323199",
@@ -449,12 +605,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.349018,
+  "score": 0.158462,
   "first_seen": "2026-12-27T07:42:39Z",
   "last_updated": "2026-12-27T07:42:39Z",
   "peak_score": 0.349018,
   "best_rank": 16,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "42691741c6a94ccb7e64948029cd51b0312001fa",
@@ -474,12 +630,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.31784,
+  "score": 0.144307,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
   "peak_score": 0.31784,
   "best_rank": 17,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
@@ -499,12 +655,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.209858,
+  "score": 0.09528,
   "first_seen": "2026-12-26T23:53:18Z",
   "last_updated": "2026-12-26T23:53:18Z",
   "peak_score": 0.209858,
   "best_rank": 18,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
@@ -526,12 +682,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.209353,
+  "score": 0.095051,
   "first_seen": "2026-12-26T23:51:38Z",
   "last_updated": "2026-12-26T23:51:38Z",
   "peak_score": 0.209353,
   "best_rank": 19,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "be7ed2e6863d833df262f6c1a79c5abc1250a856",
@@ -551,12 +707,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.102701,
+  "score": 0.046628,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "peak_score": 0.102701,
   "best_rank": 20,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
@@ -576,12 +732,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.089481,
+  "score": 0.040626,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "peak_score": 0.089481,
   "best_rank": 21,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "19c0e08b9a1e4a48e1623de8997058e37936506d",
@@ -603,12 +759,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.089468,
+  "score": 0.040621,
   "first_seen": "2026-12-26T16:00:00Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "peak_score": 0.089468,
   "best_rank": 22,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "3d3a2ba125d82880d13fec6f15e3c2ca338d2322",
@@ -634,12 +790,12 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.085372,
+  "score": 0.038761,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "peak_score": 0.085372,
   "best_rank": 23,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "94edbc2b6024b82869ccbf5147b1062bae993c9e",
@@ -659,12 +815,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.068716,
+  "score": 0.031199,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "peak_score": 0.068716,
   "best_rank": 24,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "1090c9780b0e7e2b0dbfb9dac3f24d33281925f7",
@@ -687,12 +843,12 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.060589,
+  "score": 0.027509,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "peak_score": 0.060589,
   "best_rank": 25,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
+  "last_seen": "2026-12-28T12:22:54.869908Z"
  },
  {
   "id": "415dc6b27cebc21ccfa2aada51106e934cbe9256",
@@ -780,44 +936,6 @@
   "last_updated": "2026-12-26T23:58:17Z",
   "peak_score": 0.040093,
   "best_rank": 28,
-  "last_seen": "2026-12-28T03:16:06.640266Z"
- },
- {
-  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
-  "article_ids": [
-   "af2db97ceacbe00818f6ff932c44eaf79ed1c894",
-   "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
-   "3d7a62934118122dc6c95f526e4775a6bdb688c2",
-   "8e180e8e989f21bd23d797a63cd1024174e7154d",
-   "5e1a06537d998aa47aaf3b190ae3906b68789a44",
-   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
-   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
-   "605ed3940f40db87690ba2e9bd39979b4016b383",
-   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
-   "fa32ca3db6fd1a122489cb65b1475d6fecb19866"
-  ],
-  "lead_article_id": "3d7a62934118122dc6c95f526e4775a6bdb688c2",
-  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
-  "headline": "Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor",
-  "rewritten": false,
-  "description": "Retroid has revealed three key Pocket Flip 3 specs, giving us a better idea of how its upcoming clamshell stacks up against the competition.",
-  "outlets": [
-   "Retro Handhelds",
-   "Notebookcheck",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "android"
-  ],
-  "score": 0.037207,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-26T00:22:25Z",
-  "peak_score": 0.037207,
-  "best_rank": 29,
   "last_seen": "2026-12-28T03:16:06.640266Z"
  },
  {
