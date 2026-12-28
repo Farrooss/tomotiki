@@ -1,47 +1,5 @@
 [
  {
-  "id": "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
-  "article_ids": [
-   "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
-   "20641d89fd4cbaa5cc368fa7fd1468f0aab522e6",
-   "b5d8479e70c963201fcf0d0566cbc4b66d7ea764",
-   "b31aec859919e3fe0777aeea750479d85f20a2b7",
-   "10510f02a6187d9916de9eec6e7d2c76ee752f8d",
-   "cfd7ae8a0e75a10087834c482faae724e499fc67",
-   "7ed397adcc389f747757664d9917847b177b2a33",
-   "f97290763ef550c5d03eb7accddbaf2063c9927b"
-  ],
-  "lead_article_id": "7ed397adcc389f747757664d9917847b177b2a33",
-  "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d",
-  "source_name": "Financial Times",
-  "first_reported_by": "Associated Press",
-  "original_headline": "Trump says China export controls bill will become law without his signature",
-  "headline": "Trump says China export controls bill will become law without his signature",
-  "rewritten": false,
-  "description": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-  "outlets": [
-   "Financial Times",
-   "Associated Press",
-   "Axios",
-   "CNBC",
-   "Politico",
-   "The Information",
-   "DigiTimes",
-   "SiliconANGLE"
-  ],
-  "outlet_count": 8,
-  "topics": [
-   "policy",
-   "chips"
-  ],
-  "score": 5.749578,
-  "first_seen": "2026-12-27T16:29:10Z",
-  "last_updated": "2026-12-28T00:56:41Z",
-  "peak_score": 5.749578,
-  "best_rank": 1,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
- },
- {
   "id": "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
   "article_ids": [
    "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
@@ -49,7 +7,13 @@
    "01a804c278f9d42442c5431a1ff32dfb1444e009",
    "ae49cd768d6ab1d535c742fd448e51cbb2d7e4f2",
    "254497205c6f1627241153f1debe0675330f2837",
-   "c1a0b9e4bf4ebff4eaa3398e3ba8106d20d512b8"
+   "120c6c593cb493a03d5e78a700ba02282249a784",
+   "c1a0b9e4bf4ebff4eaa3398e3ba8106d20d512b8",
+   "4ff6336711aab76002b70b89d26ce36f2a0aad6d",
+   "76e8e55d2e5de7b13d0a2fb8ea74915c89376d41",
+   "014e712bbd3e737138a061c0de6dd9a10941109c",
+   "3844db188f1acb3758c5862a8d14b8b5b34a9d19",
+   "6888ba84126b37b2075da084486153835c63a4fb"
   ],
   "lead_article_id": "c3bf17ea5ad81c47ef6c89ba35bfd9df09b4cf8b",
   "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
@@ -62,21 +26,159 @@
   "outlets": [
    "Bloomberg",
    "Financial Times",
+   "Associated Press",
    "BBC News",
+   "The Guardian",
    "CNBC",
-   "DigiTimes"
+   "Politico",
+   "The Information",
+   "Tom's Hardware",
+   "DigiTimes",
+   "Neowin"
   ],
-  "outlet_count": 5,
+  "outlet_count": 11,
   "topics": [
    "chips",
-   "business"
+   "ai"
   ],
-  "score": 4.640425,
+  "score": 7.561317,
   "first_seen": "2026-12-27T03:12:39Z",
-  "last_updated": "2026-12-28T05:54:20Z",
-  "peak_score": 4.640425,
-  "best_rank": 2,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
+  "last_updated": "2026-12-28T14:35:19Z",
+  "peak_score": 7.561317,
+  "best_rank": 1,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
+  "article_ids": [
+   "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
+   "20641d89fd4cbaa5cc368fa7fd1468f0aab522e6",
+   "b5d8479e70c963201fcf0d0566cbc4b66d7ea764",
+   "b31aec859919e3fe0777aeea750479d85f20a2b7",
+   "10510f02a6187d9916de9eec6e7d2c76ee752f8d",
+   "cfd7ae8a0e75a10087834c482faae724e499fc67",
+   "7ed397adcc389f747757664d9917847b177b2a33",
+   "be0c899e3043db53e1029f9d93e4fd6daa315384",
+   "f97290763ef550c5d03eb7accddbaf2063c9927b",
+   "b92fbc74e1dcf7f958c174f5e77d659a0d2cc1f1",
+   "15b7a4e9afcab762f290d1a57dcb7122a87e0dc6",
+   "fa632684ecea352890ac975e638eed5f713076da"
+  ],
+  "lead_article_id": "7ed397adcc389f747757664d9917847b177b2a33",
+  "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d",
+  "source_name": "Financial Times",
+  "first_reported_by": "Associated Press",
+  "original_headline": "Trump says China export controls bill will become law without his signature",
+  "headline": "Trump says China export controls bill will become law without his signature",
+  "rewritten": false,
+  "description": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+  "outlets": [
+   "Financial Times",
+   "Associated Press",
+   "The Guardian",
+   "Axios",
+   "CNBC",
+   "Politico",
+   "South China Morning Post",
+   "The Information",
+   "The Verge",
+   "DigiTimes",
+   "SiliconANGLE",
+   "Slashdot"
+  ],
+  "outlet_count": 12,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 6.691722,
+  "first_seen": "2026-12-27T16:29:10Z",
+  "last_updated": "2026-12-28T16:00:00Z",
+  "peak_score": 6.691722,
+  "best_rank": 1,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
+  "article_ids": [
+   "4a40cc0c2d20aaa34fe72736068a67a6a2cf1a55",
+   "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
+   "d8e8d9067c217c4cab39cd6807353d208349c8ab",
+   "e768ed6234f76352112f18e8ad417ff6e8fc995f",
+   "5bfd879883ba3fb11016bd00c7412b2e338b32a1",
+   "c68335318b15c61d001b13fc150e04b4ff414b89",
+   "b1ee354cd8011046007408cacc36d594e0ba0371",
+   "530c7ce10dd143b0957d42a3ef0d3e97f3d922f3",
+   "bb5cb4135ceda612286f1ffd6f2872b3b5b49d1e",
+   "f31143209d52a22055bf14f07c359a3012c391d6"
+  ],
+  "lead_article_id": "4a40cc0c2d20aaa34fe72736068a67a6a2cf1a55",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0REX1AyNWNPUDlCUzJYNU5TTm1wZ1VWWTIxaWpNeVB6R1NTWUF3WUNaTExXek9TeTVvZDBySVpMejBscXZPQTEwa1dNb3ZhYXBoT1QtVTJXendvRTZrY0o4aTc1NnY5d04tWXZQNXpaLTR1V1lJN0tHeEFKdUdQNA",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+  "headline": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "Associated Press",
+   "Axios",
+   "South China Morning Post",
+   "TechCrunch",
+   "Tom's Hardware",
+   "DigiTimes",
+   "TechSpot",
+   "The Decoder"
+  ],
+  "outlet_count": 9,
+  "topics": [
+   "chips",
+   "policy"
+  ],
+  "score": 5.084637,
+  "first_seen": "2026-12-27T08:33:10Z",
+  "last_updated": "2026-12-28T13:30:06Z",
+  "peak_score": 5.084637,
+  "best_rank": 3,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "a56367e2f6a48a6c622c0a14f35ead96bbdc76f4",
+  "article_ids": [
+   "a56367e2f6a48a6c622c0a14f35ead96bbdc76f4",
+   "b5370b29243f86e2b548f22f3cc37fd0bafe2b80",
+   "90997f1fb3eff2e711aab399070c0d930e9097e6",
+   "cbbeb6328f47b6551e17166fe964814f873097f4",
+   "910e7be0eff1a88feeed32772abb70f4d77d432a",
+   "4c2bf6d81e16ba607b809427dddefd14d039f58a"
+  ],
+  "lead_article_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
+  "headline": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
+  "rewritten": false,
+  "description": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a…",
+  "outlets": [
+   "BleepingComputer",
+   "Tom's Hardware",
+   "Digital Trends",
+   "Neowin",
+   "The Decoder",
+   "The Next Web"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai"
+  ],
+  "score": 4.826749,
+  "first_seen": "2026-12-28T07:12:23Z",
+  "last_updated": "2026-12-28T15:38:17Z",
+  "peak_score": 4.826749,
+  "best_rank": 4,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
@@ -88,7 +190,8 @@
    "ee7dbe58634772cf6e0ee03156928675e77843f2",
    "0617c5690818c9c6e9937ae1b552b1d2d8bd79b1",
    "bcd9e1504a3aa99c93b14f20d105d52a34d195d9",
-   "2445c98dcf7a61a2fdb57f0c83e59a8f2cd07c4e"
+   "2445c98dcf7a61a2fdb57f0c83e59a8f2cd07c4e",
+   "a68f7e196b0dcdd408e6a795704b10d783ad043b"
   ],
   "lead_article_id": "ee7dbe58634772cf6e0ee03156928675e77843f2",
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
@@ -102,58 +205,336 @@
    "TechCrunch",
    "The Information",
    "9to5Google",
+   "DigiTimes",
    "Google DeepMind",
    "Neowin",
    "SiliconANGLE",
    "The Decoder",
    "Slashdot"
   ],
-  "outlet_count": 8,
+  "outlet_count": 9,
   "topics": [
    "ai",
    "google",
    "security"
   ],
-  "score": 4.554858,
+  "score": 2.32829,
   "first_seen": "2026-12-27T14:50:31Z",
-  "last_updated": "2026-12-28T00:57:00Z",
+  "last_updated": "2026-12-28T07:53:56Z",
   "peak_score": 4.554858,
   "best_rank": 3,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
-  "id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
+  "id": "c9b5a82341860dc86773e74edf3a54be71df8387",
   "article_ids": [
-   "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
-   "d8e8d9067c217c4cab39cd6807353d208349c8ab",
-   "e768ed6234f76352112f18e8ad417ff6e8fc995f",
-   "5bfd879883ba3fb11016bd00c7412b2e338b32a1"
+   "c9b5a82341860dc86773e74edf3a54be71df8387",
+   "ca90ed9f97982d0c846ef7f2e7c52399daffeeb5",
+   "d4bbcffee3e1dd7e5e8fa3163d4e25c5f44d99c5",
+   "219b09c6a635d5e6d410b3291a8cb04238df9714",
+   "9371e666d2400e102bab7e5379bf5784f4e2e9ff"
   ],
-  "lead_article_id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw",
-  "source_name": "Axios",
-  "first_reported_by": "Axios",
-  "original_headline": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
-  "headline": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+  "lead_article_id": "c9b5a82341860dc86773e74edf3a54be71df8387",
+  "url": "https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+  "source_name": "GSMArena",
+  "first_reported_by": "GSMArena",
+  "original_headline": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
+  "headline": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
   "rewritten": false,
-  "description": "",
+  "description": "As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup. The phone features a minimalist design language without the usual translucent elements that we’re used to seeing on…",
   "outlets": [
-   "Axios",
+   "9to5Google",
+   "Android Authority",
+   "Android Police",
+   "Digital Trends",
+   "GSMArena"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "mobile"
+  ],
+  "score": 3.766326,
+  "first_seen": "2026-12-28T07:41:02Z",
+  "last_updated": "2026-12-28T15:47:19Z",
+  "peak_score": 3.766326,
+  "best_rank": 5,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "16d8b830148a388d947adbf443936ebb75805240",
+  "article_ids": [
+   "16d8b830148a388d947adbf443936ebb75805240",
+   "b8ecf05da1d9f2e94f24afc57f8129bcd8a9b297",
+   "62d4b6553a2d11d21a17e55ec51ccd05bcc5937a",
+   "56bbb72aef6711925bc05b7d69bd9133b43fba75",
+   "dfdb5b05eb393e4d963ef6121b0c733e3a6c67c1"
+  ],
+  "lead_article_id": "16d8b830148a388d947adbf443936ebb75805240",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+  "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+  "rewritten": false,
+  "description": "Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.",
+  "outlets": [
+   "Bloomberg",
+   "BleepingComputer",
+   "SecurityWeek",
+   "TechRadar",
+   "The Hacker News"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 3.709096,
+  "first_seen": "2026-12-27T19:46:03Z",
+  "last_updated": "2026-12-28T16:15:46Z",
+  "peak_score": 3.709096,
+  "best_rank": 6,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+  "article_ids": [
+   "eef8fcc4be880d4c169e1d53287467fc7d8bc261",
+   "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+   "fd570beb6c838ea239653577fbe618f0ac1d6a14",
+   "c7d010023c68fe4825eb4a968dcca80dad2bd960",
+   "37e240a9562e0f489461d2881fa3c6950a492de0",
+   "fcca4afdf1c3d849e9f1ee5fd7d1aa8c8da81307",
+   "34bd33f243c9b1253e861e1f4f61f2eacfcc41f0",
+   "c112095b172cee2b18041766ae2759467b929fe7"
+  ],
+  "lead_article_id": "eef8fcc4be880d4c169e1d53287467fc7d8bc261",
+  "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+  "headline": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+  "rewritten": false,
+  "description": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with…",
+  "outlets": [
+   "The Guardian",
    "TechCrunch",
-   "Tom's Hardware",
-   "DigiTimes"
+   "BleepingComputer",
+   "Digital Trends",
+   "Neowin",
+   "SecurityWeek",
+   "TechRadar",
+   "The Next Web"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "security"
+  ],
+  "score": 3.153045,
+  "first_seen": "2026-12-27T15:18:24Z",
+  "last_updated": "2026-12-28T09:57:23Z",
+  "peak_score": 3.153045,
+  "best_rank": 7,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "70c82b26d1d00d5bbe7b879dd776b4ca3217ef65",
+  "article_ids": [
+   "70c82b26d1d00d5bbe7b879dd776b4ca3217ef65",
+   "a3c99c54e5d5d0909f632478a682262086e85f99",
+   "64c11c067fd039bc16bbe0d0ba29de471f38e1f3"
+  ],
+  "lead_article_id": "a3c99c54e5d5d0909f632478a682262086e85f99",
+  "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+  "source_name": "Ars Technica",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Big scientific publisher down for five days due to cybersecurity incident",
+  "headline": "Big scientific publisher down for five days due to cybersecurity incident",
+  "rewritten": false,
+  "description": "So far, no details on what's gone wrong, or schedule for restoring access.",
+  "outlets": [
+   "Ars Technica",
+   "The Verge",
+   "BleepingComputer"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "science"
+  ],
+  "score": 3.031582,
+  "first_seen": "2026-12-28T12:23:41Z",
+  "last_updated": "2026-12-28T15:46:39Z",
+  "peak_score": 3.031582,
+  "best_rank": 8,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
+  "article_ids": [
+   "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
+   "8bbb95d03803b03ed22be39bb1213db1fbbf82bf",
+   "24aa254149a06849e19f666296e8271ed253fb63",
+   "d9c3a520d4bc68f1b74c671d6366b77ff4425984"
+  ],
+  "lead_article_id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "rewritten": false,
+  "description": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by…",
+  "outlets": [
+   "The Guardian",
+   "Business Insider",
+   "The Verge",
+   "TechRadar"
   ],
   "outlet_count": 4,
   "topics": [
-   "chips",
-   "policy"
+   "ai"
   ],
-  "score": 2.937467,
-  "first_seen": "2026-12-27T18:31:59Z",
-  "last_updated": "2026-12-28T04:03:01Z",
-  "peak_score": 2.937467,
-  "best_rank": 4,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
+  "score": 2.842602,
+  "first_seen": "2026-12-27T14:00:53Z",
+  "last_updated": "2026-12-28T14:00:00Z",
+  "peak_score": 2.842602,
+  "best_rank": 9,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
+  "article_ids": [
+   "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
+   "2f56b5c52d2e0b0e71478426af3137b29e4bedd2",
+   "d5884cfe96b3bb56006d5bf9643956a4899b9ea2",
+   "7d22b5df50b4ca7820077bf5289590b0213cafab",
+   "402b0c6376ef2550ced7774607cd3fc2e5032ba2",
+   "568fcbbe674fbdad57a3ec014382f73b0b54fe92",
+   "30d476b672fa288b3ae05bc84990b13897c66a07"
+  ],
+  "lead_article_id": "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+  "headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+  "rewritten": false,
+  "description": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co.",
+  "outlets": [
+   "Bloomberg",
+   "Tom's Hardware",
+   "DigiTimes",
+   "SiliconANGLE",
+   "TechSpot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips",
+   "ai"
+  ],
+  "score": 2.644639,
+  "first_seen": "2026-12-27T02:16:55Z",
+  "last_updated": "2026-12-28T13:10:00Z",
+  "peak_score": 2.644639,
+  "best_rank": 9,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "0f488856a46008860faf98da81b22301c3fc7b6b",
+  "article_ids": [
+   "dcf2a0496d6011c526f83925493cb20588483ac9",
+   "0f488856a46008860faf98da81b22301c3fc7b6b",
+   "c3125595097424cb3a5c1e6060a34057059c33dc",
+   "54f88b20b5950ffb75cfc6317f1695386d423a0a"
+  ],
+  "lead_article_id": "c3125595097424cb3a5c1e6060a34057059c33dc",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+  "source_name": "Ars Technica",
+  "first_reported_by": "New Scientist",
+  "original_headline": "2026 was the year that AI changed security forever",
+  "headline": "2026 was the year that AI changed security forever",
+  "rewritten": false,
+  "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
+  "outlets": [
+   "Ars Technica",
+   "Digital Trends",
+   "New Scientist",
+   "PCWorld"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 2.288958,
+  "first_seen": "2026-12-27T06:00:00Z",
+  "last_updated": "2026-12-28T13:00:41Z",
+  "peak_score": 2.288958,
+  "best_rank": 12,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "5992b5dbd5a253774b8426d7f131d2357c99d337",
+  "article_ids": [
+   "5992b5dbd5a253774b8426d7f131d2357c99d337",
+   "b15c94dd064e70ecac623b58a4f2dcaa9cb6de92"
+  ],
+  "lead_article_id": "b15c94dd064e70ecac623b58a4f2dcaa9cb6de92",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2",
+  "source_name": "Reuters",
+  "first_reported_by": "The Next Web",
+  "original_headline": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+  "headline": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "policy",
+   "business"
+  ],
+  "score": 2.242187,
+  "first_seen": "2026-12-28T15:55:13Z",
+  "last_updated": "2026-12-28T16:02:18Z",
+  "peak_score": 2.242187,
+  "best_rank": 13,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "c7808bc8ff9a229e8a4580995334f3de4dc33732",
+  "article_ids": [
+   "c7808bc8ff9a229e8a4580995334f3de4dc33732",
+   "456b82f82bbfc18b0c884fe3cf539f3c65cc2e6f",
+   "075e15595f35d7d47c60d51b4d84c81aecb81f6b"
+  ],
+  "lead_article_id": "075e15595f35d7d47c60d51b4d84c81aecb81f6b",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+  "source_name": "Bloomberg",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+  "headline": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+  "rewritten": false,
+  "description": "Jessica Noviskis, OCIO portfolio strategist at Marquette Associates, says markets underestimate AI financing risks, warning that higher borrowing costs and weaker capital spending could hurt economic growth and…",
+  "outlets": [
+   "Bloomberg",
+   "Fortune",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.21872,
+  "first_seen": "2026-12-26T13:00:00Z",
+  "last_updated": "2026-12-28T15:14:10Z",
+  "peak_score": 2.21872,
+  "best_rank": 14,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
   "id": "21751fcae7072ee370f769769932645568e660bc",
@@ -194,6 +575,199 @@
   "last_seen": "2026-12-28T06:05:40.228234Z"
  },
  {
+  "id": "7e899a745df087677685fc84adfd9a1bf1c5b6ac",
+  "article_ids": [
+   "7e899a745df087677685fc84adfd9a1bf1c5b6ac",
+   "151aa34b8b8759f7783115b0c4881389159ff038"
+  ],
+  "lead_article_id": "7e899a745df087677685fc84adfd9a1bf1c5b6ac",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+  "headline": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+  "rewritten": false,
+  "description": "Michael Saylor’s Strategy Inc. paused its Bitcoin buying after eight consecutive weeks of purchases and bought back $243 million more of its preferred shares as unrealized losses at the largest corporate holder of the…",
+  "outlets": [
+   "Bloomberg",
+   "The Block"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "crypto"
+  ],
+  "score": 2.184796,
+  "first_seen": "2026-12-28T15:11:42Z",
+  "last_updated": "2026-12-28T15:58:28Z",
+  "peak_score": 2.184796,
+  "best_rank": 15,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "466602fc284197e15ce1d77a4d43bc34dae2021d",
+  "article_ids": [
+   "466602fc284197e15ce1d77a4d43bc34dae2021d",
+   "9a0d3a2d8060ce18630f005260546b2beac2abff",
+   "e850f2c230237abcbe801698bbd48be265d9f540",
+   "acc0bb92e00ef627394fb69edb0c0259576c713a",
+   "388fd33d94db47eae1ca74815cc69554e26e5104"
+  ],
+  "lead_article_id": "388fd33d94db47eae1ca74815cc69554e26e5104",
+  "url": "https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027 — new lineup also includes 5K and ultrawide displays",
+  "headline": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027 — new lineup also includes 5K and ultrawide displays",
+  "rewritten": false,
+  "description": "The upcoming QD-OLED panel supports both 600Hz and 1,100Hz modes, while Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors.",
+  "outlets": [
+   "Tom's Hardware",
+   "DigiTimes",
+   "Digital Trends",
+   "Neowin",
+   "TechRadar"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips"
+  ],
+  "score": 2.178758,
+  "first_seen": "2026-12-27T03:13:26Z",
+  "last_updated": "2026-12-28T12:50:00Z",
+  "peak_score": 2.178758,
+  "best_rank": 16,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "1b21ee5551e182387c365836bd81ae1ed61fc223",
+  "article_ids": [
+   "1b21ee5551e182387c365836bd81ae1ed61fc223",
+   "6419bb8bc1bceb4d1026c8b4327c70151b584c7a",
+   "d85f8325dbf0732c4daa6be280c3fe54ab799283",
+   "81ea2a9b1b80249692caf6c9ccd076aff5ae3baa"
+  ],
+  "lead_article_id": "6419bb8bc1bceb4d1026c8b4327c70151b584c7a",
+  "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027",
+  "source_name": "Engadget",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Every new iPhone expected in 2027",
+  "headline": "Every new iPhone expected in 2027",
+  "rewritten": false,
+  "description": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+  "outlets": [
+   "Engadget",
+   "AppleInsider",
+   "Digital Trends",
+   "Neowin"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 2.089188,
+  "first_seen": "2026-12-27T11:52:56Z",
+  "last_updated": "2026-12-28T15:37:50Z",
+  "peak_score": 2.089188,
+  "best_rank": 17,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "a5ea8559a33ab5f93032416afc79a32747eb28ec",
+  "article_ids": [
+   "a5ea8559a33ab5f93032416afc79a32747eb28ec",
+   "1f414ce96535537d3777870d27df31f78381e7ae"
+  ],
+  "lead_article_id": "a5ea8559a33ab5f93032416afc79a32747eb28ec",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Electrolux Cyberattack May Have Exposed Australian Customer Data",
+  "headline": "Electrolux Cyberattack May Have Exposed Australian Customer Data",
+  "rewritten": false,
+  "description": "Swedish appliance maker Electrolux AB said hackers may have collected customers’ credit card details for nearly four months in a cyberattack targeting its Australian online stores.",
+  "outlets": [
+   "Bloomberg",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 2.065303,
+  "first_seen": "2026-12-28T14:13:25Z",
+  "last_updated": "2026-12-28T14:59:52Z",
+  "peak_score": 2.065303,
+  "best_rank": 18,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "724a014792d860e37788f5a29ab0d8fed3e8622b",
+  "article_ids": [
+   "724a014792d860e37788f5a29ab0d8fed3e8622b",
+   "5f9f2f4856b022af00867e157353a5193004d4c6",
+   "99f910d34445e8072f0320b0c74cd301fcb6acf0",
+   "a0a453f0302559e1727de8461a9852d3472ec4c2"
+  ],
+  "lead_article_id": "724a014792d860e37788f5a29ab0d8fed3e8622b",
+  "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+  "headline": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+  "rewritten": false,
+  "description": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \" Fixed Focus Digital .\" The leaker provided the…",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile",
+   "ev"
+  ],
+  "score": 2.065203,
+  "first_seen": "2026-12-27T21:24:10Z",
+  "last_updated": "2026-12-28T13:58:41Z",
+  "peak_score": 2.065203,
+  "best_rank": 19,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "26fe6e9f362f95ae02274cf2c29ffe850cc2661f",
+  "article_ids": [
+   "26fe6e9f362f95ae02274cf2c29ffe850cc2661f",
+   "e2f8541ca3a0f76f648fb9f56cb7f4430b0a6c14"
+  ],
+  "lead_article_id": "26fe6e9f362f95ae02274cf2c29ffe850cc2661f",
+  "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
+  "headline": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
+  "rewritten": false,
+  "description": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "gaming",
+   "open-source"
+  ],
+  "score": 2.015705,
+  "first_seen": "2026-12-28T15:35:12Z",
+  "last_updated": "2026-12-28T16:17:00Z",
+  "peak_score": 2.015705,
+  "best_rank": 20,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
   "id": "cbf7c0925168820c60d6fa897e17d5cb4f44e69b",
   "article_ids": [
    "cbf7c0925168820c60d6fa897e17d5cb4f44e69b",
@@ -227,37 +801,64 @@
   "last_seen": "2026-12-28T06:05:40.228234Z"
  },
  {
-  "id": "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
+  "id": "8eb5b669056ec3b0b359949d649ccb4472c6effa",
   "article_ids": [
-   "16a70c9f32a9a416c64ee9d3ce8903a5fff65d53",
-   "fd570beb6c838ea239653577fbe618f0ac1d6a14",
-   "c7d010023c68fe4825eb4a968dcca80dad2bd960",
-   "37e240a9562e0f489461d2881fa3c6950a492de0"
+   "8eb5b669056ec3b0b359949d649ccb4472c6effa",
+   "39fc7c69048ffdbee636edb31569adb68ee22f0f"
   ],
-  "lead_article_id": "fd570beb6c838ea239653577fbe618f0ac1d6a14",
-  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-  "source_name": "TechCrunch",
-  "first_reported_by": "BleepingComputer",
-  "original_headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
-  "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "lead_article_id": "39fc7c69048ffdbee636edb31569adb68ee22f0f",
+  "url": "https://lwn.net/Articles/1116736",
+  "source_name": "LWN.net",
+  "first_reported_by": "Phoronix",
+  "original_headline": "OpenSSH 10.7 released",
+  "headline": "OpenSSH 10.7 released",
   "rewritten": false,
-  "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "description": "OpenSSH 10.7 has been released with \" an unprecedented number of bug fixes \". This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially…",
   "outlets": [
-   "TechCrunch",
-   "BleepingComputer",
-   "Digital Trends",
-   "The Next Web"
+   "LWN.net",
+   "Phoronix"
   ],
-  "outlet_count": 4,
+  "outlet_count": 2,
   "topics": [
-   "security"
+   "ai",
+   "security",
+   "open-source"
   ],
-  "score": 1.86828,
-  "first_seen": "2026-12-27T16:40:59Z",
-  "last_updated": "2026-12-27T22:28:20Z",
-  "peak_score": 1.86828,
-  "best_rank": 7,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
+  "score": 1.87238,
+  "first_seen": "2026-12-28T14:01:48Z",
+  "last_updated": "2026-12-28T15:12:20Z",
+  "peak_score": 1.87238,
+  "best_rank": 21,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "a9f4f2ea8fc1d4e818e83f2199e9dcde443c5f68",
+  "article_ids": [
+   "a9f4f2ea8fc1d4e818e83f2199e9dcde443c5f68",
+   "3338c286a2d58ceab5b10ef0ff1dfe84459e5522"
+  ],
+  "lead_article_id": "a9f4f2ea8fc1d4e818e83f2199e9dcde443c5f68",
+  "url": "https://mashable.com/tech/dec-28-apple-watch-series-12-deal",
+  "source_name": "Mashable",
+  "first_reported_by": "Mashable",
+  "original_headline": "Looking for an Apple Watch upgrade? The 46mm Series 12 is $100 off right now.",
+  "headline": "Looking for an Apple Watch upgrade? The 46mm Series 12 is $100 off right now.",
+  "rewritten": false,
+  "description": "As of Dec. 28, grab the 46mm Apple Watch Series 12 (GPS + Cellular, Black Aluminum) for $449 at Amazon — 18% off its $549 list price.",
+  "outlets": [
+   "AppleInsider",
+   "Mashable"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple"
+  ],
+  "score": 1.868995,
+  "first_seen": "2026-12-28T15:11:20Z",
+  "last_updated": "2026-12-28T15:19:15Z",
+  "peak_score": 1.868995,
+  "best_rank": 22,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
   "id": "62186e649009e25d80c5badfb3da301650acc089",
@@ -294,38 +895,124 @@
   "last_seen": "2026-12-28T06:05:40.228234Z"
  },
  {
-  "id": "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
+  "id": "f6f8573ea8fbf67b5f6caa5966201eb3a0223f5b",
   "article_ids": [
-   "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
-   "2f56b5c52d2e0b0e71478426af3137b29e4bedd2",
-   "d5884cfe96b3bb56006d5bf9643956a4899b9ea2",
-   "7d22b5df50b4ca7820077bf5289590b0213cafab",
-   "402b0c6376ef2550ced7774607cd3fc2e5032ba2"
+   "f6f8573ea8fbf67b5f6caa5966201eb3a0223f5b",
+   "ceb80ababb200ff365d8b89f37191b33fecd251d"
   ],
-  "lead_article_id": "e6fb0e8e79ac3c31e8f846aaee36fb1e25d6c820",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
-  "headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+  "lead_article_id": "f6f8573ea8fbf67b5f6caa5966201eb3a0223f5b",
+  "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "A.I. Images Have Destroyed the Social Institution of Photography",
+  "headline": "A.I. Images Have Destroyed the Social Institution of Photography",
   "rewritten": false,
-  "description": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co.",
+  "description": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.",
   "outlets": [
-   "Bloomberg",
-   "DigiTimes",
-   "SiliconANGLE"
+   "The New York Times",
+   "The Verge"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.815544,
+  "first_seen": "2026-12-28T10:02:31Z",
+  "last_updated": "2026-12-28T12:30:00Z",
+  "peak_score": 1.815544,
+  "best_rank": 23,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
+  "article_ids": [
+   "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
+   "23c59c8373704bc709b4e18521cc11c9ad6a5943"
+  ],
+  "lead_article_id": "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
+  "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+  "source_name": "Eurogamer",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+  "headline": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+  "rewritten": false,
+  "description": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window.",
+  "outlets": [
+   "Eurogamer",
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.765567,
+  "first_seen": "2026-12-28T12:20:10Z",
+  "last_updated": "2026-12-28T16:00:30Z",
+  "peak_score": 1.765567,
+  "best_rank": 24,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+  "article_ids": [
+   "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+   "5546dbb6ef163355cb4bd22b4e2d6ca1e0522934"
+  ],
+  "lead_article_id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+  "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+  "headline": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+  "rewritten": false,
+  "description": "Samsung could launch these audio products alongside the Galaxy S27 series in early 2027.",
+  "outlets": [
+   "Android Authority",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.748556,
+  "first_seen": "2026-12-28T12:56:01Z",
+  "last_updated": "2026-12-28T15:11:46Z",
+  "peak_score": 1.748556,
+  "best_rank": 25,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "712089f993e1d466c695c9adffc0ea5fef46ba45",
+  "article_ids": [
+   "712089f993e1d466c695c9adffc0ea5fef46ba45",
+   "634498acdb0ac593b1642f81d3bd684fa1f76f2a",
+   "d4d9c8ad92f615aa1588c10dda3e3010231a369b"
+  ],
+  "lead_article_id": "712089f993e1d466c695c9adffc0ea5fef46ba45",
+  "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Gmail to Lose Two Features in January",
+  "headline": "Gmail to Lose Two Features in January",
+  "rewritten": false,
+  "description": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers.",
+  "outlets": [
+   "9to5Google",
+   "Android Authority",
+   "MacRumors"
   ],
   "outlet_count": 3,
   "topics": [
-   "chips",
-   "ai"
+   "google",
+   "apple",
+   "mobile"
   ],
-  "score": 1.7486,
-  "first_seen": "2026-12-27T02:16:55Z",
-  "last_updated": "2026-12-28T02:50:00Z",
-  "peak_score": 1.7486,
-  "best_rank": 9,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
+  "score": 1.742791,
+  "first_seen": "2026-12-27T22:00:12Z",
+  "last_updated": "2026-12-28T14:55:00Z",
+  "peak_score": 1.742791,
+  "best_rank": 15,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
   "id": "61fc4135520eeb8d6d27b7aba9dabab79475ca5e",
@@ -355,6 +1042,98 @@
   "peak_score": 1.740187,
   "best_rank": 10,
   "last_seen": "2026-12-28T06:05:40.228234Z"
+ },
+ {
+  "id": "bfb1fd164fc52e47b3f56b3e9cbf7da11b457370",
+  "article_ids": [
+   "bfb1fd164fc52e47b3f56b3e9cbf7da11b457370",
+   "a996544897333d40b11f68c474871a06c958dc05"
+  ],
+  "lead_article_id": "a996544897333d40b11f68c474871a06c958dc05",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "source_name": "The Verge",
+  "first_reported_by": "Fast Company",
+  "original_headline": "I’m ready to hand my inbox over to AI",
+  "headline": "I’m ready to hand my inbox over to AI",
+  "rewritten": false,
+  "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up.",
+  "outlets": [
+   "The Verge",
+   "Fast Company"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "score": 1.729108,
+  "first_seen": "2026-12-28T11:00:00Z",
+  "last_updated": "2026-12-28T13:00:00Z",
+  "peak_score": 1.729108,
+  "best_rank": 27,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "62af6bf365241fdd1f844b1fbda3238dfeeb7605",
+  "article_ids": [
+   "62af6bf365241fdd1f844b1fbda3238dfeeb7605",
+   "71f0b0f1949761aabbc26862bc063a1427583866",
+   "8c1f0aab87e61c3000d926d7dad1e70a3042fc1f"
+  ],
+  "lead_article_id": "62af6bf365241fdd1f844b1fbda3238dfeeb7605",
+  "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
+  "source_name": "DigiTimes",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
+  "headline": "PQC becomes standard for Western chipmakers as Taiwan races to capture new revenue opportunities",
+  "rewritten": false,
+  "description": "The adoption of post-quantum cryptography (PQC) is accelerating, particularly in the European and US markets.",
+  "outlets": [
+   "Decrypt",
+   "DigiTimes",
+   "The Block"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "crypto",
+   "chips",
+   "business"
+  ],
+  "score": 1.722243,
+  "first_seen": "2026-12-27T03:11:00Z",
+  "last_updated": "2026-12-28T15:01:03Z",
+  "peak_score": 1.722243,
+  "best_rank": 28,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
+ },
+ {
+  "id": "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
+  "article_ids": [
+   "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
+   "eb093cdcb77492069b0d156a57459f236a5b6617"
+  ],
+  "lead_article_id": "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
+  "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
+  "headline": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
+  "rewritten": false,
+  "description": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.",
+  "outlets": [
+   "Tom's Hardware",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.688802,
+  "first_seen": "2026-12-28T11:30:00Z",
+  "last_updated": "2026-12-28T14:13:00Z",
+  "peak_score": 1.688802,
+  "best_rank": 29,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
   "id": "ef0038b11e36b91ad764d42ba1868ecc3d2c6532",
@@ -389,34 +1168,34 @@
   "last_seen": "2026-12-28T06:05:40.228234Z"
  },
  {
-  "id": "16d8b830148a388d947adbf443936ebb75805240",
+  "id": "28d4c962f930d665f9eb6ca9cb0f411558a6b622",
   "article_ids": [
-   "16d8b830148a388d947adbf443936ebb75805240",
-   "b8ecf05da1d9f2e94f24afc57f8129bcd8a9b297"
+   "28d4c962f930d665f9eb6ca9cb0f411558a6b622",
+   "e7e9f555831ec7ece91799e783d7ddbf8b618693"
   ],
-  "lead_article_id": "16d8b830148a388d947adbf443936ebb75805240",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-  "headline": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+  "lead_article_id": "28d4c962f930d665f9eb6ca9cb0f411558a6b622",
+  "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
+  "headline": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
   "rewritten": false,
-  "description": "Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.",
+  "description": "The best of a bad year.",
   "outlets": [
-   "Bloomberg",
-   "The Hacker News"
+   "PC Gamer",
+   "PCWorld"
   ],
   "outlet_count": 2,
   "topics": [
-   "ai",
-   "security"
+   "chips",
+   "gaming"
   ],
-  "score": 1.632485,
-  "first_seen": "2026-12-27T19:46:03Z",
-  "last_updated": "2026-12-28T04:34:56Z",
-  "peak_score": 1.632485,
-  "best_rank": 12,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
+  "score": 1.643479,
+  "first_seen": "2026-12-28T12:00:00Z",
+  "last_updated": "2026-12-28T14:00:00Z",
+  "peak_score": 1.643479,
+  "best_rank": 30,
+  "last_seen": "2026-12-28T16:25:54.960646Z"
  },
  {
   "id": "73dd9a161f7875fe64452ebc3866235d2dc87bdc",
@@ -475,37 +1254,6 @@
   "last_updated": "2026-12-28T05:08:50Z",
   "peak_score": 1.550128,
   "best_rank": 14,
-  "last_seen": "2026-12-28T06:05:40.228234Z"
- },
- {
-  "id": "712089f993e1d466c695c9adffc0ea5fef46ba45",
-  "article_ids": [
-   "712089f993e1d466c695c9adffc0ea5fef46ba45",
-   "634498acdb0ac593b1642f81d3bd684fa1f76f2a"
-  ],
-  "lead_article_id": "712089f993e1d466c695c9adffc0ea5fef46ba45",
-  "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "Gmail to Lose Two Features in January",
-  "headline": "Gmail to Lose Two Features in January",
-  "rewritten": false,
-  "description": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers.",
-  "outlets": [
-   "Android Authority",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple",
-   "mobile",
-   "google"
-  ],
-  "score": 1.501231,
-  "first_seen": "2026-12-27T22:00:12Z",
-  "last_updated": "2026-12-28T03:46:16Z",
-  "peak_score": 1.501231,
-  "best_rank": 15,
   "last_seen": "2026-12-28T06:05:40.228234Z"
  },
  {
