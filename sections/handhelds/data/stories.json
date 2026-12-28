@@ -21,7 +21,7 @@
   "topics": [
    "linux"
   ],
-  "score": 2.026631,
+  "score": 1.803838,
   "first_seen": "2026-12-27T18:28:48Z",
   "last_updated": "2026-12-27T18:28:48Z",
   "pulse": [
@@ -40,12 +40,14 @@
   "article_ids": [
    "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
    "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
+   "dc9a4acd0a9218ac4c0bce8e551f2fc1f69b44ee",
    "a034077a5e0c844fbc242f50f594a09a54fe8f98",
    "138db468da54f200a44779c22107cb4c5ebbf915",
    "253172cc998b55330b23af85460f23dfaf103a87",
    "ae4ec75d1fa785054cb94221d90580f1940071d5",
    "1df6271112167b990428b25624f7530995a58fa2",
-   "b9a469e950376d00e260ecda9a3ea7fbeefab812"
+   "b9a469e950376d00e260ecda9a3ea7fbeefab812",
+   "5ca57eb5f243c0eacef0d34f43fb1e3ff095c51b"
   ],
   "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
   "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
@@ -65,9 +67,9 @@
   "topics": [
    "android"
   ],
-  "score": 1.73614,
+  "score": 1.545282,
   "first_seen": "2026-12-25T20:22:15Z",
-  "last_updated": "2026-12-27T19:44:20Z",
+  "last_updated": "2026-12-28T02:53:55Z",
   "pulse": [
    0,
    0,
@@ -75,7 +77,7 @@
    0,
    0,
    0,
-   0,
+   1,
    0
   ]
  },
@@ -103,43 +105,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.593876,
+  "score": 1.418657,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-27T15:24:07Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
-  "article_ids": [
-   "7f8fa107405ce0251638f10db26534739c24ffe9",
-   "7a1dc090d116208dff90a4985a099de2842c0b1b"
-  ],
-  "lead_article_id": "7a1dc090d116208dff90a4985a099de2842c0b1b",
-  "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "VideoCardz",
-  "original_headline": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
-  "headline": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
-  "rewritten": false,
-  "description": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
-  "outlets": [
-   "Tom's Hardware",
-   "VideoCardz"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 1.195803,
-  "first_seen": "2026-12-25T17:15:54Z",
-  "last_updated": "2026-12-27T15:00:00Z",
   "pulse": [
    0,
    0,
@@ -171,9 +139,107 @@
   "topics": [
    "android"
   ],
-  "score": 1.181969,
+  "score": 1.052032,
   "first_seen": "2026-12-27T17:59:52Z",
   "last_updated": "2026-12-27T17:59:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
+  "article_ids": [
+   "7f8fa107405ce0251638f10db26534739c24ffe9",
+   "7a1dc090d116208dff90a4985a099de2842c0b1b"
+  ],
+  "lead_article_id": "7a1dc090d116208dff90a4985a099de2842c0b1b",
+  "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "VideoCardz",
+  "original_headline": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+  "headline": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+  "rewritten": false,
+  "description": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+  "outlets": [
+   "Tom's Hardware",
+   "VideoCardz"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.048004,
+  "first_seen": "2026-12-25T17:15:54Z",
+  "last_updated": "2026-12-27T15:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "18c571557a7409a8aa5fcef450507a22b14beee5",
+  "article_ids": [
+   "18c571557a7409a8aa5fcef450507a22b14beee5"
+  ],
+  "lead_article_id": "18c571557a7409a8aa5fcef450507a22b14beee5",
+  "url": "https://www.notebookcheck.net/Nvidia-powered-mini-PC-with-up-to-128-GB-RAM-and-Blackwell-GPU-detailed-ahead-of-launch.1488671.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Nvidia-powered mini PC with up to 128 GB RAM and Blackwell GPU detailed ahead of launch",
+  "headline": "Nvidia-powered mini PC with up to 128 GB RAM and Blackwell GPU detailed ahead of launch",
+  "rewritten": false,
+  "description": "Axiomtek has introduced the AIE901 mini PC, equipped with up to the powerful Nvidia Thor T5000 chip, packing a 14-core CPU, 2,560-core GPU, and 128 GB of RAM.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.032091,
+  "first_seen": "2026-12-28T00:17:00Z",
+  "last_updated": "2026-12-28T00:17:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc",
+  "article_ids": [
+   "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc"
+  ],
+  "lead_article_id": "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc",
+  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-95-worth-of-Steam-Deck-compatible-games-for-10.1488906.0.html",
+  "source_name": "Notebookcheck",
+  "first_reported_by": "Notebookcheck",
+  "original_headline": "Humble Bundle offers $95 worth of Steam Deck-compatible games for $10",
+  "headline": "Humble Bundle offers $95 worth of Steam Deck-compatible games for $10",
+  "rewritten": false,
+  "description": "Deal | Humble Bundle has added a new game bundle, titled Winter Indie Horrors, to its current collection. The new bundle is full of indie horror games and costs $9.99.",
+  "outlets": [
+   "Notebookcheck"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.979807,
+  "first_seen": "2026-12-27T22:29:00Z",
+  "last_updated": "2026-12-27T22:29:00Z",
   "pulse": [
    0,
    0,
@@ -205,7 +271,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.172505,
+  "score": 0.969912,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-27T14:00:00Z",
   "pulse": [
@@ -214,38 +280,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc",
-  "article_ids": [
-   "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc"
-  ],
-  "lead_article_id": "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc",
-  "url": "https://www.notebookcheck.net/Humble-Bundle-offers-95-worth-of-Steam-Deck-compatible-games-for-10.1488906.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Humble Bundle offers $95 worth of Steam Deck-compatible games for $10",
-  "headline": "Humble Bundle offers $95 worth of Steam Deck-compatible games for $10",
-  "rewritten": false,
-  "description": "Deal | Humble Bundle has added a new game bundle, titled Winter Indie Horrors, to its current collection. The new bundle is full of indie horror games and costs $9.99.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.100824,
-  "first_seen": "2026-12-27T22:29:00Z",
-  "last_updated": "2026-12-27T22:29:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -271,43 +305,9 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.912847,
+  "score": 0.812495,
   "first_seen": "2026-12-27T16:00:00Z",
   "last_updated": "2026-12-27T16:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "67e6a64d964656e6ec2343dae4fdf81577c3a339",
-  "article_ids": [
-   "67e6a64d964656e6ec2343dae4fdf81577c3a339"
-  ],
-  "lead_article_id": "67e6a64d964656e6ec2343dae4fdf81577c3a339",
-  "url": "https://steamdeckhq.com/news/tenebris-somnia-steam-deck-startup-video",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "The New Tenebris Somnia Steam Deck Startup Video Is Great",
-  "headline": "The New Tenebris Somnia Steam Deck Startup Video Is Great",
-  "rewritten": false,
-  "description": "The Tenebris Somnia Steam Deck Startup video is a fantastic one that is worth the points to redeem it.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "steam-deck"
-  ],
-  "score": 0.871988,
-  "first_seen": "2026-12-27T14:24:52Z",
-  "last_updated": "2026-12-27T14:24:52Z",
   "pulse": [
    0,
    0,
@@ -339,9 +339,43 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.847344,
+  "score": 0.754193,
   "first_seen": "2026-12-27T17:30:00Z",
   "last_updated": "2026-12-27T17:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "67e6a64d964656e6ec2343dae4fdf81577c3a339",
+  "article_ids": [
+   "67e6a64d964656e6ec2343dae4fdf81577c3a339"
+  ],
+  "lead_article_id": "67e6a64d964656e6ec2343dae4fdf81577c3a339",
+  "url": "https://steamdeckhq.com/news/tenebris-somnia-steam-deck-startup-video",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "The New Tenebris Somnia Steam Deck Startup Video Is Great",
+  "headline": "The New Tenebris Somnia Steam Deck Startup Video Is Great",
+  "rewritten": false,
+  "description": "The Tenebris Somnia Steam Deck Startup video is a fantastic one that is worth the points to redeem it.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 0.738796,
+  "first_seen": "2026-12-27T14:24:52Z",
+  "last_updated": "2026-12-27T14:24:52Z",
   "pulse": [
    0,
    0,
@@ -373,7 +407,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.787513,
+  "score": 0.70094,
   "first_seen": "2026-12-27T16:44:26Z",
   "last_updated": "2026-12-27T16:44:26Z",
   "pulse": [
@@ -407,44 +441,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.665206,
+  "score": 0.469056,
   "first_seen": "2026-12-27T09:10:16Z",
   "last_updated": "2026-12-27T09:10:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e4b96783ac1a25b3b0f2c931b32ecfc46510837b",
-  "article_ids": [
-   "e4b96783ac1a25b3b0f2c931b32ecfc46510837b"
-  ],
-  "lead_article_id": "e4b96783ac1a25b3b0f2c931b32ecfc46510837b",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjVkVWE1cy11UUg0RTNfR0ViUkxYRU5NQm5mNHgtaW9vY2M2aFptV0MwZnBSczhWckN4S2dRN04tUGRmTm8wUjhMMi13d2lYbFhHY014X1BfaE96cV9HbjNGcW9QMExVQUM2VmR2R2pmaUVCMFZvWkNWQ1VmUzJVbndRLVpDRnpqV2NsZE5RRmZZdnJ4UHBhVXlUd2R6VnZCX0dUT21LZEVVNHIzQl80X0xWeVY0ZEV1bmJjWmVySzItX2lWYi0xdUFoRnhUZlNITzNUOEZkQnc",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "GPD Win 5 and OneXFly Apex Tie for Handheld PC Power, but Size and Battery Limits Compromise Portability",
-  "headline": "GPD Win 5 and OneXFly Apex Tie for Handheld PC Power, but Size and Battery Limits Compromise Portability",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds",
-   "chips"
-  ],
-  "score": 0.577724,
-  "first_seen": "2026-12-27T10:07:09Z",
-  "last_updated": "2026-12-27T10:07:09Z",
   "pulse": [
    0,
    0,
@@ -486,9 +485,44 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.522623,
+  "score": 0.46517,
   "first_seen": "2026-12-25T09:46:00Z",
   "last_updated": "2026-12-27T19:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e4b96783ac1a25b3b0f2c931b32ecfc46510837b",
+  "article_ids": [
+   "e4b96783ac1a25b3b0f2c931b32ecfc46510837b"
+  ],
+  "lead_article_id": "e4b96783ac1a25b3b0f2c931b32ecfc46510837b",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjVkVWE1cy11UUg0RTNfR0ViUkxYRU5NQm5mNHgtaW9vY2M2aFptV0MwZnBSczhWckN4S2dRN04tUGRmTm8wUjhMMi13d2lYbFhHY014X1BfaE96cV9HbjNGcW9QMExVQUM2VmR2R2pmaUVCMFZvWkNWQ1VmUzJVbndRLVpDRnpqV2NsZE5RRmZZdnJ4UHBhVXlUd2R6VnZCX0dUT21LZEVVNHIzQl80X0xWeVY0ZEV1bmJjWmVySzItX2lWYi0xdUFoRnhUZlNITzNUOEZkQnc",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "GPD Win 5 and OneXFly Apex Tie for Handheld PC Power, but Size and Battery Limits Compromise Portability",
+  "headline": "GPD Win 5 and OneXFly Apex Tie for Handheld PC Power, but Size and Battery Limits Compromise Portability",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds",
+   "chips"
+  ],
+  "score": 0.40737,
+  "first_seen": "2026-12-27T10:07:09Z",
+  "last_updated": "2026-12-27T10:07:09Z",
   "pulse": [
    0,
    0,
@@ -520,7 +554,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.49497,
+  "score": 0.349018,
   "first_seen": "2026-12-27T07:42:39Z",
   "last_updated": "2026-12-27T07:42:39Z",
   "pulse": [
@@ -552,7 +586,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.450755,
+  "score": 0.31784,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
   "pulse": [
@@ -584,7 +618,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.297616,
+  "score": 0.209858,
   "first_seen": "2026-12-26T23:53:18Z",
   "last_updated": "2026-12-26T23:53:18Z",
   "pulse": [
@@ -618,7 +652,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.296901,
+  "score": 0.209353,
   "first_seen": "2026-12-26T23:51:38Z",
   "last_updated": "2026-12-26T23:51:38Z",
   "pulse": [
@@ -650,7 +684,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.145648,
+  "score": 0.102701,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "pulse": [
@@ -682,7 +716,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.1269,
+  "score": 0.089481,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-26T14:03:01Z",
   "pulse": [
@@ -716,7 +750,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.126882,
+  "score": 0.089468,
   "first_seen": "2026-12-26T16:00:00Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "pulse": [
@@ -754,7 +788,7 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.121072,
+  "score": 0.085372,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "pulse": [
@@ -786,7 +820,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.097452,
+  "score": 0.068716,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "pulse": [
@@ -821,7 +855,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.085926,
+  "score": 0.060589,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "pulse": [
@@ -856,7 +890,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.080058,
+  "score": 0.056451,
   "first_seen": "2026-12-25T15:47:05Z",
   "last_updated": "2026-12-26T17:12:29Z",
   "pulse": [
@@ -894,7 +928,7 @@
    "emulation",
    "android"
   ],
-  "score": 0.078039,
+  "score": 0.055028,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "pulse": [
@@ -930,7 +964,7 @@
    "android",
    "linux"
   ],
-  "score": 0.056859,
+  "score": 0.040093,
   "first_seen": "2026-12-24T20:15:53Z",
   "last_updated": "2026-12-26T23:58:17Z",
   "pulse": [
@@ -947,7 +981,6 @@
  {
   "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
   "article_ids": [
-   "ac6b111f5251e9e6ed297d1e4df68a100e0c6901",
    "af2db97ceacbe00818f6ff932c44eaf79ed1c894",
    "bff60f5b8fb4a1d2fea936f2c45f8b2034ae8d26",
    "3d7a62934118122dc6c95f526e4775a6bdb688c2",
@@ -976,7 +1009,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.051233,
+  "score": 0.037207,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-26T00:22:25Z",
   "pulse": [
@@ -1013,7 +1046,7 @@
    "android",
    "linux"
   ],
-  "score": 0.022638,
+  "score": 0.015963,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
   "pulse": [
@@ -1047,7 +1080,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.018028,
+  "score": 0.012712,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-25T17:28:42Z",
   "pulse": [
@@ -1081,7 +1114,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.017296,
+  "score": 0.012196,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -1113,7 +1146,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017296,
+  "score": 0.012196,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -1145,7 +1178,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017243,
+  "score": 0.012159,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "pulse": [
@@ -1177,7 +1210,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012566,
+  "score": 0.008861,
   "first_seen": "2026-12-25T11:21:41Z",
   "last_updated": "2026-12-25T11:21:41Z",
   "pulse": [
@@ -1211,7 +1244,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.011232,
+  "score": 0.00792,
   "first_seen": "2026-12-25T12:01:04Z",
   "last_updated": "2026-12-25T12:01:04Z",
   "pulse": [
@@ -1246,7 +1279,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.010246,
+  "score": 0.007225,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
   "pulse": [
@@ -1281,7 +1314,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.005669,
+  "score": 0.003997,
   "first_seen": "2026-12-24T19:39:06Z",
   "last_updated": "2026-12-25T09:17:56Z",
   "pulse": [
@@ -1318,7 +1351,7 @@
    "android",
    "linux"
   ],
-  "score": 0.004554,
+  "score": 0.003211,
   "first_seen": "2026-12-24T15:16:02Z",
   "last_updated": "2026-12-24T15:16:02Z",
   "pulse": [
@@ -1353,7 +1386,7 @@
    "steam-deck",
    "reviews"
   ],
-  "score": 0.004174,
+  "score": 0.002943,
   "first_seen": "2026-12-25T00:00:00Z",
   "last_updated": "2026-12-25T00:00:00Z",
   "pulse": [
@@ -1388,7 +1421,7 @@
    "android",
    "linux"
   ],
-  "score": 0.003707,
+  "score": 0.002614,
   "first_seen": "2026-12-24T16:51:07Z",
   "last_updated": "2026-12-24T23:13:24Z",
   "pulse": [
@@ -1422,7 +1455,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.003689,
+  "score": 0.002601,
   "first_seen": "2026-12-24T20:00:00Z",
   "last_updated": "2026-12-24T20:00:00Z",
   "pulse": [
@@ -1460,7 +1493,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.003405,
+  "score": 0.002401,
   "first_seen": "2026-12-24T06:20:44Z",
   "last_updated": "2026-12-24T07:39:00Z",
   "pulse": [
@@ -1494,7 +1527,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003125,
+  "score": 0.002203,
   "first_seen": "2026-12-24T19:18:00Z",
   "last_updated": "2026-12-24T19:18:00Z",
   "pulse": [
@@ -1528,7 +1561,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003065,
+  "score": 0.002161,
   "first_seen": "2026-12-23T09:00:05Z",
   "last_updated": "2026-12-24T21:01:43Z",
   "pulse": [
@@ -1562,7 +1595,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.002453,
+  "score": 0.00173,
   "first_seen": "2026-12-24T16:30:23Z",
   "last_updated": "2026-12-24T16:30:23Z",
   "pulse": [
@@ -1596,7 +1629,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.002286,
+  "score": 0.001612,
   "first_seen": "2026-12-24T15:41:37Z",
   "last_updated": "2026-12-24T15:41:37Z",
   "pulse": [
@@ -1628,7 +1661,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001817,
+  "score": 0.001281,
   "first_seen": "2026-12-24T14:24:09Z",
   "last_updated": "2026-12-24T14:24:09Z",
   "pulse": [
@@ -1660,7 +1693,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001809,
+  "score": 0.001276,
   "first_seen": "2026-12-24T12:59:37Z",
   "last_updated": "2026-12-24T12:59:37Z",
   "pulse": [
@@ -1695,7 +1728,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.001759,
+  "score": 0.00124,
   "first_seen": "2026-12-24T14:01:28Z",
   "last_updated": "2026-12-24T14:01:28Z",
   "pulse": [
@@ -1730,7 +1763,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.001755,
+  "score": 0.001237,
   "first_seen": "2026-12-17T15:53:00Z",
   "last_updated": "2026-12-24T16:51:07Z",
   "pulse": [
@@ -1765,7 +1798,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001573,
+  "score": 0.001109,
   "first_seen": "2026-12-24T08:49:22Z",
   "last_updated": "2026-12-24T15:35:00Z",
   "pulse": [
@@ -1800,7 +1833,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.001476,
+  "score": 0.001041,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-24T13:13:08Z",
   "pulse": [
@@ -1834,7 +1867,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.000822,
+  "score": 0.000579,
   "first_seen": "2026-12-24T05:50:03Z",
   "last_updated": "2026-12-24T05:50:03Z",
   "pulse": [
@@ -1868,7 +1901,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.000782,
+  "score": 0.000552,
   "first_seen": "2026-12-24T05:16:00Z",
   "last_updated": "2026-12-24T05:16:00Z",
   "pulse": [
