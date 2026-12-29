@@ -4,20 +4,24 @@
   "article_ids": [
    "e5538e3c67d648a13ca0de7301464f6f606c04da",
    "ef7a1a5b4d10f7c2ae18ae4e93ef5b1243f29012",
-   "3fdde11b129296af15f1366e45bca196e17edcd9",
    "9ea54c5d5bf3643848add9c176fb892dec1e963f",
    "7d5f5ad8a6ecdaf5201b03f7c8e20c64f6f26a9d",
    "552ae6e7ac23eaeb233feeea87fd914f11ca37cc",
    "0b30fafad2b49dc47da2a77ffb9f2229ecb05577",
    "31c59dfa1513bfc94d655245ea678c9bc09f5686",
    "952ebd2ce491ac545bf001032607fa6eed623a26",
+   "57ce7375f2ce9655b1935f74b745ba2375ebd201",
    "3e19bdb5b06ecbc6bf633b884045ff04dcad0296",
    "e39d2f6c83ca6a6e195027944f742afe01cb63f5",
    "248e80a20b909cee51f67865b6ca0dd95a5fc807",
    "a7a72a43f57240a61edfdff20e172f7b7674e4ef",
    "01b14dcf7370a677dab01990cc505cf3f9f95420",
    "b1bed9cdaeb33b39ac7ec6db9ff7e989d7f933c2",
-   "b9cf9aae0894072b025d6eb9c60ca1b065bd637a"
+   "b9cf9aae0894072b025d6eb9c60ca1b065bd637a",
+   "bba5642fa7a893bca6faaeb3b558eda260dd83cd",
+   "1eb05d11f487b456bd4eb2d6556344c1a9ff4a14",
+   "f2898c1b723e27cfe7b55ae5d0ab180843032f8c",
+   "3e3b3ad098e06243f6b244c98e00e6a47fbb911c"
   ],
   "lead_article_id": "552ae6e7ac23eaeb233feeea87fd914f11ca37cc",
   "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
@@ -30,29 +34,126 @@
   "outlets": [
    "Bloomberg",
    "The Guardian",
+   "Business Insider",
    "CNBC",
    "Engadget",
    "The Information",
    "BleepingComputer",
+   "CyberScoop",
    "The Record",
    "9to5Google",
    "Digital Trends",
-   "Neowin",
-   "The Hacker News",
-   "The Next Web"
+   "Neowin"
   ],
-  "outlet_count": 14,
+  "outlet_count": 18,
   "topics": [
    "ai",
    "google",
    "security"
   ],
-  "score": 12.225614,
+  "score": 11.670311,
   "first_seen": "2026-12-28T06:53:33Z",
-  "last_updated": "2026-12-29T17:00:00Z",
+  "last_updated": "2026-12-29T18:39:35Z",
   "peak_score": 12.225614,
   "best_rank": 1,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "645ce19ca49cbb2f80077ce2c040aa7d88597067",
+  "article_ids": [
+   "645ce19ca49cbb2f80077ce2c040aa7d88597067",
+   "b13dde6e971cba6272136438e3fcb0839509f5e6",
+   "dc7033dcabc9dc5a55f92096ce72251497350bb1",
+   "6f68cda16aa0f41da9d2a3df291fe1f329f0fec8",
+   "5661937e05cad8887e0e8770aa6150d456d0de82",
+   "1bef4118e7c152e651c833e095029138a2878a63",
+   "05e335cdf3a8f1f225a3f564e8e5996ccf30f8e7",
+   "6d82e021b0aa6029e11f4a64202096a47fc07221",
+   "7c3245fcac9520afe3ab0e097b3e5899de4b924d",
+   "dd22683fdf2ac8734bda8f7d766b1e6fa51a1ec7",
+   "25fcee81334e68d8e8c9b5dcc52cffe35de18d16",
+   "b30d94209da1b109dd1877b615ae1ac176a3c10d"
+  ],
+  "lead_article_id": "b13dde6e971cba6272136438e3fcb0839509f5e6",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+  "source_name": "Bloomberg",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+  "headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+  "rewritten": false,
+  "description": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The New York Times",
+   "Associated Press",
+   "The Washington Post",
+   "CNBC",
+   "Engadget",
+   "Politico",
+   "The Information",
+   "Fast Company",
+   "The Next Web",
+   "Slashdot"
+  ],
+  "outlet_count": 12,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 10.429624,
+  "first_seen": "2026-12-29T15:25:59Z",
+  "last_updated": "2026-12-29T22:00:00Z",
+  "peak_score": 10.429624,
+  "best_rank": 2,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "539baa6d6bc479d2ad5658e0cb3571f16b144977",
+  "article_ids": [
+   "539baa6d6bc479d2ad5658e0cb3571f16b144977",
+   "b79f10105b51859b6233c0432e7c161e79dfa35a",
+   "c2b0227fd9ddbefc99efd86c46f77bc900db6a78",
+   "78cbe90d60b6611e1baf8128739557fed0dfe35f",
+   "db199ab633933991af95f8cd3cc3f7af5a3000b5",
+   "d1f2126eb58d22f5a989a9940c254e549862942d",
+   "d51ec906b12f7e08639935a3042254a0ab3e5e44",
+   "76f3864d5b34e8e679e28235c13b7841a3d85a34",
+   "092d4f4201a5359ddf35852edfa154065e9aca7d",
+   "c09b9042b5d3f2ea3c9360fa3362a018f5f3bf20"
+  ],
+  "lead_article_id": "539baa6d6bc479d2ad5658e0cb3571f16b144977",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Google Says Hackers Stole Code From Two Gemini Models",
+  "headline": "Google Says Hackers Stole Code From Two Gemini Models",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Reuters",
+   "The New York Times",
+   "The Wall Street Journal",
+   "South China Morning Post",
+   "CNET",
+   "AppleInsider",
+   "Decrypt",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 10,
+  "topics": [
+   "google",
+   "ai",
+   "security"
+  ],
+  "score": 9.652498,
+  "first_seen": "2026-12-29T18:11:00Z",
+  "last_updated": "2026-12-29T23:24:25Z",
+  "peak_score": 9.652498,
+  "best_rank": 3,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "b5370b29243f86e2b548f22f3cc37fd0bafe2b80",
@@ -66,38 +167,48 @@
    "b699089abf39ca8aa946804460202f079b0f1f0c",
    "40f93eed04982b42788d214541bc88369e5ac3b7",
    "c8ea47fc7227aa20f1951ab0907748503867dd5f",
-   "d4646ed965764a77059666802fb914fa8af0477b"
+   "d4646ed965764a77059666802fb914fa8af0477b",
+   "f3fab40f29e908a5151cc80036071bb687d55574",
+   "9c305eca7fe548e8379a7bc6a3f02d97b3896029",
+   "69324b5dfff54c8d305beb6b7a47713755ccdbec",
+   "d3e552610ca458c669b967b2360c3822df62a811",
+   "c7d26f4f861c5c29af74e0eebca97beafcc8c500",
+   "e3c4929a6bb4e8a33696aa3a1a72e2f7783a23e7",
+   "5a638ddb354753e34ad69537684f07217a41ac90"
   ],
-  "lead_article_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-  "source_name": "The Verge",
+  "lead_article_id": "d3e552610ca458c669b967b2360c3822df62a811",
+  "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+  "source_name": "Financial Times",
   "first_reported_by": "Neowin",
-  "original_headline": "Anthropic removes Claude feature that silently scanned your devices",
-  "headline": "Anthropic removes Claude feature that silently scanned your devices",
+  "original_headline": "Anthropic disables hidden Claude fraud test after spyware accusations",
+  "headline": "Anthropic disables hidden Claude fraud test after spyware accusations",
   "rewritten": false,
-  "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+  "description": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
   "outlets": [
+   "Financial Times",
    "CNBC",
    "Engadget",
    "The Verge",
    "BleepingComputer",
+   "CyberScoop",
    "Tom's Hardware",
+   "Android Authority",
+   "Daring Fireball",
+   "Decrypt",
    "Digital Trends",
-   "Neowin",
-   "The Decoder",
-   "The Hacker News",
-   "Slashdot"
+   "MacRumors"
   ],
-  "outlet_count": 10,
+  "outlet_count": 16,
   "topics": [
-   "ai"
+   "ai",
+   "security"
   ],
-  "score": 7.221368,
+  "score": 9.641487,
   "first_seen": "2026-12-28T07:12:23Z",
-  "last_updated": "2026-12-29T16:40:41Z",
-  "peak_score": 7.92225,
+  "last_updated": "2026-12-29T19:23:53Z",
+  "peak_score": 9.641487,
   "best_rank": 1,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "94b0dd7a8d64aabeaf9ae2a94ca546c18e8c9933",
@@ -136,12 +247,12 @@
    "security",
    "cloud"
   ],
-  "score": 6.985093,
+  "score": 3.900125,
   "first_seen": "2026-12-29T03:48:40Z",
   "last_updated": "2026-12-29T15:34:59Z",
   "peak_score": 6.985093,
   "best_rank": 3,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "5992b5dbd5a253774b8426d7f131d2357c99d337",
@@ -191,40 +302,52 @@
   "last_seen": "2026-12-29T17:09:49.899547Z"
  },
  {
-  "id": "645ce19ca49cbb2f80077ce2c040aa7d88597067",
+  "id": "3f10652c080ae4e3a14537677693f4c6b7f312c9",
   "article_ids": [
-   "645ce19ca49cbb2f80077ce2c040aa7d88597067",
-   "b13dde6e971cba6272136438e3fcb0839509f5e6",
-   "dc7033dcabc9dc5a55f92096ce72251497350bb1",
-   "6f68cda16aa0f41da9d2a3df291fe1f329f0fec8",
-   "5661937e05cad8887e0e8770aa6150d456d0de82"
+   "68513164c67dba2f90675a4680cc3f49255b362b",
+   "35a5397b69ac8c5e347c7036c9df8b3fa5a11b50",
+   "6aed28ef994ad7289cc3c3e3b6d76f1449362532",
+   "0bc0e3577bdb16089012174a97cb2eaf4b8e663c",
+   "7dfe2141482722585aff52cae4b7e84773dadd61",
+   "3f10652c080ae4e3a14537677693f4c6b7f312c9",
+   "91e4d69ff76f253534921c86b12f38e015e3ce1e",
+   "07edb509f053d8b68a36cc1523734a043bc1518d",
+   "a2d87999ecd713ed60038b0ee01e223c758d7363",
+   "748fd4c2486bd8005354d05c7a7b72f848736b5f",
+   "2f70c5be61ab6349ae0f1dd795aa8520dcd10873"
   ],
-  "lead_article_id": "b13dde6e971cba6272136438e3fcb0839509f5e6",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-  "source_name": "Bloomberg",
-  "first_reported_by": "The Next Web",
-  "original_headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
-  "headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+  "lead_article_id": "91e4d69ff76f253534921c86b12f38e015e3ce1e",
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source_name": "The Verge",
+  "first_reported_by": "Kotaku",
+  "original_headline": "PlayStation has been training AI on your personal data for months",
+  "headline": "PlayStation has been training AI on your personal data for months",
   "rewritten": false,
-  "description": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb.",
+  "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
   "outlets": [
-   "Bloomberg",
-   "The New York Times",
-   "CNBC",
-   "Politico",
-   "The Next Web"
+   "The Verge",
+   "CNET",
+   "The Record",
+   "Digital Trends",
+   "Kotaku",
+   "Mashable",
+   "Neowin",
+   "PC Gamer",
+   "Polygon",
+   "Thurrott",
+   "Slashdot"
   ],
-  "outlet_count": 5,
+  "outlet_count": 11,
   "topics": [
    "ai",
-   "policy"
+   "gaming"
   ],
-  "score": 5.601384,
-  "first_seen": "2026-12-29T15:25:59Z",
-  "last_updated": "2026-12-29T17:00:11Z",
-  "peak_score": 5.601384,
-  "best_rank": 4,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "score": 5.458448,
+  "first_seen": "2026-12-28T15:00:02Z",
+  "last_updated": "2026-12-29T21:02:38Z",
+  "peak_score": 5.458448,
+  "best_rank": 5,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
@@ -291,7 +414,8 @@
    "64b718591e8f14f65694fc6c6dfa04d347db169a",
    "dac9882bf1bac5080007f341136c7f6bf9d9c85e",
    "f15f785204fa50dcad286dec4beceead4162ef81",
-   "109d3861d913b0dd4e869dd60e1f54eb4820b19f"
+   "109d3861d913b0dd4e869dd60e1f54eb4820b19f",
+   "875c017d19f1e831517f7bcf90d821c926702823"
   ],
   "lead_article_id": "c3125595097424cb3a5c1e6060a34057059c33dc",
   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
@@ -310,20 +434,21 @@
    "MIT Technology Review",
    "Computerworld",
    "Dark Reading",
+   "Nextgov/FCW",
    "PCWorld",
    "Help Net Security"
   ],
-  "outlet_count": 10,
+  "outlet_count": 11,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 5.015426,
+  "score": 4.385821,
   "first_seen": "2026-12-28T13:00:38Z",
-  "last_updated": "2026-12-29T17:01:26Z",
+  "last_updated": "2026-12-29T21:42:00Z",
   "peak_score": 5.015426,
   "best_rank": 5,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "a106781025142e30b25d11d40266fd93572d8fa6",
@@ -420,7 +545,8 @@
    "8fe767219c3efefeb2dd0a2ecb6607d387ec1d70",
    "4fcbd899a20954e29b28fde85c81e5694bbe2b08",
    "12f101c804d0799ad9a774d2b89f3ca2af6d4245",
-   "e5a5504fdb4552f43c81784eb8d267f66e0e1a25"
+   "e5a5504fdb4552f43c81784eb8d267f66e0e1a25",
+   "88ec38f2cd0a8170fedb800491a3f2c55efd2d76"
   ],
   "lead_article_id": "8fe767219c3efefeb2dd0a2ecb6607d387ec1d70",
   "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
@@ -434,20 +560,57 @@
    "Bloomberg",
    "South China Morning Post",
    "The Information",
-   "DigiTimes"
+   "DigiTimes",
+   "SiliconANGLE"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
-   "business",
-   "chips",
-   "ai"
+   "business"
   ],
-  "score": 3.597519,
+  "score": 2.132843,
   "first_seen": "2026-12-29T02:00:00Z",
-  "last_updated": "2026-12-29T06:55:00Z",
+  "last_updated": "2026-12-29T17:15:06Z",
   "peak_score": 3.597519,
   "best_rank": 5,
-  "last_seen": "2026-12-29T08:12:29.684989Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "75913abca2e7f20fe6620653e4720539b20acdd8",
+  "article_ids": [
+   "75913abca2e7f20fe6620653e4720539b20acdd8",
+   "11f669596f193d35b7dae52a62e9cbc747c5f81b",
+   "bf116c32b29cbc2f8e222e1f7885927812e78095",
+   "f6a23a338b2dcad8e0af0e220674b9225819a9c1",
+   "0b78ee7d658d357b12b160d441a712b9905004a3",
+   "e0a2641891855768e88a656e4dd6a136f6bf8aa8"
+  ],
+  "lead_article_id": "75913abca2e7f20fe6620653e4720539b20acdd8",
+  "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+  "headline": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+  "rewritten": false,
+  "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+  "outlets": [
+   "9to5Mac",
+   "Android Authority",
+   "AppleInsider",
+   "MacRumors",
+   "Neowin",
+   "TechRadar"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 3.57432,
+  "first_seen": "2026-12-28T21:43:44Z",
+  "last_updated": "2026-12-29T23:11:35Z",
+  "peak_score": 3.57432,
+  "best_rank": 8,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "5c5ccc6e3c7d89046a03f8dcd9abcc637b36bcf3",
@@ -580,6 +743,71 @@
   "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
+  "id": "6d00cbea785eae7d28c8596322267ed73848da8f",
+  "article_ids": [
+   "6d00cbea785eae7d28c8596322267ed73848da8f",
+   "1eeb265a0027d38a2d8e48fc844d11d052fc303a",
+   "9b25f563224cf72b47e40dbd08c40eeab9f6c735",
+   "911733594a5082b6603531876701fd44c7973561"
+  ],
+  "lead_article_id": "6d00cbea785eae7d28c8596322267ed73848da8f",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+  "headline": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+  "rewritten": false,
+  "description": "SpaceX is requesting permission from the US government to launch a new satellite network around the moon to provide communication services for operations happening on and near the lunar surface.",
+  "outlets": [
+   "Bloomberg",
+   "The Wall Street Journal",
+   "NASASpaceflight",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "space"
+  ],
+  "score": 3.492165,
+  "first_seen": "2026-12-29T16:51:30Z",
+  "last_updated": "2026-12-29T22:41:56Z",
+  "peak_score": 3.492165,
+  "best_rank": 9,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
+  "article_ids": [
+   "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
+   "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+   "b517753b6d82847496f5bfc3656f3919644c1fe3"
+  ],
+  "lead_article_id": "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
+  "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+  "headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+  "rewritten": false,
+  "description": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+  "outlets": [
+   "The New York Times",
+   "Engadget",
+   "The Verge"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "score": 3.433599,
+  "first_seen": "2026-12-29T22:24:29Z",
+  "last_updated": "2026-12-29T22:49:58Z",
+  "peak_score": 3.433599,
+  "best_rank": 10,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
   "article_ids": [
    "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
@@ -627,6 +855,85 @@
   "peak_score": 3.425263,
   "best_rank": 7,
   "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "01a8050207a680b3ff3a997099ee731d3e29baba",
+  "article_ids": [
+   "01a8050207a680b3ff3a997099ee731d3e29baba",
+   "0f46816ae20663012a7356c707e4dd698eb14845",
+   "fec10841ea03404f7a70f8043a72b542c69c0da3",
+   "dffe011087cf3bdd7a61ae0a16aae466d87cba24",
+   "cf5b53a01a77ef679b96f4c216ef175e422163b3"
+  ],
+  "lead_article_id": "fec10841ea03404f7a70f8043a72b542c69c0da3",
+  "url": "https://www.engadget.com/2358915/lg-just-unveiled-several",
+  "source_name": "Engadget",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+  "headline": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+  "rewritten": false,
+  "description": "Babe wake up!",
+  "outlets": [
+   "Engadget",
+   "Tom's Hardware",
+   "Digital Trends",
+   "Neowin",
+   "TechSpot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "chips"
+  ],
+  "score": 3.392261,
+  "first_seen": "2026-12-29T07:06:52Z",
+  "last_updated": "2026-12-29T20:09:00Z",
+  "peak_score": 3.392261,
+  "best_rank": 11,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+  "article_ids": [
+   "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+   "5546dbb6ef163355cb4bd22b4e2d6ca1e0522934",
+   "28027b44400e87b63af9032575d3383f45acf128",
+   "20c50e81baa096569c1c7b90d0d94e3980bc003c",
+   "31fa17d299e968cf44ccea27b7cadf460756db1c",
+   "ab23cc712ee104dd028ee4102b81f3cc7e880488",
+   "383219aaa6fe5196bc800488d032a9d84dc12521",
+   "19fcb59859158e4fb117d267daf33c9677705e01",
+   "ad5adb69a25096394691f2c939c766e1687ef9fe",
+   "b4a553e2d52106d742f8163a5e5b52b03f4918d3",
+   "902cdbb8d0856347019f4d1c717becf7d4e04748"
+  ],
+  "lead_article_id": "b4a553e2d52106d742f8163a5e5b52b03f4918d3",
+  "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us",
+  "source_name": "Engadget",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+  "headline": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+  "rewritten": false,
+  "description": "The company announced FDA approval for the software earlier this year.",
+  "outlets": [
+   "Engadget",
+   "9to5Google",
+   "Android Authority",
+   "Android Central",
+   "Android Police",
+   "Digital Trends",
+   "GSMArena",
+   "TechRadar"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "mobile"
+  ],
+  "score": 3.322389,
+  "first_seen": "2026-12-28T12:56:01Z",
+  "last_updated": "2026-12-29T19:49:09Z",
+  "peak_score": 3.322389,
+  "best_rank": 9,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "0c85f5150b4fce0ad977a842d74947ee23bb690b",
@@ -811,39 +1118,41 @@
   "last_seen": "2026-12-29T01:00:58.070024Z"
  },
  {
-  "id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
+  "id": "8bbb95d03803b03ed22be39bb1213db1fbbf82bf",
   "article_ids": [
-   "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
    "8bbb95d03803b03ed22be39bb1213db1fbbf82bf",
    "24aa254149a06849e19f666296e8271ed253fb63",
+   "d9c3a520d4bc68f1b74c671d6366b77ff4425984",
    "13f2e27d1ad97b4c033892079324f0b5bb77541c",
-   "57f8fd9e92188679c406b8401031d02ddcfbc601"
+   "b00cd429ffa158ef80bee9dd37bf3db5ea2a8efc",
+   "309c69ceb6f53efd847adf776c7f3d7a83f1c6bf"
   ],
-  "lead_article_id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
-  "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-  "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "lead_article_id": "8bbb95d03803b03ed22be39bb1213db1fbbf82bf",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01cGFHQ2N6a1dEeTZmaHJidkxyYl8wc0JET0hpTzNkR3JSMFRGa2c3bHlOMzRmNnpFVUlUYzRnaElWd1p3TDVxSXUxR0g4aGYtWlBjNHR6azF3SEdwaTU4ZFhwRXphUEcwUUNZaDVoeVlsT3BWS3NrOGJR",
+  "source_name": "Business Insider",
+  "first_reported_by": "Business Insider",
+  "original_headline": "This year AI coding went mainstream. 2027 will be even more disruptive.",
+  "headline": "This year AI coding went mainstream. 2027 will be even more disruptive.",
   "rewritten": false,
-  "description": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by…",
+  "description": "",
   "outlets": [
-   "The Guardian",
    "Business Insider",
    "The Verge",
+   "Wired",
    "EFF",
-   "TechRadar"
+   "TechRadar",
+   "Slashdot"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "ai"
   ],
-  "score": 1.249053,
+  "score": 1.880025,
   "first_seen": "2026-12-27T14:00:53Z",
-  "last_updated": "2026-12-28T23:00:00Z",
+  "last_updated": "2026-12-29T19:00:00Z",
   "peak_score": 2.740698,
   "best_rank": 14,
-  "last_seen": "2026-12-29T08:12:29.684989Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
@@ -960,74 +1269,68 @@
   "last_seen": "2026-12-29T17:09:49.899547Z"
  },
  {
-  "id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+  "id": "b52ac6c50c0c716919d0cf029197238cb8b81825",
   "article_ids": [
-   "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
-   "5546dbb6ef163355cb4bd22b4e2d6ca1e0522934",
-   "28027b44400e87b63af9032575d3383f45acf128",
-   "20c50e81baa096569c1c7b90d0d94e3980bc003c",
-   "31fa17d299e968cf44ccea27b7cadf460756db1c",
-   "ab23cc712ee104dd028ee4102b81f3cc7e880488",
-   "383219aaa6fe5196bc800488d032a9d84dc12521"
+   "b52ac6c50c0c716919d0cf029197238cb8b81825",
+   "e8e453f1823626593b14c794f544efd4abd761dc",
+   "3a3110ec16c889f047a721f5def8e18f3527268e"
   ],
-  "lead_article_id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
-  "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
-  "headline": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+  "lead_article_id": "3a3110ec16c889f047a721f5def8e18f3527268e",
+  "url": "https://www.theinformation.com/briefings/u-s-court-halts-single-stock-derivatives-trading-kalshi-coinbase",
+  "source_name": "The Information",
+  "first_reported_by": "The Block",
+  "original_headline": "U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase",
+  "headline": "U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase",
   "rewritten": false,
-  "description": "Samsung could launch these audio products alongside the Galaxy S27 series in early 2027.",
+  "description": "A federal court ordered U.S. regulators to temporarily halt single-stock perpetual futures trading on Kalshi, Coinbase and Kraken-owned Bitnomial, as the court weighs a final decision on a legal challenge to the…",
   "outlets": [
-   "9to5Google",
-   "Android Authority",
-   "Android Central",
-   "Digital Trends",
-   "GSMArena",
-   "TechRadar"
+   "The Information",
+   "Decrypt",
+   "The Block"
   ],
-  "outlet_count": 6,
+  "outlet_count": 3,
   "topics": [
-   "mobile"
+   "policy",
+   "crypto",
+   "business"
   ],
-  "score": 2.596909,
-  "first_seen": "2026-12-28T12:56:01Z",
-  "last_updated": "2026-12-29T12:16:53Z",
-  "peak_score": 2.596909,
-  "best_rank": 9,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "score": 2.646024,
+  "first_seen": "2026-12-29T18:54:26Z",
+  "last_updated": "2026-12-29T21:56:47Z",
+  "peak_score": 2.646024,
+  "best_rank": 13,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
-  "id": "3f10652c080ae4e3a14537677693f4c6b7f312c9",
+  "id": "ed3b18910dba9ce56b6a57020d9c9772ef453591",
   "article_ids": [
-   "3f10652c080ae4e3a14537677693f4c6b7f312c9",
-   "91e4d69ff76f253534921c86b12f38e015e3ce1e",
-   "07edb509f053d8b68a36cc1523734a043bc1518d"
+   "ed3b18910dba9ce56b6a57020d9c9772ef453591",
+   "0a99f45f0242cd2ba6c8e710405df24cbf634708",
+   "81a1c5455ecc2d04da313977761b0d06ff78e6b7"
   ],
-  "lead_article_id": "91e4d69ff76f253534921c86b12f38e015e3ce1e",
-  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-  "source_name": "The Verge",
-  "first_reported_by": "Slashdot",
-  "original_headline": "PlayStation has been training AI on your personal data for months",
-  "headline": "PlayStation has been training AI on your personal data for months",
+  "lead_article_id": "ed3b18910dba9ce56b6a57020d9c9772ef453591",
+  "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "BleepingComputer",
+  "original_headline": "Wyoming declares state of emergency after flood of cyberattacks",
+  "headline": "Wyoming declares state of emergency after flood of cyberattacks",
   "rewritten": false,
-  "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+  "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.",
   "outlets": [
-   "The Verge",
-   "Thurrott",
+   "BleepingComputer",
+   "The Record",
    "Slashdot"
   ],
   "outlet_count": 3,
   "topics": [
-   "ai",
-   "gaming"
+   "security"
   ],
-  "score": 2.515098,
-  "first_seen": "2026-12-29T11:00:00Z",
-  "last_updated": "2026-12-29T15:33:13Z",
-  "peak_score": 2.515098,
-  "best_rank": 10,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "score": 2.519344,
+  "first_seen": "2026-12-29T16:32:43Z",
+  "last_updated": "2026-12-29T22:00:00Z",
+  "peak_score": 2.519344,
+  "best_rank": 14,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "f7ef36b0d694d408a6409eab0fde05b3dd2e32c5",
@@ -1064,38 +1367,39 @@
   "last_seen": "2026-12-29T01:00:58.070024Z"
  },
  {
-  "id": "75913abca2e7f20fe6620653e4720539b20acdd8",
+  "id": "e64703ba53f01679544d2381c942dc4fd1001e15",
   "article_ids": [
-   "75913abca2e7f20fe6620653e4720539b20acdd8",
-   "11f669596f193d35b7dae52a62e9cbc747c5f81b",
-   "bf116c32b29cbc2f8e222e1f7885927812e78095",
-   "f6a23a338b2dcad8e0af0e220674b9225819a9c1"
+   "e64703ba53f01679544d2381c942dc4fd1001e15",
+   "626c2a3bbb218a81bdecaefc3ec65115dfcecdb9",
+   "9b33302b97b73229ecea3b50252e8a9692ee62c1",
+   "94d37d94d333493122460276c14c0c341c3791e9"
   ],
-  "lead_article_id": "75913abca2e7f20fe6620653e4720539b20acdd8",
-  "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
-  "headline": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+  "lead_article_id": "626c2a3bbb218a81bdecaefc3ec65115dfcecdb9",
+  "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Phoronix",
+  "original_headline": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro",
+  "headline": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro",
   "rewritten": false,
-  "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+  "description": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package.",
   "outlets": [
-   "AppleInsider",
-   "MacRumors",
-   "Neowin",
-   "TechRadar"
+   "Tom's Hardware",
+   "Phoronix",
+   "TechSpot",
+   "Slashdot"
   ],
   "outlet_count": 4,
   "topics": [
    "apple",
-   "mobile"
+   "open-source",
+   "ev"
   ],
-  "score": 2.405903,
-  "first_seen": "2026-12-28T21:43:44Z",
-  "last_updated": "2026-12-29T14:11:32Z",
-  "peak_score": 2.405903,
-  "best_rank": 11,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "score": 2.409577,
+  "first_seen": "2026-12-28T16:51:43Z",
+  "last_updated": "2026-12-29T22:28:00Z",
+  "peak_score": 2.409577,
+  "best_rank": 15,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "70a5abb923d49ab55a8304df0481233f16e58240",
@@ -1130,6 +1434,74 @@
   "peak_score": 2.402217,
   "best_rank": 12,
   "last_seen": "2026-12-29T17:09:49.899547Z"
+ },
+ {
+  "id": "5b614f41a717aee50579ef737b4ab3ee66895bd8",
+  "article_ids": [
+   "5b614f41a717aee50579ef737b4ab3ee66895bd8",
+   "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+   "8a8276dca4faf45dc3817844ad1e281d4dba1cf8"
+  ],
+  "lead_article_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Information",
+  "original_headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+  "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+  "rewritten": false,
+  "description": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some…",
+  "outlets": [
+   "The Guardian",
+   "The Information",
+   "CNET"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "science",
+   "security"
+  ],
+  "score": 2.300583,
+  "first_seen": "2026-12-28T15:01:24Z",
+  "last_updated": "2026-12-29T22:15:22Z",
+  "peak_score": 2.300583,
+  "best_rank": 16,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "11cf23155b0c653fe921e0d415ed0ba0d4b7590f",
+  "article_ids": [
+   "8235b81ace67370d3ea1adf63f005db284115923",
+   "11cf23155b0c653fe921e0d415ed0ba0d4b7590f",
+   "a167c1f3af122006deafa490ed1c3611695fe5fd",
+   "be6616e36d19d3808e0782390ec0e33b1484be0c",
+   "4e7b3a8930c2eae8af4330929bcc3836e8403e7b"
+  ],
+  "lead_article_id": "8235b81ace67370d3ea1adf63f005db284115923",
+  "url": "https://www.neowin.net/news/iphone-18--iphone-18e-rumored-specs-features-price-and-more",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "iPhone 18 & iPhone 18e rumored specs, features, price, and more",
+  "headline": "iPhone 18 & iPhone 18e rumored specs, features, price, and more",
+  "rewritten": false,
+  "description": "Apple is expected to unveil the iPhone 18 and iPhone 18e in early 2027. Here's a roundup of everything we know about these devices so far.",
+  "outlets": [
+   "AppleInsider",
+   "GSMArena",
+   "MacRumors",
+   "Neowin"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 2.238879,
+  "first_seen": "2026-12-29T05:56:02Z",
+  "last_updated": "2026-12-29T20:31:02Z",
+  "peak_score": 2.238879,
+  "best_rank": 17,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "6af685642128fe34fa3204526fd8eec02e2101a7",
@@ -1361,6 +1733,37 @@
   "last_seen": "2026-12-29T17:09:49.899547Z"
  },
  {
+  "id": "7c935ad805ee42e46a006fe019b151810cafdff7",
+  "article_ids": [
+   "7c935ad805ee42e46a006fe019b151810cafdff7",
+   "4e7bcc69b2bf24709878ce22f03a965de54d868d"
+  ],
+  "lead_article_id": "7c935ad805ee42e46a006fe019b151810cafdff7",
+  "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+  "headline": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+  "rewritten": false,
+  "description": "An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often…",
+  "outlets": [
+   "Mashable",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "cloud",
+   "business",
+   "open-source"
+  ],
+  "score": 1.974374,
+  "first_seen": "2026-12-29T23:10:52Z",
+  "last_updated": "2026-12-29T23:18:55Z",
+  "peak_score": 1.974374,
+  "best_rank": 19,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
   "id": "8b6b07bf8b4efa8f7160abb5a0a3bcf97526c297",
   "article_ids": [
    "8b6b07bf8b4efa8f7160abb5a0a3bcf97526c297",
@@ -1453,6 +1856,40 @@
   "last_seen": "2026-12-29T17:09:49.899547Z"
  },
  {
+  "id": "1f79fc7fdbf248aa950fb4731243d7e88964df00",
+  "article_ids": [
+   "1f79fc7fdbf248aa950fb4731243d7e88964df00",
+   "e55b9807ba38107357cd0a89a76c7b15cf3e509c",
+   "8f49e889f44e6730cd5eff0de1f0b43e1e64b85b",
+   "7b56923495996cf8121239b282fc55698cf52042",
+   "49407f8022a930327e61663c97f3da4ae0a8774f"
+  ],
+  "lead_article_id": "1f79fc7fdbf248aa950fb4731243d7e88964df00",
+  "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
+  "headline": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
+  "rewritten": false,
+  "description": "Next year's iPhone Air 2 will feature OLED panels supplied by both Samsung Display and LG Display, according to Korean display market research firm UBI Research .",
+  "outlets": [
+   "AppleInsider",
+   "Digital Trends",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.912154,
+  "first_seen": "2026-12-29T13:55:22Z",
+  "last_updated": "2026-12-29T19:59:46Z",
+  "peak_score": 1.912154,
+  "best_rank": 20,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
   "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
   "article_ids": [
    "0c742d8bacd1e99a2edac1005955a0c96090d940",
@@ -1482,6 +1919,74 @@
   "peak_score": 1.911679,
   "best_rank": 19,
   "last_seen": "2026-12-29T17:09:49.899547Z"
+ },
+ {
+  "id": "b0d49e426a94d7e8096c95d4e3359a16953a601c",
+  "article_ids": [
+   "b0d49e426a94d7e8096c95d4e3359a16953a601c",
+   "ff440323571e76e1398dd3309b36caf965187634",
+   "d7cd6f232037ad4f7c294acc8c4661034c97e6a2"
+  ],
+  "lead_article_id": "b0d49e426a94d7e8096c95d4e3359a16953a601c",
+  "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+  "source_name": "Eurogamer",
+  "first_reported_by": "Eurogamer",
+  "original_headline": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+  "headline": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+  "rewritten": false,
+  "description": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
+  "outlets": [
+   "Eurogamer",
+   "Kotaku",
+   "Polygon"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "gaming",
+   "policy"
+  ],
+  "score": 1.90864,
+  "first_seen": "2026-12-29T15:14:20Z",
+  "last_updated": "2026-12-29T17:12:31Z",
+  "peak_score": 1.90864,
+  "best_rank": 21,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
+  "id": "8211c951e82167f5ce6d77b0a85c4b153ec06373",
+  "article_ids": [
+   "8211c951e82167f5ce6d77b0a85c4b153ec06373",
+   "21036558805728503b2022b18c72f0c5b6b1deb4",
+   "e41774d15f182bb7aec5490dce7330dbc67cdde4",
+   "cba9e799f57b7650acc16ae2538e69f6f3608a37",
+   "9a6ff3a1147542c5c3889d40a4aa85968e09b8df",
+   "1e6164697ca3384d8bf05a8db779e1e6616527f7"
+  ],
+  "lead_article_id": "8211c951e82167f5ce6d77b0a85c4b153ec06373",
+  "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5",
+  "source_name": "9to5Google",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+  "headline": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+  "rewritten": false,
+  "description": "New software leaks suggest that Samsung’s One UI 9.5 update will add a new way to identify the history of a photo, helping users to tell if AI was involved in what they’re seeing. more…",
+  "outlets": [
+   "9to5Google",
+   "Android Authority",
+   "Android Police",
+   "GSMArena"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.876851,
+  "first_seen": "2026-12-28T17:45:00Z",
+  "last_updated": "2026-12-29T20:31:51Z",
+  "peak_score": 1.876851,
+  "best_rank": 23,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "265ccfc2847781ba97571c32ea77fefe98c71ce4",
@@ -1605,6 +2110,36 @@
   "last_seen": "2026-12-29T17:09:49.899547Z"
  },
  {
+  "id": "690797bb57133d213bcdfe8af42b077663eaf00f",
+  "article_ids": [
+   "690797bb57133d213bcdfe8af42b077663eaf00f",
+   "058079210a934b11c32d7d41eb8f8846752e3189"
+  ],
+  "lead_article_id": "690797bb57133d213bcdfe8af42b077663eaf00f",
+  "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach",
+  "source_name": "9to5Google",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+  "headline": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+  "rewritten": false,
+  "description": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
+  "outlets": [
+   "9to5Google",
+   "Android Authority"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.837168,
+  "first_seen": "2026-12-29T22:00:00Z",
+  "last_updated": "2026-12-29T22:00:10Z",
+  "peak_score": 1.837168,
+  "best_rank": 24,
+  "last_seen": "2026-12-29T23:28:26.003199Z"
+ },
+ {
   "id": "e9c35453d23d2fa291c2c2e05b10941e9652fcc5",
   "article_ids": [
    "e9c35453d23d2fa291c2c2e05b10941e9652fcc5",
@@ -1638,64 +2173,37 @@
   "last_seen": "2026-12-29T17:09:49.899547Z"
  },
  {
-  "id": "55f9c851349c2af70db202bcc902e0cbe21789d7",
+  "id": "a177cf95ae746096deb074ab2fa24850fdcf4351",
   "article_ids": [
-   "55f9c851349c2af70db202bcc902e0cbe21789d7",
-   "54b5fca73ee2bece991f4ad905b9d67a22cf842a"
+   "a177cf95ae746096deb074ab2fa24850fdcf4351",
+   "54b5fca73ee2bece991f4ad905b9d67a22cf842a",
+   "7b4cfb50288227c65cb4fdaaa9baf51a550f9572"
   ],
-  "lead_article_id": "55f9c851349c2af70db202bcc902e0cbe21789d7",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
-  "headline": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+  "lead_article_id": "54b5fca73ee2bece991f4ad905b9d67a22cf842a",
+  "url": "https://www.cnet.com/tech/services-and-software/first-time-using-gemini-agent-google-frustrating-impressive",
+  "source_name": "CNET",
+  "first_reported_by": "The Next Web",
+  "original_headline": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
+  "headline": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
   "rewritten": false,
-  "description": "Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. They piled up in his inbox, often forgotten.",
+  "description": "Sometimes Google’s new AI agent is great, and sometimes it doesn’t even know what it can do.",
   "outlets": [
-   "Bloomberg",
-   "CNET"
+   "CNET",
+   "Android Police",
+   "The Next Web"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
+   "ai",
    "google",
-   "ai"
+   "mobile"
   ],
-  "score": 1.835252,
-  "first_seen": "2026-12-29T12:00:00Z",
-  "last_updated": "2026-12-29T13:30:08Z",
+  "score": 1.683724,
+  "first_seen": "2026-12-27T14:50:31Z",
+  "last_updated": "2026-12-29T22:00:17Z",
   "peak_score": 1.835252,
   "best_rank": 24,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
- },
- {
-  "id": "b0d49e426a94d7e8096c95d4e3359a16953a601c",
-  "article_ids": [
-   "b0d49e426a94d7e8096c95d4e3359a16953a601c",
-   "ff440323571e76e1398dd3309b36caf965187634"
-  ],
-  "lead_article_id": "b0d49e426a94d7e8096c95d4e3359a16953a601c",
-  "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-  "source_name": "Eurogamer",
-  "first_reported_by": "Eurogamer",
-  "original_headline": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-  "headline": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-  "rewritten": false,
-  "description": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
-  "outlets": [
-   "Eurogamer",
-   "Kotaku"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "gaming",
-   "policy"
-  ],
-  "score": 1.830254,
-  "first_seen": "2026-12-29T15:14:20Z",
-  "last_updated": "2026-12-29T16:00:03Z",
-  "peak_score": 1.830254,
-  "best_rank": 25,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
+  "last_seen": "2026-12-29T23:28:26.003199Z"
  },
  {
   "id": "b6ff7bc27c1a34f9db40ac659273f11989f7f481",
@@ -1726,423 +2234,5 @@
   "peak_score": 1.816868,
   "best_rank": 27,
   "last_seen": "2026-12-29T17:09:49.899547Z"
- },
- {
-  "id": "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
-  "article_ids": [
-   "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
-   "23c59c8373704bc709b4e18521cc11c9ad6a5943",
-   "982f9b2a3868c56b383e7de8fe9fe5caff548f54"
-  ],
-  "lead_article_id": "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
-  "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-  "source_name": "Eurogamer",
-  "first_reported_by": "Eurogamer",
-  "original_headline": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-  "headline": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-  "rewritten": false,
-  "description": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window.",
-  "outlets": [
-   "Eurogamer",
-   "Kotaku",
-   "Video Games Chronicle"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "gaming"
-  ],
-  "score": 1.805886,
-  "first_seen": "2026-12-28T12:20:10Z",
-  "last_updated": "2026-12-28T19:34:49Z",
-  "peak_score": 1.805886,
-  "best_rank": 24,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
-  "id": "214edd5499eeb9c26a9829000c5528a821655c61",
-  "article_ids": [
-   "214edd5499eeb9c26a9829000c5528a821655c61",
-   "821d37f0a071fbae599a43babf91a85dc5fb0ce8",
-   "ee5b1b53e731e24e56a6f2912b83bfb384ef4aa3",
-   "640c03a5a68fde11aa7ee4443dd081eb7d7f2e58",
-   "85adee0a94ede8f892cb1739974c622270accf69",
-   "f26bcbc31bfff508be3eb6dc9200bc310780f5c6"
-  ],
-  "lead_article_id": "214edd5499eeb9c26a9829000c5528a821655c61",
-  "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
-  "headline": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
-  "rewritten": false,
-  "description": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
-  "outlets": [
-   "Tom's Hardware",
-   "DigiTimes",
-   "ServeTheHome"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "ai"
-  ],
-  "score": 1.780731,
-  "first_seen": "2026-12-28T13:50:00Z",
-  "last_updated": "2026-12-29T03:55:00Z",
-  "peak_score": 1.780731,
-  "best_rank": 13,
-  "last_seen": "2026-12-29T08:12:29.684989Z"
- },
- {
-  "id": "2b04869ab6092e7df7a386eec021ba5a7883837a",
-  "article_ids": [
-   "2b04869ab6092e7df7a386eec021ba5a7883837a",
-   "24ef65fa53ee87f477999ab7405afa01c17e66a6",
-   "9fc4e9f8a839b7a78c7a6ae82bfaefaf4e485e66"
-  ],
-  "lead_article_id": "24ef65fa53ee87f477999ab7405afa01c17e66a6",
-  "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-  "source_name": "The Guardian",
-  "first_reported_by": "TechRadar",
-  "original_headline": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-  "headline": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-  "rewritten": false,
-  "description": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss…",
-  "outlets": [
-   "The Guardian",
-   "Digital Trends",
-   "TechRadar"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "score": 1.740644,
-  "first_seen": "2026-12-28T14:05:00Z",
-  "last_updated": "2026-12-29T11:19:04Z",
-  "peak_score": 1.740644,
-  "best_rank": 28,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
- },
- {
-  "id": "1f79fc7fdbf248aa950fb4731243d7e88964df00",
-  "article_ids": [
-   "1f79fc7fdbf248aa950fb4731243d7e88964df00",
-   "e55b9807ba38107357cd0a89a76c7b15cf3e509c",
-   "8f49e889f44e6730cd5eff0de1f0b43e1e64b85b"
-  ],
-  "lead_article_id": "1f79fc7fdbf248aa950fb4731243d7e88964df00",
-  "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
-  "headline": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
-  "rewritten": false,
-  "description": "Next year's iPhone Air 2 will feature OLED panels supplied by both Samsung Display and LG Display, according to Korean display market research firm UBI Research .",
-  "outlets": [
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 1.73817,
-  "first_seen": "2026-12-29T13:55:22Z",
-  "last_updated": "2026-12-29T15:30:07Z",
-  "peak_score": 1.73817,
-  "best_rank": 29,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
- },
- {
-  "id": "ffba931283c02290d0a651884a1c481438400cb4",
-  "article_ids": [
-   "ffba931283c02290d0a651884a1c481438400cb4",
-   "b4c6e0e0ddf4d196ae7de0f8c7ab165436ad3122"
-  ],
-  "lead_article_id": "ffba931283c02290d0a651884a1c481438400cb4",
-  "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "China plans to ban Bitcoin mining hardware production, sales, and storage",
-  "headline": "China plans to ban Bitcoin mining hardware production, sales, and storage",
-  "rewritten": false,
-  "description": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechSpot"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "crypto",
-   "policy"
-  ],
-  "score": 1.734734,
-  "first_seen": "2026-12-29T13:21:23Z",
-  "last_updated": "2026-12-29T14:47:00Z",
-  "peak_score": 1.734734,
-  "best_rank": 30,
-  "last_seen": "2026-12-29T17:09:49.899547Z"
- },
- {
-  "id": "104513d4e464f965cfa0d596a312d0e97d81caac",
-  "article_ids": [
-   "b4bf97cd606332042962380f2a27a9a04937be8d",
-   "104513d4e464f965cfa0d596a312d0e97d81caac",
-   "fc5254121ab16ff24dcf0b683f38dd3b0b2337dc"
-  ],
-  "lead_article_id": "104513d4e464f965cfa0d596a312d0e97d81caac",
-  "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
-  "source_name": "VentureBeat",
-  "first_reported_by": "Neowin",
-  "original_headline": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
-  "headline": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
-  "rewritten": false,
-  "description": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized.",
-  "outlets": [
-   "VentureBeat",
-   "Neowin",
-   "The Hacker News"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "security",
-   "microsoft"
-  ],
-  "score": 1.702888,
-  "first_seen": "2026-12-28T10:16:01Z",
-  "last_updated": "2026-12-29T03:18:00Z",
-  "peak_score": 1.702888,
-  "best_rank": 15,
-  "last_seen": "2026-12-29T08:12:29.684989Z"
- },
- {
-  "id": "6d8a99513ae8a760b51758661f2736c32c532f03",
-  "article_ids": [
-   "6d8a99513ae8a760b51758661f2736c32c532f03",
-   "3365638584d9d8c49df7b44e5304ac8bfd25f0c4",
-   "b480a1aab535861ea0d103227e3782ad839d2efc"
-  ],
-  "lead_article_id": "6d8a99513ae8a760b51758661f2736c32c532f03",
-  "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "The Cuban drones that Trump claims threatened the US",
-  "headline": "The Cuban drones that Trump claims threatened the US",
-  "rewritten": false,
-  "description": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
-  "outlets": [
-   "Financial Times",
-   "Wired",
-   "Nextgov/FCW"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "policy"
-  ],
-  "score": 1.701121,
-  "first_seen": "2026-12-28T15:46:07Z",
-  "last_updated": "2026-12-29T02:36:00Z",
-  "peak_score": 1.701121,
-  "best_rank": 16,
-  "last_seen": "2026-12-29T08:12:29.684989Z"
- },
- {
-  "id": "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
-  "article_ids": [
-   "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
-   "eb093cdcb77492069b0d156a57459f236a5b6617",
-   "52359c578c7388c0eb256deda787b6d4394b9822",
-   "0792551274c76fab2d14cefcb212ae31f0c4bb9c"
-  ],
-  "lead_article_id": "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
-  "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
-  "headline": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
-  "rewritten": false,
-  "description": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.",
-  "outlets": [
-   "Tom's Hardware",
-   "Neowin",
-   "TechSpot"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "chips",
-   "microsoft"
-  ],
-  "score": 1.64451,
-  "first_seen": "2026-12-28T11:30:00Z",
-  "last_updated": "2026-12-29T07:36:04Z",
-  "peak_score": 1.64451,
-  "best_rank": 17,
-  "last_seen": "2026-12-29T08:12:29.684989Z"
- },
- {
-  "id": "82e4ff98b2714c95f6519a4e161eed7204ca66c9",
-  "article_ids": [
-   "82e4ff98b2714c95f6519a4e161eed7204ca66c9",
-   "0d1d9dadc5cb2ae88c682ffd85faaa02e1b5d475",
-   "60fce2bf138a3046f0eea9c8e922a8413130ef2b"
-  ],
-  "lead_article_id": "60fce2bf138a3046f0eea9c8e922a8413130ef2b",
-  "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
-  "source_name": "BleepingComputer",
-  "first_reported_by": "Neowin",
-  "original_headline": "Blackboard confirms security breach behind global LMS outage",
-  "headline": "Blackboard confirms security breach behind global LMS outage",
-  "rewritten": false,
-  "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
-  "outlets": [
-   "BleepingComputer",
-   "Neowin",
-   "SecurityWeek"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "security",
-   "cloud"
-  ],
-  "score": 1.620455,
-  "first_seen": "2026-12-28T06:14:01Z",
-  "last_updated": "2026-12-28T21:37:41Z",
-  "peak_score": 1.620455,
-  "best_rank": 26,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
-  "id": "2cc2989901b9439bf81439ab4709efac13377e53",
-  "article_ids": [
-   "2cc2989901b9439bf81439ab4709efac13377e53",
-   "2a0c19f5879d0bdc6c32fa29d4df4a2c1bd394c3"
-  ],
-  "lead_article_id": "2a0c19f5879d0bdc6c32fa29d4df4a2c1bd394c3",
-  "url": "https://www.fastcompany.com/91664178/nasa-sun-moon-eclipse-space",
-  "source_name": "Fast Company",
-  "first_reported_by": "NASA",
-  "original_headline": "2027 will be another banner year for space spectacles",
-  "headline": "2027 will be another banner year for space spectacles",
-  "rewritten": false,
-  "description": "The moon and sun team up in 2027 for another banner year of space spectaculars. NASA aims to launch its Artemis III mission this summer, sending a crew of four into orbit around Earth to test lunar landers built by Elon…",
-  "outlets": [
-   "Fast Company",
-   "NASA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "space",
-   "business"
-  ],
-  "score": 1.619073,
-  "first_seen": "2026-12-28T20:58:44Z",
-  "last_updated": "2026-12-28T21:40:23Z",
-  "peak_score": 1.619073,
-  "best_rank": 27,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
-  "id": "c9b5a82341860dc86773e74edf3a54be71df8387",
-  "article_ids": [
-   "c9b5a82341860dc86773e74edf3a54be71df8387",
-   "ca90ed9f97982d0c846ef7f2e7c52399daffeeb5",
-   "d4bbcffee3e1dd7e5e8fa3163d4e25c5f44d99c5",
-   "219b09c6a635d5e6d410b3291a8cb04238df9714",
-   "9371e666d2400e102bab7e5379bf5784f4e2e9ff"
-  ],
-  "lead_article_id": "c9b5a82341860dc86773e74edf3a54be71df8387",
-  "url": "https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
-  "source_name": "GSMArena",
-  "first_reported_by": "GSMArena",
-  "original_headline": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
-  "headline": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
-  "rewritten": false,
-  "description": "As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup. The phone features a minimalist design language without the usual translucent elements that we’re used to seeing on…",
-  "outlets": [
-   "9to5Google",
-   "Android Authority",
-   "Android Police",
-   "Digital Trends",
-   "GSMArena"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "mobile"
-  ],
-  "score": 1.580321,
-  "first_seen": "2026-12-28T07:41:02Z",
-  "last_updated": "2026-12-28T15:47:19Z",
-  "peak_score": 1.580321,
-  "best_rank": 28,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
-  "id": "66147e048e99ab25c4cfd22e4d486294c9bf757d",
-  "article_ids": [
-   "66147e048e99ab25c4cfd22e4d486294c9bf757d",
-   "2e05c5c93800cce28954f910cf93bff3d91b1745",
-   "eca8792beea3c36b8a57bc5a625100b2e1f22d94"
-  ],
-  "lead_article_id": "eca8792beea3c36b8a57bc5a625100b2e1f22d94",
-  "url": "https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve",
-  "source_name": "CNET",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Apple Offers Free Human-Created DJ Mixes for New Year’s Eve",
-  "headline": "Apple Offers Free Human-Created DJ Mixes for New Year’s Eve",
-  "rewritten": false,
-  "description": "Tune in to 12 playlists of music from all over the world on Dec. 31.",
-  "outlets": [
-   "CNET",
-   "9to5Mac",
-   "TechRadar"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.551622,
-  "first_seen": "2026-12-28T02:25:44Z",
-  "last_updated": "2026-12-28T19:40:50Z",
-  "peak_score": 1.551622,
-  "best_rank": 29,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
-  "id": "f069709bcfe6b8523f44b08deb3bfefc07bde26c",
-  "article_ids": [
-   "f069709bcfe6b8523f44b08deb3bfefc07bde26c",
-   "776655276751e06279ff1a6b4a2444531db30c77",
-   "3109ae8f9fc573c3da78b759073ef36f5dea8634",
-   "422352e0dc339b3ec9bee3915a55d4bf821f9934"
-  ],
-  "lead_article_id": "f069709bcfe6b8523f44b08deb3bfefc07bde26c",
-  "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "Tom's Hardware",
-  "original_headline": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
-  "headline": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
-  "rewritten": false,
-  "description": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
-  "outlets": [
-   "Tom's Hardware",
-   "TechSpot",
-   "XDA",
-   "Slashdot"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "microsoft",
-   "policy"
-  ],
-  "score": 1.543194,
-  "first_seen": "2026-12-27T14:35:00Z",
-  "last_updated": "2026-12-28T18:37:00Z",
-  "peak_score": 1.543194,
-  "best_rank": 30,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
  }
 ]
