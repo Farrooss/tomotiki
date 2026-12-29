@@ -30,16 +30,16 @@
   ],
   "outlet_count": 7,
   "topics": [],
-  "score": 8.458699,
+  "score": 6.795393,
   "first_seen": "2026-12-29T09:58:10Z",
   "last_updated": "2026-12-29T13:18:03Z",
   "pulse": [
-   2,
-   2,
    0,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
    0,
    0
   ]
@@ -51,7 +51,12 @@
    "477e38f8843c8a0a749db263da42e9960930e252",
    "f5d6f1b372839528e397755eae24126e3318f736",
    "7673bbecba1a5e85f0bca4f611dd318bcb9e6fe3",
-   "e7a522b4172a38dfc3e30dd0b5843d5153de9cff"
+   "e7a522b4172a38dfc3e30dd0b5843d5153de9cff",
+   "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
+   "c8960b11f30bb4302d78c536bddeb42972247e68",
+   "667115c8eef3d4eb81bf15598105f8445be8b87f",
+   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
+   "1fb880670b5c90bfa63f83b8c3c8074567e4f30a"
   ],
   "lead_article_id": "f5d6f1b372839528e397755eae24126e3318f736",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-training-squad-vs-35113868",
@@ -62,27 +67,109 @@
   "rewritten": false,
   "description": "Man Utd face Sunderland at Old Trafford on Wednesday and Mauricio Pochettino has been putting his squad through their final training session today.",
   "outlets": [
+   "Club site",
    "MEN United",
    "The Independent",
    "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "matches"
   ],
-  "score": 4.044802,
+  "score": 4.356667,
   "first_seen": "2026-12-28T16:17:21Z",
-  "last_updated": "2026-12-29T13:45:58Z",
+  "last_updated": "2026-12-29T16:24:22Z",
   "pulse": [
    0,
-   1,
    0,
    0,
    0,
-   1,
    0,
-   1
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2b169170683abd5c1bb3bb9371cfa4984b8baddd",
+  "article_ids": [
+   "2b169170683abd5c1bb3bb9371cfa4984b8baddd",
+   "c4d2dfe535c3344fe5a4bebef1ebf2c3b84ec242",
+   "e251b80e854a5996897ec1bd98a17fdf016ef389",
+   "e0f4c647ea05db3c377af38b717186ef5c7d30c3",
+   "b5d27bc7c641bd4d3e6a8692cde1f81e8dcdbb01"
+  ],
+  "lead_article_id": "2b169170683abd5c1bb3bb9371cfa4984b8baddd",
+  "url": "https://www.nytimes.com/athletic/7885904/2026/12/28/manchester-united-south-africa-tour-postseason",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Manchester United in talks over post-season tour to South Africa",
+  "headline": "Manchester United in talks over post-season tour to South Africa",
+  "rewritten": false,
+  "description": "It would be a second post-season trip in three years after a two-game tour of Asia at the end of the 2024-25 campaign.",
+  "outlets": [
+   "The Athletic",
+   "The Telegraph",
+   "The Times",
+   "The Independent",
+   "Goal"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ownership"
+  ],
+  "score": 3.05431,
+  "first_seen": "2026-12-28T10:55:25Z",
+  "last_updated": "2026-12-29T13:00:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "02dc73aa059424a1e21f3326d372b89da1a15ffb",
+  "article_ids": [
+   "02dc73aa059424a1e21f3326d372b89da1a15ffb",
+   "105bd53caeb045e7abcd63d353fc21fdee33b278",
+   "1f9b92601e643b2f42a36ac7def927c9c59e531f"
+  ],
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
+  "source_name": "MEN United",
+  "first_reported_by": "Goal",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "rewritten": false,
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "outlets": [
+   "MEN United",
+   "The Independent",
+   "Goal"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "manager",
+   "matches"
+  ],
+  "score": 2.487759,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-29T14:19:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
  },
  {
@@ -93,7 +180,6 @@
    "3e499b712e32346d4b13f7f32d8d7dd1d402e32c",
    "8649dc9633ca897dfc621e015fe64d540d85d91e",
    "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
-   "e3524abda3192c1e0e464656f19e9e394a52dcfd",
    "599e3b4eb4651787611da2d4f2b30605919cdeca",
    "4d9c076fc2246d31535c93e59730867c631e27c8",
    "cb6073100b1ad7a220fe3a6e29178cfbbacdd3db",
@@ -105,6 +191,7 @@
    "2984eccb0353f3941c7aeb6497d1ce2c8851c0ba",
    "9ebcd2ddec9765be36b96e35aaadfb0f0c6daef9",
    "cc514349455fabbb46b31577b5f9d337efdc3571",
+   "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
    "4104572af53b9e161a83730b648ccc6377d66e3f",
    "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
    "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
@@ -134,7 +221,7 @@
    "transfers",
    "manager"
   ],
-  "score": 2.697619,
+  "score": 2.167164,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-29T11:09:01Z",
   "pulse": [
@@ -149,38 +236,103 @@
   ]
  },
  {
-  "id": "4275beb2be5f718a29baf7b375b58ebdad54698e",
+  "id": "7bc459e3ce0e582cd345b046b0722f335aa37542",
   "article_ids": [
-   "caeab049c5c656c82083bac1de19996bc1e2284a",
-   "4275beb2be5f718a29baf7b375b58ebdad54698e",
-   "a66d09238420c56ade758095fbec4f1743065e57",
-   "bdf09d90fc44660b38af46c2ac6c48115c97c213",
-   "00caa0789f88f197f8cb61539a696684751469a8",
-   "655186e9d41c17f7cab06b59663f6d052c32c4ab",
-   "cc703a0601500c74def808ad5144fbf5275ccfe2",
+   "7bc459e3ce0e582cd345b046b0722f335aa37542",
+   "a8de59171795ae63b0a3962df9c1396389e8e303"
+  ],
+  "lead_article_id": "7bc459e3ce0e582cd345b046b0722f335aa37542",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cky887ge664qo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pochettino caught off guard by Balogun World Cup question",
+  "headline": "Pochettino caught off guard by Balogun World Cup question",
+  "rewritten": false,
+  "description": "Manchester United manager is caught off guard by Folarin Balogun World Cup question.",
+  "outlets": [
+   "BBC Sport",
+   "The Independent"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "manager",
+   "transfers"
+  ],
+  "score": 2.143332,
+  "first_seen": "2026-12-29T11:55:17Z",
+  "last_updated": "2026-12-29T14:00:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "article_ids": [
+   "cbf59e8b998ba5a244893217baabd60d72e0007d",
+   "25c89986f5437545f23ca4de59bb3f5179368012"
+  ],
+  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "rewritten": false,
+  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
+  "outlets": [
+   "MEN United",
+   "Goal"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 2.069465,
+  "first_seen": "2026-12-29T12:57:25Z",
+  "last_updated": "2026-12-29T17:17:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "article_ids": [
+   "1184daadc3b900104c6ce73cc21a8d6fba8d2cd7",
+   "a11932c12e14f5c193ef40186a3d498f1a367feb",
+   "10f66206abbc3fcfa5d1d6037d02f110198fa144",
    "3dcb7cebff5f3f901c4f372779e23392c3b07998"
   ],
-  "lead_article_id": "caeab049c5c656c82083bac1de19996bc1e2284a",
-  "url": "https://www.skysports.com/watch/video/13627473/manchester-united-is-this-the-one-player-man-utd-should-sign-in-january",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "Is this the one player Man Utd should sign in January?",
-  "headline": "Is this the one player Man Utd should sign in January?",
+  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+  "source_name": "MEN United",
+  "first_reported_by": "Goal",
+  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
   "rewritten": false,
-  "description": "Speaking on Saturday Social, Nieve Petruzziello picks one player Manchester United should sign in January.",
+  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
   "outlets": [
-   "Sky Sports",
-   "The Independent",
+   "MEN United",
    "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 4,
+  "outlet_count": 3,
   "topics": [
    "transfers",
-   "manager",
    "injuries"
   ],
-  "score": 1.939348,
+  "score": 1.352694,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-29T07:48:11Z",
   "pulse": [
@@ -195,34 +347,254 @@
   ]
  },
  {
-  "id": "2b169170683abd5c1bb3bb9371cfa4984b8baddd",
+  "id": "7f7614ac7c4fa8042c8f483d3b649423c5fffe2f",
   "article_ids": [
-   "2b169170683abd5c1bb3bb9371cfa4984b8baddd",
-   "c4d2dfe535c3344fe5a4bebef1ebf2c3b84ec242",
-   "e251b80e854a5996897ec1bd98a17fdf016ef389",
-   "e0f4c647ea05db3c377af38b717186ef5c7d30c3"
+   "7f7614ac7c4fa8042c8f483d3b649423c5fffe2f",
+   "08e711f8d63d6292a693529c9111297f976ab19e"
   ],
-  "lead_article_id": "2b169170683abd5c1bb3bb9371cfa4984b8baddd",
-  "url": "https://www.nytimes.com/athletic/7885904/2026/12/28/manchester-united-south-africa-tour-postseason",
+  "lead_article_id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+  "headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+  "rewritten": false,
+  "description": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons",
+  "outlets": [
+   "The Guardian",
+   "The Athletic"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "manager",
+   "transfers",
+   "matches"
+  ],
+  "score": 1.348774,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-29T14:00:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "650834ea9a1507d95085097b0096c272f0e2b923",
+  "article_ids": [
+   "650834ea9a1507d95085097b0096c272f0e2b923"
+  ],
+  "lead_article_id": "650834ea9a1507d95085097b0096c272f0e2b923",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sporting-director-pinto-35116469",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
+  "headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
+  "rewritten": false,
+  "description": "Manchester United parted ways with Jason Wilcox earlier in December",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 1.308878,
+  "first_seen": "2026-12-29T19:48:33Z",
+  "last_updated": "2026-12-29T19:48:33Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d076451570249eab683428a35a5b4277c494726f",
+  "article_ids": [
+   "d076451570249eab683428a35a5b4277c494726f",
+   "5cce9fc6ea05acd17b4d5bb4aa1b1ac827365755",
+   "df01cb657434f3e527dd48da70bfa72f45d74478",
+   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+   "caeab049c5c656c82083bac1de19996bc1e2284a",
+   "3509ecd16a045fa373305f1059f29a69623ab40c",
+   "df574e90066d4bea1b2ff99dd54daeaf4b3b336e",
+   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
+   "3601b05d9bce0453095fe23fec96c38e3222c0fd",
+   "55c557d8cfd5371e6232e6cf2b67360963ba7433",
+   "4275beb2be5f718a29baf7b375b58ebdad54698e",
+   "e3524abda3192c1e0e464656f19e9e394a52dcfd",
+   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
+   "d04edd33a0e049325c5cbf73dbb025d97580d14d",
+   "bdf09d90fc44660b38af46c2ac6c48115c97c213",
+   "655186e9d41c17f7cab06b59663f6d052c32c4ab",
+   "cc703a0601500c74def808ad5144fbf5275ccfe2"
+  ],
+  "lead_article_id": "d076451570249eab683428a35a5b4277c494726f",
+  "url": "https://www.nytimes.com/athletic/7884026/2026/12/26/man-utd-transfer-latest-january-window-update-dealsheet",
   "source_name": "The Athletic",
   "first_reported_by": "The Athletic",
-  "original_headline": "Manchester United in talks over post-season tour to South Africa",
-  "headline": "Manchester United in talks over post-season tour to South Africa",
+  "original_headline": "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window",
+  "headline": "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window",
   "rewritten": false,
-  "description": "It would be a second post-season trip in three years after a two-game tour of Asia at the end of the 2024-25 campaign.",
+  "description": "This is the latest on Manchester United's plans ahead of the January transfer window",
   "outlets": [
+   "MEN United",
+   "Sky Sports",
    "The Athletic",
-   "The Telegraph",
-   "The Times",
-   "The Independent"
+   "The Independent",
+   "Goal",
+   "Mirror Football"
   ],
-  "outlet_count": 4,
+  "outlet_count": 6,
   "topics": [
-   "ownership"
+   "transfers"
   ],
-  "score": 1.629664,
-  "first_seen": "2026-12-28T10:55:25Z",
-  "last_updated": "2026-12-28T17:09:00Z",
+  "score": 1.234199,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-29T07:24:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
+  "article_ids": [
+   "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa"
+  ],
+  "lead_article_id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cx2441rzpl47o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+  "headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+  "rewritten": false,
+  "description": "Cristiano Ronaldo urged world leaders to \"stop the wars\" at the Globe Soccer Awards in Dubai, UAE, on Monday. The Al-Nassr captain was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.227886,
+  "first_seen": "2026-12-29T14:35:05Z",
+  "last_updated": "2026-12-29T14:35:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
+  "article_ids": [
+   "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
+   "51983596773d5a88e3aadacee07652d677f927f7"
+  ],
+  "lead_article_id": "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzZhd0h3SVVISEhDN05ucHNfWjVaNlpWdUtZWG84Uzl6Y3cxNWU4V3RGZUp2cUpJLS1RT3ZzY1VoVkRWbnVwMFVubVBRTFpkNUdTeG5ic1RlRnMzajJlT0taR21uM19VSklqRHZZeVhXYVhIamdra2FuWDNzcGpPOWl5UVl1ck5MZkYyTzdKb1NUMkhLcEpNS0dIM05EdjB0SGhpRl9Rd0h2LWlYcjM5UW9PQWdzcHNjYkY1eFdpbkRLUjljRVVubVdn",
+  "source_name": "The Times",
+  "first_reported_by": "The Times",
+  "original_headline": "Man United make good players worse — Pochettino has skills to reverse that",
+  "headline": "Man United make good players worse — Pochettino has skills to reverse that",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Telegraph",
+   "The Times"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "manager",
+   "transfers"
+  ],
+  "score": 1.193825,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-29T12:26:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8c1c000892c1e62c1da79deb9e87e430b8710cc0",
+  "article_ids": [
+   "8c1c000892c1e62c1da79deb9e87e430b8710cc0"
+  ],
+  "lead_article_id": "8c1c000892c1e62c1da79deb9e87e430b8710cc0",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWl9STE9mOTFEa3ZjRlZpYndRbzktdjlEWkJBdExjV0lhdlVTSmUwNEdrT1FrVGkxSUJDdG5CV1VBRzZTWEZfU3g2NC1qRUc4QnZlWXg1UDFnVXpoM3lMbUNybVRtSVpucHF6YmF4eFliUTJfd2NVQ2RLRlZaY25YZVJqUWJCUXU1Y042eHFyQXZOUU8ySV9CMFVNbm9FT1BYVlR2bEFyZWlkbjNrM1hDVFFzSXVRNS03R3Y0",
+  "source_name": "The Times",
+  "first_reported_by": "The Times",
+  "original_headline": "21 games without same back four — Man United crying out for stability",
+  "headline": "21 games without same back four — Man United crying out for stability",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Times"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.106714,
+  "first_seen": "2026-12-29T14:00:00Z",
+  "last_updated": "2026-12-29T14:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c35ea4f1530c8a1efbc1dbb806149aa6883888be",
+  "article_ids": [
+   "c35ea4f1530c8a1efbc1dbb806149aa6883888be"
+  ],
+  "lead_article_id": "c35ea4f1530c8a1efbc1dbb806149aa6883888be",
+  "url": "https://www.skysports.com/watch/video/13628304/manchester-utd-latest-lisandro-martinez-returns-to-training-ahead-of-sunderland-clash",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Martinez returns to Man Utd training but De Ligt, Cunha and Mount miss out",
+  "headline": "Martinez returns to Man Utd training but De Ligt, Cunha and Mount miss out",
+  "rewritten": false,
+  "description": "Sky Sports' Danyal Khan is at Manchester United training where Lisandro Martínez returns, but there are a number of notable absentees.",
+  "outlets": [
+   "Sky Sports"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.040584,
+  "first_seen": "2026-12-29T11:52:00Z",
+  "last_updated": "2026-12-29T11:52:00Z",
   "pulse": [
    0,
    0,
@@ -260,144 +632,9 @@
    "matches",
    "academy"
   ],
-  "score": 1.6069,
+  "score": 1.022239,
   "first_seen": "2026-12-25T10:55:00Z",
   "last_updated": "2026-12-29T05:28:32Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
-  "article_ids": [
-   "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
-   "51983596773d5a88e3aadacee07652d677f927f7"
-  ],
-  "lead_article_id": "dfa025bf4588fe18a6ba0d535b160fcdcdfe838b",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzZhd0h3SVVISEhDN05ucHNfWjVaNlpWdUtZWG84Uzl6Y3cxNWU4V3RGZUp2cUpJLS1RT3ZzY1VoVkRWbnVwMFVubVBRTFpkNUdTeG5ic1RlRnMzajJlT0taR21uM19VSklqRHZZeVhXYVhIamdra2FuWDNzcGpPOWl5UVl1ck5MZkYyTzdKb1NUMkhLcEpNS0dIM05EdjB0SGhpRl9Rd0h2LWlYcjM5UW9PQWdzcHNjYkY1eFdpbkRLUjljRVVubVdn",
-  "source_name": "The Times",
-  "first_reported_by": "The Times",
-  "original_headline": "Man United make good players worse — Pochettino has skills to reverse that",
-  "headline": "Man United make good players worse — Pochettino has skills to reverse that",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Telegraph",
-   "The Times"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "manager",
-   "transfers"
-  ],
-  "score": 1.486037,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-29T12:26:00Z",
-  "pulse": [
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7bc459e3ce0e582cd345b046b0722f335aa37542",
-  "article_ids": [
-   "7bc459e3ce0e582cd345b046b0722f335aa37542"
-  ],
-  "lead_article_id": "7bc459e3ce0e582cd345b046b0722f335aa37542",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cky887ge664qo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Pochettino caught off guard by Balogun World Cup question",
-  "headline": "Pochettino caught off guard by Balogun World Cup question",
-  "rewritten": false,
-  "description": "Manchester United manager is caught off guard by Folarin Balogun World Cup question.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "manager"
-  ],
-  "score": 1.415276,
-  "first_seen": "2026-12-29T11:55:17Z",
-  "last_updated": "2026-12-29T11:55:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
-  "article_ids": [
-   "cbf59e8b998ba5a244893217baabd60d72e0007d"
-  ],
-  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-  "rewritten": false,
-  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.336723,
-  "first_seen": "2026-12-29T12:57:25Z",
-  "last_updated": "2026-12-29T12:57:25Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c35ea4f1530c8a1efbc1dbb806149aa6883888be",
-  "article_ids": [
-   "c35ea4f1530c8a1efbc1dbb806149aa6883888be"
-  ],
-  "lead_article_id": "c35ea4f1530c8a1efbc1dbb806149aa6883888be",
-  "url": "https://www.skysports.com/watch/video/13628304/manchester-utd-latest-lisandro-martinez-returns-to-training-ahead-of-sunderland-clash",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "Martinez returns to Man Utd training but De Ligt, Cunha and Mount miss out",
-  "headline": "Martinez returns to Man Utd training but De Ligt, Cunha and Mount miss out",
-  "rewritten": false,
-  "description": "Sky Sports' Danyal Khan is at Manchester United training where Lisandro Martínez returns, but there are a number of notable absentees.",
-  "outlets": [
-   "Sky Sports"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.295288,
-  "first_seen": "2026-12-29T11:52:00Z",
-  "last_updated": "2026-12-29T11:52:00Z",
   "pulse": [
    0,
    0,
@@ -413,7 +650,8 @@
   "id": "c3ee673a450511542576b3d7e0c8488746537cae",
   "article_ids": [
    "c3ee673a450511542576b3d7e0c8488746537cae",
-   "5640fbb3cf630f5ff3f91d5f55f518eb6815329f"
+   "5640fbb3cf630f5ff3f91d5f55f518eb6815329f",
+   "bc8d557e2b51c7f2a118553e005e028ad9afa726"
   ],
   "lead_article_id": "c3ee673a450511542576b3d7e0c8488746537cae",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLW9tVXdDS21hQmJfYm9scWhfVXlKbEN4MUFZQ2NBUkZMRGxzV3hnQ2hYUGlIdEdCUDRidnhia1JiYkVwS1V4QzFWb05BcWw4WG1XOFlwd1ljN0s0LWVwUFlwWG82SDVCeFR5SVBCSVNuaEhoS0J0V0lIWXdpTDMwNzZHOUFYd1VpODBLSXVSZy1HaHNfaHU2X0dOR0J0RGRtLXE5QTc3ZlVMN2FCQ0E",
@@ -430,43 +668,12 @@
   "outlet_count": 2,
   "topics": [
    "transfers",
-   "manager"
+   "manager",
+   "matches"
   ],
-  "score": 1.230064,
+  "score": 0.988186,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-29T12:28:39Z",
-  "pulse": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "72b7d3171a853abaea4ebeb6d2176f44946835b3",
-  "article_ids": [
-   "72b7d3171a853abaea4ebeb6d2176f44946835b3"
-  ],
-  "lead_article_id": "72b7d3171a853abaea4ebeb6d2176f44946835b3",
-  "url": "https://www.skysports.com/football/news/11667/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "How to watch every midweek PL game on Sky Sports this week",
-  "headline": "How to watch every midweek PL game on Sky Sports this week",
-  "rewritten": false,
-  "description": "The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 – and you can watch every match on Sky Sports.",
-  "outlets": [
-   "Sky Sports"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 1.125444,
-  "first_seen": "2026-12-29T07:00:00Z",
-  "last_updated": "2026-12-29T07:00:00Z",
+  "last_updated": "2026-12-29T14:12:15Z",
   "pulse": [
    0,
    0,
@@ -498,7 +705,7 @@
   "topics": [
    "manager"
   ],
-  "score": 1.058099,
+  "score": 0.850036,
   "first_seen": "2026-12-29T11:48:42Z",
   "last_updated": "2026-12-29T11:48:42Z",
   "pulse": [
@@ -532,9 +739,75 @@
   "topics": [
    "transfers"
   ],
-  "score": 1.050748,
+  "score": 0.84413,
   "first_seen": "2026-12-29T11:34:13Z",
   "last_updated": "2026-12-29T11:34:13Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0d1e5e2bf5599655a40600019fe255ebcf486471",
+  "article_ids": [
+   "0d1e5e2bf5599655a40600019fe255ebcf486471"
+  ],
+  "lead_article_id": "0d1e5e2bf5599655a40600019fe255ebcf486471",
+  "url": "https://www.mirror.co.uk/sport/football/news/man-utd-budget-targets-wilcox-38020772",
+  "source_name": "Mirror Football",
+  "first_reported_by": "Mirror Football",
+  "original_headline": "Man Utd's £2m budget constraint to former chief highlights summer transfer nightmare",
+  "headline": "Man Utd's £2m budget constraint to former chief highlights summer transfer nightmare",
+  "rewritten": false,
+  "description": "Manchester United's summer transfer window has been cited as one of the reasons for their season of struggle with their lack of budget and late moves showcasing that",
+  "outlets": [
+   "Mirror Football"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.822554,
+  "first_seen": "2026-12-29T14:45:07Z",
+  "last_updated": "2026-12-29T14:45:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "72b7d3171a853abaea4ebeb6d2176f44946835b3",
+  "article_ids": [
+   "72b7d3171a853abaea4ebeb6d2176f44946835b3"
+  ],
+  "lead_article_id": "72b7d3171a853abaea4ebeb6d2176f44946835b3",
+  "url": "https://www.skysports.com/football/news/11667/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "How to watch every midweek PL game on Sky Sports this week",
+  "headline": "How to watch every midweek PL game on Sky Sports this week",
+  "rewritten": false,
+  "description": "The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 – and you can watch every match on Sky Sports.",
+  "outlets": [
+   "Sky Sports"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.781861,
+  "first_seen": "2026-12-29T07:00:00Z",
+  "last_updated": "2026-12-29T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -566,9 +839,157 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.976912,
+  "score": 0.763879,
   "first_seen": "2026-12-29T09:02:51Z",
   "last_updated": "2026-12-29T09:02:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dd5bed5340e7a62dbc570bd1543fc4f567222792",
+  "article_ids": [
+   "dd5bed5340e7a62dbc570bd1543fc4f567222792"
+  ],
+  "lead_article_id": "dd5bed5340e7a62dbc570bd1543fc4f567222792",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVRabVpKVVF0YWRMcnZUVF95NUgwbllhZE1VOFlZSVdudkFmazF0N2R2YncxZy0ya1NYU0ZtSEswSlhCanZBdHpacFV5TnpNVHZBcEVDQzFURDlNVkhTUHNVTWV2YXM5eVZucE1pLU5qQ0Q0MXF3V25mNDMwd1RtLWplR0M3c1ZGV2xmQnZQR1VpalBaNDJDR3Qtb0JkSUc1VmZqNjRNSUTSAa4BQVVfeXFMTlRucnc4Vkp1UDR2SVl5dVVFRU0weWFaVGoxUjB3bWNfRDRSQ0JJMF9lV3VUX2h1ZE5HZUZsUDRnYVVzbHhDX21XaVB4cDVmR3pPNVBXRzY3d3pLVk9xV1RZUmtTU3M3TDlwUGN6bnBPdktmMDJQaU9ILXNXWk5Md0ZOU0tZRVRTYVoxa1dKV2dNTGdxRXJQNVdtMDNtNkxHb09TWm1zdFg4RTE2OGdR",
+  "source_name": "football.london",
+  "first_reported_by": "football.london",
+  "original_headline": "Man Utd's Conor Gallagher transfer stance after Roberto De Zerbi confirms private talks",
+  "headline": "Man Utd's Conor Gallagher transfer stance after Roberto De Zerbi confirms private talks",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "football.london"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.718399,
+  "first_seen": "2026-12-29T10:03:51Z",
+  "last_updated": "2026-12-29T10:03:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2eb98f827fee02077bfe40c6f6261fa29a243cec",
+  "article_ids": [
+   "2eb98f827fee02077bfe40c6f6261fa29a243cec"
+  ],
+  "lead_article_id": "2eb98f827fee02077bfe40c6f6261fa29a243cec",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUpPMHpaeHdEOFJYZGxpek1lbTNLOTBNTVQxLTN0aldxazZ3Z01OZGlmR25ESEozczBxUGxBcWkxNnhDTWhzaU1IMFJwQXdnYmFNaDRsajNZTW5Ienc2SlI0cVBpWHdQVDVpNFBxODF0aGpmZFAxZy0wVzlGN1lrcUh6Rzh2UnpYZS1peXVJUWk1azFRNUlTMzA1MTA3Uk13S19BaGRkTHh5M0pJczRxdw",
+  "source_name": "Google News (United Women)",
+  "first_reported_by": "Google News (United Women)",
+  "original_headline": "Montserrat Saldivar on Man United Women’s radar after prolific Club América run",
+  "headline": "Montserrat Saldivar on Man United Women’s radar after prolific Club América run",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (United Women)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "women"
+  ],
+  "score": 0.655413,
+  "first_seen": "2026-12-29T09:13:53Z",
+  "last_updated": "2026-12-29T09:13:53Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "eabb7d41c00a4a997daced694e8d11fb49763e23",
+  "article_ids": [
+   "2de07084cee24b0f0e0812da3bb7eb08a21c16ca",
+   "42b872a1b1477f340f727f41d60bcdf1d1c36c95",
+   "94f4871d34d34c6d9caa9a456372de5d49d25526",
+   "4cc0c61088760710c42b6f5bdfa83f2a981a9d1d",
+   "bfbcf754d04844abce2adcaf51cc1980d6c81857",
+   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+   "eabb7d41c00a4a997daced694e8d11fb49763e23",
+   "5877586052b742e61bebb77c432610accfd3ae36"
+  ],
+  "lead_article_id": "4cc0c61088760710c42b6f5bdfa83f2a981a9d1d",
+  "url": "https://www.skysports.com/football/news/11667/13627070/man-utd-vs-nottingham-forest-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction",
+  "source_name": "Sky Sports",
+  "first_reported_by": "Goal",
+  "original_headline": "How to watch Man Utd vs Nottingham Forest",
+  "headline": "How to watch Man Utd vs Nottingham Forest",
+  "rewritten": false,
+  "description": "Manchester United host Nottingham Forest at Old Trafford in a Super Sunday Premier League clash on December 27, live on Sky Sports .",
+  "outlets": [
+   "Club site",
+   "MEN United",
+   "Sky Sports",
+   "Goal"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.501033,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-28T19:27:30Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dacff8c9e397dd4dae0c233ba5702a6f3d69be0e",
+  "article_ids": [
+   "dacff8c9e397dd4dae0c233ba5702a6f3d69be0e",
+   "612478660dc5a26b055836ab9db5a2aafffd8089"
+  ],
+  "lead_article_id": "dacff8c9e397dd4dae0c233ba5702a6f3d69be0e",
+  "url": "https://www.nytimes.com/athletic/7893955/2026/12/28/graham-scott-gomez-havertz-premier-league",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Graham Scott Q&A: Ask ex-referee about Gomez injury row, Havertz goal and more",
+  "headline": "Graham Scott Q&A: Ask ex-referee about Gomez injury row, Havertz goal and more",
+  "rewritten": false,
+  "description": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+  "outlets": [
+   "The Athletic"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "injuries",
+   "matches"
+  ],
+  "score": 0.491764,
+  "first_seen": "2026-12-28T09:54:51Z",
+  "last_updated": "2026-12-29T13:34:20Z",
   "pulse": [
    0,
    0,
@@ -604,43 +1025,9 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.910725,
+  "score": 0.472194,
   "first_seen": "2026-12-28T10:03:30Z",
   "last_updated": "2026-12-28T19:20:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dd5bed5340e7a62dbc570bd1543fc4f567222792",
-  "article_ids": [
-   "dd5bed5340e7a62dbc570bd1543fc4f567222792"
-  ],
-  "lead_article_id": "dd5bed5340e7a62dbc570bd1543fc4f567222792",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVRabVpKVVF0YWRMcnZUVF95NUgwbllhZE1VOFlZSVdudkFmazF0N2R2YncxZy0ya1NYU0ZtSEswSlhCanZBdHpacFV5TnpNVHZBcEVDQzFURDlNVkhTUHNVTWV2YXM5eVZucE1pLU5qQ0Q0MXF3V25mNDMwd1RtLWplR0M3c1ZGV2xmQnZQR1VpalBaNDJDR3Qtb0JkSUc1VmZqNjRNSUTSAa4BQVVfeXFMTlRucnc4Vkp1UDR2SVl5dVVFRU0weWFaVGoxUjB3bWNfRDRSQ0JJMF9lV3VUX2h1ZE5HZUZsUDRnYVVzbHhDX21XaVB4cDVmR3pPNVBXRzY3d3pLVk9xV1RZUmtTU3M3TDlwUGN6bnBPdktmMDJQaU9ILXNXWk5Md0ZOU0tZRVRTYVoxa1dKV2dNTGdxRXJQNVdtMDNtNkxHb09TWm1zdFg4RTE2OGdR",
-  "source_name": "football.london",
-  "first_reported_by": "football.london",
-  "original_headline": "Man Utd's Conor Gallagher transfer stance after Roberto De Zerbi confirms private talks",
-  "headline": "Man Utd's Conor Gallagher transfer stance after Roberto De Zerbi confirms private talks",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "football.london"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.894242,
-  "first_seen": "2026-12-29T10:03:51Z",
-  "last_updated": "2026-12-29T10:03:51Z",
   "pulse": [
    0,
    0,
@@ -672,7 +1059,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.887462,
+  "score": 0.460132,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T17:15:00Z",
   "pulse": [
@@ -687,201 +1074,38 @@
   ]
  },
  {
-  "id": "eabb7d41c00a4a997daced694e8d11fb49763e23",
+  "id": "d7550e0d70b5b242f0e9121a418c730fe831c609",
   "article_ids": [
-   "eabb7d41c00a4a997daced694e8d11fb49763e23",
-   "5877586052b742e61bebb77c432610accfd3ae36"
+   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+   "122a42df39a1bcc1147db7a9f3db4d3fa75fe838",
+   "d7550e0d70b5b242f0e9121a418c730fe831c609",
+   "1dd3842f6e8cd4884d0326ddc448813375ea4156",
+   "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
+   "00caa0789f88f197f8cb61539a696684751469a8"
   ],
-  "lead_article_id": "eabb7d41c00a4a997daced694e8d11fb49763e23",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWprcVl0NGRJN0FPak5sTmRMZ081c3RxUHJ5SDJJTTROUzBJUFpJR3dubkJpM2xkdTQzZkFYcUtKM1pDZlQ4eFV1X0tpQnRGRHdxQWwzT3VxQ2lHSUVUVnk4QU14d25idlBSWTdURVVkX0pqY2laLTlFQmUtdWNEbWNsSEJJM0tBRmZHaXlMRkVpdnc",
-  "source_name": "Club site",
-  "first_reported_by": "Club site",
-  "original_headline": "How to watch and follow Man Utd v Sunderland",
-  "headline": "How to watch and follow Man Utd v Sunderland",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Club site",
-   "Goal"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.886942,
-  "first_seen": "2026-12-28T10:53:00Z",
-  "last_updated": "2026-12-28T19:27:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2eb98f827fee02077bfe40c6f6261fa29a243cec",
-  "article_ids": [
-   "2eb98f827fee02077bfe40c6f6261fa29a243cec"
-  ],
-  "lead_article_id": "2eb98f827fee02077bfe40c6f6261fa29a243cec",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUpPMHpaeHdEOFJYZGxpek1lbTNLOTBNTVQxLTN0aldxazZ3Z01OZGlmR25ESEozczBxUGxBcWkxNnhDTWhzaU1IMFJwQXdnYmFNaDRsajNZTW5Ienc2SlI0cVBpWHdQVDVpNFBxODF0aGpmZFAxZy0wVzlGN1lrcUh6Rzh2UnpYZS1peXVJUWk1azFRNUlTMzA1MTA3Uk13S19BaGRkTHh5M0pJczRxdw",
-  "source_name": "Google News (United Women)",
-  "first_reported_by": "Google News (United Women)",
-  "original_headline": "Montserrat Saldivar on Man United Women’s radar after prolific Club América run",
-  "headline": "Montserrat Saldivar on Man United Women’s radar after prolific Club América run",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (United Women)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "women"
-  ],
-  "score": 0.829341,
-  "first_seen": "2026-12-29T09:13:53Z",
-  "last_updated": "2026-12-29T09:13:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
-  "article_ids": [
-   "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
-   "6b1ac180202aaf0e850aea2484b9d3a0d86bbc10",
-   "0151ce8c1f716bbe33f8b6f3c169a1b9a9992b4e",
-   "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501"
-  ],
-  "lead_article_id": "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+  "lead_article_id": "1dd3842f6e8cd4884d0326ddc448813375ea4156",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
   "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-  "headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+  "first_reported_by": "MEN United",
+  "original_headline": "Pochettino wants Man Utd players to ignore transfer rumours",
+  "headline": "Pochettino wants Man Utd players to ignore transfer rumours",
   "rewritten": false,
-  "description": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+  "description": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
   "outlets": [
    "BBC Sport",
-   "The Guardian",
-   "The Independent"
+   "MEN United",
+   "The Independent",
+   "Goal",
+   "Mirror Football"
   ],
-  "outlet_count": 3,
+  "outlet_count": 5,
   "topics": [
-   "matches"
+   "transfers",
+   "manager"
   ],
-  "score": 0.767247,
+  "score": 0.443928,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-28T12:00:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a1ec9a2a93c1e5ccc2f035fe55b24449643df57e",
-  "article_ids": [
-   "a1ec9a2a93c1e5ccc2f035fe55b24449643df57e"
-  ],
-  "lead_article_id": "a1ec9a2a93c1e5ccc2f035fe55b24449643df57e",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd05oMkRmQThwRU1iU1hmLU9HUDdUZEFyc2ZmbGlDdjExR0tXT0JtT1I2WnhhMkMyeHZPS2ZYd0FXOXNTd0VTbGY3X1ZjNURNSEdDV0FGREJ5bnM2dGFYYXUxdEtYN2VBQ0RtZTNSSjVYWE1ZcFdJSXVjeGl3TGZ6Ykc4cHhkeFR1ZnpV",
-  "source_name": "Club site",
-  "first_reported_by": "Club site",
-  "original_headline": "Martinez back in training before Sunderland",
-  "headline": "Martinez back in training before Sunderland",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Club site"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.74236,
-  "first_seen": "2026-12-28T22:49:14Z",
-  "last_updated": "2026-12-28T22:49:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "article_ids": [
-   "10f66206abbc3fcfa5d1d6037d02f110198fa144"
-  ],
-  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "rewritten": false,
-  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.742074,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2026-12-28T22:48:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4826a8d2134352f91778c182c937da842dbb14b4",
-  "article_ids": [
-   "4826a8d2134352f91778c182c937da842dbb14b4"
-  ],
-  "lead_article_id": "4826a8d2134352f91778c182c937da842dbb14b4",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTVoTmRhdE0xcDNZd3g5UWQ2LXFuY2kxVnlXTVZyeGU3ZFJ0NVRQUHR0bzROeUJnbS1rWS13eVhuLTZWS283S2xSTnBDWFI1R0dPSVNTVDE5aUFKZW1PQkx2VzdtdnBtZ19iQlAyVWxkTUxxTmFBUlNrSnBzd3l2bG5UNERCMFlFeC1CUGlWR2VxSjQ",
-  "source_name": "The Times",
-  "first_reported_by": "The Times",
-  "original_headline": "Arsenal to join Manchester United and Liverpool in the 6,000 club",
-  "headline": "Arsenal to join Manchester United and Liverpool in the 6,000 club",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Times"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.634029,
-  "first_seen": "2026-12-28T21:00:00Z",
-  "last_updated": "2026-12-28T21:00:00Z",
+  "last_updated": "2026-12-28T18:53:15Z",
   "pulse": [
    0,
    0,
@@ -914,7 +1138,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.631822,
+  "score": 0.39294,
   "first_seen": "2026-12-28T11:00:37Z",
   "last_updated": "2026-12-29T05:05:01Z",
   "pulse": [
@@ -929,30 +1153,26 @@
   ]
  },
  {
-  "id": "dacff8c9e397dd4dae0c233ba5702a6f3d69be0e",
+  "id": "a1ec9a2a93c1e5ccc2f035fe55b24449643df57e",
   "article_ids": [
-   "dacff8c9e397dd4dae0c233ba5702a6f3d69be0e",
-   "612478660dc5a26b055836ab9db5a2aafffd8089"
+   "a1ec9a2a93c1e5ccc2f035fe55b24449643df57e"
   ],
-  "lead_article_id": "dacff8c9e397dd4dae0c233ba5702a6f3d69be0e",
-  "url": "https://www.nytimes.com/athletic/7893955/2026/12/28/graham-scott-gomez-havertz-premier-league",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "Graham Scott Q&A: Ask ex-referee about Gomez injury row, Havertz goal and more",
-  "headline": "Graham Scott Q&A: Ask ex-referee about Gomez injury row, Havertz goal and more",
+  "lead_article_id": "a1ec9a2a93c1e5ccc2f035fe55b24449643df57e",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd05oMkRmQThwRU1iU1hmLU9HUDdUZEFyc2ZmbGlDdjExR0tXT0JtT1I2WnhhMkMyeHZPS2ZYd0FXOXNTd0VTbGY3X1ZjNURNSEdDV0FGREJ5bnM2dGFYYXUxdEtYN2VBQ0RtZTNSSjVYWE1ZcFdJSXVjeGl3TGZ6Ykc4cHhkeFR1ZnpV",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Martinez back in training before Sunderland",
+  "headline": "Martinez back in training before Sunderland",
   "rewritten": false,
-  "description": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+  "description": "",
   "outlets": [
-   "The Athletic"
+   "Club site"
   ],
   "outlet_count": 1,
-  "topics": [
-   "injuries",
-   "matches"
-  ],
-  "score": 0.612133,
-  "first_seen": "2026-12-28T09:54:51Z",
-  "last_updated": "2026-12-29T13:34:20Z",
+  "topics": [],
+  "score": 0.3849,
+  "first_seen": "2026-12-28T22:49:14Z",
+  "last_updated": "2026-12-28T22:49:14Z",
   "pulse": [
    0,
    0,
@@ -960,7 +1180,39 @@
    0,
    0,
    0,
-   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4826a8d2134352f91778c182c937da842dbb14b4",
+  "article_ids": [
+   "4826a8d2134352f91778c182c937da842dbb14b4"
+  ],
+  "lead_article_id": "4826a8d2134352f91778c182c937da842dbb14b4",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTVoTmRhdE0xcDNZd3g5UWQ2LXFuY2kxVnlXTVZyeGU3ZFJ0NVRQUHR0bzROeUJnbS1rWS13eVhuLTZWS283S2xSTnBDWFI1R0dPSVNTVDE5aUFKZW1PQkx2VzdtdnBtZ19iQlAyVWxkTUxxTmFBUlNrSnBzd3l2bG5UNERCMFlFeC1CUGlWR2VxSjQ",
+  "source_name": "The Times",
+  "first_reported_by": "The Times",
+  "original_headline": "Arsenal to join Manchester United and Liverpool in the 6,000 club",
+  "headline": "Arsenal to join Manchester United and Liverpool in the 6,000 club",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Times"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.328732,
+  "first_seen": "2026-12-28T21:00:00Z",
+  "last_updated": "2026-12-28T21:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -976,8 +1228,6 @@
    "bdab8bca1f7f46ff59b992354c787cc5e399bdd9",
    "bd536b405b21e46ae912e318cd3f60db150c9b08",
    "468e23a5820bfd846b1a00c46b97aaf099e1eb91",
-   "12a2ded607f0ab0e715f074b443b10a82c946481",
-   "a38ce8c1251a25192a466f2a07d5bdaf93d20909",
    "eb5e37c3275d7a6e7a396bc62140fd7c848b3a7e",
    "87f95ac18cd0bb55da78d225a0b03002b00990c1",
    "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
@@ -1003,7 +1253,7 @@
    "matches",
    "injuries"
   ],
-  "score": 0.578897,
+  "score": 0.300147,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-28T13:28:17Z",
   "pulse": [
@@ -1037,7 +1287,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.560768,
+  "score": 0.290748,
   "first_seen": "2026-12-28T21:53:56Z",
   "last_updated": "2026-12-28T21:53:56Z",
   "pulse": [
@@ -1074,9 +1324,47 @@
   "topics": [
    "matches"
   ],
-  "score": 0.540204,
+  "score": 0.280085,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-28T15:29:44Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3692c69697e1cf26f9b7e7a6ce3283be2c0d2b35",
+  "article_ids": [
+   "3692c69697e1cf26f9b7e7a6ce3283be2c0d2b35",
+   "75912a0f2c99354e5323913c3820b16b2a21aaa1",
+   "e624ce549e3a8606faaf991b98e14b3fcdca1fd4"
+  ],
+  "lead_article_id": "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cw6227em3z47o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "Mirror Football",
+  "original_headline": "'Pochettino doesn't care what ex-Manchester United players say'",
+  "headline": "'Pochettino doesn't care what ex-Manchester United players say'",
+  "rewritten": false,
+  "description": "Mark Ogden and Nedum Onuoha think Mauricio Pochettino is better equipped than his predecessors to handle the pressure of managing Manchester United.",
+  "outlets": [
+   "BBC Sport",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "manager"
+  ],
+  "score": 0.2699,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-28T12:33:10Z",
   "pulse": [
    0,
    0,
@@ -1127,7 +1415,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.51706,
+  "score": 0.268086,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T19:43:58Z",
   "pulse": [
@@ -1159,7 +1447,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.515664,
+  "score": 0.267362,
   "first_seen": "2026-12-28T20:55:52Z",
   "last_updated": "2026-12-28T20:55:52Z",
   "pulse": [
@@ -1193,7 +1481,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.471366,
+  "score": 0.244394,
   "first_seen": "2026-12-28T19:53:40Z",
   "last_updated": "2026-12-28T19:53:40Z",
   "pulse": [
@@ -1208,30 +1496,44 @@
   ]
  },
  {
-  "id": "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
+  "id": "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
   "article_ids": [
-   "2848dc3a5e8906ffe2613498d0c1d7d65ba48942"
+   "cc98e18fd9008904d3763e80e28508c42b64b4f7",
+   "28b9e567d686be1681f96e816845f223d490bb2c",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
+   "08154f2c4d96821d33ebebe262b094d738aa9bb2",
+   "508b5e26e47e346959da42b0dabe55030a99e083",
+   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
+   "fef31c236d70a5cf3e811dd24ac415a79a95f17c",
+   "60ea8213792d7ff784a7edebed305252e2cbba72",
+   "a246511d2309b3f135c613c150184a72e950adb3"
   ],
-  "lead_article_id": "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-balde-35112073",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Jorge Mendes rules out Man United signing as Mauricio Pochettino hit with another transfer blow",
-  "headline": "Jorge Mendes rules out Man United signing as Mauricio Pochettino hit with another transfer blow",
+  "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+  "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+  "source_name": "The Guardian",
+  "first_reported_by": "Goal",
+  "original_headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
   "rewritten": false,
-  "description": "The super-agent has spoken as Manchester United gear up for a crucial transfer window",
+  "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
   "outlets": [
-   "MEN United"
+   "BBC Sport",
+   "The Guardian",
+   "MEN United",
+   "Sky Sports",
+   "The Independent",
+   "Goal"
   ],
-  "outlet_count": 1,
+  "outlet_count": 6,
   "topics": [
-   "transfers",
-   "injuries",
-   "manager"
+   "manager",
+   "transfers"
   ],
-  "score": 0.466241,
-  "first_seen": "2026-12-28T17:27:08Z",
-  "last_updated": "2026-12-28T17:27:08Z",
+  "score": 0.241418,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-28T11:03:54Z",
   "pulse": [
    0,
    0,
@@ -1263,7 +1565,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.462589,
+  "score": 0.239844,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -1295,7 +1597,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.432101,
+  "score": 0.224036,
   "first_seen": "2026-12-28T20:15:00Z",
   "last_updated": "2026-12-28T20:15:00Z",
   "pulse": [
@@ -1334,7 +1636,7 @@
    "matches",
    "manager"
   ],
-  "score": 0.421501,
+  "score": 0.218541,
   "first_seen": "2026-12-25T10:55:00Z",
   "last_updated": "2026-12-28T06:22:22Z",
   "pulse": [
@@ -1349,45 +1651,33 @@
   ]
  },
  {
-  "id": "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
+  "id": "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
   "article_ids": [
-   "cc98e18fd9008904d3763e80e28508c42b64b4f7",
-   "28b9e567d686be1681f96e816845f223d490bb2c",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
-   "08154f2c4d96821d33ebebe262b094d738aa9bb2",
-   "508b5e26e47e346959da42b0dabe55030a99e083",
-   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
-   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
-   "122a42df39a1bcc1147db7a9f3db4d3fa75fe838",
-   "fef31c236d70a5cf3e811dd24ac415a79a95f17c",
-   "60ea8213792d7ff784a7edebed305252e2cbba72",
-   "a246511d2309b3f135c613c150184a72e950adb3"
+   "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
+   "62a3b576fa5c442e8a2419a4a42ff5d3375dfbac",
+   "fa464d6cda67905061eb513a38bef2e3e46f8197",
+   "29ce946b2ba054358cf449cbf2af0e234ec069ac",
+   "17749c9941b65a340534990ea9a251eb464477e9",
+   "4c04b2458f4ead157625fe14520f6596b2eb9eeb"
   ],
-  "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-  "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-  "source_name": "The Guardian",
-  "first_reported_by": "Goal",
-  "original_headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-  "headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "lead_article_id": "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
+  "url": "https://www.nytimes.com/athletic/7862773/2026/12/27/transfer-tiers-transfer-latest-january-window-2027",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Introducing The Athletic's January 2027 Transfer Tiers, our expert view on the top targets",
+  "headline": "Introducing The Athletic's January 2027 Transfer Tiers, our expert view on the top targets",
   "rewritten": false,
-  "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
+  "description": "Welcome to The Athletic's Transfer Tiers for the 2027 January window",
   "outlets": [
-   "BBC Sport",
-   "The Guardian",
-   "MEN United",
-   "Sky Sports",
-   "The Independent",
-   "Goal"
+   "The Athletic"
   ],
-  "outlet_count": 6,
+  "outlet_count": 1,
   "topics": [
-   "manager",
    "transfers"
   ],
-  "score": 0.405737,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-28T11:03:54Z",
+  "score": 0.214622,
+  "first_seen": "2026-12-27T05:12:22Z",
+  "last_updated": "2026-12-29T12:00:54Z",
   "pulse": [
    0,
    0,
@@ -1420,7 +1710,7 @@
    "matches",
    "women"
   ],
-  "score": 0.40352,
+  "score": 0.209217,
   "first_seen": "2026-12-28T15:47:05Z",
   "last_updated": "2026-12-28T15:47:05Z",
   "pulse": [
@@ -1455,9 +1745,46 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.401727,
+  "score": 0.208288,
   "first_seen": "2026-12-28T11:36:00Z",
   "last_updated": "2026-12-28T17:48:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
+  "article_ids": [
+   "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
+   "6b1ac180202aaf0e850aea2484b9d3a0d86bbc10",
+   "0151ce8c1f716bbe33f8b6f3c169a1b9a9992b4e"
+  ],
+  "lead_article_id": "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+  "headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+  "rewritten": false,
+  "description": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+  "outlets": [
+   "BBC Sport",
+   "The Independent"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.197233,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-28T09:05:54Z",
   "pulse": [
    0,
    0,
@@ -1488,7 +1815,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.364577,
+  "score": 0.189026,
   "first_seen": "2026-12-28T16:55:46Z",
   "last_updated": "2026-12-28T16:55:46Z",
   "pulse": [
@@ -1503,36 +1830,31 @@
   ]
  },
  {
-  "id": "fb20bc776be28e93b980bbc0565adffcd1c80eac",
+  "id": "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2",
   "article_ids": [
-   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a",
-   "643aa2231d0885b23e7919aee711ebc6310253bb",
-   "fb20bc776be28e93b980bbc0565adffcd1c80eac",
-   "68bdd77242b8d14b853f061dbbe2f780a8ef051c",
-   "c33be7344dbb9de03c1dd87a565c261371686619"
+   "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2",
+   "3c0116488afd96e2256c3bce73261bfaa0d4c695",
+   "f6e46d3fc314d3ad47e3b632b052649aafa51b60"
   ],
-  "lead_article_id": "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a",
-  "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-  "headline": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+  "lead_article_id": "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1VqbWpXQy1CaFRZMmEySG5ja0dWd1UyMmdxSEVhU1VWSVdWc2NMUDd5V2FKcXVaOGQtQVpIMkRyMzJ3LW1BNEZhR2JCMU1hZ2VPVFQ4a1A5eDVFdktwRW1Hb1ZsN282bnplejNWVl9CU0MtM2FzMHc4UjZGek9Sd01pTHQ5WnZnelhKLS1GWlRfajhYenBsZjdWSzhyM2xEZi11Rm1qZ0hNcnNrbUJ6c1FrOFVsbUNFSWRmRnUzLXI2Si1qdnc",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "A terrifying coincidence: Lazio revive Manchester United's relegation nightmare",
+  "headline": "A terrifying coincidence: Lazio revive Manchester United's relegation nightmare",
   "rewritten": false,
-  "description": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to…",
+  "description": "",
   "outlets": [
-   "The Guardian",
-   "MEN United",
-   "The Athletic",
-   "Goal",
-   "Mirror Football"
+   "Goal"
   ],
-  "outlet_count": 5,
+  "outlet_count": 1,
   "topics": [
-   "transfers"
+   "transfers",
+   "matches"
   ],
-  "score": 0.360891,
+  "score": 0.187447,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-28T06:07:36Z",
+  "last_updated": "2026-12-29T08:19:14Z",
   "pulse": [
    0,
    0,
@@ -1564,7 +1886,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.318201,
+  "score": 0.164982,
   "first_seen": "2026-12-28T12:02:20Z",
   "last_updated": "2026-12-28T12:02:20Z",
   "pulse": [
@@ -1602,9 +1924,47 @@
    "matches",
    "transfers"
   ],
-  "score": 0.302857,
+  "score": 0.157026,
   "first_seen": "2026-12-23T04:21:47Z",
   "last_updated": "2026-12-28T13:18:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fb20bc776be28e93b980bbc0565adffcd1c80eac",
+  "article_ids": [
+   "fb20bc776be28e93b980bbc0565adffcd1c80eac",
+   "68bdd77242b8d14b853f061dbbe2f780a8ef051c",
+   "c33be7344dbb9de03c1dd87a565c261371686619"
+  ],
+  "lead_article_id": "fb20bc776be28e93b980bbc0565adffcd1c80eac",
+  "url": "https://www.nytimes.com/athletic/7884943/2026/12/26/manchester-united-hojlund-chelsea-jackson-delap",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Elite clubs have a striker problem. They are obsessed with potential over potency",
+  "headline": "Elite clubs have a striker problem. They are obsessed with potential over potency",
+  "rewritten": false,
+  "description": "Manchester United are struggling for goals. The number of reliable, available options may be even smaller than they imagined",
+  "outlets": [
+   "MEN United",
+   "The Athletic",
+   "Mirror Football"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.156469,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-28T06:07:36Z",
   "pulse": [
    0,
    0,
@@ -1636,7 +1996,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.290704,
+  "score": 0.150724,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
   "pulse": [
@@ -1672,7 +2032,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.285155,
+  "score": 0.147848,
   "first_seen": "2026-12-26T09:03:36Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -1704,50 +2064,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.283151,
+  "score": 0.146808,
   "first_seen": "2026-12-28T14:00:44Z",
   "last_updated": "2026-12-28T14:00:44Z",
   "pulse": [
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
-  "article_ids": [
-   "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
-   "62a3b576fa5c442e8a2419a4a42ff5d3375dfbac",
-   "fa464d6cda67905061eb513a38bef2e3e46f8197",
-   "29ce946b2ba054358cf449cbf2af0e234ec069ac",
-   "17749c9941b65a340534990ea9a251eb464477e9",
-   "4c04b2458f4ead157625fe14520f6596b2eb9eeb"
-  ],
-  "lead_article_id": "c956e1997c8c94b1fd46e0b104b9fc352b77701b",
-  "url": "https://www.nytimes.com/athletic/7862773/2026/12/27/transfer-tiers-transfer-latest-january-window-2027",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "Introducing The Athletic's January 2027 Transfer Tiers, our expert view on the top targets",
-  "headline": "Introducing The Athletic's January 2027 Transfer Tiers, our expert view on the top targets",
-  "rewritten": false,
-  "description": "Welcome to The Athletic's Transfer Tiers for the 2027 January window",
-  "outlets": [
-   "The Athletic"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.267155,
-  "first_seen": "2026-12-27T05:12:22Z",
-  "last_updated": "2026-12-29T12:00:54Z",
-  "pulse": [
-   1,
    0,
    0,
    0,
@@ -1779,7 +2100,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.25557,
+  "score": 0.132508,
   "first_seen": "2026-12-27T19:03:32Z",
   "last_updated": "2026-12-28T05:22:39Z",
   "pulse": [
@@ -1794,18 +2115,16 @@
   ]
  },
  {
-  "id": "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2",
+  "id": "12065e931dc40dc317042fd2770494c8fec5fb15",
   "article_ids": [
-   "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2",
-   "3c0116488afd96e2256c3bce73261bfaa0d4c695",
-   "f6e46d3fc314d3ad47e3b632b052649aafa51b60"
+   "12065e931dc40dc317042fd2770494c8fec5fb15"
   ],
-  "lead_article_id": "cd6bda4d908cb0d9f658ffe16a11a9201b0441b2",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1VqbWpXQy1CaFRZMmEySG5ja0dWd1UyMmdxSEVhU1VWSVdWc2NMUDd5V2FKcXVaOGQtQVpIMkRyMzJ3LW1BNEZhR2JCMU1hZ2VPVFQ4a1A5eDVFdktwRW1Hb1ZsN282bnplejNWVl9CU0MtM2FzMHc4UjZGek9Sd01pTHQ5WnZnelhKLS1GWlRfajhYenBsZjdWSzhyM2xEZi11Rm1qZ0hNcnNrbUJ6c1FrOFVsbUNFSWRmRnUzLXI2Si1qdnc",
+  "lead_article_id": "12065e931dc40dc317042fd2770494c8fec5fb15",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0JzcTl6QU4yT3Q5bnFEREpnenRHMDliUkllR0owU1pBdEpLOHNTQy1haWx6TTRidGRWYW5qS2QwWWh3Nl8xTERlVmMyRmN0ZEZZanV4cUVJOEg3Y0VkX1VRMnljSU9CNjhDY243SUlWZ3JaR1JzcVZoMlA0UUxVVzBWQnJaWXRfUTVKRUNoc2liYVdyUW42ZnBGaVJPbEtMRUxFV0ljNUVGdzcwbkR3aC1tRDAtV0ljbGdn",
   "source_name": "Goal",
   "first_reported_by": "Goal",
-  "original_headline": "A terrifying coincidence: Lazio revive Manchester United's relegation nightmare",
-  "headline": "A terrifying coincidence: Lazio revive Manchester United's relegation nightmare",
+  "original_headline": "Mauricio Pochettino eyes reunion as Man Utd boss urges swoop for 'priceless' £35m Tottenham star",
+  "headline": "Mauricio Pochettino eyes reunion as Man Utd boss urges swoop for 'priceless' £35m Tottenham star",
   "rewritten": false,
   "description": "",
   "outlets": [
@@ -1814,11 +2133,11 @@
   "outlet_count": 1,
   "topics": [
    "transfers",
-   "matches"
+   "manager"
   ],
-  "score": 0.250003,
+  "score": 0.128526,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-29T08:19:14Z",
+  "last_updated": "2026-12-28T12:28:38Z",
   "pulse": [
    0,
    0,
@@ -1853,7 +2172,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.246579,
+  "score": 0.127847,
   "first_seen": "2026-12-27T13:45:00Z",
   "last_updated": "2026-12-28T08:22:00Z",
   "pulse": [
@@ -1885,50 +2204,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.244828,
+  "score": 0.126939,
   "first_seen": "2026-12-28T10:01:04Z",
   "last_updated": "2026-12-28T10:01:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d7550e0d70b5b242f0e9121a418c730fe831c609",
-  "article_ids": [
-   "d7550e0d70b5b242f0e9121a418c730fe831c609",
-   "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-   "3692c69697e1cf26f9b7e7a6ce3283be2c0d2b35",
-   "75912a0f2c99354e5323913c3820b16b2a21aaa1",
-   "e624ce549e3a8606faaf991b98e14b3fcdca1fd4"
-  ],
-  "lead_article_id": "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "Goal",
-  "original_headline": "Pochettino wants Man Utd players to ignore transfer rumours",
-  "headline": "Pochettino wants Man Utd players to ignore transfer rumours",
-  "rewritten": false,
-  "description": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-  "outlets": [
-   "BBC Sport",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "manager",
-   "transfers"
-  ],
-  "score": 0.238794,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-28T12:33:10Z",
   "pulse": [
    0,
    0,
@@ -1958,7 +2236,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.221636,
+  "score": 0.114914,
   "first_seen": "2026-12-28T08:52:09Z",
   "last_updated": "2026-12-28T08:52:09Z",
   "pulse": [
@@ -1992,7 +2270,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.179209,
+  "score": 0.092917,
   "first_seen": "2026-12-28T10:05:32Z",
   "last_updated": "2026-12-28T10:05:32Z",
   "pulse": [
@@ -2029,58 +2307,9 @@
    "transfers",
    "matches"
   ],
-  "score": 0.167319,
+  "score": 0.086752,
   "first_seen": "2026-12-27T17:18:03Z",
   "last_updated": "2026-12-28T15:15:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d076451570249eab683428a35a5b4277c494726f",
-  "article_ids": [
-   "4db398119723c6ea8056bcb57a41d7bccac2d6ed",
-   "d076451570249eab683428a35a5b4277c494726f",
-   "5cce9fc6ea05acd17b4d5bb4aa1b1ac827365755",
-   "df01cb657434f3e527dd48da70bfa72f45d74478",
-   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-   "3509ecd16a045fa373305f1059f29a69623ab40c",
-   "df574e90066d4bea1b2ff99dd54daeaf4b3b336e",
-   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
-   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-   "3601b05d9bce0453095fe23fec96c38e3222c0fd",
-   "55c557d8cfd5371e6232e6cf2b67360963ba7433",
-   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
-   "d04edd33a0e049325c5cbf73dbb025d97580d14d"
-  ],
-  "lead_article_id": "4db398119723c6ea8056bcb57a41d7bccac2d6ed",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-signing-35084334",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Man United's first January transfer 'decided' Mauricio Pochettino adds £51m striker to squad",
-  "headline": "Man United's first January transfer 'decided' Mauricio Pochettino adds £51m striker to squad",
-  "rewritten": false,
-  "description": "Manchester United enter the January transfer window needing to spend big to improve their squad and avoid Premier League relegation",
-  "outlets": [
-   "MEN United",
-   "The Athletic",
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.160945,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -2110,93 +2339,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160511,
+  "score": 0.083222,
   "first_seen": "2026-12-28T05:08:42Z",
   "last_updated": "2026-12-28T05:08:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "66b4eb8ce32a12bd358c9c5cefeb36ee2b32d482",
-  "article_ids": [
-   "66b4eb8ce32a12bd358c9c5cefeb36ee2b32d482",
-   "2de07084cee24b0f0e0812da3bb7eb08a21c16ca",
-   "42b872a1b1477f340f727f41d60bcdf1d1c36c95",
-   "b9b98a048ada2b83ccc301b65958dc789c366bd1",
-   "94f4871d34d34c6d9caa9a456372de5d49d25526",
-   "4cc0c61088760710c42b6f5bdfa83f2a981a9d1d",
-   "bfbcf754d04844abce2adcaf51cc1980d6c81857",
-   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433"
-  ],
-  "lead_article_id": "b9b98a048ada2b83ccc301b65958dc789c366bd1",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDZQSDVnYzVyZjlEYU1vX2h2T3BQS3lhOVZvbGJObTAzOHBONS1iZzhCSUJkRkJ4MUFQZ296Q05JQXRvOXByZnBvbU55N1dfOGcwVXVrbldrZ1EzTmF6YVJGZXMyNC1wcWpSb1hlSWhnNkxmRXFtLVQ3NVU5QXNCcXhDWDhwMF9qTHZ4a0NqdWZwOU96bzQ3UGl4cTd2dGU5VmZ6cy1Kcw",
-  "source_name": "The Telegraph",
-  "first_reported_by": "Goal",
-  "original_headline": "Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match",
-  "headline": "Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "MEN United",
-   "Sky Sports",
-   "The Telegraph",
-   "Goal"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.107975,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-27T13:27:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e2ea595f1ff28264cdbcd9b6ecd69f07cabcbb80",
-  "article_ids": [
-   "e2ea595f1ff28264cdbcd9b6ecd69f07cabcbb80",
-   "24e15f3c9a16524f715591fa0356e3f2fd7284af",
-   "02dc73aa059424a1e21f3326d372b89da1a15ffb",
-   "12065e931dc40dc317042fd2770494c8fec5fb15"
-  ],
-  "lead_article_id": "24e15f3c9a16524f715591fa0356e3f2fd7284af",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQkp0M0szd0wwMk1kd2p5VkZ4SkhEd2Y3NkpPbnE1SS1Lbm1hZFhEbk5UR3VZRXB0ZzdobVJpVlV2QkRuZ2V2cVFMZ3dMTFduWEpBdFVPWVpSWWwxSHFNVzBSLUFpbDVSV05rWmpCV2gtMFdCazljTk5fLUxiRkt0TkxIUGt1bWFKYXNPejk4WDQ1Sk9FRDBaUWVLREtuWk9mNGJpMGJtQzF6dw",
-  "source_name": "The Telegraph",
-  "first_reported_by": "Goal",
-  "original_headline": "Pochettino wants Premier League-proven players to answer Man Utd’s SOS",
-  "headline": "Pochettino wants Premier League-proven players to answer Man Utd’s SOS",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Telegraph",
-   "Goal"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "manager",
-   "transfers",
-   "matches"
-  ],
-  "score": 0.096983,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-28T12:28:38Z",
   "pulse": [
    0,
    0,
@@ -2226,7 +2371,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.083122,
+  "score": 0.043097,
   "first_seen": "2026-12-27T21:33:00Z",
   "last_updated": "2026-12-27T21:33:00Z",
   "pulse": [
@@ -2261,7 +2406,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.080834,
+  "score": 0.041911,
   "first_seen": "2026-12-22T05:13:22Z",
   "last_updated": "2026-12-28T05:12:58Z",
   "pulse": [
@@ -2293,7 +2438,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.078695,
+  "score": 0.040802,
   "first_seen": "2026-12-27T20:55:06Z",
   "last_updated": "2026-12-27T20:55:06Z",
   "pulse": [
@@ -2327,7 +2472,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.076726,
+  "score": 0.039781,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
@@ -2361,7 +2506,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.075611,
+  "score": 0.039203,
   "first_seen": "2026-12-27T22:46:23Z",
   "last_updated": "2026-12-27T22:46:23Z",
   "pulse": [
@@ -2393,7 +2538,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.074344,
+  "score": 0.038546,
   "first_seen": "2026-12-27T20:15:43Z",
   "last_updated": "2026-12-27T20:15:43Z",
   "pulse": [
@@ -2427,7 +2572,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.073238,
+  "score": 0.037972,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T20:05:20Z",
   "pulse": [
@@ -2462,7 +2607,7 @@
   "topics": [
    "academy"
   ],
-  "score": 0.067933,
+  "score": 0.035222,
   "first_seen": "2026-12-27T18:10:56Z",
   "last_updated": "2026-12-27T19:44:26Z",
   "pulse": [
@@ -2479,23 +2624,24 @@
  {
   "id": "c1efd4a4ae993aae7069ce3f2385f1308f265f8d",
   "article_ids": [
+   "a66d09238420c56ade758095fbec4f1743065e57",
    "c1efd4a4ae993aae7069ce3f2385f1308f265f8d"
   ],
-  "lead_article_id": "c1efd4a4ae993aae7069ce3f2385f1308f265f8d",
-  "url": "https://www.skysports.com/watch/video/13627924/gary-neville-when-the-team-news-i-feared-the-worst",
+  "lead_article_id": "a66d09238420c56ade758095fbec4f1743065e57",
+  "url": "https://www.skysports.com/watch/video/13627918/gary-neville-identifies-manchester-uniteds-january-transfer-window-priorities",
   "source_name": "Sky Sports",
   "first_reported_by": "Sky Sports",
-  "original_headline": "Gary Neville praises Man Utd defence after first PL clean sheet: I feared the worst!",
-  "headline": "Gary Neville praises Man Utd defence after first PL clean sheet: I feared the worst!",
+  "original_headline": "Neville: Man Utd need two defenders in January",
+  "headline": "Neville: Man Utd need two defenders in January",
   "rewritten": false,
-  "description": "Speaking on the Gary Neville podcast, Gary Neville says that when he saw Manchester United's back four on the team sheet, he 'feared the worst', but United's performance was 'the most comfortable' he has seen them all…",
+  "description": "Gary Neville believes Manchester United need to sign a centre-back and a full-back in January and explains why an experienced defender could provide an ideal short-term solution.",
   "outlets": [
    "Sky Sports"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067418,
-  "first_seen": "2026-12-27T18:55:00Z",
+  "score": 0.034737,
+  "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T19:08:00Z",
   "pulse": [
    0,
@@ -2526,7 +2672,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060638,
+  "score": 0.03144,
   "first_seen": "2026-12-27T20:13:34Z",
   "last_updated": "2026-12-27T20:13:34Z",
   "pulse": [
@@ -2560,7 +2706,7 @@
   "topics": [
    "fans"
   ],
-  "score": 0.059469,
+  "score": 0.030834,
   "first_seen": "2026-12-27T16:40:52Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -2594,9 +2740,48 @@
   "topics": [
    "manager"
   ],
-  "score": 0.059273,
+  "score": 0.030732,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T19:57:48Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fe12d2efbf7f88aaf665a068697698aa2957dd78",
+  "article_ids": [
+   "b9b98a048ada2b83ccc301b65958dc789c366bd1",
+   "12a2ded607f0ab0e715f074b443b10a82c946481",
+   "fe12d2efbf7f88aaf665a068697698aa2957dd78",
+   "74ef2961b4832cc9f5660e4bfd17d03abfa440c4",
+   "a38ce8c1251a25192a466f2a07d5bdaf93d20909"
+  ],
+  "lead_article_id": "b9b98a048ada2b83ccc301b65958dc789c366bd1",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDZQSDVnYzVyZjlEYU1vX2h2T3BQS3lhOVZvbGJObTAzOHBONS1iZzhCSUJkRkJ4MUFQZ296Q05JQXRvOXByZnBvbU55N1dfOGcwVXVrbldrZ1EzTmF6YVJGZXMyNC1wcWpSb1hlSWhnNkxmRXFtLVQ3NVU5QXNCcXhDWDhwMF9qTHZ4a0NqdWZwOU96bzQ3UGl4cTd2dGU5VmZ6cy1Kcw",
+  "source_name": "The Telegraph",
+  "first_reported_by": "The Telegraph",
+  "original_headline": "Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match",
+  "headline": "Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Telegraph",
+   "Goal"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.029746,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-27T14:04:01Z",
   "pulse": [
    0,
    0,
@@ -2638,7 +2823,7 @@
    "fans",
    "matches"
   ],
-  "score": 0.054381,
+  "score": 0.028196,
   "first_seen": "2026-12-23T04:21:47Z",
   "last_updated": "2026-12-27T14:14:32Z",
   "pulse": [
@@ -2675,7 +2860,7 @@
    "fans",
    "ownership"
   ],
-  "score": 0.053871,
+  "score": 0.027931,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
@@ -2707,7 +2892,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.05167,
+  "score": 0.02679,
   "first_seen": "2026-12-27T16:03:46Z",
   "last_updated": "2026-12-27T16:03:46Z",
   "pulse": [
@@ -2741,7 +2926,7 @@
   "topics": [
    "ownership"
   ],
-  "score": 0.045109,
+  "score": 0.023388,
   "first_seen": "2026-12-27T16:48:42Z",
   "last_updated": "2026-12-27T16:48:42Z",
   "pulse": [
@@ -2773,7 +2958,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.041084,
+  "score": 0.021301,
   "first_seen": "2026-12-27T13:25:00Z",
   "last_updated": "2026-12-27T13:25:00Z",
   "pulse": [
@@ -2809,44 +2994,9 @@
   "topics": [
    "manager"
   ],
-  "score": 0.034937,
+  "score": 0.018114,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-27T20:59:17Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fe12d2efbf7f88aaf665a068697698aa2957dd78",
-  "article_ids": [
-   "fe12d2efbf7f88aaf665a068697698aa2957dd78",
-   "74ef2961b4832cc9f5660e4bfd17d03abfa440c4"
-  ],
-  "lead_article_id": "fe12d2efbf7f88aaf665a068697698aa2957dd78",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzdVVjFfaTh5eTkzWF9RUzB6Q2lNUF82em80UXVkR3R1b3ozM1BJUkRhOERaM0RnXzNINGJLd3p3NUJ2WEhrMDRuYXZTaDNoMjdQaHVselNXWVdfSXdZVGpYbnFTd1ViR0puRXRUMkFndGxUX3pNZG9FS0hRWEtjMGprbWpNYVBWSEk1UUc4U3ZDWXFWSUln",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Man United vs Nottingham Forest Offer: Get £30 in free bets with Paddy Power",
-  "headline": "Man United vs Nottingham Forest Offer: Get £30 in free bets with Paddy Power",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.034536,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-27T13:46:02Z",
   "pulse": [
    0,
    0,
@@ -2876,7 +3026,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024307,
+  "score": 0.012603,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
   "pulse": [
@@ -2908,7 +3058,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023567,
+  "score": 0.012219,
   "first_seen": "2026-12-27T09:19:06Z",
   "last_updated": "2026-12-27T09:19:06Z",
   "pulse": [
@@ -2942,7 +3092,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.022383,
+  "score": 0.011605,
   "first_seen": "2026-12-27T08:43:25Z",
   "last_updated": "2026-12-27T08:43:25Z",
   "pulse": [
@@ -2976,7 +3126,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.020188,
+  "score": 0.010467,
   "first_seen": "2026-12-27T05:12:59Z",
   "last_updated": "2026-12-27T05:12:59Z",
   "pulse": [
@@ -3008,7 +3158,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019991,
+  "score": 0.010365,
   "first_seen": "2026-12-27T05:06:11Z",
   "last_updated": "2026-12-27T05:06:11Z",
   "pulse": [
@@ -3042,7 +3192,7 @@
   "topics": [
    "manager"
   ],
-  "score": 0.015731,
+  "score": 0.008156,
   "first_seen": "2026-12-23T13:09:06Z",
   "last_updated": "2026-12-27T02:20:13Z",
   "pulse": [
@@ -3074,7 +3224,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014648,
+  "score": 0.007595,
   "first_seen": "2026-12-27T01:30:49Z",
   "last_updated": "2026-12-27T01:30:49Z",
   "pulse": [
@@ -3106,7 +3256,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013778,
+  "score": 0.007144,
   "first_seen": "2026-12-27T00:48:25Z",
   "last_updated": "2026-12-27T00:48:25Z",
   "pulse": [
@@ -3138,7 +3288,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011447,
+  "score": 0.005935,
   "first_seen": "2026-12-26T22:40:03Z",
   "last_updated": "2026-12-26T22:40:03Z",
   "pulse": [
@@ -3170,7 +3320,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010307,
+  "score": 0.005344,
   "first_seen": "2026-12-26T21:27:27Z",
   "last_updated": "2026-12-26T21:27:27Z",
   "pulse": [
@@ -3202,48 +3352,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01,
+  "score": 0.005185,
   "first_seen": "2026-12-26T23:25:29Z",
   "last_updated": "2026-12-26T23:25:29Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
-  "article_ids": [
-   "dbce4f83cae39b0afe7ee882db8e9d0f34e730e8",
-   "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
-   "1184daadc3b900104c6ce73cc21a8d6fba8d2cd7",
-   "a11932c12e14f5c193ef40186a3d498f1a367feb"
-  ],
-  "lead_article_id": "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFlXRmVSTjlESURETkhUNWFaV21Ld3h5SWdCR0VkV2tGRTZkY3oxc2RMU3U2T1BmS3VEUC1ObWsxYlpnSXFaT2lyQ1Bfak9DVV9PUTVFTmY0STRLTG42ZDQzN3VNUS03Wm1vaVh1eHVHa1lRZGpUMXNYN09YamY0R0dRd1ZXM2hBU0FCSXpQVDY1ZGxGOFpVLVl1MlBXUnFrN1FRbFdnOTdpRUx4ZUNubHdHdFpCbW5UZ3lHUEhCYw",
-  "source_name": "Goal",
-  "first_reported_by": "Mirror Football",
-  "original_headline": "Spain striker on Manchester United interest: 'The Premier League is amazing!'",
-  "headline": "Spain striker on Manchester United interest: 'The Premier League is amazing!'",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal",
-   "Mirror Football"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "transfers",
-   "matches"
-  ],
-  "score": 0.007192,
-  "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-26T20:28:52Z",
   "pulse": [
    0,
    0,
@@ -3275,7 +3386,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.006835,
+  "score": 0.003544,
   "first_seen": "2026-12-23T00:03:52Z",
   "last_updated": "2026-12-26T16:42:57Z",
   "pulse": [
@@ -3309,7 +3420,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.006777,
+  "score": 0.003514,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
@@ -3343,7 +3454,7 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.006679,
+  "score": 0.003463,
   "first_seen": "2026-12-26T16:27:00Z",
   "last_updated": "2026-12-26T16:27:00Z",
   "pulse": [
@@ -3358,29 +3469,31 @@
   ]
  },
  {
-  "id": "7f7614ac7c4fa8042c8f483d3b649423c5fffe2f",
+  "id": "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
   "article_ids": [
-   "7f7614ac7c4fa8042c8f483d3b649423c5fffe2f"
+   "459463e4e19f5fed3db2d158d53b2c86fe8582a4",
+   "24e15f3c9a16524f715591fa0356e3f2fd7284af"
   ],
-  "lead_article_id": "7f7614ac7c4fa8042c8f483d3b649423c5fffe2f",
-  "url": "https://www.nytimes.com/athletic/7889147/2026/12/26/mauricio-pochettino-manchester-united-transfers",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "Mauricio Pochettino says any Manchester United signings need to 'perform quickly'",
-  "headline": "Mauricio Pochettino says any Manchester United signings need to 'perform quickly'",
+  "lead_article_id": "24e15f3c9a16524f715591fa0356e3f2fd7284af",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQkp0M0szd0wwMk1kd2p5VkZ4SkhEd2Y3NkpPbnE1SS1Lbm1hZFhEbk5UR3VZRXB0ZzdobVJpVlV2QkRuZ2V2cVFMZ3dMTFduWEpBdFVPWVpSWWwxSHFNVzBSLUFpbDVSV05rWmpCV2gtMFdCazljTk5fLUxiRkt0TkxIUGt1bWFKYXNPejk4WDQ1Sk9FRDBaUWVLREtuWk9mNGJpMGJtQzF6dw",
+  "source_name": "The Telegraph",
+  "first_reported_by": "Goal",
+  "original_headline": "Pochettino wants Premier League-proven players to answer Man Utd’s SOS",
+  "headline": "Pochettino wants Premier League-proven players to answer Man Utd’s SOS",
   "rewritten": false,
-  "description": "\"I think they need to come and to perform,\" Pochettino said. \"That is why we are working so hard to try to identify the right profile.\"",
+  "description": "",
   "outlets": [
-   "The Athletic"
+   "The Telegraph",
+   "Goal"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [
-   "manager",
-   "transfers"
+   "matches",
+   "manager"
   ],
-  "score": 0.005709,
+  "score": 0.002519,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-26T14:38:21Z",
+  "last_updated": "2026-12-26T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -3413,7 +3526,7 @@
   "topics": [
    "matches"
   ],
-  "score": 0.003422,
+  "score": 0.001774,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-26T11:25:03Z",
   "pulse": [
@@ -3447,7 +3560,7 @@
   "topics": [
    "injuries"
   ],
-  "score": 0.002539,
+  "score": 0.001317,
   "first_seen": "2026-12-26T07:36:14Z",
   "last_updated": "2026-12-26T07:36:14Z",
   "pulse": [
@@ -3479,7 +3592,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002504,
+  "score": 0.001298,
   "first_seen": "2026-12-26T05:07:39Z",
   "last_updated": "2026-12-26T05:07:39Z",
   "pulse": [
@@ -3513,7 +3626,7 @@
   "topics": [
    "women"
   ],
-  "score": 0.00242,
+  "score": 0.001255,
   "first_seen": "2026-12-26T09:00:00Z",
   "last_updated": "2026-12-26T09:00:00Z",
   "pulse": [
@@ -3547,207 +3660,9 @@
   "topics": [
    "women"
   ],
-  "score": 0.002317,
+  "score": 0.001201,
   "first_seen": "2026-12-26T08:30:00Z",
   "last_updated": "2026-12-26T08:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "26aab4a039d5040645169262b50c9c3b8648f408",
-  "article_ids": [
-   "26aab4a039d5040645169262b50c9c3b8648f408"
-  ],
-  "lead_article_id": "26aab4a039d5040645169262b50c9c3b8648f408",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-utd-phil-marsh-interview-25907535",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man United youngster who fought back from a car crash",
-  "headline": "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man United youngster who fought back from a car crash",
-  "rewritten": false,
-  "description": "Phil Marsh spoke to the Manchester Evening News about the 24 hours that changed his world at Man Utd, from a first appearance at Old Trafford to fighting for his life in hospital.",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.001041,
-  "first_seen": "2026-12-25T19:00:00Z",
-  "last_updated": "2026-12-25T19:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a6ddf157f59517c926d6f2202653224431a56a7d",
-  "article_ids": [
-   "a6ddf157f59517c926d6f2202653224431a56a7d"
-  ],
-  "lead_article_id": "a6ddf157f59517c926d6f2202653224431a56a7d",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYmlIUENjRHMxREdEekFxMFJuWVc0anJzcDVrNkViZHNjTVFQN1FZbEEyaHRzQ3N5QUs3RVhRTmtaZjl2VkctVXZ2ODlZMDBlbFhiNl9qZXo1NjRJMlNteWRSdkdRbE54alZoOU5YNm1XbjVzLWhrdW1vN2gxZ0VkV194clhSTkMzbnVEWjd2M1dUejZRd211SjFkV21YRl9GUXVfSGN6alpuRDJGa3BiME1OdV9fR0NBaUU1QkVwOTVTN3lQbTJFU24zMmEtdk9OVjY2TU5OazMySHZDQ3hUWjln",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "'Roman, call me for six months' - Former Man Utd star Patrice Evra pulls on Boca Juniors shirt in playful pitch to Riquelme",
-  "headline": "'Roman, call me for six months' - Former Man Utd star Patrice Evra pulls on Boca Juniors shirt in playful pitch to Riquelme",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001023,
-  "first_seen": "2026-12-25T21:06:47Z",
-  "last_updated": "2026-12-25T21:06:47Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3eb0c3fdf70d96f6a5a05dcf0eec3649cc61b172",
-  "article_ids": [
-   "3eb0c3fdf70d96f6a5a05dcf0eec3649cc61b172"
-  ],
-  "lead_article_id": "3eb0c3fdf70d96f6a5a05dcf0eec3649cc61b172",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/roy-keane-liverpool-sell-car-25714617",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "How a former Liverpool star lost £25,000 because of Man United legend Roy Keane",
-  "headline": "How a former Liverpool star lost £25,000 because of Man United legend Roy Keane",
-  "rewritten": false,
-  "description": "When Peter Crouch signed for Liverpool in 2005, he treated himself to a new car. Driving near Manchester, he pulled up beside Roy Keane at a set of traffic lights, and a classic story was born.",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000955,
-  "first_seen": "2026-12-25T07:30:00Z",
-  "last_updated": "2026-12-25T18:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b2230901af572fa5791d2b7ab9b19e3cd87bfec6",
-  "article_ids": [
-   "b2230901af572fa5791d2b7ab9b19e3cd87bfec6"
-  ],
-  "lead_article_id": "b2230901af572fa5791d2b7ab9b19e3cd87bfec6",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/day-city-vs-united-power-35085264",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "The day the City vs United power balance shifted and Manchester football changed forever",
-  "headline": "The day the City vs United power balance shifted and Manchester football changed forever",
-  "rewritten": false,
-  "description": "Man United's superiority complex was shaken by Manchester City on a fateful day at Wembley in 2011 - and English football has never been the same since",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.000803,
-  "first_seen": "2026-12-25T16:00:00Z",
-  "last_updated": "2026-12-25T16:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9e1fc412b170ed48fe3d968ee2ab63b843fe072d",
-  "article_ids": [
-   "9e1fc412b170ed48fe3d968ee2ab63b843fe072d"
-  ],
-  "lead_article_id": "9e1fc412b170ed48fe3d968ee2ab63b843fe072d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/played-man-city-manchester-united-28477217",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
-  "headline": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
-  "rewritten": false,
-  "description": "Febian Brandy was a star of Man United's academy and he played with some of the biggest names in football - but he turned down a move to Barcelona",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000736,
-  "first_seen": "2026-12-25T15:00:00Z",
-  "last_updated": "2026-12-25T15:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b5f319b2fe82ad959130aaa46dc026876efc78b4",
-  "article_ids": [
-   "b5f319b2fe82ad959130aaa46dc026876efc78b4"
-  ],
-  "lead_article_id": "b5f319b2fe82ad959130aaa46dc026876efc78b4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-sir-alex-ferguson-25831340",
-  "source_name": "MEN United",
-  "first_reported_by": "MEN United",
-  "original_headline": "'It became toxic' - Refusal to sign Arsenal hero that sparked Manchester United feud",
-  "headline": "'It became toxic' - Refusal to sign Arsenal hero that sparked Manchester United feud",
-  "rewritten": false,
-  "description": "The pair have been complimentary of each other in recent years, but Man United legend Sir Alex Ferguson admitted Thierry Henry was the catalyst for a major managerial feud.",
-  "outlets": [
-   "MEN United"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "transfers"
-  ],
-  "score": 0.000675,
-  "first_seen": "2026-12-25T14:00:00Z",
-  "last_updated": "2026-12-25T14:00:00Z",
   "pulse": [
    0,
    0,
