@@ -12,7 +12,8 @@
    "99c6105ed732d3c18a9465c218092cc1ff9da34d",
    "b95d3b4f00bd0740d8591bd82556429491923474",
    "d3302e1877f6ebe31e8fd27427f34fc708479588",
-   "d549574e0ab74775c2042e40c6074b00d6e24854"
+   "d549574e0ab74775c2042e40c6074b00d6e24854",
+   "94028355b163d97f7e85b15b5aa218fe298dc66d"
   ],
   "lead_article_id": "44b89d9f6b0b75bc3296a67d6803d539048e62cb",
   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
@@ -39,12 +40,12 @@
   "topics": [
    "ai"
   ],
-  "score": 7.92225,
+  "score": 5.228988,
   "first_seen": "2026-12-28T07:12:23Z",
-  "last_updated": "2026-12-29T00:00:00Z",
+  "last_updated": "2026-12-29T03:08:29Z",
   "peak_score": 7.92225,
   "best_rank": 1,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "5992b5dbd5a253774b8426d7f131d2357c99d337",
@@ -55,7 +56,9 @@
    "7fc1ab7c74b75e55e7c0b663a3a3da0844a56720",
    "2b13c1caf71e0890905d672c7f5e994b84661a93",
    "3aae6183cbd87698d72cb9ffa8ae52e38d4dff29",
-   "b5c43b929b430bf5e69b449b21159ebbd5161134"
+   "b5c43b929b430bf5e69b449b21159ebbd5161134",
+   "a4f46493420c50654a09d3c1b7baf5af184a2714",
+   "161195193b3178c8a1b872948ab1339fb4ef13a4"
   ],
   "lead_article_id": "b15c94dd064e70ecac623b58a4f2dcaa9cb6de92",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2",
@@ -68,24 +71,26 @@
   "outlets": [
    "Bloomberg",
    "Reuters",
+   "The Wall Street Journal",
+   "Engadget",
    "Tom's Hardware",
    "9to5Mac",
    "AppleInsider",
    "DigiTimes",
    "The Next Web"
   ],
-  "outlet_count": 7,
+  "outlet_count": 9,
   "topics": [
    "chips",
    "policy",
    "business"
   ],
-  "score": 5.851356,
+  "score": 5.744056,
   "first_seen": "2026-12-28T15:55:13Z",
-  "last_updated": "2026-12-29T00:23:31Z",
+  "last_updated": "2026-12-29T04:18:00Z",
   "peak_score": 5.851356,
-  "best_rank": 2,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "best_rank": 1,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "57d2f3b06dc5ab4c1a077a7aaa49e9f22600105c",
@@ -133,12 +138,12 @@
    "policy",
    "ai"
   ],
-  "score": 5.075255,
+  "score": 1.45937,
   "first_seen": "2026-12-27T16:29:10Z",
   "last_updated": "2026-12-28T18:38:36Z",
   "peak_score": 5.075255,
   "best_rank": 3,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "a106781025142e30b25d11d40266fd93572d8fa6",
@@ -147,7 +152,9 @@
    "eb92f4eb7f0c99f7869a26327554972ebab9dc21",
    "310ef0bc8d5b6d52edb50637164e6820f2a7e004",
    "3716f4f2fc6d47573ab7a8ae3cb26d243770fda0",
-   "13af476b76f6ba276361279d30cfae0082a67f22"
+   "13af476b76f6ba276361279d30cfae0082a67f22",
+   "10cad469f74c56137b229122daf08eddb9c4265e",
+   "9eb436f3eec57f9c92a9d74595e715c61f6fbc24"
   ],
   "lead_article_id": "a106781025142e30b25d11d40266fd93572d8fa6",
   "url": "https://www.androidcentral.com/apps-software/spotify/openai-could-be-working-on-a-new-spotify-integration-that-apple-music-is-eons-away-from-you-could-soon-stream-music-right-from-chatgpt",
@@ -161,21 +168,152 @@
    "9to5Mac",
    "Android Central",
    "Digital Trends",
+   "Neowin",
+   "SiliconANGLE",
    "The Next Web",
    "Slashdot"
   ],
-  "outlet_count": 5,
+  "outlet_count": 7,
   "topics": [
    "apple",
    "ai",
    "mobile"
   ],
-  "score": 3.518733,
+  "score": 3.888427,
   "first_seen": "2026-12-28T12:30:31Z",
-  "last_updated": "2026-12-28T23:00:00Z",
-  "peak_score": 3.518733,
+  "last_updated": "2026-12-29T04:10:16Z",
+  "peak_score": 3.888427,
+  "best_rank": 3,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "f56ba339a0286f1f2aaba91681e90a4185fec855",
+  "article_ids": [
+   "f56ba339a0286f1f2aaba91681e90a4185fec855",
+   "4ca244a90cd8e364828f6bf181f613cfd6c37718",
+   "96d22f173d77ec4141017bbbb373bc459f7475f0",
+   "607d9bf9f4ba2179e50fc224f380c5e43dfd1690",
+   "93e11e531c39ca32db2e7d005c1fe089c2335e45",
+   "74d5dfe486aba830ea76f12d0843213d93bb5127",
+   "bf50e03b60036406c8480bc6815fb349234c0f7a",
+   "af1c0e2f6669eb4249f8010a404da6788ddb38ba",
+   "ba4211d89806ae4920c3da0a182674980bcf5e11"
+  ],
+  "lead_article_id": "f56ba339a0286f1f2aaba91681e90a4185fec855",
+  "url": "https://www.androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
+  "headline": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
+  "rewritten": false,
+  "description": "The new ISOCELL HPU promises better low-light photos, and Samsung says it's already in mass production.",
+  "outlets": [
+   "9to5Google",
+   "Android Authority",
+   "Android Police",
+   "DigiTimes",
+   "Digital Trends",
+   "GSMArena",
+   "TechSpot"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "mobile"
+  ],
+  "score": 3.632107,
+  "first_seen": "2026-12-28T08:33:55Z",
+  "last_updated": "2026-12-29T07:05:11Z",
+  "peak_score": 3.632107,
   "best_rank": 4,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "8fe767219c3efefeb2dd0a2ecb6607d387ec1d70",
+  "article_ids": [
+   "8fe767219c3efefeb2dd0a2ecb6607d387ec1d70",
+   "4fcbd899a20954e29b28fde85c81e5694bbe2b08",
+   "12f101c804d0799ad9a774d2b89f3ca2af6d4245",
+   "e5a5504fdb4552f43c81784eb8d267f66e0e1a25"
+  ],
+  "lead_article_id": "8fe767219c3efefeb2dd0a2ecb6607d387ec1d70",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+  "headline": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+  "rewritten": false,
+  "description": "Ant Group Co. unit Robbyant has raised about 6 billion yuan ($898 million) for humanoid expansion and development of its foundation models.",
+  "outlets": [
+   "Bloomberg",
+   "South China Morning Post",
+   "The Information",
+   "DigiTimes"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "business",
+   "chips",
+   "ai"
+  ],
+  "score": 3.597519,
+  "first_seen": "2026-12-29T02:00:00Z",
+  "last_updated": "2026-12-29T06:55:00Z",
+  "peak_score": 3.597519,
+  "best_rank": 5,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "5c5ccc6e3c7d89046a03f8dcd9abcc637b36bcf3",
+  "article_ids": [
+   "5c5ccc6e3c7d89046a03f8dcd9abcc637b36bcf3",
+   "c3bf17ea5ad81c47ef6c89ba35bfd9df09b4cf8b",
+   "01a804c278f9d42442c5431a1ff32dfb1444e009",
+   "ae49cd768d6ab1d535c742fd448e51cbb2d7e4f2",
+   "254497205c6f1627241153f1debe0675330f2837",
+   "120c6c593cb493a03d5e78a700ba02282249a784",
+   "c1a0b9e4bf4ebff4eaa3398e3ba8106d20d512b8",
+   "4ff6336711aab76002b70b89d26ce36f2a0aad6d",
+   "76e8e55d2e5de7b13d0a2fb8ea74915c89376d41",
+   "014e712bbd3e737138a061c0de6dd9a10941109c",
+   "3844db188f1acb3758c5862a8d14b8b5b34a9d19",
+   "6888ba84126b37b2075da084486153835c63a4fb",
+   "6178a083079e251f5116eca6a1142921fbc880b8",
+   "11de2e3373d623dd253834a8242937b394fcf0e2",
+   "1e4fbf6cec8599175e3cdc789f30ebfcc45d7efa"
+  ],
+  "lead_article_id": "c3bf17ea5ad81c47ef6c89ba35bfd9df09b4cf8b",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+  "source_name": "Bloomberg",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+  "headline": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+  "rewritten": false,
+  "description": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state’s resolve to clamp down on the smuggling of Nvidia Corp.’s AI chips to China.",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Associated Press",
+   "BBC News",
+   "The Guardian",
+   "CNBC",
+   "Politico",
+   "TechCrunch",
+   "The Information",
+   "Tom's Hardware",
+   "DigiTimes",
+   "Neowin"
+  ],
+  "outlet_count": 14,
+  "topics": [
+   "chips",
+   "ai"
+  ],
+  "score": 3.521735,
+  "first_seen": "2026-12-27T03:12:39Z",
+  "last_updated": "2026-12-28T23:30:45Z",
+  "peak_score": 3.521735,
+  "best_rank": 6,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "70c82b26d1d00d5bbe7b879dd776b4ca3217ef65",
@@ -184,7 +322,8 @@
    "a3c99c54e5d5d0909f632478a682262086e85f99",
    "64c11c067fd039bc16bbe0d0ba29de471f38e1f3",
    "1565bc6018991a56b0f53e879fc56f23d48ac910",
-   "1e30afe62c7571ab95450aff04c1718cf69a5c5e"
+   "1e30afe62c7571ab95450aff04c1718cf69a5c5e",
+   "140bdcca017b0deea5a4acefa5b70c9db2dcd0eb"
   ],
   "lead_article_id": "a3c99c54e5d5d0909f632478a682262086e85f99",
   "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
@@ -199,19 +338,20 @@
    "The Verge",
    "BleepingComputer",
    "CNET",
-   "The Record"
+   "The Record",
+   "Slashdot"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "security",
    "science"
   ],
-  "score": 3.512813,
+  "score": 3.023427,
   "first_seen": "2026-12-28T12:23:41Z",
-  "last_updated": "2026-12-28T22:05:08Z",
+  "last_updated": "2026-12-29T03:30:00Z",
   "peak_score": 3.512813,
   "best_rank": 5,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "5d2fa61390b5f64ac9b7699add59886f4d0ce247",
@@ -245,12 +385,12 @@
    "microsoft",
    "business"
   ],
-  "score": 3.511652,
+  "score": 1.425803,
   "first_seen": "2026-12-27T21:44:00Z",
   "last_updated": "2026-12-28T22:00:00Z",
   "peak_score": 3.511652,
   "best_rank": 6,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "0f1ee0be9447fd03362670a246696dd2ba8ec0aa",
@@ -294,47 +434,12 @@
    "google",
    "security"
   ],
-  "score": 3.425263,
+  "score": 1.423279,
   "first_seen": "2026-12-27T14:50:31Z",
   "last_updated": "2026-12-28T22:12:01Z",
   "peak_score": 3.425263,
   "best_rank": 7,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
-  "id": "f56ba339a0286f1f2aaba91681e90a4185fec855",
-  "article_ids": [
-   "f56ba339a0286f1f2aaba91681e90a4185fec855",
-   "4ca244a90cd8e364828f6bf181f613cfd6c37718",
-   "96d22f173d77ec4141017bbbb373bc459f7475f0",
-   "607d9bf9f4ba2179e50fc224f380c5e43dfd1690",
-   "93e11e531c39ca32db2e7d005c1fe089c2335e45"
-  ],
-  "lead_article_id": "f56ba339a0286f1f2aaba91681e90a4185fec855",
-  "url": "https://www.androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Authority",
-  "original_headline": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
-  "headline": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
-  "rewritten": false,
-  "description": "The new ISOCELL HPU promises better low-light photos, and Samsung says it's already in mass production.",
-  "outlets": [
-   "9to5Google",
-   "Android Authority",
-   "Android Police",
-   "Digital Trends",
-   "GSMArena"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "mobile"
-  ],
-  "score": 3.379987,
-  "first_seen": "2026-12-28T08:33:55Z",
-  "last_updated": "2026-12-29T00:23:01Z",
-  "peak_score": 3.379987,
-  "best_rank": 8,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "0c85f5150b4fce0ad977a842d74947ee23bb690b",
@@ -379,7 +484,8 @@
    "62d4b6553a2d11d21a17e55ec51ccd05bcc5937a",
    "56bbb72aef6711925bc05b7d69bd9133b43fba75",
    "dfdb5b05eb393e4d963ef6121b0c733e3a6c67c1",
-   "a3a5fbce4e9eb24fb0ddf841320e1b63d27c9afb"
+   "a3a5fbce4e9eb24fb0ddf841320e1b63d27c9afb",
+   "7531d9db42558e69c96e124f3959ce4e7f5d03db"
   ],
   "lead_article_id": "16d8b830148a388d947adbf443936ebb75805240",
   "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
@@ -393,21 +499,56 @@
    "Bloomberg",
    "BleepingComputer",
    "DigiTimes",
+   "Neowin",
    "SecurityWeek",
    "TechRadar",
    "The Hacker News"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "ai",
    "security"
   ],
-  "score": 3.173515,
+  "score": 2.891155,
   "first_seen": "2026-12-27T19:46:03Z",
-  "last_updated": "2026-12-28T23:28:08Z",
+  "last_updated": "2026-12-29T04:16:02Z",
   "peak_score": 3.173515,
-  "best_rank": 10,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "best_rank": 9,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "829ca2bcc46eb5906adc90c86b236097af8ed894",
+  "article_ids": [
+   "829ca2bcc46eb5906adc90c86b236097af8ed894",
+   "c9f18b4d6afcc0f79be8fcb6b9e1eebad6a051c2",
+   "14d4b9c6c17795a883bbc1447df487148c6e68ce",
+   "64b718591e8f14f65694fc6c6dfa04d347db169a"
+  ],
+  "lead_article_id": "c9f18b4d6afcc0f79be8fcb6b9e1eebad6a051c2",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+  "source_name": "TechCrunch",
+  "first_reported_by": "Computerworld",
+  "original_headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "rewritten": false,
+  "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "outlets": [
+   "South China Morning Post",
+   "TechCrunch",
+   "Computerworld",
+   "Help Net Security"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 2.984016,
+  "first_seen": "2026-12-28T14:08:41Z",
+  "last_updated": "2026-12-29T08:00:06Z",
+  "peak_score": 2.984016,
+  "best_rank": 8,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "7e899a745df087677685fc84adfd9a1bf1c5b6ac",
@@ -436,12 +577,50 @@
    "business",
    "crypto"
   ],
-  "score": 2.940893,
+  "score": 1.287385,
   "first_seen": "2026-12-28T15:11:42Z",
   "last_updated": "2026-12-28T22:39:05Z",
   "peak_score": 2.940893,
   "best_rank": 11,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "17d5da697c4fb75dbfe178812ed33ff69eaffb7d",
+  "article_ids": [
+   "17d5da697c4fb75dbfe178812ed33ff69eaffb7d",
+   "68513164c67dba2f90675a4680cc3f49255b362b",
+   "35a5397b69ac8c5e347c7036c9df8b3fa5a11b50",
+   "6aed28ef994ad7289cc3c3e3b6d76f1449362532",
+   "0bc0e3577bdb16089012174a97cb2eaf4b8e663c",
+   "7dfe2141482722585aff52cae4b7e84773dadd61"
+  ],
+  "lead_article_id": "17d5da697c4fb75dbfe178812ed33ff69eaffb7d",
+  "url": "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "TechSpot",
+  "original_headline": "Sony's new privacy policy lets it train AI on your PlayStation data",
+  "headline": "Sony's new privacy policy lets it train AI on your PlayStation data",
+  "rewritten": false,
+  "description": "The new wording sits in a section on how Sony improves its services. It says the company may use personal information for \"new technologies, including developing and training artificial intelligence and machine learning…",
+  "outlets": [
+   "Digital Trends",
+   "Kotaku",
+   "Mashable",
+   "Neowin",
+   "Polygon",
+   "TechSpot"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "gaming"
+  ],
+  "score": 2.870997,
+  "first_seen": "2026-12-27T18:57:00Z",
+  "last_updated": "2026-12-29T04:20:05Z",
+  "peak_score": 2.870997,
+  "best_rank": 10,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "61fc4135520eeb8d6d27b7aba9dabab79475ca5e",
@@ -479,55 +658,6 @@
   "last_seen": "2026-12-29T01:00:58.070024Z"
  },
  {
-  "id": "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
-  "article_ids": [
-   "2c5274b91dd5c83844991c1e0cbf0fb61808c8d0",
-   "c3bf17ea5ad81c47ef6c89ba35bfd9df09b4cf8b",
-   "01a804c278f9d42442c5431a1ff32dfb1444e009",
-   "ae49cd768d6ab1d535c742fd448e51cbb2d7e4f2",
-   "254497205c6f1627241153f1debe0675330f2837",
-   "120c6c593cb493a03d5e78a700ba02282249a784",
-   "c1a0b9e4bf4ebff4eaa3398e3ba8106d20d512b8",
-   "4ff6336711aab76002b70b89d26ce36f2a0aad6d",
-   "76e8e55d2e5de7b13d0a2fb8ea74915c89376d41",
-   "014e712bbd3e737138a061c0de6dd9a10941109c",
-   "3844db188f1acb3758c5862a8d14b8b5b34a9d19",
-   "6888ba84126b37b2075da084486153835c63a4fb"
-  ],
-  "lead_article_id": "c3bf17ea5ad81c47ef6c89ba35bfd9df09b4cf8b",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
-  "source_name": "Bloomberg",
-  "first_reported_by": "DigiTimes",
-  "original_headline": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-  "headline": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-  "rewritten": false,
-  "description": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state’s resolve to clamp down on the smuggling of Nvidia Corp.’s AI chips to China.",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "Associated Press",
-   "BBC News",
-   "The Guardian",
-   "CNBC",
-   "Politico",
-   "The Information",
-   "Tom's Hardware",
-   "DigiTimes",
-   "Neowin"
-  ],
-  "outlet_count": 11,
-  "topics": [
-   "chips",
-   "ai"
-  ],
-  "score": 2.76197,
-  "first_seen": "2026-12-27T03:12:39Z",
-  "last_updated": "2026-12-28T14:35:19Z",
-  "peak_score": 2.76197,
-  "best_rank": 13,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
- },
- {
   "id": "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
   "article_ids": [
    "f2bf01a0093677ad72dc4a49feadcb6c5281f577",
@@ -555,12 +685,12 @@
   "topics": [
    "ai"
   ],
-  "score": 2.740698,
+  "score": 1.249053,
   "first_seen": "2026-12-27T14:00:53Z",
   "last_updated": "2026-12-28T23:00:00Z",
   "peak_score": 2.740698,
   "best_rank": 14,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "95754b5eafb0aeb82ca0d5eb06ea1a2ec049018e",
@@ -597,12 +727,12 @@
    "chips",
    "policy"
   ],
-  "score": 2.723428,
+  "score": 1.442172,
   "first_seen": "2026-12-27T08:33:10Z",
   "last_updated": "2026-12-29T00:17:57Z",
   "peak_score": 2.723428,
   "best_rank": 15,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "b2f08a9e76c78cfd54900da9fddd66f05b6262e7",
@@ -837,6 +967,39 @@
   "last_seen": "2026-12-29T01:00:58.070024Z"
  },
  {
+  "id": "0c7d126fa3d36de0dde0308bd2127433cddc0b34",
+  "article_ids": [
+   "0c7d126fa3d36de0dde0308bd2127433cddc0b34",
+   "1c52717357afa0066561cc5cb1965095d6036ddc",
+   "b6e5344697363d7b85befdfc0595ff3d666691c1"
+  ],
+  "lead_article_id": "0c7d126fa3d36de0dde0308bd2127433cddc0b34",
+  "url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline",
+  "source_name": "The Next Web",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Ansible Galaxy was breached weeks ago, security firm Lava says",
+  "headline": "Ansible Galaxy was breached weeks ago, security firm Lava says",
+  "rewritten": false,
+  "description": "An attacker broke into Ansible Galaxy, a public library of code that IT teams use to set up and run their servers, security firm Lava said on Monday.",
+  "outlets": [
+   "SiliconANGLE",
+   "The Hacker News",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "mobile",
+   "open-source"
+  ],
+  "score": 1.87098,
+  "first_seen": "2026-12-28T18:13:58Z",
+  "last_updated": "2026-12-29T03:17:05Z",
+  "peak_score": 1.87098,
+  "best_rank": 11,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
   "id": "a4a5e8c69fa3455748aa0aee606aa2053f27b8f0",
   "article_ids": [
    "a4a5e8c69fa3455748aa0aee606aa2053f27b8f0",
@@ -867,6 +1030,40 @@
   "peak_score": 1.846462,
   "best_rank": 23,
   "last_seen": "2026-12-29T01:00:58.070024Z"
+ },
+ {
+  "id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+  "article_ids": [
+   "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+   "5546dbb6ef163355cb4bd22b4e2d6ca1e0522934",
+   "28027b44400e87b63af9032575d3383f45acf128",
+   "20c50e81baa096569c1c7b90d0d94e3980bc003c",
+   "31fa17d299e968cf44ccea27b7cadf460756db1c"
+  ],
+  "lead_article_id": "ed2a4d6a8504888369feeff05a7da5c04c2bfde9",
+  "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Authority",
+  "original_headline": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+  "headline": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+  "rewritten": false,
+  "description": "Samsung could launch these audio products alongside the Galaxy S27 series in early 2027.",
+  "outlets": [
+   "9to5Google",
+   "Android Authority",
+   "Digital Trends",
+   "GSMArena"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.841859,
+  "first_seen": "2026-12-28T12:56:01Z",
+  "last_updated": "2026-12-29T02:21:02Z",
+  "peak_score": 1.841859,
+  "best_rank": 12,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "320cbbcf1d4ef0eba39d4009ebcf59f4d72d5cd6",
@@ -900,38 +1097,168 @@
   "last_seen": "2026-12-29T01:00:58.070024Z"
  },
  {
-  "id": "17d5da697c4fb75dbfe178812ed33ff69eaffb7d",
+  "id": "214edd5499eeb9c26a9829000c5528a821655c61",
   "article_ids": [
-   "17d5da697c4fb75dbfe178812ed33ff69eaffb7d",
-   "68513164c67dba2f90675a4680cc3f49255b362b",
-   "35a5397b69ac8c5e347c7036c9df8b3fa5a11b50",
-   "6aed28ef994ad7289cc3c3e3b6d76f1449362532"
+   "214edd5499eeb9c26a9829000c5528a821655c61",
+   "821d37f0a071fbae599a43babf91a85dc5fb0ce8",
+   "ee5b1b53e731e24e56a6f2912b83bfb384ef4aa3",
+   "640c03a5a68fde11aa7ee4443dd081eb7d7f2e58",
+   "85adee0a94ede8f892cb1739974c622270accf69",
+   "f26bcbc31bfff508be3eb6dc9200bc310780f5c6"
   ],
-  "lead_article_id": "17d5da697c4fb75dbfe178812ed33ff69eaffb7d",
-  "url": "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
-  "source_name": "TechSpot",
-  "first_reported_by": "TechSpot",
-  "original_headline": "Sony's new privacy policy lets it train AI on your PlayStation data",
-  "headline": "Sony's new privacy policy lets it train AI on your PlayStation data",
+  "lead_article_id": "214edd5499eeb9c26a9829000c5528a821655c61",
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+  "headline": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
   "rewritten": false,
-  "description": "The new wording sits in a section on how Sony improves its services. It says the company may use personal information for \"new technologies, including developing and training artificial intelligence and machine learning…",
+  "description": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
   "outlets": [
-   "Kotaku",
-   "Neowin",
-   "Polygon",
-   "TechSpot"
+   "Tom's Hardware",
+   "DigiTimes",
+   "ServeTheHome"
   ],
-  "outlet_count": 4,
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "ai"
+  ],
+  "score": 1.780731,
+  "first_seen": "2026-12-28T13:50:00Z",
+  "last_updated": "2026-12-29T03:55:00Z",
+  "peak_score": 1.780731,
+  "best_rank": 13,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "e17397413d30c7cb64bd18df8dfd10f84179f46b",
+  "article_ids": [
+   "e17397413d30c7cb64bd18df8dfd10f84179f46b",
+   "45d3d7b3489ce4ae87604329b3cf7e86f2870c40",
+   "7d7e383e578ade7270a9e6ecd24aaec313fe649c"
+  ],
+  "lead_article_id": "e17397413d30c7cb64bd18df8dfd10f84179f46b",
+  "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "The iOS 27 Home Screen Upgrades You Didn't Get",
+  "headline": "The iOS 27 Home Screen Upgrades You Didn't Get",
+  "rewritten": false,
+  "description": "Apple tested multiple changes for the Home Screen prior to launching iOS 27 , but never released them, according to leaker pdfu. Signs of the features are tucked away in iOS 27 and were added in the first ‌iOS 27‌ beta.",
+  "outlets": [
+   "AppleInsider",
+   "Digital Trends",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.750651,
+  "first_seen": "2026-12-28T18:26:01Z",
+  "last_updated": "2026-12-29T05:19:59Z",
+  "peak_score": 1.750651,
+  "best_rank": 14,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "104513d4e464f965cfa0d596a312d0e97d81caac",
+  "article_ids": [
+   "b4bf97cd606332042962380f2a27a9a04937be8d",
+   "104513d4e464f965cfa0d596a312d0e97d81caac",
+   "fc5254121ab16ff24dcf0b683f38dd3b0b2337dc"
+  ],
+  "lead_article_id": "104513d4e464f965cfa0d596a312d0e97d81caac",
+  "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+  "source_name": "VentureBeat",
+  "first_reported_by": "Neowin",
+  "original_headline": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+  "headline": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+  "rewritten": false,
+  "description": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized.",
+  "outlets": [
+   "VentureBeat",
+   "Neowin",
+   "The Hacker News"
+  ],
+  "outlet_count": 3,
   "topics": [
    "ai",
-   "gaming"
+   "security",
+   "microsoft"
   ],
-  "score": 1.649569,
-  "first_seen": "2026-12-27T18:57:00Z",
-  "last_updated": "2026-12-28T17:20:11Z",
-  "peak_score": 1.649569,
-  "best_rank": 25,
-  "last_seen": "2026-12-29T01:00:58.070024Z"
+  "score": 1.702888,
+  "first_seen": "2026-12-28T10:16:01Z",
+  "last_updated": "2026-12-29T03:18:00Z",
+  "peak_score": 1.702888,
+  "best_rank": 15,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "6d8a99513ae8a760b51758661f2736c32c532f03",
+  "article_ids": [
+   "6d8a99513ae8a760b51758661f2736c32c532f03",
+   "3365638584d9d8c49df7b44e5304ac8bfd25f0c4",
+   "b480a1aab535861ea0d103227e3782ad839d2efc"
+  ],
+  "lead_article_id": "6d8a99513ae8a760b51758661f2736c32c532f03",
+  "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "The Cuban drones that Trump claims threatened the US",
+  "headline": "The Cuban drones that Trump claims threatened the US",
+  "rewritten": false,
+  "description": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+  "outlets": [
+   "Financial Times",
+   "Wired",
+   "Nextgov/FCW"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "policy"
+  ],
+  "score": 1.701121,
+  "first_seen": "2026-12-28T15:46:07Z",
+  "last_updated": "2026-12-29T02:36:00Z",
+  "peak_score": 1.701121,
+  "best_rank": 16,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
+  "article_ids": [
+   "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
+   "eb093cdcb77492069b0d156a57459f236a5b6617",
+   "52359c578c7388c0eb256deda787b6d4394b9822",
+   "0792551274c76fab2d14cefcb212ae31f0c4bb9c"
+  ],
+  "lead_article_id": "5bfe2416a64598a20fdf3b406cbd252ebdbf09b6",
+  "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
+  "headline": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
+  "rewritten": false,
+  "description": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.",
+  "outlets": [
+   "Tom's Hardware",
+   "Neowin",
+   "TechSpot"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "microsoft"
+  ],
+  "score": 1.64451,
+  "first_seen": "2026-12-28T11:30:00Z",
+  "last_updated": "2026-12-29T07:36:04Z",
+  "peak_score": 1.64451,
+  "best_rank": 17,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  },
  {
   "id": "82e4ff98b2714c95f6519a4e161eed7204ca66c9",
@@ -1094,5 +1421,230 @@
   "peak_score": 1.543194,
   "best_rank": 30,
   "last_seen": "2026-12-29T01:00:58.070024Z"
+ },
+ {
+  "id": "75913abca2e7f20fe6620653e4720539b20acdd8",
+  "article_ids": [
+   "75913abca2e7f20fe6620653e4720539b20acdd8",
+   "11f669596f193d35b7dae52a62e9cbc747c5f81b"
+  ],
+  "lead_article_id": "75913abca2e7f20fe6620653e4720539b20acdd8",
+  "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+  "headline": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+  "rewritten": false,
+  "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+  "outlets": [
+   "MacRumors",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.446929,
+  "first_seen": "2026-12-28T21:43:44Z",
+  "last_updated": "2026-12-29T06:24:01Z",
+  "peak_score": 1.446929,
+  "best_rank": 19,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "2b26f6eea3e7d3f9cb5884e49f8774a36a99fa5e",
+  "article_ids": [
+   "9a0d3a2d8060ce18630f005260546b2beac2abff",
+   "e850f2c230237abcbe801698bbd48be265d9f540",
+   "acc0bb92e00ef627394fb69edb0c0259576c713a",
+   "388fd33d94db47eae1ca74815cc69554e26e5104",
+   "40d638eaaacb918ce4549506ef72117d268642a2",
+   "2b26f6eea3e7d3f9cb5884e49f8774a36a99fa5e"
+  ],
+  "lead_article_id": "40d638eaaacb918ce4549506ef72117d268642a2",
+  "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate",
+  "source_name": "Engadget",
+  "first_reported_by": "Neowin",
+  "original_headline": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+  "headline": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+  "rewritten": false,
+  "description": "It's as cool as it is unnecessary.",
+  "outlets": [
+   "Engadget",
+   "Tom's Hardware",
+   "DigiTimes",
+   "Digital Trends",
+   "Neowin",
+   "TechRadar"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.425335,
+  "first_seen": "2026-12-27T03:13:26Z",
+  "last_updated": "2026-12-28T23:35:55Z",
+  "peak_score": 1.425335,
+  "best_rank": 22,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "d4812a25246bdd691cb385702f75de860bcefb2b",
+  "article_ids": [
+   "d4812a25246bdd691cb385702f75de860bcefb2b",
+   "77b89a942eb80d1cdca67217bae36a1f302d39a3"
+  ],
+  "lead_article_id": "d4812a25246bdd691cb385702f75de860bcefb2b",
+  "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions",
+  "source_name": "PC Gamer",
+  "first_reported_by": "PC Gamer",
+  "original_headline": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+  "headline": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+  "rewritten": false,
+  "description": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
+  "outlets": [
+   "PC Gamer",
+   "Techdirt"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "ai"
+  ],
+  "score": 1.372877,
+  "first_seen": "2026-12-28T22:42:48Z",
+  "last_updated": "2026-12-29T04:14:00Z",
+  "peak_score": 1.372877,
+  "best_rank": 24,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "4d42005313d2627bb7e45020d4a3ab7576c035b6",
+  "article_ids": [
+   "4d42005313d2627bb7e45020d4a3ab7576c035b6",
+   "19bd526d3f32d4aac8d439d3e788933aa133a474"
+  ],
+  "lead_article_id": "4d42005313d2627bb7e45020d4a3ab7576c035b6",
+  "url": "https://www.techspot.com/news/115129-north-korean-hackers-used-gemini-claude-chatgpt-grok.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "TechSpot",
+  "original_headline": "North Korean hackers used Gemini, Claude, ChatGPT, and Grok to run a fake video-call crypto scam",
+  "headline": "North Korean hackers used Gemini, Claude, ChatGPT, and Grok to run a fake video-call crypto scam",
+  "rewritten": false,
+  "description": "The server data, uncovered by The Wall Street Journal, includes files taken from more than 1,400 victims. It also contains a log of the hackers' activity, documenting more than 30,000 webpage visits between November…",
+  "outlets": [
+   "CoinDesk",
+   "TechSpot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security",
+   "google"
+  ],
+  "score": 1.371427,
+  "first_seen": "2026-12-27T12:27:44Z",
+  "last_updated": "2026-12-29T07:05:23Z",
+  "peak_score": 1.371427,
+  "best_rank": 25,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "e5538e3c67d648a13ca0de7301464f6f606c04da",
+  "article_ids": [
+   "e5538e3c67d648a13ca0de7301464f6f606c04da",
+   "ef7a1a5b4d10f7c2ae18ae4e93ef5b1243f29012",
+   "9b78e92897c1a578b591dfdc2a53511f3203ed53"
+  ],
+  "lead_article_id": "e5538e3c67d648a13ca0de7301464f6f606c04da",
+  "url": "https://www.digitaltrends.com/computing/google-banned-its-ai-from-cracking-codes",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch",
+  "headline": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch",
+  "rewritten": false,
+  "description": "After NSA expressed concerns over AI breaking the code, DeepMind updated the safeguards, but they are not reflected in their policies.",
+  "outlets": [
+   "Digital Trends",
+   "The Hacker News",
+   "MarkTechPost"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "google",
+   "security"
+  ],
+  "score": 1.336351,
+  "first_seen": "2026-12-28T06:53:33Z",
+  "last_updated": "2026-12-29T03:48:13Z",
+  "peak_score": 1.336351,
+  "best_rank": 26,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "71f0b0f1949761aabbc26862bc063a1427583866",
+  "article_ids": [
+   "71f0b0f1949761aabbc26862bc063a1427583866",
+   "8c1f0aab87e61c3000d926d7dad1e70a3042fc1f",
+   "54a00d36d239ec2922ae507aa4251eb91467a4b2"
+  ],
+  "lead_article_id": "71f0b0f1949761aabbc26862bc063a1427583866",
+  "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+  "source_name": "The Block",
+  "first_reported_by": "The Block",
+  "original_headline": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+  "headline": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+  "rewritten": false,
+  "description": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+  "outlets": [
+   "Decrypt",
+   "DigiTimes",
+   "The Block"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security",
+   "crypto",
+   "science"
+  ],
+  "score": 1.298044,
+  "first_seen": "2026-12-27T03:11:00Z",
+  "last_updated": "2026-12-29T01:55:23Z",
+  "peak_score": 1.298044,
+  "best_rank": 27,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
+ },
+ {
+  "id": "2ff8c25fb68b6d8e62bfdd4450aa6291883d003a",
+  "article_ids": [
+   "2ff8c25fb68b6d8e62bfdd4450aa6291883d003a",
+   "7028087f2d36047f6d5dd5c9bd997e49c232f3c6"
+  ],
+  "lead_article_id": "7028087f2d36047f6d5dd5c9bd997e49c232f3c6",
+  "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+  "source_name": "BBC News",
+  "first_reported_by": "Android Central",
+  "original_headline": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+  "headline": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+  "rewritten": false,
+  "description": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+  "outlets": [
+   "BBC News",
+   "Android Central"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile",
+   "google",
+   "microsoft"
+  ],
+  "score": 1.242768,
+  "first_seen": "2026-12-27T07:00:45Z",
+  "last_updated": "2026-12-29T01:44:59Z",
+  "peak_score": 1.242768,
+  "best_rank": 30,
+  "last_seen": "2026-12-29T08:12:29.684989Z"
  }
 ]
