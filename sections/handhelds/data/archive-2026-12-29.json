@@ -10,7 +10,10 @@
    "3434d6e07d25d0e4ecd37524a9e565bb8aa1712b",
    "b2b16d30bd27dde7690e63f78de6aae8cffb47a7",
    "b47d06a7868dde1d3392de22bedff84895554d59",
-   "52d215f0cfe63ba02f07f0083cae6022a344b598"
+   "52d215f0cfe63ba02f07f0083cae6022a344b598",
+   "143c3539189f63670dc12eba524e20970a1b6af2",
+   "560f237b9d3f29ba7f9109a7c0a932b167fe7030",
+   "08ed1ed4bde8fcd1dbe40802a9441bf477f489b7"
   ],
   "lead_article_id": "52d215f0cfe63ba02f07f0083cae6022a344b598",
   "url": "https://www.androidauthority.com/ayaneo-pocket-play-orders-3750311",
@@ -22,20 +25,75 @@
   "description": "The Pocket Play with its slide-out hardware controls is just about to become a reality.",
   "outlets": [
    "Android Authority",
+   "Notebookcheck",
    "Google News (Android handhelds)",
    "Google News (niche PC handhelds)"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
    "pc-handhelds",
    "android"
   ],
-  "score": 2.113431,
+  "score": 2.613075,
   "first_seen": "2026-12-28T09:00:00Z",
-  "last_updated": "2026-12-28T20:19:28Z",
-  "peak_score": 2.113431,
+  "last_updated": "2026-12-29T10:18:11Z",
+  "peak_score": 2.613075,
   "best_rank": 1,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
+ },
+ {
+  "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
+  "article_ids": [
+   "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
+   "959d708b9f43c3ecf274431cf8a83c365128eb1e"
+  ],
+  "lead_article_id": "959d708b9f43c3ecf274431cf8a83c365128eb1e",
+  "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+  "headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+  "rewritten": false,
+  "description": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.238748,
+  "first_seen": "2026-12-26T14:03:01Z",
+  "last_updated": "2026-12-29T09:26:04Z",
+  "peak_score": 1.238748,
+  "best_rank": 2,
+  "last_seen": "2026-12-29T13:56:07.234079Z"
+ },
+ {
+  "id": "b631d5272cf5a3a8e0d038aaabf591dcb024a6f6",
+  "article_ids": [
+   "b631d5272cf5a3a8e0d038aaabf591dcb024a6f6"
+  ],
+  "lead_article_id": "b631d5272cf5a3a8e0d038aaabf591dcb024a6f6",
+  "url": "https://steamdeckhq.com/news/crack-takes-egg-cracking-to-a-whole-new-level",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "CRACK Takes Egg Cracking To A Whole New Level, And It’s Amazing on Steam Deck",
+  "headline": "CRACK Takes Egg Cracking To A Whole New Level, And It’s Amazing on Steam Deck",
+  "rewritten": false,
+  "description": "CRACK is a weird incremental game that takes egg cracking to a whole new level, and it's a treat on the Steam Deck.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.099926,
+  "first_seen": "2026-12-29T13:09:15Z",
+  "last_updated": "2026-12-29T13:09:15Z",
+  "peak_score": 1.099926,
+  "best_rank": 3,
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "23fc53b63a91501287edcb44034797c3c05d1eb8",
@@ -55,12 +113,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.95019,
+  "score": 0.621366,
   "first_seen": "2026-12-28T23:05:00Z",
   "last_updated": "2026-12-28T23:05:00Z",
   "peak_score": 0.95019,
   "best_rank": 2,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "74f89f3781a46b86465884b97e60510ae0d99939",
@@ -82,12 +140,37 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.948065,
+  "score": 0.617207,
   "first_seen": "2026-12-28T23:00:21Z",
   "last_updated": "2026-12-28T23:00:21Z",
   "peak_score": 0.948065,
   "best_rank": 3,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
+ },
+ {
+  "id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "article_ids": [
+   "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c"
+  ],
+  "lead_article_id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "url": "https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss",
+  "source_name": "Wccftech",
+  "first_reported_by": "Wccftech",
+  "original_headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "rewritten": false,
+  "description": "The first game in Insomniac's Resistance shooter series, 2006's Resistance: Fall of Man, is now playable on PC thanks to a static recompilation and subsequent native PC port uploaded to GitHub by modder Simon3Sarkis.",
+  "outlets": [
+   "Wccftech"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.879786,
+  "first_seen": "2026-12-29T09:30:00Z",
+  "last_updated": "2026-12-29T09:30:00Z",
+  "peak_score": 0.879786,
+  "best_rank": 4,
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "9e5d7d3c6572e7a0ee719287181eb03bbb96b090",
@@ -115,12 +198,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.87233,
+  "score": 0.399827,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-28T09:43:50Z",
   "peak_score": 0.87233,
   "best_rank": 4,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "f2ed777a9f1c9c030958c8462dca13e3ca897a49",
@@ -143,12 +226,12 @@
    "android",
    "pc-handhelds"
   ],
-  "score": 0.848459,
+  "score": 0.620393,
   "first_seen": "2026-12-29T01:01:00Z",
   "last_updated": "2026-12-29T01:01:00Z",
   "peak_score": 0.848459,
   "best_rank": 5,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "b850fa75ff48e20f6b3993afdd37fc21987dadb3",
@@ -168,12 +251,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.847719,
+  "score": 0.441237,
   "first_seen": "2026-12-28T19:07:56Z",
   "last_updated": "2026-12-28T19:07:56Z",
   "peak_score": 0.847719,
   "best_rank": 6,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "19f98010c7259f4cb7739523bf5306ac97cfe32a",
@@ -195,12 +278,39 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.731736,
+  "score": 0.335386,
   "first_seen": "2026-12-28T15:57:59Z",
   "last_updated": "2026-12-28T15:57:59Z",
   "peak_score": 0.731736,
   "best_rank": 7,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
+ },
+ {
+  "id": "5c6539422aa0e322142354a88787c122d9da8c88",
+  "article_ids": [
+   "5c6539422aa0e322142354a88787c122d9da8c88"
+  ],
+  "lead_article_id": "5c6539422aa0e322142354a88787c122d9da8c88",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KOFRfVXREcTl2VHpxWTVDbkpnc2tjakRJbkdHbDhoU0c3em1Ub0d1YjV2U3dlVmpzWnZtQWFWWXRvN05Zc2g2S2ExN2ZrX3NUdDcweWVLZm4zcFFoWmJkQmdZRHYyNE5CRlJEWHItdGJqRHM",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid’s $289 Pocket Flip 3 adds a 120Hz AMOLED screen and a cooling fan",
+  "headline": "Retroid’s $289 Pocket Flip 3 adds a 120Hz AMOLED screen and a cooling fan",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.728053,
+  "first_seen": "2026-12-29T04:43:17Z",
+  "last_updated": "2026-12-29T04:43:17Z",
+  "peak_score": 0.728053,
+  "best_rank": 5,
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "92d1af798e6f99db81ddd27c0010946aeb63e7f3",
@@ -222,12 +332,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.673072,
+  "score": 0.309712,
   "first_seen": "2026-12-28T16:59:55Z",
   "last_updated": "2026-12-28T16:59:55Z",
   "peak_score": 0.673072,
   "best_rank": 8,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "282495ee1685f7e0a5306d19e658cbb4f07a110b",
@@ -249,18 +359,16 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.67278,
+  "score": 0.30931,
   "first_seen": "2026-12-28T16:59:01Z",
   "last_updated": "2026-12-28T16:59:01Z",
   "peak_score": 0.67278,
   "best_rank": 9,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
   "article_ids": [
-   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
-   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
    "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
    "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
    "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
@@ -269,7 +377,6 @@
    "138db468da54f200a44779c22107cb4c5ebbf915",
    "253172cc998b55330b23af85460f23dfaf103a87",
    "ae4ec75d1fa785054cb94221d90580f1940071d5",
-   "9022a1b386c7f4978b589adc998907f64e78058a",
    "1df6271112167b990428b25624f7530995a58fa2",
    "b9a469e950376d00e260ecda9a3ea7fbeefab812",
    "426d7b4fdad120bdad650b2fd6f8c76641b3e818",
@@ -294,12 +401,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.660318,
+  "score": 0.367668,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-28T08:01:24Z",
   "peak_score": 0.660318,
   "best_rank": 10,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
@@ -322,12 +429,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.645392,
+  "score": 0.322573,
   "first_seen": "2026-12-28T17:25:00Z",
   "last_updated": "2026-12-28T18:25:48Z",
   "peak_score": 0.645392,
   "best_rank": 11,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "408e071b9c506d886cbfedf1d3b54be287ffc254",
@@ -355,12 +462,12 @@
    "android",
    "linux"
   ],
-  "score": 0.548456,
+  "score": 0.251381,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-28T11:18:15Z",
   "peak_score": 0.548456,
   "best_rank": 12,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "9cf97461aa62366ac4bb5962e24f2bf911b8b737",
@@ -382,12 +489,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.411226,
+  "score": 0.188483,
   "first_seen": "2026-12-28T11:16:00Z",
   "last_updated": "2026-12-28T11:16:00Z",
   "peak_score": 0.411226,
   "best_rank": 13,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "38e4615df145f7c206620f5787a94c73fbb80448",
@@ -410,12 +517,12 @@
    "chips",
    "reviews"
   ],
-  "score": 0.387877,
+  "score": 0.177781,
   "first_seen": "2026-12-28T10:00:00Z",
   "last_updated": "2026-12-28T10:00:00Z",
   "peak_score": 0.387877,
   "best_rank": 14,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "52554eb457a7b34cba6c18311d00518dd781a6e8",
@@ -437,12 +544,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.360067,
+  "score": 0.165035,
   "first_seen": "2026-12-28T07:46:55Z",
   "last_updated": "2026-12-28T07:46:55Z",
   "peak_score": 0.360067,
   "best_rank": 15,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "142b5a652a357f68fc8e34482c7ef220ee2a430d",
@@ -466,12 +573,12 @@
   "topics": [
    "linux"
   ],
-  "score": 0.235028,
+  "score": 0.107723,
   "first_seen": "2026-12-27T18:28:48Z",
   "last_updated": "2026-12-27T18:28:48Z",
   "peak_score": 0.235028,
   "best_rank": 16,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "18c571557a7409a8aa5fcef450507a22b14beee5",
@@ -491,12 +598,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.188027,
+  "score": 0.086181,
   "first_seen": "2026-12-28T00:17:00Z",
   "last_updated": "2026-12-28T00:17:00Z",
   "peak_score": 0.188027,
   "best_rank": 17,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "08d8d6ae96c3111f3c46932833e3cc5d4ed0c2cc",
@@ -516,12 +623,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160875,
+  "score": 0.073736,
   "first_seen": "2026-12-27T22:29:00Z",
   "last_updated": "2026-12-27T22:29:00Z",
   "peak_score": 0.160875,
   "best_rank": 18,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "facd01cf7e21f83fc5057e7ff7bb07c6bbceffc0",
@@ -543,12 +650,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.133307,
+  "score": 0.0611,
   "first_seen": "2026-12-27T17:59:52Z",
   "last_updated": "2026-12-27T17:59:52Z",
   "peak_score": 0.133307,
   "best_rank": 19,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "7f8fa107405ce0251638f10db26534739c24ffe9",
@@ -570,12 +677,12 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.113424,
+  "score": 0.051987,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-27T15:00:00Z",
   "peak_score": 0.113424,
   "best_rank": 20,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "82a692ea1ea1261b25fa6e8d662e93e894e647a7",
@@ -598,12 +705,12 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.110295,
+  "score": 0.050553,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-27T20:42:08Z",
   "peak_score": 0.110295,
   "best_rank": 21,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "9a2fb367c6ed34803b37fee1adb63a2be734b81f",
@@ -625,17 +732,18 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.104972,
+  "score": 0.048113,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-27T14:00:00Z",
   "peak_score": 0.104972,
   "best_rank": 22,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
   "article_ids": [
    "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
+   "9022a1b386c7f4978b589adc998907f64e78058a",
    "5ca57eb5f243c0eacef0d34f43fb1e3ff095c51b",
    "58d06f1db7a795bdda7d400ac19c0d73a2b7203b",
    "21505428b9feb3267c6108de12882ef12d51ba2f",
@@ -657,12 +765,12 @@
   "topics": [
    "android"
   ],
-  "score": 0.104106,
+  "score": 0.051605,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-28T18:17:13Z",
   "peak_score": 0.104106,
   "best_rank": 23,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "ff8c51356d1aef225561550c671a5be29335c6eb",
@@ -684,12 +792,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.092858,
+  "score": 0.042561,
   "first_seen": "2026-12-27T17:30:00Z",
   "last_updated": "2026-12-27T17:30:00Z",
   "peak_score": 0.092858,
   "best_rank": 24,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "df693e95da5682ba9ba7ac5556205ad021aa323b",
@@ -711,12 +819,12 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.091734,
+  "score": 0.042046,
   "first_seen": "2026-12-27T16:00:00Z",
   "last_updated": "2026-12-27T16:00:00Z",
   "peak_score": 0.091734,
   "best_rank": 25,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "ee06538e14b79a466446511dd3136eb92be5c52d",
@@ -738,12 +846,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.082597,
+  "score": 0.037858,
   "first_seen": "2026-12-27T16:44:26Z",
   "last_updated": "2026-12-27T16:44:26Z",
   "peak_score": 0.082597,
   "best_rank": 26,
-  "last_seen": "2026-12-29T04:55:52.356000Z"
+  "last_seen": "2026-12-29T13:56:07.234079Z"
  },
  {
   "id": "67e6a64d964656e6ec2343dae4fdf81577c3a339",

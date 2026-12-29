@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2026-12-29T04:55:52Z",
+ "updated": "2026-12-29T13:56:07Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -82,7 +82,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -163,7 +163,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -244,7 +244,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   }
  },
  "firmware": {
@@ -283,7 +283,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "bazzite": {
    "releases": [
@@ -344,7 +344,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "rocknix": {
    "releases": [
@@ -445,7 +445,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "knulli": {
    "releases": [
@@ -506,7 +506,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "onion": {
    "releases": [
@@ -631,7 +631,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "spruce": {
    "releases": [
@@ -756,7 +756,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "minui": {
    "releases": [
@@ -881,7 +881,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "nextui": {
    "releases": [
@@ -1006,7 +1006,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "crossmix": {
    "releases": [
@@ -1043,7 +1043,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2026-12-29T04:55:52Z"
+   "checked": "2026-12-29T13:56:07Z"
   }
  },
  "games": {
@@ -1310,7 +1310,7 @@
   "218620": {
    "name": "PAYDAY 2",
    "deck": 3,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "377160": {
    "name": "Fallout 4",
@@ -1320,7 +1320,7 @@
   "10": {
    "name": "Counter-Strike",
    "deck": 2,
-   "checked": "2026-12-21T11:10:03Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "1551360": {
    "name": "Forza Horizon 5",
@@ -1475,7 +1475,7 @@
   "252490": {
    "name": "Rust",
    "deck": 1,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "322170": {
    "name": "Geometry Dash",
@@ -1490,32 +1490,32 @@
   "261550": {
    "name": "Mount & Blade II: Bannerlord",
    "deck": 2,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "250900": {
    "name": "The Binding of Isaac: Rebirth",
    "deck": 3,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "289070": {
    "name": "Sid Meier\u2019s Civilization VI",
    "deck": 2,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "292030": {
    "name": "The Witcher 3: Wild Hunt \u2014 Remastered",
    "deck": 3,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "251570": {
    "name": "7 Days to Die",
    "deck": 3,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "284160": {
    "name": "BeamNG.drive",
    "deck": 2,
-   "checked": "2026-12-22T09:30:47Z"
+   "checked": "2026-12-29T13:56:07Z"
   },
   "1449850": {
    "name": "Yu-Gi-Oh! Master Duel",
@@ -1821,607 +1821,607 @@
  "games_meta": {
   "top": [
    {
-    "appid": 578080,
-    "name": "PUBG: BATTLEGROUNDS",
-    "ccu": 915409,
-    "developer": "PUBG Corporation"
+    "appid": 730,
+    "name": "Counter-Strike 2",
+    "ccu": 1221108,
+    "developer": "Valve"
    },
    {
     "appid": 570,
     "name": "Dota 2",
-    "ccu": 851721,
+    "ccu": 752601,
     "developer": "Valve"
    },
    {
     "appid": 2694490,
     "name": "Path of Exile 2",
-    "ccu": 527219,
+    "ccu": 487558,
     "developer": "Grinding Gear Games"
    },
    {
     "appid": 4262460,
     "name": "ROB RUN",
-    "ccu": 402786,
+    "ccu": 387687,
     "developer": "Kefir"
    },
    {
     "appid": 1172470,
     "name": "Apex Legends",
-    "ccu": 207876,
+    "ccu": 199918,
     "developer": "Respawn"
    },
    {
     "appid": 252490,
     "name": "Rust",
-    "ccu": 130364,
+    "ccu": 133630,
     "developer": "Facepunch Studios"
    },
    {
     "appid": 440,
     "name": "Team Fortress 2",
-    "ccu": 123495,
+    "ccu": 125531,
     "developer": "Valve"
    },
    {
     "appid": 431960,
     "name": "Wallpaper Engine",
-    "ccu": 117480,
+    "ccu": 109904,
     "developer": "Wallpaper Engine Team"
    },
    {
     "appid": 413150,
     "name": "Stardew Valley",
-    "ccu": 111751,
+    "ccu": 106683,
     "developer": "ConcernedApe"
    },
    {
     "appid": 236390,
     "name": "War Thunder",
-    "ccu": 104718,
+    "ccu": 105738,
     "developer": "Gaijin Entertainment"
    },
    {
     "appid": 359550,
     "name": "Tom Clancy's Rainbow Six Siege",
-    "ccu": 100251,
+    "ccu": 99258,
     "developer": "Ubisoft Montreal"
    },
    {
     "appid": 2767030,
     "name": "Marvel Rivals",
-    "ccu": 85575,
+    "ccu": 87973,
     "developer": "NetEase Games"
-   },
-   {
-    "appid": 3240220,
-    "name": "Grand Theft Auto V Enhanced",
-    "ccu": 82160,
-    "developer": "Rockstar North"
    },
    {
     "appid": 230410,
     "name": "Warframe",
-    "ccu": 82010,
+    "ccu": 81704,
     "developer": "Digital Extremes"
+   },
+   {
+    "appid": 3240220,
+    "name": "Grand Theft Auto V Enhanced",
+    "ccu": 73377,
+    "developer": "Rockstar North"
    },
    {
     "appid": 1623730,
     "name": "Palworld",
-    "ccu": 76307,
+    "ccu": 69446,
     "developer": "Pocketpair"
-   },
-   {
-    "appid": 1091500,
-    "name": "Cyberpunk 2077",
-    "ccu": 68509,
-    "developer": "CD PROJEKT RED"
    },
    {
     "appid": 1203220,
     "name": "NARAKA: BLADEPOINT",
-    "ccu": 68361,
+    "ccu": 67002,
     "developer": "24 Entertainment"
+   },
+   {
+    "appid": 1091500,
+    "name": "Cyberpunk 2077",
+    "ccu": 60145,
+    "developer": "CD PROJEKT RED"
    },
    {
     "appid": 1174180,
     "name": "Red Dead Redemption 2",
-    "ccu": 67844,
+    "ccu": 59817,
     "developer": "Rockstar Games"
    },
    {
     "appid": 438100,
     "name": "VRChat",
-    "ccu": 66868,
+    "ccu": 59808,
     "developer": "VRChat Inc."
    },
    {
     "appid": 1086940,
     "name": "Baldur's Gate 3",
-    "ccu": 63888,
+    "ccu": 57399,
     "developer": "Larian Studios"
+   },
+   {
+    "appid": 322170,
+    "name": "Geometry Dash",
+    "ccu": 55468,
+    "developer": "RobTop Games"
    },
    {
     "appid": 381210,
     "name": "Dead by Daylight",
-    "ccu": 59836,
+    "ccu": 55130,
     "developer": "Behaviour Interactive Inc."
    },
    {
     "appid": 221100,
     "name": "DayZ",
-    "ccu": 57868,
+    "ccu": 53538,
     "developer": "Bohemia Interactive"
-   },
-   {
-    "appid": 108600,
-    "name": "Project Zomboid",
-    "ccu": 57382,
-    "developer": "The Indie Stone"
-   },
-   {
-    "appid": 227300,
-    "name": "Euro Truck Simulator 2",
-    "ccu": 57141,
-    "developer": "SCS Software"
    },
    {
     "appid": 322330,
     "name": "Don't Starve Together",
-    "ccu": 57097,
+    "ccu": 53343,
     "developer": "Klei Entertainment"
    },
    {
-    "appid": 322170,
-    "name": "Geometry Dash",
-    "ccu": 53992,
-    "developer": "RobTop Games"
+    "appid": 227300,
+    "name": "Euro Truck Simulator 2",
+    "ccu": 51863,
+    "developer": "SCS Software"
+   },
+   {
+    "appid": 108600,
+    "name": "Project Zomboid",
+    "ccu": 50560,
+    "developer": "The Indie Stone"
    },
    {
     "appid": 550,
     "name": "Left 4 Dead 2",
-    "ccu": 53686,
+    "ccu": 49243,
     "developer": "Valve"
    },
    {
     "appid": 105600,
     "name": "Terraria",
-    "ccu": 52153,
+    "ccu": 49027,
     "developer": "Re-Logic"
-   },
-   {
-    "appid": 1808500,
-    "name": "ARC Raiders",
-    "ccu": 51939,
-    "developer": "Embark Studios"
-   },
-   {
-    "appid": 261550,
-    "name": "Mount & Blade II: Bannerlord",
-    "ccu": 51085,
-    "developer": "TaleWorlds Entertainment"
    },
    {
     "appid": 1245620,
     "name": "ELDEN RING",
-    "ccu": 49641,
+    "ccu": 46280,
     "developer": "FromSoftware, Inc."
    },
    {
-    "appid": 1867240,
-    "name": "WARDOGS",
-    "ccu": 45197,
-    "developer": "BULKHEAD"
+    "appid": 261550,
+    "name": "Mount & Blade II: Bannerlord",
+    "ccu": 46150,
+    "developer": "TaleWorlds Entertainment"
    },
    {
-    "appid": 553850,
-    "name": "HELLDIVERS 2",
-    "ccu": 44998,
-    "developer": "Arrowhead Game Studios"
+    "appid": 1808500,
+    "name": "ARC Raiders",
+    "ccu": 45605,
+    "developer": "Embark Studios"
    },
    {
     "appid": 289070,
     "name": "Sid Meier\u2019s Civilization VI",
-    "ccu": 44117,
+    "ccu": 40188,
     "developer": "Firaxis Games, Aspyr (Mac), Aspyr (Linux)"
    },
    {
-    "appid": 4115450,
-    "name": "Phantom Blade Zero",
-    "ccu": 43647,
-    "developer": "S-GAME Studio"
-   },
-   {
-    "appid": 1426210,
-    "name": "It Takes Two",
-    "ccu": 42408,
-    "developer": "Hazelight Studios"
+    "appid": 1867240,
+    "name": "WARDOGS",
+    "ccu": 40095,
+    "developer": "BULKHEAD"
    },
    {
     "appid": 2246340,
     "name": "Monster Hunter Wilds",
-    "ccu": 42148,
+    "ccu": 40024,
     "developer": "CAPCOM Co., Ltd."
+   },
+   {
+    "appid": 892970,
+    "name": "Valheim",
+    "ccu": 39471,
+    "developer": "Iron Gate AB"
+   },
+   {
+    "appid": 4115450,
+    "name": "Phantom Blade Zero",
+    "ccu": 39290,
+    "developer": "S-GAME Studio"
    },
    {
     "appid": 250900,
     "name": "The Binding of Isaac: Rebirth",
-    "ccu": 40014,
+    "ccu": 38395,
     "developer": "Nicalis, Inc., Edmund McMillen"
    },
    {
-    "appid": 1222670,
-    "name": "The Sims 4",
-    "ccu": 38192,
-    "developer": "Maxis"
+    "appid": 1030300,
+    "name": "Hollow Knight: Silksong",
+    "ccu": 37417,
+    "developer": "Team Cherry"
    },
    {
     "appid": 4000,
     "name": "Garry's Mod",
-    "ccu": 35729,
+    "ccu": 36480,
     "developer": "Facepunch Studios"
+   },
+   {
+    "appid": 1426210,
+    "name": "It Takes Two",
+    "ccu": 36024,
+    "developer": "Hazelight Studios"
+   },
+   {
+    "appid": 1222670,
+    "name": "The Sims 4",
+    "ccu": 35718,
+    "developer": "Maxis"
    },
    {
     "appid": 2622380,
     "name": "ELDEN RING NIGHTREIGN",
-    "ccu": 34522,
+    "ccu": 32429,
     "developer": "FromSoftware, Inc."
-   },
-   {
-    "appid": 3241660,
-    "name": "R.E.P.O.",
-    "ccu": 34431,
-    "developer": "semiwork"
-   },
-   {
-    "appid": 292030,
-    "name": "The Witcher 3: Wild Hunt \u2014 Remastered",
-    "ccu": 34349,
-    "developer": "CD PROJEKT RED"
    },
    {
     "appid": 284160,
     "name": "BeamNG.drive",
-    "ccu": 34191,
+    "ccu": 32285,
     "developer": "BeamNG"
+   },
+   {
+    "appid": 3241660,
+    "name": "R.E.P.O.",
+    "ccu": 30778,
+    "developer": "semiwork"
    },
    {
     "appid": 1326470,
     "name": "Sons Of The Forest",
-    "ccu": 34060,
+    "ccu": 30269,
     "developer": "Endnight Games Ltd"
+   },
+   {
+    "appid": 990080,
+    "name": "Hogwarts Legacy",
+    "ccu": 28863,
+    "developer": "Avalanche Software"
+   },
+   {
+    "appid": 292030,
+    "name": "The Witcher 3: Wild Hunt \u2014 Remastered",
+    "ccu": 28706,
+    "developer": "CD PROJEKT RED"
    },
    {
     "appid": 251570,
     "name": "7 Days to Die",
-    "ccu": 32519,
+    "ccu": 28374,
     "developer": "The Fun Pimps"
    },
    {
     "appid": 1818450,
     "name": "STALZONE",
-    "ccu": 29835,
+    "ccu": 27924,
     "developer": "EXBO"
-   },
-   {
-    "appid": 594650,
-    "name": "Hunt: Showdown 1896",
-    "ccu": 28861,
-    "developer": "Crytek"
-   },
-   {
-    "appid": 526870,
-    "name": "Satisfactory",
-    "ccu": 28721,
-    "developer": "Coffee Stain Studios"
-   },
-   {
-    "appid": 346110,
-    "name": "ARK: Survival Evolved",
-    "ccu": 25665,
-    "developer": "Studio Wildcard, Instinct Games, Efecto Studios, Virtual Basement LLC"
    },
    {
     "appid": 3164500,
     "name": "Schedule I",
-    "ccu": 24300,
+    "ccu": 23557,
     "developer": "TVGS"
    },
    {
-    "appid": 648800,
-    "name": "Raft",
-    "ccu": 24054,
-    "developer": "Redbeet Interactive"
-   },
-   {
-    "appid": 582010,
-    "name": "Monster Hunter: World",
-    "ccu": 22358,
-    "developer": "CAPCOM Co., Ltd."
+    "appid": 346110,
+    "name": "ARK: Survival Evolved",
+    "ccu": 23285,
+    "developer": "Studio Wildcard, Instinct Games, Efecto Studios, Virtual Basement LLC"
    },
    {
     "appid": 367520,
     "name": "Hollow Knight",
-    "ccu": 21687,
+    "ccu": 21220,
     "developer": "Team Cherry"
    },
    {
     "appid": 1665460,
     "name": "eFootball",
-    "ccu": 21090,
+    "ccu": 20548,
     "developer": "KONAMI"
+   },
+   {
+    "appid": 1085660,
+    "name": "Destiny 2",
+    "ccu": 18832,
+    "developer": "Bungie"
    },
    {
     "appid": 2358720,
     "name": "Black Myth: Wukong",
-    "ccu": 19368,
+    "ccu": 18351,
     "developer": "Game Science"
    },
    {
     "appid": 1407200,
     "name": "World of Tanks",
-    "ccu": 17982,
+    "ccu": 17284,
     "developer": "Wargaming Group Limited"
    },
    {
     "appid": 304930,
     "name": "Unturned",
-    "ccu": 17402,
+    "ccu": 16981,
     "developer": "Smartly Dressed Games"
-   },
-   {
-    "appid": 218620,
-    "name": "PAYDAY 2",
-    "ccu": 16832,
-    "developer": "OVERKILL - a Starbreeze Studio., Sidetrack Games"
-   },
-   {
-    "appid": 2050650,
-    "name": "Resident Evil 4",
-    "ccu": 16122,
-    "developer": "CAPCOM Co., Ltd."
    },
    {
     "appid": 10,
     "name": "Counter-Strike",
-    "ccu": 15586,
+    "ccu": 14966,
     "developer": "Valve"
    },
    {
-    "appid": 548430,
-    "name": "Deep Rock Galactic",
-    "ccu": 14778,
-    "developer": "Ghost Ship Games"
+    "appid": 2050650,
+    "name": "Resident Evil 4",
+    "ccu": 14804,
+    "developer": "CAPCOM Co., Ltd."
+   },
+   {
+    "appid": 218620,
+    "name": "PAYDAY 2",
+    "ccu": 14011,
+    "developer": "OVERKILL - a Starbreeze Studio., Sidetrack Games"
+   },
+   {
+    "appid": 1449850,
+    "name": "Yu-Gi-Oh! Master Duel",
+    "ccu": 13567,
+    "developer": "KONAMI"
    },
    {
     "appid": 291550,
     "name": "Brawlhalla",
-    "ccu": 14368,
+    "ccu": 13501,
     "developer": "Blue Mammoth Games"
    },
    {
     "appid": 242760,
     "name": "The Forest",
-    "ccu": 14164,
+    "ccu": 12538,
     "developer": "Endnight Games Ltd"
-   },
-   {
-    "appid": 552990,
-    "name": "World of Warships",
-    "ccu": 13588,
-    "developer": "Wargaming Group Limited"
    },
    {
     "appid": 239140,
     "name": "Dying Light",
-    "ccu": 13214,
+    "ccu": 11555,
     "developer": "Techland"
    },
    {
-    "appid": 1449850,
-    "name": "Yu-Gi-Oh! Master Duel",
-    "ccu": 13207,
-    "developer": "KONAMI"
-   },
-   {
-    "appid": 275850,
-    "name": "No Man's Sky",
-    "ccu": 11722,
-    "developer": "Hello Games"
+    "appid": 945360,
+    "name": "Among Us",
+    "ccu": 10458,
+    "developer": "Innersloth"
    },
    {
     "appid": 444200,
     "name": "World of Tanks Blitz",
-    "ccu": 11041,
+    "ccu": 10386,
     "developer": "Wargaming Group Limited"
-   },
-   {
-    "appid": 306130,
-    "name": "The Elder Scrolls Online",
-    "ccu": 10110,
-    "developer": "ZeniMax Online Studios"
    },
    {
     "appid": 255710,
     "name": "Cities: Skylines",
-    "ccu": 10089,
+    "ccu": 9239,
     "developer": "Colossal Order"
    },
    {
     "appid": 1238810,
     "name": "Battlefield V",
-    "ccu": 10079,
+    "ccu": 9182,
     "developer": "DICE"
-   },
-   {
-    "appid": 1568590,
-    "name": "Goose Goose Duck",
-    "ccu": 9664,
-    "developer": "Gaggle Studios, Inc."
-   },
-   {
-    "appid": 107410,
-    "name": "Arma 3",
-    "ccu": 8766,
-    "developer": "Bohemia Interactive"
-   },
-   {
-    "appid": 632360,
-    "name": "Risk of Rain 2",
-    "ccu": 8612,
-    "developer": "Hopoo Games"
    },
    {
     "appid": 1599340,
     "name": "Lost Ark",
-    "ccu": 7994,
+    "ccu": 8675,
     "developer": "Smilegate RPG"
+   },
+   {
+    "appid": 1962700,
+    "name": "Subnautica 2",
+    "ccu": 8264,
+    "developer": "Unknown Worlds Entertainment"
+   },
+   {
+    "appid": 814380,
+    "name": "Sekiro: Shadows Die Twice - GOTY Edition",
+    "ccu": 8043,
+    "developer": "FromSoftware, Inc."
+   },
+   {
+    "appid": 107410,
+    "name": "Arma 3",
+    "ccu": 7932,
+    "developer": "Bohemia Interactive"
+   },
+   {
+    "appid": 1568590,
+    "name": "Goose Goose Duck",
+    "ccu": 7526,
+    "developer": "Gaggle Studios, Inc."
    },
    {
     "appid": 238960,
     "name": "Path of Exile",
-    "ccu": 7741,
+    "ccu": 7027,
     "developer": "Grinding Gear Games"
    },
    {
     "appid": 477160,
     "name": "Human Fall Flat",
-    "ccu": 6677,
+    "ccu": 6279,
     "developer": "No Brakes Games"
    },
    {
     "appid": 1966720,
     "name": "Lethal Company",
-    "ccu": 6232,
+    "ccu": 5608,
     "developer": "Zeekerss"
-   },
-   {
-    "appid": 219990,
-    "name": "Grim Dawn",
-    "ccu": 5616,
-    "developer": "Crate Entertainment"
    },
    {
     "appid": 264710,
     "name": "Subnautica",
-    "ccu": 5594,
+    "ccu": 5113,
     "developer": "Unknown Worlds"
+   },
+   {
+    "appid": 219990,
+    "name": "Grim Dawn",
+    "ccu": 4977,
+    "developer": "Crate Entertainment"
    },
    {
     "appid": 240,
     "name": "Counter-Strike: Source",
-    "ccu": 4718,
+    "ccu": 4380,
     "developer": "Valve"
    },
    {
     "appid": 203160,
     "name": "Tomb Raider Game of the Year",
-    "ccu": 3941,
+    "ccu": 3633,
     "developer": "Crystal Dynamics, Eidos-Montr\u00e9al, Feral Interactive (Mac), Nixxes"
    },
    {
     "appid": 620,
     "name": "Portal 2",
-    "ccu": 3806,
+    "ccu": 3610,
     "developer": "Valve"
    },
    {
     "appid": 49520,
     "name": "Borderlands 2",
-    "ccu": 3548,
+    "ccu": 3185,
     "developer": "Gearbox Software, Aspyr (Mac), Aspyr (Linux)"
    },
    {
     "appid": 220,
     "name": "Half-Life 2",
-    "ccu": 3293,
+    "ccu": 3091,
     "developer": "Valve"
    },
    {
     "appid": 1240440,
     "name": "Halo Infinite",
-    "ccu": 2154,
+    "ccu": 2214,
     "developer": "343 Industries"
    },
    {
-    "appid": 211500,
-    "name": "RaceRoom Racing Experience",
-    "ccu": 1907,
-    "developer": "KW Studios"
+    "appid": 767560,
+    "name": "War Robots",
+    "ccu": 1937,
+    "developer": "MY.GAMES"
    },
    {
-    "appid": 1721470,
-    "name": "Poppy Playtime",
-    "ccu": 1707,
-    "developer": "Mob Entertainment"
+    "appid": 70,
+    "name": "Half-Life",
+    "ccu": 1717,
+    "developer": "Valve"
+   },
+   {
+    "appid": 72850,
+    "name": "The Elder Scrolls V: Skyrim",
+    "ccu": 1655,
+    "developer": "Bethesda Game Studios"
+   },
+   {
+    "appid": 8870,
+    "name": "BioShock Infinite: Legacy Edition",
+    "ccu": 1623,
+    "developer": "Irrational Games, Virtual Programming (Linux)"
    },
    {
     "appid": 1517290,
     "name": "Battlefield 2042",
-    "ccu": 1623,
+    "ccu": 1390,
     "developer": "DICE"
    },
    {
     "appid": 386360,
     "name": "SMITE",
-    "ccu": 1439,
+    "ccu": 1334,
     "developer": "Titan Forge Games"
-   },
-   {
-    "appid": 444090,
-    "name": "Paladins",
-    "ccu": 1255,
-    "developer": "Evil Mojo Games"
    },
    {
     "appid": 204360,
     "name": "Castle Crashers",
-    "ccu": 1205,
+    "ccu": 1163,
     "developer": "The Behemoth"
+   },
+   {
+    "appid": 444090,
+    "name": "Paladins",
+    "ccu": 1135,
+    "developer": "Evil Mojo Games"
+   },
+   {
+    "appid": 899770,
+    "name": "Last Epoch",
+    "ccu": 1059,
+    "developer": "Eleventh Hour Games"
+   },
+   {
+    "appid": 1046930,
+    "name": "Dota Underlords",
+    "ccu": 840,
+    "developer": "Valve"
+   },
+   {
+    "appid": 80,
+    "name": "Counter-Strike: Condition Zero",
+    "ccu": 681,
+    "developer": "Valve"
+   },
+   {
+    "appid": 304050,
+    "name": "Trove",
+    "ccu": 534,
+    "developer": "gamigo US Inc."
    },
    {
     "appid": 224260,
     "name": "No More Room in Hell",
-    "ccu": 632,
+    "ccu": 531,
     "developer": "No More Room in Hell Team"
    },
    {
     "appid": 218230,
     "name": "PlanetSide 2",
-    "ccu": 605,
+    "ccu": 519,
     "developer": "Rogue Planet Games"
-   },
-   {
-    "appid": 304050,
-    "name": "Trove",
-    "ccu": 446,
-    "developer": "gamigo US Inc."
-   },
-   {
-    "appid": 532210,
-    "name": "Life is Strange 2",
-    "ccu": 429,
-    "developer": "DONTNOD Entertainment, Feral Interactive (Mac), Feral Interactive (Linux)"
-   },
-   {
-    "appid": 550650,
-    "name": "Black Squad",
-    "ccu": 306,
-    "developer": "VALOFE, NS STUDIO"
    },
    {
     "appid": 489520,
     "name": "Minion Masters",
-    "ccu": 266,
+    "ccu": 275,
     "developer": "BetaDwarf"
    },
    {
     "appid": 433850,
     "name": "Z1 Battle Royale",
-    "ccu": 19,
+    "ccu": 14,
     "developer": "Daybreak Game Company"
    }
   ],
-  "top_fetched": "2026-12-28T12:22:54Z"
+  "top_fetched": "2026-12-29T13:56:07Z"
  },
  "calendar": {
   "Q134739802": {
@@ -2456,7 +2456,7 @@
   }
  },
  "calendar_meta": {
-  "fetched": "2026-12-28T12:22:54Z",
+  "fetched": "2026-12-29T13:56:07Z",
   "query": "45e6f0202b"
  },
  "changes": [
@@ -2558,85 +2558,85 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 2,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 5,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 12,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2026-12-29T04:55:52Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 4,
    "error": ""
   },
   "steamspy": {
    "ok": true,
-   "checked": "2026-12-28T12:22:54Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 100,
    "error": ""
   },
   "deck": {
    "ok": true,
-   "checked": "2026-12-28T12:22:54Z",
-   "items": 8,
+   "checked": "2026-12-29T13:56:07Z",
+   "items": 9,
    "error": ""
   },
   "wikidata": {
    "ok": true,
-   "checked": "2026-12-28T12:22:54Z",
+   "checked": "2026-12-29T13:56:07Z",
    "items": 3,
    "error": ""
   }

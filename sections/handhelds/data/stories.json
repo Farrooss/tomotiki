@@ -10,7 +10,10 @@
    "3434d6e07d25d0e4ecd37524a9e565bb8aa1712b",
    "b2b16d30bd27dde7690e63f78de6aae8cffb47a7",
    "b47d06a7868dde1d3392de22bedff84895554d59",
-   "52d215f0cfe63ba02f07f0083cae6022a344b598"
+   "52d215f0cfe63ba02f07f0083cae6022a344b598",
+   "143c3539189f63670dc12eba524e20970a1b6af2",
+   "560f237b9d3f29ba7f9109a7c0a932b167fe7030",
+   "08ed1ed4bde8fcd1dbe40802a9441bf477f489b7"
   ],
   "lead_article_id": "52d215f0cfe63ba02f07f0083cae6022a344b598",
   "url": "https://www.androidauthority.com/ayaneo-pocket-play-orders-3750311",
@@ -22,17 +25,152 @@
   "description": "The Pocket Play with its slide-out hardware controls is just about to become a reality.",
   "outlets": [
    "Android Authority",
+   "Notebookcheck",
    "Google News (Android handhelds)",
    "Google News (niche PC handhelds)"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
    "pc-handhelds",
    "android"
   ],
-  "score": 2.113431,
+  "score": 2.613075,
   "first_seen": "2026-12-28T09:00:00Z",
-  "last_updated": "2026-12-28T20:19:28Z",
+  "last_updated": "2026-12-29T10:18:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
+  "article_ids": [
+   "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
+   "959d708b9f43c3ecf274431cf8a83c365128eb1e"
+  ],
+  "lead_article_id": "959d708b9f43c3ecf274431cf8a83c365128eb1e",
+  "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+  "headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+  "rewritten": false,
+  "description": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
+  "outlets": [
+   "GamingOnLinux",
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.238748,
+  "first_seen": "2026-12-26T14:03:01Z",
+  "last_updated": "2026-12-29T09:26:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b631d5272cf5a3a8e0d038aaabf591dcb024a6f6",
+  "article_ids": [
+   "b631d5272cf5a3a8e0d038aaabf591dcb024a6f6"
+  ],
+  "lead_article_id": "b631d5272cf5a3a8e0d038aaabf591dcb024a6f6",
+  "url": "https://steamdeckhq.com/news/crack-takes-egg-cracking-to-a-whole-new-level",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "CRACK Takes Egg Cracking To A Whole New Level, And It’s Amazing on Steam Deck",
+  "headline": "CRACK Takes Egg Cracking To A Whole New Level, And It’s Amazing on Steam Deck",
+  "rewritten": false,
+  "description": "CRACK is a weird incremental game that takes egg cracking to a whole new level, and it's a treat on the Steam Deck.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "steam-deck"
+  ],
+  "score": 1.099926,
+  "first_seen": "2026-12-29T13:09:15Z",
+  "last_updated": "2026-12-29T13:09:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "article_ids": [
+   "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c"
+  ],
+  "lead_article_id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "url": "https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss",
+  "source_name": "Wccftech",
+  "first_reported_by": "Wccftech",
+  "original_headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "rewritten": false,
+  "description": "The first game in Insomniac's Resistance shooter series, 2006's Resistance: Fall of Man, is now playable on PC thanks to a static recompilation and subsequent native PC port uploaded to GitHub by modder Simon3Sarkis.",
+  "outlets": [
+   "Wccftech"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.879786,
+  "first_seen": "2026-12-29T09:30:00Z",
+  "last_updated": "2026-12-29T09:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5c6539422aa0e322142354a88787c122d9da8c88",
+  "article_ids": [
+   "5c6539422aa0e322142354a88787c122d9da8c88"
+  ],
+  "lead_article_id": "5c6539422aa0e322142354a88787c122d9da8c88",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KOFRfVXREcTl2VHpxWTVDbkpnc2tjakRJbkdHbDhoU0c3em1Ub0d1YjV2U3dlVmpzWnZtQWFWWXRvN05Zc2g2S2ExN2ZrX3NUdDcweWVLZm4zcFFoWmJkQmdZRHYyNE5CRlJEWHItdGJqRHM",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Retroid’s $289 Pocket Flip 3 adds a 120Hz AMOLED screen and a cooling fan",
+  "headline": "Retroid’s $289 Pocket Flip 3 adds a 120Hz AMOLED screen and a cooling fan",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.728053,
+  "first_seen": "2026-12-29T04:43:17Z",
+  "last_updated": "2026-12-29T04:43:17Z",
   "pulse": [
    0,
    0,
@@ -62,9 +200,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.95019,
+  "score": 0.621366,
   "first_seen": "2026-12-28T23:05:00Z",
   "last_updated": "2026-12-28T23:05:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f2ed777a9f1c9c030958c8462dca13e3ca897a49",
+  "article_ids": [
+   "f2ed777a9f1c9c030958c8462dca13e3ca897a49"
+  ],
+  "lead_article_id": "f2ed777a9f1c9c030958c8462dca13e3ca897a49",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11SFFEdHgyaHpJVDA2OUpNbVNJa205MmZ0MEl5ekZwWXhzWVhNZmJPYWRvYjA2OXU0SUcyZ1N4OVFKdkJROElMaTVKc3FUZ3gxRnR3SzVvZElyUm1xcEZCZkJicmxDWmk0bmU2ZUtBWUxFQXRVVURRMjZYYTNlZw",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "AYANEO Pocket PLAY Gaming Phone Switches to MediaTek MT8893",
+  "headline": "AYANEO Pocket PLAY Gaming Phone Switches to MediaTek MT8893",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android",
+   "pc-handhelds"
+  ],
+  "score": 0.620393,
+  "first_seen": "2026-12-29T01:01:00Z",
+  "last_updated": "2026-12-29T01:01:00Z",
   "pulse": [
    0,
    0,
@@ -96,9 +269,41 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.948065,
+  "score": 0.617207,
   "first_seen": "2026-12-28T23:00:21Z",
   "last_updated": "2026-12-28T23:00:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b850fa75ff48e20f6b3993afdd37fc21987dadb3",
+  "article_ids": [
+   "b850fa75ff48e20f6b3993afdd37fc21987dadb3"
+  ],
+  "lead_article_id": "b850fa75ff48e20f6b3993afdd37fc21987dadb3",
+  "url": "https://steamdeckhq.com/news/decky-translator-live-translation-with-1-0",
+  "source_name": "Steam Deck HQ",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "Decky Translator Gets Live Translation With Major 1.0 Update",
+  "headline": "Decky Translator Gets Live Translation With Major 1.0 Update",
+  "rewritten": false,
+  "description": "The Decky Translator plugin got live translation support and better text styling with its major 1.0 update.",
+  "outlets": [
+   "Steam Deck HQ"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.441237,
+  "first_seen": "2026-12-28T19:07:56Z",
+  "last_updated": "2026-12-28T19:07:56Z",
   "pulse": [
    0,
    0,
@@ -136,7 +341,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.87233,
+  "score": 0.399827,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-28T09:43:50Z",
   "pulse": [
@@ -151,61 +356,43 @@
   ]
  },
  {
-  "id": "f2ed777a9f1c9c030958c8462dca13e3ca897a49",
+  "id": "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
   "article_ids": [
-   "f2ed777a9f1c9c030958c8462dca13e3ca897a49"
+   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
+   "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
+   "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
+   "dc9a4acd0a9218ac4c0bce8e551f2fc1f69b44ee",
+   "a034077a5e0c844fbc242f50f594a09a54fe8f98",
+   "138db468da54f200a44779c22107cb4c5ebbf915",
+   "253172cc998b55330b23af85460f23dfaf103a87",
+   "ae4ec75d1fa785054cb94221d90580f1940071d5",
+   "1df6271112167b990428b25624f7530995a58fa2",
+   "b9a469e950376d00e260ecda9a3ea7fbeefab812",
+   "426d7b4fdad120bdad650b2fd6f8c76641b3e818",
+   "4c5b0a2ca954b01b6550bae13ec702bb16c8df39"
   ],
-  "lead_article_id": "f2ed777a9f1c9c030958c8462dca13e3ca897a49",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11SFFEdHgyaHpJVDA2OUpNbVNJa205MmZ0MEl5ekZwWXhzWVhNZmJPYWRvYjA2OXU0SUcyZ1N4OVFKdkJROElMaTVKc3FUZ3gxRnR3SzVvZElyUm1xcEZCZkJicmxDWmk0bmU2ZUtBWUxFQXRVVURRMjZYYTNlZw",
-  "source_name": "Google News (Android handhelds)",
+  "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
+  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
+  "source_name": "Retro Handhelds",
   "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "AYANEO Pocket PLAY Gaming Phone Switches to MediaTek MT8893",
-  "headline": "AYANEO Pocket PLAY Gaming Phone Switches to MediaTek MT8893",
+  "original_headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
+  "headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
   "rewritten": false,
-  "description": "",
+  "description": "Retroid delivers a Christmas surprise, confirming that Pocket Flip 3 pre-orders open December 28 with prices ranging from $279 to $359.",
   "outlets": [
+   "Retro Handhelds",
+   "Retro Dodo",
+   "Android Authority",
+   "Notebookcheck",
    "Google News (Android handhelds)"
   ],
-  "outlet_count": 1,
+  "outlet_count": 5,
   "topics": [
-   "android",
-   "pc-handhelds"
+   "android"
   ],
-  "score": 0.848459,
-  "first_seen": "2026-12-29T01:01:00Z",
-  "last_updated": "2026-12-29T01:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b850fa75ff48e20f6b3993afdd37fc21987dadb3",
-  "article_ids": [
-   "b850fa75ff48e20f6b3993afdd37fc21987dadb3"
-  ],
-  "lead_article_id": "b850fa75ff48e20f6b3993afdd37fc21987dadb3",
-  "url": "https://steamdeckhq.com/news/decky-translator-live-translation-with-1-0",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "Decky Translator Gets Live Translation With Major 1.0 Update",
-  "headline": "Decky Translator Gets Live Translation With Major 1.0 Update",
-  "rewritten": false,
-  "description": "The Decky Translator plugin got live translation support and better text styling with its major 1.0 update.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.847719,
-  "first_seen": "2026-12-28T19:07:56Z",
-  "last_updated": "2026-12-28T19:07:56Z",
+  "score": 0.367668,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-28T08:01:24Z",
   "pulse": [
    0,
    0,
@@ -237,9 +424,44 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.731736,
+  "score": 0.335386,
   "first_seen": "2026-12-28T15:57:59Z",
   "last_updated": "2026-12-28T15:57:59Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
+  "article_ids": [
+   "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
+   "f3d7e5e008c9be321d26b1280bd92c77e32abd6e"
+  ],
+  "lead_article_id": "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVU5V0UzRjU2ZzczVVRBMmJGNlZmdW9yT2VkTDMzUUtDYjB0VV9lNWUyQVNBS01uSEMwcU1Tc0I1MUI4aVZtTG8tdVFib3FYcXY2QndhUktKSVFpcTktb3QzeExRaFJRRjBmR29Lb0R3VTJPRTVNcVFEVUl0Smh3TzNrTnFNRUZ1UlNvN1ZhNGFXaFh5Vm0xRDBDVU5KYlpLSXIzRm9jYVMwU2tPdWZFWVFiTjdLQWhZRWwzWHU4ME9wUGpQ",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
+  "headline": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.322573,
+  "first_seen": "2026-12-28T17:25:00Z",
+  "last_updated": "2026-12-28T18:25:48Z",
   "pulse": [
    0,
    0,
@@ -271,7 +493,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.673072,
+  "score": 0.309712,
   "first_seen": "2026-12-28T16:59:55Z",
   "last_updated": "2026-12-28T16:59:55Z",
   "pulse": [
@@ -305,96 +527,9 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.67278,
+  "score": 0.30931,
   "first_seen": "2026-12-28T16:59:01Z",
   "last_updated": "2026-12-28T16:59:01Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
-  "article_ids": [
-   "e4ab459ee288e1a939f9f03abce395790aa7c4ce",
-   "ecef4c8c3e6f95dd3349bd6ea63b4231b2b456c5",
-   "027c43a447c6a5e5ac7daf26a25fff4aa920ac4f",
-   "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
-   "e223df29c52bdfda2b8f105cd63fcb8c9912c0f4",
-   "dc9a4acd0a9218ac4c0bce8e551f2fc1f69b44ee",
-   "a034077a5e0c844fbc242f50f594a09a54fe8f98",
-   "138db468da54f200a44779c22107cb4c5ebbf915",
-   "253172cc998b55330b23af85460f23dfaf103a87",
-   "ae4ec75d1fa785054cb94221d90580f1940071d5",
-   "9022a1b386c7f4978b589adc998907f64e78058a",
-   "1df6271112167b990428b25624f7530995a58fa2",
-   "b9a469e950376d00e260ecda9a3ea7fbeefab812",
-   "426d7b4fdad120bdad650b2fd6f8c76641b3e818",
-   "4c5b0a2ca954b01b6550bae13ec702bb16c8df39"
-  ],
-  "lead_article_id": "caa3de8680b3f4fee33ae63cb18bfc835c003c56",
-  "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
-  "source_name": "Retro Handhelds",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
-  "headline": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
-  "rewritten": false,
-  "description": "Retroid delivers a Christmas surprise, confirming that Pocket Flip 3 pre-orders open December 28 with prices ranging from $279 to $359.",
-  "outlets": [
-   "Retro Handhelds",
-   "Retro Dodo",
-   "Android Authority",
-   "Notebookcheck",
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 5,
-  "topics": [
-   "android"
-  ],
-  "score": 0.660318,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-28T08:01:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
-  "article_ids": [
-   "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
-   "f3d7e5e008c9be321d26b1280bd92c77e32abd6e"
-  ],
-  "lead_article_id": "4de224c024dbede43dbfab5b2be3d9b7ca5510f1",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVU5V0UzRjU2ZzczVVRBMmJGNlZmdW9yT2VkTDMzUUtDYjB0VV9lNWUyQVNBS01uSEMwcU1Tc0I1MUI4aVZtTG8tdVFib3FYcXY2QndhUktKSVFpcTktb3QzeExRaFJRRjBmR29Lb0R3VTJPRTVNcVFEVUl0Smh3TzNrTnFNRUZ1UlNvN1ZhNGFXaFh5Vm0xRDBDVU5KYlpLSXIzRm9jYVMwU2tPdWZFWVFiTjdLQWhZRWwzWHU4ME9wUGpQ",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
-  "headline": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.645392,
-  "first_seen": "2026-12-28T17:25:00Z",
-  "last_updated": "2026-12-28T18:25:48Z",
   "pulse": [
    0,
    0,
@@ -432,7 +567,7 @@
    "android",
    "linux"
   ],
-  "score": 0.548456,
+  "score": 0.251381,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-28T11:18:15Z",
   "pulse": [
@@ -466,7 +601,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.411226,
+  "score": 0.188483,
   "first_seen": "2026-12-28T11:16:00Z",
   "last_updated": "2026-12-28T11:16:00Z",
   "pulse": [
@@ -501,7 +636,7 @@
    "chips",
    "reviews"
   ],
-  "score": 0.387877,
+  "score": 0.177781,
   "first_seen": "2026-12-28T10:00:00Z",
   "last_updated": "2026-12-28T10:00:00Z",
   "pulse": [
@@ -535,7 +670,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.360067,
+  "score": 0.165035,
   "first_seen": "2026-12-28T07:46:55Z",
   "last_updated": "2026-12-28T07:46:55Z",
   "pulse": [
@@ -571,7 +706,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.235028,
+  "score": 0.107723,
   "first_seen": "2026-12-27T18:28:48Z",
   "last_updated": "2026-12-27T18:28:48Z",
   "pulse": [
@@ -603,7 +738,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.188027,
+  "score": 0.086181,
   "first_seen": "2026-12-28T00:17:00Z",
   "last_updated": "2026-12-28T00:17:00Z",
   "pulse": [
@@ -635,7 +770,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160875,
+  "score": 0.073736,
   "first_seen": "2026-12-27T22:29:00Z",
   "last_updated": "2026-12-27T22:29:00Z",
   "pulse": [
@@ -669,7 +804,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.133307,
+  "score": 0.0611,
   "first_seen": "2026-12-27T17:59:52Z",
   "last_updated": "2026-12-27T17:59:52Z",
   "pulse": [
@@ -703,9 +838,49 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.113424,
+  "score": 0.051987,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-27T15:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
+  "article_ids": [
+   "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
+   "9022a1b386c7f4978b589adc998907f64e78058a",
+   "5ca57eb5f243c0eacef0d34f43fb1e3ff095c51b",
+   "58d06f1db7a795bdda7d400ac19c0d73a2b7203b",
+   "21505428b9feb3267c6108de12882ef12d51ba2f",
+   "404f8fdc93c79c77528504251cc130192e304941",
+   "8541e3865e853130305fdb856184a1efc420d82c"
+  ],
+  "lead_article_id": "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjZ5cExGYzNsODgtaWJmU2ZPb3BNX1JENm9NNHpTT1hQa191VUhoSE5rS180UzBhWmM1Ti1hR2dncjFabS1jdTNybmZ5M3BsUTl2RldNM3dzTXJjTUlzajJIOVZrd185a2I4ODV6MXJBWW5XdWYwalNLSW1lRTlyZlpmQmpDTDhfMGFfU1RfOHFaVWFqQklnOUE3S1FfM1RWeGNGcW55Yk5ldTY3V0hPLThkcHl3RjVIQm1N",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "The Retroid Pocket Flip 3 Has Been Revealed And It Sounds Perfect",
+  "headline": "The Retroid Pocket Flip 3 Has Been Revealed And It Sounds Perfect",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.051605,
+  "first_seen": "2026-12-18T02:59:31Z",
+  "last_updated": "2026-12-28T18:17:13Z",
   "pulse": [
    0,
    0,
@@ -738,7 +913,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.110295,
+  "score": 0.050553,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-27T20:42:08Z",
   "pulse": [
@@ -772,48 +947,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.104972,
+  "score": 0.048113,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-27T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
-  "article_ids": [
-   "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
-   "5ca57eb5f243c0eacef0d34f43fb1e3ff095c51b",
-   "58d06f1db7a795bdda7d400ac19c0d73a2b7203b",
-   "21505428b9feb3267c6108de12882ef12d51ba2f",
-   "404f8fdc93c79c77528504251cc130192e304941",
-   "8541e3865e853130305fdb856184a1efc420d82c"
-  ],
-  "lead_article_id": "fa32ca3db6fd1a122489cb65b1475d6fecb19866",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjZ5cExGYzNsODgtaWJmU2ZPb3BNX1JENm9NNHpTT1hQa191VUhoSE5rS180UzBhWmM1Ti1hR2dncjFabS1jdTNybmZ5M3BsUTl2RldNM3dzTXJjTUlzajJIOVZrd185a2I4ODV6MXJBWW5XdWYwalNLSW1lRTlyZlpmQmpDTDhfMGFfU1RfOHFaVWFqQklnOUE3S1FfM1RWeGNGcW55Yk5ldTY3V0hPLThkcHl3RjVIQm1N",
-  "source_name": "Google News (Android handhelds)",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "The Retroid Pocket Flip 3 Has Been Revealed And It Sounds Perfect",
-  "headline": "The Retroid Pocket Flip 3 Has Been Revealed And It Sounds Perfect",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "android"
-  ],
-  "score": 0.104106,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-28T18:17:13Z",
   "pulse": [
    0,
    0,
@@ -845,7 +981,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.092858,
+  "score": 0.042561,
   "first_seen": "2026-12-27T17:30:00Z",
   "last_updated": "2026-12-27T17:30:00Z",
   "pulse": [
@@ -879,7 +1015,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.091734,
+  "score": 0.042046,
   "first_seen": "2026-12-27T16:00:00Z",
   "last_updated": "2026-12-27T16:00:00Z",
   "pulse": [
@@ -913,7 +1049,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.082597,
+  "score": 0.037858,
   "first_seen": "2026-12-27T16:44:26Z",
   "last_updated": "2026-12-27T16:44:26Z",
   "pulse": [
@@ -947,53 +1083,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.079959,
+  "score": 0.036649,
   "first_seen": "2026-12-27T14:24:52Z",
   "last_updated": "2026-12-27T14:24:52Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
-  "article_ids": [
-   "4c40ba823d39d829412f5eb36b779f57d5653d25",
-   "9e4d40b3417ac92aea5bd0b5870000f970120ade",
-   "31c0352908d5dfe10a2b8158a9afb1bd69239e9c",
-   "34b546054bc0c16e641f769320918d6db3303457",
-   "082b4b9f8dd0e10d3c857fd4b101e3fe24c18682",
-   "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
-   "751dcf0f0280f633c059113d0c345ce50120018d",
-   "c99db0b28960d387850f9d65f35cb557fd057aee",
-   "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104"
-  ],
-  "lead_article_id": "4c40ba823d39d829412f5eb36b779f57d5653d25",
-  "url": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
-  "headline": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
-  "rewritten": false,
-  "description": "The OneXPlayer 3 is set to get the EVA limited edition, just like some of its predecessors. It will be a special version of the 3-in-1 Windows tablet, featuring a purple and green color theme.",
-  "outlets": [
-   "Notebookcheck",
-   "VideoCardz",
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.062456,
-  "first_seen": "2026-12-25T09:46:00Z",
-  "last_updated": "2026-12-27T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -1025,7 +1117,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.050765,
+  "score": 0.023268,
   "first_seen": "2026-12-27T09:10:16Z",
   "last_updated": "2026-12-27T09:10:16Z",
   "pulse": [
@@ -1060,7 +1152,7 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 0.044089,
+  "score": 0.020208,
   "first_seen": "2026-12-27T10:07:09Z",
   "last_updated": "2026-12-27T10:07:09Z",
   "pulse": [
@@ -1094,7 +1186,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.037774,
+  "score": 0.017313,
   "first_seen": "2026-12-27T07:42:39Z",
   "last_updated": "2026-12-27T07:42:39Z",
   "pulse": [
@@ -1126,9 +1218,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034399,
+  "score": 0.015767,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
+  "article_ids": [
+   "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
+   "751dcf0f0280f633c059113d0c345ce50120018d",
+   "c99db0b28960d387850f9d65f35cb557fd057aee",
+   "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104"
+  ],
+  "lead_article_id": "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hTUZ6YkUyRl8tek5ZWU1ZRnhCbDltVnFrUDQzdlF2NkJIaFdYa2czYXZVQ1EzNVZzZUNEejRzZkdCTGJUZUN1dVVyTElHQlJFeDZIb3VBWF9KRVc3WFJ6WHlhY0RwbEstUjJTa1JSWHFrQ1NHSHdNVzRMcXVBMzg",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "ONEXPLAYER 3 Launches in Limited Edition Evangelion Unit 01 Design",
+  "headline": "ONEXPLAYER 3 Launches in Limited Edition Evangelion Unit 01 Design",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds",
+   "chips"
+  ],
+  "score": 0.011761,
+  "first_seen": "2026-12-25T09:46:00Z",
+  "last_updated": "2026-12-27T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -1162,7 +1292,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.023698,
+  "score": 0.010862,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "pulse": [
@@ -1194,7 +1324,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022713,
+  "score": 0.01041,
   "first_seen": "2026-12-26T23:53:18Z",
   "last_updated": "2026-12-26T23:53:18Z",
   "pulse": [
@@ -1228,7 +1358,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.022658,
+  "score": 0.010385,
   "first_seen": "2026-12-26T23:51:38Z",
   "last_updated": "2026-12-26T23:51:38Z",
   "pulse": [
@@ -1260,41 +1390,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011115,
+  "score": 0.005095,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
-  "article_ids": [
-   "4cc747b49b9cb735bcacfc23edb97a90a1085d7b"
-  ],
-  "lead_article_id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
-  "url": "https://steamdeckhq.com/news/ge-proton-11-20-releases-with-updates-and-fixes-for-space-engineers-2-and-the-finals",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "GE-Proton 11-20 Releases With Updates And Fixes For Space Engineers 2 and The Finals",
-  "headline": "GE-Proton 11-20 Releases With Updates And Fixes For Space Engineers 2 and The Finals",
-  "rewritten": false,
-  "description": "GE-Proton 11-20 was just released with new component updates and fixes for Space Engineers 2 and The Finals.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.009684,
-  "first_seen": "2026-12-26T14:03:01Z",
-  "last_updated": "2026-12-26T14:03:01Z",
   "pulse": [
    0,
    0,
@@ -1330,7 +1428,7 @@
    "emulation",
    "steam-deck"
   ],
-  "score": 0.00924,
+  "score": 0.004235,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "pulse": [
@@ -1362,7 +1460,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007437,
+  "score": 0.003409,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "pulse": [
@@ -1397,7 +1495,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.006557,
+  "score": 0.003006,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "pulse": [
@@ -1432,7 +1530,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.00611,
+  "score": 0.0028,
   "first_seen": "2026-12-25T15:47:05Z",
   "last_updated": "2026-12-26T17:12:29Z",
   "pulse": [
@@ -1466,7 +1564,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.001376,
+  "score": 0.000631,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-25T17:28:42Z",
   "pulse": [
@@ -1500,7 +1598,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.00132,
+  "score": 0.000605,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -1532,7 +1630,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00132,
+  "score": 0.000605,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -1564,7 +1662,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001316,
+  "score": 0.000603,
   "first_seen": "2026-12-25T15:00:49Z",
   "last_updated": "2026-12-25T15:00:49Z",
   "pulse": [
@@ -1598,143 +1696,9 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.001206,
+  "score": 0.000553,
   "first_seen": "2026-12-24T23:00:20Z",
   "last_updated": "2026-12-25T14:00:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0208acf2913c4f13fe5d1f4ce6996bd118b522bc",
-  "article_ids": [
-   "0208acf2913c4f13fe5d1f4ce6996bd118b522bc"
-  ],
-  "lead_article_id": "0208acf2913c4f13fe5d1f4ce6996bd118b522bc",
-  "url": "https://steamdeckhq.com/news/mario-party-trinity-combines-first-3-games-in-one",
-  "source_name": "Steam Deck HQ",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible",
-  "headline": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible",
-  "rewritten": false,
-  "description": "Mario Party Trinity is an unofficial PC port that combines the first three Mario Party games into one, and it's an incredible experience on the Steam Deck.",
-  "outlets": [
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000959,
-  "first_seen": "2026-12-25T11:21:41Z",
-  "last_updated": "2026-12-25T11:21:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "79532725d3e7493ea9c3f0ad61b80dd1634d588a",
-  "article_ids": [
-   "79532725d3e7493ea9c3f0ad61b80dd1634d588a"
-  ],
-  "lead_article_id": "79532725d3e7493ea9c3f0ad61b80dd1634d588a",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnNtc2FWak9WdFNiX1NqN2JOUlVYVVVfd1o4ekdYYTNnWkMxV3pWME9FdGdIWk5qRjV2SlhBZEdfd2pMbnV5WWk2NlJ5YTNrc2o4RW0tczVBNzlMQmVGNF9mZkVJemt4TmNNY3hMZWlXZHlvb1RKX3NXN2dlaEhDNWJCaHNfYjFDbTMzZA",
-  "source_name": "Google News (emulation)",
-  "first_reported_by": "Google News (emulation)",
-  "original_headline": "Eden-NX2 Emulator [2026]: Switch 2 Games on PC in 7 Days",
-  "headline": "Eden-NX2 Emulator [2026]: Switch 2 Games on PC in 7 Days",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (emulation)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.000857,
-  "first_seen": "2026-12-25T12:01:04Z",
-  "last_updated": "2026-12-25T12:01:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "605ed3940f40db87690ba2e9bd39979b4016b383",
-  "article_ids": [
-   "605ed3940f40db87690ba2e9bd39979b4016b383"
-  ],
-  "lead_article_id": "605ed3940f40db87690ba2e9bd39979b4016b383",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4QXdER2xmSzU0SC1CR3NGcGFOY1JZSkpYVmhINHBSdjJMUk9rTTRuTm9UeVdnTVVCTVVIb1YwSUNkZE03NkgwSWFIeFcwaU1OSElzRjg5UFo5bTZYNFlHcVpKTFk",
-  "source_name": "Google News (Android handhelds)",
-  "first_reported_by": "Google News (Android handhelds)",
-  "original_headline": "Retroid’s Pocket Flip 3 Folds Like a DS, Trading the Second Screen for Controls",
-  "headline": "Retroid’s Pocket Flip 3 Folds Like a DS, Trading the Second Screen for Controls",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (Android handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "android"
-  ],
-  "score": 0.000778,
-  "first_seen": "2026-12-18T02:59:31Z",
-  "last_updated": "2026-12-25T10:53:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "40e1c998e99925e6539f3a2f6a13bbd6facc455e",
-  "article_ids": [
-   "40e1c998e99925e6539f3a2f6a13bbd6facc455e"
-  ],
-  "lead_article_id": "40e1c998e99925e6539f3a2f6a13bbd6facc455e",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oOVU5X2J1UE5JOF92dHBuRE0tV2hMNDBLUUQ5bk16NzdwWEhTdFd5S1hBbmtXTUY5U3dMNWg3LVh5UXgyOG5KU3NDTWlrbkdCZE51QWpuX1JGSnE2",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "GPD WIN 5 Victory Bogdy Xbox Series X 1080p",
-  "headline": "GPD WIN 5 Victory Bogdy Xbox Series X 1080p",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.000642,
-  "first_seen": "2026-12-24T19:39:06Z",
-  "last_updated": "2026-12-25T09:17:56Z",
   "pulse": [
    0,
    0,
