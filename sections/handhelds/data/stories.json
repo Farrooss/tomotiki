@@ -1,5 +1,41 @@
 [
  {
+  "id": "2f18b5c4b30ca4478e66ef260330c31c643b693c",
+  "article_ids": [
+   "2f18b5c4b30ca4478e66ef260330c31c643b693c",
+   "d640993df49921dd48ba360b60a3eb961986dd26"
+  ],
+  "lead_article_id": "2f18b5c4b30ca4478e66ef260330c31c643b693c",
+  "url": "https://retrohandhelds.gg/kt-r3-crowdfunding-opens-but-its-not-just-another-gaming-handheld",
+  "source_name": "Retro Handhelds",
+  "first_reported_by": "Retro Handhelds",
+  "original_headline": "KT-R3 Crowdfunding Opens, But It’s Not Just Another Gaming Handheld",
+  "headline": "KT-R3 Crowdfunding Opens, But It’s Not Just Another Gaming Handheld",
+  "rewritten": false,
+  "description": "KT-Pocket announces the KT-R3 with 4.5-inch and 6-inch display options, Snapdragon 8 Gen 2 power, and a hardware upgrade path for KT-R2 owners.",
+  "outlets": [
+   "Retro Handhelds",
+   "Notebookcheck"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 2.233409,
+  "first_seen": "2026-12-30T19:39:19Z",
+  "last_updated": "2026-12-30T20:36:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "7c38f9de135c480364b52291f4b848eb949eb543",
   "article_ids": [
    "7c38f9de135c480364b52291f4b848eb949eb543",
@@ -22,7 +58,7 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 2.098132,
+  "score": 1.764286,
   "first_seen": "2026-12-30T15:20:05Z",
   "last_updated": "2026-12-30T15:45:11Z",
   "pulse": [
@@ -58,14 +94,14 @@
   "topics": [
    "emulation"
   ],
-  "score": 1.998118,
+  "score": 1.680186,
   "first_seen": "2026-12-30T16:31:23Z",
   "last_updated": "2026-12-30T16:51:55Z",
   "pulse": [
    0,
    0,
-   1,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -95,12 +131,12 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.951186,
+  "score": 1.640721,
   "first_seen": "2026-12-30T10:40:49Z",
   "last_updated": "2026-12-30T16:19:24Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -129,12 +165,12 @@
   "topics": [
    "emulation"
   ],
-  "score": 1.074587,
+  "score": 0.903603,
   "first_seen": "2026-12-30T16:24:00Z",
   "last_updated": "2026-12-30T16:24:00Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -163,7 +199,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 1.012982,
+  "score": 0.851801,
   "first_seen": "2026-12-30T14:21:21Z",
   "last_updated": "2026-12-30T14:21:21Z",
   "pulse": [
@@ -195,7 +231,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.990155,
+  "score": 0.832606,
   "first_seen": "2026-12-30T13:34:00Z",
   "last_updated": "2026-12-30T13:34:00Z",
   "pulse": [
@@ -229,43 +265,9 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.889065,
+  "score": 0.747601,
   "first_seen": "2026-12-30T17:33:51Z",
   "last_updated": "2026-12-30T17:33:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0
-  ]
- },
- {
-  "id": "b9b85aabd7d7be7ae4e20750aefb1ac051eedc5d",
-  "article_ids": [
-   "b9b85aabd7d7be7ae4e20750aefb1ac051eedc5d"
-  ],
-  "lead_article_id": "b9b85aabd7d7be7ae4e20750aefb1ac051eedc5d",
-  "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator",
-  "source_name": "CNX Software",
-  "first_reported_by": "CNX Software",
-  "original_headline": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
-  "headline": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
-  "rewritten": false,
-  "description": "In February 2026, Olimex introduced the ESP32-P4-PC SBC powered by an ESP32-P4 dual-core RISC-V microcontroller with HDMI video output, Ethernet, four USB 2.0 ports, a 3.5mm audio jack, and more.",
-  "outlets": [
-   "CNX Software"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.834203,
-  "first_seen": "2026-12-30T07:37:57Z",
-  "last_updated": "2026-12-30T07:37:57Z",
   "pulse": [
    0,
    0,
@@ -298,9 +300,43 @@
   "topics": [
    "android"
   ],
-  "score": 0.738269,
+  "score": 0.550796,
   "first_seen": "2026-12-30T09:15:24Z",
   "last_updated": "2026-12-30T09:55:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b9b85aabd7d7be7ae4e20750aefb1ac051eedc5d",
+  "article_ids": [
+   "b9b85aabd7d7be7ae4e20750aefb1ac051eedc5d"
+  ],
+  "lead_article_id": "b9b85aabd7d7be7ae4e20750aefb1ac051eedc5d",
+  "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator",
+  "source_name": "CNX Software",
+  "first_reported_by": "CNX Software",
+  "original_headline": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
+  "headline": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
+  "rewritten": false,
+  "description": "In February 2026, Olimex introduced the ESP32-P4-PC SBC powered by an ESP32-P4 dual-core RISC-V microcontroller with HDMI video output, Ethernet, four USB 2.0 ports, a 3.5mm audio jack, and more.",
+  "outlets": [
+   "CNX Software"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "emulation"
+  ],
+  "score": 0.545441,
+  "first_seen": "2026-12-30T07:37:57Z",
+  "last_updated": "2026-12-30T07:37:57Z",
   "pulse": [
    0,
    0,
@@ -332,7 +368,7 @@
   "topics": [
    "chips"
   ],
-  "score": 0.661967,
+  "score": 0.39359,
   "first_seen": "2026-12-30T03:52:00Z",
   "last_updated": "2026-12-30T03:52:00Z",
   "pulse": [
@@ -383,7 +419,7 @@
    "pc-handhelds",
    "android"
   ],
-  "score": 0.472656,
+  "score": 0.281031,
   "first_seen": "2026-12-28T09:00:00Z",
   "last_updated": "2026-12-29T10:18:11Z",
   "pulse": [
@@ -420,7 +456,7 @@
    "emulation",
    "reviews"
   ],
-  "score": 0.447527,
+  "score": 0.266089,
   "first_seen": "2026-12-29T17:00:00Z",
   "last_updated": "2026-12-29T17:00:00Z",
   "pulse": [
@@ -454,7 +490,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.313272,
+  "score": 0.186264,
   "first_seen": "2026-12-29T21:11:00Z",
   "last_updated": "2026-12-29T21:11:00Z",
   "pulse": [
@@ -486,7 +522,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.25931,
+  "score": 0.15418,
   "first_seen": "2026-12-29T17:03:00Z",
   "last_updated": "2026-12-29T17:03:00Z",
   "pulse": [
@@ -521,7 +557,7 @@
    "android",
    "reviews"
   ],
-  "score": 0.243333,
+  "score": 0.14468,
   "first_seen": "2026-12-29T14:00:00Z",
   "last_updated": "2026-12-29T14:00:00Z",
   "pulse": [
@@ -556,7 +592,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.230813,
+  "score": 0.138758,
   "first_seen": "2026-12-28T16:59:55Z",
   "last_updated": "2026-12-30T06:10:42Z",
   "pulse": [
@@ -590,7 +626,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.197606,
+  "score": 0.117492,
   "first_seen": "2026-12-29T15:51:54Z",
   "last_updated": "2026-12-29T15:51:54Z",
   "pulse": [
@@ -624,7 +660,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.185022,
+  "score": 0.11001,
   "first_seen": "2026-12-29T13:09:15Z",
   "last_updated": "2026-12-29T13:09:15Z",
   "pulse": [
@@ -675,7 +711,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.170867,
+  "score": 0.101594,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-29T15:09:41Z",
   "pulse": [
@@ -707,7 +743,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.14894,
+  "score": 0.088557,
   "first_seen": "2026-12-26T14:03:01Z",
   "last_updated": "2026-12-29T09:26:04Z",
   "pulse": [
@@ -739,7 +775,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.119831,
+  "score": 0.071249,
   "first_seen": "2026-12-29T09:30:00Z",
   "last_updated": "2026-12-29T09:30:00Z",
   "pulse": [
@@ -777,7 +813,7 @@
    "pc-handhelds",
    "android"
   ],
-  "score": 0.087678,
+  "score": 0.052132,
   "first_seen": "2026-12-28T09:00:00Z",
   "last_updated": "2026-12-29T01:01:00Z",
   "pulse": [
@@ -809,7 +845,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.054671,
+  "score": 0.032506,
   "first_seen": "2026-12-28T23:05:00Z",
   "last_updated": "2026-12-28T23:05:00Z",
   "pulse": [
@@ -843,7 +879,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.054305,
+  "score": 0.032288,
   "first_seen": "2026-12-28T23:00:21Z",
   "last_updated": "2026-12-28T23:00:21Z",
   "pulse": [
@@ -875,7 +911,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.044154,
+  "score": 0.026253,
   "first_seen": "2026-12-28T18:18:05Z",
   "last_updated": "2026-12-28T18:18:05Z",
   "pulse": [
@@ -907,7 +943,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038822,
+  "score": 0.023083,
   "first_seen": "2026-12-28T19:07:56Z",
   "last_updated": "2026-12-28T19:07:56Z",
   "pulse": [
@@ -941,7 +977,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.030417,
+  "score": 0.018085,
   "first_seen": "2026-12-28T14:00:00Z",
   "last_updated": "2026-12-28T14:00:00Z",
   "pulse": [
@@ -975,7 +1011,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.029509,
+  "score": 0.017545,
   "first_seen": "2026-12-28T15:57:59Z",
   "last_updated": "2026-12-28T15:57:59Z",
   "pulse": [
@@ -1009,7 +1045,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.027215,
+  "score": 0.016181,
   "first_seen": "2026-12-28T16:59:01Z",
   "last_updated": "2026-12-28T16:59:01Z",
   "pulse": [
@@ -1043,7 +1079,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.026768,
+  "score": 0.015916,
   "first_seen": "2026-12-28T17:25:00Z",
   "last_updated": "2026-12-28T17:25:00Z",
   "pulse": [
@@ -1079,7 +1115,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.026192,
+  "score": 0.015573,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-28T09:43:50Z",
   "pulse": [
@@ -1096,7 +1132,7 @@
  {
   "id": "408e071b9c506d886cbfedf1d3b54be287ffc254",
   "article_ids": [
-   "56517038f38f7bf107a3ba7d76bcfb8dc73d5aad",
+   "fa1e28d97b6f9725503c153b424ad3013aa41b37",
    "408e071b9c506d886cbfedf1d3b54be287ffc254",
    "c380ec9123d864678b89d1dbf7aaaca1a1b7e70b"
   ],
@@ -1117,7 +1153,7 @@
    "android",
    "linux"
   ],
-  "score": 0.025699,
+  "score": 0.015507,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-28T11:18:15Z",
   "pulse": [
@@ -1151,7 +1187,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.016584,
+  "score": 0.00986,
   "first_seen": "2026-12-28T11:16:00Z",
   "last_updated": "2026-12-28T11:16:00Z",
   "pulse": [
@@ -1186,7 +1222,7 @@
    "chips",
    "reviews"
   ],
-  "score": 0.015642,
+  "score": 0.0093,
   "first_seen": "2026-12-28T10:00:00Z",
   "last_updated": "2026-12-28T10:00:00Z",
   "pulse": [
@@ -1220,7 +1256,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.014521,
+  "score": 0.008634,
   "first_seen": "2026-12-28T07:46:55Z",
   "last_updated": "2026-12-28T07:46:55Z",
   "pulse": [
@@ -1254,7 +1290,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.0109,
+  "score": 0.006481,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-28T06:25:22Z",
   "pulse": [
@@ -1290,7 +1326,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.009478,
+  "score": 0.005635,
   "first_seen": "2026-12-27T18:28:48Z",
   "last_updated": "2026-12-27T18:28:48Z",
   "pulse": [
@@ -1322,7 +1358,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007583,
+  "score": 0.004508,
   "first_seen": "2026-12-28T00:17:00Z",
   "last_updated": "2026-12-28T00:17:00Z",
   "pulse": [
@@ -1354,7 +1390,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006488,
+  "score": 0.003857,
   "first_seen": "2026-12-27T22:29:00Z",
   "last_updated": "2026-12-27T22:29:00Z",
   "pulse": [
@@ -1388,7 +1424,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.005376,
+  "score": 0.003196,
   "first_seen": "2026-12-27T17:59:52Z",
   "last_updated": "2026-12-27T17:59:52Z",
   "pulse": [
@@ -1423,9 +1459,43 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.004448,
+  "score": 0.002645,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-27T20:42:08Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104",
+  "article_ids": [
+   "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104"
+  ],
+  "lead_article_id": "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdkJ5blVyUHk0MG0yWkQxY1RMREpidGlBakZfTm9uMnVYRDFuMEVhSEc4TXllTG4tUXhEd2FzNkVoZXpLNnpKQTB2Z2dFZ0lYUFFxem0wTElJM2JKT1ExODQ3UzZBNUtMUEF5cDBRSFJrTnJmSGFQUEZpakRlZGJIR3hRN2pOd2NxM2RnOURRN25ITlg0Uk5NNkhQb1ZMbldsci1Wb1pQTWtadVRFM3JWd2U4djgta1o2",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "OneXPlayer 3 gets a colorful makeover inspired by Neon Genesis Evangelion",
+  "headline": "OneXPlayer 3 gets a colorful makeover inspired by Neon Genesis Evangelion",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.002282,
+  "first_seen": "2026-12-25T09:46:00Z",
+  "last_updated": "2026-12-27T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -1455,7 +1525,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003769,
+  "score": 0.002241,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-27T15:00:00Z",
   "pulse": [
@@ -1489,7 +1559,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003745,
+  "score": 0.002227,
   "first_seen": "2026-12-27T17:30:00Z",
   "last_updated": "2026-12-27T17:30:00Z",
   "pulse": [
@@ -1523,9 +1593,43 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.003699,
+  "score": 0.0022,
   "first_seen": "2026-12-27T16:00:00Z",
   "last_updated": "2026-12-27T16:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b8c0d0fb237b1caf2f75ca82a6df0088925229a0",
+  "article_ids": [
+   "b8c0d0fb237b1caf2f75ca82a6df0088925229a0"
+  ],
+  "lead_article_id": "b8c0d0fb237b1caf2f75ca82a6df0088925229a0",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdDhHWThydGUycHl1RGFEZTZWeHVxdUxsZlFPUkFQdDhubWt1QnNWajN1YWpqTk82SWVYSF8zYkVub3NYeG0tMlNRQWRXbjZDbzJwWmtvWFVQaV9sZFdYeGxNX1ZuY0l3OVlMdUhROTRtU1d0czVtNzNFdGxMZU5LSjkydnF1ZmpuZDBLeENkYzdLckMtdC0wWEEwemVLREVQbV96bUk2NlhLU0dTWjJEbGNvQ19vQlFXOUpvUGluMUs1ME9DV1NuaVI2YXRZSUgzUm1Temp6UWpDUjU2WWluZEU4a3ZkMmZXVm4za2lrN2R1NDBod3FUUXFpUUltc1Fy",
+  "source_name": "Google News (Android handhelds)",
+  "first_reported_by": "Google News (Android handhelds)",
+  "original_headline": "Ocarina of Time Remake Stable 30 FPS/Dual Screen on the AYN Thor #aynthor #ocarinaoftime #zelda #gaming #android",
+  "headline": "Ocarina of Time Remake Stable 30 FPS/Dual Screen on the AYN Thor #aynthor #ocarinaoftime #zelda #gaming #android",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (Android handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "android"
+  ],
+  "score": 0.002103,
+  "first_seen": "2026-12-27T17:25:59Z",
+  "last_updated": "2026-12-27T17:25:59Z",
   "pulse": [
    0,
    0,
@@ -1557,7 +1661,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.003331,
+  "score": 0.00198,
   "first_seen": "2026-12-27T16:44:26Z",
   "last_updated": "2026-12-27T16:44:26Z",
   "pulse": [
@@ -1591,7 +1695,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003225,
+  "score": 0.001917,
   "first_seen": "2026-12-27T14:24:52Z",
   "last_updated": "2026-12-27T14:24:52Z",
   "pulse": [
@@ -1623,44 +1727,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002765,
+  "score": 0.001644,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-27T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c99db0b28960d387850f9d65f35cb557fd057aee",
-  "article_ids": [
-   "c99db0b28960d387850f9d65f35cb557fd057aee",
-   "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104"
-  ],
-  "lead_article_id": "c99db0b28960d387850f9d65f35cb557fd057aee",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZUtXTWV6MkNWRDltZ1RmNjBfaFk4Z0ZKTDBwXzIyX0N1Nm1XNDdoMVF0WE1lZGhBZFB4VjZpanpXSnFTcTI2UW5OZ1lyRmFMM204SHR2VzJBbkhjN0trc0EwcTFvYVRRT3BlMVVEZTZBd1VFcjBmOTR3",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "OneXPlayer 3 Gets Epic Evangelion Makeover",
-  "headline": "OneXPlayer 3 Gets Epic Evangelion Makeover",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds"
-  ],
-  "score": 0.002142,
-  "first_seen": "2026-12-25T09:46:00Z",
-  "last_updated": "2026-12-27T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -1692,7 +1761,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.002047,
+  "score": 0.001217,
   "first_seen": "2026-12-27T09:10:16Z",
   "last_updated": "2026-12-27T09:10:16Z",
   "pulse": [
@@ -1727,7 +1796,7 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 0.001778,
+  "score": 0.001057,
   "first_seen": "2026-12-27T10:07:09Z",
   "last_updated": "2026-12-27T10:07:09Z",
   "pulse": [
@@ -1761,7 +1830,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001523,
+  "score": 0.000906,
   "first_seen": "2026-12-27T07:42:39Z",
   "last_updated": "2026-12-27T07:42:39Z",
   "pulse": [
@@ -1793,110 +1862,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001387,
+  "score": 0.000825,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
-  "article_ids": [
-   "eabc68ba878ebc8b563156e0ef832e51b55c8b3b"
-  ],
-  "lead_article_id": "eabc68ba878ebc8b563156e0ef832e51b55c8b3b",
-  "url": "https://www.notebookcheck.net/First-Witcher-game-runs-on-Android-phones-in-an-unofficial-port-reaching-about-40-fps-on-a-Pixel-6.1488914.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "First Witcher game runs on Android phones in an unofficial port, reaching about 40 fps on a Pixel 6",
-  "headline": "First Witcher game runs on Android phones in an unofficial port, reaching about 40 fps on a Pixel 6",
-  "rewritten": false,
-  "description": "The first beta runs The Witcher: Enhanced Edition without an emulator and with touch controls. You need your own PC copy, and early users reported missing sounds and, on one Snapdragon phone, characters without bodies.",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000916,
-  "first_seen": "2026-12-26T23:53:18Z",
-  "last_updated": "2026-12-26T23:53:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
-  "article_ids": [
-   "ebc51915122ca78bbd6cd103594e2c5214bbc922"
-  ],
-  "lead_article_id": "ebc51915122ca78bbd6cd103594e2c5214bbc922",
-  "url": "https://www.notebookcheck.net/PS3-classic-LittleBigPlanet-gets-early-Android-fan-port-that-runs-at-up-to-30-fps-without-an-emulator.1488913.0.html",
-  "source_name": "Notebookcheck",
-  "first_reported_by": "Notebookcheck",
-  "original_headline": "PS3 classic LittleBigPlanet gets early Android fan port that runs at up to 30 fps without an emulator",
-  "headline": "PS3 classic LittleBigPlanet gets early Android fan port that runs at up to 30 fps without an emulator",
-  "rewritten": false,
-  "description": "LBP Recomp is a first test version, and only the opening of the game is known to work so far. Two other fan ports bring the PSP and PS Vita versions to Android, and the Vita port also includes online play, which has…",
-  "outlets": [
-   "Notebookcheck"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "emulation"
-  ],
-  "score": 0.000914,
-  "first_seen": "2026-12-26T23:51:38Z",
-  "last_updated": "2026-12-26T23:51:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "751dcf0f0280f633c059113d0c345ce50120018d",
-  "article_ids": [
-   "751dcf0f0280f633c059113d0c345ce50120018d"
-  ],
-  "lead_article_id": "751dcf0f0280f633c059113d0c345ce50120018d",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41NzNuSC02TDZZWTlqdXZEQTY3dXAtbTRtcHd4WmZmeEotVXNLcjBZSkFIdTZKazgyRjlyNmYwQjV3M0xBWG5qd3ZJXzV0b1pHR1ZkVmRMVFh2Ym5GOVNfNl9UVWN5aXBZRF9wTWR0RUZJa1VMZ3FRMjVn",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "OneXPlayer 3 EVA Limited Edition Announced With Panther Lake",
-  "headline": "OneXPlayer 3 EVA Limited Edition Announced With Panther Lake",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds",
-   "chips"
-  ],
-  "score": 0.000538,
-  "first_seen": "2026-12-25T09:46:00Z",
-  "last_updated": "2026-12-26T20:19:38Z",
   "pulse": [
    0,
    0,
