@@ -36,7 +36,7 @@
    "pc-handhelds",
    "android"
   ],
-  "score": 2.661093,
+  "score": 1.854362,
   "first_seen": "2026-12-28T09:00:00Z",
   "last_updated": "2026-12-29T10:18:11Z",
   "pulse": [
@@ -73,7 +73,7 @@
    "emulation",
    "reviews"
   ],
-  "score": 1.711336,
+  "score": 1.494523,
   "first_seen": "2026-12-29T17:00:00Z",
   "last_updated": "2026-12-29T17:00:00Z",
   "pulse": [
@@ -108,43 +108,9 @@
    "android",
    "reviews"
   ],
-  "score": 1.106559,
+  "score": 0.954663,
   "first_seen": "2026-12-29T14:00:00Z",
   "last_updated": "2026-12-29T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
-  "article_ids": [
-   "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
-   "959d708b9f43c3ecf274431cf8a83c365128eb1e"
-  ],
-  "lead_article_id": "959d708b9f43c3ecf274431cf8a83c365128eb1e",
-  "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
-  "source_name": "GamingOnLinux",
-  "first_reported_by": "Steam Deck HQ",
-  "original_headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
-  "headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
-  "rewritten": false,
-  "description": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
-  "outlets": [
-   "GamingOnLinux",
-   "Steam Deck HQ"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.990097,
-  "first_seen": "2026-12-26T14:03:01Z",
-  "last_updated": "2026-12-29T09:26:04Z",
   "pulse": [
    0,
    0,
@@ -174,7 +140,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.988736,
+  "score": 0.863471,
   "first_seen": "2026-12-29T17:03:00Z",
   "last_updated": "2026-12-29T17:03:00Z",
   "pulse": [
@@ -208,7 +174,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.940796,
+  "score": 0.821604,
   "first_seen": "2026-12-29T21:11:00Z",
   "last_updated": "2026-12-29T21:11:00Z",
   "pulse": [
@@ -218,7 +184,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  },
@@ -242,7 +208,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.883518,
+  "score": 0.725892,
   "first_seen": "2026-12-29T13:09:15Z",
   "last_updated": "2026-12-29T13:09:15Z",
   "pulse": [
@@ -276,7 +242,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.806841,
+  "score": 0.704621,
   "first_seen": "2026-12-29T15:51:54Z",
   "last_updated": "2026-12-29T15:51:54Z",
   "pulse": [
@@ -291,26 +257,28 @@
   ]
  },
  {
-  "id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "id": "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
   "article_ids": [
-   "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c"
+   "4cc747b49b9cb735bcacfc23edb97a90a1085d7b",
+   "959d708b9f43c3ecf274431cf8a83c365128eb1e"
   ],
-  "lead_article_id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
-  "url": "https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss",
-  "source_name": "Wccftech",
-  "first_reported_by": "Wccftech",
-  "original_headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
-  "headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "lead_article_id": "959d708b9f43c3ecf274431cf8a83c365128eb1e",
+  "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
+  "source_name": "GamingOnLinux",
+  "first_reported_by": "Steam Deck HQ",
+  "original_headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+  "headline": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
   "rewritten": false,
-  "description": "The first game in Insomniac's Resistance shooter series, 2006's Resistance: Fall of Man, is now playable on PC thanks to a static recompilation and subsequent native PC port uploaded to GitHub by modder Simon3Sarkis.",
+  "description": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
   "outlets": [
-   "Wccftech"
+   "GamingOnLinux",
+   "Steam Deck HQ"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.705857,
-  "first_seen": "2026-12-29T09:30:00Z",
-  "last_updated": "2026-12-29T09:30:00Z",
+  "score": 0.659446,
+  "first_seen": "2026-12-26T14:03:01Z",
+  "last_updated": "2026-12-29T09:26:04Z",
   "pulse": [
    0,
    0,
@@ -346,9 +314,41 @@
    "android",
    "chips"
   ],
-  "score": 0.58481,
+  "score": 0.510719,
   "first_seen": "2026-12-29T04:43:17Z",
   "last_updated": "2026-12-29T15:09:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "article_ids": [
+   "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c"
+  ],
+  "lead_article_id": "3859a2f2b3b17ae3f0457c7e9bc12b599b01ba0c",
+  "url": "https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss",
+  "source_name": "Wccftech",
+  "first_reported_by": "Wccftech",
+  "original_headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "headline": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+  "rewritten": false,
+  "description": "The first game in Insomniac's Resistance shooter series, 2006's Resistance: Fall of Man, is now playable on PC thanks to a static recompilation and subsequent native PC port uploaded to GitHub by modder Simon3Sarkis.",
+  "outlets": [
+   "Wccftech"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.47013,
+  "first_seen": "2026-12-29T09:30:00Z",
+  "last_updated": "2026-12-29T09:30:00Z",
   "pulse": [
    0,
    0,
@@ -384,7 +384,7 @@
    "pc-handhelds",
    "android"
   ],
-  "score": 0.516464,
+  "score": 0.343987,
   "first_seen": "2026-12-28T09:00:00Z",
   "last_updated": "2026-12-29T01:01:00Z",
   "pulse": [
@@ -416,7 +416,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.322035,
+  "score": 0.214489,
   "first_seen": "2026-12-28T23:05:00Z",
   "last_updated": "2026-12-28T23:05:00Z",
   "pulse": [
@@ -450,7 +450,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.31988,
+  "score": 0.213053,
   "first_seen": "2026-12-28T23:00:21Z",
   "last_updated": "2026-12-28T23:00:21Z",
   "pulse": [
@@ -502,7 +502,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.315634,
+  "score": 0.212481,
   "first_seen": "2026-12-18T02:59:31Z",
   "last_updated": "2026-12-28T18:17:13Z",
   "pulse": [
@@ -534,7 +534,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.260085,
+  "score": 0.173227,
   "first_seen": "2026-12-28T18:18:05Z",
   "last_updated": "2026-12-28T18:18:05Z",
   "pulse": [
@@ -566,7 +566,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.22868,
+  "score": 0.15231,
   "first_seen": "2026-12-28T19:07:56Z",
   "last_updated": "2026-12-28T19:07:56Z",
   "pulse": [
@@ -606,7 +606,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.207218,
+  "score": 0.138016,
   "first_seen": "2026-12-26T12:49:00Z",
   "last_updated": "2026-12-28T09:43:50Z",
   "pulse": [
@@ -640,7 +640,7 @@
   "topics": [
    "reviews"
   ],
-  "score": 0.179167,
+  "score": 0.119333,
   "first_seen": "2026-12-28T14:00:00Z",
   "last_updated": "2026-12-28T14:00:00Z",
   "pulse": [
@@ -674,7 +674,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.173821,
+  "score": 0.115772,
   "first_seen": "2026-12-28T15:57:59Z",
   "last_updated": "2026-12-28T15:57:59Z",
   "pulse": [
@@ -708,7 +708,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.160514,
+  "score": 0.106909,
   "first_seen": "2026-12-28T16:59:55Z",
   "last_updated": "2026-12-28T16:59:55Z",
   "pulse": [
@@ -742,7 +742,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.160306,
+  "score": 0.10677,
   "first_seen": "2026-12-28T16:59:01Z",
   "last_updated": "2026-12-28T16:59:01Z",
   "pulse": [
@@ -776,7 +776,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.157675,
+  "score": 0.105018,
   "first_seen": "2026-12-28T17:25:00Z",
   "last_updated": "2026-12-28T17:25:00Z",
   "pulse": [
@@ -814,7 +814,7 @@
    "android",
    "linux"
   ],
-  "score": 0.151379,
+  "score": 0.100825,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-28T11:18:15Z",
   "pulse": [
@@ -848,7 +848,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.097685,
+  "score": 0.065062,
   "first_seen": "2026-12-28T11:16:00Z",
   "last_updated": "2026-12-28T11:16:00Z",
   "pulse": [
@@ -883,7 +883,7 @@
    "chips",
    "reviews"
   ],
-  "score": 0.092138,
+  "score": 0.061368,
   "first_seen": "2026-12-28T10:00:00Z",
   "last_updated": "2026-12-28T10:00:00Z",
   "pulse": [
@@ -917,7 +917,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.085532,
+  "score": 0.056968,
   "first_seen": "2026-12-28T07:46:55Z",
   "last_updated": "2026-12-28T07:46:55Z",
   "pulse": [
@@ -951,7 +951,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.064203,
+  "score": 0.042762,
   "first_seen": "2026-12-25T17:28:42Z",
   "last_updated": "2026-12-28T06:25:22Z",
   "pulse": [
@@ -987,7 +987,7 @@
   "topics": [
    "linux"
   ],
-  "score": 0.05583,
+  "score": 0.037185,
   "first_seen": "2026-12-27T18:28:48Z",
   "last_updated": "2026-12-27T18:28:48Z",
   "pulse": [
@@ -1019,7 +1019,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.044665,
+  "score": 0.029749,
   "first_seen": "2026-12-28T00:17:00Z",
   "last_updated": "2026-12-28T00:17:00Z",
   "pulse": [
@@ -1051,7 +1051,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038215,
+  "score": 0.025453,
   "first_seen": "2026-12-27T22:29:00Z",
   "last_updated": "2026-12-27T22:29:00Z",
   "pulse": [
@@ -1085,7 +1085,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.031666,
+  "score": 0.021091,
   "first_seen": "2026-12-27T17:59:52Z",
   "last_updated": "2026-12-27T17:59:52Z",
   "pulse": [
@@ -1120,7 +1120,7 @@
    "pc-handhelds",
    "reviews"
   ],
-  "score": 0.0262,
+  "score": 0.01745,
   "first_seen": "2026-12-22T08:09:25Z",
   "last_updated": "2026-12-27T20:42:08Z",
   "pulse": [
@@ -1154,7 +1154,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.024936,
+  "score": 0.016608,
   "first_seen": "2026-12-26T12:00:00Z",
   "last_updated": "2026-12-27T14:00:00Z",
   "pulse": [
@@ -1186,7 +1186,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022203,
+  "score": 0.014788,
   "first_seen": "2026-12-25T17:15:54Z",
   "last_updated": "2026-12-27T15:00:00Z",
   "pulse": [
@@ -1220,7 +1220,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.022058,
+  "score": 0.014692,
   "first_seen": "2026-12-27T17:30:00Z",
   "last_updated": "2026-12-27T17:30:00Z",
   "pulse": [
@@ -1254,7 +1254,7 @@
   "topics": [
    "pc-handhelds"
   ],
-  "score": 0.021791,
+  "score": 0.014514,
   "first_seen": "2026-12-27T16:00:00Z",
   "last_updated": "2026-12-27T16:00:00Z",
   "pulse": [
@@ -1288,7 +1288,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.019621,
+  "score": 0.013068,
   "first_seen": "2026-12-27T16:44:26Z",
   "last_updated": "2026-12-27T16:44:26Z",
   "pulse": [
@@ -1322,9 +1322,44 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.018994,
+  "score": 0.012651,
   "first_seen": "2026-12-27T14:24:52Z",
   "last_updated": "2026-12-27T14:24:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c99db0b28960d387850f9d65f35cb557fd057aee",
+  "article_ids": [
+   "c99db0b28960d387850f9d65f35cb557fd057aee",
+   "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104"
+  ],
+  "lead_article_id": "c99db0b28960d387850f9d65f35cb557fd057aee",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZUtXTWV6MkNWRDltZ1RmNjBfaFk4Z0ZKTDBwXzIyX0N1Nm1XNDdoMVF0WE1lZGhBZFB4VjZpanpXSnFTcTI2UW5OZ1lyRmFMM204SHR2VzJBbkhjN0trc0EwcTFvYVRRT3BlMVVEZTZBd1VFcjBmOTR3",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "OneXPlayer 3 Gets Epic Evangelion Makeover",
+  "headline": "OneXPlayer 3 Gets Epic Evangelion Makeover",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds"
+  ],
+  "score": 0.008402,
+  "first_seen": "2026-12-25T09:46:00Z",
+  "last_updated": "2026-12-27T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -1356,7 +1391,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.012059,
+  "score": 0.008032,
   "first_seen": "2026-12-27T09:10:16Z",
   "last_updated": "2026-12-27T09:10:16Z",
   "pulse": [
@@ -1391,7 +1426,7 @@
    "pc-handhelds",
    "chips"
   ],
-  "score": 0.010473,
+  "score": 0.006976,
   "first_seen": "2026-12-27T10:07:09Z",
   "last_updated": "2026-12-27T10:07:09Z",
   "pulse": [
@@ -1425,7 +1460,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.008973,
+  "score": 0.005976,
   "first_seen": "2026-12-27T07:42:39Z",
   "last_updated": "2026-12-27T07:42:39Z",
   "pulse": [
@@ -1457,47 +1492,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008171,
+  "score": 0.005443,
   "first_seen": "2026-12-27T04:40:46Z",
   "last_updated": "2026-12-27T04:40:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
-  "article_ids": [
-   "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
-   "751dcf0f0280f633c059113d0c345ce50120018d",
-   "c99db0b28960d387850f9d65f35cb557fd057aee",
-   "0de1b5ad2e9c719ea51af74ed4758d57e9ae2104"
-  ],
-  "lead_article_id": "2ce4c1ec8b113fdba2751be9eeccc46dba7b4093",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hTUZ6YkUyRl8tek5ZWU1ZRnhCbDltVnFrUDQzdlF2NkJIaFdYa2czYXZVQ1EzNVZzZUNEejRzZkdCTGJUZUN1dVVyTElHQlJFeDZIb3VBWF9KRVc3WFJ6WHlhY0RwbEstUjJTa1JSWHFrQ1NHSHdNVzRMcXVBMzg",
-  "source_name": "Google News (niche PC handhelds)",
-  "first_reported_by": "Google News (niche PC handhelds)",
-  "original_headline": "ONEXPLAYER 3 Launches in Limited Edition Evangelion Unit 01 Design",
-  "headline": "ONEXPLAYER 3 Launches in Limited Edition Evangelion Unit 01 Design",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Google News (niche PC handhelds)"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "pc-handhelds",
-   "chips"
-  ],
-  "score": 0.006096,
-  "first_seen": "2026-12-25T09:46:00Z",
-  "last_updated": "2026-12-27T19:00:00Z",
   "pulse": [
    0,
    0,
@@ -1531,7 +1528,7 @@
   "topics": [
    "android"
   ],
-  "score": 0.005629,
+  "score": 0.003749,
   "first_seen": "2026-12-24T16:10:53Z",
   "last_updated": "2026-12-26T16:00:00Z",
   "pulse": [
@@ -1563,7 +1560,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005395,
+  "score": 0.003593,
   "first_seen": "2026-12-26T23:53:18Z",
   "last_updated": "2026-12-26T23:53:18Z",
   "pulse": [
@@ -1597,9 +1594,44 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.005382,
+  "score": 0.003585,
   "first_seen": "2026-12-26T23:51:38Z",
   "last_updated": "2026-12-26T23:51:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "751dcf0f0280f633c059113d0c345ce50120018d",
+  "article_ids": [
+   "751dcf0f0280f633c059113d0c345ce50120018d"
+  ],
+  "lead_article_id": "751dcf0f0280f633c059113d0c345ce50120018d",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41NzNuSC02TDZZWTlqdXZEQTY3dXAtbTRtcHd4WmZmeEotVXNLcjBZSkFIdTZKazgyRjlyNmYwQjV3M0xBWG5qd3ZJXzV0b1pHR1ZkVmRMVFh2Ym5GOVNfNl9UVWN5aXBZRF9wTWR0RUZJa1VMZ3FRMjVn",
+  "source_name": "Google News (niche PC handhelds)",
+  "first_reported_by": "Google News (niche PC handhelds)",
+  "original_headline": "OneXPlayer 3 EVA Limited Edition Announced With Panther Lake",
+  "headline": "OneXPlayer 3 EVA Limited Edition Announced With Panther Lake",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (niche PC handhelds)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "pc-handhelds",
+   "chips"
+  ],
+  "score": 0.002112,
+  "first_seen": "2026-12-25T09:46:00Z",
+  "last_updated": "2026-12-26T20:19:38Z",
   "pulse": [
    0,
    0,
@@ -1631,7 +1663,7 @@
   "topics": [
    "steam-deck"
   ],
-  "score": 0.003024,
+  "score": 0.002014,
   "first_seen": "2026-12-25T15:47:05Z",
   "last_updated": "2026-12-26T17:12:29Z",
   "pulse": [
@@ -1663,7 +1695,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00264,
+  "score": 0.001759,
   "first_seen": "2026-12-26T17:00:00Z",
   "last_updated": "2026-12-26T17:00:00Z",
   "pulse": [
@@ -1697,7 +1729,7 @@
   "topics": [
    "emulation"
   ],
-  "score": 0.001967,
+  "score": 0.00131,
   "first_seen": "2026-12-25T17:00:00Z",
   "last_updated": "2026-12-26T14:11:29Z",
   "pulse": [
@@ -1729,7 +1761,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001767,
+  "score": 0.001177,
   "first_seen": "2026-12-26T11:00:10Z",
   "last_updated": "2026-12-26T11:00:10Z",
   "pulse": [
@@ -1764,7 +1796,7 @@
    "emulation",
    "tinkering"
   ],
-  "score": 0.001558,
+  "score": 0.001037,
   "first_seen": "2026-12-26T09:33:00Z",
   "last_updated": "2026-12-26T09:33:00Z",
   "pulse": [
@@ -1799,7 +1831,7 @@
    "android",
    "linux"
   ],
-  "score": 0.001161,
+  "score": 0.000774,
   "first_seen": "2026-12-24T20:05:39Z",
   "last_updated": "2026-12-26T08:06:46Z",
   "pulse": [
