@@ -27,7 +27,16 @@
    "c09b9042b5d3f2ea3c9360fa3362a018f5f3bf20",
    "ed22300eca76331cce377be952b331701cf13608",
    "487c7652a2b6959ff71b3234fc2cadb7b3db709f",
-   "5766f4c12a78ce7221d09161f73adc5dd186852a"
+   "5766f4c12a78ce7221d09161f73adc5dd186852a",
+   "125b9ac08e6fc5cfde30f3515c9106d2a1484730",
+   "3f7c458676c7276488bef991ab7f79b03a812ff6",
+   "66ae2c7575b1598e3c266bbb84b9755fd25a2cf4",
+   "64b79f7671e1170006195dfabe0bf7031c214688",
+   "f41666c27dd59b481df48638223e1a1560461743",
+   "02487dd0e94c47d2cd17b04b0dac3b92ed782ce5",
+   "4a05a257f6c3209205999d1d68cb0ae4916e8b82",
+   "ef653381d2f56d64433e4eb19635c27949561cb5",
+   "e0e2f0409e9ffb4d17a5979218e48894125376ba"
   ],
   "lead_article_id": "539baa6d6bc479d2ad5658e0cb3571f16b144977",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3",
@@ -43,26 +52,78 @@
    "Reuters",
    "The New York Times",
    "The Wall Street Journal",
+   "Associated Press",
    "BBC News",
    "The Guardian",
    "Business Insider",
    "CNBC",
    "Engadget",
-   "South China Morning Post",
-   "The Register"
+   "South China Morning Post"
   ],
-  "outlet_count": 26,
+  "outlet_count": 34,
   "topics": [
-   "google",
    "ai",
+   "google",
    "security"
   ],
-  "score": 15.837292,
+  "score": 17.11925,
   "first_seen": "2026-12-28T06:53:33Z",
-  "last_updated": "2026-12-30T03:43:45Z",
-  "peak_score": 15.837292,
+  "last_updated": "2026-12-30T13:30:00Z",
+  "peak_score": 17.11925,
   "best_rank": 1,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
+  "article_ids": [
+   "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
+   "71182ba25be199c289be503265867cf741aaad49",
+   "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+   "b517753b6d82847496f5bfc3656f3919644c1fe3",
+   "674dbfc108e9557e6a73afd77dc1661588685712",
+   "20960fbf0d677002eaddc3e3e2ee11c81b6c4650",
+   "a791ff3d5bfab15f80480d55d37010243f1c7f8b",
+   "ad43e323a24da670ecbfaf8b8544c2c4127d8c56",
+   "5f971f6bbcc6472af65dfc5b68eda4447c4c2b68",
+   "e1f4a8a1916a0957ff9d27c388a5cdea4ce46552",
+   "be5f1199f1dc8cb6f06b6c0393a9e2049f09d1c3",
+   "c1eccdf2af3b7ffae73d13b1f90ebdbea9a2a1c7",
+   "3fc4576dc64581cae5701c86bb6afbe1f467f3a7",
+   "37be57b0a8dd0e3a3f0cd8430a0a2a98213dde61"
+  ],
+  "lead_article_id": "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
+  "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+  "headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+  "rewritten": false,
+  "description": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "Engadget",
+   "South China Morning Post",
+   "TechCrunch",
+   "The Verge",
+   "Daring Fireball",
+   "Digital Trends",
+   "Kotaku",
+   "SiliconANGLE",
+   "TechSpot",
+   "The Decoder"
+  ],
+  "outlet_count": 14,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "score": 8.500048,
+  "first_seen": "2026-12-28T23:00:00Z",
+  "last_updated": "2026-12-30T11:39:22Z",
+  "peak_score": 8.500048,
+  "best_rank": 2,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "645ce19ca49cbb2f80077ce2c040aa7d88597067",
@@ -72,6 +133,7 @@
    "dc7033dcabc9dc5a55f92096ce72251497350bb1",
    "6f68cda16aa0f41da9d2a3df291fe1f329f0fec8",
    "5661937e05cad8887e0e8770aa6150d456d0de82",
+   "26b295a4abdcf81dc9b0d5a727f610219d7ace3b",
    "1bef4118e7c152e651c833e095029138a2878a63",
    "05e335cdf3a8f1f225a3f564e8e5996ccf30f8e7",
    "6d82e021b0aa6029e11f4a64202096a47fc07221",
@@ -94,70 +156,26 @@
    "Financial Times",
    "The New York Times",
    "Associated Press",
+   "The Guardian",
    "The Washington Post",
    "CNBC",
    "Engadget",
    "Politico",
    "The Information",
    "Fast Company",
-   "SiliconANGLE",
-   "The Next Web"
+   "SiliconANGLE"
   ],
-  "outlet_count": 13,
+  "outlet_count": 14,
   "topics": [
    "ai",
    "policy"
   ],
-  "score": 7.91859,
+  "score": 2.650222,
   "first_seen": "2026-12-29T15:25:59Z",
   "last_updated": "2026-12-30T02:02:42Z",
   "peak_score": 7.91859,
   "best_rank": 2,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
- },
- {
-  "id": "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
-  "article_ids": [
-   "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
-   "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
-   "b517753b6d82847496f5bfc3656f3919644c1fe3",
-   "674dbfc108e9557e6a73afd77dc1661588685712",
-   "20960fbf0d677002eaddc3e3e2ee11c81b6c4650",
-   "a791ff3d5bfab15f80480d55d37010243f1c7f8b",
-   "ad43e323a24da670ecbfaf8b8544c2c4127d8c56",
-   "5f971f6bbcc6472af65dfc5b68eda4447c4c2b68",
-   "e1f4a8a1916a0957ff9d27c388a5cdea4ce46552"
-  ],
-  "lead_article_id": "e7d9c14ef883a4d3fce853d72eff808250ab23c4",
-  "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-  "source_name": "The New York Times",
-  "first_reported_by": "The New York Times",
-  "original_headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-  "headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-  "rewritten": false,
-  "description": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
-  "outlets": [
-   "Bloomberg",
-   "The New York Times",
-   "Engadget",
-   "South China Morning Post",
-   "TechCrunch",
-   "The Verge",
-   "Daring Fireball",
-   "SiliconANGLE",
-   "Slashdot"
-  ],
-  "outlet_count": 9,
-  "topics": [
-   "ai",
-   "social"
-  ],
-  "score": 7.661217,
-  "first_seen": "2026-12-29T22:24:29Z",
-  "last_updated": "2026-12-30T04:29:50Z",
-  "peak_score": 7.661217,
-  "best_rank": 3,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "6d00cbea785eae7d28c8596322267ed73848da8f",
@@ -168,7 +186,8 @@
    "911733594a5082b6603531876701fd44c7973561",
    "86c93aff2f452cfacb3f393587e32e06d8f8b483",
    "53fa96fb42ecfaef1d7100016b7a2e3445927f82",
-   "b8f02da776b95e16a2b5c91b8f8fe77b8533bc09"
+   "b8f02da776b95e16a2b5c91b8f8fe77b8533bc09",
+   "6855db30f33edf602d757e5a7d18f90b1ecddba2"
   ],
   "lead_article_id": "6d00cbea785eae7d28c8596322267ed73848da8f",
   "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
@@ -185,19 +204,90 @@
    "DigiTimes",
    "NASASpaceflight",
    "SiliconANGLE",
-   "The Next Web"
+   "The Next Web",
+   "Slashdot"
   ],
-  "outlet_count": 7,
+  "outlet_count": 8,
   "topics": [
    "space",
    "policy"
   ],
-  "score": 4.902017,
+  "score": 3.667186,
   "first_seen": "2026-12-29T16:51:30Z",
-  "last_updated": "2026-12-30T02:41:32Z",
+  "last_updated": "2026-12-30T08:00:00Z",
   "peak_score": 4.902017,
   "best_rank": 4,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "0ed49d0d77c78e743dedd3a17455744e47a5adef",
+  "article_ids": [
+   "0ed49d0d77c78e743dedd3a17455744e47a5adef",
+   "5040c2f858e23391bcad46ac245f1846a7fab6fc",
+   "90711ffd12b0e5fd16f134155181e93f9be2e334",
+   "ae310615fc1cb00e86a4a041c732ace0a562e1c4",
+   "6caf9a25f2a884c8bafbe0139765cc13fbb4ca62"
+  ],
+  "lead_article_id": "5040c2f858e23391bcad46ac245f1846a7fab6fc",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o",
+  "source_name": "Reuters",
+  "first_reported_by": "The Information",
+  "original_headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+  "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Reuters",
+   "CNBC",
+   "The Information",
+   "DigiTimes",
+   "The Next Web"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "chips",
+   "business"
+  ],
+  "score": 3.921526,
+  "first_seen": "2026-12-30T02:39:19Z",
+  "last_updated": "2026-12-30T13:33:31Z",
+  "peak_score": 3.921526,
+  "best_rank": 3,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "e3fba8dc62d41fd5e62b7354129062e1451aae4f",
+  "article_ids": [
+   "e3fba8dc62d41fd5e62b7354129062e1451aae4f",
+   "ba8472977783148c73ccaca0a9fd66fce0e45c41",
+   "124e8a9ddc1dcc52e8bb90313f476b76fbb3c0a8",
+   "b98ad788c26a65f7adbe6d04291182c4c67b3edc"
+  ],
+  "lead_article_id": "e3fba8dc62d41fd5e62b7354129062e1451aae4f",
+  "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+  "source_name": "CNBC",
+  "first_reported_by": "CNBC",
+  "original_headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+  "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+  "rewritten": false,
+  "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+  "outlets": [
+   "CNBC",
+   "The Information",
+   "AppleInsider",
+   "The Decoder"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.219172,
+  "first_seen": "2026-12-30T04:37:33Z",
+  "last_updated": "2026-12-30T13:21:53Z",
+  "peak_score": 3.219172,
+  "best_rank": 5,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "81ea2a9b1b80249692caf6c9ccd076aff5ae3baa",
@@ -239,6 +329,73 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
+  "id": "a21ef518ca085b2ecb5627ecf5ba8d502a37bcc2",
+  "article_ids": [
+   "a21ef518ca085b2ecb5627ecf5ba8d502a37bcc2",
+   "ef6c5af81cd7bd6d9fed73da5e1eda9173a86539",
+   "665077828906fe0e15116ea9f472f4f0b468eca4"
+  ],
+  "lead_article_id": "a21ef518ca085b2ecb5627ecf5ba8d502a37bcc2",
+  "url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "How software groups are gearing up for the AI era",
+  "headline": "How software groups are gearing up for the AI era",
+  "rewritten": false,
+  "description": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
+  "outlets": [
+   "Financial Times",
+   "The Washington Post",
+   "Fast Company"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.933027,
+  "first_seen": "2026-12-30T05:00:23Z",
+  "last_updated": "2026-12-30T14:00:00Z",
+  "peak_score": 2.933027,
+  "best_rank": 6,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "690797bb57133d213bcdfe8af42b077663eaf00f",
+  "article_ids": [
+   "690797bb57133d213bcdfe8af42b077663eaf00f",
+   "058079210a934b11c32d7d41eb8f8846752e3189",
+   "e594d61ca32feedfc67248877f79f33bcf151b19",
+   "0d6bc893a76f9c424448a9c9beedc2c84045a34c",
+   "b0383381971fbc62a5ae7b877098e177f052f6d1"
+  ],
+  "lead_article_id": "b0383381971fbc62a5ae7b877098e177f052f6d1",
+  "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "source_name": "The Verge",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "rewritten": false,
+  "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+  "outlets": [
+   "The Verge",
+   "9to5Google",
+   "Android Authority",
+   "Android Police",
+   "Digital Trends"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 2.908016,
+  "first_seen": "2026-12-29T22:00:00Z",
+  "last_updated": "2026-12-30T11:00:48Z",
+  "peak_score": 2.908016,
+  "best_rank": 7,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
   "id": "1f79fc7fdbf248aa950fb4731243d7e88964df00",
   "article_ids": [
    "1f79fc7fdbf248aa950fb4731243d7e88964df00",
@@ -277,11 +434,8 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
-  "id": "b5370b29243f86e2b548f22f3cc37fd0bafe2b80",
+  "id": "cbbeb6328f47b6551e17166fe964814f873097f4",
   "article_ids": [
-   "a56367e2f6a48a6c622c0a14f35ead96bbdc76f4",
-   "b5370b29243f86e2b548f22f3cc37fd0bafe2b80",
-   "90997f1fb3eff2e711aab399070c0d930e9097e6",
    "cbbeb6328f47b6551e17166fe964814f873097f4",
    "910e7be0eff1a88feeed32772abb70f4d77d432a",
    "4c2bf6d81e16ba607b809427dddefd14d039f58a",
@@ -304,40 +458,44 @@
    "69324b5dfff54c8d305beb6b7a47713755ccdbec",
    "d3e552610ca458c669b967b2360c3822df62a811",
    "c7d26f4f861c5c29af74e0eebca97beafcc8c500",
-   "e3c4929a6bb4e8a33696aa3a1a72e2f7783a23e7"
+   "e3c4929a6bb4e8a33696aa3a1a72e2f7783a23e7",
+   "5a638ddb354753e34ad69537684f07217a41ac90",
+   "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+   "8a8276dca4faf45dc3817844ad1e281d4dba1cf8"
   ],
   "lead_article_id": "d3e552610ca458c669b967b2360c3822df62a811",
   "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
   "source_name": "Financial Times",
-  "first_reported_by": "Digital Trends",
+  "first_reported_by": "Tom's Hardware",
   "original_headline": "Anthropic disables hidden Claude fraud test after spyware accusations",
   "headline": "Anthropic disables hidden Claude fraud test after spyware accusations",
   "rewritten": false,
   "description": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
   "outlets": [
    "Financial Times",
+   "The Guardian",
    "CNBC",
    "Engadget",
    "The Information",
    "The Register",
    "The Verge",
    "BleepingComputer",
+   "CNET",
    "CyberScoop",
    "Tom's Hardware",
-   "Android Authority",
-   "Daring Fireball",
-   "Decrypt"
+   "Android Authority"
   ],
-  "outlet_count": 20,
+  "outlet_count": 22,
   "topics": [
-   "ai"
+   "ai",
+   "security"
   ],
-  "score": 2.759826,
+  "score": 1.586398,
   "first_seen": "2026-12-28T07:12:23Z",
-  "last_updated": "2026-12-29T18:00:28Z",
+  "last_updated": "2026-12-29T22:15:22Z",
   "peak_score": 2.759826,
   "best_rank": 7,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "3f10652c080ae4e3a14537677693f4c6b7f312c9",
@@ -388,12 +546,50 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
+  "id": "2ef24b2d3579106d804ab3d7e6749856484fec0b",
+  "article_ids": [
+   "2ef24b2d3579106d804ab3d7e6749856484fec0b",
+   "55697b2014a8395ddd8ae384f9be75f1940bd98b",
+   "072a64aed3f340258fa3d1b424e2dddb5125f45a",
+   "54d537ee2392d13c23cf40c928bae9745c8ffd0d",
+   "14b2d5809146cac67e57447773c8c28c46787664",
+   "89d61b3363ffdefe8a47aa0b42ec0c79accbe0fd"
+  ],
+  "lead_article_id": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
+  "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+  "source_name": "TechCrunch",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "rewritten": false,
+  "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+  "outlets": [
+   "TechCrunch",
+   "The Verge",
+   "DigiTimes",
+   "The Next Web"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "chips",
+   "ai",
+   "google"
+  ],
+  "score": 2.532223,
+  "first_seen": "2026-12-29T06:32:36Z",
+  "last_updated": "2026-12-30T13:38:49Z",
+  "peak_score": 2.532223,
+  "best_rank": 9,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
   "id": "ed3b18910dba9ce56b6a57020d9c9772ef453591",
   "article_ids": [
    "ed3b18910dba9ce56b6a57020d9c9772ef453591",
    "0a99f45f0242cd2ba6c8e710405df24cbf634708",
    "81a1c5455ecc2d04da313977761b0d06ff78e6b7",
-   "f3c1ace2ce43e494c1dbd04bd74d8d3be6de4b7b"
+   "f3c1ace2ce43e494c1dbd04bd74d8d3be6de4b7b",
+   "1028d179c637f2b9013a48f725aa01cfa247bfaa"
   ],
   "lead_article_id": "ed3b18910dba9ce56b6a57020d9c9772ef453591",
   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
@@ -407,18 +603,117 @@
    "BleepingComputer",
    "The Record",
    "Neowin",
+   "SecurityWeek",
    "Slashdot"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "security"
   ],
-  "score": 2.515033,
+  "score": 2.323824,
   "first_seen": "2026-12-29T16:32:43Z",
-  "last_updated": "2026-12-30T02:04:01Z",
+  "last_updated": "2026-12-30T09:03:21Z",
   "peak_score": 2.515033,
   "best_rank": 9,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "ad276eada7d2beff2b3ef6bc814a19980b1ac423",
+  "article_ids": [
+   "ad276eada7d2beff2b3ef6bc814a19980b1ac423",
+   "0e42c52684b4b54be599537d2c89b7772a4dc68b",
+   "956a22409dd453c5375a720a94f549695ea0f010"
+  ],
+  "lead_article_id": "ad276eada7d2beff2b3ef6bc814a19980b1ac423",
+  "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+  "headline": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+  "rewritten": false,
+  "description": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+  "outlets": [
+   "Financial Times",
+   "Engadget",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "policy"
+  ],
+  "score": 2.41526,
+  "first_seen": "2026-12-29T23:02:55Z",
+  "last_updated": "2026-12-30T12:42:50Z",
+  "peak_score": 2.41526,
+  "best_rank": 10,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
+  "article_ids": [
+   "0c742d8bacd1e99a2edac1005955a0c96090d940",
+   "6b0b50f1f5c434eb1e9d46c66a611d3fbc4e66d9",
+   "db250066877139c26fe585860b22dbaeff9d8d99",
+   "0a14f87064776ad01963af2e2fa1e31f1f310a93"
+  ],
+  "lead_article_id": "db250066877139c26fe585860b22dbaeff9d8d99",
+  "url": "https://www.ft.com/content/cd318e85-7b73-43de-a0fa-a0ad6d8903f4",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Verge",
+  "original_headline": "What next for tech in 2027?",
+  "headline": "What next for tech in 2027?",
+  "rewritten": false,
+  "description": "Losing control of AI, humanoid robots, and data centres in space",
+  "outlets": [
+   "Financial Times",
+   "The Verge",
+   "GeekWire",
+   "IEEE Spectrum"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "science",
+   "policy",
+   "cloud"
+  ],
+  "score": 2.394175,
+  "first_seen": "2026-12-29T13:00:00Z",
+  "last_updated": "2026-12-30T13:51:35Z",
+  "peak_score": 2.394175,
+  "best_rank": 11,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "9475eb5b69df886c69e8dfe0cd2b8c7d86833773",
+  "article_ids": [
+   "9475eb5b69df886c69e8dfe0cd2b8c7d86833773",
+   "ef2f99e454747e6be0a995e01303ae861da1cd93",
+   "78aeb9f7afeb3c2081c3c5de111b1fdd9ae8f46d"
+  ],
+  "lead_article_id": "ef2f99e454747e6be0a995e01303ae861da1cd93",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+  "source_name": "Bloomberg",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+  "headline": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+  "rewritten": false,
+  "description": "SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsung Electronics Co.",
+  "outlets": [
+   "Bloomberg",
+   "DigiTimes",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 2.328037,
+  "first_seen": "2026-12-30T00:57:46Z",
+  "last_updated": "2026-12-30T12:52:05Z",
+  "peak_score": 2.328037,
+  "best_rank": 12,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "75913abca2e7f20fe6620653e4720539b20acdd8",
@@ -527,146 +822,101 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
-  "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
+  "id": "0dcd00f9755e83d6485cf20c5bbe9c2801493297",
   "article_ids": [
-   "0c742d8bacd1e99a2edac1005955a0c96090d940",
-   "6b0b50f1f5c434eb1e9d46c66a611d3fbc4e66d9",
-   "db250066877139c26fe585860b22dbaeff9d8d99"
+   "0dcd00f9755e83d6485cf20c5bbe9c2801493297",
+   "dac9882bf1bac5080007f341136c7f6bf9d9c85e",
+   "875c017d19f1e831517f7bcf90d821c926702823",
+   "8914a7e818718d3d7f3252cec679e4353ab7041d"
   ],
-  "lead_article_id": "db250066877139c26fe585860b22dbaeff9d8d99",
-  "url": "https://www.ft.com/content/cd318e85-7b73-43de-a0fa-a0ad6d8903f4",
-  "source_name": "Financial Times",
-  "first_reported_by": "The Verge",
-  "original_headline": "What next for tech in 2027?",
-  "headline": "What next for tech in 2027?",
+  "lead_article_id": "0dcd00f9755e83d6485cf20c5bbe9c2801493297",
+  "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "The Worst Hacks of 2026",
+  "headline": "The Worst Hacks of 2026",
   "rewritten": false,
-  "description": "Losing control of AI, humanoid robots, and data centres in space",
+  "description": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
   "outlets": [
-   "Financial Times",
    "The Verge",
-   "GeekWire"
+   "Wired",
+   "MIT Technology Review",
+   "Nextgov/FCW"
   ],
-  "outlet_count": 3,
-  "topics": [
-   "policy",
-   "science",
-   "cloud"
-  ],
-  "score": 2.129423,
-  "first_seen": "2026-12-29T13:00:00Z",
-  "last_updated": "2026-12-30T05:00:00Z",
-  "peak_score": 2.129423,
-  "best_rank": 13,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
- },
- {
-  "id": "0ed49d0d77c78e743dedd3a17455744e47a5adef",
-  "article_ids": [
-   "0ed49d0d77c78e743dedd3a17455744e47a5adef",
-   "5040c2f858e23391bcad46ac245f1846a7fab6fc"
-  ],
-  "lead_article_id": "5040c2f858e23391bcad46ac245f1846a7fab6fc",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o",
-  "source_name": "Reuters",
-  "first_reported_by": "The Information",
-  "original_headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-  "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Reuters",
-   "The Information"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "chips",
-   "business"
-  ],
-  "score": 2.085321,
-  "first_seen": "2026-12-30T02:39:19Z",
-  "last_updated": "2026-12-30T03:48:26Z",
-  "peak_score": 2.085321,
-  "best_rank": 14,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
- },
- {
-  "id": "690797bb57133d213bcdfe8af42b077663eaf00f",
-  "article_ids": [
-   "690797bb57133d213bcdfe8af42b077663eaf00f",
-   "058079210a934b11c32d7d41eb8f8846752e3189",
-   "e594d61ca32feedfc67248877f79f33bcf151b19"
-  ],
-  "lead_article_id": "690797bb57133d213bcdfe8af42b077663eaf00f",
-  "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach",
-  "source_name": "9to5Google",
-  "first_reported_by": "9to5Google",
-  "original_headline": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-  "headline": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-  "rewritten": false,
-  "description": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
-  "outlets": [
-   "9to5Google",
-   "Android Authority",
-   "Android Police"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 2.04219,
-  "first_seen": "2026-12-29T22:00:00Z",
-  "last_updated": "2026-12-30T01:55:08Z",
-  "peak_score": 2.04219,
-  "best_rank": 15,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
- },
- {
-  "id": "829ca2bcc46eb5906adc90c86b236097af8ed894",
-  "article_ids": [
-   "c3125595097424cb3a5c1e6060a34057059c33dc",
-   "54f88b20b5950ffb75cfc6317f1695386d423a0a",
-   "97aaab849b2500459692c6d625597760dfd6413b",
-   "829ca2bcc46eb5906adc90c86b236097af8ed894",
-   "c9f18b4d6afcc0f79be8fcb6b9e1eebad6a051c2",
-   "14d4b9c6c17795a883bbc1447df487148c6e68ce",
-   "64b718591e8f14f65694fc6c6dfa04d347db169a",
-   "f15f785204fa50dcad286dec4beceead4162ef81",
-   "109d3861d913b0dd4e869dd60e1f54eb4820b19f",
-   "875c017d19f1e831517f7bcf90d821c926702823"
-  ],
-  "lead_article_id": "c3125595097424cb3a5c1e6060a34057059c33dc",
-  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
-  "source_name": "Ars Technica",
-  "first_reported_by": "Ars Technica",
-  "original_headline": "2026 was the year that AI changed security forever",
-  "headline": "2026 was the year that AI changed security forever",
-  "rewritten": false,
-  "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
-  "outlets": [
-   "Ars Technica",
-   "South China Morning Post",
-   "TechCrunch",
-   "The Information",
-   "CyberScoop",
-   "Computerworld",
-   "Dark Reading",
-   "Nextgov/FCW",
-   "PCWorld",
-   "Help Net Security"
-  ],
-  "outlet_count": 10,
+  "outlet_count": 4,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 2.023202,
+  "score": 1.841646,
   "first_seen": "2026-12-28T13:00:38Z",
-  "last_updated": "2026-12-29T21:42:00Z",
+  "last_updated": "2026-12-30T12:00:00Z",
   "peak_score": 2.023202,
   "best_rank": 16,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+  "article_ids": [
+   "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+   "95a00fecb333ce579849f6bb68856345be47a8c2"
+  ],
+  "lead_article_id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+  "headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+  "rewritten": false,
+  "description": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of…",
+  "outlets": [
+   "The Guardian",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "science",
+   "microsoft"
+  ],
+  "score": 1.993341,
+  "first_seen": "2026-12-30T11:46:55Z",
+  "last_updated": "2026-12-30T12:46:01Z",
+  "peak_score": 1.993341,
+  "best_rank": 14,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "f7df5e4e14524fee0495a84d87fcd6c2f458091f",
+  "article_ids": [
+   "f7df5e4e14524fee0495a84d87fcd6c2f458091f",
+   "d5a2d9beeb71414a4e5ebe0ea4f8ce78ad005559",
+   "86ce1c0c4739f32da01a260386e30854916690f5"
+  ],
+  "lead_article_id": "86ce1c0c4739f32da01a260386e30854916690f5",
+  "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+  "headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+  "rewritten": false,
+  "description": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "open-source",
+   "security"
+  ],
+  "score": 1.96361,
+  "first_seen": "2026-12-29T22:28:07Z",
+  "last_updated": "2026-12-30T12:51:52Z",
+  "peak_score": 1.96361,
+  "best_rank": 15,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "49989c825d8ab924ce491738791615a82b487844",
@@ -700,6 +950,98 @@
   "peak_score": 1.904045,
   "best_rank": 17,
   "last_seen": "2026-12-30T06:04:07.309358Z"
+ },
+ {
+  "id": "6f7514073eeb3b02f4a475354af03b82d3ef37e9",
+  "article_ids": [
+   "6f7514073eeb3b02f4a475354af03b82d3ef37e9",
+   "782e88b45adc2b975f34d43b6d851fe3cd278dca"
+  ],
+  "lead_article_id": "782e88b45adc2b975f34d43b6d851fe3cd278dca",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+  "source_name": "The Guardian",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+  "headline": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+  "rewritten": false,
+  "description": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only…",
+  "outlets": [
+   "The Guardian",
+   "Digital Trends"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.903464,
+  "first_seen": "2026-12-30T10:42:16Z",
+  "last_updated": "2026-12-30T12:00:20Z",
+  "peak_score": 1.903464,
+  "best_rank": 16,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "05ac6ca44ef53be91cd74d59c634a0728732b3cd",
+  "article_ids": [
+   "05ac6ca44ef53be91cd74d59c634a0728732b3cd",
+   "5c3009d48cace9effcf1bebc28de0c116e140fb8",
+   "77d0ec7832324a8135ad8a57a8546eb015211690"
+  ],
+  "lead_article_id": "05ac6ca44ef53be91cd74d59c634a0728732b3cd",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+  "headline": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+  "rewritten": false,
+  "description": "The chipmaker and its CEO Jensen Huang seek stability amid a continuing scandal",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "The Information"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "policy",
+   "chips",
+   "business"
+  ],
+  "score": 1.874371,
+  "first_seen": "2026-12-29T12:02:01Z",
+  "last_updated": "2026-12-30T10:18:27Z",
+  "peak_score": 1.874371,
+  "best_rank": 17,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "f8032d117aac843ca417aa18937f75a2ee9dab91",
+  "article_ids": [
+   "f8032d117aac843ca417aa18937f75a2ee9dab91",
+   "c0d69e73e1285780013272d823806f6ae4f78df4"
+  ],
+  "lead_article_id": "f8032d117aac843ca417aa18937f75a2ee9dab91",
+  "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+  "headline": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+  "rewritten": false,
+  "description": "Apple's rumored titanium iPhone 20 Pro variant feels \"unbeatable\" in the hand and could be slightly smaller, according to the Chinese leaker known as \" Fixed Focus Digital .\" In a new post on Weibo , Fixed Focus Digital…",
+  "outlets": [
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.83157,
+  "first_seen": "2026-12-30T11:24:19Z",
+  "last_updated": "2026-12-30T13:44:24Z",
+  "peak_score": 1.83157,
+  "best_rank": 19,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "6b9db9d112614915f75b5741cc9001f0250666d6",
@@ -767,6 +1109,65 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
+  "id": "e9267cf7092bd6d84938089013889479b6472dff",
+  "article_ids": [
+   "e9267cf7092bd6d84938089013889479b6472dff",
+   "adc5432cc43fd84d4c4b1b8320b2ed69b704242a"
+  ],
+  "lead_article_id": "e9267cf7092bd6d84938089013889479b6472dff",
+  "url": "https://www.neowin.net/news/south-korea-sets-rules-for-when-ai-agents-call-government-offices",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "South Korea sets rules for when AI agents call government offices",
+  "headline": "South Korea sets rules for when AI agents call government offices",
+  "rewritten": false,
+  "description": "Weekly users of personal AI agents in South Korea rose from 23,000 in October to 1.17 million in December, and the government wants staff protected.",
+  "outlets": [
+   "Neowin",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.762776,
+  "first_seen": "2026-12-30T11:20:01Z",
+  "last_updated": "2026-12-30T12:32:37Z",
+  "peak_score": 1.762776,
+  "best_rank": 20,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "d80958f2355d50c1cf6bef20a7500ab91b1ed6f7",
+  "article_ids": [
+   "d80958f2355d50c1cf6bef20a7500ab91b1ed6f7",
+   "fb83fdaf1b309466f0cfda8deeb5b46c33c9d9f2"
+  ],
+  "lead_article_id": "fb83fdaf1b309466f0cfda8deeb5b46c33c9d9f2",
+  "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+  "source_name": "The Decoder",
+  "first_reported_by": "MarkTechPost",
+  "original_headline": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+  "headline": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+  "rewritten": false,
+  "description": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with…",
+  "outlets": [
+   "The Decoder",
+   "MarkTechPost"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.720556,
+  "first_seen": "2026-12-30T10:43:15Z",
+  "last_updated": "2026-12-30T13:26:54Z",
+  "peak_score": 1.720556,
+  "best_rank": 21,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
   "id": "28ab2c2be65d7322d1084619f7124eddc8bc0e78",
   "article_ids": [
    "28ab2c2be65d7322d1084619f7124eddc8bc0e78",
@@ -828,6 +1229,39 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
+  "id": "151ecae523cf308b784b4c6a392e03a8dc276b37",
+  "article_ids": [
+   "151ecae523cf308b784b4c6a392e03a8dc276b37",
+   "7510f3cdce1b4cf5d042c5603a351c3be0ce5a39",
+   "bdabce93f1999a0de35822ab45dce91fe514aa02"
+  ],
+  "lead_article_id": "7510f3cdce1b4cf5d042c5603a351c3be0ce5a39",
+  "url": "https://www.androidauthority.com/android-quantum-resistant-encryption-update-3750818",
+  "source_name": "Android Authority",
+  "first_reported_by": "Android Developers",
+  "original_headline": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
+  "headline": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
+  "rewritten": false,
+  "description": "The upgrade will arrive through Google Play system updates.",
+  "outlets": [
+   "Android Authority",
+   "Android Police",
+   "Android Developers"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "google",
+   "mobile",
+   "security"
+  ],
+  "score": 1.673453,
+  "first_seen": "2026-12-29T16:14:07Z",
+  "last_updated": "2026-12-30T10:00:05Z",
+  "peak_score": 1.673453,
+  "best_rank": 22,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
   "id": "7dcf75dead548b4013953d84c5a718ada691f4e9",
   "article_ids": [
    "7dcf75dead548b4013953d84c5a718ada691f4e9",
@@ -855,6 +1289,65 @@
   "peak_score": 1.666551,
   "best_rank": 22,
   "last_seen": "2026-12-30T06:04:07.309358Z"
+ },
+ {
+  "id": "29daa558654e99b30e46a99de14dd02e15e8c4d2",
+  "article_ids": [
+   "29daa558654e99b30e46a99de14dd02e15e8c4d2",
+   "a8f987b3fb80f56e9472d686b1bf95dfb861325f",
+   "0a16b6fa7ae11493a682845396f600c12ad1b111"
+  ],
+  "lead_article_id": "a8f987b3fb80f56e9472d686b1bf95dfb861325f",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+  "source_name": "Bloomberg",
+  "first_reported_by": "The Block",
+  "original_headline": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+  "headline": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+  "rewritten": false,
+  "description": "South Korean regulators blocked internet conglomerate Naver Corp.’s acquisition of the country’s largest cryptocurrency exchange, threatening to derail a deal that’s been valued at more than $10 billion.",
+  "outlets": [
+   "Bloomberg",
+   "CoinDesk",
+   "The Block"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "crypto",
+   "business"
+  ],
+  "score": 1.660426,
+  "first_seen": "2026-12-29T08:12:31Z",
+  "last_updated": "2026-12-30T10:15:47Z",
+  "peak_score": 1.660426,
+  "best_rank": 23,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "e0d1ff299c5d10ed64014604c876bc567a5fe65c",
+  "article_ids": [
+   "e0d1ff299c5d10ed64014604c876bc567a5fe65c",
+   "0c45ee29ec9446405f7a559b48fb939a16f5d095"
+  ],
+  "lead_article_id": "0c45ee29ec9446405f7a559b48fb939a16f5d095",
+  "url": "https://www.cnet.com/home/kitchen-and-household/9-foods-you-should-be-making-in-the-air-fryer-but-probably-arent",
+  "source_name": "CNET",
+  "first_reported_by": "TechRadar",
+  "original_headline": "9 Foods You Should Be Making in the Air Fryer, but Probably Aren’t",
+  "headline": "9 Foods You Should Be Making in the Air Fryer, but Probably Aren’t",
+  "rewritten": false,
+  "description": "If your air fryer recipe repertoire is still just wings and fries, we’d like a word.",
+  "outlets": [
+   "CNET",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.62089,
+  "first_seen": "2026-12-30T07:00:00Z",
+  "last_updated": "2026-12-30T12:09:07Z",
+  "peak_score": 1.62089,
+  "best_rank": 24,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "2b26f6eea3e7d3f9cb5884e49f8774a36a99fa5e",
@@ -886,6 +1379,63 @@
   "peak_score": 1.602193,
   "best_rank": 23,
   "last_seen": "2026-12-30T06:04:07.309358Z"
+ },
+ {
+  "id": "00f96adf4335455d08456a155549629ae733fb56",
+  "article_ids": [
+   "00f96adf4335455d08456a155549629ae733fb56",
+   "d21997aa0a228ad7ffd4627fb9cc4552f432ad6f"
+  ],
+  "lead_article_id": "d21997aa0a228ad7ffd4627fb9cc4552f432ad6f",
+  "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "Apache Software Foundation discloses breach, resets credentials",
+  "headline": "Apache Software Foundation discloses breach, resets credentials",
+  "rewritten": false,
+  "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+  "outlets": [
+   "BleepingComputer",
+   "The Hacker News"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "open-source"
+  ],
+  "score": 1.580043,
+  "first_seen": "2026-12-30T02:38:42Z",
+  "last_updated": "2026-12-30T13:58:29Z",
+  "peak_score": 1.580043,
+  "best_rank": 26,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "547d7065d13ab7f4b399fb405260e8f23ab7a211",
+  "article_ids": [
+   "547d7065d13ab7f4b399fb405260e8f23ab7a211",
+   "b5e3cff5eb7142e09c3ba68caf1e248142ff1e9e"
+  ],
+  "lead_article_id": "547d7065d13ab7f4b399fb405260e8f23ab7a211",
+  "url": "https://www.digitaltrends.com/cool-tech/1x-has-started-shipping-its-20000-humanoid-robot-but-theres-a-catch",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "1X has started shipping its $20,000 humanoid robot, but there’s a catch",
+  "headline": "1X has started shipping its $20,000 humanoid robot, but there’s a catch",
+  "rewritten": false,
+  "description": "1X has started shipping its $20,000 NEO humanoid robot, with the first units going to friends and family. Here's what it can do and when other buyers can expect delivery.",
+  "outlets": [
+   "Digital Trends",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.577254,
+  "first_seen": "2026-12-30T05:39:14Z",
+  "last_updated": "2026-12-30T13:30:37Z",
+  "peak_score": 1.577254,
+  "best_rank": 27,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "e5538e3c67d648a13ca0de7301464f6f606c04da",
@@ -940,36 +1490,6 @@
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
-  "id": "f7df5e4e14524fee0495a84d87fcd6c2f458091f",
-  "article_ids": [
-   "f7df5e4e14524fee0495a84d87fcd6c2f458091f",
-   "d5a2d9beeb71414a4e5ebe0ea4f8ce78ad005559"
-  ],
-  "lead_article_id": "f7df5e4e14524fee0495a84d87fcd6c2f458091f",
-  "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions",
-  "source_name": "SiliconANGLE",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
-  "headline": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
-  "rewritten": false,
-  "description": "Researchers at vulnerability patching startup Wakefield today published details of a 26-year-old bug in the GNU C Library that can give a local user root access on most major Linux distributions through standard “set…",
-  "outlets": [
-   "Neowin",
-   "SiliconANGLE"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "open-source",
-   "security"
-  ],
-  "score": 1.53743,
-  "first_seen": "2026-12-29T22:28:07Z",
-  "last_updated": "2026-12-30T04:06:01Z",
-  "peak_score": 1.53743,
-  "best_rank": 25,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
- },
- {
   "id": "9917866c1f49dcdcab9dfe797f5012a3bdeb1f5a",
   "article_ids": [
    "9917866c1f49dcdcab9dfe797f5012a3bdeb1f5a",
@@ -999,6 +1519,97 @@
   "peak_score": 1.501412,
   "best_rank": 26,
   "last_seen": "2026-12-30T06:04:07.309358Z"
+ },
+ {
+  "id": "55f9c851349c2af70db202bcc902e0cbe21789d7",
+  "article_ids": [
+   "55f9c851349c2af70db202bcc902e0cbe21789d7",
+   "54b5fca73ee2bece991f4ad905b9d67a22cf842a",
+   "6a88cc3fe3434b9fd12ebfc5dce57c71a26295ef"
+  ],
+  "lead_article_id": "55f9c851349c2af70db202bcc902e0cbe21789d7",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+  "headline": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+  "rewritten": false,
+  "description": "Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. They piled up in his inbox, often forgotten.",
+  "outlets": [
+   "Bloomberg",
+   "CNET",
+   "XDA"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "google",
+   "ai"
+  ],
+  "score": 1.497814,
+  "first_seen": "2026-12-27T14:50:31Z",
+  "last_updated": "2026-12-30T13:16:22Z",
+  "peak_score": 1.497814,
+  "best_rank": 28,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "a4773c7438bf9b00bdf6e30916f5fcbb7d34648d",
+  "article_ids": [
+   "a4773c7438bf9b00bdf6e30916f5fcbb7d34648d",
+   "7cf0d772c53d37d3b2825b041dc0756bccf4d62b"
+  ],
+  "lead_article_id": "7cf0d772c53d37d3b2825b041dc0756bccf4d62b",
+  "url": "https://www.scmp.com/tech/big-tech/article/3379825/chinas-smartphone-market-set-continue-declining-us75-subsidy-cut",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "China’s smartphone market set to ‘continue declining’ as US$75 subsidy cut",
+  "headline": "China’s smartphone market set to ‘continue declining’ as US$75 subsidy cut",
+  "rewritten": false,
+  "description": "China’s already struggling smartphone market is bracing for fresh pressure, as Beijing announces plans to drop handsets and other consumer gadgets from its national trade-in programme starting from January 1.",
+  "outlets": [
+   "South China Morning Post",
+   "DigiTimes"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "mobile"
+  ],
+  "score": 1.493524,
+  "first_seen": "2026-12-30T02:20:00Z",
+  "last_updated": "2026-12-30T11:30:08Z",
+  "peak_score": 1.493524,
+  "best_rank": 29,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
+ },
+ {
+  "id": "7f1aa50a79f91d11bbfd6356a5bcdc31de37e060",
+  "article_ids": [
+   "7f1aa50a79f91d11bbfd6356a5bcdc31de37e060",
+   "564cbcaafa41ea20ad68b1cb84897070602f3084"
+  ],
+  "lead_article_id": "564cbcaafa41ea20ad68b1cb84897070602f3084",
+  "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed",
+  "source_name": "CyberScoop",
+  "first_reported_by": "Help Net Security",
+  "original_headline": "How AI can help federal cyber defenders outpace adversaries",
+  "headline": "How AI can help federal cyber defenders outpace adversaries",
+  "rewritten": false,
+  "description": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.",
+  "outlets": [
+   "CyberScoop",
+   "Help Net Security"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.492454,
+  "first_seen": "2026-12-30T06:30:40Z",
+  "last_updated": "2026-12-30T11:00:00Z",
+  "peak_score": 1.492454,
+  "best_rank": 30,
+  "last_seen": "2026-12-30T14:08:18.188075Z"
  },
  {
   "id": "01a8050207a680b3ff3a997099ee731d3e29baba",
@@ -1066,37 +1677,6 @@
   "last_updated": "2026-12-29T21:56:47Z",
   "peak_score": 1.415169,
   "best_rank": 28,
-  "last_seen": "2026-12-30T06:04:07.309358Z"
- },
- {
-  "id": "151ecae523cf308b784b4c6a392e03a8dc276b37",
-  "article_ids": [
-   "151ecae523cf308b784b4c6a392e03a8dc276b37",
-   "7510f3cdce1b4cf5d042c5603a351c3be0ce5a39"
-  ],
-  "lead_article_id": "7510f3cdce1b4cf5d042c5603a351c3be0ce5a39",
-  "url": "https://www.androidauthority.com/android-quantum-resistant-encryption-update-3750818",
-  "source_name": "Android Authority",
-  "first_reported_by": "Android Developers",
-  "original_headline": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
-  "headline": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
-  "rewritten": false,
-  "description": "The upgrade will arrive through Google Play system updates.",
-  "outlets": [
-   "Android Authority",
-   "Android Developers"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "mobile",
-   "science"
-  ],
-  "score": 1.411805,
-  "first_seen": "2026-12-29T16:14:07Z",
-  "last_updated": "2026-12-30T05:59:31Z",
-  "peak_score": 1.411805,
-  "best_rank": 29,
   "last_seen": "2026-12-30T06:04:07.309358Z"
  },
  {
