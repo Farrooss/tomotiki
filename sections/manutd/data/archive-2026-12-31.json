@@ -9,7 +9,6 @@
    "bba47a2f5bb2a613cf60231ea4c3c9e09f4c4d21",
    "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
    "0f2435c1c6e5878f8fd84f6eaa1afada072127a3",
-   "3a86af5c3b122989709a2f0e894902dd76b37104",
    "692f4c414fddf013cc03a2f15dec584df389c4c8",
    "fa9a14ee7b3aa7dd3377f4a80d9a32bf82c8daa4",
    "96a5551f7300c43a07246a96bae1c05fa5c2668b",
@@ -32,20 +31,19 @@
    "MEN United",
    "Sky Sports",
    "The Athletic",
-   "The Times",
    "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 8,
+  "outlet_count": 7,
   "topics": [
    "matches"
   ],
-  "score": 8.066082,
+  "score": 5.500024,
   "first_seen": "2026-12-29T23:00:00Z",
   "last_updated": "2026-12-31T06:00:00Z",
   "peak_score": 8.066082,
   "best_rank": 1,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "aa09bd3c4bb9c2d467e0805628e6f6232091dbd1",
@@ -78,12 +76,116 @@
    "manager",
    "matches"
   ],
-  "score": 5.281582,
+  "score": 4.138076,
   "first_seen": "2026-12-30T09:32:40Z",
   "last_updated": "2026-12-31T05:30:05Z",
   "peak_score": 5.281582,
   "best_rank": 2,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "78dba40001a71f06d284f87371ac5b6e9b3c5228",
+  "article_ids": [
+   "78dba40001a71f06d284f87371ac5b6e9b3c5228",
+   "86cb80055a1afde6446890a64f580439cacf0296",
+   "037bc2ed6806abb30d7fe326c5dac0d69e108fee",
+   "6933bcc553863b9109538f93472e44f6f80a92ee",
+   "c35249c340e7109d3e105322ec63d432a5ad293c"
+  ],
+  "lead_article_id": "78dba40001a71f06d284f87371ac5b6e9b3c5228",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Maguire penalty award at Arsenal was incorrect - panel",
+  "headline": "Maguire penalty award at Arsenal was incorrect - panel",
+  "rewritten": false,
+  "description": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+  "outlets": [
+   "BBC Sport",
+   "Sky Sports",
+   "The Independent",
+   "Mirror Football"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "matches"
+  ],
+  "score": 4.496353,
+  "first_seen": "2026-12-31T10:02:13Z",
+  "last_updated": "2026-12-31T12:30:46Z",
+  "peak_score": 4.496353,
+  "best_rank": 2,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "20fef722f7b69311ad1ab30bb9058cd2efaff2bc",
+  "article_ids": [
+   "9ba89cca89b6c4b52c093b4667067d46c92950f7",
+   "0151ce8c1f716bbe33f8b6f3c169a1b9a9992b4e",
+   "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
+   "3a86af5c3b122989709a2f0e894902dd76b37104",
+   "20fef722f7b69311ad1ab30bb9058cd2efaff2bc",
+   "a0613ffc2964c91124b4a2ed00b5488ac3379522"
+  ],
+  "lead_article_id": "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
+  "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+  "source_name": "The Guardian",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Rashford raising United from the depths would be a fine redemption arc",
+  "headline": "Rashford raising United from the depths would be a fine redemption arc",
+  "rewritten": false,
+  "description": "Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battle The run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before…",
+  "outlets": [
+   "BBC Sport",
+   "The Guardian",
+   "Sky Sports",
+   "The Athletic",
+   "The Times",
+   "The Independent"
+  ],
+  "outlet_count": 6,
+  "topics": [],
+  "score": 3.479607,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-31T08:07:24Z",
+  "peak_score": 3.479607,
+  "best_rank": 4,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "b4bba2f3c84297c2c4dd86d8abe76006baea343d",
+  "article_ids": [
+   "b4bba2f3c84297c2c4dd86d8abe76006baea343d",
+   "5c3e962dda9f3c02fcb0144f0e647c5109beccd6",
+   "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
+   "2939aa06831d0294b956ee51a2c3a899f9eaaa27",
+   "ae598b3c33fd7756d754b04d458889e770972821"
+  ],
+  "lead_article_id": "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-transfer-window-35120784",
+  "source_name": "MEN United",
+  "first_reported_by": "Goal",
+  "original_headline": "Mauricio Pochettino makes transfer window statement after Manchester United wins",
+  "headline": "Mauricio Pochettino makes transfer window statement after Manchester United wins",
+  "rewritten": false,
+  "description": "Man Utd have won back-to-back games for the first time this season to ease relegation worries but it isn't going to change their transfer window plans.",
+  "outlets": [
+   "MEN United",
+   "Sky Sports",
+   "The Independent",
+   "Goal"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "manager",
+   "matches"
+  ],
+  "score": 3.293495,
+  "first_seen": "2026-12-30T09:32:40Z",
+  "last_updated": "2026-12-31T12:00:00Z",
+  "peak_score": 3.293495,
+  "best_rank": 4,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
@@ -113,61 +215,36 @@
    "matches",
    "manager"
   ],
-  "score": 2.906467,
+  "score": 1.737112,
   "first_seen": "2026-12-28T10:05:32Z",
   "last_updated": "2026-12-30T23:02:30Z",
   "peak_score": 2.906467,
   "best_rank": 3,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
-  "id": "b4bba2f3c84297c2c4dd86d8abe76006baea343d",
+  "id": "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
   "article_ids": [
-   "b4bba2f3c84297c2c4dd86d8abe76006baea343d",
-   "5c3e962dda9f3c02fcb0144f0e647c5109beccd6",
-   "fb585fa8a3841c4f6ca7170553fceeff7f24f58a"
-  ],
-  "lead_article_id": "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-transfer-window-35120784",
-  "source_name": "MEN United",
-  "first_reported_by": "Goal",
-  "original_headline": "Mauricio Pochettino makes transfer window statement after Manchester United wins",
-  "headline": "Mauricio Pochettino makes transfer window statement after Manchester United wins",
-  "rewritten": false,
-  "description": "Man Utd have won back-to-back games for the first time this season to ease relegation worries but it isn't going to change their transfer window plans.",
-  "outlets": [
-   "MEN United",
-   "The Independent",
-   "Goal"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "manager",
-   "injuries",
-   "transfers"
-  ],
-  "score": 2.627807,
-  "first_seen": "2026-12-30T09:32:40Z",
-  "last_updated": "2026-12-30T22:48:30Z",
-  "peak_score": 2.627807,
-  "best_rank": 4,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
- },
- {
-  "id": "12065e931dc40dc317042fd2770494c8fec5fb15",
-  "article_ids": [
-   "12065e931dc40dc317042fd2770494c8fec5fb15",
    "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
+   "00caa0789f88f197f8cb61539a696684751469a8",
+   "f6e46d3fc314d3ad47e3b632b052649aafa51b60",
+   "5640fbb3cf630f5ff3f91d5f55f518eb6815329f",
+   "b213c9ec19966c8eab6c0a674d96fc8a49f94462",
+   "bc8d557e2b51c7f2a118553e005e028ad9afa726",
+   "e781a09e3683fcf7b246e3dba18393a8b4ecbb64",
+   "dbe83cdea6c766403af2b99a2b1c415c3bd75260",
+   "17ecfa2ff453c1898e8693c0879b2f281f9e5af6",
    "2db0292659f519f5f802aeef997a21097d2f0a50",
    "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
    "d09083fe969e25059dfbce1e3e68345727a229ac",
    "7c83c3b72e833656363b5f5a7422ff22c6a3ed29",
-   "83fc84794434659876ae7270cb63472b4f594eee"
+   "83fc84794434659876ae7270cb63472b4f594eee",
+   "54efeda0e4e8f541ea9463f08726ace9aed18007"
   ],
   "lead_article_id": "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-balde-35112073",
   "source_name": "MEN United",
-  "first_reported_by": "Goal",
+  "first_reported_by": "MEN United",
   "original_headline": "Jorge Mendes rules out Man United signing as Mauricio Pochettino hit with another transfer blow",
   "headline": "Jorge Mendes rules out Man United signing as Mauricio Pochettino hit with another transfer blow",
   "rewritten": false,
@@ -182,14 +259,14 @@
   "topics": [
    "transfers",
    "manager",
-   "injuries"
+   "matches"
   ],
-  "score": 2.565891,
+  "score": 1.512795,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-31T05:00:00Z",
+  "last_updated": "2026-12-31T07:32:15Z",
   "peak_score": 2.565891,
   "best_rank": 5,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "cb9f4f83b6d726a78e1c6d74e2c86bd0ede5880e",
@@ -206,14 +283,14 @@
    "1fb880670b5c90bfa63f83b8c3c8074567e4f30a",
    "17dfa9bde5faa51e928f9807dc653f379d8346ba",
    "a549239ef6da8e71fc92f1f85872c625a484f97d",
-   "e781a09e3683fcf7b246e3dba18393a8b4ecbb64",
    "64b0d04b4e106505122d1d1bbc3269bcfe326330",
    "1798f3cd4b8bf4fdc257086530719fc7bbe8b098",
    "5767cd839de6b69a3cc969474c0cea1df2540522",
    "75a2217a5bee5edaa7c5ccc6ecefe73c49c45da4",
    "c282dbad9d560ff434ca811f28a6662e02ac7d29",
    "a2f2b7552c64aff520478a91920e13ad8ae21e13",
-   "4273e59a9e639351c24deac46d3ed3b7310f32f7"
+   "4273e59a9e639351c24deac46d3ed3b7310f32f7",
+   "1340332491ad7ca65bcfce5acd7288183d423017"
   ],
   "lead_article_id": "f5d6f1b372839528e397755eae24126e3318f736",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-training-squad-vs-35113868",
@@ -235,12 +312,41 @@
   "topics": [
    "matches"
   ],
-  "score": 2.361086,
+  "score": 1.849891,
   "first_seen": "2026-12-03T04:30:00Z",
-  "last_updated": "2026-12-30T22:15:16Z",
+  "last_updated": "2026-12-31T13:44:34Z",
   "peak_score": 2.361086,
   "best_rank": 6,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "9826b7d2646799fb41495f3b5ffa4d619f6d920d",
+  "article_ids": [
+   "9826b7d2646799fb41495f3b5ffa4d619f6d920d",
+   "d06ac7f2b4460d53914dd193fb2bffe83b2e8964"
+  ],
+  "lead_article_id": "d06ac7f2b4460d53914dd193fb2bffe83b2e8964",
+  "url": "https://www.nytimes.com/athletic/7900476/2026/12/31/harry-maguire-penalty-arsenal-manchester-united",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Independent",
+  "original_headline": "Harry Maguire penalty call incorrect but VAR right not to intervene, panel rules",
+  "headline": "Harry Maguire penalty call incorrect but VAR right not to intervene, panel rules",
+  "rewritten": false,
+  "description": "Gabriel Magalhaes was deemed by referee Jared Gillett to have pulled down fellow defender Harry Maguire in the box.",
+  "outlets": [
+   "The Athletic",
+   "The Independent"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "matches"
+  ],
+  "score": 1.977603,
+  "first_seen": "2026-12-30T20:26:32Z",
+  "last_updated": "2026-12-31T12:44:39Z",
+  "peak_score": 1.977603,
+  "best_rank": 6,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
@@ -268,12 +374,77 @@
    "matches",
    "transfers"
   ],
-  "score": 1.74965,
+  "score": 1.030227,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-30T22:47:00Z",
   "peak_score": 1.74965,
   "best_rank": 7,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "2d032cdd96febe08ba17a7d280536e1a5ea45fe8",
+  "article_ids": [
+   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
+   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f",
+   "c9c6f58d93abf40919f58b19fadcb53ea029f203",
+   "2d032cdd96febe08ba17a7d280536e1a5ea45fe8",
+   "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+   "5dde0bbf6f7f3f3b4e168edd2b7e0d2f68c8e9bb"
+  ],
+  "lead_article_id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "MEN United",
+  "original_headline": "Why Man Utd's January agenda hangs on Rashford's future",
+  "headline": "Why Man Utd's January agenda hangs on Rashford's future",
+  "rewritten": false,
+  "description": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+  "outlets": [
+   "BBC Sport",
+   "MEN United",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "transfers"
+  ],
+  "score": 1.677051,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-31T10:02:58Z",
+  "peak_score": 1.677051,
+  "best_rank": 9,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "article_ids": [
+   "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+   "c29771dc19186cf04343144eb43a9e87198a069a"
+  ],
+  "lead_article_id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-sunderland-35120791",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "rewritten": false,
+  "description": "Manchester United could have been making important moves during their clash with Sunderland, with a transfer target spotted",
+  "outlets": [
+   "MEN United",
+   "Mirror Football"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "transfers",
+   "matches"
+  ],
+  "score": 1.66401,
+  "first_seen": "2026-12-30T22:02:20Z",
+  "last_updated": "2026-12-31T09:39:11Z",
+  "peak_score": 1.66401,
+  "best_rank": 10,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "babed0597376a5fc10427e1cc3bedaa5584133a5",
@@ -296,12 +467,12 @@
    "transfers",
    "matches"
   ],
-  "score": 1.488459,
+  "score": 1.166195,
   "first_seen": "2026-12-31T07:00:46Z",
   "last_updated": "2026-12-31T07:00:46Z",
   "peak_score": 1.488459,
   "best_rank": 8,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "ed1ea8d830f3aec34cc85edae9514525588ff3a5",
@@ -321,37 +492,64 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.363917,
+  "score": 1.068618,
   "first_seen": "2026-12-31T07:00:00Z",
   "last_updated": "2026-12-31T07:00:00Z",
   "peak_score": 1.363917,
   "best_rank": 9,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
-  "id": "20fef722f7b69311ad1ab30bb9058cd2efaff2bc",
+  "id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
   "article_ids": [
-   "20fef722f7b69311ad1ab30bb9058cd2efaff2bc"
+   "0a523ac5222f4c70dd74de57e9f7fe90afd89860"
   ],
-  "lead_article_id": "20fef722f7b69311ad1ab30bb9058cd2efaff2bc",
-  "url": "https://www.nytimes.com/athletic/7899475/2026/12/31/bruno-fernandes-marcus-rashford-manchester-united-recovery",
-  "source_name": "The Athletic",
-  "first_reported_by": "The Athletic",
-  "original_headline": "The Bruno Fernandes/Marcus Rashford axis that has saved Man Utd before is operational again",
-  "headline": "The Bruno Fernandes/Marcus Rashford axis that has saved Man Utd before is operational again",
+  "lead_article_id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd have clicked under Pochettino - Mainoo",
+  "headline": "Man Utd have clicked under Pochettino - Mainoo",
   "rewritten": false,
-  "description": "The pair are dovetailing nicely, and it's buying Mauricio Pochettino time and space to improve his side in other areas too",
+  "description": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
   "outlets": [
-   "The Athletic"
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "manager"
+  ],
+  "score": 1.347269,
+  "first_seen": "2026-12-31T12:00:37Z",
+  "last_updated": "2026-12-31T12:00:37Z",
+  "peak_score": 1.347269,
+  "best_rank": 12,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "a0db88488ce633ef3386abcdf850494d1b2764da",
+  "article_ids": [
+   "a0db88488ce633ef3386abcdf850494d1b2764da"
+  ],
+  "lead_article_id": "a0db88488ce633ef3386abcdf850494d1b2764da",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0JwdDdMazFPM19HTVM2c0dpX1BTQ2FVdEc1YnFSamc1cHZvTVVsMnJJVVZ2UUZtalZTTmJ6T1RGLXkxRXlwZFpXMEYzWUZJanFMaG9kVUx5REtsYUNHcW1vbGdmdWRIQkZTVGgyQ25FWlItRFQ2R2ZybnJRNWsxdEo3dFctSEkzUmhVeEVWdFMxNV8t",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Vote for your December Player of the Month",
+  "headline": "Vote for your December Player of the Month",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.30104,
-  "first_seen": "2026-12-31T05:21:57Z",
-  "last_updated": "2026-12-31T05:21:57Z",
-  "peak_score": 1.30104,
-  "best_rank": 10,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "score": 1.306902,
+  "first_seen": "2026-12-31T13:58:11Z",
+  "last_updated": "2026-12-31T13:58:11Z",
+  "peak_score": 1.306902,
+  "best_rank": 13,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "07b7bae8329c4a220326015fa27a23d39a37db2c",
@@ -371,71 +569,121 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.295801,
+  "score": 1.015249,
   "first_seen": "2026-12-31T05:13:34Z",
   "last_updated": "2026-12-31T05:13:34Z",
   "peak_score": 1.295801,
   "best_rank": 11,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
-  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+  "id": "553f24049dd25a3e43243761e5b4a05cecaa8c54",
   "article_ids": [
-   "ade26e4f6c985b0138bf995b20a8f6548bbe842d"
+   "553f24049dd25a3e43243761e5b4a05cecaa8c54"
   ],
-  "lead_article_id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+  "lead_article_id": "553f24049dd25a3e43243761e5b4a05cecaa8c54",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cxg55q1gmjg8o",
   "source_name": "BBC Sport",
   "first_reported_by": "BBC Sport",
-  "original_headline": "Why Man Utd's January agenda hangs on Rashford's future",
-  "headline": "Why Man Utd's January agenda hangs on Rashford's future",
+  "original_headline": "Will Marcus Rashford stay at Man Utd?",
+  "headline": "Will Marcus Rashford stay at Man Utd?",
   "rewritten": false,
-  "description": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+  "description": "Manchester United head coach Mauricio Pochettino was asked about Marcus Rashford's future at the club after the forward scored and assisted in their win over Sunderland.",
   "outlets": [
    "BBC Sport"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.220729,
-  "first_seen": "2026-12-31T00:08:49Z",
-  "last_updated": "2026-12-31T00:08:49Z",
-  "peak_score": 1.220729,
-  "best_rank": 12,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "score": 1.274901,
+  "first_seen": "2026-12-31T10:05:55Z",
+  "last_updated": "2026-12-31T10:05:55Z",
+  "peak_score": 1.274901,
+  "best_rank": 14,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
-  "id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "id": "71b8965f95b280ead80976c0c5036034a7f4b35b",
   "article_ids": [
-   "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b"
+   "71b8965f95b280ead80976c0c5036034a7f4b35b"
   ],
-  "lead_article_id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-sunderland-35120791",
+  "lead_article_id": "71b8965f95b280ead80976c0c5036034a7f4b35b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-kobbie-mainoo-training-35120837",
   "source_name": "MEN United",
   "first_reported_by": "MEN United",
-  "original_headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
-  "headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "original_headline": "Kobbie Mainoo opens up about Manchester United training change",
+  "headline": "Kobbie Mainoo opens up about Manchester United training change",
   "rewritten": false,
-  "description": "Manchester United could have been making important moves during their clash with Sunderland, with a transfer target spotted",
+  "description": "Man Utd midfielder Kobbie Mainoo spoke to the media after the Reds' win against Sunderland on Wednesday.",
   "outlets": [
    "MEN United"
   ],
   "outlet_count": 1,
+  "topics": [],
+  "score": 1.23463,
+  "first_seen": "2026-12-31T12:00:00Z",
+  "last_updated": "2026-12-31T12:00:00Z",
+  "peak_score": 1.23463,
+  "best_rank": 15,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "09c746a4e9b940c19814b5739a6f6df9651f573d",
+  "article_ids": [
+   "09c746a4e9b940c19814b5739a6f6df9651f573d"
+  ],
+  "lead_article_id": "09c746a4e9b940c19814b5739a6f6df9651f573d",
+  "url": "https://www.independent.co.uk/sport/football/kobbie-mainoo-man-utd-stats-games-b3110621.html",
+  "source_name": "The Independent",
+  "first_reported_by": "The Independent",
+  "original_headline": "Inside Kobbie Mainoo’s tumultuous year – and how he became ‘one of the best in the world’",
+  "headline": "Inside Kobbie Mainoo’s tumultuous year – and how he became ‘one of the best in the world’",
+  "rewritten": false,
+  "description": "A lack of game time for Manchester United and England looked ominous for the 21-year-old, but here’s how his 2026 was turned on its head",
+  "outlets": [
+   "The Independent"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.217454,
+  "first_seen": "2026-12-31T14:48:54Z",
+  "last_updated": "2026-12-31T14:48:54Z",
+  "peak_score": 1.217454,
+  "best_rank": 16,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "14ca765a7e3f4cebaee133a3034f60469ca036fd",
+  "article_ids": [
+   "14ca765a7e3f4cebaee133a3034f60469ca036fd"
+  ],
+  "lead_article_id": "14ca765a7e3f4cebaee133a3034f60469ca036fd",
+  "url": "https://www.nytimes.com/athletic/7899841/2026/12/31/premier-league-briefing-talking-points-arsenal-rashford-relegation-battle",
+  "source_name": "The Athletic",
+  "first_reported_by": "The Athletic",
+  "original_headline": "Premier League Briefing: Rashford's renaissance, in praise of Arsenal – and the teams being cut adrift",
+  "headline": "Premier League Briefing: Rashford's renaissance, in praise of Arsenal – and the teams being cut adrift",
+  "rewritten": false,
+  "description": "We unpick three talking points from a relentless set of midweek fixtures that see Arsenal end 2026 as they began it - top of the table",
+  "outlets": [
+   "The Athletic"
+  ],
+  "outlet_count": 1,
   "topics": [
-   "transfers",
    "matches"
   ],
-  "score": 1.052906,
-  "first_seen": "2026-12-30T22:02:20Z",
-  "last_updated": "2026-12-30T22:02:20Z",
-  "peak_score": 1.052906,
-  "best_rank": 13,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "score": 1.199656,
+  "first_seen": "2026-12-31T11:00:18Z",
+  "last_updated": "2026-12-31T11:00:18Z",
+  "peak_score": 1.199656,
+  "best_rank": 17,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "650834ea9a1507d95085097b0096c272f0e2b923",
   "article_ids": [
    "650834ea9a1507d95085097b0096c272f0e2b923",
-   "3c31370efec788d490d8a2d5b3b5ca2496de430a"
+   "3c31370efec788d490d8a2d5b3b5ca2496de430a",
+   "a434489d022e5a0ceecd8fd08e8c89ba98b47357"
   ],
   "lead_article_id": "650834ea9a1507d95085097b0096c272f0e2b923",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sporting-director-pinto-35116469",
@@ -451,14 +699,15 @@
   ],
   "outlet_count": 2,
   "topics": [
-   "matches"
+   "matches",
+   "transfers"
   ],
-  "score": 1.033851,
+  "score": 1.007646,
   "first_seen": "2026-12-29T19:48:33Z",
-  "last_updated": "2026-12-30T15:30:02Z",
+  "last_updated": "2026-12-31T09:51:36Z",
   "peak_score": 1.033851,
   "best_rank": 14,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "b8592917420e4eb0bd91d399ce308dd9d1bfd449",
@@ -480,39 +729,12 @@
   "topics": [
    "manager"
   ],
-  "score": 0.943371,
+  "score": 0.453718,
   "first_seen": "2026-12-30T18:55:55Z",
   "last_updated": "2026-12-30T18:55:55Z",
   "peak_score": 0.943371,
   "best_rank": 15,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
- },
- {
-  "id": "9826b7d2646799fb41495f3b5ffa4d619f6d920d",
-  "article_ids": [
-   "9826b7d2646799fb41495f3b5ffa4d619f6d920d"
-  ],
-  "lead_article_id": "9826b7d2646799fb41495f3b5ffa4d619f6d920d",
-  "url": "https://www.independent.co.uk/sport/football/harry-maguire-penalty-man-utd-sunderland-b3110347.html",
-  "source_name": "The Independent",
-  "first_reported_by": "The Independent",
-  "original_headline": "Harry Maguire accused of another ‘theatrical’ dive to win Manchester United penalty",
-  "headline": "Harry Maguire accused of another ‘theatrical’ dive to win Manchester United penalty",
-  "rewritten": false,
-  "description": "VAR assessed the incident but decided not to overturn the decision by referee Stuart Attwell",
-  "outlets": [
-   "The Independent"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "matches"
-  ],
-  "score": 0.91405,
-  "first_seen": "2026-12-30T20:26:32Z",
-  "last_updated": "2026-12-30T20:26:32Z",
-  "peak_score": 0.91405,
-  "best_rank": 16,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "cffd5e12d5a0f5836acde5d8589490a386fde502",
@@ -577,8 +799,65 @@
   "last_seen": "2026-12-31T07:16:50.849169Z"
  },
  {
+  "id": "5df99b517eda1f406059a3c801184d0643480c83",
+  "article_ids": [
+   "5df99b517eda1f406059a3c801184d0643480c83",
+   "73f7f89659c0bb60b730ef810a91f5cf42d8b893"
+  ],
+  "lead_article_id": "5df99b517eda1f406059a3c801184d0643480c83",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TMVBkWWRLTGRDMC1hdUwxTEFZaWg3ZXRja19fZzlwczVSR2Jub2lfeTNTTWRNWW55OGEzc2dPNmtreGhGc0FfNi1zUlNJZ3BNNDRTYUZzVQ",
+  "source_name": "Google News (United Women)",
+  "first_reported_by": "Google News (United Women)",
+  "original_headline": "OFFICIAL: Manchester United Women forward Lea Schüller joins Eintracht Frankfurt Women on loan",
+  "headline": "OFFICIAL: Manchester United Women forward Lea Schüller joins Eintracht Frankfurt Women on loan",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (United Women)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers",
+   "women"
+  ],
+  "score": 0.832732,
+  "first_seen": "2026-12-31T11:10:00Z",
+  "last_updated": "2026-12-31T15:02:21Z",
+  "peak_score": 0.832732,
+  "best_rank": 23,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "080191d0eb3b6864afab33fab1b11eaa93018093",
+  "article_ids": [
+   "080191d0eb3b6864afab33fab1b11eaa93018093"
+  ],
+  "lead_article_id": "080191d0eb3b6864afab33fab1b11eaa93018093",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnhvNHNyVzhqTFVpajdwWWFsQng3S3pOYmdRdXBUVkZaY2pEb0RWdk4yMGc2VTNkd2dQTXB6c21wUmFTSThJc1BkTWkyOFBFUE1seVBlY1NBT2RRYzFnRmptcUFpUGs5VmF3QlQ5eVFsVkZUTFl1bG5wNUFfSWxIT29pTEsyV2JyOUUySjVVVkhvSjNaejZ4SkJ4eURoZ1dTZ25oZU5MMkhPNnEtWG5KZHZpQks",
+  "source_name": "Google News (United Women)",
+  "first_reported_by": "Google News (United Women)",
+  "original_headline": "Manchester United Women shortlist three for December player of the month",
+  "headline": "Manchester United Women shortlist three for December player of the month",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Google News (United Women)"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "women"
+  ],
+  "score": 0.816852,
+  "first_seen": "2026-12-31T10:30:00Z",
+  "last_updated": "2026-12-31T10:30:00Z",
+  "peak_score": 0.816852,
+  "best_rank": 24,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
   "id": "8db881960f23fe3a4b68b6b7932a3f2f284aedc6",
   "article_ids": [
+   "cb6073100b1ad7a220fe3a6e29178cfbbacdd3db",
    "8db881960f23fe3a4b68b6b7932a3f2f284aedc6",
    "d754c2984ce5d7852e3304b757864794946f190b",
    "0db88f3bf1ede978c986f46ba017eebd3767afe1",
@@ -613,12 +892,12 @@
    "manager",
    "transfers"
   ],
-  "score": 0.811613,
+  "score": 0.390007,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2026-12-30T17:50:00Z",
   "peak_score": 0.811613,
   "best_rank": 19,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "317bd0691cf1ca109e5bcf5a866a087c5ba9375f",
@@ -638,12 +917,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.800541,
+  "score": 0.389924,
   "first_seen": "2026-12-30T19:29:57Z",
   "last_updated": "2026-12-30T19:29:57Z",
   "peak_score": 0.800541,
   "best_rank": 20,
-  "last_seen": "2026-12-31T07:16:50.849169Z"
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "6c6366623c59112b724c7d3f135d6dc1aed91203",
@@ -776,6 +1055,66 @@
   "last_seen": "2026-12-31T07:16:50.849169Z"
  },
  {
+  "id": "8cc3fccfb895d4710df552a8769451d0791f934f",
+  "article_ids": [
+   "8cc3fccfb895d4710df552a8769451d0791f934f"
+  ],
+  "lead_article_id": "8cc3fccfb895d4710df552a8769451d0791f934f",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXZKU1ExZ3lXUXpWb3FYQ1NHQnc4WDJOZ25kVTRYcGp2NEQtemJlWTBRRGxUU3RoZVZxNGVBZVkySzZhcWNjckFIUGJaSDhKSmdINE5sZWp1c0o2ODNhdDRJbkdqd3N5RW1zellycFlfU3hDSDVWX085UjI4SmdiNzJabTktbmVMZS1WOEhoNkRodw",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Pochettino: The energy is unbelievable",
+  "headline": "Pochettino: The energy is unbelievable",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "manager"
+  ],
+  "score": 0.686732,
+  "first_seen": "2026-12-30T23:42:56Z",
+  "last_updated": "2026-12-30T23:42:56Z",
+  "peak_score": 0.686732,
+  "best_rank": 25,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
+  "id": "4ce5122148718922f016584f268a875bf9303b77",
+  "article_ids": [
+   "cc703a0601500c74def808ad5144fbf5275ccfe2",
+   "3dcb7cebff5f3f901c4f372779e23392c3b07998",
+   "4ce5122148718922f016584f268a875bf9303b77",
+   "e5f499e1dfae479aa5fdcfaae11155ad74497b0a",
+   "c0c0cce3f791209122c2a7fc5b7dbde8687020ec"
+  ],
+  "lead_article_id": "cc703a0601500c74def808ad5144fbf5275ccfe2",
+  "url": "https://www.independent.co.uk/sport/football/transfers-january-arsenal-man-utd-preview-news-b3106954.html",
+  "source_name": "The Independent",
+  "first_reported_by": "The Independent",
+  "original_headline": "Inside the desperation that will shape the January transfer window",
+  "headline": "Inside the desperation that will shape the January transfer window",
+  "rewritten": false,
+  "description": "At either ends of the table, Manchester United and Arsenal have unfinished business in January, writes Miguel Delaney , which will drive up prices in a sellers’ market",
+  "outlets": [
+   "The Independent",
+   "Mirror Football",
+   "football.london"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "transfers"
+  ],
+  "score": 0.678942,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2026-12-31T11:34:23Z",
+  "peak_score": 0.678942,
+  "best_rank": 26,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
+ },
+ {
   "id": "a6190afc65837d3abe1c52830f22119e5a2d0b7a",
   "article_ids": [
    "a6190afc65837d3abe1c52830f22119e5a2d0b7a",
@@ -801,6 +1140,31 @@
   "peak_score": 0.656258,
   "best_rank": 26,
   "last_seen": "2026-12-31T07:16:50.849169Z"
+ },
+ {
+  "id": "7f9b67b7aaf9fff882c6cbdede7fe40c308b05e1",
+  "article_ids": [
+   "7f9b67b7aaf9fff882c6cbdede7fe40c308b05e1"
+  ],
+  "lead_article_id": "7f9b67b7aaf9fff882c6cbdede7fe40c308b05e1",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUk80Qlpid1hRVlJzQXloQXNWQmZURWt1VmNGYjl6RDJCVFQwZGlKXzIzUXBRWUlzcDRwRUVUaGMzZEFCVTZzd1NCSkhIaTQwZi1RSE5DM3VXNEtrNFhaOUJnSjVyOU0xalZYWWphYWFncE1ULUduV2dURGh1eHRhTTF2Z3U1YTEwdUcwMThwcGJKRG4xbkgwc1kwd0FqSFlvSUE",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Fernandes and Mainoo insist Man Utd must continue momentum",
+  "headline": "Fernandes and Mainoo insist Man Utd must continue momentum",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.618873,
+  "first_seen": "2026-12-30T22:30:53Z",
+  "last_updated": "2026-12-30T22:30:53Z",
+  "peak_score": 0.618873,
+  "best_rank": 27,
+  "last_seen": "2026-12-31T15:43:45.044357Z"
  },
  {
   "id": "868edece8787195838b859ac547ba846539b1218",
