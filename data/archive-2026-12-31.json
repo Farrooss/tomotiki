@@ -51,12 +51,12 @@
    "social",
    "business"
   ],
-  "score": 6.786681,
+  "score": 1.696423,
   "first_seen": "2026-12-30T14:27:24Z",
   "last_updated": "2026-12-31T01:36:25Z",
   "peak_score": 15.364028,
   "best_rank": 1,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "71182ba25be199c289be503265867cf741aaad49",
@@ -163,12 +163,12 @@
    "ai",
    "space"
   ],
-  "score": 5.918097,
+  "score": 1.963773,
   "first_seen": "2026-12-29T20:49:42Z",
   "last_updated": "2026-12-31T07:04:53Z",
   "peak_score": 7.148323,
   "best_rank": 2,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "539baa6d6bc479d2ad5658e0cb3571f16b144977",
@@ -250,46 +250,36 @@
   "last_seen": "2026-12-31T10:37:50.813253Z"
  },
  {
-  "id": "63064ea8e671b3fca567f9e3f839fc672546612c",
+  "id": "627c6e5c22c78eea2b077d2f92a556576bf6abe4",
   "article_ids": [
-   "63064ea8e671b3fca567f9e3f839fc672546612c",
-   "213f4417a0fd410deb1886cccbe30f04d90d5777",
    "627c6e5c22c78eea2b077d2f92a556576bf6abe4",
-   "b99c0c1a0bc907d7f20664d2c536a139a912bf81",
-   "d5dcffe004b1997eba1f819369f556892b921a2e",
    "3f982dd66b478c9ca1cfb078e870f983adab048d",
-   "53631280b315fbf240b4172dfaf758e11cc11035",
-   "71d4f39512731d4a92fd1880d5acc6454158b63d"
+   "7cae2002e75173d971a494aeed73b0516ddc647b"
   ],
-  "lead_article_id": "213f4417a0fd410deb1886cccbe30f04d90d5777",
-  "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7",
-  "source_name": "Financial Times",
-  "first_reported_by": "CyberScoop",
-  "original_headline": "US urges companies to accelerate efforts to upgrade encryption",
-  "headline": "US urges companies to accelerate efforts to upgrade encryption",
+  "lead_article_id": "627c6e5c22c78eea2b077d2f92a556576bf6abe4",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDV0T3JPNEpjNlJpM3FyeHp4WFBUV292S1hjWWp0LTNkamtRX1loNFVRRHE4d0RROWxnY21oUkZaRExGbDVSSmEzUWdQdTljU2JIMUtEWEk5eWc4MHNtU09XNnA3S1lSMkJZWWoyWldpWnZTblUwUG0zWnEybFVOa3pRdnNfNUFFdlN0Q0M2LU5wb3lkMUJmd2F5YjBvUndwcFRr",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+  "headline": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
   "rewritten": false,
-  "description": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+  "description": "",
   "outlets": [
-   "Financial Times",
    "The Wall Street Journal",
-   "The Information",
-   "CyberScoop",
-   "CoinDesk",
-   "Neowin",
-   "SecurityWeek",
-   "The Hacker News"
+   "CNET",
+   "CoinDesk"
   ],
-  "outlet_count": 8,
+  "outlet_count": 3,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 5.798701,
-  "first_seen": "2026-12-30T22:00:00Z",
-  "last_updated": "2026-12-31T08:33:19Z",
+  "score": 1.968514,
+  "first_seen": "2026-12-29T12:04:28Z",
+  "last_updated": "2026-12-31T16:59:39Z",
   "peak_score": 5.798701,
-  "best_rank": 3,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "best_rank": 2,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "93014809156d771d94e95ba95b83db6ef8c1a356",
@@ -332,6 +322,45 @@
   "last_seen": "2026-12-31T10:37:50.813253Z"
  },
  {
+  "id": "8f0d9694a57ff2d7eb211dc9ec0df4831392748c",
+  "article_ids": [
+   "8f0d9694a57ff2d7eb211dc9ec0df4831392748c",
+   "e18599940cbb95dc9c9f9e95198282ba0aa56ec3",
+   "c0c0a380eeed3b10901d2cb48eddf4836707cb59",
+   "3c8f64f39899ec39e65372a159b102f7c6624ae0",
+   "02131063d595a14ad1799b7c43c315454eedb138",
+   "27c1e709b93f4b20e80af46ecf379430ce3c694f"
+  ],
+  "lead_article_id": "02131063d595a14ad1799b7c43c315454eedb138",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "rewritten": false,
+  "description": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+  "outlets": [
+   "BleepingComputer",
+   "Digital Trends",
+   "Mashable",
+   "SecurityWeek",
+   "The Decoder",
+   "The Hacker News"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "security",
+   "google"
+  ],
+  "score": 4.24159,
+  "first_seen": "2026-12-30T23:03:00Z",
+  "last_updated": "2026-12-31T16:35:38Z",
+  "peak_score": 4.24159,
+  "best_rank": 1,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
   "id": "ac0bc466c3b7f2ec7ec962c36bf1c36281582c93",
   "article_ids": [
    "ac0bc466c3b7f2ec7ec962c36bf1c36281582c93",
@@ -357,12 +386,12 @@
   "topics": [
    "policy"
   ],
-  "score": 3.801597,
+  "score": 1.717471,
   "first_seen": "2026-12-31T07:20:23Z",
   "last_updated": "2026-12-31T09:45:09Z",
   "peak_score": 3.801597,
   "best_rank": 5,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "9b78e92897c1a578b591dfdc2a53511f3203ed53",
@@ -491,13 +520,117 @@
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
+  "id": "6bfac310091facb8d1cbfce2b7e4905172ee9842",
+  "article_ids": [
+   "6bfac310091facb8d1cbfce2b7e4905172ee9842",
+   "f49bb06633d698ce3de1c734715c30077d1b449f",
+   "834420d4199ef72f13b3c1f2cef82bd3f28acfcb",
+   "0cc01708781ede729add7048afeda1134a235083"
+  ],
+  "lead_article_id": "0cc01708781ede729add7048afeda1134a235083",
+  "url": "https://www.ft.com/content/aacdf003-92ee-4454-9690-84b275501411",
+  "source_name": "Financial Times",
+  "first_reported_by": "Fast Company",
+  "original_headline": "The AI Shift: Our predictions for impact on jobs and work in 2027",
+  "headline": "The AI Shift: Our predictions for impact on jobs and work in 2027",
+  "rewritten": false,
+  "description": "And how our 2026 bets did",
+  "outlets": [
+   "Financial Times",
+   "Business Insider",
+   "Fast Company",
+   "PCWorld"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.159516,
+  "first_seen": "2026-12-31T10:00:00Z",
+  "last_updated": "2026-12-31T15:30:07Z",
+  "peak_score": 3.159516,
+  "best_rank": 3,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "f4e48ab6d466988a2ebbec1778729063b6929ed8",
+  "article_ids": [
+   "f4e48ab6d466988a2ebbec1778729063b6929ed8",
+   "55de359d637a0705d7e3f0b5a1d60437008e5166",
+   "a11a4c8de934e0367444e9b41f7798cc55088bf2",
+   "399793517ef32feb6b0b72567a21c4de7a70f660",
+   "aaefc101d5fb8ee18159d5d192604bcf7b3da873"
+  ],
+  "lead_article_id": "399793517ef32feb6b0b72567a21c4de7a70f660",
+  "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+  "source_name": "BleepingComputer",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "Zoho confirms data breach after hackers compromise employee accounts",
+  "headline": "Zoho confirms data breach after hackers compromise employee accounts",
+  "rewritten": false,
+  "description": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+  "outlets": [
+   "BleepingComputer",
+   "Neowin",
+   "SecurityWeek",
+   "TechRadar",
+   "The Hacker News"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "security"
+  ],
+  "score": 3.096176,
+  "first_seen": "2026-12-31T01:18:44Z",
+  "last_updated": "2026-12-31T15:27:37Z",
+  "peak_score": 3.096176,
+  "best_rank": 4,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "08dbd3f0d335951a2fc4f6177ffffbfdd78d1ed0",
+  "article_ids": [
+   "08dbd3f0d335951a2fc4f6177ffffbfdd78d1ed0",
+   "968ac1d637467b56d17c8a3f2d875eed57b662e1",
+   "4919984d8c7983c71cc481de40edb573e76be6c3",
+   "927f7f263136c334072111bb343ff85987643183"
+  ],
+  "lead_article_id": "08dbd3f0d335951a2fc4f6177ffffbfdd78d1ed0",
+  "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+  "headline": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+  "rewritten": false,
+  "description": "The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
+  "outlets": [
+   "The New York Times",
+   "The Wall Street Journal",
+   "Engadget",
+   "Mashable"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "google",
+   "social",
+   "policy"
+  ],
+  "score": 3.085957,
+  "first_seen": "2026-12-31T00:21:07Z",
+  "last_updated": "2026-12-31T17:37:00Z",
+  "peak_score": 3.085957,
+  "best_rank": 5,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
   "id": "bc25b8d465142e14910cfd429cce9c237e0705d7",
   "article_ids": [
    "bc25b8d465142e14910cfd429cce9c237e0705d7",
    "fb132b7dece094fd84d67f8b7054c84bca51deab",
    "701f959648bc026ab672153d89eb9b18d2d27eb8",
    "53ab34b3a578a39320cbec9b886f4eaf33fd1ed0",
-   "a76f3e7eaf6416749f0b672242a5afd41c7b6700"
+   "a76f3e7eaf6416749f0b672242a5afd41c7b6700",
+   "52afa5991a36189545f21c52f20b1564fdb9040e"
   ],
   "lead_article_id": "bc25b8d465142e14910cfd429cce9c237e0705d7",
   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
@@ -512,18 +645,19 @@
    "The Verge",
    "Mashable",
    "SiliconANGLE",
+   "TechSpot",
    "The Block"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "policy"
   ],
-  "score": 2.758059,
+  "score": 2.239545,
   "first_seen": "2026-12-30T18:25:25Z",
-  "last_updated": "2026-12-31T05:06:20Z",
+  "last_updated": "2026-12-31T11:58:00Z",
   "peak_score": 3.069139,
   "best_rank": 7,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "e3fba8dc62d41fd5e62b7354129062e1451aae4f",
@@ -587,37 +721,70 @@
   "last_seen": "2026-12-31T10:37:50.813253Z"
  },
  {
-  "id": "81ceb1487cb4a0811efda7e1e8bb4e710c8b3012",
+  "id": "b8b263c64619331ec1e44b8003006cfe628e1125",
   "article_ids": [
-   "81ceb1487cb4a0811efda7e1e8bb4e710c8b3012",
-   "8f0d9694a57ff2d7eb211dc9ec0df4831392748c",
-   "e18599940cbb95dc9c9f9e95198282ba0aa56ec3"
+   "b8b263c64619331ec1e44b8003006cfe628e1125",
+   "8a995399f02851a1116c52574377f6a7d3612321",
+   "c0a3fd207f1c2e8b4758df2ad57483fb3ad5265f",
+   "864c9b63706cf47588e988eebf690ecdaa9116ca",
+   "8cf1631425061b673e9f18ab1ee8ac007e407385"
   ],
-  "lead_article_id": "81ceb1487cb4a0811efda7e1e8bb4e710c8b3012",
-  "url": "https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei",
-  "source_name": "The Information",
-  "first_reported_by": "The Information",
-  "original_headline": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
-  "headline": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
+  "lead_article_id": "8cf1631425061b673e9f18ab1ee8ac007e407385",
+  "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+  "source_name": "The Register",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "Ladybird browser flies onto Windows",
+  "headline": "Ladybird browser flies onto Windows",
   "rewritten": false,
-  "description": "“Anthropic is making security its top priority in the new year,” wrote CEO Dario Amodei in a social media post Wednesday.",
+  "description": "Indie browser hits alpha status and is an alternative to the status quo",
   "outlets": [
-   "The Information",
-   "Digital Trends",
-   "The Hacker News"
+   "The Register",
+   "Neowin",
+   "SiliconANGLE",
+   "XDA",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 2.943933,
+  "first_seen": "2026-12-30T22:50:38Z",
+  "last_updated": "2026-12-31T14:09:47Z",
+  "peak_score": 2.943933,
+  "best_rank": 6,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "e27dc5d2cc77b15895aaa84165b6e5781d260821",
+  "article_ids": [
+   "e27dc5d2cc77b15895aaa84165b6e5781d260821",
+   "019b84c183029173ab36e4904dcd9a084b8bfb56",
+   "21d6904befd5dd5eb402df27959c2c01373fbe75"
+  ],
+  "lead_article_id": "e27dc5d2cc77b15895aaa84165b6e5781d260821",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+  "headline": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+  "rewritten": false,
+  "description": "Xcel Energy signed a 20-year deal with an unidentified hyperscaler to provide electricity to a data center, with a capital investment of about $8 billion.",
+  "outlets": [
+   "Bloomberg",
+   "DatacenterDynamics",
+   "The Next Web"
   ],
   "outlet_count": 3,
   "topics": [
-   "ai",
-   "security",
-   "google"
+   "cloud"
   ],
-  "score": 2.463318,
-  "first_seen": "2026-12-30T23:03:00Z",
-  "last_updated": "2026-12-31T08:51:31Z",
-  "peak_score": 2.805986,
-  "best_rank": 8,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "score": 2.74147,
+  "first_seen": "2026-12-31T13:49:48Z",
+  "last_updated": "2026-12-31T17:03:00Z",
+  "peak_score": 2.74147,
+  "best_rank": 7,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "34aeecb987c429fa125046460bfd17f4d826ee8a",
@@ -695,6 +862,39 @@
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
+  "id": "20b188b9718068df421be7ff3926502323a5aad2",
+  "article_ids": [
+   "20b188b9718068df421be7ff3926502323a5aad2",
+   "9887479b13bbfe613f07cab461d3231bd6af9bc6",
+   "55c7d657979dfaff6bc599ca872f7e06fcd35507"
+  ],
+  "lead_article_id": "20b188b9718068df421be7ff3926502323a5aad2",
+  "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "iPhone users now getting new payout from $95 million Siri settlement",
+  "headline": "iPhone users now getting new payout from $95 million Siri settlement",
+  "rewritten": false,
+  "description": "Earlier this year, eligible Apple users began receiving payouts from a $95 million Siri privacy settlement. Now today, a second round of smaller payments is rolling out to those same users. Here are the details. more…",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "business",
+   "mobile"
+  ],
+  "score": 2.43253,
+  "first_seen": "2026-12-31T14:25:16Z",
+  "last_updated": "2026-12-31T15:29:30Z",
+  "peak_score": 2.43253,
+  "best_rank": 8,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
   "id": "b2e086df92b6a10b3e5aec9841030ec3f6f96803",
   "article_ids": [
    "b2e086df92b6a10b3e5aec9841030ec3f6f96803",
@@ -729,68 +929,102 @@
   "last_seen": "2026-12-31T10:37:50.813253Z"
  },
  {
-  "id": "b8b263c64619331ec1e44b8003006cfe628e1125",
+  "id": "aac3a4ac9a22cdbcfeec215be58859feae9f1a51",
   "article_ids": [
-   "b8b263c64619331ec1e44b8003006cfe628e1125",
-   "8a995399f02851a1116c52574377f6a7d3612321",
-   "c0a3fd207f1c2e8b4758df2ad57483fb3ad5265f"
+   "aac3a4ac9a22cdbcfeec215be58859feae9f1a51",
+   "0f94fd3c30fc1e0e28279f9e5e3a11833f11c831"
   ],
-  "lead_article_id": "b8b263c64619331ec1e44b8003006cfe628e1125",
-  "url": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha",
-  "source_name": "SiliconANGLE",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "Ladybird brings its from-scratch browser engine to Windows in first alpha",
-  "headline": "Ladybird brings its from-scratch browser engine to Windows in first alpha",
+  "lead_article_id": "0f94fd3c30fc1e0e28279f9e5e3a11833f11c831",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA",
+  "source_name": "Reuters",
+  "first_reported_by": "The Information",
+  "original_headline": "Hackers breached Datadog system and accessed partner data, The Information reports",
+  "headline": "Hackers breached Datadog system and accessed partner data, The Information reports",
   "rewritten": false,
-  "description": "Nonprofit browser developer Ladybird Browser Initiative today released the first alpha version of its Ladybird web browser for Microsoft Corp.’s Windows, just over five weeks after alpha builds for macOS and Linux…",
+  "description": "",
   "outlets": [
-   "Neowin",
-   "SiliconANGLE",
-   "XDA"
+   "Reuters",
+   "The Information"
   ],
-  "outlet_count": 3,
-  "topics": [
-   "microsoft",
-   "apple",
-   "open-source"
-  ],
-  "score": 2.261787,
-  "first_seen": "2026-12-30T22:50:38Z",
-  "last_updated": "2026-12-31T09:31:41Z",
-  "peak_score": 2.261787,
-  "best_rank": 10,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
- },
- {
-  "id": "f4e48ab6d466988a2ebbec1778729063b6929ed8",
-  "article_ids": [
-   "f4e48ab6d466988a2ebbec1778729063b6929ed8",
-   "55de359d637a0705d7e3f0b5a1d60437008e5166",
-   "a11a4c8de934e0367444e9b41f7798cc55088bf2"
-  ],
-  "lead_article_id": "f4e48ab6d466988a2ebbec1778729063b6929ed8",
-  "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-  "source_name": "The Hacker News",
-  "first_reported_by": "The Hacker News",
-  "original_headline": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-  "headline": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-  "rewritten": false,
-  "description": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker…",
-  "outlets": [
-   "Neowin",
-   "SecurityWeek",
-   "The Hacker News"
-  ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [
    "security"
   ],
-  "score": 2.228671,
-  "first_seen": "2026-12-31T01:18:44Z",
-  "last_updated": "2026-12-31T10:11:07Z",
-  "peak_score": 2.228671,
+  "score": 2.328788,
+  "first_seen": "2026-12-31T17:30:58Z",
+  "last_updated": "2026-12-31T17:57:26Z",
+  "peak_score": 2.328788,
+  "best_rank": 9,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+  "article_ids": [
+   "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+   "95a00fecb333ce579849f6bb68856345be47a8c2",
+   "a57c9993356ebcf4226dd0ad5b2a9954a329c342",
+   "dad0d6c102b94264056011a6c69275d1553925c9",
+   "1b839f95f56d074bb04458254ccbca908363317a"
+  ],
+  "lead_article_id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+  "headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+  "rewritten": false,
+  "description": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of…",
+  "outlets": [
+   "The Guardian",
+   "Mashable",
+   "Neowin",
+   "TechRadar",
+   "The Next Web"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "microsoft"
+  ],
+  "score": 2.206039,
+  "first_seen": "2026-12-30T11:46:55Z",
+  "last_updated": "2026-12-31T15:47:28Z",
+  "peak_score": 2.206039,
+  "best_rank": 11,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "060766dc08f28bdd1b64ace3f4b7158e01f0f314",
+  "article_ids": [
+   "060766dc08f28bdd1b64ace3f4b7158e01f0f314",
+   "6835f230f5f74d1828845a1bd2454e95bf8523e4",
+   "da2750447a921dc6bc847ca5ba17475de0fba6ee"
+  ],
+  "lead_article_id": "060766dc08f28bdd1b64ace3f4b7158e01f0f314",
+  "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
+  "headline": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
+  "rewritten": false,
+  "description": "An allegedly leaked image of an iPhone 20 Pro component may provide our first look at a rumored redesign of Apple's MagSafe magnetic attachment system.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile",
+   "ev"
+  ],
+  "score": 2.156882,
+  "first_seen": "2026-12-31T10:33:46Z",
+  "last_updated": "2026-12-31T15:25:28Z",
+  "peak_score": 2.156882,
   "best_rank": 12,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "e50b63582a22c849a024b8c7f80e04e043e1bcab",
@@ -829,35 +1063,35 @@
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
-  "id": "6bfac310091facb8d1cbfce2b7e4905172ee9842",
+  "id": "e81afa76e2d415a9f5c668d55fdc37b53b8f0dac",
   "article_ids": [
-   "6bfac310091facb8d1cbfce2b7e4905172ee9842",
-   "b66b08fb3eb9595134ba10862d69434abdaac424",
-   "88282a2038f79e536f4dbdaa00710c147bfe344b"
+   "e81afa76e2d415a9f5c668d55fdc37b53b8f0dac",
+   "18b21c7ae967da7271d4f511e95c583a3be01277"
   ],
-  "lead_article_id": "6bfac310091facb8d1cbfce2b7e4905172ee9842",
-  "url": "https://www.fastcompany.com/91661952/how-ai-won-over-corporate-america-in-2026-worker-complaints-be-damned",
-  "source_name": "Fast Company",
-  "first_reported_by": "Fast Company",
-  "original_headline": "How AI won over Corporate America in 2026, worker complaints be damned",
-  "headline": "How AI won over Corporate America in 2026, worker complaints be damned",
+  "lead_article_id": "e81afa76e2d415a9f5c668d55fdc37b53b8f0dac",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM",
+  "source_name": "Reuters",
+  "first_reported_by": "Reuters",
+  "original_headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+  "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
   "rewritten": false,
-  "description": "At times in 2026, the business world—and maybe all the world—felt like it had only one topic of conversation: AI . The Nvidia scandal . Tokenmaxxing . Anthropic’s IPO .",
+  "description": "",
   "outlets": [
-   "Fast Company",
-   "MarkTechPost"
+   "Reuters",
+   "MacRumors"
   ],
   "outlet_count": 2,
   "topics": [
-   "ai",
-   "security"
+   "apple",
+   "security",
+   "science"
   ],
-  "score": 1.957666,
-  "first_seen": "2026-12-31T10:00:00Z",
-  "last_updated": "2026-12-31T10:33:17Z",
-  "peak_score": 1.957666,
-  "best_rank": 14,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "score": 1.986116,
+  "first_seen": "2026-12-31T15:07:04Z",
+  "last_updated": "2026-12-31T17:16:37Z",
+  "peak_score": 1.986116,
+  "best_rank": 13,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "214e15a2e1239bbe7f313752575e19235fb72dd1",
@@ -891,6 +1125,37 @@
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
+  "id": "030d78fbed07cc6d76bfe025c4682045f802f968",
+  "article_ids": [
+   "030d78fbed07cc6d76bfe025c4682045f802f968",
+   "a38234f0a9359eb11298dae9c5cf2b3b81062e24"
+  ],
+  "lead_article_id": "a38234f0a9359eb11298dae9c5cf2b3b81062e24",
+  "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+  "source_name": "The Register",
+  "first_reported_by": "CoinDesk",
+  "original_headline": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+  "headline": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+  "rewritten": false,
+  "description": "Sorry, security teams: You've got a lot of work to do",
+  "outlets": [
+   "The Register",
+   "CoinDesk"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "crypto",
+   "security",
+   "ai"
+  ],
+  "score": 1.924823,
+  "first_seen": "2026-12-31T16:02:11Z",
+  "last_updated": "2026-12-31T17:17:01Z",
+  "peak_score": 1.924823,
+  "best_rank": 16,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
   "id": "e60d5147b69640b7b60e200247c60d2e8055ccc3",
   "article_ids": [
    "694771d07c561d948bdbcff2354061f8cccf5207",
@@ -922,6 +1187,73 @@
   "peak_score": 1.882368,
   "best_rank": 17,
   "last_seen": "2026-12-31T10:37:50.813253Z"
+ },
+ {
+  "id": "2e1a82739658e1450349aae214a0badff5f976fc",
+  "article_ids": [
+   "2e1a82739658e1450349aae214a0badff5f976fc",
+   "c2f91f5b1a53cf92f7034ff190d3c9c5fdabeb57",
+   "34e5bc349df217ec66073bfdff54314b5d254c3e"
+  ],
+  "lead_article_id": "c2f91f5b1a53cf92f7034ff190d3c9c5fdabeb57",
+  "url": "https://therecord.media/france-cyberattacks-website-offline",
+  "source_name": "The Record",
+  "first_reported_by": "Neowin",
+  "original_headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+  "headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+  "rewritten": false,
+  "description": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is…",
+  "outlets": [
+   "The Record",
+   "Neowin",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "security"
+  ],
+  "score": 1.873538,
+  "first_seen": "2026-12-30T09:29:28Z",
+  "last_updated": "2026-12-31T16:38:21Z",
+  "peak_score": 1.873538,
+  "best_rank": 17,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "007c0b3a811e32996e81bf0153ab2fe877a4cc56",
+  "article_ids": [
+   "007c0b3a811e32996e81bf0153ab2fe877a4cc56",
+   "d67051380c279e39f2c9f9fa76d92669467cc972",
+   "1967b9e174296cf49e6aaf7342d9c47af4857155",
+   "70b667d88122dc381a9bdd181f316914d7535adc",
+   "4643d393fc051540d0ecaae3e47505d62c72b33f",
+   "0c46e6224fa85f3a33e9e470f77ef3697dd7be71"
+  ],
+  "lead_article_id": "4643d393fc051540d0ecaae3e47505d62c72b33f",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY05oRWdsMmV0c2k2aWIzN0RfRlFBamxiMEpPallmdGR2bVlQTU9mOGtWX1RNclNXdzdaOFJ6MjFaTUJNMl9HMUFBd09SMXR3czgwMjFlTHE3ODRLNkNReDROMW5uTmVCdFdmZHlZTVl6Q3hQMWJEOGtocy1ISkh3RFBYSDdkeEZhRWc",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "CNBC",
+  "original_headline": "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
+  "headline": "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Wall Street Journal",
+   "CNBC",
+   "CoinDesk",
+   "Decrypt",
+   "The Block"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "crypto"
+  ],
+  "score": 1.859552,
+  "first_seen": "2026-12-29T11:15:28Z",
+  "last_updated": "2026-12-31T16:01:03Z",
+  "peak_score": 1.859552,
+  "best_rank": 18,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "690797bb57133d213bcdfe8af42b077663eaf00f",
@@ -965,6 +1297,44 @@
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
+  "id": "22ed9db74d78303fc5362afac96461d94109ff28",
+  "article_ids": [
+   "22ed9db74d78303fc5362afac96461d94109ff28",
+   "ab7c5376c465b93f7938a0b64fac2b0adb3e7a43",
+   "f53b2d8db94d92dae33adb4de9762090da61ade1",
+   "93115c3572e0bd38b26da6089e051ba72964da63",
+   "b66b08fb3eb9595134ba10862d69434abdaac424",
+   "88282a2038f79e536f4dbdaa00710c147bfe344b"
+  ],
+  "lead_article_id": "93115c3572e0bd38b26da6089e051ba72964da63",
+  "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f",
+  "source_name": "Financial Times",
+  "first_reported_by": "DigiTimes",
+  "original_headline": "2027 will be the year of the AI gadget",
+  "headline": "2027 will be the year of the AI gadget",
+  "rewritten": false,
+  "description": "OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world",
+  "outlets": [
+   "Financial Times",
+   "Fast Company",
+   "DigiTimes",
+   "New Scientist",
+   "The New Stack",
+   "MarkTechPost"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.774323,
+  "first_seen": "2026-12-28T13:00:38Z",
+  "last_updated": "2026-12-31T10:33:17Z",
+  "peak_score": 1.774323,
+  "best_rank": 19,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
   "id": "05ac6ca44ef53be91cd74d59c634a0728732b3cd",
   "article_ids": [
    "05ac6ca44ef53be91cd74d59c634a0728732b3cd",
@@ -997,39 +1367,6 @@
   "last_updated": "2026-12-30T23:50:06Z",
   "peak_score": 1.772067,
   "best_rank": 19,
-  "last_seen": "2026-12-31T02:31:52.992775Z"
- },
- {
-  "id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
-  "article_ids": [
-   "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
-   "95a00fecb333ce579849f6bb68856345be47a8c2",
-   "a57c9993356ebcf4226dd0ad5b2a9954a329c342"
-  ],
-  "lead_article_id": "63a22b3cf46b1066a265ae6c14e879f3bff8a773",
-  "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-  "headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-  "rewritten": false,
-  "description": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of…",
-  "outlets": [
-   "The Guardian",
-   "Mashable",
-   "Neowin"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "microsoft",
-   "science"
-  ],
-  "score": 1.769304,
-  "first_seen": "2026-12-30T11:46:55Z",
-  "last_updated": "2026-12-30T22:33:25Z",
-  "peak_score": 1.769304,
-  "best_rank": 20,
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
@@ -1091,6 +1428,35 @@
   "peak_score": 1.734602,
   "best_rank": 16,
   "last_seen": "2026-12-31T10:37:50.813253Z"
+ },
+ {
+  "id": "d5fac6eb025aabf29b211e9b3e60c9dddef8040a",
+  "article_ids": [
+   "d5fac6eb025aabf29b211e9b3e60c9dddef8040a",
+   "deb8dd75d51b021fa583f9a5e72ad200cbf58fd2"
+  ],
+  "lead_article_id": "d5fac6eb025aabf29b211e9b3e60c9dddef8040a",
+  "url": "https://www.neowin.net/news/co-op-heist-fps-payday-3-is-free-to-claim-on-the-epic-games-store",
+  "source_name": "Neowin",
+  "first_reported_by": "Neowin",
+  "original_headline": "Co-op heist FPS Payday 3 is free to claim on the Epic Games Store",
+  "headline": "Co-op heist FPS Payday 3 is free to claim on the Epic Games Store",
+  "rewritten": false,
+  "description": "Epic Games Store ends its 2026 holiday giveaways streak with Payday 3, which is free to claim for the next week.",
+  "outlets": [
+   "Neowin",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.734575,
+  "first_seen": "2026-12-31T16:06:01Z",
+  "last_updated": "2026-12-31T16:13:46Z",
+  "peak_score": 1.734575,
+  "best_rank": 20,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "3a8e2f09de8f5deac2d0cc581f2e5a43f28d40da",
@@ -1158,6 +1524,36 @@
   "peak_score": 1.714311,
   "best_rank": 21,
   "last_seen": "2026-12-31T02:31:52.992775Z"
+ },
+ {
+  "id": "e7611eaa5cf372d991f16347074e7db534fbb722",
+  "article_ids": [
+   "e7611eaa5cf372d991f16347074e7db534fbb722",
+   "cc83fc2c7b758c2b5f734649e6507f0a0ac6f883"
+  ],
+  "lead_article_id": "e7611eaa5cf372d991f16347074e7db534fbb722",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+  "headline": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+  "rewritten": false,
+  "description": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
+  "outlets": [
+   "Bloomberg",
+   "CNET"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "score": 1.697584,
+  "first_seen": "2026-12-31T12:02:01Z",
+  "last_updated": "2026-12-31T13:43:07Z",
+  "peak_score": 1.697584,
+  "best_rank": 22,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "a21ef518ca085b2ecb5627ecf5ba8d502a37bcc2",
@@ -1259,33 +1655,151 @@
   "last_seen": "2026-12-31T02:31:52.992775Z"
  },
  {
-  "id": "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
+  "id": "a0a13f016bd8c4370902bdae53fc3221f1bb1bc4",
   "article_ids": [
-   "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
-   "93115c3572e0bd38b26da6089e051ba72964da63"
+   "a0a13f016bd8c4370902bdae53fc3221f1bb1bc4",
+   "38a05ef43b962f348f9f48bd2537af2724a30ae8"
   ],
-  "lead_article_id": "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV29WOE9oNGxldXlFaVhRVUxrQ3lYZ29KRHl0Z0lWWGh1Tmg2bjRqeDFXd2JmYThEY0xaOWwtVnczNDdCQWhiUkdscUc1by1XMGUtSlcxNUV5X2JlTS1GWFFtcHF1dV9lNG5UUGZEUkpWS3M5RU1nSXpxSHhOajlFZkJEWDJVVjl1a0ZsUFFMVQ",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
-  "headline": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
+  "lead_article_id": "a0a13f016bd8c4370902bdae53fc3221f1bb1bc4",
+  "url": "https://www.pcworld.com/article/3320956/the-internet-used-to-feel-wide-open-now-were-wrestling-with-usage-limits-and-pcs-that-think-for-you.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "The internet was the doorway, AI is a velvet rope",
+  "headline": "The internet was the doorway, AI is a velvet rope",
   "rewritten": false,
-  "description": "",
+  "description": "I’ll never forget the first time I used AOL Instant Messenger. I still remember the sounds: the squeaky hinge of an opening door, then the sudden bang of a closing one.",
   "outlets": [
-   "Financial Times",
-   "The Wall Street Journal"
+   "Digital Trends",
+   "PCWorld"
   ],
   "outlet_count": 2,
   "topics": [
    "ai"
   ],
-  "score": 1.643111,
-  "first_seen": "2026-12-31T00:00:00Z",
-  "last_updated": "2026-12-31T05:00:27Z",
-  "peak_score": 1.643111,
-  "best_rank": 21,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
+  "score": 1.668521,
+  "first_seen": "2026-12-31T14:59:01Z",
+  "last_updated": "2026-12-31T15:59:15Z",
+  "peak_score": 1.668521,
+  "best_rank": 24,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "a8f42b1b78681d819bb29ef4df3316f825552405",
+  "article_ids": [
+   "a8f42b1b78681d819bb29ef4df3316f825552405",
+   "6140690fdfea3e355d0b97af858aefdbf183c823"
+  ],
+  "lead_article_id": "6140690fdfea3e355d0b97af858aefdbf183c823",
+  "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Neowin",
+  "original_headline": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+  "headline": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+  "rewritten": false,
+  "description": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects.",
+  "outlets": [
+   "Tom's Hardware",
+   "Neowin"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "gaming",
+   "open-source"
+  ],
+  "score": 1.664452,
+  "first_seen": "2026-12-31T12:24:02Z",
+  "last_updated": "2026-12-31T16:47:27Z",
+  "peak_score": 1.664452,
+  "best_rank": 25,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "860c4154f7acf502a861d31b31f2c787a682cdd9",
+  "article_ids": [
+   "860c4154f7acf502a861d31b31f2c787a682cdd9",
+   "def9808eb09f093b04877907e19baec9ba44888b"
+  ],
+  "lead_article_id": "860c4154f7acf502a861d31b31f2c787a682cdd9",
+  "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "Every browser has to add this privacy switch in 2027",
+  "headline": "Every browser has to add this privacy switch in 2027",
+  "rewritten": false,
+  "description": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
+  "outlets": [
+   "Engadget",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.658824,
+  "first_seen": "2026-12-31T13:15:00Z",
+  "last_updated": "2026-12-31T15:06:35Z",
+  "peak_score": 1.658824,
+  "best_rank": 26,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "f276823a4d4fb4f1e772960e282e252b7fd71274",
+  "article_ids": [
+   "f276823a4d4fb4f1e772960e282e252b7fd71274",
+   "606d03f5d18c8353af48afa02ed687847dab4c9d",
+   "ffb344b787be95029ba3be72dfb69dd92d9de366"
+  ],
+  "lead_article_id": "f276823a4d4fb4f1e772960e282e252b7fd71274",
+  "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+  "headline": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+  "rewritten": false,
+  "description": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain.",
+  "outlets": [
+   "Tom's Hardware",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.651999,
+  "first_seen": "2026-12-31T13:57:20Z",
+  "last_updated": "2026-12-31T17:32:23Z",
+  "peak_score": 1.651999,
+  "best_rank": 27,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "47875aa56d53afb56205952e4fdb6923bb62cb04",
+  "article_ids": [
+   "47875aa56d53afb56205952e4fdb6923bb62cb04",
+   "059d3b5762acb7c96208fdd084bc885e004e3fd0"
+  ],
+  "lead_article_id": "47875aa56d53afb56205952e4fdb6923bb62cb04",
+  "url": "https://www.polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Stalker 2 Officially Teases Major New Update for 2027",
+  "headline": "Stalker 2 Officially Teases Major New Update for 2027",
+  "rewritten": false,
+  "description": "Stalker 2 could be getting its next major DLC in 2027 based on a new teaser trailer for the survival horror shooter",
+  "outlets": [
+   "Eurogamer",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.650081,
+  "first_seen": "2026-12-31T14:54:32Z",
+  "last_updated": "2026-12-31T15:41:00Z",
+  "peak_score": 1.650081,
+  "best_rank": 28,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "6d00cbea785eae7d28c8596322267ed73848da8f",
@@ -1401,6 +1915,68 @@
   "peak_score": 1.617319,
   "best_rank": 22,
   "last_seen": "2026-12-31T10:37:50.813253Z"
+ },
+ {
+  "id": "17a7c9ffd748323d9da1656b094f4868155ec7c0",
+  "article_ids": [
+   "17a7c9ffd748323d9da1656b094f4868155ec7c0",
+   "dbf8ac51c2354060fc5fdebd51046f33fbf07532",
+   "a2da2891d8599c4aaf9967bc3256fb3b9e502f97"
+  ],
+  "lead_article_id": "17a7c9ffd748323d9da1656b094f4868155ec7c0",
+  "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android",
+  "source_name": "9to5Google",
+  "first_reported_by": "9to5Google",
+  "original_headline": "Gmail for Android gets big M3 Expressive settings redesign",
+  "headline": "Gmail for Android gets big M3 Expressive settings redesign",
+  "rewritten": false,
+  "description": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
+  "outlets": [
+   "9to5Google",
+   "Android Central",
+   "Digital Trends"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.606168,
+  "first_seen": "2026-12-30T22:03:04Z",
+  "last_updated": "2026-12-31T13:58:22Z",
+  "peak_score": 1.606168,
+  "best_rank": 27,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
+ },
+ {
+  "id": "c34c64f69028e0e879979d9311f2192246c7da71",
+  "article_ids": [
+   "c34c64f69028e0e879979d9311f2192246c7da71",
+   "7c729af8b392b2227520f208f1b8f032f2fd1d13"
+  ],
+  "lead_article_id": "c34c64f69028e0e879979d9311f2192246c7da71",
+  "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
+  "headline": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
+  "rewritten": false,
+  "description": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
+  "outlets": [
+   "Tom's Hardware",
+   "DatacenterDynamics"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "space",
+   "policy"
+  ],
+  "score": 1.590272,
+  "first_seen": "2026-12-31T11:00:00Z",
+  "last_updated": "2026-12-31T16:46:33Z",
+  "peak_score": 1.590272,
+  "best_rank": 30,
+  "last_seen": "2026-12-31T18:38:01.830255Z"
  },
  {
   "id": "3c46abc65a77295328193e4cb133898d5228dbea",
@@ -1617,155 +2193,6 @@
   "last_updated": "2026-12-31T05:00:44Z",
   "peak_score": 1.386197,
   "best_rank": 25,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
- },
- {
-  "id": "a11ff9fa88ede49ee51c6cff0806eee61a8e9d65",
-  "article_ids": [
-   "a11ff9fa88ede49ee51c6cff0806eee61a8e9d65",
-   "2bfaa837ade6843743586abcd266f126334a8a1a",
-   "bcf79204d610d58f193a6e9ee425c8be8b02e389"
-  ],
-  "lead_article_id": "a11ff9fa88ede49ee51c6cff0806eee61a8e9d65",
-  "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "rewritten": false,
-  "description": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local…",
-  "outlets": [
-   "The Guardian",
-   "Digital Trends",
-   "Mashable"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.357749,
-  "first_seen": "2026-12-29T22:09:49Z",
-  "last_updated": "2026-12-31T09:34:23Z",
-  "peak_score": 1.357749,
-  "best_rank": 26,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
- },
- {
-  "id": "17a7c9ffd748323d9da1656b094f4868155ec7c0",
-  "article_ids": [
-   "17a7c9ffd748323d9da1656b094f4868155ec7c0",
-   "dbf8ac51c2354060fc5fdebd51046f33fbf07532"
-  ],
-  "lead_article_id": "17a7c9ffd748323d9da1656b094f4868155ec7c0",
-  "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android",
-  "source_name": "9to5Google",
-  "first_reported_by": "9to5Google",
-  "original_headline": "Gmail for Android gets big M3 Expressive settings redesign",
-  "headline": "Gmail for Android gets big M3 Expressive settings redesign",
-  "rewritten": false,
-  "description": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
-  "outlets": [
-   "9to5Google",
-   "Digital Trends"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.336709,
-  "first_seen": "2026-12-30T22:03:04Z",
-  "last_updated": "2026-12-31T07:52:45Z",
-  "peak_score": 1.336709,
-  "best_rank": 27,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
- },
- {
-  "id": "b7fa4a42d00a6c7db6aa38d99cf8ee07cf940580",
-  "article_ids": [
-   "b7fa4a42d00a6c7db6aa38d99cf8ee07cf940580",
-   "664bdb907a9c1b2af4ddb7ea3f0d473aa57549fc"
-  ],
-  "lead_article_id": "664bdb907a9c1b2af4ddb7ea3f0d473aa57549fc",
-  "url": "https://www.fastcompany.com/91659272/the-19-best-tools-of-2026",
-  "source_name": "Fast Company",
-  "first_reported_by": "XDA",
-  "original_headline": "The 19 best tools of 2026",
-  "headline": "The 19 best tools of 2026",
-  "rewritten": false,
-  "description": "This article is republished with permission from Wonder Tools , a newsletter that helps you discover the most useful sites and apps. Tools that saved me time and headaches were among my favorites this year.",
-  "outlets": [
-   "Fast Company",
-   "XDA"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "mobile",
-   "business"
-  ],
-  "score": 1.315263,
-  "first_seen": "2026-12-30T12:30:22Z",
-  "last_updated": "2026-12-31T10:00:00Z",
-  "peak_score": 1.315263,
-  "best_rank": 28,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
- },
- {
-  "id": "b603332464fd8248fbba5762254df31f5e4b8131",
-  "article_ids": [
-   "b603332464fd8248fbba5762254df31f5e4b8131",
-   "4b1038f35ed3a453d3019c41e9d0315baaaf11d6"
-  ],
-  "lead_article_id": "b603332464fd8248fbba5762254df31f5e4b8131",
-  "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
-  "source_name": "The Next Web",
-  "first_reported_by": "The Next Web",
-  "original_headline": "Sharon AI signs $920M deal and raises $330M for Australian site",
-  "headline": "Sharon AI signs $920M deal and raises $330M for Australian site",
-  "rewritten": false,
-  "description": "Sharon AI is raising $330M to buy equipment for a data centre in Albury, Australia, with Oaktree as the lead investor. It also signed a $920M contract with an unnamed US AI company.",
-  "outlets": [
-   "DigiTimes",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "business",
-   "chips"
-  ],
-  "score": 1.313354,
-  "first_seen": "2026-12-30T17:52:32Z",
-  "last_updated": "2026-12-31T09:26:10Z",
-  "peak_score": 1.313354,
-  "best_rank": 29,
-  "last_seen": "2026-12-31T10:37:50.813253Z"
- },
- {
-  "id": "7bc720df3b1fb3294bc42b2bd815aeaca4d195bf",
-  "article_ids": [
-   "7bc720df3b1fb3294bc42b2bd815aeaca4d195bf"
-  ],
-  "lead_article_id": "7bc720df3b1fb3294bc42b2bd815aeaca4d195bf",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm9sSVV5N2pYcVY3ZFNqWUc5STFNamRzQzhmU1Bfdl9Db0RmYXRTb01NZ1V6UmZIcUMxeUczQlMwV1B5ZVJFUlpqNUIyekl6dWNyYU5YcHU4cXZFU1RIX2NsOUNLTndNZDg1YjM3aG1aRFA5V2xHN3JPRXd3Zy1VamxBaENmRl9CZTRQbFhKX3BaN3hud1RiQmgxNTdiampLcVQyU2NVcld6UFRiNl9N",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
-  "headline": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The Wall Street Journal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.295545,
-  "first_seen": "2026-12-31T10:34:11Z",
-  "last_updated": "2026-12-31T10:34:11Z",
-  "peak_score": 1.295545,
-  "best_rank": 30,
   "last_seen": "2026-12-31T10:37:50.813253Z"
  }
 ]
