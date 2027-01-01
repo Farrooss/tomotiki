@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started": "2026-12-13T05:46:57Z",
- "updated": "2027-01-01T11:48:25Z",
+ "updated": "2027-01-01T20:27:31Z",
  "prices": {
   "steam-deck-lcd|steam:256 GB": {
    "device": "steam-deck-lcd",
@@ -94,7 +94,7 @@
    "title": "Steam Deck 256 GB",
    "regular": 399.0,
    "available": true,
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "steam-deck-oled|steam:512 GB OLED": {
    "device": "steam-deck-oled",
@@ -187,7 +187,7 @@
    "title": "Steam Deck 512 GB OLED",
    "regular": 789.0,
    "available": true,
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "steam-deck-oled|steam:1 TB OLED": {
    "device": "steam-deck-oled",
@@ -280,7 +280,7 @@
    "title": "Steam Deck 1 TB OLED",
    "regular": 949.0,
    "available": true,
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   }
  },
  "firmware": {
@@ -319,7 +319,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "bazzite": {
    "releases": [
@@ -380,10 +380,18 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "rocknix": {
    "releases": [
+    {
+     "id": "506644754",
+     "version": "20270101",
+     "title": "20270101",
+     "url": "https://github.com/ROCKNIX/distribution/releases/tag/20270101",
+     "published": "2027-01-01T16:20:12Z",
+     "prerelease": false
+    },
     {
      "id": "465731174",
      "version": "20261202",
@@ -481,7 +489,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "knulli": {
    "releases": [
@@ -542,7 +550,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "onion": {
    "releases": [
@@ -667,7 +675,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "spruce": {
    "releases": [
@@ -792,7 +800,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "minui": {
    "releases": [
@@ -917,7 +925,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "nextui": {
    "releases": [
@@ -1042,7 +1050,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "crossmix": {
    "releases": [
@@ -1079,7 +1087,7 @@
      "prerelease": false
     }
    ],
-   "checked": "2027-01-01T11:48:25Z"
+   "checked": "2027-01-01T20:27:31Z"
   }
  },
  "games": {
@@ -1336,7 +1344,7 @@
   "552990": {
    "name": "World of Warships",
    "deck": 2,
-   "checked": "2026-12-25T15:09:43Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "990080": {
    "name": "Hogwarts Legacy",
@@ -1351,7 +1359,7 @@
   "377160": {
    "name": "Fallout 4",
    "deck": 3,
-   "checked": "2026-12-25T15:09:43Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "10": {
    "name": "Counter-Strike",
@@ -1841,12 +1849,12 @@
   "1808500": {
    "name": "ARC Raiders",
    "deck": 2,
-   "checked": "2026-12-25T15:09:43Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "1818450": {
    "name": "STALZONE",
    "deck": 2,
-   "checked": "2026-12-25T15:09:43Z"
+   "checked": "2027-01-01T20:27:31Z"
   },
   "1867240": {
    "name": "WARDOGS",
@@ -2522,6 +2530,14 @@
  },
  "changes": [
   {
+   "at": "2027-01-01T20:27:31Z",
+   "kind": "firmware",
+   "text": "ROCKNIX 20270101 released",
+   "firmware_id": "rocknix",
+   "url": "https://github.com/ROCKNIX/distribution/releases/tag/20270101",
+   "at_source": "2027-01-01T16:20:12Z"
+  },
+  {
    "at": "2026-12-28T12:22:54Z",
    "kind": "firmware",
    "text": "Bazzite 45.20261228 released",
@@ -2619,67 +2635,67 @@
  "sources": {
   "steam": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 3,
    "error": ""
   },
   "bestbuy": {
    "ok": false,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 0,
    "error": "BESTBUY_API_KEY is not set"
   },
   "firmware:steamos": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 2,
    "error": ""
   },
   "firmware:bazzite": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 5,
    "error": ""
   },
   "firmware:rocknix": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
-   "items": 12,
+   "checked": "2027-01-01T20:27:31Z",
+   "items": 13,
    "error": ""
   },
   "firmware:knulli": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 7,
    "error": ""
   },
   "firmware:onion": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 16,
    "error": ""
   },
   "firmware:spruce": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 20,
    "error": ""
   },
   "firmware:minui": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 20,
    "error": ""
   },
   "firmware:nextui": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 20,
    "error": ""
   },
   "firmware:crossmix": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
+   "checked": "2027-01-01T20:27:31Z",
    "items": 4,
    "error": ""
   },
@@ -2691,8 +2707,8 @@
   },
   "deck": {
    "ok": true,
-   "checked": "2027-01-01T11:48:25Z",
-   "items": 9,
+   "checked": "2027-01-01T20:27:31Z",
+   "items": 4,
    "error": ""
   },
   "wikidata": {
