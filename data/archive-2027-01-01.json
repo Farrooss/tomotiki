@@ -1,5 +1,43 @@
 [
  {
+  "id": "a51cec06e9702cabb84da5d44d65901e911f2459",
+  "article_ids": [
+   "a51cec06e9702cabb84da5d44d65901e911f2459",
+   "51b5915430bea0045990f555e7ce4ddc92e8d371",
+   "0ac328b3414fd94e24b32af7719dad6c661e8b97",
+   "da4a9734eeed2266649071d0b96fa79d54e451e5",
+   "51d23a277cd237a07dc680e15b729b508d929124",
+   "83763fed95cd47502564a95c42742f03727d2e72"
+  ],
+  "lead_article_id": "0ac328b3414fd94e24b32af7719dad6c661e8b97",
+  "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
+  "source_name": "Engadget",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+  "headline": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+  "rewritten": false,
+  "description": "The breach was discovered on December 15.",
+  "outlets": [
+   "Engadget",
+   "The Verge",
+   "9to5Google",
+   "9to5Mac",
+   "Digital Trends",
+   "The Next Web"
+  ],
+  "outlet_count": 6,
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "score": 5.024109,
+  "first_seen": "2027-01-01T15:31:51Z",
+  "last_updated": "2027-01-01T21:23:10Z",
+  "peak_score": 5.024109,
+  "best_rank": 1,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "63064ea8e671b3fca567f9e3f839fc672546612c",
   "article_ids": [
    "63064ea8e671b3fca567f9e3f839fc672546612c",
@@ -85,57 +123,51 @@
    "security",
    "ai"
   ],
-  "score": 4.10024,
+  "score": 2.085333,
   "first_seen": "2026-12-30T09:03:21Z",
   "last_updated": "2027-01-01T13:51:00Z",
   "peak_score": 4.10024,
   "best_rank": 1,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
-  "id": "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
+  "id": "4c4cf9a851728e01f8b650da0bb94922d59f2942",
   "article_ids": [
-   "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
-   "93115c3572e0bd38b26da6089e051ba72964da63",
-   "b66b08fb3eb9595134ba10862d69434abdaac424",
-   "88282a2038f79e536f4dbdaa00710c147bfe344b",
+   "4c4cf9a851728e01f8b650da0bb94922d59f2942",
+   "3d7cef760439607383d1a46bee2d647e12f79f45",
    "c488cc24598197a5ef44f3f37edc9df106d77800",
-   "2d210edc9cecda54f33c9ff13eb5da4ea91d82bb",
-   "0cc01708781ede729add7048afeda1134a235083",
    "da3142b235b2f1a6a7a18c16784ddc936b338b0b",
    "61ccb3ebccf24fa7669acbe976833ce40e131865",
-   "3d87786d4647d655a9993732e3b8dc90f0e1c8df",
    "55f1429bdcdbb3ef2ed5de55495d4d7b240c64f2",
-   "f1105afa0bcae578fddb22c31a186787d21c6f8d"
+   "f1105afa0bcae578fddb22c31a186787d21c6f8d",
+   "2ab67c75f486b51c04b05049d545b124f293e202"
   ],
-  "lead_article_id": "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV29WOE9oNGxldXlFaVhRVUxrQ3lYZ29KRHl0Z0lWWGh1Tmg2bjRqeDFXd2JmYThEY0xaOWwtVnczNDdCQWhiUkdscUc1by1XMGUtSlcxNUV5X2JlTS1GWFFtcHF1dV9lNG5UUGZEUkpWS3M5RU1nSXpxSHhOajlFZkJEWDJVVjl1a0ZsUFFMVQ",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "The Wall Street Journal",
-  "original_headline": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
-  "headline": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
+  "lead_article_id": "da3142b235b2f1a6a7a18c16784ddc936b338b0b",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+  "source_name": "Bloomberg",
+  "first_reported_by": "TechRadar",
+  "original_headline": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+  "headline": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
   "rewritten": false,
-  "description": "",
+  "description": "Here are five predictions for what to expect in 2027",
   "outlets": [
    "Bloomberg",
    "Financial Times",
-   "The Wall Street Journal",
    "Axios",
-   "Business Insider",
    "CNET",
-   "Fast Company",
-   "MarkTechPost"
+   "SiliconANGLE",
+   "TechRadar"
   ],
-  "outlet_count": 8,
+  "outlet_count": 6,
   "topics": [
    "ai"
   ],
-  "score": 2.366468,
+  "score": 1.993754,
   "first_seen": "2026-12-30T12:02:01Z",
-  "last_updated": "2027-01-01T11:40:29Z",
+  "last_updated": "2027-01-01T15:30:56Z",
   "peak_score": 3.912221,
   "best_rank": 2,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "8f0d9694a57ff2d7eb211dc9ec0df4831392748c",
@@ -187,12 +219,90 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
+  "id": "780ed4688d7f676ff0ac5fdd631092e373500460",
+  "article_ids": [
+   "780ed4688d7f676ff0ac5fdd631092e373500460",
+   "24fa712316f138fc0cc8c508999fb90d706517a7",
+   "325f4b17029195bddc5023cfeb5688819082d8ba",
+   "22de74915f0b77e6b29233f6a0b40ba4b28d1e48",
+   "4db02d5414d553c97e3718e4ca5e476e55ae145c"
+  ],
+  "lead_article_id": "4db02d5414d553c97e3718e4ca5e476e55ae145c",
+  "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+  "source_name": "The Verge",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Google raises Pixel 11 prices by up to $350",
+  "headline": "Google raises Pixel 11 prices by up to $350",
+  "rewritten": false,
+  "description": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
+  "outlets": [
+   "The Verge",
+   "9to5Google",
+   "Digital Trends",
+   "GSMArena",
+   "TechRadar"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 3.433869,
+  "first_seen": "2027-01-01T08:55:53Z",
+  "last_updated": "2027-01-01T18:03:32Z",
+  "peak_score": 3.433869,
+  "best_rank": 2,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
+  "id": "f276823a4d4fb4f1e772960e282e252b7fd71274",
+  "article_ids": [
+   "f276823a4d4fb4f1e772960e282e252b7fd71274",
+   "606d03f5d18c8353af48afa02ed687847dab4c9d",
+   "ffb344b787be95029ba3be72dfb69dd92d9de366",
+   "d55a29bf99227501134eecf757330393f3c6ece8",
+   "48810b28faad22a38d224fcadbbdc4a91b8838f5",
+   "0897eed15c39174da9ecd36e6183415f15953ef8",
+   "fbe082c18bcc6e9f6e4816e781099e028baf341a",
+   "953292800cf8febcfb94218079263322cdd8da3d",
+   "8e82b1e5067f7a704c8180fa262716243efe0265"
+  ],
+  "lead_article_id": "8e82b1e5067f7a704c8180fa262716243efe0265",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+  "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+  "rewritten": false,
+  "description": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+  "outlets": [
+   "Bloomberg",
+   "The Verge",
+   "Tom's Hardware",
+   "AppleInsider",
+   "Digital Trends",
+   "The Decoder",
+   "The Hacker News"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.403742,
+  "first_seen": "2026-12-30T04:37:33Z",
+  "last_updated": "2027-01-01T20:12:38Z",
+  "peak_score": 3.403742,
+  "best_rank": 3,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "f0d04028464f26fc4a8a387d2ec961a66affc87a",
   "article_ids": [
    "f0d04028464f26fc4a8a387d2ec961a66affc87a",
    "79a96b4e0e31f6bf29fec759be1669d9f70aea1c",
    "4c80ee270a995fd727cfa5cb654f88c8647cd8b9",
-   "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6"
+   "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6",
+   "78b05d725922e1872cb825d872a7cbbe0ab86acf"
   ],
   "lead_article_id": "79a96b4e0e31f6bf29fec759be1669d9f70aea1c",
   "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
@@ -206,18 +316,19 @@
    "Bloomberg",
    "Financial Times",
    "Associated Press",
-   "The Guardian"
+   "The Guardian",
+   "Tom's Hardware"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "ai"
   ],
-  "score": 3.401608,
+  "score": 3.220605,
   "first_seen": "2027-01-01T07:03:00Z",
-  "last_updated": "2027-01-01T14:11:33Z",
+  "last_updated": "2027-01-01T18:02:37Z",
   "peak_score": 3.401608,
   "best_rank": 2,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "08dbd3f0d335951a2fc4f6177ffffbfdd78d1ed0",
@@ -264,7 +375,8 @@
    "97103ea8116ce4261e8caa7138786299d0fb6a21",
    "01993f810cf5068b73118ea81185297d0378bdc1",
    "a49383cef0d072943905205fa60d81dad7f440a4",
-   "ddc0c2c9a1a373a608a74b01752fd2fec05334e9"
+   "ddc0c2c9a1a373a608a74b01752fd2fec05334e9",
+   "d74350c4191170732609deb685df9ab66a570747"
   ],
   "lead_article_id": "e81afa76e2d415a9f5c668d55fdc37b53b8f0dac",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM",
@@ -280,20 +392,21 @@
    "CyberScoop",
    "AppleInsider",
    "Digital Trends",
-   "MacRumors"
+   "MacRumors",
+   "The Next Web"
   ],
-  "outlet_count": 6,
+  "outlet_count": 7,
   "topics": [
    "apple",
    "security",
    "mobile"
   ],
-  "score": 2.621422,
+  "score": 2.758803,
   "first_seen": "2026-12-31T15:07:04Z",
-  "last_updated": "2027-01-01T13:31:39Z",
+  "last_updated": "2027-01-01T21:03:32Z",
   "peak_score": 3.026722,
   "best_rank": 3,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "2650af237abc70251e1e94868acbf0b7e3a17e0b",
@@ -323,47 +436,12 @@
    "business",
    "policy"
   ],
-  "score": 3.011379,
+  "score": 1.388307,
   "first_seen": "2026-12-31T18:05:08Z",
   "last_updated": "2027-01-01T13:00:00Z",
   "peak_score": 3.011379,
   "best_rank": 3,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
-  "id": "531ffd6f3cd098f9e9bdd2d49894767be6167480",
-  "article_ids": [
-   "531ffd6f3cd098f9e9bdd2d49894767be6167480",
-   "48810b28faad22a38d224fcadbbdc4a91b8838f5",
-   "0897eed15c39174da9ecd36e6183415f15953ef8",
-   "fbe082c18bcc6e9f6e4816e781099e028baf341a"
-  ],
-  "lead_article_id": "fbe082c18bcc6e9f6e4816e781099e028baf341a",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
-  "source_name": "Tom's Hardware",
-  "first_reported_by": "The Next Web",
-  "original_headline": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
-  "headline": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
-  "rewritten": false,
-  "description": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?",
-  "outlets": [
-   "Tom's Hardware",
-   "The Decoder",
-   "The Hacker News",
-   "The Next Web"
-  ],
-  "outlet_count": 4,
-  "topics": [
-   "ai",
-   "business",
-   "security"
-  ],
-  "score": 2.60437,
-  "first_seen": "2026-12-30T04:37:33Z",
-  "last_updated": "2027-01-01T16:20:00Z",
-  "peak_score": 2.881492,
-  "best_rank": 5,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "8d03147d3e6bb8fab95a6ad1dec761bdbce6a079",
@@ -403,13 +481,45 @@
   "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
+  "id": "e0d2425ce9ea959a3fdc7eb9b1d01bfda927ec05",
+  "article_ids": [
+   "e0d2425ce9ea959a3fdc7eb9b1d01bfda927ec05",
+   "3608c7b8b7f0a95b154c7da082a1d17db9e953e7",
+   "b18ca0af68e152105969141e3e6f861c31d40310"
+  ],
+  "lead_article_id": "e0d2425ce9ea959a3fdc7eb9b1d01bfda927ec05",
+  "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Hakeem Jeffries calls for pause of advanced AI models",
+  "headline": "Hakeem Jeffries calls for pause of advanced AI models",
+  "rewritten": false,
+  "description": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Politico"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.731621,
+  "first_seen": "2027-01-01T15:45:08Z",
+  "last_updated": "2027-01-01T18:12:26Z",
+  "peak_score": 2.731621,
+  "best_rank": 6,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "bb7dd75a9b4b2ef7b30e50c73816205ffee974e9",
   "article_ids": [
    "bb7dd75a9b4b2ef7b30e50c73816205ffee974e9",
    "667b41448bbf3f257803ea36de065c2d1db79a5b",
    "8b75178096b7165c310601a24d99ab4fb2f2d9b9",
    "16783b64cff3aa6ec8300da4e672135312420a4f",
-   "9046632e1dfc70bda3b208905edc1bc598ddbfc7"
+   "9046632e1dfc70bda3b208905edc1bc598ddbfc7",
+   "ba52a7510284209855674a1ccb3c802f6c126b54"
   ],
   "lead_article_id": "bb7dd75a9b4b2ef7b30e50c73816205ffee974e9",
   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access",
@@ -424,19 +534,20 @@
    "Digital Trends",
    "SiliconANGLE",
    "Simon Willison",
+   "The Decoder",
    "The Next Web"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "ai",
    "space"
   ],
-  "score": 2.27806,
+  "score": 2.122837,
   "first_seen": "2026-12-31T20:58:52Z",
-  "last_updated": "2027-01-01T11:21:44Z",
+  "last_updated": "2027-01-01T16:01:51Z",
   "peak_score": 2.684542,
   "best_rank": 5,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "ac0bc466c3b7f2ec7ec962c36bf1c36281582c93",
@@ -557,6 +668,43 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
+  "id": "f8a295b756445c75e5b51231468d5f96fec107cd",
+  "article_ids": [
+   "dad0d6c102b94264056011a6c69275d1553925c9",
+   "1b839f95f56d074bb04458254ccbca908363317a",
+   "f8a295b756445c75e5b51231468d5f96fec107cd",
+   "cd1f685bc52e8fed51af1a6f615efb84c732a2a6",
+   "5da6d93e2b54a9c1b4d6134c491e4cf94f0b6c4d"
+  ],
+  "lead_article_id": "dad0d6c102b94264056011a6c69275d1553925c9",
+  "url": "https://www.techradar.com/pro/in-2027-everyone-working-in-ai-will-have-to-do-things-that-will-feel-very-unnatural-microsoft-ai-ceo-mustafa-suleyman-says-its-highly-likely-a-major-rogue-ai-event-could-happen-in-2027",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "'In 2027, everyone working in AI will have to do things that will feel very unnatural': Microsoft AI CEO Mustafa Suleyman says it's highly likely a major rogue AI event could happen in 2027",
+  "headline": "'In 2027, everyone working in AI will have to do things that will feel very unnatural': Microsoft AI CEO Mustafa Suleyman says it's highly likely a major rogue AI event could happen in 2027",
+  "rewritten": false,
+  "description": "Mustafa Suleyman shares his AI predictions for 2027, and it's not all good news.",
+  "outlets": [
+   "PCWorld",
+   "TechRadar",
+   "The Next Web",
+   "Windows Central",
+   "Slashdot"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "microsoft",
+   "business"
+  ],
+  "score": 2.394037,
+  "first_seen": "2026-12-31T11:25:00Z",
+  "last_updated": "2027-01-01T20:00:00Z",
+  "peak_score": 2.394037,
+  "best_rank": 7,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "04bb3262a012a693b476f0661b3df5a1b80c3539",
   "article_ids": [
    "04bb3262a012a693b476f0661b3df5a1b80c3539",
@@ -610,12 +758,47 @@
    "business",
    "crypto"
   ],
-  "score": 2.058368,
+  "score": 1.308549,
   "first_seen": "2026-12-31T05:00:18Z",
   "last_updated": "2027-01-01T15:46:53Z",
   "peak_score": 2.058368,
   "best_rank": 9,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
+  "id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+  "article_ids": [
+   "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+   "ff673f04982c9b9194004c444951ba4bb20aa92a",
+   "25e8d784286c3c199ecd22005b854ef5aa136a79",
+   "db803f57c7400d6721e4d83e6404bc56ef8bb1b1"
+  ],
+  "lead_article_id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+  "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+  "headline": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+  "rewritten": false,
+  "description": "A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission.",
+  "outlets": [
+   "Digital Trends",
+   "SiliconANGLE",
+   "The Decoder",
+   "The New Stack"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "cloud",
+   "apple"
+  ],
+  "score": 2.008933,
+  "first_seen": "2026-12-31T12:32:10Z",
+  "last_updated": "2027-01-01T18:18:05Z",
+  "peak_score": 2.008933,
+  "best_rank": 10,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "521f686370cacdbb9742d9188823f1e16f93ca0c",
@@ -646,36 +829,6 @@
   "peak_score": 1.920712,
   "best_rank": 12,
   "last_seen": "2027-01-01T00:20:00.701630Z"
- },
- {
-  "id": "a51cec06e9702cabb84da5d44d65901e911f2459",
-  "article_ids": [
-   "a51cec06e9702cabb84da5d44d65901e911f2459",
-   "51b5915430bea0045990f555e7ce4ddc92e8d371"
-  ],
-  "lead_article_id": "a51cec06e9702cabb84da5d44d65901e911f2459",
-  "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
-  "headline": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
-  "rewritten": false,
-  "description": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details. more…",
-  "outlets": [
-   "9to5Google",
-   "9to5Mac"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 1.920613,
-  "first_seen": "2027-01-01T15:31:51Z",
-  "last_updated": "2027-01-01T16:18:19Z",
-  "peak_score": 1.920613,
-  "best_rank": 10,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "2a56382a43bdd9e1b529745282fe00c44dc5dd59",
@@ -735,12 +888,12 @@
    "chips",
    "google"
   ],
-  "score": 1.885118,
+  "score": 1.094969,
   "first_seen": "2027-01-01T12:30:06Z",
   "last_updated": "2027-01-01T15:00:00Z",
   "peak_score": 1.885118,
   "best_rank": 12,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "aff942828dc7b9d30b7d2bb6fe7f76b0d024f919",
@@ -766,42 +919,74 @@
    "chips",
    "open-source"
   ],
-  "score": 1.850546,
+  "score": 1.034283,
   "first_seen": "2027-01-01T14:36:53Z",
   "last_updated": "2027-01-01T14:40:00Z",
   "peak_score": 1.850546,
   "best_rank": 13,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
-  "id": "f8a295b756445c75e5b51231468d5f96fec107cd",
+  "id": "060f93bc6b42d305feca2b3eca645a6df5146577",
   "article_ids": [
-   "f8a295b756445c75e5b51231468d5f96fec107cd",
-   "cd1f685bc52e8fed51af1a6f615efb84c732a2a6"
+   "060f93bc6b42d305feca2b3eca645a6df5146577",
+   "c4373aa06eaec792af29ce5a62960aaf2102a56f",
+   "3374e95b0162f66ff75eca2b8c1308380317dc2b"
   ],
-  "lead_article_id": "f8a295b756445c75e5b51231468d5f96fec107cd",
-  "url": "https://www.pcworld.com/article/3316656/who-will-control-your-pc-in-2027-microsoft-ai-or-you.html",
-  "source_name": "PCWorld",
-  "first_reported_by": "PCWorld",
-  "original_headline": "Who will control your PC in 2027: Microsoft, AI, or you?",
-  "headline": "Who will control your PC in 2027: Microsoft, AI, or you?",
+  "lead_article_id": "060f93bc6b42d305feca2b3eca645a6df5146577",
+  "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+  "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
   "rewritten": false,
-  "description": "In 2026, AI burst out of the browser and started taking control of the computer. Then ChatGPT’s Skydive debuted, supercharging that ability. And then Microsoft… wait, where’s Windows in all this?",
+  "description": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers.",
   "outlets": [
-   "PCWorld",
-   "Windows Central"
+   "SiliconANGLE",
+   "The Decoder",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.802285,
+  "first_seen": "2027-01-01T00:25:14Z",
+  "last_updated": "2027-01-01T20:33:29Z",
+  "peak_score": 1.802285,
+  "best_rank": 12,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
+  "id": "6132b5eab4913fd3df66ecff4318fad083826417",
+  "article_ids": [
+   "6132b5eab4913fd3df66ecff4318fad083826417",
+   "35217ef5fffc2ca989d0d4a8e3b6f2aaf5f071b3"
+  ],
+  "lead_article_id": "6132b5eab4913fd3df66ecff4318fad083826417",
+  "url": "https://www.androidpolice.com/i-paid-20-a-year-for-sygic-to-replace-google-maps-on-highways-and-in-dead-zones",
+  "source_name": "Android Police",
+  "first_reported_by": "Android Police",
+  "original_headline": "I paid $20 a year for Sygic to replace Google Maps on highways and in dead zones",
+  "headline": "I paid $20 a year for Sygic to replace Google Maps on highways and in dead zones",
+  "rewritten": false,
+  "description": "Sick of Google Maps? This app changed my driving forever",
+  "outlets": [
+   "Android Police",
+   "XDA"
   ],
   "outlet_count": 2,
   "topics": [
-   "ai",
-   "microsoft"
+   "google",
+   "mobile"
   ],
-  "score": 1.848473,
-  "first_seen": "2027-01-01T14:00:20Z",
-  "last_updated": "2027-01-01T16:25:44Z",
-  "peak_score": 1.848473,
-  "best_rank": 14,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
+  "score": 1.714089,
+  "first_seen": "2027-01-01T20:00:18Z",
+  "last_updated": "2027-01-01T20:00:22Z",
+  "peak_score": 1.714089,
+  "best_rank": 13,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "e27dc5d2cc77b15895aaa84165b6e5781d260821",
@@ -835,6 +1020,43 @@
   "last_seen": "2027-01-01T00:20:00.701630Z"
  },
  {
+  "id": "8eb1396253cad64f11db1023241dc4969d5397c8",
+  "article_ids": [
+   "e7611eaa5cf372d991f16347074e7db534fbb722",
+   "8eb1396253cad64f11db1023241dc4969d5397c8",
+   "c77e9a062024dd72776e4bcffd3f618222a1fd73",
+   "0a9e2a8d53c54773e364a5291b0c087f39f6c83a",
+   "14f95923e7af6470297fa71903dd4d68f629f323",
+   "83b24c3299e4686d9f1f9c68041207e427223df8"
+  ],
+  "lead_article_id": "e7611eaa5cf372d991f16347074e7db534fbb722",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+  "headline": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+  "rewritten": false,
+  "description": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
+  "outlets": [
+   "Bloomberg",
+   "The New York Times",
+   "The Information",
+   "Tom's Hardware",
+   "The Next Web"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "social"
+  ],
+  "score": 1.686615,
+  "first_seen": "2026-12-30T00:22:22Z",
+  "last_updated": "2027-01-01T20:06:37Z",
+  "peak_score": 1.686615,
+  "best_rank": 14,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "4643d393fc051540d0ecaae3e47505d62c72b33f",
   "article_ids": [
    "4643d393fc051540d0ecaae3e47505d62c72b33f",
@@ -866,6 +1088,41 @@
   "peak_score": 1.654476,
   "best_rank": 15,
   "last_seen": "2027-01-01T00:20:00.701630Z"
+ },
+ {
+  "id": "f4da38babf8ebec6e1025a8b30fb2e2fefeff13e",
+  "article_ids": [
+   "f4da38babf8ebec6e1025a8b30fb2e2fefeff13e",
+   "13c44c0673f49fc276d1da1e1d9298ea6cec7629",
+   "6d2175c5a0f0403572d99c703aaf2efd7dbed3e1",
+   "4319531f1143b6e3d77199a3b3e57e0c28c317ca"
+  ],
+  "lead_article_id": "6d2175c5a0f0403572d99c703aaf2efd7dbed3e1",
+  "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+  "source_name": "The Verge",
+  "first_reported_by": "Android Authority",
+  "original_headline": "What to expect at CES 2027",
+  "headline": "What to expect at CES 2027",
+  "rewritten": false,
+  "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.",
+  "outlets": [
+   "The Verge",
+   "Android Authority",
+   "PC Gamer",
+   "TechRadar"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "mobile",
+   "google",
+   "chips"
+  ],
+  "score": 1.639044,
+  "first_seen": "2026-12-31T07:47:05Z",
+  "last_updated": "2027-01-01T18:00:00Z",
+  "peak_score": 1.639044,
+  "best_rank": 15,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "f2097974a19272c27f536ecb3b54de65a907edfc",
@@ -926,60 +1183,6 @@
   "peak_score": 1.630412,
   "best_rank": 17,
   "last_seen": "2027-01-01T00:20:00.701630Z"
- },
- {
-  "id": "8eb1396253cad64f11db1023241dc4969d5397c8",
-  "article_ids": [
-   "be5f1199f1dc8cb6f06b6c0393a9e2049f09d1c3",
-   "c1eccdf2af3b7ffae73d13b1f90ebdbea9a2a1c7",
-   "3fc4576dc64581cae5701c86bb6afbe1f467f3a7",
-   "37be57b0a8dd0e3a3f0cd8430a0a2a98213dde61",
-   "8674d699a0ab7f578e7a525414114d8ac8006851",
-   "cdf7ddde83f1a5239e24ba1119da15e357f3edad",
-   "35d7e94a377551f51710c43390b18bc174f56c34",
-   "d6fa864ad60e1da1866d2d08ae66ed65e6ad1cc1",
-   "4eb7f7157d042bed8e97047079b6154d66328844",
-   "916c6dd25515ca3987b28d558dc70e2560bb9c6f",
-   "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
-   "2ea6a348fa27276dceb8a6b3cf091c039300896d",
-   "8e7e535196f436b03fea731254ff70027bcaf0b2",
-   "ad3a356ca6a61f4e394854decc46a4f355f72a50",
-   "8eb1396253cad64f11db1023241dc4969d5397c8",
-   "c77e9a062024dd72776e4bcffd3f618222a1fd73"
-  ],
-  "lead_article_id": "cdf7ddde83f1a5239e24ba1119da15e357f3edad",
-  "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-  "source_name": "BBC News",
-  "first_reported_by": "The Decoder",
-  "original_headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-  "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-  "rewritten": false,
-  "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-  "outlets": [
-   "BBC News",
-   "The Guardian",
-   "Business Insider",
-   "Fortune",
-   "The Information",
-   "Fast Company",
-   "Tom's Hardware",
-   "Daring Fireball",
-   "Decrypt",
-   "Digital Trends",
-   "MacRumors",
-   "Neowin"
-  ],
-  "outlet_count": 15,
-  "topics": [
-   "ai",
-   "social"
-  ],
-  "score": 1.089955,
-  "first_seen": "2026-12-30T00:22:22Z",
-  "last_updated": "2026-12-31T19:07:12Z",
-  "peak_score": 1.615838,
-  "best_rank": 18,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
   "id": "f4e48ab6d466988a2ebbec1778729063b6929ed8",
@@ -1075,36 +1278,6 @@
   "peak_score": 1.528694,
   "best_rank": 21,
   "last_seen": "2027-01-01T00:20:00.701630Z"
- },
- {
-  "id": "780ed4688d7f676ff0ac5fdd631092e373500460",
-  "article_ids": [
-   "780ed4688d7f676ff0ac5fdd631092e373500460",
-   "24fa712316f138fc0cc8c508999fb90d706517a7"
-  ],
-  "lead_article_id": "780ed4688d7f676ff0ac5fdd631092e373500460",
-  "url": "https://www.digitaltrends.com/phones/the-pixel-11-pro-just-got-pricier-and-the-more-storage-you-want-the-harder-google-squeezes-you",
-  "source_name": "Digital Trends",
-  "first_reported_by": "Digital Trends",
-  "original_headline": "The Pixel 11 series just got pricier, and the more storage you want, the harder Google squeezes you",
-  "headline": "The Pixel 11 series just got pricier, and the more storage you want, the harder Google squeezes you",
-  "rewritten": false,
-  "description": "Google has raised Pixel 11 prices in the US, UK, Germany and Japan, and the 1TB Pro now costs $350 more in the US.",
-  "outlets": [
-   "Digital Trends",
-   "TechRadar"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "google",
-   "mobile"
-  ],
-  "score": 1.525823,
-  "first_seen": "2027-01-01T08:55:53Z",
-  "last_updated": "2027-01-01T14:30:00Z",
-  "peak_score": 1.525823,
-  "best_rank": 15,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "9492af1110d4b6f24da95a54eda0477ff14f6183",
@@ -1224,6 +1397,37 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
+  "id": "f40d5008d0535e771031bdcee451ec24c12e53b6",
+  "article_ids": [
+   "f40d5008d0535e771031bdcee451ec24c12e53b6",
+   "f8a6d7ecd96195cb93b4b3bad5e10d7a25c86732",
+   "b96bd89383513f6210f8ed19bb82c2e51bb372d9"
+  ],
+  "lead_article_id": "f8a6d7ecd96195cb93b4b3bad5e10d7a25c86732",
+  "url": "https://www.techradar.com/science/robotics/every-week-they-get-faster-they-get-smarter-tesla-showcases-its-optimus-gen-3-robots-for-the-first-time-as-they-play-soccer-carry-sofas-and-pick-up-apples",
+  "source_name": "TechRadar",
+  "first_reported_by": "Teslarati",
+  "original_headline": "Tesla showcases its Optimus Gen 3 robots, including a soccer game demo",
+  "headline": "Tesla showcases its Optimus Gen 3 robots, including a soccer game demo",
+  "rewritten": false,
+  "description": "Our first proper look at the third-generation Optimus robots from Tesla shows some smart, human-like operations.",
+  "outlets": [
+   "Mashable",
+   "TechRadar",
+   "Teslarati"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ev"
+  ],
+  "score": 1.44063,
+  "first_seen": "2026-12-31T16:52:33Z",
+  "last_updated": "2027-01-01T16:58:52Z",
+  "peak_score": 1.44063,
+  "best_rank": 16,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "3bdd32dc621f9612811501823d5f30e4ce4c6696",
   "article_ids": [
    "3bdd32dc621f9612811501823d5f30e4ce4c6696",
@@ -1282,6 +1486,64 @@
   "peak_score": 1.428701,
   "best_rank": 27,
   "last_seen": "2027-01-01T00:20:00.701630Z"
+ },
+ {
+  "id": "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
+  "article_ids": [
+   "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
+   "e316ddd3afc13025a0e7b13fd5fc68399a700f37"
+  ],
+  "lead_article_id": "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets",
+  "headline": "Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets",
+  "rewritten": false,
+  "description": "Two high-profile brands owned by billionaire Solomon Lew’s Premier Investments Ltd, and Sigma Healthcare Ltd-owned pharmacy chain Chemist Warehouse, are among the latest Australian companies to report hacking incidents.",
+  "outlets": [
+   "Bloomberg",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security"
+  ],
+  "score": 1.417983,
+  "first_seen": "2027-01-01T04:26:49Z",
+  "last_updated": "2027-01-01T22:02:56Z",
+  "peak_score": 1.417983,
+  "best_rank": 17,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
+  "id": "8ae0750b5fdb10f670438c58ba8288a2105eb6dd",
+  "article_ids": [
+   "8ae0750b5fdb10f670438c58ba8288a2105eb6dd",
+   "89f478c81df04809a1020e2e3b0d3a8bb4024089"
+  ],
+  "lead_article_id": "8ae0750b5fdb10f670438c58ba8288a2105eb6dd",
+  "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+  "source_name": "The Verge",
+  "first_reported_by": "The Verge",
+  "original_headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+  "headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+  "rewritten": false,
+  "description": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain.",
+  "outlets": [
+   "The Verge",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.41741,
+  "first_seen": "2027-01-01T14:00:00Z",
+  "last_updated": "2027-01-01T17:00:22Z",
+  "peak_score": 1.41741,
+  "best_rank": 18,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
  },
  {
   "id": "fe43121b306aab391e680342e2ca9a51878e249a",
@@ -1402,6 +1664,72 @@
   "last_seen": "2027-01-01T00:20:00.701630Z"
  },
  {
+  "id": "218825496460b2486b9b9f648da58dac8e4636d0",
+  "article_ids": [
+   "0515b80660f5cfb48c4801e553a5c60cbee5fe5c",
+   "e5068e571d321603bba582168856946036f25de7",
+   "218825496460b2486b9b9f648da58dac8e4636d0",
+   "256681961908e2f33c95cab8976394f3182e4f2b",
+   "1b647dc6291ac9004bbe179f0af118370a0e1a46",
+   "721785ffde1fba5e199916491267e985e7a137ff",
+   "33795e59c045028f87eb5a9c34facadf84b86260",
+   "f4acd5bdda81e876f43bf3236d4959f4b283886f"
+  ],
+  "lead_article_id": "256681961908e2f33c95cab8976394f3182e4f2b",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+  "source_name": "The Guardian",
+  "first_reported_by": "MacRumors",
+  "original_headline": "The iPhone is turning 20: share your memories",
+  "headline": "The iPhone is turning 20: share your memories",
+  "rewritten": false,
+  "description": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world.",
+  "outlets": [
+   "The Guardian",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.275917,
+  "first_seen": "2026-12-30T16:46:44Z",
+  "last_updated": "2027-01-01T20:00:12Z",
+  "peak_score": 1.275917,
+  "best_rank": 21,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
+  "id": "97823453949bd168d665abff9045d8dcd6542038",
+  "article_ids": [
+   "97823453949bd168d665abff9045d8dcd6542038",
+   "10e063041916bdfb685156bc626e9939e62a4827"
+  ],
+  "lead_article_id": "97823453949bd168d665abff9045d8dcd6542038",
+  "url": "https://www.polygon.com/most-anticipated-games-2027",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "The 50 Most Anticipated Games of 2027",
+  "headline": "The 50 Most Anticipated Games of 2027",
+  "rewritten": false,
+  "description": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+  "outlets": [
+   "Polygon",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming"
+  ],
+  "score": 1.272905,
+  "first_seen": "2027-01-01T11:00:21Z",
+  "last_updated": "2027-01-01T18:00:00Z",
+  "peak_score": 1.272905,
+  "best_rank": 22,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "278b26138ca0e13935c887961fa090d476b1182a",
   "article_ids": [
    "278b26138ca0e13935c887961fa090d476b1182a",
@@ -1461,38 +1789,6 @@
   "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
-  "id": "f4da38babf8ebec6e1025a8b30fb2e2fefeff13e",
-  "article_ids": [
-   "f4da38babf8ebec6e1025a8b30fb2e2fefeff13e",
-   "13c44c0673f49fc276d1da1e1d9298ea6cec7629",
-   "6d2175c5a0f0403572d99c703aaf2efd7dbed3e1"
-  ],
-  "lead_article_id": "6d2175c5a0f0403572d99c703aaf2efd7dbed3e1",
-  "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-  "source_name": "The Verge",
-  "first_reported_by": "Android Authority",
-  "original_headline": "What to expect at CES 2027",
-  "headline": "What to expect at CES 2027",
-  "rewritten": false,
-  "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.",
-  "outlets": [
-   "The Verge",
-   "Android Authority",
-   "TechRadar"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "mobile",
-   "google"
-  ],
-  "score": 1.24227,
-  "first_seen": "2026-12-31T07:47:05Z",
-  "last_updated": "2027-01-01T13:00:00Z",
-  "peak_score": 1.24227,
-  "best_rank": 17,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
   "id": "ffddaf0e211417884f4106284501c47103808b33",
   "article_ids": [
    "ffddaf0e211417884f4106284501c47103808b33",
@@ -1522,6 +1818,38 @@
   "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
+  "id": "53cfba0cd1622e72d626bf85e92c7c7c6eb0456e",
+  "article_ids": [
+   "53cfba0cd1622e72d626bf85e92c7c7c6eb0456e",
+   "cd8b7f590474ab686c472637944a7b1421c29d74",
+   "e3e6f0be973ef9c3c0134737120c8ab8816046cc"
+  ],
+  "lead_article_id": "53cfba0cd1622e72d626bf85e92c7c7c6eb0456e",
+  "url": "https://www.geekwire.com/2026/the-year-in-startups-billions-for-rockets-and-ai-a-rush-of-early-exits-and-some-big-name-shutdowns",
+  "source_name": "GeekWire",
+  "first_reported_by": "GeekWire",
+  "original_headline": "The year in startups: Billions for rockets and AI, a rush of early exits and some big-name shutdowns",
+  "headline": "The year in startups: Billions for rockets and AI, a rush of early exits and some big-name shutdowns",
+  "rewritten": false,
+  "description": "Seattle-area startups raised a record $3.5 billion in a single quarter in 2026, led by Stoke Space, Temporal and Helion.",
+  "outlets": [
+   "GeekWire",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "space",
+   "business"
+  ],
+  "score": 1.200216,
+  "first_seen": "2026-12-31T18:28:52Z",
+  "last_updated": "2027-01-01T22:29:24Z",
+  "peak_score": 1.200216,
+  "best_rank": 23,
+  "last_seen": "2027-01-01T22:40:42.198743Z"
+ },
+ {
   "id": "daf09f6d18255d775c36e6ecc8ee5d75e4ec0933",
   "article_ids": [
    "daf09f6d18255d775c36e6ecc8ee5d75e4ec0933",
@@ -1548,39 +1876,6 @@
   "last_updated": "2027-01-01T16:17:26Z",
   "peak_score": 1.189532,
   "best_rank": 19,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
-  "id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
-  "article_ids": [
-   "2ddcf2923b1c29b5cc523a687670849a26b91c29",
-   "1b1273e57f14f0d7f76672d5283b80d2eca35011",
-   "25e8d784286c3c199ecd22005b854ef5aa136a79"
-  ],
-  "lead_article_id": "2ddcf2923b1c29b5cc523a687670849a26b91c29",
-  "url": "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps",
-  "source_name": "MacRumors",
-  "first_reported_by": "MacRumors",
-  "original_headline": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
-  "headline": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
-  "rewritten": false,
-  "description": "ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac.",
-  "outlets": [
-   "Digital Trends",
-   "MacRumors",
-   "SiliconANGLE"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "apple",
-   "mobile"
-  ],
-  "score": 1.184752,
-  "first_seen": "2026-12-31T12:32:10Z",
-  "last_updated": "2027-01-01T09:49:01Z",
-  "peak_score": 1.184752,
-  "best_rank": 20,
   "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
@@ -1642,36 +1937,6 @@
   "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
-  "id": "218825496460b2486b9b9f648da58dac8e4636d0",
-  "article_ids": [
-   "218825496460b2486b9b9f648da58dac8e4636d0",
-   "256681961908e2f33c95cab8976394f3182e4f2b"
-  ],
-  "lead_article_id": "256681961908e2f33c95cab8976394f3182e4f2b",
-  "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
-  "source_name": "The Guardian",
-  "first_reported_by": "MacRumors",
-  "original_headline": "The iPhone is turning 20: share your memories",
-  "headline": "The iPhone is turning 20: share your memories",
-  "rewritten": false,
-  "description": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world.",
-  "outlets": [
-   "The Guardian",
-   "MacRumors"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "apple",
-   "mobile"
-  ],
-  "score": 1.158868,
-  "first_seen": "2027-01-01T08:01:11Z",
-  "last_updated": "2027-01-01T09:00:16Z",
-  "peak_score": 1.158868,
-  "best_rank": 22,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
   "id": "039a5161e3faa3f91f679b9e79f03b4edd4d48b5",
   "article_ids": [
    "039a5161e3faa3f91f679b9e79f03b4edd4d48b5"
@@ -1724,229 +1989,5 @@
   "peak_score": 1.132242,
   "best_rank": 23,
   "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
-  "id": "72ae169928869af0a530af2192f6f9183c7b3738",
-  "article_ids": [
-   "72ae169928869af0a530af2192f6f9183c7b3738",
-   "78819462c954f9f4398b8142126e31ef8a20f3c2"
-  ],
-  "lead_article_id": "72ae169928869af0a530af2192f6f9183c7b3738",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlJpaU5rTVAxc1ZPcFZzclp5Tk5lRUdNcURWTUFKclYtVGo2NWllZEJ6YUlhWE1ueWJxVUJkRlAyYWNkQ1FfS2RBTUJEakRhWHZRbGdaMFZQSm13SHQzM0p3R0NJSXFzUUVvOHNrdmtMTjlBcTVCODkzak5CMVYzNlRESEhsb1BPVEE5REJVeHIxZU1Nc19nb19ia3FRY0lNQ2JzdFk5aw",
-  "source_name": "Semafor",
-  "first_reported_by": "Semafor",
-  "original_headline": "Exclusive / AI labs hire outside safety auditors under White House accord",
-  "headline": "Exclusive / AI labs hire outside safety auditors under White House accord",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Semafor",
-   "The Next Web"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "policy"
-  ],
-  "score": 1.124624,
-  "first_seen": "2026-12-31T22:19:00Z",
-  "last_updated": "2027-01-01T11:03:38Z",
-  "peak_score": 1.124624,
-  "best_rank": 24,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
-  "id": "d78118109f334a6e6891bc5e7307f100de85643a",
-  "article_ids": [
-   "d78118109f334a6e6891bc5e7307f100de85643a"
-  ],
-  "lead_article_id": "d78118109f334a6e6891bc5e7307f100de85643a",
-  "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-  "headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-  "rewritten": false,
-  "description": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.115751,
-  "first_seen": "2027-01-01T15:00:23Z",
-  "last_updated": "2027-01-01T15:00:23Z",
-  "peak_score": 1.115751,
-  "best_rank": 25,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
-  "id": "a757624a711ab849099eec1ade49a286a1b27189",
-  "article_ids": [
-   "a757624a711ab849099eec1ade49a286a1b27189"
-  ],
-  "lead_article_id": "a757624a711ab849099eec1ade49a286a1b27189",
-  "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Inside the lobbying war over the US AI laws",
-  "headline": "Inside the lobbying war over the US AI laws",
-  "rewritten": false,
-  "description": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.115734,
-  "first_seen": "2027-01-01T15:00:22Z",
-  "last_updated": "2027-01-01T15:00:22Z",
-  "peak_score": 1.115734,
-  "best_rank": 26,
-  "last_seen": "2027-01-01T16:37:32.315426Z"
- },
- {
-  "id": "7fd14c9d6a98f158a397c1d34e097043a48c4cfd",
-  "article_ids": [
-   "7fd14c9d6a98f158a397c1d34e097043a48c4cfd",
-   "a27bf91df63054c54de962bdead6208fa01eb98b",
-   "0a9e2a8d53c54773e364a5291b0c087f39f6c83a"
-  ],
-  "lead_article_id": "a27bf91df63054c54de962bdead6208fa01eb98b",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGxvOXIxb2Rla1RLZDlwcHd6b2Y2eUtTSUZiN0pqanVQUU1tb3VaTDlwZXBfTnRUYTVmQ1RZTzhrcFFZRUhVTDFFOUFQQ3BuakFWSkZVSENLMVp1VlRDbXFVR3NJcW1pczlETGlUYlpkeDhpdkFmLTNNRkgwN3dDb2JFdmxaZTNCUU42MkFWN3FNZS0xcExzVg",
-  "source_name": "The Wall Street Journal",
-  "first_reported_by": "Associated Press",
-  "original_headline": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
-  "headline": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "The New York Times",
-   "The Wall Street Journal",
-   "Associated Press"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "ai",
-   "social"
-  ],
-  "score": 1.114645,
-  "first_seen": "2026-12-30T00:22:22Z",
-  "last_updated": "2027-01-01T01:39:05Z",
-  "peak_score": 1.114645,
-  "best_rank": 17,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "0683424ac76da4985377ae4e66cc6217bd31a49b",
-  "article_ids": [
-   "0683424ac76da4985377ae4e66cc6217bd31a49b"
-  ],
-  "lead_article_id": "0683424ac76da4985377ae4e66cc6217bd31a49b",
-  "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
-  "headline": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
-  "rewritten": false,
-  "description": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.087469,
-  "first_seen": "2027-01-01T05:00:19Z",
-  "last_updated": "2027-01-01T05:00:19Z",
-  "peak_score": 1.087469,
-  "best_rank": 20,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "5e5714fd7e369def8ac9e2661b3f129a78951849",
-  "article_ids": [
-   "5e5714fd7e369def8ac9e2661b3f129a78951849"
-  ],
-  "lead_article_id": "5e5714fd7e369def8ac9e2661b3f129a78951849",
-  "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "This is the year to celebrate our humanity",
-  "headline": "This is the year to celebrate our humanity",
-  "rewritten": false,
-  "description": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.087469,
-  "first_seen": "2027-01-01T05:00:19Z",
-  "last_updated": "2027-01-01T05:00:19Z",
-  "peak_score": 1.087469,
-  "best_rank": 21,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "5e583512642db6afac432030caf7ccff8ab84487",
-  "article_ids": [
-   "5e583512642db6afac432030caf7ccff8ab84487"
-  ],
-  "lead_article_id": "5e583512642db6afac432030caf7ccff8ab84487",
-  "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Robotaxis to arrive in London in 2027",
-  "headline": "Robotaxis to arrive in London in 2027",
-  "rewritten": false,
-  "description": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ev"
-  ],
-  "score": 1.087469,
-  "first_seen": "2027-01-01T05:00:19Z",
-  "last_updated": "2027-01-01T05:00:19Z",
-  "peak_score": 1.087469,
-  "best_rank": 22,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "0221d4beff021eee53c86c72d6d1cccb35e052ac",
-  "article_ids": [
-   "0221d4beff021eee53c86c72d6d1cccb35e052ac"
-  ],
-  "lead_article_id": "0221d4beff021eee53c86c72d6d1cccb35e052ac",
-  "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "The world in business for 2027",
-  "headline": "The world in business for 2027",
-  "rewritten": false,
-  "description": "Where power, profits and pressure points are likely to emerge across key sectors",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.087295,
-  "first_seen": "2027-01-01T05:00:09Z",
-  "last_updated": "2027-01-01T05:00:09Z",
-  "peak_score": 1.087295,
-  "best_rank": 23,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
  }
 ]
