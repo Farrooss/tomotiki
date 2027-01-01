@@ -51,59 +51,21 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
-  "id": "86c0d659c0c7b756426411e572fd8beb7985700a",
-  "article_ids": [
-   "86c0d659c0c7b756426411e572fd8beb7985700a",
-   "f53b2d8db94d92dae33adb4de9762090da61ade1",
-   "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
-   "93115c3572e0bd38b26da6089e051ba72964da63",
-   "b66b08fb3eb9595134ba10862d69434abdaac424",
-   "88282a2038f79e536f4dbdaa00710c147bfe344b",
-   "c488cc24598197a5ef44f3f37edc9df106d77800",
-   "2d210edc9cecda54f33c9ff13eb5da4ea91d82bb",
-   "da3142b235b2f1a6a7a18c16784ddc936b338b0b"
-  ],
-  "lead_article_id": "86c0d659c0c7b756426411e572fd8beb7985700a",
-  "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
-  "headline": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
-  "rewritten": false,
-  "description": "The neocloud rode a roller coaster in 2026 as faith in demand for AI climbed and dived",
-  "outlets": [
-   "Bloomberg",
-   "Financial Times",
-   "The Wall Street Journal",
-   "Business Insider",
-   "CNET",
-   "Fast Company",
-   "The New Stack",
-   "MarkTechPost"
-  ],
-  "outlet_count": 8,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.128709,
-  "first_seen": "2026-12-30T12:02:01Z",
-  "last_updated": "2026-12-31T21:00:01Z",
-  "peak_score": 3.912221,
-  "best_rank": 2,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
   "id": "9d99e178fabb64aa43943c5c72357999c96eba5a",
   "article_ids": [
+   "3da5fcc9e6f574816345df93e671d976f7fc342b",
+   "a3b9c2037c51b93db2db4e573baf6dbc0f07ad86",
    "9d99e178fabb64aa43943c5c72357999c96eba5a",
    "6cc8895aa723f408dc785c4e7b6736dec8eec473",
    "6c1dfd6705ddede63398de36fbea44fa2548c51f",
-   "dc688b6da7913f2ff1c65bd4821c428dd9cc93e7"
+   "dc688b6da7913f2ff1c65bd4821c428dd9cc93e7",
+   "d1aeae095eb788fbb58b5f1da555a5bc7a911aaf",
+   "5be69f310b567bd071dc81cc554a6c3043c322e3"
   ],
   "lead_article_id": "6cc8895aa723f408dc785c4e7b6736dec8eec473",
   "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
   "source_name": "Bloomberg",
-  "first_reported_by": "Axios",
+  "first_reported_by": "Mashable",
   "original_headline": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
   "headline": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
   "rewritten": false,
@@ -111,20 +73,69 @@
   "outlets": [
    "Bloomberg",
    "Axios",
+   "Business Insider",
    "The Information",
-   "Neowin"
+   "BleepingComputer",
+   "Mashable",
+   "Neowin",
+   "The Next Web"
   ],
-  "outlet_count": 4,
+  "outlet_count": 8,
   "topics": [
    "security",
    "ai"
   ],
-  "score": 2.854291,
-  "first_seen": "2026-12-31T18:54:52Z",
-  "last_updated": "2027-01-01T06:10:01Z",
-  "peak_score": 3.728975,
+  "score": 4.10024,
+  "first_seen": "2026-12-30T09:03:21Z",
+  "last_updated": "2027-01-01T13:51:00Z",
+  "peak_score": 4.10024,
+  "best_rank": 1,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
+  "article_ids": [
+   "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
+   "93115c3572e0bd38b26da6089e051ba72964da63",
+   "b66b08fb3eb9595134ba10862d69434abdaac424",
+   "88282a2038f79e536f4dbdaa00710c147bfe344b",
+   "c488cc24598197a5ef44f3f37edc9df106d77800",
+   "2d210edc9cecda54f33c9ff13eb5da4ea91d82bb",
+   "0cc01708781ede729add7048afeda1134a235083",
+   "da3142b235b2f1a6a7a18c16784ddc936b338b0b",
+   "61ccb3ebccf24fa7669acbe976833ce40e131865",
+   "3d87786d4647d655a9993732e3b8dc90f0e1c8df",
+   "55f1429bdcdbb3ef2ed5de55495d4d7b240c64f2",
+   "f1105afa0bcae578fddb22c31a186787d21c6f8d"
+  ],
+  "lead_article_id": "e8517e330669cd94e6a519a9f1b1bbec20f0d02b",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV29WOE9oNGxldXlFaVhRVUxrQ3lYZ29KRHl0Z0lWWGh1Tmg2bjRqeDFXd2JmYThEY0xaOWwtVnczNDdCQWhiUkdscUc1by1XMGUtSlcxNUV5X2JlTS1GWFFtcHF1dV9lNG5UUGZEUkpWS3M5RU1nSXpxSHhOajlFZkJEWDJVVjl1a0ZsUFFMVQ",
+  "source_name": "The Wall Street Journal",
+  "first_reported_by": "The Wall Street Journal",
+  "original_headline": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
+  "headline": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "The Wall Street Journal",
+   "Axios",
+   "Business Insider",
+   "CNET",
+   "Fast Company",
+   "MarkTechPost"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "ai"
+  ],
+  "score": 2.366468,
+  "first_seen": "2026-12-30T12:02:01Z",
+  "last_updated": "2027-01-01T11:40:29Z",
+  "peak_score": 3.912221,
   "best_rank": 2,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "8f0d9694a57ff2d7eb211dc9ec0df4831392748c",
@@ -176,6 +187,39 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
+  "id": "f0d04028464f26fc4a8a387d2ec961a66affc87a",
+  "article_ids": [
+   "f0d04028464f26fc4a8a387d2ec961a66affc87a",
+   "79a96b4e0e31f6bf29fec759be1669d9f70aea1c",
+   "4c80ee270a995fd727cfa5cb654f88c8647cd8b9",
+   "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6"
+  ],
+  "lead_article_id": "79a96b4e0e31f6bf29fec759be1669d9f70aea1c",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Associated Press",
+  "original_headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+  "headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+  "rewritten": false,
+  "description": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at “discriminatory” foreign restrictions…",
+  "outlets": [
+   "Bloomberg",
+   "Financial Times",
+   "Associated Press",
+   "The Guardian"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai"
+  ],
+  "score": 3.401608,
+  "first_seen": "2027-01-01T07:03:00Z",
+  "last_updated": "2027-01-01T14:11:33Z",
+  "peak_score": 3.401608,
+  "best_rank": 2,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
   "id": "08dbd3f0d335951a2fc4f6177ffffbfdd78d1ed0",
   "article_ids": [
    "08dbd3f0d335951a2fc4f6177ffffbfdd78d1ed0",
@@ -219,7 +263,8 @@
    "18b21c7ae967da7271d4f511e95c583a3be01277",
    "97103ea8116ce4261e8caa7138786299d0fb6a21",
    "01993f810cf5068b73118ea81185297d0378bdc1",
-   "a49383cef0d072943905205fa60d81dad7f440a4"
+   "a49383cef0d072943905205fa60d81dad7f440a4",
+   "ddc0c2c9a1a373a608a74b01752fd2fec05334e9"
   ],
   "lead_article_id": "e81afa76e2d415a9f5c668d55fdc37b53b8f0dac",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM",
@@ -231,58 +276,94 @@
   "description": "",
   "outlets": [
    "Reuters",
+   "BleepingComputer",
    "CyberScoop",
    "AppleInsider",
    "Digital Trends",
    "MacRumors"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "topics": [
    "apple",
    "security",
    "mobile"
   ],
-  "score": 2.818889,
+  "score": 2.621422,
   "first_seen": "2026-12-31T15:07:04Z",
-  "last_updated": "2027-01-01T05:59:59Z",
+  "last_updated": "2027-01-01T13:31:39Z",
   "peak_score": 3.026722,
   "best_rank": 3,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "2650af237abc70251e1e94868acbf0b7e3a17e0b",
+  "article_ids": [
+   "2650af237abc70251e1e94868acbf0b7e3a17e0b",
+   "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
+   "60ccbfe51c82f08d0d3fc150c159fc09f11c21c4",
+   "c6fd94d5401c2a2592104187c550af338a61f1c8"
+  ],
+  "lead_article_id": "60ccbfe51c82f08d0d3fc150c159fc09f11c21c4",
+  "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d",
+  "source_name": "Financial Times",
+  "first_reported_by": "ZDNET",
+  "original_headline": "AI giants must rapidly report safety breaches under US states’ new laws",
+  "headline": "AI giants must rapidly report safety breaches under US states’ new laws",
+  "rewritten": false,
+  "description": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+  "outlets": [
+   "Financial Times",
+   "CNBC",
+   "The Verge",
+   "ZDNET"
+  ],
+  "outlet_count": 4,
+  "topics": [
+   "ai",
+   "business",
+   "policy"
+  ],
+  "score": 3.011379,
+  "first_seen": "2026-12-31T18:05:08Z",
+  "last_updated": "2027-01-01T13:00:00Z",
+  "peak_score": 3.011379,
+  "best_rank": 3,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "531ffd6f3cd098f9e9bdd2d49894767be6167480",
   "article_ids": [
    "531ffd6f3cd098f9e9bdd2d49894767be6167480",
-   "ffb344b787be95029ba3be72dfb69dd92d9de366",
-   "d55a29bf99227501134eecf757330393f3c6ece8",
-   "23781cd9c8f2a2e6343c612923f438fe63aad424"
+   "48810b28faad22a38d224fcadbbdc4a91b8838f5",
+   "0897eed15c39174da9ecd36e6183415f15953ef8",
+   "fbe082c18bcc6e9f6e4816e781099e028baf341a"
   ],
-  "lead_article_id": "ffb344b787be95029ba3be72dfb69dd92d9de366",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+  "lead_article_id": "fbe082c18bcc6e9f6e4816e781099e028baf341a",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
   "source_name": "Tom's Hardware",
   "first_reported_by": "The Next Web",
-  "original_headline": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
-  "headline": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+  "original_headline": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
+  "headline": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
   "rewritten": false,
-  "description": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a…",
+  "description": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?",
   "outlets": [
    "Tom's Hardware",
-   "Digital Trends",
-   "SiliconANGLE",
+   "The Decoder",
+   "The Hacker News",
    "The Next Web"
   ],
   "outlet_count": 4,
   "topics": [
    "ai",
-   "security",
-   "business"
+   "business",
+   "security"
   ],
-  "score": 2.881492,
-  "first_seen": "2026-12-31T13:57:20Z",
-  "last_updated": "2026-12-31T21:09:19Z",
+  "score": 2.60437,
+  "first_seen": "2026-12-30T04:37:33Z",
+  "last_updated": "2027-01-01T16:20:00Z",
   "peak_score": 2.881492,
-  "best_rank": 7,
-  "last_seen": "2027-01-01T00:20:00.701630Z"
+  "best_rank": 5,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "8d03147d3e6bb8fab95a6ad1dec761bdbce6a079",
@@ -290,7 +371,8 @@
    "8d03147d3e6bb8fab95a6ad1dec761bdbce6a079",
    "9bd5090acfcb2232f3ed3f4b4df0d67a569cc769",
    "31441e4cc0b0555d75a606cc3d1546f5b7de0647",
-   "f86dac23fad97906cfcd2c56075c8e8e6a9ce256"
+   "f86dac23fad97906cfcd2c56075c8e8e6a9ce256",
+   "e6fe1fbd27ab80eb4e1ac48ff8dce8b3316dee8d"
   ],
   "lead_article_id": "9bd5090acfcb2232f3ed3f4b4df0d67a569cc769",
   "url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation",
@@ -304,20 +386,21 @@
    "Engadget",
    "The Information",
    "GeekWire",
-   "SiliconANGLE"
+   "SiliconANGLE",
+   "The Next Web"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "policy",
    "cloud",
    "space"
   ],
-  "score": 2.73226,
+  "score": 2.38798,
   "first_seen": "2026-12-31T19:45:43Z",
-  "last_updated": "2027-01-01T03:39:33Z",
+  "last_updated": "2027-01-01T10:53:57Z",
   "peak_score": 2.73226,
   "best_rank": 4,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "bb7dd75a9b4b2ef7b30e50c73816205ffee974e9",
@@ -325,7 +408,8 @@
    "bb7dd75a9b4b2ef7b30e50c73816205ffee974e9",
    "667b41448bbf3f257803ea36de065c2d1db79a5b",
    "8b75178096b7165c310601a24d99ab4fb2f2d9b9",
-   "16783b64cff3aa6ec8300da4e672135312420a4f"
+   "16783b64cff3aa6ec8300da4e672135312420a4f",
+   "9046632e1dfc70bda3b208905edc1bc598ddbfc7"
   ],
   "lead_article_id": "bb7dd75a9b4b2ef7b30e50c73816205ffee974e9",
   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access",
@@ -339,20 +423,20 @@
    "9to5Mac",
    "Digital Trends",
    "SiliconANGLE",
-   "Simon Willison"
+   "Simon Willison",
+   "The Next Web"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "ai",
-   "space",
-   "ev"
+   "space"
   ],
-  "score": 2.520498,
+  "score": 2.27806,
   "first_seen": "2026-12-31T20:58:52Z",
-  "last_updated": "2027-01-01T04:21:51Z",
+  "last_updated": "2027-01-01T11:21:44Z",
   "peak_score": 2.684542,
   "best_rank": 5,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "ac0bc466c3b7f2ec7ec962c36bf1c36281582c93",
@@ -473,35 +557,6 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
-  "id": "f0d04028464f26fc4a8a387d2ec961a66affc87a",
-  "article_ids": [
-   "f0d04028464f26fc4a8a387d2ec961a66affc87a",
-   "79a96b4e0e31f6bf29fec759be1669d9f70aea1c"
-  ],
-  "lead_article_id": "79a96b4e0e31f6bf29fec759be1669d9f70aea1c",
-  "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Associated Press",
-  "original_headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
-  "headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
-  "rewritten": false,
-  "description": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at “discriminatory” foreign restrictions…",
-  "outlets": [
-   "Bloomberg",
-   "Associated Press"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai"
-  ],
-  "score": 2.431118,
-  "first_seen": "2027-01-01T07:03:00Z",
-  "last_updated": "2027-01-01T07:47:57Z",
-  "peak_score": 2.431118,
-  "best_rank": 6,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
   "id": "04bb3262a012a693b476f0661b3df5a1b80c3539",
   "article_ids": [
    "04bb3262a012a693b476f0661b3df5a1b80c3539",
@@ -529,6 +584,38 @@
   "peak_score": 2.112052,
   "best_rank": 7,
   "last_seen": "2027-01-01T08:05:49.342518Z"
+ },
+ {
+  "id": "2ecdcd21f517823348d136eaf4ac9f20cf479bbd",
+  "article_ids": [
+   "2ecdcd21f517823348d136eaf4ac9f20cf479bbd",
+   "4f5d8c5016a872296b5253267e3a902ce6292ef0",
+   "89523129358543d9975b37e6ab61f4110a8f766c"
+  ],
+  "lead_article_id": "2ecdcd21f517823348d136eaf4ac9f20cf479bbd",
+  "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Predictions for the world in 2027",
+  "headline": "Predictions for the world in 2027",
+  "rewritten": false,
+  "description": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
+  "outlets": [
+   "Financial Times",
+   "The New York Times",
+   "CoinDesk"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "business",
+   "crypto"
+  ],
+  "score": 2.058368,
+  "first_seen": "2026-12-31T05:00:18Z",
+  "last_updated": "2027-01-01T15:46:53Z",
+  "peak_score": 2.058368,
+  "best_rank": 9,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "521f686370cacdbb9742d9188823f1e16f93ca0c",
@@ -559,6 +646,162 @@
   "peak_score": 1.920712,
   "best_rank": 12,
   "last_seen": "2027-01-01T00:20:00.701630Z"
+ },
+ {
+  "id": "a51cec06e9702cabb84da5d44d65901e911f2459",
+  "article_ids": [
+   "a51cec06e9702cabb84da5d44d65901e911f2459",
+   "51b5915430bea0045990f555e7ce4ddc92e8d371"
+  ],
+  "lead_article_id": "a51cec06e9702cabb84da5d44d65901e911f2459",
+  "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+  "headline": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+  "rewritten": false,
+  "description": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details. more…",
+  "outlets": [
+   "9to5Google",
+   "9to5Mac"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 1.920613,
+  "first_seen": "2027-01-01T15:31:51Z",
+  "last_updated": "2027-01-01T16:18:19Z",
+  "peak_score": 1.920613,
+  "best_rank": 10,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "2a56382a43bdd9e1b529745282fe00c44dc5dd59",
+  "article_ids": [
+   "2a56382a43bdd9e1b529745282fe00c44dc5dd59",
+   "59174c247cdbbd6229fce0f033bc43577d35eee2",
+   "a1d29d5e7afd9689920a2a0a25376240e7e958c1",
+   "1b647dc6291ac9004bbe179f0af118370a0e1a46",
+   "721785ffde1fba5e199916491267e985e7a137ff"
+  ],
+  "lead_article_id": "2a56382a43bdd9e1b529745282fe00c44dc5dd59",
+  "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo",
+  "source_name": "9to5Mac",
+  "first_reported_by": "9to5Mac",
+  "original_headline": "9to5Mac Product of the Year: iPhone Duo",
+  "headline": "9to5Mac Product of the Year: iPhone Duo",
+  "rewritten": false,
+  "description": "Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and determine what stood out above the rest.",
+  "outlets": [
+   "9to5Mac",
+   "AppleInsider",
+   "MacRumors"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.917686,
+  "first_seen": "2026-12-30T16:46:44Z",
+  "last_updated": "2027-01-01T14:59:19Z",
+  "peak_score": 1.917686,
+  "best_rank": 11,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "04a734930822ee9a96f94d5c130722c09d37869c",
+  "article_ids": [
+   "04a734930822ee9a96f94d5c130722c09d37869c",
+   "ebfe9e54040e6e2ef548531080c315f662603451"
+  ],
+  "lead_article_id": "04a734930822ee9a96f94d5c130722c09d37869c",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+  "source_name": "South China Morning Post",
+  "first_reported_by": "South China Morning Post",
+  "original_headline": "US AI models are pulling ahead, but Beijing still has an edge",
+  "headline": "US AI models are pulling ahead, but Beijing still has an edge",
+  "rewritten": false,
+  "description": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests.",
+  "outlets": [
+   "South China Morning Post",
+   "Tom's Hardware"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "chips",
+   "google"
+  ],
+  "score": 1.885118,
+  "first_seen": "2027-01-01T12:30:06Z",
+  "last_updated": "2027-01-01T15:00:00Z",
+  "peak_score": 1.885118,
+  "best_rank": 12,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "aff942828dc7b9d30b7d2bb6fe7f76b0d024f919",
+  "article_ids": [
+   "aff942828dc7b9d30b7d2bb6fe7f76b0d024f919",
+   "05b5244a14b65241d869df9ce19c59443c6c73aa"
+  ],
+  "lead_article_id": "05b5244a14b65241d869df9ce19c59443c6c73aa",
+  "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "AppleInsider",
+  "original_headline": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+  "headline": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+  "rewritten": false,
+  "description": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+  "outlets": [
+   "Tom's Hardware",
+   "AppleInsider"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "chips",
+   "open-source"
+  ],
+  "score": 1.850546,
+  "first_seen": "2027-01-01T14:36:53Z",
+  "last_updated": "2027-01-01T14:40:00Z",
+  "peak_score": 1.850546,
+  "best_rank": 13,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "f8a295b756445c75e5b51231468d5f96fec107cd",
+  "article_ids": [
+   "f8a295b756445c75e5b51231468d5f96fec107cd",
+   "cd1f685bc52e8fed51af1a6f615efb84c732a2a6"
+  ],
+  "lead_article_id": "f8a295b756445c75e5b51231468d5f96fec107cd",
+  "url": "https://www.pcworld.com/article/3316656/who-will-control-your-pc-in-2027-microsoft-ai-or-you.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "Who will control your PC in 2027: Microsoft, AI, or you?",
+  "headline": "Who will control your PC in 2027: Microsoft, AI, or you?",
+  "rewritten": false,
+  "description": "In 2026, AI burst out of the browser and started taking control of the computer. Then ChatGPT’s Skydive debuted, supercharging that ability. And then Microsoft… wait, where’s Windows in all this?",
+  "outlets": [
+   "PCWorld",
+   "Windows Central"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "microsoft"
+  ],
+  "score": 1.848473,
+  "first_seen": "2027-01-01T14:00:20Z",
+  "last_updated": "2027-01-01T16:25:44Z",
+  "peak_score": 1.848473,
+  "best_rank": 14,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "e27dc5d2cc77b15895aaa84165b6e5781d260821",
@@ -834,6 +1077,36 @@
   "last_seen": "2027-01-01T00:20:00.701630Z"
  },
  {
+  "id": "780ed4688d7f676ff0ac5fdd631092e373500460",
+  "article_ids": [
+   "780ed4688d7f676ff0ac5fdd631092e373500460",
+   "24fa712316f138fc0cc8c508999fb90d706517a7"
+  ],
+  "lead_article_id": "780ed4688d7f676ff0ac5fdd631092e373500460",
+  "url": "https://www.digitaltrends.com/phones/the-pixel-11-pro-just-got-pricier-and-the-more-storage-you-want-the-harder-google-squeezes-you",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "The Pixel 11 series just got pricier, and the more storage you want, the harder Google squeezes you",
+  "headline": "The Pixel 11 series just got pricier, and the more storage you want, the harder Google squeezes you",
+  "rewritten": false,
+  "description": "Google has raised Pixel 11 prices in the US, UK, Germany and Japan, and the 1TB Pro now costs $350 more in the US.",
+  "outlets": [
+   "Digital Trends",
+   "TechRadar"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "google",
+   "mobile"
+  ],
+  "score": 1.525823,
+  "first_seen": "2027-01-01T08:55:53Z",
+  "last_updated": "2027-01-01T14:30:00Z",
+  "peak_score": 1.525823,
+  "best_rank": 15,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
   "id": "9492af1110d4b6f24da95a54eda0477ff14f6183",
   "article_ids": [
    "9492af1110d4b6f24da95a54eda0477ff14f6183",
@@ -949,42 +1222,6 @@
   "peak_score": 1.442622,
   "best_rank": 8,
   "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "70d13bd2647868ac37ef3e52455439fbc3e783bd",
-  "article_ids": [
-   "70d13bd2647868ac37ef3e52455439fbc3e783bd",
-   "0515b80660f5cfb48c4801e553a5c60cbee5fe5c",
-   "e5068e571d321603bba582168856946036f25de7",
-   "69e5c18856a5fc17741da3389796582d59d0f0d7",
-   "2a56382a43bdd9e1b529745282fe00c44dc5dd59",
-   "955c14e940b793571b23bb52f45ce17e5480f890",
-   "59174c247cdbbd6229fce0f033bc43577d35eee2",
-   "d0420c48463b30861ecd1ec62c74c7b4f15f47ea"
-  ],
-  "lead_article_id": "70d13bd2647868ac37ef3e52455439fbc3e783bd",
-  "url": "https://9to5mac.com/2026/12/30/happy-hour-623",
-  "source_name": "9to5Mac",
-  "first_reported_by": "9to5Mac",
-  "original_headline": "2026 Apple year in review",
-  "headline": "2026 Apple year in review",
-  "rewritten": false,
-  "description": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and…",
-  "outlets": [
-   "9to5Mac",
-   "AppleInsider",
-   "MacRumors"
-  ],
-  "outlet_count": 3,
-  "topics": [
-   "apple"
-  ],
-  "score": 1.441361,
-  "first_seen": "2026-12-30T16:46:44Z",
-  "last_updated": "2026-12-31T22:05:54Z",
-  "peak_score": 1.441361,
-  "best_rank": 25,
-  "last_seen": "2027-01-01T00:20:00.701630Z"
  },
  {
   "id": "3bdd32dc621f9612811501823d5f30e4ce4c6696",
@@ -1194,6 +1431,159 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
+  "id": "0fc31a610fc98f553d97872fa16073c10f9b2880",
+  "article_ids": [
+   "0fc31a610fc98f553d97872fa16073c10f9b2880",
+   "a178fb7b9fcf3f98b25b8d567f5b7623e18eb932"
+  ],
+  "lead_article_id": "0fc31a610fc98f553d97872fa16073c10f9b2880",
+  "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use",
+  "source_name": "Engadget",
+  "first_reported_by": "Engadget",
+  "original_headline": "5 free diagnostic apps any PC owner can use",
+  "headline": "5 free diagnostic apps any PC owner can use",
+  "rewritten": false,
+  "description": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+  "outlets": [
+   "Engadget",
+   "XDA"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft",
+   "open-source"
+  ],
+  "score": 1.24432,
+  "first_seen": "2026-12-31T17:45:00Z",
+  "last_updated": "2027-01-01T15:30:22Z",
+  "peak_score": 1.24432,
+  "best_rank": 16,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "f4da38babf8ebec6e1025a8b30fb2e2fefeff13e",
+  "article_ids": [
+   "f4da38babf8ebec6e1025a8b30fb2e2fefeff13e",
+   "13c44c0673f49fc276d1da1e1d9298ea6cec7629",
+   "6d2175c5a0f0403572d99c703aaf2efd7dbed3e1"
+  ],
+  "lead_article_id": "6d2175c5a0f0403572d99c703aaf2efd7dbed3e1",
+  "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+  "source_name": "The Verge",
+  "first_reported_by": "Android Authority",
+  "original_headline": "What to expect at CES 2027",
+  "headline": "What to expect at CES 2027",
+  "rewritten": false,
+  "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.",
+  "outlets": [
+   "The Verge",
+   "Android Authority",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "mobile",
+   "google"
+  ],
+  "score": 1.24227,
+  "first_seen": "2026-12-31T07:47:05Z",
+  "last_updated": "2027-01-01T13:00:00Z",
+  "peak_score": 1.24227,
+  "best_rank": 17,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "ffddaf0e211417884f4106284501c47103808b33",
+  "article_ids": [
+   "ffddaf0e211417884f4106284501c47103808b33",
+   "f5a464ebed3d0e318270b6363749f29270ac1050"
+  ],
+  "lead_article_id": "ffddaf0e211417884f4106284501c47103808b33",
+  "url": "https://www.pcworld.com/article/3317563/double-your-export-speed-with-vsdc-video-editor-pro-25-for-life.html",
+  "source_name": "PCWorld",
+  "first_reported_by": "PCWorld",
+  "original_headline": "Double your export speed with VSDC Video Editor Pro—$25 for life",
+  "headline": "Double your export speed with VSDC Video Editor Pro—$25 for life",
+  "rewritten": false,
+  "description": "TL;DR: Edit, stabilize, and export video faster with a VSDC Video Editor Pro lifetime license for Windows , now $24.97 (reg. $49.99).",
+  "outlets": [
+   "Mashable",
+   "PCWorld"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "microsoft"
+  ],
+  "score": 1.20059,
+  "first_seen": "2027-01-01T08:00:52Z",
+  "last_updated": "2027-01-01T10:00:00Z",
+  "peak_score": 1.20059,
+  "best_rank": 18,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "daf09f6d18255d775c36e6ecc8ee5d75e4ec0933",
+  "article_ids": [
+   "daf09f6d18255d775c36e6ecc8ee5d75e4ec0933",
+   "d8b598bd1532c664b828d98daa1adb045f88018a"
+  ],
+  "lead_article_id": "daf09f6d18255d775c36e6ecc8ee5d75e4ec0933",
+  "url": "https://www.digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months",
+  "source_name": "Digital Trends",
+  "first_reported_by": "Digital Trends",
+  "original_headline": "Novelty fades as Spotify’s biggest AI artists lose two-thirds of their listeners over six months",
+  "headline": "Novelty fades as Spotify’s biggest AI artists lose two-thirds of their listeners over six months",
+  "rewritten": false,
+  "description": "Data compiled by Soulless Music shows 18 major AI artists dropped from 14.3 million to 4.9 million monthly listeners on Spotify over six months, raising questions about whether they can hold long term attention or not.",
+  "outlets": [
+   "Digital Trends",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.189532,
+  "first_seen": "2026-12-31T13:29:17Z",
+  "last_updated": "2027-01-01T16:17:26Z",
+  "peak_score": 1.189532,
+  "best_rank": 19,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+  "article_ids": [
+   "2ddcf2923b1c29b5cc523a687670849a26b91c29",
+   "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+   "25e8d784286c3c199ecd22005b854ef5aa136a79"
+  ],
+  "lead_article_id": "2ddcf2923b1c29b5cc523a687670849a26b91c29",
+  "url": "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps",
+  "source_name": "MacRumors",
+  "first_reported_by": "MacRumors",
+  "original_headline": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
+  "headline": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
+  "rewritten": false,
+  "description": "ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac.",
+  "outlets": [
+   "Digital Trends",
+   "MacRumors",
+   "SiliconANGLE"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "ai",
+   "apple",
+   "mobile"
+  ],
+  "score": 1.184752,
+  "first_seen": "2026-12-31T12:32:10Z",
+  "last_updated": "2027-01-01T09:49:01Z",
+  "peak_score": 1.184752,
+  "best_rank": 20,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
   "id": "a1abedb4aa9c72ed7ae54dc8cc47ff8cf664b34a",
   "article_ids": [
    "a1abedb4aa9c72ed7ae54dc8cc47ff8cf664b34a",
@@ -1223,6 +1613,65 @@
   "last_seen": "2027-01-01T08:05:49.342518Z"
  },
  {
+  "id": "ec353e3e2ef38c6afbfe6666f6a4c957759a9014",
+  "article_ids": [
+   "ec353e3e2ef38c6afbfe6666f6a4c957759a9014",
+   "e052694f62c2d95acd777b0fbf32c5e3b0c3baa8"
+  ],
+  "lead_article_id": "e052694f62c2d95acd777b0fbf32c5e3b0c3baa8",
+  "url": "https://www.techspot.com/news/115190-toyota-honda-hyundai-track-outsell-america-big-three.html",
+  "source_name": "TechSpot",
+  "first_reported_by": "Slashdot",
+  "original_headline": "Toyota, Honda, and Hyundai are on track to outsell America's Big Three for the first time",
+  "headline": "Toyota, Honda, and Hyundai are on track to outsell America's Big Three for the first time",
+  "rewritten": false,
+  "description": "According to Cox Automotive's year-end forecast, combined sales for General Motors, Ford, and Stellantis in 2026 will total around 5.94 million vehicles, 5.5% lower than in 2025.",
+  "outlets": [
+   "TechSpot",
+   "Slashdot"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips"
+  ],
+  "score": 1.174776,
+  "first_seen": "2026-12-31T16:00:00Z",
+  "last_updated": "2027-01-01T15:46:00Z",
+  "peak_score": 1.174776,
+  "best_rank": 21,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "218825496460b2486b9b9f648da58dac8e4636d0",
+  "article_ids": [
+   "218825496460b2486b9b9f648da58dac8e4636d0",
+   "256681961908e2f33c95cab8976394f3182e4f2b"
+  ],
+  "lead_article_id": "256681961908e2f33c95cab8976394f3182e4f2b",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+  "source_name": "The Guardian",
+  "first_reported_by": "MacRumors",
+  "original_headline": "The iPhone is turning 20: share your memories",
+  "headline": "The iPhone is turning 20: share your memories",
+  "rewritten": false,
+  "description": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world.",
+  "outlets": [
+   "The Guardian",
+   "MacRumors"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "apple",
+   "mobile"
+  ],
+  "score": 1.158868,
+  "first_seen": "2027-01-01T08:01:11Z",
+  "last_updated": "2027-01-01T09:00:16Z",
+  "peak_score": 1.158868,
+  "best_rank": 22,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
   "id": "039a5161e3faa3f91f679b9e79f03b4edd4d48b5",
   "article_ids": [
    "039a5161e3faa3f91f679b9e79f03b4edd4d48b5"
@@ -1248,6 +1697,117 @@
   "peak_score": 1.143843,
   "best_rank": 15,
   "last_seen": "2027-01-01T08:05:49.342518Z"
+ },
+ {
+  "id": "4729e91e296628db8b1bf54a299f4a51a3eca7b9",
+  "article_ids": [
+   "4729e91e296628db8b1bf54a299f4a51a3eca7b9"
+  ],
+  "lead_article_id": "4729e91e296628db8b1bf54a299f4a51a3eca7b9",
+  "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+  "source_name": "Ars Technica",
+  "first_reported_by": "Ars Technica",
+  "original_headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+  "headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+  "rewritten": false,
+  "description": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+  "outlets": [
+   "Ars Technica"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "security"
+  ],
+  "score": 1.132242,
+  "first_seen": "2027-01-01T16:21:15Z",
+  "last_updated": "2027-01-01T16:21:15Z",
+  "peak_score": 1.132242,
+  "best_rank": 23,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "72ae169928869af0a530af2192f6f9183c7b3738",
+  "article_ids": [
+   "72ae169928869af0a530af2192f6f9183c7b3738",
+   "78819462c954f9f4398b8142126e31ef8a20f3c2"
+  ],
+  "lead_article_id": "72ae169928869af0a530af2192f6f9183c7b3738",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlJpaU5rTVAxc1ZPcFZzclp5Tk5lRUdNcURWTUFKclYtVGo2NWllZEJ6YUlhWE1ueWJxVUJkRlAyYWNkQ1FfS2RBTUJEakRhWHZRbGdaMFZQSm13SHQzM0p3R0NJSXFzUUVvOHNrdmtMTjlBcTVCODkzak5CMVYzNlRESEhsb1BPVEE5REJVeHIxZU1Nc19nb19ia3FRY0lNQ2JzdFk5aw",
+  "source_name": "Semafor",
+  "first_reported_by": "Semafor",
+  "original_headline": "Exclusive / AI labs hire outside safety auditors under White House accord",
+  "headline": "Exclusive / AI labs hire outside safety auditors under White House accord",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Semafor",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.124624,
+  "first_seen": "2026-12-31T22:19:00Z",
+  "last_updated": "2027-01-01T11:03:38Z",
+  "peak_score": 1.124624,
+  "best_rank": 24,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "d78118109f334a6e6891bc5e7307f100de85643a",
+  "article_ids": [
+   "d78118109f334a6e6891bc5e7307f100de85643a"
+  ],
+  "lead_article_id": "d78118109f334a6e6891bc5e7307f100de85643a",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+  "headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+  "rewritten": false,
+  "description": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.115751,
+  "first_seen": "2027-01-01T15:00:23Z",
+  "last_updated": "2027-01-01T15:00:23Z",
+  "peak_score": 1.115751,
+  "best_rank": 25,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
+ },
+ {
+  "id": "a757624a711ab849099eec1ade49a286a1b27189",
+  "article_ids": [
+   "a757624a711ab849099eec1ade49a286a1b27189"
+  ],
+  "lead_article_id": "a757624a711ab849099eec1ade49a286a1b27189",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Inside the lobbying war over the US AI laws",
+  "headline": "Inside the lobbying war over the US AI laws",
+  "rewritten": false,
+  "description": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming…",
+  "outlets": [
+   "The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai"
+  ],
+  "score": 1.115734,
+  "first_seen": "2027-01-01T15:00:22Z",
+  "last_updated": "2027-01-01T15:00:22Z",
+  "peak_score": 1.115734,
+  "best_rank": 26,
+  "last_seen": "2027-01-01T16:37:32.315426Z"
  },
  {
   "id": "7fd14c9d6a98f158a397c1d34e097043a48c4cfd",
@@ -1387,199 +1947,6 @@
   "last_updated": "2027-01-01T05:00:09Z",
   "peak_score": 1.087295,
   "best_rank": 23,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "04308b92b0bc7184a0d0b9345cabc5aa5810a304",
-  "article_ids": [
-   "04308b92b0bc7184a0d0b9345cabc5aa5810a304"
-  ],
-  "lead_article_id": "04308b92b0bc7184a0d0b9345cabc5aa5810a304",
-  "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "UN tax chief pushes for global deal on digital services",
-  "headline": "UN tax chief pushes for global deal on digital services",
-  "rewritten": false,
-  "description": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.087295,
-  "first_seen": "2027-01-01T05:00:09Z",
-  "last_updated": "2027-01-01T05:00:09Z",
-  "peak_score": 1.087295,
-  "best_rank": 24,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "727b65496d4b594f8569b6596b8bdd98c80826fa",
-  "article_ids": [
-   "727b65496d4b594f8569b6596b8bdd98c80826fa"
-  ],
-  "lead_article_id": "727b65496d4b594f8569b6596b8bdd98c80826fa",
-  "url": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Can AI defence hotshot Helsing keep up its impressive altitude?",
-  "headline": "Can AI defence hotshot Helsing keep up its impressive altitude?",
-  "rewritten": false,
-  "description": "The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai"
-  ],
-  "score": 1.087295,
-  "first_seen": "2027-01-01T05:00:09Z",
-  "last_updated": "2027-01-01T05:00:09Z",
-  "peak_score": 1.087295,
-  "best_rank": 25,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "8a3386094a80b8a63d4b829a3dad3bb66b5041c1",
-  "article_ids": [
-   "8a3386094a80b8a63d4b829a3dad3bb66b5041c1"
-  ],
-  "lead_article_id": "8a3386094a80b8a63d4b829a3dad3bb66b5041c1",
-  "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-  "headline": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-  "rewritten": false,
-  "description": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "business"
-  ],
-  "score": 1.087295,
-  "first_seen": "2027-01-01T05:00:09Z",
-  "last_updated": "2027-01-01T05:00:09Z",
-  "peak_score": 1.087295,
-  "best_rank": 26,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "cf14f1aebe0acfdddccf42db0f7a178155ac8a11",
-  "article_ids": [
-   "cf14f1aebe0acfdddccf42db0f7a178155ac8a11"
-  ],
-  "lead_article_id": "cf14f1aebe0acfdddccf42db0f7a178155ac8a11",
-  "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
-  "source_name": "Financial Times",
-  "first_reported_by": "Financial Times",
-  "original_headline": "Pay for top cyber security chiefs surges 50% as AI threats mount",
-  "headline": "Pay for top cyber security chiefs surges 50% as AI threats mount",
-  "rewritten": false,
-  "description": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
-  "outlets": [
-   "Financial Times"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 1.087295,
-  "first_seen": "2027-01-01T05:00:09Z",
-  "last_updated": "2027-01-01T05:00:09Z",
-  "peak_score": 1.087295,
-  "best_rank": 27,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "8c7d81125f5fdda09709e345060a188fe36a24c9",
-  "article_ids": [
-   "8c7d81125f5fdda09709e345060a188fe36a24c9"
-  ],
-  "lead_article_id": "8c7d81125f5fdda09709e345060a188fe36a24c9",
-  "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-  "source_name": "The Guardian",
-  "first_reported_by": "The Guardian",
-  "original_headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-  "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-  "rewritten": false,
-  "description": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies…",
-  "outlets": [
-   "The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "cloud"
-  ],
-  "score": 1.085525,
-  "first_seen": "2027-01-01T06:00:11Z",
-  "last_updated": "2027-01-01T06:00:11Z",
-  "peak_score": 1.085525,
-  "best_rank": 28,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "3e732881f6a527890ac2fdf9eb767a1eef438ab8",
-  "article_ids": [
-   "3e732881f6a527890ac2fdf9eb767a1eef438ab8",
-   "b94ec52b90f65432fd46b385de25fe3b2624ca8b"
-  ],
-  "lead_article_id": "b94ec52b90f65432fd46b385de25fe3b2624ca8b",
-  "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e",
-  "source_name": "Financial Times",
-  "first_reported_by": "South China Morning Post",
-  "original_headline": "Why China is worried about AI’s encryption threat",
-  "headline": "Why China is worried about AI’s encryption threat",
-  "rewritten": false,
-  "description": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
-  "outlets": [
-   "Financial Times",
-   "South China Morning Post"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "ai",
-   "security"
-  ],
-  "score": 1.069468,
-  "first_seen": "2026-12-31T11:30:09Z",
-  "last_updated": "2027-01-01T01:00:17Z",
-  "peak_score": 1.069468,
-  "best_rank": 29,
-  "last_seen": "2027-01-01T08:05:49.342518Z"
- },
- {
-  "id": "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
-  "article_ids": [
-   "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb"
-  ],
-  "lead_article_id": "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
-  "url": "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets",
-  "source_name": "Bloomberg",
-  "first_reported_by": "Bloomberg",
-  "original_headline": "Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets",
-  "headline": "Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets",
-  "rewritten": false,
-  "description": "Two high-profile brands owned by billionaire Solomon Lew’s Premier Investments Ltd, and Sigma Healthcare Ltd-owned pharmacy chain Chemist Warehouse, are among the latest Australian companies to report hacking incidents.",
-  "outlets": [
-   "Bloomberg"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "security"
-  ],
-  "score": 1.052957,
-  "first_seen": "2027-01-01T04:26:49Z",
-  "last_updated": "2027-01-01T04:26:49Z",
-  "peak_score": 1.052957,
-  "best_rank": 30,
   "last_seen": "2027-01-01T08:05:49.342518Z"
  }
 ]
