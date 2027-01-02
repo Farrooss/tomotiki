@@ -1,10 +1,57 @@
 [
  {
+  "id": "7a3cbe7b88b6baf1b861460ea46b84b53e1e1e32",
+  "article_ids": [
+   "a42872fcead571191c8408861e8c07780148ed5b",
+   "7a3cbe7b88b6baf1b861460ea46b84b53e1e1e32",
+   "5626b96f2469df5ada6f9c2b51f3500cd858b506",
+   "a093f0cce7405bab0c0a41e0c375ebea4896d035",
+   "fc33acd16c855b7cae61eb03700cc9e5de828405",
+   "f17595f42fc21da80be6beba5de4b90596dbbefc",
+   "9fe0ad570d46dd362653c79f26b837ab9b92f09e",
+   "2422c4967776c4fe821064cb4099ad62aa5ef36c",
+   "193911d51fa6c483e341e66edc5ce2b6331764fd",
+   "d6f84f5f4b962b7cd275c9923a32cc0e3dd77acf",
+   "9babbb15fd4007aa4020f0189797a9d96f2dd2cb",
+   "474707d8b8ad346981b817f6e939a3827a68206e",
+   "b4ce404346cf98dc2a246e799f2ccf16761057d3"
+  ],
+  "lead_article_id": "9fe0ad570d46dd362653c79f26b837ab9b92f09e",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do",
+  "source_name": "BBC Sport",
+  "first_reported_by": "Sky Sports",
+  "original_headline": "Who shone on landmark day and who looked rusty? Brighton v Man Utd ratings",
+  "headline": "Who shone on landmark day and who looked rusty? Brighton v Man Utd ratings",
+  "rewritten": false,
+  "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+  "outlets": [
+   "BBC Sport",
+   "The Guardian",
+   "MEN United",
+   "Sky Sports",
+   "The Athletic",
+   "The Independent",
+   "Mirror Football"
+  ],
+  "outlet_count": 7,
+  "topics": [
+   "matches",
+   "manager"
+  ],
+  "score": 7.527977,
+  "first_seen": "2026-12-30T09:32:40Z",
+  "last_updated": "2027-01-02T15:38:31Z",
+  "peak_score": 7.527977,
+  "best_rank": 1,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
   "id": "8a124b07ca667cc4dff64b051d5c65c973a2eb1c",
   "article_ids": [
    "8a124b07ca667cc4dff64b051d5c65c973a2eb1c",
    "2152ee40841ba4682372c0ed832e4b3bad98b69d",
-   "2b18ccabd17866d6795665b363923f4eb09f2905"
+   "2b18ccabd17866d6795665b363923f4eb09f2905",
+   "c1e724795dad64fbc30bd0912bb41ff29b15c6c1"
   ],
   "lead_article_id": "2b18ccabd17866d6795665b363923f4eb09f2905",
   "url": "https://www.nytimes.com/athletic/7902717/2027/01/01/chido-obi-manchester-united-loan-willem-cancelled",
@@ -23,12 +70,12 @@
   "topics": [
    "transfers"
   ],
-  "score": 2.487007,
+  "score": 2.013769,
   "first_seen": "2027-01-01T12:00:14Z",
-  "last_updated": "2027-01-01T21:32:25Z",
+  "last_updated": "2027-01-02T08:40:59Z",
   "peak_score": 4.537405,
   "best_rank": 1,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "618c022217856814518db60736b14dcd3af9525f",
@@ -58,6 +105,43 @@
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
+  "id": "f4307ea9298870c2cf88353eb64f2d8486a08e34",
+  "article_ids": [
+   "f4307ea9298870c2cf88353eb64f2d8486a08e34",
+   "f432d5a0decf2c90480ce68fcc40e42d148d3c10",
+   "9148d5dbe208591ad37530e372179eca29759a89",
+   "3c88f0d87d0130f3b650306a9af6e2c78c04ddac",
+   "6b1734f6d217cdb2fcfad878a91e78923b5b31ef",
+   "dfba37443f7d88e0136e13c158085903c25af525",
+   "45e9556951c9f72346696ac92722c5250af8e872",
+   "987c887a1410faad2b004de3334f6825a4551843",
+   "521dcdde807dc291003026a55bd1a3027632a7fc"
+  ],
+  "lead_article_id": "987c887a1410faad2b004de3334f6825a4551843",
+  "url": "https://www.theguardian.com/football/2027/jan/02/brighton-manchester-united-premier-league-match-report",
+  "source_name": "The Guardian",
+  "first_reported_by": "Goal",
+  "original_headline": "Brighton put brakes on Manchester United revival with thrilling 4-2 victory",
+  "headline": "Brighton put brakes on Manchester United revival with thrilling 4-2 victory",
+  "rewritten": false,
+  "description": "Manchester United have no cure for their travel sickness. They continue to labour under the worst away record in the Premier League. They remain the only team without a win on the road.",
+  "outlets": [
+   "The Guardian",
+   "Sky Sports",
+   "Goal"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "matches"
+  ],
+  "score": 3.284088,
+  "first_seen": "2027-01-01T19:58:15Z",
+  "last_updated": "2027-01-02T14:53:47Z",
+  "peak_score": 3.284088,
+  "best_rank": 2,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
   "id": "9ee96aec881147d9c446cdc6276a274642e2c3c3",
   "article_ids": [
    "9ee96aec881147d9c446cdc6276a274642e2c3c3",
@@ -83,52 +167,57 @@
   "topics": [
    "transfers"
   ],
-  "score": 2.527041,
+  "score": 1.483795,
   "first_seen": "2027-01-01T09:58:47Z",
   "last_updated": "2027-01-01T22:15:00Z",
   "peak_score": 3.083304,
   "best_rank": 2,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "fde6a3001fad9829aa0c5a37a844ef1c113ea279",
   "article_ids": [
+   "08e711f8d63d6292a693529c9111297f976ab19e",
+   "c5d80a65952de8546477084ccaac6294eaba5750",
    "90173274b6c47750534c3b82d2d4d9b0aa530681",
+   "1194156e7f2089749d35831cc73960835d70d824",
    "fde6a3001fad9829aa0c5a37a844ef1c113ea279",
    "2059a0741880d567b333b568a2255f71b4bbc7d4",
    "52e6435066bd25d58760b8e789dad4ce61a3a0e3"
   ],
-  "lead_article_id": "2059a0741880d567b333b568a2255f71b4bbc7d4",
-  "url": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+  "lead_article_id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
   "source_name": "The Guardian",
-  "first_reported_by": "Club site",
-  "original_headline": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
-  "headline": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+  "first_reported_by": "The Guardian",
+  "original_headline": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+  "headline": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
   "rewritten": false,
-  "description": "Frenchman says former United players ‘killing’ the side Pochettino: ‘The team really appreciate the support’ Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of…",
+  "description": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission",
   "outlets": [
    "The Guardian",
    "Club site",
    "MEN United",
+   "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "topics": [
    "manager"
   ],
-  "score": 1.892334,
+  "score": 0.760617,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2027-01-01T15:52:16Z",
   "peak_score": 3.017574,
   "best_rank": 4,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
   "article_ids": [
    "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
    "6d10fa919fc852c8e9ce6e6ea34bee434a1a2258",
-   "54778020a0ce08891e33f41361537d1a732ffc2a"
+   "54778020a0ce08891e33f41361537d1a732ffc2a",
+   "06f7610cdde59c3ea122d730becbf188525c0511"
   ],
   "lead_article_id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
@@ -141,19 +230,20 @@
   "outlets": [
    "BBC Sport",
    "MEN United",
+   "Goal",
    "Mirror Football"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [
    "manager",
    "transfers"
   ],
-  "score": 2.179066,
+  "score": 2.921163,
   "first_seen": "2027-01-01T15:44:39Z",
-  "last_updated": "2027-01-01T18:30:30Z",
+  "last_updated": "2027-01-02T09:37:47Z",
   "peak_score": 2.983827,
-  "best_rank": 4,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "best_rank": 3,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
@@ -181,12 +271,12 @@
    "manager",
    "matches"
   ],
-  "score": 2.624059,
+  "score": 2.124742,
   "first_seen": "2027-01-01T14:00:00Z",
   "last_updated": "2027-01-02T06:00:00Z",
   "peak_score": 2.624059,
   "best_rank": 1,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "3077c1c757e56914052e7a9b554f03e0d653a826",
@@ -225,22 +315,80 @@
    "transfers",
    "academy"
   ],
-  "score": 1.4299,
+  "score": 0.759108,
   "first_seen": "2026-12-31T15:55:23Z",
   "last_updated": "2027-01-01T08:12:30Z",
   "peak_score": 2.597276,
   "best_rank": 6,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "bdbe83c62736bd9ddb603cf162d9cda4085cbb4d",
+  "article_ids": [
+   "dbe83cdea6c766403af2b99a2b1c415c3bd75260",
+   "17ecfa2ff453c1898e8693c0879b2f281f9e5af6",
+   "2db0292659f519f5f802aeef997a21097d2f0a50",
+   "f2c9ff35038659e9e35453593de2044211caf9d5",
+   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
+   "14e550b37268124430babd759e922a42fb2e787d",
+   "d09083fe969e25059dfbce1e3e68345727a229ac",
+   "7c83c3b72e833656363b5f5a7422ff22c6a3ed29",
+   "83fc84794434659876ae7270cb63472b4f594eee",
+   "54efeda0e4e8f541ea9463f08726ace9aed18007",
+   "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
+   "6c0480212912ce323c11889af92a91f29e1203a3",
+   "fcb0ac39896b087159345f2470c9e10c995d74ae",
+   "10849b09693003f7ba207c50065ffd6956300fbe",
+   "96befb6b5539ffc08a5bf8edf67f2c98c7a69ac3",
+   "c11051dfe26a1ddb88e4b720b5e7bba47e307c9d",
+   "9561833e88322d4ce6677fcfc3c3b03fa891a523",
+   "a82548164d3305e65da410918144752f4f951d47",
+   "c33733c4e0a708014e49a473a7e2090291a62f39",
+   "79f31920c1459e226c71460cf410d90b108d3330",
+   "c5af9f4814c8e3e65d69eee245025297830c84ba",
+   "bdbe83c62736bd9ddb603cf162d9cda4085cbb4d"
+  ],
+  "lead_article_id": "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-transfer-news-araujo-35119739",
+  "source_name": "MEN United",
+  "first_reported_by": "Mirror Football",
+  "original_headline": "Man United risk losing another transfer target as talks opened for £40million move",
+  "headline": "Man United risk losing another transfer target as talks opened for £40million move",
+  "rewritten": false,
+  "description": "Manchester United look to have a busy January, as Mauricio Pochettino targets at least two additions in the transfer window - but one target could be headed elsewhere",
+  "outlets": [
+   "Club site",
+   "MEN United",
+   "Sky Sports",
+   "The Telegraph",
+   "The Times",
+   "The Independent",
+   "Goal",
+   "Mirror Football"
+  ],
+  "outlet_count": 8,
+  "topics": [
+   "transfers",
+   "manager"
+  ],
+  "score": 2.352902,
+  "first_seen": "2026-12-03T04:30:00Z",
+  "last_updated": "2027-01-01T22:15:00Z",
+  "peak_score": 2.352902,
+  "best_rank": 4,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "bfd286a8c04d15096e30a419551ab25c5cc9a29d",
   "article_ids": [
    "bfd286a8c04d15096e30a419551ab25c5cc9a29d",
+   "c12bc57b802e360ef960d0fa0ed8107e5addc0f4",
    "976e2b76af186356ed65cf1819646727583b3d05",
    "b351c9fa4a72b83871954972cef351a662b940da",
    "5f6c1bd45970735ce525c26b8858cf34f8923da8",
    "2335a53beeebbc78f7acf3cb3541342bb2270ac6",
-   "14dffe0ecb7f450b34b700fe514beae8c325f973"
+   "14dffe0ecb7f450b34b700fe514beae8c325f973",
+   "1c24574cb5a7384d6bb9316fe4ad4a9e3aeb4915"
   ],
   "lead_article_id": "976e2b76af186356ed65cf1819646727583b3d05",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnYtU0FXSlM3NUxXaTNNZ3k5QXh2VnVlMGd0ZEF4S0FRcUhfajJxSW9abVVwUEUxVGFSaUd4aDJ2VFV3VHFSY3NmY2lqSm9iVUY4ZHA0U1JCV1MyMDd1REh6LUllTVRWY2hacXdQUV9wdXlDMEQxcnZ1SU1xYUM0X282NmQ",
@@ -261,49 +409,100 @@
    "injuries",
    "manager"
   ],
-  "score": 1.897559,
+  "score": 1.536484,
   "first_seen": "2026-12-28T15:47:05Z",
-  "last_updated": "2027-01-02T07:30:00Z",
+  "last_updated": "2027-01-02T14:33:43Z",
   "peak_score": 2.315259,
   "best_rank": 5,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
-  "id": "e5f499e1dfae479aa5fdcfaae11155ad74497b0a",
+  "id": "b9501a0430bc595b803d3c8e295d18167bc01083",
   "article_ids": [
-   "e5f499e1dfae479aa5fdcfaae11155ad74497b0a",
-   "be98b750ab374f545c2e9cd55c0b297e7f1b74bc",
-   "8662dece75ede5124461eb31c5370956e92c2216",
-   "1658594e85beb71728f049c7e395fe68d8f38891",
-   "ccf9659c8bce3cc645b13ba7294cf602b6c8ecf3",
-   "1f5e6078a73bc0c1959deb3d34d7738362ec748a",
-   "f058d1f4d40c0b27892ca83755aa472951ab0a77",
-   "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
-   "ad8da7fbc0672f8874e4edcd5ed452fb15bd97ce"
+   "b9501a0430bc595b803d3c8e295d18167bc01083",
+   "f2f2513981ac6bf7b322b913c632fb9ce62662bf"
   ],
-  "lead_article_id": "1658594e85beb71728f049c7e395fe68d8f38891",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-35124888",
+  "lead_article_id": "b9501a0430bc595b803d3c8e295d18167bc01083",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/luke-shaw-missing-manchester-united-35128255",
   "source_name": "MEN United",
-  "first_reported_by": "Mirror Football",
-  "original_headline": "Man United owners approve first January transfer with 'contract negotiations underway'",
-  "headline": "Man United owners approve first January transfer with 'contract negotiations underway'",
+  "first_reported_by": "MEN United",
+  "original_headline": "Why Luke Shaw is missing from Manchester United squad vs Brighton",
+  "headline": "Why Luke Shaw is missing from Manchester United squad vs Brighton",
   "rewritten": false,
-  "description": "Manchester United need to spend wisely in the January transfer window if they are to pull themselves further away from the Premier League relegation zone",
+  "description": "Man Utd play Brighton in the Premier League on Saturday afternoon and Luke Shaw is missing from the squad.",
   "outlets": [
    "MEN United",
-   "The Independent",
-   "Mirror Football"
+   "Goal"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
+  "topics": [
+   "matches",
+   "transfers"
+  ],
+  "score": 2.241033,
+  "first_seen": "2027-01-02T11:30:58Z",
+  "last_updated": "2027-01-02T12:38:32Z",
+  "peak_score": 2.241033,
+  "best_rank": 5,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "ad8da7fbc0672f8874e4edcd5ed452fb15bd97ce",
+  "article_ids": [
+   "ad8da7fbc0672f8874e4edcd5ed452fb15bd97ce"
+  ],
+  "lead_article_id": "ad8da7fbc0672f8874e4edcd5ed452fb15bd97ce",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-35127701",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Man United can agree free transfer with top target now as door opens for four amazing deals",
+  "headline": "Man United can agree free transfer with top target now as door opens for four amazing deals",
+  "rewritten": false,
+  "description": "Manchester United have been given the green light to make some statement summer signings",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
   "topics": [
    "transfers"
   ],
-  "score": 1.57156,
+  "score": 1.065989,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2027-01-02T07:00:00Z",
-  "peak_score": 1.57156,
+  "peak_score": 1.833448,
   "best_rank": 7,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "f85d66dd860b54f68d9ea446c20b272415dab2a9",
+  "article_ids": [
+   "f85d66dd860b54f68d9ea446c20b272415dab2a9",
+   "aff9936c6b1259d2f4729199b0f1d04a64ea528b"
+  ],
+  "lead_article_id": "aff9936c6b1259d2f4729199b0f1d04a64ea528b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-chido-obi-willem-35128024",
+  "source_name": "MEN United",
+  "first_reported_by": "Goal",
+  "original_headline": "Man United deal ripped up as player accused of refusing to follow rules - 'Had to step in'",
+  "headline": "Man United deal ripped up as player accused of refusing to follow rules - 'Had to step in'",
+  "rewritten": false,
+  "description": "The young striker has returned to Manchester United and could be set for another loan move",
+  "outlets": [
+   "MEN United",
+   "Goal"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "injuries",
+   "manager",
+   "transfers"
+  ],
+  "score": 1.752965,
+  "first_seen": "2027-01-01T17:29:28Z",
+  "last_updated": "2027-01-02T10:00:08Z",
+  "peak_score": 1.752965,
+  "best_rank": 9,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "f1967d10d94e7d4d8de7f1af36d1ea1b32f8cc58",
@@ -363,12 +562,91 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.009753,
+  "score": 0.53606,
   "first_seen": "2026-12-31T18:22:10Z",
   "last_updated": "2027-01-01T18:36:40Z",
   "peak_score": 1.374485,
   "best_rank": 10,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "2868abec9d59989e92530442b3f1299542294f74",
+  "article_ids": [
+   "2868abec9d59989e92530442b3f1299542294f74"
+  ],
+  "lead_article_id": "2868abec9d59989e92530442b3f1299542294f74",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-issue-worrying-matthijs-35128228",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Manchester United issue worrying Matthijs de Ligt injury update as Pochettino makes transfer plea",
+  "headline": "Manchester United issue worrying Matthijs de Ligt injury update as Pochettino makes transfer plea",
+  "rewritten": false,
+  "description": "Two Man Utd defenders pulled out of the game against Brighton on Saturday morning and one of them was the injury-prone Matthijs de Ligt.",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers",
+   "injuries",
+   "manager"
+  ],
+  "score": 1.363352,
+  "first_seen": "2027-01-02T15:31:09Z",
+  "last_updated": "2027-01-02T15:31:09Z",
+  "peak_score": 1.363352,
+  "best_rank": 12,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "4de7595c0756c5c283f9453dde51a218df941d9f",
+  "article_ids": [
+   "4de7595c0756c5c283f9453dde51a218df941d9f"
+  ],
+  "lead_article_id": "4de7595c0756c5c283f9453dde51a218df941d9f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-makes-promise-manchester-35128191",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Bryan Mbeumo makes promise to Manchester United fans for remainder of the season",
+  "headline": "Bryan Mbeumo makes promise to Manchester United fans for remainder of the season",
+  "rewritten": false,
+  "description": "Bryan Mbeumo spoke after Man United's 4-2 defeat to Brighton in the Premier League on Saturday.",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.356087,
+  "first_seen": "2027-01-02T15:20:03Z",
+  "last_updated": "2027-01-02T15:20:03Z",
+  "peak_score": 1.356087,
+  "best_rank": 13,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "6b723e8d8c049367191f8a45b976d2479c905b8c",
+  "article_ids": [
+   "6b723e8d8c049367191f8a45b976d2479c905b8c"
+  ],
+  "lead_article_id": "6b723e8d8c049367191f8a45b976d2479c905b8c",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkR6b19yVk51UjQ1OTR5ODB6aEJUWVRyX1BpYVNoM09tNDZvcFpuYUdSWndjV1FhSXpsc1NKS01MYVFXdkZud1RTUFllVkN3WTlPQnFLZS1ON3BPYXNtSS1VWlQyOGN6QWRIbk1LeExNejdHSVdQTXJRWU5xMldjWFFINHR5dnNBS2xVVGpkZDJ4bzFPbGI5bDI1ZlpjV25PbnUycG1laE4",
+  "source_name": "The Times",
+  "first_reported_by": "The Times",
+  "original_headline": "Brighton in different class as Man United get lesson in value of details",
+  "headline": "Brighton in different class as Man United get lesson in value of details",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "The Times"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.356054,
+  "first_seen": "2027-01-02T15:20:00Z",
+  "last_updated": "2027-01-02T15:20:00Z",
+  "peak_score": 1.356054,
+  "best_rank": 14,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "5640fbb3cf630f5ff3f91d5f55f518eb6815329f",
@@ -420,29 +698,84 @@
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
-  "id": "bdbe83c62736bd9ddb603cf162d9cda4085cbb4d",
+  "id": "fa9286e7f15f4e826af6f5d56ae77ddcb613dd43",
   "article_ids": [
-   "bdbe83c62736bd9ddb603cf162d9cda4085cbb4d"
+   "fa9286e7f15f4e826af6f5d56ae77ddcb613dd43"
   ],
-  "lead_article_id": "bdbe83c62736bd9ddb603cf162d9cda4085cbb4d",
-  "url": "https://www.skysports.com/football/news/11667/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "Papers: Man Utd open talks for defender amid PSG interest",
-  "headline": "Papers: Man Utd open talks for defender amid PSG interest",
+  "lead_article_id": "fa9286e7f15f4e826af6f5d56ae77ddcb613dd43",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQlhZSWhRRjlnT0s4ZEN4a2ZOajZKaHlVS0Z5UkVPU0xtNHdHc0RDMDFXekFBT1lGRTJqcEYzRjBPcFpMSVhoNXQ0Q2ZLeHFwUG0wMFdyelFGMWdnZkY3emgyRTYzZHpxbFdYUS1fQjVGNjhVbkRDNkgzTDZ4NVg1UWpxOE45d1kwcE9LQk1XYXhzU3c3QWhJUA",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "'A great opportunity' for Mauricio's squad",
+  "headline": "'A great opportunity' for Mauricio's squad",
   "rewritten": false,
-  "description": "The top stories and transfer rumours from Saturday's newspapers...",
+  "description": "",
   "outlets": [
-   "Sky Sports"
+   "Club site"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 1.022515,
-  "first_seen": "2027-01-01T22:15:00Z",
-  "last_updated": "2027-01-01T22:15:00Z",
-  "peak_score": 1.247595,
-  "best_rank": 11,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "score": 1.259622,
+  "first_seen": "2027-01-02T12:46:45Z",
+  "last_updated": "2027-01-02T12:46:45Z",
+  "peak_score": 1.259622,
+  "best_rank": 15,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403",
+  "article_ids": [
+   "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403"
+  ],
+  "lead_article_id": "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+  "headline": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+  "rewritten": false,
+  "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 1.247633,
+  "first_seen": "2027-01-02T09:26:07Z",
+  "last_updated": "2027-01-02T09:26:07Z",
+  "peak_score": 1.247633,
+  "best_rank": 16,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "8cfdd92fadb01432b73864f7451d834e355c01dc",
+  "article_ids": [
+   "8cfdd92fadb01432b73864f7451d834e355c01dc"
+  ],
+  "lead_article_id": "8cfdd92fadb01432b73864f7451d834e355c01dc",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRTFTZWlJYlJtY3VkZ0U1eE5RY3JYZ0t6RVVhUXBwbk5namg2RU52YUNNeXN3c1JUS2NzR3hGc3N5SXY2anNuSU0zUUxVRHRzUXdRZVVYUTdiYVBHWGctZGo4U0MtMkc2SmdjV0JmR0ZKMEUtbXU1VUo3em5yOWFrc1RBWml1Zw",
+  "source_name": "Club site",
+  "first_reported_by": "Club site",
+  "original_headline": "Pochettino names line-up for Brighton away",
+  "headline": "Pochettino names line-up for Brighton away",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Club site"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches",
+   "manager"
+  ],
+  "score": 1.214998,
+  "first_seen": "2027-01-02T11:31:49Z",
+  "last_updated": "2027-01-02T11:31:49Z",
+  "peak_score": 1.214998,
+  "best_rank": 17,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "d3d4faea0710a218ad2c0e1f345665a769731de0",
@@ -465,12 +798,12 @@
    "injuries",
    "matches"
   ],
-  "score": 1.207234,
+  "score": 0.977516,
   "first_seen": "2027-01-02T04:00:00Z",
   "last_updated": "2027-01-02T04:00:00Z",
   "peak_score": 1.207234,
   "best_rank": 10,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "c167148e8b3252be45b89e9d49811e7cf99be2cc",
@@ -492,12 +825,12 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.930612,
+  "score": 0.494045,
   "first_seen": "2026-12-03T04:30:00Z",
   "last_updated": "2027-01-01T20:00:00Z",
   "peak_score": 1.169101,
   "best_rank": 13,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "fbc0c35c9eab6c8fe56821d99421ffc795644ad1",
@@ -555,6 +888,111 @@
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
+  "id": "69cc7e72972723ebdcc198f06986623a33b3d323",
+  "article_ids": [
+   "69cc7e72972723ebdcc198f06986623a33b3d323"
+  ],
+  "lead_article_id": "69cc7e72972723ebdcc198f06986623a33b3d323",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ1A2RFRDVDRfTDB5YWw4YVZYMUxMeUZZbDc5cmZVSHBzN2xVQkp1cXJGckpmYlNfTEF4Q0hDc1A4aFVGYUNjOHNTdGhSMi02QjRDMi0xYUtZRzNtLXE0TGNYQ1F2WUZXYnBaZTVuSDR4d1B1aTZBcDdDd1JxTG1ZalN6dndkUEhBaEtEME1mRzZCSnlZVWpHNXNhQzJoX2ZLMTliZUJVUjVBblRPMkxHZUtTMFdSaUJuRGZld0FKZXRSN2lWajJhM3NHV1BDdw",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Pochettino refuses to panic and outlines the profile of Manchester United's signings",
+  "headline": "Pochettino refuses to panic and outlines the profile of Manchester United's signings",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers",
+   "manager"
+  ],
+  "score": 1.113583,
+  "first_seen": "2027-01-02T15:27:38Z",
+  "last_updated": "2027-01-02T15:27:38Z",
+  "peak_score": 1.113583,
+  "best_rank": 18,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "94d63bdc0ccfdeeda6796deefab685b1b8213cab",
+  "article_ids": [
+   "94d63bdc0ccfdeeda6796deefab685b1b8213cab"
+  ],
+  "lead_article_id": "94d63bdc0ccfdeeda6796deefab685b1b8213cab",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35127864",
+  "source_name": "MEN United",
+  "first_reported_by": "MEN United",
+  "original_headline": "Man United lose top target to replace Jason Wilcox as immediate agreement reached",
+  "headline": "Man United lose top target to replace Jason Wilcox as immediate agreement reached",
+  "rewritten": false,
+  "description": "The search for Manchester United's next director of football continues after receiving a 'polite' snub",
+  "outlets": [
+   "MEN United"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "transfers"
+  ],
+  "score": 1.110633,
+  "first_seen": "2027-01-02T08:25:14Z",
+  "last_updated": "2027-01-02T08:25:14Z",
+  "peak_score": 1.110633,
+  "best_rank": 19,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "125ad06bbaae9b9b16e09069ca2e975bd3c9dfee",
+  "article_ids": [
+   "125ad06bbaae9b9b16e09069ca2e975bd3c9dfee"
+  ],
+  "lead_article_id": "125ad06bbaae9b9b16e09069ca2e975bd3c9dfee",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYUNVeFp2M2RXb1duMlZ3R25ZazhJY054NHNuQmhPVkM2RWR3YnhPY2EwTlVnSm5fZVJhVjZFTm9FQTk2cjFLaDZ3dDJFREhNZDB3a2kzUjB3NndjaEU0ZDZmU0h4RUhsMW9hQkZPamRzOWp6U2Q5dHRUUWRFb0ZRU2F2SGNsZEtHdGlkMjNONHFBVWlPZjJTT1UxaC1jSW9IbWlpTUxTU2Z5cXFZanY0c2lFSS01NXZnUUcxN1FJcW80YUtBcmdlQjFvdVBKSk5JcElKZ1pqSkdxT21xWVJSazNHQQ",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Gross writes his name into Manchester United's book of torment to rival Mohamed Salah and Haaland!",
+  "headline": "Gross writes his name into Manchester United's book of torment to rival Mohamed Salah and Haaland!",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.106601,
+  "first_seen": "2027-01-02T15:14:34Z",
+  "last_updated": "2027-01-02T15:14:34Z",
+  "peak_score": 1.106601,
+  "best_rank": 20,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
+  "id": "1c3f00cd49f30071ad890f8860e3096b7d9ee701",
+  "article_ids": [
+   "1c3f00cd49f30071ad890f8860e3096b7d9ee701"
+  ],
+  "lead_article_id": "1c3f00cd49f30071ad890f8860e3096b7d9ee701",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeThxcG1EcTlZckpYYzJZS2tIdVV6YnEzSkI3dzJjdFBGQ2Y4a0lySXdQTDJrdjBkT280emllU1JURWdRVUl0REVYOVQ1LVZUU0RoS242TmgxRmVuWUZzVlV1enVLYkRValZtLXFjRjA1OTNiQS1fN05OZ3UyTXEzeDJ4RjdWRndSSTFmNTlGMXY3NjFxRHI0YW5lRVhnV2JiT3E4S1k2VQ",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Historic humiliation: Manchester United go back 90 years!",
+  "headline": "Historic humiliation: Manchester United go back 90 years!",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.096087,
+  "first_seen": "2027-01-02T14:54:44Z",
+  "last_updated": "2027-01-02T14:54:44Z",
+  "peak_score": 1.096087,
+  "best_rank": 21,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
   "id": "dfdca0217b976e97baa325af989d15def5e39e0c",
   "article_ids": [
    "dfdca0217b976e97baa325af989d15def5e39e0c"
@@ -574,12 +1012,12 @@
   "topics": [
    "transfers"
   ],
-  "score": 0.881782,
+  "score": 0.575185,
   "first_seen": "2027-01-02T00:04:16Z",
   "last_updated": "2027-01-02T00:04:16Z",
   "peak_score": 1.075884,
   "best_rank": 14,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "dff4c053b54b9097f78e727419f44f5cac20ddfa",
@@ -636,6 +1074,34 @@
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
+  "id": "16b59ed6f895246c116ea8c1285b11ee12635dec",
+  "article_ids": [
+   "16b59ed6f895246c116ea8c1285b11ee12635dec",
+   "0146ad7a109893fd1aa91947b2db3333e9badc5f"
+  ],
+  "lead_article_id": "16b59ed6f895246c116ea8c1285b11ee12635dec",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVDBnOWxjVV95UWdfVXZSem9WQlh4NTRqN09nQzJKVkJ4WGhBTGwyTTVDaUo4LV9Balc3cnRLZktvbjNlSmJySE5aOTVhRDM1R2xtUm4tZWNVNGsxM19hM2NKWmVyRjFkMGE2U2gtMVZuTnpoNTdvcXNoRmVyWng3Rm1sQXEwZkVLTGx4SWo2U3gzRGdCbjlIR3ZyUmpoV0RVeUMxNl9OZ2pHd0d1RHBxUHBFXzdoMm9f",
+  "source_name": "Goal",
+  "first_reported_by": "Goal",
+  "original_headline": "Brighton & Hove Albion vs Manchester United Premier League: How to watch and live stream for FREE and without cable",
+  "headline": "Brighton & Hove Albion vs Manchester United Premier League: How to watch and live stream for FREE and without cable",
+  "rewritten": false,
+  "description": "",
+  "outlets": [
+   "Goal"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "matches"
+  ],
+  "score": 0.998862,
+  "first_seen": "2027-01-02T11:41:46Z",
+  "last_updated": "2027-01-02T12:03:36Z",
+  "peak_score": 0.998862,
+  "best_rank": 23,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
+ },
+ {
   "id": "cb52e09dd29cf73f17157431e1462b3874f0cb40",
   "article_ids": [
    "b27130a69a9a2d9a0bb675c46f004c5c631a3b23",
@@ -668,31 +1134,31 @@
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
-  "id": "f4307ea9298870c2cf88353eb64f2d8486a08e34",
+  "id": "6b4cbbe793683ac1ac81b53eafb4717b075ccf22",
   "article_ids": [
-   "f4307ea9298870c2cf88353eb64f2d8486a08e34"
+   "6b4cbbe793683ac1ac81b53eafb4717b075ccf22"
   ],
-  "lead_article_id": "f4307ea9298870c2cf88353eb64f2d8486a08e34",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjAzWEVDUUhOQUx4T2d4bnVzLUYxc3p2TUJnU2JSR3hoRHdZbklwR2lqVGxoX3lobjluemE0X0RxRDhUd1dfcE5LSjFfcUoxdnV3UWRDQTZiX2trUEtDcXlJeV9neHlySEgxTUlRdWtPQlU5R2d2ekpvblhBaFJpcXF4YlpwSTZJUWdsSWJpZDFYTmtvTUhTV1R5VGxPN0ZCU3owOGYxNGpCbVVoYXhGMGJpTW5zdnRCc3hYN1NqN25STGJIMmww",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Brighton boss surprises Manchester United with comments ahead of Saturday clash",
-  "headline": "Brighton boss surprises Manchester United with comments ahead of Saturday clash",
+  "lead_article_id": "6b4cbbe793683ac1ac81b53eafb4717b075ccf22",
+  "url": "https://www.mirror.co.uk/sport/football/transfer-news/lewis-skelly-man-utd-arsenal-38031999",
+  "source_name": "Mirror Football",
+  "first_reported_by": "Mirror Football",
+  "original_headline": "Myles Lewis-Skelly absence explained as Man Utd target left out of Arsenal squad again",
+  "headline": "Myles Lewis-Skelly absence explained as Man Utd target left out of Arsenal squad again",
   "rewritten": false,
-  "description": "",
+  "description": "Manchester United were linked with a move for Myles Lewis-Skelly during the summer transfer window and could renew their interest in the Arsenal man this January",
   "outlets": [
-   "Goal"
+   "Mirror Football"
   ],
   "outlet_count": 1,
   "topics": [
-   "manager"
+   "transfers"
   ],
-  "score": 0.759488,
-  "first_seen": "2027-01-01T19:58:15Z",
-  "last_updated": "2027-01-01T19:58:15Z",
-  "peak_score": 0.955732,
-  "best_rank": 17,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
+  "score": 0.981745,
+  "first_seen": "2027-01-02T15:10:33Z",
+  "last_updated": "2027-01-02T15:10:33Z",
+  "peak_score": 0.981745,
+  "best_rank": 24,
+  "last_seen": "2027-01-02T15:48:53.666975Z"
  },
  {
   "id": "d099bb466cc2ae696fd787bef37777bd18b8879d",
@@ -719,36 +1185,6 @@
   "last_updated": "2027-01-01T19:52:52Z",
   "peak_score": 0.953259,
   "best_rank": 18,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
- },
- {
-  "id": "7a3cbe7b88b6baf1b861460ea46b84b53e1e1e32",
-  "article_ids": [
-   "a42872fcead571191c8408861e8c07780148ed5b",
-   "7a3cbe7b88b6baf1b861460ea46b84b53e1e1e32"
-  ],
-  "lead_article_id": "a42872fcead571191c8408861e8c07780148ed5b",
-  "url": "https://www.skysports.com/watch/video/13628951/gary-neville-praises-mauricio-pochettino-in-making-manchester-united-solid-in-midfield",
-  "source_name": "Sky Sports",
-  "first_reported_by": "Sky Sports",
-  "original_headline": "'He's got a grip of his team!' - G Nev praises Poch for making Man Utd more SOLID",
-  "headline": "'He's got a grip of his team!' - G Nev praises Poch for making Man Utd more SOLID",
-  "rewritten": false,
-  "description": "Gary Neville says Manchester United's defence is not as exposed after Mauricio Pochettino has made the midfield more solid.",
-  "outlets": [
-   "Sky Sports",
-   "Mirror Football"
-  ],
-  "outlet_count": 2,
-  "topics": [
-   "matches",
-   "manager"
-  ],
-  "score": 0.521035,
-  "first_seen": "2026-12-30T09:32:40Z",
-  "last_updated": "2027-01-01T10:03:10Z",
-  "peak_score": 0.94641,
-  "best_rank": 22,
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
@@ -784,34 +1220,6 @@
   "last_updated": "2027-01-01T06:00:00Z",
   "peak_score": 0.89093,
   "best_rank": 23,
-  "last_seen": "2027-01-02T08:30:21.989903Z"
- },
- {
-  "id": "f85d66dd860b54f68d9ea446c20b272415dab2a9",
-  "article_ids": [
-   "f85d66dd860b54f68d9ea446c20b272415dab2a9"
-  ],
-  "lead_article_id": "f85d66dd860b54f68d9ea446c20b272415dab2a9",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmR4WTRDWXcxa2U3ZU1ITWRpLWl2MWJSd1N1dVlVN1loVVBabEloSnFwRkF4WXhLR0FlTlNsZ0F0S3o5aDhGYkZTNVlPRmQ1WlNFdGpqNmhhNnFtRklQc21tUXdZWVkwVWQ0S3FuSVFwMUJVaElzVlZEYVQ5QVduNHJ2SE0wMGVOanZNUDk1RWhmLTBvem83TkVzV1U5N19tSVNKVjRhVi1sQjlXRHhjWHE1RDRnQ2poVEFmTmhpbEdTUDZaaU5yb2pQcEpwYjA",
-  "source_name": "Goal",
-  "first_reported_by": "Goal",
-  "original_headline": "Attacking blow for Manchester United: former Liverpool star rejects Pochettino's offer",
-  "headline": "Attacking blow for Manchester United: former Liverpool star rejects Pochettino's offer",
-  "rewritten": false,
-  "description": "",
-  "outlets": [
-   "Goal"
-  ],
-  "outlet_count": 1,
-  "topics": [
-   "injuries",
-   "manager"
-  ],
-  "score": 0.612649,
-  "first_seen": "2027-01-01T17:29:28Z",
-  "last_updated": "2027-01-01T17:29:28Z",
-  "peak_score": 0.889679,
-  "best_rank": 20,
   "last_seen": "2027-01-02T08:30:21.989903Z"
  },
  {
