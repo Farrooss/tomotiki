@@ -4,10 +4,15 @@
   "article_ids": [
    "f276823a4d4fb4f1e772960e282e252b7fd71274",
    "606d03f5d18c8353af48afa02ed687847dab4c9d",
+   "531ffd6f3cd098f9e9bdd2d49894767be6167480",
+   "02131063d595a14ad1799b7c43c315454eedb138",
+   "27c1e709b93f4b20e80af46ecf379430ce3c694f",
    "ffb344b787be95029ba3be72dfb69dd92d9de366",
    "d55a29bf99227501134eecf757330393f3c6ece8",
+   "23781cd9c8f2a2e6343c612923f438fe63aad424",
    "48810b28faad22a38d224fcadbbdc4a91b8838f5",
    "0897eed15c39174da9ecd36e6183415f15953ef8",
+   "fbe082c18bcc6e9f6e4816e781099e028baf341a",
    "953292800cf8febcfb94218079263322cdd8da3d",
    "8e82b1e5067f7a704c8180fa262716243efe0265",
    "7a16c875a3240e60f60be4edb520128159392664",
@@ -26,22 +31,26 @@
    "Engadget",
    "The Information",
    "The Verge",
+   "BleepingComputer",
    "Tom's Hardware",
    "AppleInsider",
    "Digital Trends",
+   "Mashable",
+   "SiliconANGLE",
    "The Decoder",
    "The Hacker News"
   ],
-  "outlet_count": 9,
+  "outlet_count": 13,
   "topics": [
-   "ai"
+   "ai",
+   "security"
   ],
-  "score": 4.418513,
+  "score": 1.702102,
   "first_seen": "2026-12-30T04:37:33Z",
   "last_updated": "2027-01-02T00:01:04Z",
   "peak_score": 4.418513,
   "best_rank": 1,
-  "last_seen": "2027-01-02T03:21:42.221855Z"
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "a51cec06e9702cabb84da5d44d65901e911f2459",
@@ -89,7 +98,9 @@
    "325f4b17029195bddc5023cfeb5688819082d8ba",
    "22de74915f0b77e6b29233f6a0b40ba4b28d1e48",
    "4db02d5414d553c97e3718e4ca5e476e55ae145c",
-   "831d1515fd90d88623e79f24da5a0100af117652"
+   "831d1515fd90d88623e79f24da5a0100af117652",
+   "402be54d60143431557163a69215fc3241412d78",
+   "059d9e3baa5b6faf239e9d8f000159c0ae414b64"
   ],
   "lead_article_id": "4db02d5414d553c97e3718e4ca5e476e55ae145c",
   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
@@ -103,21 +114,23 @@
    "The Verge",
    "9to5Google",
    "Android Authority",
+   "Android Police",
    "Digital Trends",
    "GSMArena",
+   "Neowin",
    "TechRadar"
   ],
-  "outlet_count": 6,
+  "outlet_count": 8,
   "topics": [
    "google",
    "mobile"
   ],
-  "score": 3.592434,
+  "score": 3.737802,
   "first_seen": "2027-01-01T08:55:53Z",
-  "last_updated": "2027-01-02T02:52:43Z",
-  "peak_score": 3.592434,
-  "best_rank": 3,
-  "last_seen": "2027-01-02T03:21:42.221855Z"
+  "last_updated": "2027-01-02T06:42:01Z",
+  "peak_score": 3.737802,
+  "best_rank": 1,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "e81afa76e2d415a9f5c668d55fdc37b53b8f0dac",
@@ -155,18 +168,52 @@
    "security",
    "mobile"
   ],
-  "score": 3.023027,
+  "score": 1.277758,
   "first_seen": "2026-12-31T15:07:04Z",
   "last_updated": "2027-01-02T01:52:58Z",
   "peak_score": 3.023027,
   "best_rank": 4,
-  "last_seen": "2027-01-02T03:21:42.221855Z"
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "d5464d4f56ddc9a22bf51760926440c64c7e8e5a",
+  "article_ids": [
+   "d5464d4f56ddc9a22bf51760926440c64c7e8e5a",
+   "0dced8503f36af57bbdca78309e00fa0aeb18d46",
+   "9cdaee81980dbd341fa26033a309ec40a56593a0"
+  ],
+  "lead_article_id": "d5464d4f56ddc9a22bf51760926440c64c7e8e5a",
+  "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+  "source_name": "Financial Times",
+  "first_reported_by": "Financial Times",
+  "original_headline": "Brussels set to shake up EU copyright laws for the age of AI",
+  "headline": "Brussels set to shake up EU copyright laws for the age of AI",
+  "rewritten": false,
+  "description": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+  "outlets": [
+   "Financial Times",
+   "Neowin",
+   "The Next Web"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "policy",
+   "ai",
+   "social"
+  ],
+  "score": 2.758995,
+  "first_seen": "2027-01-02T05:00:10Z",
+  "last_updated": "2027-01-02T10:57:12Z",
+  "peak_score": 2.758995,
+  "best_rank": 2,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "2dceb860ab5fb332b681543a047e4712f6899514",
   "article_ids": [
    "2dceb860ab5fb332b681543a047e4712f6899514",
-   "84df00ada25185eebcf6b7d853bcac2ae18a341d"
+   "84df00ada25185eebcf6b7d853bcac2ae18a341d",
+   "78f68f430f9aeaceac0b067d8cc3fccc849926a6"
   ],
   "lead_article_id": "2dceb860ab5fb332b681543a047e4712f6899514",
   "url": "https://www.xda-developers.com/anthropic-claims-that-it-erroneously-shared-claude-chat-names-and-locations-with-sift",
@@ -178,18 +225,55 @@
   "description": "Update your apps when you can.",
   "outlets": [
    "Digital Trends",
+   "Neowin",
    "XDA"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [
    "ai"
   ],
-  "score": 1.882158,
+  "score": 1.702694,
   "first_seen": "2027-01-02T02:04:22Z",
-  "last_updated": "2027-01-02T02:32:31Z",
+  "last_updated": "2027-01-02T04:34:01Z",
   "peak_score": 1.882158,
-  "best_rank": 5,
-  "last_seen": "2027-01-02T03:21:42.221855Z"
+  "best_rank": 4,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+  "article_ids": [
+   "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+   "ff673f04982c9b9194004c444951ba4bb20aa92a",
+   "25e8d784286c3c199ecd22005b854ef5aa136a79",
+   "db803f57c7400d6721e4d83e6404bc56ef8bb1b1",
+   "cda2e8c9d012f0f55c4d6122be53446ef22021bf"
+  ],
+  "lead_article_id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+  "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers",
+  "source_name": "SiliconANGLE",
+  "first_reported_by": "SiliconANGLE",
+  "original_headline": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+  "headline": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+  "rewritten": false,
+  "description": "A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission.",
+  "outlets": [
+   "Digital Trends",
+   "Neowin",
+   "SiliconANGLE",
+   "The Decoder",
+   "The New Stack"
+  ],
+  "outlet_count": 5,
+  "topics": [
+   "ai",
+   "cloud"
+  ],
+  "score": 1.709342,
+  "first_seen": "2026-12-31T12:32:10Z",
+  "last_updated": "2027-01-02T06:12:01Z",
+  "peak_score": 1.709342,
+  "best_rank": 3,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "f0d04028464f26fc4a8a387d2ec961a66affc87a",
@@ -227,6 +311,38 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "97823453949bd168d665abff9045d8dcd6542038",
+  "article_ids": [
+   "97823453949bd168d665abff9045d8dcd6542038",
+   "10e063041916bdfb685156bc626e9939e62a4827",
+   "56a37f2c03403a65ba3c80230aa611a86d2729ac"
+  ],
+  "lead_article_id": "97823453949bd168d665abff9045d8dcd6542038",
+  "url": "https://www.polygon.com/most-anticipated-games-2027",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "The 50 Most Anticipated Games of 2027",
+  "headline": "The 50 Most Anticipated Games of 2027",
+  "rewritten": false,
+  "description": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+  "outlets": [
+   "Eurogamer",
+   "Polygon",
+   "TechRadar"
+  ],
+  "outlet_count": 3,
+  "topics": [
+   "gaming",
+   "ai"
+  ],
+  "score": 1.542367,
+  "first_seen": "2027-01-01T11:00:21Z",
+  "last_updated": "2027-01-02T10:05:20Z",
+  "peak_score": 1.542367,
+  "best_rank": 6,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "e0d2425ce9ea959a3fdc7eb9b1d01bfda927ec05",
   "article_ids": [
    "e0d2425ce9ea959a3fdc7eb9b1d01bfda927ec05",
@@ -258,6 +374,36 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "271a6fa7ed6803cf658b2ce2f5b8651b98a99870",
+  "article_ids": [
+   "271a6fa7ed6803cf658b2ce2f5b8651b98a99870",
+   "cddc4654b2147c82f12b4f1fbc38e4e452c83938"
+  ],
+  "lead_article_id": "271a6fa7ed6803cf658b2ce2f5b8651b98a99870",
+  "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Every Free Game on Steam Right Now (Jan. 1-7)",
+  "headline": "Every Free Game on Steam Right Now (Jan. 1-7)",
+  "rewritten": false,
+  "description": "Check out the free games you can try out this week across all digital platforms.",
+  "outlets": [
+   "Neowin",
+   "Polygon"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "gaming",
+   "microsoft"
+  ],
+  "score": 1.361722,
+  "first_seen": "2027-01-01T22:00:21Z",
+  "last_updated": "2027-01-02T09:30:01Z",
+  "peak_score": 1.361722,
+  "best_rank": 7,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "65a4d07c98776ea1e03eff9dadde8020727f746a",
   "article_ids": [
    "65a4d07c98776ea1e03eff9dadde8020727f746a",
@@ -287,6 +433,36 @@
   "peak_score": 1.323307,
   "best_rank": 8,
   "last_seen": "2027-01-02T03:21:42.221855Z"
+ },
+ {
+  "id": "2f454c65964a8c6e7f84e2361f3f74a1c8328169",
+  "article_ids": [
+   "2f454c65964a8c6e7f84e2361f3f74a1c8328169",
+   "6e91bcd02eb2934743172130f55e900e5ad45e64"
+  ],
+  "lead_article_id": "6e91bcd02eb2934743172130f55e900e5ad45e64",
+  "url": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7",
+  "source_name": "Financial Times",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+  "headline": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+  "rewritten": false,
+  "description": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund",
+  "outlets": [
+   "Financial Times",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "score": 1.316299,
+  "first_seen": "2027-01-01T22:09:36Z",
+  "last_updated": "2027-01-02T05:00:30Z",
+  "peak_score": 1.316299,
+  "best_rank": 8,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "68d84b443f584426724c04fab00aebb7ee8692a2",
@@ -418,6 +594,91 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "01861d3d26b9e748fcc30f4b79e6b985050e0774",
+  "article_ids": [
+   "01861d3d26b9e748fcc30f4b79e6b985050e0774"
+  ],
+  "lead_article_id": "01861d3d26b9e748fcc30f4b79e6b985050e0774",
+  "url": "https://www.washingtonpost.com/religion/2027/01/02/trying-digital-detox-january-this-buddhist-concept-could-help",
+  "source_name": "The Washington Post",
+  "first_reported_by": "The Washington Post",
+  "original_headline": "How Buddhist thinking can help make a digital detox successful",
+  "headline": "How Buddhist thinking can help make a digital detox successful",
+  "rewritten": false,
+  "description": "Online, what we click on helps shape what we see next. What we share helps shape what others see and how they respond.",
+  "outlets": [
+   "The Washington Post"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.200844,
+  "first_seen": "2027-01-02T11:00:00Z",
+  "last_updated": "2027-01-02T11:00:00Z",
+  "peak_score": 1.200844,
+  "best_rank": 10,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "2dbb0226b162c094875aa08f07df236214e6c389",
+  "article_ids": [
+   "2dbb0226b162c094875aa08f07df236214e6c389",
+   "d824cc1bfe9dce616b3bb7ac58f952f3d7ff127e"
+  ],
+  "lead_article_id": "2dbb0226b162c094875aa08f07df236214e6c389",
+  "url": "https://www.wired.com/story/best-evs-coming-in-2027",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "The 17 Best EVs Coming in 2027",
+  "headline": "The 17 Best EVs Coming in 2027",
+  "rewritten": false,
+  "description": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+  "outlets": [
+   "Wired",
+   "InsideEVs"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ev"
+  ],
+  "score": 1.19569,
+  "first_seen": "2027-01-01T10:30:00Z",
+  "last_updated": "2027-01-02T09:56:12Z",
+  "peak_score": 1.19569,
+  "best_rank": 11,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "e11e4fb4ad53867b87f4f99399c9157e2f0c8a29",
+  "article_ids": [
+   "e11e4fb4ad53867b87f4f99399c9157e2f0c8a29",
+   "458ca51cc781bc872bd6e16c8724f49b0af4038c"
+  ],
+  "lead_article_id": "e11e4fb4ad53867b87f4f99399c9157e2f0c8a29",
+  "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "source_name": "The Hacker News",
+  "first_reported_by": "The Hacker News",
+  "original_headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "rewritten": false,
+  "description": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.",
+  "outlets": [
+   "The Hacker News",
+   "The Next Web"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "security",
+   "gaming",
+   "microsoft"
+  ],
+  "score": 1.175038,
+  "first_seen": "2027-01-01T07:02:29Z",
+  "last_updated": "2027-01-02T10:59:46Z",
+  "peak_score": 1.175038,
+  "best_rank": 12,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "1c05caaa5c7f4218f945476aee4c1c942711e5a8",
   "article_ids": [
    "1c05caaa5c7f4218f945476aee4c1c942711e5a8",
@@ -448,6 +709,66 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "dbca0d2dbeb0e0503bd19010aaad88b28acf95e8",
+  "article_ids": [
+   "dbca0d2dbeb0e0503bd19010aaad88b28acf95e8",
+   "ed2cbbf0ffed010ae9a0f85f731a183f20795d24"
+  ],
+  "lead_article_id": "dbca0d2dbeb0e0503bd19010aaad88b28acf95e8",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+  "source_name": "The Guardian",
+  "first_reported_by": "The Guardian",
+  "original_headline": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+  "headline": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+  "rewritten": false,
+  "description": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers.",
+  "outlets": [
+   "The Guardian",
+   "South China Morning Post"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "policy"
+  ],
+  "score": 1.162914,
+  "first_seen": "2027-01-01T12:00:19Z",
+  "last_updated": "2027-01-02T06:00:16Z",
+  "peak_score": 1.162914,
+  "best_rank": 13,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "42156057a41ed90461f2acb3b5733d063ac29fcf",
+  "article_ids": [
+   "42156057a41ed90461f2acb3b5733d063ac29fcf",
+   "75756f950832597054407c54fda450c660be0df7"
+  ],
+  "lead_article_id": "42156057a41ed90461f2acb3b5733d063ac29fcf",
+  "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+  "source_name": "The New York Times",
+  "first_reported_by": "The New York Times",
+  "original_headline": "How A.I. Coaxes Us to Turn Our Brains Off",
+  "headline": "How A.I. Coaxes Us to Turn Our Brains Off",
+  "rewritten": false,
+  "description": "The alarming consequences of offloading our cognitive tasks to machines.",
+  "outlets": [
+   "Financial Times",
+   "The New York Times"
+  ],
+  "outlet_count": 2,
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "score": 1.156996,
+  "first_seen": "2027-01-01T10:00:25Z",
+  "last_updated": "2027-01-02T05:00:39Z",
+  "peak_score": 1.156996,
+  "best_rank": 14,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "3ff7b7afbe91acd250de68bec2488575a0b62bb6",
   "article_ids": [
    "3ff7b7afbe91acd250de68bec2488575a0b62bb6"
@@ -473,6 +794,31 @@
   "peak_score": 1.134314,
   "best_rank": 14,
   "last_seen": "2027-01-02T03:21:42.221855Z"
+ },
+ {
+  "id": "5a8e44c7fcebfbd825d85beacec3a17e082df26b",
+  "article_ids": [
+   "5a8e44c7fcebfbd825d85beacec3a17e082df26b"
+  ],
+  "lead_article_id": "5a8e44c7fcebfbd825d85beacec3a17e082df26b",
+  "url": "https://www.wired.com/gallery/the-best-juicer-2027",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+  "headline": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+  "rewritten": false,
+  "description": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.130583,
+  "first_seen": "2027-01-02T11:03:00Z",
+  "last_updated": "2027-01-02T11:03:00Z",
+  "peak_score": 1.130583,
+  "best_rank": 15,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "6132b5eab4913fd3df66ecff4318fad083826417",
@@ -505,6 +851,83 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "2cfa2791c503ec636c123bf6fd7652f4d0882319",
+  "article_ids": [
+   "2cfa2791c503ec636c123bf6fd7652f4d0882319"
+  ],
+  "lead_article_id": "2cfa2791c503ec636c123bf6fd7652f4d0882319",
+  "url": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+  "headline": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+  "rewritten": false,
+  "description": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that “nobody gives a shit about” meant catching the perpetrators.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.09523,
+  "first_seen": "2027-01-02T10:30:00Z",
+  "last_updated": "2027-01-02T10:30:00Z",
+  "peak_score": 1.09523,
+  "best_rank": 16,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "be34488873c12db5e37498774db962cd48939965",
+  "article_ids": [
+   "be34488873c12db5e37498774db962cd48939965"
+  ],
+  "lead_article_id": "be34488873c12db5e37498774db962cd48939965",
+  "url": "https://www.wired.com/story/best-laptops",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+  "headline": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+  "rewritten": false,
+  "description": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 1.09523,
+  "first_seen": "2027-01-02T10:30:00Z",
+  "last_updated": "2027-01-02T10:30:00Z",
+  "peak_score": 1.09523,
+  "best_rank": 17,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "1fa82dc6d6319443da56475c69bb8a56ca3ca25d",
+  "article_ids": [
+   "1fa82dc6d6319443da56475c69bb8a56ca3ca25d"
+  ],
+  "lead_article_id": "1fa82dc6d6319443da56475c69bb8a56ca3ca25d",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms",
+  "source_name": "Bloomberg",
+  "first_reported_by": "Bloomberg",
+  "original_headline": "China Tightens Oversight of Mini-App Commerce Platforms",
+  "headline": "China Tightens Oversight of Mini-App Commerce Platforms",
+  "rewritten": false,
+  "description": "China has issued new compliance guidelines for mini-app commerce platforms, requiring operators to strengthen merchant verification, transaction monitoring and consumer protection.",
+  "outlets": [
+   "Bloomberg"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "business"
+  ],
+  "score": 1.093511,
+  "first_seen": "2027-01-02T08:21:01Z",
+  "last_updated": "2027-01-02T08:21:01Z",
+  "peak_score": 1.093511,
+  "best_rank": 18,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
   "article_ids": [
    "17fe8dd178d1cfbd8cb4715ec9e6699943960dbb",
@@ -534,39 +957,89 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
-  "id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
+  "id": "0664479e065b2f585a07de83ee9df1acb5496bb4",
   "article_ids": [
-   "1b1273e57f14f0d7f76672d5283b80d2eca35011",
-   "ff673f04982c9b9194004c444951ba4bb20aa92a",
-   "25e8d784286c3c199ecd22005b854ef5aa136a79",
-   "db803f57c7400d6721e4d83e6404bc56ef8bb1b1"
+   "0664479e065b2f585a07de83ee9df1acb5496bb4"
   ],
-  "lead_article_id": "1b1273e57f14f0d7f76672d5283b80d2eca35011",
-  "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers",
-  "source_name": "SiliconANGLE",
-  "first_reported_by": "SiliconANGLE",
-  "original_headline": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
-  "headline": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+  "lead_article_id": "0664479e065b2f585a07de83ee9df1acb5496bb4",
+  "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+  "source_name": "The Register",
+  "first_reported_by": "The Register",
+  "original_headline": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+  "headline": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
   "rewritten": false,
-  "description": "A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission.",
+  "description": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them",
   "outlets": [
-   "Digital Trends",
-   "SiliconANGLE",
-   "The Decoder",
-   "The New Stack"
+   "The Register"
   ],
-  "outlet_count": 4,
+  "outlet_count": 1,
   "topics": [
    "ai",
-   "cloud",
-   "apple"
+   "cloud"
   ],
-  "score": 1.076444,
-  "first_seen": "2026-12-31T12:32:10Z",
-  "last_updated": "2027-01-01T18:18:05Z",
-  "peak_score": 1.076444,
-  "best_rank": 17,
-  "last_seen": "2027-01-02T03:21:42.221855Z"
+  "score": 1.079528,
+  "first_seen": "2027-01-02T10:15:00Z",
+  "last_updated": "2027-01-02T10:15:00Z",
+  "peak_score": 1.079528,
+  "best_rank": 19,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "02fea2fdf32563ee79f675750ae522dbcd343bde",
+  "article_ids": [
+   "02fea2fdf32563ee79f675750ae522dbcd343bde"
+  ],
+  "lead_article_id": "02fea2fdf32563ee79f675750ae522dbcd343bde",
+  "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+  "source_name": "Wired",
+  "first_reported_by": "Wired",
+  "original_headline": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+  "headline": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+  "rewritten": false,
+  "description": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
+  "outlets": [
+   "Wired"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "google"
+  ],
+  "score": 1.064051,
+  "first_seen": "2027-01-02T10:00:00Z",
+  "last_updated": "2027-01-02T10:00:00Z",
+  "peak_score": 1.064051,
+  "best_rank": 20,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "18f794e14a458313c34cfda0205aa5193e40bec9",
+  "article_ids": [
+   "18f794e14a458313c34cfda0205aa5193e40bec9"
+  ],
+  "lead_article_id": "18f794e14a458313c34cfda0205aa5193e40bec9",
+  "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+  "source_name": "Tom's Hardware",
+  "first_reported_by": "Tom's Hardware",
+  "original_headline": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+  "headline": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+  "rewritten": false,
+  "description": "Linux kernel dev cleans up bit-rot in Motorola 68000 CPU support so his Sun 3 workstation lives again — many 1980s machines gets a new lease on life thanks to Claude's AI assistance",
+  "outlets": [
+   "Tom's Hardware"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "chips",
+   "open-source"
+  ],
+  "score": 1.053802,
+  "first_seen": "2027-01-02T11:00:00Z",
+  "last_updated": "2027-01-02T11:00:00Z",
+  "peak_score": 1.053802,
+  "best_rank": 21,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "fe12e334147f331b1677f0a2d5c1a00bfb388580",
@@ -632,6 +1105,31 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "4d47b7206ccc1b714ffed50065cd5199fa2123b0",
+  "article_ids": [
+   "4d47b7206ccc1b714ffed50065cd5199fa2123b0"
+  ],
+  "lead_article_id": "4d47b7206ccc1b714ffed50065cd5199fa2123b0",
+  "url": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink",
+  "source_name": "The Next Web",
+  "first_reported_by": "The Next Web",
+  "original_headline": "Iran’s internet falls to 2% of normal as US and Israeli strikes resume",
+  "headline": "Iran’s internet falls to 2% of normal as US and Israeli strikes resume",
+  "rewritten": false,
+  "description": "Iran is almost completely cut off from the internet after the US and Israel began new air strikes on Friday night, European time. Connectivity first fell to 8% of its normal level, and then to 2% by early Saturday.",
+  "outlets": [
+   "The Next Web"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.997431,
+  "first_seen": "2027-01-02T11:18:01Z",
+  "last_updated": "2027-01-02T11:18:01Z",
+  "peak_score": 0.997431,
+  "best_rank": 22,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "c50c47e36cad6ea3d6226f0946667ac51a547ec3",
   "article_ids": [
    "c50c47e36cad6ea3d6226f0946667ac51a547ec3"
@@ -659,6 +1157,61 @@
   "last_seen": "2027-01-02T03:21:42.221855Z"
  },
  {
+  "id": "0937c575c7b6a43eee9dc48590a0cceb5f52b898",
+  "article_ids": [
+   "0937c575c7b6a43eee9dc48590a0cceb5f52b898"
+  ],
+  "lead_article_id": "0937c575c7b6a43eee9dc48590a0cceb5f52b898",
+  "url": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
+  "source_name": "Fast Company",
+  "first_reported_by": "Fast Company",
+  "original_headline": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+  "headline": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+  "rewritten": false,
+  "description": "If we believe certain people in the know, AI is about to break encryption, potentially rendering all our data accessible to any bad actor who wants it.",
+  "outlets": [
+   "Fast Company"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ai",
+   "security"
+  ],
+  "score": 0.994656,
+  "first_seen": "2027-01-02T10:00:00Z",
+  "last_updated": "2027-01-02T10:00:00Z",
+  "peak_score": 0.994656,
+  "best_rank": 23,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "c17bd6d278ca05efdf56dcbb74f1efb704ec6b9b",
+  "article_ids": [
+   "c17bd6d278ca05efdf56dcbb74f1efb704ec6b9b"
+  ],
+  "lead_article_id": "c17bd6d278ca05efdf56dcbb74f1efb704ec6b9b",
+  "url": "https://www.fastcompany.com/91661023/watch-internet-archive-video",
+  "source_name": "Fast Company",
+  "first_reported_by": "Fast Company",
+  "original_headline": "Watch out, YouTube: This free site turns the Internet Archive into live ’90s cable",
+  "headline": "Watch out, YouTube: This free site turns the Internet Archive into live ’90s cable",
+  "rewritten": false,
+  "description": "My family had a VHS tape we slowly filled with Christmas specials. We didn’t bother to stop recording for the commercials, so over time the tape became a time capsule—a way to experience not just Rudolph and Frosty but…",
+  "outlets": [
+   "Fast Company"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google"
+  ],
+  "score": 0.994656,
+  "first_seen": "2027-01-02T10:00:00Z",
+  "last_updated": "2027-01-02T10:00:00Z",
+  "peak_score": 0.994656,
+  "best_rank": 24,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
   "id": "d41e9bf10eaa3433ac0a2f68b4baa79c22890d5d",
   "article_ids": [
    "d41e9bf10eaa3433ac0a2f68b4baa79c22890d5d"
@@ -684,6 +1237,167 @@
   "peak_score": 0.993968,
   "best_rank": 21,
   "last_seen": "2027-01-02T03:21:42.221855Z"
+ },
+ {
+  "id": "7c905eb911a918105369d7c01bb633e0d0e01d09",
+  "article_ids": [
+   "7c905eb911a918105369d7c01bb633e0d0e01d09"
+  ],
+  "lead_article_id": "7c905eb911a918105369d7c01bb633e0d0e01d09",
+  "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027",
+  "source_name": "Video Games Chronicle",
+  "first_reported_by": "Video Games Chronicle",
+  "original_headline": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+  "headline": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+  "rewritten": false,
+  "description": "Four more PS Plus games will be available to claim starting January 5",
+  "outlets": [
+   "Video Games Chronicle"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.986181,
+  "first_seen": "2027-01-02T11:06:14Z",
+  "last_updated": "2027-01-02T11:06:14Z",
+  "peak_score": 0.986181,
+  "best_rank": 25,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "79f95e24ff91174cfcbda598bd71600b6a1cd824",
+  "article_ids": [
+   "79f95e24ff91174cfcbda598bd71600b6a1cd824"
+  ],
+  "lead_article_id": "79f95e24ff91174cfcbda598bd71600b6a1cd824",
+  "url": "https://www.xda-developers.com/my-old-pixel-was-collecting-dust-until-these-open-source-apps-made-it-useful-again",
+  "source_name": "XDA",
+  "first_reported_by": "XDA",
+  "original_headline": "My old Pixel was collecting dust until these open-source apps made it useful again",
+  "headline": "My old Pixel was collecting dust until these open-source apps made it useful again",
+  "rewritten": false,
+  "description": "Instead of selling my old Pixel, I gave it new responsibilities.",
+  "outlets": [
+   "XDA"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "google",
+   "open-source"
+  ],
+  "score": 0.980611,
+  "first_seen": "2027-01-02T11:00:21Z",
+  "last_updated": "2027-01-02T11:00:21Z",
+  "peak_score": 0.980611,
+  "best_rank": 26,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "9150434595f6a9a8318ccac26a75dea3e7426b81",
+  "article_ids": [
+   "9150434595f6a9a8318ccac26a75dea3e7426b81"
+  ],
+  "lead_article_id": "9150434595f6a9a8318ccac26a75dea3e7426b81",
+  "url": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+  "headline": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+  "rewritten": false,
+  "description": "Mortal Kombat II stars Karl Urban as Johnny Cage, recapturing the campy fun of ’90s video game adaptations. It's now streaming on Prime Video.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.980595,
+  "first_seen": "2027-01-02T11:00:20Z",
+  "last_updated": "2027-01-02T11:00:20Z",
+  "peak_score": 0.980595,
+  "best_rank": 27,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "50d46c64486e21ebac56f489cf150bd7da34128e",
+  "article_ids": [
+   "50d46c64486e21ebac56f489cf150bd7da34128e"
+  ],
+  "lead_article_id": "50d46c64486e21ebac56f489cf150bd7da34128e",
+  "url": "https://www.techradar.com/home/smart-home/i-slashed-my-bills-by-20-percent-with-home-batteries-in-2026-here-are-5-things-ive-learned-about-savings-tariffs-and-installation",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "Home batteries cut my bills by 20% in 2026 — here are 5 things I've learned",
+  "headline": "Home batteries cut my bills by 20% in 2026 — here are 5 things I've learned",
+  "rewritten": false,
+  "description": "Thinking about investing in a home battery in 2027? Even without solar, they can be a wise investment —here are the big lessons I've learned after spending a year with them.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "ev"
+  ],
+  "score": 0.98028,
+  "first_seen": "2027-01-02T11:00:00Z",
+  "last_updated": "2027-01-02T11:00:00Z",
+  "peak_score": 0.98028,
+  "best_rank": 28,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "a3fe77fe88802e1d2356c2671f2dc12dfc360b1d",
+  "article_ids": [
+   "a3fe77fe88802e1d2356c2671f2dc12dfc360b1d"
+  ],
+  "lead_article_id": "a3fe77fe88802e1d2356c2671f2dc12dfc360b1d",
+  "url": "https://www.techradar.com/audio/i-love-vinyl-but-cds-will-be-my-soundtrack-to-2027-heres-why-im-buying-them-instead-of-spotify-and-hi-res-audio",
+  "source_name": "TechRadar",
+  "first_reported_by": "TechRadar",
+  "original_headline": "I love vinyl, but CDs will be my soundtrack to 2027 —here's why",
+  "headline": "I love vinyl, but CDs will be my soundtrack to 2027 —here's why",
+  "rewritten": false,
+  "description": "Vinyl villainy has sent me back in time — which means that tonight I'm buying CDs like it's 1999.",
+  "outlets": [
+   "TechRadar"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.98028,
+  "first_seen": "2027-01-02T11:00:00Z",
+  "last_updated": "2027-01-02T11:00:00Z",
+  "peak_score": 0.98028,
+  "best_rank": 29,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
+ },
+ {
+  "id": "3c039898130eabaeac629c331f556b69f91c2f95",
+  "article_ids": [
+   "3c039898130eabaeac629c331f556b69f91c2f95"
+  ],
+  "lead_article_id": "3c039898130eabaeac629c331f556b69f91c2f95",
+  "url": "https://www.polygon.com/gothic-horror-movies-binge-winter",
+  "source_name": "Polygon",
+  "first_reported_by": "Polygon",
+  "original_headline": "5 Best Gothic Horror Movies To Binge This Winter",
+  "headline": "5 Best Gothic Horror Movies To Binge This Winter",
+  "rewritten": false,
+  "description": "Stories about grief, obsession, madness, and devotion.",
+  "outlets": [
+   "Polygon"
+  ],
+  "outlet_count": 1,
+  "topics": [
+   "gaming"
+  ],
+  "score": 0.973072,
+  "first_seen": "2027-01-02T10:52:20Z",
+  "last_updated": "2027-01-02T10:52:20Z",
+  "peak_score": 0.973072,
+  "best_rank": 30,
+  "last_seen": "2027-01-02T11:20:45.558762Z"
  },
  {
   "id": "158f5d7ca4bacbc3fcbd8d1777a273c5f94c089a",
